@@ -1,8 +1,10 @@
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 import { Button, Pill, T } from '@/components/ui';
 import type { GrammarPoint } from '@/content/types';
+import { getKv, setKv } from '@/db/repo';
+import { addReport } from '@/sentence/beta';
 import { convertRomajiInput, finalizeInput } from '@/review/kanaInput';
 import { getGrader, type GradeResult } from '@/sentence/grader';
 import { hintFor } from '@/sentence/hints';
@@ -22,6 +24,7 @@ export function SentenceWriter({ point, source, onDone }: { point: GrammarPoint;
   const [result, setResult] = useState<GradeResult | null>(null);
   const [checking, setChecking] = useState(false);
   const [showIdea, setShowIdea] = useState(false);
+  const [reported, setReported] = useState(false);
   const idea = pointConfig(point.id)?.sentence_prompts?.[0];
 
   const check = async () => {
@@ -29,8 +32,17 @@ export function SentenceWriter({ point, source, onDone }: { point: GrammarPoint;
     const r = await getGrader().grade(point.id, finalizeInput(text));
     await saveAttempt(db, { grammar_id: point.id, sentence: r.sentence, verdict: r.verdict, error_type: r.errorType, source, model_version: r.modelVersion, created_at: Date.now() });
     setResult(r);
+    setReported(false);
     setChecking(false);
     await refresh();
+  };
+
+  // Kept on the phone only (meta.grader_reports); it doesn't award the ✓.
+  const report = async () => {
+    if (!result) return;
+    const meta = await getKv(db, 'meta');
+    await setKv(db, 'meta', 'grader_reports', addReport(meta.grader_reports, { pointId: point.id, sentence: result.sentence, p: result.p ?? null, errorType: result.errorType, modelVersion: result.modelVersion, at: Date.now() }));
+    setReported(true);
   };
 
   return (
@@ -81,6 +93,19 @@ export function SentenceWriter({ point, source, onDone }: { point: GrammarPoint;
                 ? hintFor(point.id, result.errorType ?? 'ungrammatical')
                 : "I couldn't check this one confidently. Try a simpler sentence?"}
           </T>
+          {result.verdict === 'incorrect' ? (
+            reported ? (
+              <T variant="small" color={colors.textFaint} jp={false}>
+                Thanks, saved for the next version of the checker.
+              </T>
+            ) : (
+              <Pressable onPress={report} accessibilityRole="button" hitSlop={8} style={{ alignSelf: 'flex-start', minHeight: 44, justifyContent: 'center' }}>
+                <T variant="small" color={colors.accentInk} style={{ fontWeight: '700' }} jp={false}>
+                  Report a wrong result
+                </T>
+              </Pressable>
+            )
+          ) : null}
           {result.verdict === 'correct' ? (
             <Button label="Next" onPress={() => onDone(result)} />
           ) : (

@@ -7,6 +7,8 @@ export interface GradeResult {
   /** A precheck key or a model error type; null when correct or unsure. */
   errorType: string | null;
   modelVersion: string;
+  /** The model's calibrated probability that it's correct; absent when the prechecks or the dev grader decided. */
+  p?: number;
   /** The sentence as it was graded (normalized). */
   sentence: string;
 }

@@ -8,6 +8,7 @@ import { Mascot } from '@/components/Mascot';
 import { Button, Section, T } from '@/components/ui';
 import { getPoint } from '@/content/loader';
 import { getPointStats, resetPoint, setSuspended, type PointStats } from '@/db/repo';
+import { timeAgo } from '@/sentence/beta';
 import { sentencePracticeOn } from '@/sentence/grader';
 import { getSentenceStatus, type SentenceStatus } from '@/sentence/repo';
 import { isMastered, retrievability, State } from '@/srs/scheduler';
@@ -61,6 +62,8 @@ export default function GrammarDetail() {
   // Re-read stats whenever this point's card changes (e.g. after a review or reset).
   useEffect(() => {
     getPointStats(db, id).then(setStats);
+    // A reset deletes the point's sentences too.
+    getSentenceStatus(db, id).then(setSentence);
   }, [db, id, card]);
 
   if (!point) {
@@ -122,9 +125,14 @@ export default function GrammarDetail() {
                         <T variant="body">{sentence.best.sentence}</T>
                       ) : (
                         <T variant="small" jp={false}>
-                          {sentence?.lastAttempt ? 'Last try: not quite. Write your own sentence to earn the ✓.' : 'Write your own sentence to earn the ✓.'}
+                          Write your own sentence to earn the ✓.
                         </T>
                       )}
+                      {!sentence?.done && sentence?.lastAttempt?.verdict === 'incorrect' ? (
+                        <T variant="small" color={colors.textFaint} jp={false}>
+                          {`Last try: not quite · ${timeAgo(sentence.lastAttempt.created_at, now)}`}
+                        </T>
+                      ) : null}
                       <Button
                         label={sentence?.done ? 'Write another' : 'Try a sentence'}
                         kind={sentence?.done ? 'ghost' : 'secondary'}

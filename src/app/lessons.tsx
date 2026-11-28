@@ -10,14 +10,15 @@ import { SentenceWriter } from '@/components/SentenceWriter';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { StreakExtended } from '@/components/StreakExtended';
-import { Button, ProgressBar, T } from '@/components/ui';
+import { Button, Pill, ProgressBar, T } from '@/components/ui';
 import { curriculum, getPoint } from '@/content/loader';
 import type { GrammarPoint } from '@/content/types';
 import { useToday } from '@/daily/useToday';
-import { saveQuizResults } from '@/db/repo';
+import { getKv, saveQuizResults, setKv } from '@/db/repo';
 import { lessonsLearnedToday, nextLessonBatch } from '@/srs/lessons';
 import { buildQuiz, cardsFromQuiz, type QuizAnswer, type QuizItem } from '@/srs/quiz';
-import { sentencePracticeOn } from '@/sentence/grader';
+import { lessonsFinished, shouldInvite } from '@/sentence/beta';
+import { graderAvailable, sentencePracticeOn } from '@/sentence/grader';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 
@@ -31,7 +32,7 @@ export default function Lessons() {
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { id, extra } = useLocalSearchParams<{ id?: string; extra?: string }>();
-  const { colors, cards, settings, refresh } = useApp();
+  const { colors, cards, settings, updateSettings, refresh } = useApp();
   const { streak } = useToday();
 
   // Freeze the batch when the screen opens so it doesn't shift as cards are created.
@@ -54,6 +55,8 @@ export default function Lessons() {
   const [passed, setPassed] = useState<Map<string, boolean> | null>(null);
   /** Whether today already counted for the streak when the quiz ended. */
   const [metBefore, setMetBefore] = useState<boolean | null>(null);
+  /** Whether the one-time "practise writing sentences" card shows on the celebration. */
+  const [invite, setInvite] = useState(false);
   const scroll = useRef<ScrollView>(null);
 
   const close = () => {
@@ -84,7 +87,25 @@ export default function Lessons() {
     setPassed(new Map(seeds.map((s) => [s.card.grammar_id, s.passed])));
     await refresh();
     // The quiz is saved, so leaving during the sentence step loses nothing.
-    if (sentencePracticeOn(settings)) setStep('sentence');
+    if (sentencePracticeOn(settings)) {
+      setStep('sentence');
+    } else {
+      const meta = await getKv(db, 'meta');
+      setInvite(
+        shouldInvite({
+          available: graderAvailable(),
+          enabled: settings.sentencePracticeEnabled,
+          dismissed: meta.sentence_beta_invite_dismissed === true,
+          lessons: lessonsFinished([...cards, ...seeds.map((s) => s.card)]),
+        }),
+      );
+    }
+  };
+
+  const answerInvite = async (tryIt: boolean) => {
+    setInvite(false);
+    await setKv(db, 'meta', 'sentence_beta_invite_dismissed', true);
+    if (tryIt) await updateSettings({ sentencePracticeEnabled: true });
   };
 
   const header = (
@@ -154,6 +175,21 @@ export default function Lessons() {
                 ]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
+                {invite && (
+                  <View style={[styles.invite, { borderColor: colors.border, backgroundColor: colors.surface }]}>
+                    <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}>
+                      <T variant="heading">New: practise writing sentences</T>
+                      <Pill label="BETA" tone="accent" />
+                    </View>
+                    <T variant="small" jp={false}>
+                      Write your own sentence after each lesson. Checked on your phone.
+                    </T>
+                    <View style={{ flexDirection: 'row', gap: 10 }}>
+                      <Button label="No thanks" kind="ghost" onPress={() => answerInvite(false)} style={{ flex: 1 }} />
+                      <Button label="Try it" kind="secondary" onPress={() => answerInvite(true)} style={{ flex: 1 }} />
+                    </View>
+                  </View>
+                )}
                 <NextUp from="learn" />
               </Celebration>
             );
@@ -207,5 +243,6 @@ const styles = StyleSheet.create({
     paddingBottom: spacing.sm,
   },
   close: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  invite: { borderWidth: 2, borderRadius: 14, padding: 14, gap: spacing.sm },
   footer: { flexDirection: 'row', gap: 10, paddingHorizontal: 20, paddingTop: 14, borderTopWidth: StyleSheet.hairlineWidth * 2 },
 });
