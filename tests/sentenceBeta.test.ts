@@ -1,50 +1,13 @@
 import { curriculum } from "@/content/loader";
 import {
   addReport,
-  INVITE_AFTER_LESSONS,
-  lessonsFinished,
   MAX_REPORTS,
   sentenceCountsByLevel,
-  shouldInvite,
   timeAgo,
   type GraderReport,
 } from "@/sentence/beta";
 
 const at = (d: number, h = 12, m = 0) => +new Date(2026, 10, d, h, m);
-
-describe("lessonsFinished", () => {
-  it("counts distinct learned_at values and ignores skipped (0) cards", () => {
-    expect(lessonsFinished([])).toBe(0);
-    expect(lessonsFinished([{ learned_at: 0 }, { learned_at: 0 }])).toBe(0);
-    expect(
-      lessonsFinished([
-        { learned_at: 5 },
-        { learned_at: 5 },
-        { learned_at: 9 },
-        { learned_at: 0 },
-      ]),
-    ).toBe(2);
-  });
-});
-
-describe("shouldInvite", () => {
-  const base = {
-    available: true,
-    enabled: false,
-    dismissed: false,
-    lessons: INVITE_AFTER_LESSONS,
-  };
-  it("invites from the 3rd lesson on", () => {
-    expect(shouldInvite(base)).toBe(true);
-    expect(shouldInvite({ ...base, lessons: 10 })).toBe(true);
-    expect(shouldInvite({ ...base, lessons: 2 })).toBe(false);
-  });
-  it("never invites when unavailable, already on, or dismissed", () => {
-    expect(shouldInvite({ ...base, available: false })).toBe(false);
-    expect(shouldInvite({ ...base, enabled: true })).toBe(false);
-    expect(shouldInvite({ ...base, dismissed: true })).toBe(false);
-  });
-});
 
 describe("addReport", () => {
   const r = (n: number): GraderReport => ({

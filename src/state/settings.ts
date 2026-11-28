@@ -65,7 +65,7 @@ export const DEFAULT_SETTINGS: Settings = {
   studyKana: false,
   avatar: 'frog',
   avatarColor: 'green',
-  sentencePracticeEnabled: false,
+  sentencePracticeEnabled: true,
   graderAutoDownload: true,
 };
 

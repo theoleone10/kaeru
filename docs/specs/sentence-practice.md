@@ -1,6 +1,6 @@
 # Sentence Practice (on-device AI) — spec
 
-Status: draft · Platform: iOS only · Launches as a **beta, off by default, switched on in Settings** (§3.6) · Owner: Kaeru
+Status: draft · Platform: iOS only · Launches as a **beta, on by default where the grader is available, switched off in Settings** (§3.6) · Owner: Kaeru
 
 ## 1. Summary
 
@@ -30,7 +30,7 @@ How it's built (§7): correct sentences come from Kaeru's examples and Tatoeba, 
 
 ### Non-goals (v1)
 - Android, web and Expo Go. The step and the button are hidden there (§9).
-- Being on for everyone. v1 is a beta that learners turn on themselves (§3.6).
+- Being on for everyone. v1 is on by default only where the grader is available (development builds until the model ships), and it carries a BETA label (§3.6).
 - Correcting the sentence or rewriting it for the learner.
 - Feeding results into FSRS. Sentence practice doesn't change scheduling, reviews or streaks.
 - Grading anything other than the target grammar point (vocabulary, kanji or spelling choices are ignored unless they make the target usage wrong).
@@ -103,9 +103,9 @@ Register `sentence/[id]` (modal, title "Use it in a sentence") and `sentence/dow
 - **Load failed:** skip the step silently in the lesson. The point screen shows "Sentence checking isn't available on this device right now."
 
 ### 3.6 Beta switch
-Sentence practice ships as a **beta**: **off by default**, and the learner can switch it on or off at any time.
+Sentence practice ships as a **beta**: **on by default** where the grader is available, and the learner can switch it off or on at any time. It's part of the lesson quiz the first time a point is learned, with no invitation or popup.
 
-**In Settings,** add a **Beta features** section (on iOS only) with:
+**In Settings,** add a **Sentence practice (beta)** section (on iOS only) with:
 - **Sentence practice**, an on/off switch. The caption reads: "Write your own sentence after each lesson. Checked on your phone. Needs a one-time 70MB download."
 - When it's on, two more rows appear:
   - "Download automatically on Wi-Fi" (on by default)
@@ -126,13 +126,9 @@ Sentence practice ships as a **beta**: **off by default**, and the learner can s
 
 **Beta label:** every sentence screen shows a small **BETA** chip next to the title. The result card's "I think this is right" link (§10.4) reads "Report a wrong result" while in beta.
 
-**One-time invitation:** on the "Lesson complete!" screen, at most once (after the learner's 3rd finished lesson), a dismissible card: "New: practise writing sentences (beta)". It has two buttons:
-- **Try it** turns the switch on and opens the download.
-- **No thanks** hides the card for good (`meta.sentence_beta_invite_dismissed`).
-
 **Remote off switch:** `latest.json` (§8) may contain `"paused": true` with an optional `"message"`. While it's set, the app treats the feature as off even when the switch is on, and shows the message in Settings. This lets a bad model be pulled during the beta without an app update. Attempts are untouched.
 
-**Leaving beta** (a later release): flip the default to on for new installs, keep the switch, and drop the BETA chip. That decision follows §13 P7.
+**Leaving beta** (a later release): drop the BETA chip and offer it outside development builds. That decision follows §13 P7.
 
 ---
 
@@ -528,7 +524,7 @@ The gate:
   - On cellular, the in-lesson banner asks first (§3.5).
   - Settings shows "Sentence checker (70MB) · Delete".
 - **How:** `expo-file-system` download (check the SDK 57 API for resumable downloads) to Application Support, with `isExcludedFromBackup = true`. Then verify the `sha256`, call `loadModel`, and record `meta.grader_model_version`. Delete the old version only after the new one has loaded.
-- **Update check:** fetch `latest.json` when the app opens a sentence screen or Settings → Beta features, at most once a day, and only while the switch is on. It's also where the remote off switch lives (`paused`, §3.6).
+- **Update check:** fetch `latest.json` when the app opens a sentence screen or Settings → Sentence practice, at most once a day, and only while the switch is on. It's also where the remote off switch lives (`paused`, §3.6).
 - **Compatibility:**
   - Keep the current model if `minAppVersion` is greater than the app version.
   - If `contentHash` doesn't match the bundled content, keep working but log it in dev builds.
@@ -594,8 +590,8 @@ ${bumpTriggers(['sentence_attempts'])}
 - Model files are not backed up.
 
 ### 10.3 Settings and meta
-- `settings` (synced, so the choice follows the learner to a new phone): `sentence_practice_enabled` (default **false**), `grader_auto_download` (default true). Add both to `src/state/settings.ts` with defaults, so older backups without them still load.
-- `meta` (device only): `sentence_beta_invite_dismissed`, `grader_paused_message` (the last `latest.json` value).
+- `settings` (synced, so the choice follows the learner to a new phone): `sentence_practice_enabled` (default **true**), `grader_auto_download` (default true). Add both to `src/state/settings.ts` with defaults, so older backups without them still load.
+- `meta` (device only): `grader_paused_message` (the last `latest.json` value).
 - `meta` (device only): `grader_model_version`, `grader_model_path`, `grader_reports` (§10.4).
 
 ### 10.4 "I think this is right"
@@ -617,7 +613,7 @@ Everything must pass `npm run test:zones`, and dates use local-time constructors
 | `tests/sentence/repo.test.ts` | Done = any correct; reset clears attempts; ordering by time |
 | `tests/backup*.test.ts` (extend) | v6 round-trip; v5 restore keeps the phone's attempts; counts include `sentencesDone` |
 | `tests/sentence/lessonFlow.test.ts` | The step order `learn → quiz → sentence → done`; the quiz is saved before the sentence step; skipping changes no cards |
-| `tests/sentence/betaSwitch.test.ts` | Off by default; when off, no sentence step, no downloads, sections hidden; turning off keeps attempts; `paused` in `latest.json` acts as off; the invitation shows at most once, after the 3rd lesson; older settings without the keys load with defaults |
+| `tests/sentence/betaSwitch.test.ts` | On by default; when off, no sentence step, no downloads, sections hidden; turning off keeps attempts; `paused` in `latest.json` acts as off; older settings without the keys load with defaults (on) |
 | `ml/sentence-grader/tests/` (pytest + jest) | Conjugator table (§7.4.1); every corruption op on fixture sentences; split leakage (no `source_id` or gold near-duplicate across splits); Claude output validator; threshold calibration; parity gate |
 | Manual, on device | 50 sentences typed in romaji and with a Japanese keyboard; airplane mode after download; oldest test iPhone: load <1.5s, predict <300ms, extra memory <200MB |
 
@@ -631,7 +627,7 @@ src/sentence/grader.dev.ts                                      dev-only fake
 src/components/SentenceWriter.tsx, LessonDone.tsx
 src/app/lessons.tsx                                             'sentence' step
 src/app/sentence/[id].tsx, sentence/download.tsx, _layout.tsx
-src/app/grammar/[id].tsx, (tabs)/grammar.tsx, progress.tsx, settings.tsx (Beta features section)
+src/app/grammar/[id].tsx, (tabs)/grammar.tsx, progress.tsx, settings.tsx (Sentence practice section)
 src/state/settings.ts                                           sentence_practice_enabled, grader_auto_download
 .github/workflows/grader-convert.yml                            macOS convert/parity/eval job
 src/state/AppProvider.tsx                                       sentenceDone set
@@ -654,8 +650,8 @@ CLAUDE.md
 | **P3: Data and gold** | D1–D6 and C3–C4 for all points; gold set (§7.7) | Dataset report written; gold set finished |
 | **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model |
 | **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline |
-| **P6: Beta release** | App Store release with the switch off by default, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects |
-| **P7: Out of beta** | Default on for new installs, no BETA chip | Over 4+ weeks of beta: release gate still met on the learner-written gold subset, reports under 3% of checks, no `paused` needed |
+| **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects |
+| **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met on the learner-written gold subset, reports under 3% of checks, no `paused` needed |
 
 ---
 

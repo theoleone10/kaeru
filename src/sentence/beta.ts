@@ -1,19 +1,7 @@
 import { LEVELS, type GrammarPoint, type JlptLevel } from '../content/types';
 
-/** The invitation card appears after this many finished lessons. */
-export const INVITE_AFTER_LESSONS = 3;
 /** At most this many "Report a wrong result" entries are kept (oldest dropped). */
 export const MAX_REPORTS = 200;
-
-/** Lessons finished so far: a lesson's points share one learned_at, so count distinct ones (0 means skipped). */
-export function lessonsFinished(cards: readonly { learned_at: number }[]): number {
-  return new Set(cards.filter((c) => c.learned_at > 0).map((c) => c.learned_at)).size;
-}
-
-/** Whether "Lesson complete!" shows the one-time "New: practise writing sentences (beta)" card. */
-export function shouldInvite(o: { available: boolean; enabled: boolean; dismissed: boolean; lessons: number }): boolean {
-  return o.available && !o.enabled && !o.dismissed && o.lessons >= INVITE_AFTER_LESSONS;
-}
 
 export interface GraderReport {
   pointId: string;

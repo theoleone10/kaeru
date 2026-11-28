@@ -288,8 +288,8 @@ export default function SettingsScreen() {
       </Group>
 
       {graderAvailable() && (
-        <Group label="Beta features">
-          <Row label="Sentence practice" detail="Write your own sentence after each lesson. Checked on your phone.">
+        <Group label="Sentence practice (beta)">
+          <Row label="Sentence practice" detail="Write your own sentence at the end of a lesson quiz. Checked on your phone.">
             <Toggle value={settings.sentencePracticeEnabled} onValueChange={(v) => updateSettings({ sentencePracticeEnabled: v })} label="Sentence practice" />
           </Row>
           {settings.sentencePracticeEnabled && (

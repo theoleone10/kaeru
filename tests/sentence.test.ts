@@ -80,12 +80,12 @@ describe('grading', () => {
 });
 
 describe('settings', () => {
-  it('sentence practice is off by default and survives older settings', () => {
-    expect(DEFAULT_SETTINGS.sentencePracticeEnabled).toBe(false);
-    expect(sanitizeSettings({}).sentencePracticeEnabled).toBe(false);
+  it('sentence practice is on by default and survives older settings', () => {
+    expect(DEFAULT_SETTINGS.sentencePracticeEnabled).toBe(true);
+    expect(sanitizeSettings({}).sentencePracticeEnabled).toBe(true);
     expect(sanitizeSettings({}).graderAutoDownload).toBe(true);
-    expect(sanitizeSettings({ sentencePracticeEnabled: true }).sentencePracticeEnabled).toBe(true);
-    expect(sanitizeSettings({ sentencePracticeEnabled: 'yes' }).sentencePracticeEnabled).toBe(false);
+    expect(sanitizeSettings({ sentencePracticeEnabled: false }).sentencePracticeEnabled).toBe(false);
+    expect(sanitizeSettings({ sentencePracticeEnabled: 'yes' }).sentencePracticeEnabled).toBe(true);
   });
 });
 
