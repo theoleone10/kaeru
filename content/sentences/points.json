@@ -4,16 +4,32 @@
   "n5-desu": {
    "target_forms": [
     "です"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say what your job is, or that you're a student.",
+    "Tell someone your name politely.",
+    "Describe today's weather politely."
+   ],
+   "accept_note": "です is the safe default with strangers, teachers and coworkers."
   },
   "n5-wa-topic": {
    "target_forms": [
     "は"
+   ],
+   "sentence_prompts": [
+    "Introduce yourself: say your name or what you do.",
+    "Pick a family member and say what they do.",
+    "Say what today's weather is like."
    ]
   },
   "n5-ka-question": {
    "target_forms": [
     "か"
+   ],
+   "sentence_prompts": [
+    "Ask someone if they are a student.",
+    "Ask where the station or the toilet is.",
+    "Ask what something is."
    ]
   },
   "n5-kore-sore-are": {
@@ -22,11 +38,21 @@
     "これ",
     "それ",
     "どれ"
+   ],
+   "sentence_prompts": [
+    "Point at something near you and say what it is.",
+    "Ask what that thing over there is.",
+    "Ask which one is someone's umbrella."
    ]
   },
   "n5-no-possessive": {
    "target_forms": [
     "の"
+   ],
+   "sentence_prompts": [
+    "Say that something belongs to you.",
+    "Say what kind of teacher someone is (a Japanese teacher, a music teacher…).",
+    "Talk about a friend's or a family member's car or bag."
    ]
   },
   "n5-kono-sono-ano": {
@@ -35,6 +61,11 @@
     "この",
     "その",
     "どの"
+   ],
+   "sentence_prompts": [
+    "Say that this book (or another thing near you) is expensive.",
+    "Ask who that person over there is.",
+    "Ask which room is quiet."
    ]
   },
   "n5-name-suffixes": {
@@ -47,7 +78,13 @@
     "先生",
     "君",
     "様"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say what a coworker or classmate does, using their family name.",
+    "Talk about a friend's young child by first name.",
+    "Address a customer very politely by name."
+   ],
+   "accept_note": "When in doubt, さん is always a safe choice."
   },
   "n5-koko-soko-asoko": {
    "target_forms": [
@@ -55,11 +92,21 @@
     "ここ",
     "そこ",
     "どこ"
+   ],
+   "sentence_prompts": [
+    "Ask where the station is.",
+    "Say what this place is (a library, a station…).",
+    "Tell someone the toilet is over there."
    ]
   },
   "n5-mo": {
    "target_forms": [
     "も"
+   ],
+   "sentence_prompts": [
+    "Someone says they're a student. Say you're a student too.",
+    "Say that tomorrow is a day off too.",
+    "Your friend doesn't drink coffee. Say you don't either."
    ]
   },
   "n5-ja-arimasen": {
@@ -68,6 +115,11 @@
     "ではありません",
     "じゃないです",
     "ではないです"
+   ],
+   "sentence_prompts": [
+    "Say politely that you're not a teacher.",
+    "Say that today is not a holiday.",
+    "Say that an umbrella isn't yours."
    ]
   },
   "n5-deshita": {
@@ -77,193 +129,301 @@
     "じゃなかったです",
     "ではなかったです",
     "でした"
+   ],
+   "sentence_prompts": [
+    "Say what the weather was like yesterday (rain, snow…).",
+    "Say that yesterday was a day off.",
+    "Say that a test wasn't easy."
    ]
   },
   "n5-i-adjectives": {
    "target_forms": [
-    "とおくありません",
-    "とおくないです",
-    "遠くありません",
-    "遠くないです",
-    "さむくない",
-    "ひろくない",
-    "おおきい",
-    "よくない",
-    "寒くない",
-    "広くない",
-    "大きい"
-   ]
+    "い(です|[一-龯々ァ-ヶ])",
+    "くない",
+    "くありません"
+   ],
+   "sentence_prompts": [
+    "Describe your room: is it big or small?",
+    "Say that today isn't cold.",
+    "Say there is a big dog somewhere."
+   ],
+   "accept_note": "Remember that いい is irregular: よくない, not いくない."
   },
   "n5-na-adjectives": {
    "target_forms": [
     "な"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say you live in a quiet town.",
+    "Say you met a famous person.",
+    "Say that this is a convenient place."
+   ],
+   "accept_note": "Watch out for きれい and きらい: they end in い but take な."
   },
   "n5-i-adj-past": {
    "target_forms": [
-    "むずかしくなかった",
-    "難しくなかった",
-    "おいしかった",
-    "たのしかった",
-    "よくなかった",
-    "あつかった",
-    "楽しかった",
-    "暑かった"
+    "かった",
+    "くありませんでした"
+   ],
+   "sentence_prompts": [
+    "Say how your last trip was.",
+    "Say whether it was hot or cold yesterday.",
+    "Say that a test wasn't difficult."
    ]
   },
   "n5-no-one": {
    "target_forms": [
     "なの",
     "の"
-   ]
+   ],
+   "sentence_prompts": [
+    "In a shop, ask for the red one.",
+    "Ask if there is a cheaper one.",
+    "Say that an umbrella is yours."
+   ],
+   "accept_note": "This の is everywhere when shopping and choosing."
   },
   "n5-ne": {
    "target_forms": [
     "ね"
-   ]
+   ],
+   "sentence_prompts": [
+    "Comment on the weather to a friend.",
+    "Tell the cook the food is delicious.",
+    "Check that the test is tomorrow."
+   ],
+   "accept_note": "ね makes a comment feel warm and shared."
   },
   "n5-yo": {
    "target_forms": [
     "よ"
+   ],
+   "sentence_prompts": [
+    "Tell a friend that a shop you know is cheap.",
+    "Tell someone the station is over there.",
+    "Remind a classmate that there's a test tomorrow."
    ]
   },
   "n5-masu": {
    "target_forms": [
-    "はたらきます",
-    "やすみます",
-    "いきます",
-    "休みます",
-    "働きます",
-    "行きます",
-    "きます",
-    "します",
-    "ねます",
-    "寝ます",
-    "来ます"
+    "ます"
+   ],
+   "sentence_prompts": [
+    "Say what time you'll go to bed today.",
+    "Say where you're going tomorrow.",
+    "Say what you do every day."
    ]
   },
   "n5-masen": {
    "target_forms": [
-    "はたらきません",
-    "のみません",
-    "働きません",
-    "飲みません",
-    "きません",
-    "しません",
-    "みません",
-    "来ません",
-    "見ません"
+    "ません"
+   ],
+   "sentence_prompts": [
+    "Say something you don't drink.",
+    "Say that you don't work on Sundays.",
+    "Say that someone isn't coming tomorrow."
    ]
   },
   "n5-wo": {
    "target_forms": [
     "を"
+   ],
+   "sentence_prompts": [
+    "Say what you eat for breakfast.",
+    "Say what you drink every morning.",
+    "Say what language you study."
    ]
   },
   "n5-o-kudasai": {
    "target_forms": [
     "ください",
     "を"
-   ]
+   ],
+   "sentence_prompts": [
+    "Order a coffee at a café.",
+    "Ask for three apples at a shop.",
+    "In a shop, ask for the shirt in your hand."
+   ],
+   "accept_note": "When ordering, 〜をお願いします is a slightly softer option."
   },
   "n5-ni-time": {
    "target_forms": [
     "に"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say what time you get up.",
+    "Say what day of the week you watch movies.",
+    "Say what time your class starts."
+   ],
+   "accept_note": "Remember: 今日, 明日, 毎朝 and 来週 don't take に."
   },
   "n5-e-ni-destination": {
    "target_forms": [
     "に",
     "へ"
+   ],
+   "sentence_prompts": [
+    "Say where you're going this weekend.",
+    "Say what time you go home.",
+    "Say that a friend is coming to Japan next week."
    ]
   },
   "n5-wo-motion": {
    "target_forms": [
     "を"
+   ],
+   "sentence_prompts": [
+    "Say where you take a walk every morning.",
+    "Say what time you leave home.",
+    "Say where you get off the train."
    ]
   },
   "n5-de-place": {
    "target_forms": [
     "で"
+   ],
+   "sentence_prompts": [
+    "Say where you study.",
+    "Say where you eat lunch.",
+    "Say where you buy bread."
    ]
   },
   "n5-mashita": {
    "target_forms": [
-    "たべませんでした",
-    "食べませんでした",
-    "きませんでした",
-    "しませんでした",
-    "来ませんでした",
-    "いきました",
-    "行きました",
-    "ねました",
-    "みました",
-    "寝ました",
-    "見ました"
+    "ました",
+    "ませんでした"
+   ],
+   "sentence_prompts": [
+    "Say what you did yesterday.",
+    "Say something you didn't eat this morning.",
+    "Say where you went last week."
    ]
   },
   "n5-to-and": {
    "target_forms": [
     "と"
+   ],
+   "sentence_prompts": [
+    "Say what you bought at the shop (two or three things).",
+    "Say which brothers or sisters you have.",
+    "Say which two days you have Japanese class."
    ]
   },
   "n5-ya-nado": {
    "target_forms": [
     "など",
     "や"
+   ],
+   "sentence_prompts": [
+    "Say what's in your fridge, naming a couple of things.",
+    "Say what you do on days off, giving a couple of examples.",
+    "Name a few places you'd like to visit."
    ]
   },
   "n5-to-with": {
    "target_forms": [
     "と"
+   ],
+   "sentence_prompts": [
+    "Say who you watched a movie with.",
+    "Say who you travel with.",
+    "Say who you talk to on the phone every week."
    ]
   },
   "n5-de-means": {
    "target_forms": [
     "で"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say how you get to school or work.",
+    "Say what you eat with.",
+    "Say what language you wrote a letter in."
+   ],
+   "accept_note": "On foot is the exception: 歩いて行きます."
   },
   "n5-de-total": {
    "target_forms": [
     "で"
+   ],
+   "sentence_prompts": [
+    "At a shop, ask how much it is altogether.",
+    "Say that apples are 500 yen for three.",
+    "Say that you went to a movie by yourself."
    ]
   },
   "n5-ni-target": {
    "target_forms": [
     "に"
+   ],
+   "sentence_prompts": [
+    "Say who you met at the station.",
+    "Say who you called yesterday.",
+    "Say who you asked a question."
    ]
   },
   "n5-kara-made": {
    "target_forms": [
     "から",
     "まで"
+   ],
+   "sentence_prompts": [
+    "Say what hours a bank or shop is open.",
+    "Say how you get from home to the station.",
+    "Say until what time you worked or studied yesterday."
    ]
   },
   "n5-ga-arimasu-imasu": {
    "target_forms": [
     "ありません",
     "あります",
-    "います"
+    "います",
+    "いません"
+   ],
+   "sentence_prompts": [
+    "Say what's on your desk.",
+    "Say there's a cat in the garden.",
+    "Ask if there's a bank near the station."
    ]
   },
   "n5-ga-suki": {
    "target_forms": [
     "が"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say what food you like.",
+    "Say what a friend or family member is good at.",
+    "Ask someone if they understand English."
+   ],
+   "accept_note": "Praise others with 上手; about yourself, 得意 sounds more modest."
   },
   "n5-question-ga": {
    "target_forms": [
     "が"
+   ],
+   "sentence_prompts": [
+    "Ask who came.",
+    "Ask what's in the fridge.",
+    "Someone asks who's going. Say that you'll go."
    ]
   },
   "n5-ga-subject": {
    "target_forms": [
     "が"
+   ],
+   "sentence_prompts": [
+    "Say what the weather is doing right now.",
+    "Tell a friend you'll pay.",
+    "Describe an animal by one feature, like a long neck or long ears."
    ]
   },
   "n5-ka-or": {
    "target_forms": [
     "か"
+   ],
+   "sentence_prompts": [
+    "Say what you'll drink: coffee or tea.",
+    "Say which day you'll go: Monday or Tuesday.",
+    "Name two places you might go this summer."
    ]
   },
   "n5-question-word-ka": {
@@ -273,6 +433,11 @@
     "どこか",
     "なにか",
     "何か"
+   ],
+   "sentence_prompts": [
+    "Ask a guest if they want something to drink.",
+    "Ask if anyone came while you were out.",
+    "Ask a friend if they went anywhere last weekend."
    ]
   },
   "n5-question-word-mo": {
@@ -283,6 +448,11 @@
     "だれも",
     "なにも",
     "何も"
+   ],
+   "sentence_prompts": [
+    "Say you ate nothing this morning.",
+    "Say there's no one in the classroom.",
+    "Say you didn't go anywhere on Sunday."
    ]
   },
   "n5-amari-zenzen": {
@@ -290,6 +460,11 @@
     "ぜんぜん",
     "あまり",
     "全然"
+   ],
+   "sentence_prompts": [
+    "Say a shop isn't very expensive.",
+    "Say you don't understand something at all.",
+    "Say there's a food you don't eat much."
    ]
   },
   "n5-goro-gurai": {
@@ -297,55 +472,63 @@
     "くらい",
     "ぐらい",
     "ごろ"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say around what time you go to bed.",
+    "Say about how long it takes to get to the station.",
+    "Say about how many hours you study a day."
+   ],
+   "accept_note": "Quick check: ごろ for \"when\", ぐらい for \"how much\" or \"how long\"."
   },
   "n5-counters": {
    "target_forms": [
+    "[0-9０-９一二三四五六七八九十百千万何]+(つ|人|枚|本|冊|匹|台|個|杯|歳|才|回)",
+    "(ひと|ふた|みっ|よっ|いつ|むっ|なな|やっ|ここの)つ",
+    "(ひと|ふた)り",
     "いっぽん",
     "さんさつ",
     "ごにん",
-    "にまい",
-    "ふたり",
-    "みっつ",
-    "1本",
-    "2人",
-    "2枚",
-    "3つ",
-    "3冊",
-    "5人",
-    "一本",
-    "三つ",
-    "三冊",
-    "二人",
-    "二枚",
-    "五人"
-   ]
+    "にまい"
+   ],
+   "sentence_prompts": [
+    "Order three apples at a shop.",
+    "Say how many students are in your classroom.",
+    "Say how many stamps or books you bought."
+   ],
+   "accept_note": "Remember: one and two people are ひとり and ふたり."
   },
   "n5-chuu": {
    "target_forms": [
     "じゅう",
     "ちゅう",
     "中"
+   ],
+   "sentence_prompts": [
+    "Say your manager is in a meeting right now.",
+    "Say it rained all day yesterday.",
+    "Say a song is popular all over the world."
    ]
   },
   "n5-dake": {
    "target_forms": [
     "だけ"
+   ],
+   "sentence_prompts": [
+    "Say what you only drink in the morning.",
+    "Ask for just one of something.",
+    "Say which day is your only day off."
    ]
   },
   "n5-tai": {
    "target_forms": [
-    "はたらきたい",
-    "したくない",
-    "やすみたい",
-    "いきたい",
-    "たべたい",
-    "のみたい",
-    "休みたい",
-    "働きたい",
-    "行きたい",
-    "食べたい",
-    "飲みたい"
+    "たい",
+    "たく(ない|なかった|ありません)",
+    "たかった"
+   ],
+   "sentence_prompts": [
+    "Say where you want to go on your next vacation.",
+    "Say what you want to eat tonight.",
+    "Say where you want to work in the future."
    ]
   },
   "n5-hoshii": {
@@ -356,48 +539,44 @@
     "欲しくない",
     "ほしい",
     "欲しい"
+   ],
+   "sentence_prompts": [
+    "Say what you want for your birthday.",
+    "Ask someone what they want for their birthday.",
+    "Say what you wanted when you were a child."
    ]
   },
   "n5-masenka": {
    "target_forms": [
-    "いきませんか",
-    "たべませんか",
-    "のみませんか",
-    "行きませんか",
-    "食べませんか",
-    "飲みませんか",
-    "しませんか",
-    "みませんか",
-    "見ませんか"
-   ]
+    "ませんか"
+   ],
+   "sentence_prompts": [
+    "Invite a friend to see a movie.",
+    "Invite a coworker to have lunch together.",
+    "Offer a guest some tea."
+   ],
+   "accept_note": "A typical yes: いいですね。行きましょう。"
   },
   "n5-mashou": {
    "target_forms": [
-    "はなしましょう",
-    "やすみましょう",
-    "あいましょう",
-    "いきましょう",
-    "とりましょう",
-    "休みましょう",
-    "会いましょう",
-    "撮りましょう",
-    "行きましょう",
-    "話しましょう"
+    "ましょう"
+   ],
+   "sentence_prompts": [
+    "Suggest taking a short break.",
+    "Accept an invitation and say let's go.",
+    "Suggest where to meet."
    ]
   },
   "n5-mashouka": {
    "target_forms": [
-    "あいましょうか",
-    "あけましょうか",
-    "たべましょうか",
-    "もちましょうか",
-    "よびましょうか",
-    "会いましょうか",
-    "呼びましょうか",
-    "持ちましょうか",
-    "開けましょうか",
-    "食べましょうか"
-   ]
+    "ましょうか"
+   ],
+   "sentence_prompts": [
+    "Offer to carry someone's bag.",
+    "Offer to open the window.",
+    "Ask a friend what time you should meet."
+   ],
+   "accept_note": "Accept an offer like this with ええ、お願いします."
   },
   "n5-ni-iku": {
    "target_forms": [
@@ -409,23 +588,33 @@
     "みに",
     "見に",
     "に"
+   ],
+   "sentence_prompts": [
+    "Say you're going to see a movie with a friend.",
+    "Say you went to the library to borrow books.",
+    "Say you're going home to eat lunch."
    ]
   },
   "n5-mou-mada": {
    "target_forms": [
     "まだ",
     "もう"
+   ],
+   "sentence_prompts": [
+    "Say you've already eaten lunch.",
+    "Someone asks if you've had lunch. Say not yet.",
+    "Say it's still raining."
    ]
   },
   "n5-adverbs-ku-ni": {
    "target_forms": [
-    "きれいに",
-    "しずかに",
-    "はやく",
-    "綺麗に",
-    "静かに",
-    "よく",
-    "早く"
+    "く",
+    "に"
+   ],
+   "sentence_prompts": [
+    "Say you'll get up early tomorrow.",
+    "Say how people should talk in a library.",
+    "Say you slept well last night."
    ]
   },
   "n5-naru": {
@@ -434,24 +623,46 @@
     "さむく",
     "寒く",
     "暗く",
-    "に"
+    "に",
+    "くな[りるっ]"
+   ],
+   "sentence_prompts": [
+    "Say it's gotten cold.",
+    "Say what you want to become in the future.",
+    "Say that spring has come."
    ]
   },
   "n5-yori": {
    "target_forms": [
     "より"
+   ],
+   "sentence_prompts": [
+    "Compare two cities: say one is bigger than the other.",
+    "Compare today's weather with yesterday's.",
+    "Say someone is older than you."
    ]
   },
   "n5-dochira": {
    "target_forms": [
     "どちら",
     "どっち"
-   ]
+   ],
+   "sentence_prompts": [
+    "Ask a friend which they like more, dogs or cats.",
+    "Ask which is faster, the train or the bus.",
+    "Ask a guest which they would like, coffee or tea."
+   ],
+   "accept_note": "If both are equal, the answer is どちらも."
   },
   "n5-no-hou-ga": {
    "target_forms": [
     "のほうが",
     "の方が"
+   ],
+   "sentence_prompts": [
+    "Say which you like more, summer or winter.",
+    "Say which is more convenient, the bus or a bike.",
+    "Say which is faster, the train or the bus."
    ]
   },
   "n5-ichiban": {
@@ -459,170 +670,148 @@
     "いちばん",
     "一番",
     "で"
+   ],
+   "sentence_prompts": [
+    "Say what the tallest mountain in Japan is.",
+    "Ask what fruit someone likes best.",
+    "Say who is the tallest in your family."
    ]
   },
   "n5-te-form": {
    "target_forms": [
-    "あけて",
-    "おきて",
-    "たべて",
-    "起きて",
-    "開けて",
-    "食べて",
-    "きて",
-    "みて",
-    "着て",
-    "見て"
+    "[^っんいし]て"
+   ],
+   "sentence_prompts": [
+    "Say you got up and washed your face.",
+    "Say you ate breakfast and then went to school.",
+    "Say you watched TV and then went to bed."
    ]
   },
   "n5-te-form-u-tsu-ru": {
    "target_forms": [
-    "かえって",
-    "あって",
-    "かって",
-    "とって",
-    "まって",
-    "会って",
-    "帰って",
-    "待って",
-    "撮って",
-    "買って"
+    "って"
+   ],
+   "sentence_prompts": [
+    "Say you waited for a friend and went together.",
+    "Say you went home and took a shower.",
+    "Say you bought milk and went home."
    ]
   },
   "n5-te-form-nu-bu-mu": {
    "target_forms": [
-    "あそんで",
-    "しんで",
-    "のんで",
-    "よんで",
-    "呼んで",
-    "死んで",
-    "読んで",
-    "遊んで",
-    "飲んで"
+    "んで"
+   ],
+   "sentence_prompts": [
+    "Say you read a book and went to sleep.",
+    "Say you drank some water and rested a little.",
+    "Say you played in the park and went home."
    ]
   },
   "n5-te-form-ku-gu": {
    "target_forms": [
-    "あるいて",
-    "いそいで",
-    "およいで",
-    "かいて",
-    "きいて",
-    "ぬいで",
-    "急いで",
-    "書いて",
-    "歩いて",
-    "泳いで",
-    "聞いて",
-    "脱いで"
+    "いて",
+    "いで"
+   ],
+   "sentence_prompts": [
+    "Say you wrote a letter and sent it.",
+    "Say you listened to music and studied.",
+    "Say you walked to the station and got on a train."
    ]
   },
   "n5-te-form-su": {
    "target_forms": [
-    "かえして",
-    "はなして",
-    "かして",
-    "けして",
-    "だして",
-    "出して",
-    "消して",
-    "話して",
-    "貸して",
-    "返して"
+    "して"
+   ],
+   "sentence_prompts": [
+    "Say you turned off the light and went to sleep.",
+    "Say you returned a book to the library and went home.",
+    "Say you talked with a friend and felt better."
    ]
   },
   "n5-te-form-irregular": {
    "target_forms": [
-    "べんきょうして",
-    "勉強して",
-    "いって",
-    "行って",
-    "きて",
     "して",
-    "来て"
+    "きて",
+    "来て",
+    "って"
+   ],
+   "sentence_prompts": [
+    "Say you went to Kyoto and saw temples.",
+    "Say you did your homework and then watched TV.",
+    "Say a friend came over and you ate dinner together."
    ]
   },
   "n5-ni-suru": {
    "target_forms": [
     "に"
+   ],
+   "sentence_prompts": [
+    "At a café, say what you'll have.",
+    "Ask a friend what they'll have.",
+    "Say which day you chose for a meeting."
    ]
   },
   "n5-te-kudasai": {
    "target_forms": [
-    "いって",
-    "かいて",
-    "しめて",
-    "まって",
-    "待って",
-    "書いて",
-    "言って",
-    "閉めて",
-    "きて",
-    "来て"
+    "[てで]ください"
+   ],
+   "sentence_prompts": [
+    "Ask someone to wait a moment.",
+    "Ask someone to write their name here.",
+    "Ask someone to close the window."
    ]
   },
   "n5-te-imasu": {
    "target_forms": [
-    "あそんでいます",
-    "はしっています",
-    "ふっています",
-    "走っています",
-    "遊んでいます",
-    "降っています",
-    "しています"
+    "[てで]い(ます|ました|ません|る|た)",
+    "[てで]る"
+   ],
+   "sentence_prompts": [
+    "Say what you're doing right now.",
+    "Say that it's raining now.",
+    "Say what the children are doing in the park."
    ]
   },
   "n5-te-imasu-state": {
    "target_forms": [
-    "はたらいています",
-    "しっています",
-    "すんでいます",
-    "もっています",
-    "住んでいます",
-    "働いています",
-    "持っています",
-    "知っています",
-    "しています"
+    "[てで]い(ます|ました|ません|る|た)",
+    "[てで]る"
+   ],
+   "sentence_prompts": [
+    "Say where you live.",
+    "Say where a family member works.",
+    "Say whether a brother, sister or friend is married."
    ]
   },
   "n5-te-mo-ii": {
    "target_forms": [
-    "かえってもいい",
-    "すわってもいい",
-    "あけてもいい",
-    "かいてもいい",
-    "とってもいい",
-    "帰ってもいい",
-    "座ってもいい",
-    "撮ってもいい",
-    "書いてもいい",
-    "開けてもいい"
-   ]
+    "[てで]もいい"
+   ],
+   "sentence_prompts": [
+    "Ask if you may sit here.",
+    "Ask if you can take a photo.",
+    "Tell someone they can go home early today."
+   ],
+   "accept_note": "A typical yes: ええ、どうぞ."
   },
   "n5-te-wa-ikemasen": {
    "target_forms": [
-    "わたってはいけません",
-    "すってはいけません",
-    "とってはいけません",
-    "とめてはいけません",
-    "吸ってはいけません",
-    "撮ってはいけません",
-    "止めてはいけません",
-    "渡ってはいけません",
-    "ねてはいけません",
-    "寝てはいけません"
+    "[てで]はいけ"
+   ],
+   "sentence_prompts": [
+    "State a rule: no smoking here.",
+    "Say you can't take photos in the museum.",
+    "Say something students must not do in class."
    ]
   },
   "n5-te-kara": {
    "target_forms": [
-    "あらってから",
-    "あびてから",
-    "洗ってから",
-    "浴びてから",
-    "きてから",
-    "してから",
-    "来てから"
+    "[てで]から"
+   ],
+   "sentence_prompts": [
+    "Say you eat after washing your hands.",
+    "Say you'll play after doing your homework.",
+    "Say what you do after you get home."
    ]
   },
   "n5-adjective-te": {
@@ -635,24 +824,46 @@
     "安くて",
     "広くて",
     "静かで",
-    "で"
+    "で",
+    "くて"
+   ],
+   "sentence_prompts": [
+    "Describe a restaurant with two good points.",
+    "Describe your room with two adjectives.",
+    "Describe a friend's personality with two adjectives."
    ]
   },
   "n5-kara-because": {
    "target_forms": [
     "から"
+   ],
+   "sentence_prompts": [
+    "Say you won't go out because it's raining.",
+    "Say you'll rest because you're tired.",
+    "Say why you'll study tonight."
    ]
   },
   "n5-ga-but": {
    "target_forms": [
     "が"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say a shop is expensive, but good.",
+    "Say Japanese is hard, but fun.",
+    "Politely ask a stranger where the station is."
+   ],
+   "accept_note": "In conversation you'll often hear けど in the same place."
   },
   "n5-conjunctions": {
    "target_forms": [
     "それから",
     "そして",
     "でも"
+   ],
+   "sentence_prompts": [
+    "You went shopping yesterday. Write the next sentence: what you did after that.",
+    "Your room is big. Write the next sentence with a \"but\".",
+    "Kyoto is an old city. Write the next sentence, adding one more thing about it."
    ]
   },
   "n5-da": {
@@ -663,57 +874,54 @@
     "ではない",
     "だった",
     "だ"
+   ],
+   "sentence_prompts": [
+    "Tell a friend that tomorrow is a day off.",
+    "Tell a friend it rained yesterday.",
+    "Tell a friend that someone isn't a teacher."
    ]
   },
   "n5-dictionary-form": {
    "target_forms": [
-    "かえる",
-    "くる",
-    "する",
-    "ねる",
-    "のむ",
-    "寝る",
-    "帰る",
-    "来る",
-    "飲む"
+    "[うくぐすつぬぶむる]([。、？！?!よねかぞ]|$)"
+   ],
+   "sentence_prompts": [
+    "Tell a friend what time you go to bed.",
+    "Ask a friend casually what they're doing this weekend.",
+    "Tell a friend that someone's coming tomorrow."
    ]
   },
   "n5-nai-form": {
    "target_forms": [
-    "はたらかない",
-    "かわない",
-    "のまない",
-    "働かない",
-    "買わない",
-    "飲まない",
-    "こない",
-    "来ない",
-    "ない"
+    "ない",
+    "なかった"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you're not drinking today.",
+    "Tell a friend you don't have time.",
+    "Tell a friend that someone isn't coming."
    ]
   },
   "n5-ta-form": {
    "target_forms": [
-    "しなかった",
-    "いった",
-    "たべた",
-    "よんだ",
-    "行った",
-    "読んだ",
-    "食べた",
-    "みた",
-    "見た"
+    "[ただ]([。、？！?!よねけ]|$)"
+   ],
+   "sentence_prompts": [
+    "Tell a friend what movie you saw yesterday.",
+    "Ask a friend casually if they've eaten breakfast.",
+    "Tell a friend where you went last week."
    ]
   },
   "n5-naide-kudasai": {
    "target_forms": [
-    "おくれないで",
-    "あけないで",
-    "とらないで",
-    "撮らないで",
-    "遅れないで",
-    "開けないで",
-    "しないで"
-   ]
+    "ないで"
+   ],
+   "sentence_prompts": [
+    "Ask someone not to take photos here.",
+    "Tell someone not to worry.",
+    "Ask students not to be late for class."
+   ],
+   "accept_note": "It can be kind, too: 無理しないでください."
   },
   "n5-noun-modifying": {
    "target_forms": [
@@ -724,7 +932,13 @@
     "買った",
     "いく",
     "行く",
-    "が"
+    "が",
+    "[うくぐすつぬぶむるただい][一-龯々ァ-ヶ]"
+   ],
+   "sentence_prompts": [
+    "Describe a book you bought recently.",
+    "Talk about a friend who lives in another country.",
+    "Say that the food someone in your family makes is delicious."
    ]
   },
   "n5-mae-ni": {
@@ -734,6 +948,11 @@
     "前に",
     "来る",
     "の"
+   ],
+   "sentence_prompts": [
+    "Say what you do before going to bed.",
+    "Say what you did before coming to Japan, or before starting a job.",
+    "Say what you do before a meal."
    ]
   },
   "n5-ato-de": {
@@ -743,6 +962,11 @@
     "あとで",
     "した",
     "後で"
+   ],
+   "sentence_prompts": [
+    "Say what you'll do after your homework.",
+    "Say where you go after class.",
+    "Tell someone you'll call them later."
    ]
   },
   "n5-toki": {
@@ -751,33 +975,31 @@
     "な",
     "の",
     "時"
+   ],
+   "sentence_prompts": [
+    "Say what you do when you have free time.",
+    "Say where you lived as a child.",
+    "Say what you drink when it's cold."
    ]
   },
   "n5-nagara": {
    "target_forms": [
-    "はたらきながら",
-    "あるきながら",
-    "ききながら",
-    "のみながら",
-    "働きながら",
-    "歩きながら",
-    "聞きながら",
-    "飲みながら",
-    "みながら",
-    "見ながら"
+    "ながら"
+   ],
+   "sentence_prompts": [
+    "Say what you do while studying.",
+    "Say what you do while eating dinner.",
+    "Suggest talking over a coffee."
    ]
   },
   "n5-tari": {
    "target_forms": [
-    "さむかったり",
-    "およいだり",
-    "寒かったり",
-    "たべたり",
-    "よんだり",
-    "泳いだり",
-    "読んだり",
-    "食べたり",
-    "したり"
+    "[ただ]り"
+   ],
+   "sentence_prompts": [
+    "Say what you do on weekends, giving two examples.",
+    "Say a couple of things you did on a trip.",
+    "Say a couple of things you want to do this summer."
    ]
   },
   "n5-ta-koto-ga-aru": {
@@ -789,12 +1011,23 @@
     "きた",
     "みた",
     "着た",
-    "見た"
+    "見た",
+    "ことが(ある|ない)"
+   ],
+   "sentence_prompts": [
+    "Name a country you've been to.",
+    "Ask someone if they've ever eaten natto.",
+    "Say something you've never done."
    ]
   },
   "n5-no-nominalizer": {
    "target_forms": [
     "の"
+   ],
+   "sentence_prompts": [
+    "Say what you like doing.",
+    "Say what a friend is good at doing.",
+    "Say something that is hard to do in the morning."
    ]
   },
   "n5-koto-ga-dekiru": {
@@ -805,6 +1038,11 @@
     "書く",
     "泳ぐ",
     "が"
+   ],
+   "sentence_prompts": [
+    "Say a language you can speak.",
+    "Ask someone if they can write kanji.",
+    "Say you can't swim here."
    ]
   },
   "n5-tsumori": {
@@ -813,16 +1051,31 @@
     "つもり",
     "やすむ",
     "休む"
+   ],
+   "sentence_prompts": [
+    "Say what you plan to do next year.",
+    "Say what you plan to do this summer.",
+    "Say something you plan not to do this year."
    ]
   },
   "n5-deshou": {
    "target_forms": [
     "でしょう"
+   ],
+   "sentence_prompts": [
+    "Give tomorrow's weather forecast.",
+    "Guess whether someone will come.",
+    "Sympathize with someone who works late every day."
    ]
   },
   "n5-shika-nai": {
    "target_forms": [
     "しか"
+   ],
+   "sentence_prompts": [
+    "Say you only have a little money in your wallet.",
+    "Say you only slept a few hours.",
+    "Say you only understand a little Japanese."
    ]
   },
   "n5-n-desu": {
@@ -830,7 +1083,13 @@
     "のです",
     "んです",
     "な"
-   ]
+   ],
+   "sentence_prompts": [
+    "Explain why you can't come: you have a headache.",
+    "Ask someone what happened.",
+    "Start a request by saying you want to go to the station."
+   ],
+   "accept_note": "〜んですが… is a soft way to start asking for help."
   },
   "n5-ta-hou-ga-ii": {
    "target_forms": [
@@ -841,7 +1100,13 @@
     "しない",
     "ねた",
     "寝た"
-   ]
+   ],
+   "sentence_prompts": [
+    "Give advice to a friend who has a cold.",
+    "Advise someone to take an umbrella.",
+    "Advise someone not to push themselves too hard."
+   ],
+   "accept_note": "Adding よ makes advice sound caring."
   },
   "n5-nakereba": {
    "target_forms": [
@@ -854,20 +1119,22 @@
     "いけません",
     "しなければ",
     "なりません"
+   ],
+   "sentence_prompts": [
+    "Say what time you have to get up tomorrow.",
+    "Say you have to take medicine.",
+    "Say what you have to do tonight."
    ]
   },
   "n5-nakute-mo-ii": {
    "target_forms": [
-    "はたらかなくてもいい",
-    "いそがなくてもいい",
-    "たべなくてもいい",
-    "ぬがなくてもいい",
-    "働かなくてもいい",
-    "急がなくてもいい",
-    "脱がなくてもいい",
-    "食べなくてもいい",
-    "こなくてもいい",
-    "来なくてもいい"
+    "なくても",
+    "なくていい"
+   ],
+   "sentence_prompts": [
+    "Tell someone they don't have to come tomorrow.",
+    "Ask if you need to take off your shoes.",
+    "Tell someone there's no need to hurry."
    ]
   },
   "n4-kosoado-konna": {

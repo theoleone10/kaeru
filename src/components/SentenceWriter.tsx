@@ -26,7 +26,11 @@ export function SentenceWriter({ point, source, onDone, embedded = false }: { po
   const [checking, setChecking] = useState(false);
   const [showIdea, setShowIdea] = useState(false);
   const [reported, setReported] = useState(false);
-  const idea = pointConfig(point.id)?.sentence_prompts?.[0];
+  // One of the point's prompts, picked once per mount.
+  const [idea] = useState(() => {
+    const prompts = pointConfig(point.id)?.sentence_prompts ?? [];
+    return prompts[Math.floor(Math.random() * prompts.length)];
+  });
 
   const check = async () => {
     setChecking(true);

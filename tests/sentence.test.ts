@@ -33,6 +33,38 @@ describe('sentence content', () => {
     expect(hintFor('n5-mo', 'missing_target')).toContain('Use ');
     expect(hintFor('n5-mo', 'missing_target')).not.toContain('{title}');
   });
+
+  const ERROR_TYPES = Object.keys(feedback._generic);
+  const table = feedback as unknown as Record<string, Record<string, string>>;
+
+  it('keys hints by real point ids and known error types only', () => {
+    const ids = new Set(curriculum.map((p) => p.id));
+    for (const [key, hints] of Object.entries(table)) {
+      if (key === '$schema') continue;
+      expect([key, key === '_generic' || ids.has(key)]).toEqual([key, true]);
+      for (const [type, text] of Object.entries(hints)) {
+        expect([key, type, ERROR_TYPES.includes(type)]).toEqual([key, type, true]);
+        expect(text.trim().length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  // Levels whose sentence content is written (task C1). Add a level here once it's done.
+  const LEVELS_WITH_CONTENT = ['N5'];
+
+  it.each(LEVELS_WITH_CONTENT)('has prompts and hints for every %s point', (level) => {
+    const points = curriculum.filter((p) => p.level === level);
+    expect(points.length).toBeGreaterThan(0);
+    for (const p of points) {
+      const cfg = pointConfig(p.id);
+      expect([p.id, (cfg?.sentence_prompts ?? []).length >= 1 && (cfg?.sentence_prompts ?? []).length <= 3]).toEqual([p.id, true]);
+      const hints = table[p.id] ?? {};
+      expect([p.id, Boolean(hints.connection), Boolean(hints.meaning)]).toEqual([p.id, true, true]);
+      // A lesson that compares itself with other points should say how it differs.
+      if (p.comparisons?.length) expect([p.id, Boolean(hints.lookalike)]).toEqual([p.id, true]);
+      expect(hintFor(p.id, 'connection')).not.toContain('{title}');
+    }
+  });
 });
 
 describe('precheck', () => {
