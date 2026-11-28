@@ -4,14 +4,14 @@ Status: draft · Platform: iOS only · Launches as a **beta, on by default where
 
 ## 1. Summary
 
-After the quiz at the end of a lesson, the learner gets one more step: **"Use it in a sentence."** They write their own Japanese sentence with the grammar point they just learned. A small AI model on the phone checks it and replies:
+At the end of the lesson quiz, after the cloze questions, the learner gets one more question per point: **"Use it in a sentence."** They write their own Japanese sentence with the grammar point they just learned. A small AI model on the phone checks it and replies:
 
 - **Correct:** the point gets a ✓ for sentence practice.
 - **Not quite:** a short hint about what went wrong. The learner can try again now or later.
 
 "Later" means: open that grammar point from the Grammar map and tap **Try a sentence**. The sentence ✓ shows on the point's screen **only once the learner has written a correct sentence**.
 
-The step is **optional and never blocks progress**. The quiz result is saved before it starts, a failed sentence changes nothing in the reviews, and the learner can skip.
+The question is **optional and never blocks progress**. The quiz result is saved before the first sentence question, a failed sentence changes nothing in the reviews, and the learner can skip.
 
 How it's checked:
 1. **Quick checks in TypeScript**: is it Japanese, does it use the grammar point, is it copied from an example.
@@ -57,11 +57,11 @@ How it's built (§7): correct sentences come from Kaeru's examples and Tatoeba, 
 
 ## 3. User experience
 
-### 3.1 In the lesson (new last step)
-The flow is `learn → quiz → sentence → done`.
+### 3.1 In the lesson (last questions of the quiz)
+The flow is `learn → quiz (cloze items, then sentence items) → done`. Sentence items are part of the quiz, not a separate step: there is one per point in the batch (usually 1–2), after all the cloze items, and they share the quiz's progress bar and count.
 
-1. The quiz ends and the results are saved, exactly as today.
-2. A new **Sentence** step runs once for each point in the batch (usually 1–2). The progress header reads "Sentence 1 of 2". The screen shows:
+1. When the last cloze item is done, the quiz results are saved, exactly as today. This happens before the first sentence item.
+2. Each sentence item replaces the cloze card inside the quiz layout (close button, progress bar). It shows a **BETA** pill and:
    - The point title and meaning, for example **〜ばかりに: "just because…" (bad result)**, plus the first `structure` line as a reminder.
    - The prompt: "Write your own sentence using 〜ばかりに." There's a collapsible "Need an idea?" with one English situation, taken from `sentence_prompts` in the content file (§6.1).
    - A multi-line text box. Romaji turns into kana using the same IME mode as reviews; input from a Japanese keyboard is never changed.
@@ -70,10 +70,10 @@ The flow is `learn → quiz → sentence → done`.
    - **Correct ✓**: "Nice, that's a natural use of 〜ばかりに." Confetti and the `lesson` sound, a short note on the sentence if one exists for that point, then **Next**.
    - **Not quite**: the hint for the error type (§6.2), for example "ばかりに is for a *bad* result. For a good one, try おかげで." Buttons: **Try again** (keeps the text so the learner can edit it) and **Later**.
    - **Not sure**, when the model's confidence is in the middle band: "I couldn't check this one confidently. Try a simpler sentence?" Buttons: **Try again** and **Later**. This does **not** count as a fail in the stats.
-4. There's no limit on attempts. **Later** and **Skip for now** both move to the next point, or to the celebration.
-5. The celebration adds a stat tile, **Sentences 1/2**, next to Learned and Quiz.
+4. There's no limit on attempts. **Next**, **Later** and **Skip for now** all move to the next quiz item, or to the celebration.
+5. The celebration adds a stat tile, **Sentences 1/2**, next to Learned and Quiz. Quiz counts the cloze items only.
 
-Leaving during the sentence step loses nothing: the points are already in reviews. The "Leave the quiz?" alert doesn't appear during this step.
+Leaving during the sentence items loses nothing: the points are already in reviews. The "Leave the quiz?" alert doesn't appear once the cloze items are saved. Sentence items never change scores, scheduling or the saved quiz.
 
 ### 3.2 Trying again later: the grammar point screen
 On `grammar/[id]`, for **learned points only** (those with a card), add a section after "Your progress":
@@ -90,7 +90,7 @@ On `grammar/[id]`, for **learned points only** (those with a card), add a sectio
 ### 3.4 Screens (Expo Router)
 | Route | Purpose |
 |---|---|
-| `src/app/lessons.tsx` | Add the `'sentence'` step (§5.1) |
+| `src/app/lessons.tsx` | Adds sentence items to the quiz (§5.1) |
 | `src/app/sentence/[id].tsx` | The same writer used outside a lesson. Presented as a modal, opened from the point screen |
 | `src/app/sentence/download.tsx` (modal) | The model download: size, Wi-Fi note, progress |
 | `src/components/SentenceWriter.tsx` | The shared UI: prompt, input, Check, the result card |
@@ -98,7 +98,7 @@ On `grammar/[id]`, for **learned points only** (those with a card), add a sectio
 Register `sentence/[id]` (modal, title "Use it in a sentence") and `sentence/download` in `src/app/_layout.tsx`.
 
 ### 3.5 When the model isn't ready
-- **Not downloaded yet**, during a lesson: the Sentence step shows the writer and a banner, "Checking sentences needs a one-time 70MB download". The buttons are **Download** and **Skip for now**. Checking works once the download finishes.
+- **Not downloaded yet**, during a lesson: the sentence items in the quiz show the writer and a banner, "Checking sentences needs a one-time 70MB download". The buttons are **Download** and **Skip for now**. Checking works once the download finishes.
 - **Downloading:** Check is disabled, with "Getting ready… 43%".
 - **Load failed:** skip the step silently in the lesson. The point screen shows "Sentence checking isn't available on this device right now."
 
@@ -117,7 +117,7 @@ Sentence practice ships as a **beta**: **on by default** where the grader is ava
 - Nothing downloads, and the model isn't loaded.
 
 **Turning it on:**
-- Opens `sentence/download` (§3.4) straight away. "Not now" keeps the switch on, and the download is offered again at the next Sentence step.
+- Opens `sentence/download` (§3.4) straight away. "Not now" keeps the switch on, and the download is offered again at the next lesson quiz with sentence items.
 - On Wi-Fi with auto-download on, the download starts without asking.
 
 **Turning it off:**
@@ -154,13 +154,12 @@ text box ──► finalizeInput (kana) ──► normalize ──► pre-checks
 
 ## 5. App changes in detail
 
-### 5.1 `src/app/lessons.tsx`
-- `step` becomes `'learn' | 'quiz' | 'sentence'`.
-- `finishQuiz` stays the same: it saves first. Then:
-  - If `sentencePracticeOn()` (§9) is true, call `setStep('sentence')`.
-  - Otherwise show the existing celebration.
-- The celebration's `emptyState` is moved so it can be shown from the sentence step's last point too. Extract it into a `LessonDone` component that takes the `sentenceResults` map.
-- `close()` during `'sentence'` just goes back, with no alert (the progress is saved).
+### 5.1 `src/app/lessons.tsx`, `src/srs/quiz.ts` and `ReviewSession`
+- `QuizItem` is `{ kind: 'cloze', … } | { kind: 'sentence', point }`. `buildQuiz(points, rng, perPoint, sentences)` appends one sentence item per point after the cloze items when `sentences` is true; `startQuiz` passes `sentencePracticeOn(settings)` (§9).
+- `ReviewSession` renders a sentence item with `SentenceWriter` (`embedded`) in place of the cloze card. Next, Later and Skip advance the quiz. A missed cloze item's retry goes before the sentence items.
+- `quiz.onComplete` (`finishQuiz`, which calls `saveQuizResults`) runs once when the last cloze item is done, before the first sentence item. Sentence items produce no `QuizAnswer`, so `cardsFromQuiz` and the pass/fail seeds ignore them. Attempts are saved by `SentenceWriter` with source `'lesson'`.
+- The celebration shows `Sentences X/N` (from `summary.sentencesCorrect`) when the quiz had sentence items.
+- `close()` shows the "Leave the quiz?" alert only until the cloze results are saved.
 
 ### 5.2 `src/sentence/` (new, TypeScript)
 | File | Job |
@@ -556,7 +555,7 @@ predict(inputIds: number[], attentionMask: number[]): Promise<{ pLogit: number; 
 
 **`graderAvailable()`** (TS) is `Platform.OS === 'ios' && KaeruGrader.isAvailable()`. It controls whether the Settings switch is shown at all.
 
-**`sentencePracticeOn()`** is `graderAvailable() && settings.sentencePracticeEnabled && !latest.paused`. When it's false, the sentence step, the point-screen section, the map badge and the Progress counts are **hidden**, not shown greyed out.
+**`sentencePracticeOn()`** is `graderAvailable() && settings.sentencePracticeEnabled && !latest.paused`. When it's false, the sentence items in the lesson quiz, the point-screen section, the map badge and the Progress counts are **hidden**, not shown greyed out.
 
 **Developer mode:** in `__DEV__` on any platform, a fake grader (`grader.dev.ts`) that runs only the prechecks lets the UI be built in Expo Go or on Android. It's never used in release builds.
 
@@ -612,8 +611,8 @@ Everything must pass `npm run test:zones`, and dates use local-time constructors
 | `tests/sentence/calibrate.test.ts` | Threshold bands, per-level fallback, error-type argmax |
 | `tests/sentence/repo.test.ts` | Done = any correct; reset clears attempts; ordering by time |
 | `tests/backup*.test.ts` (extend) | v6 round-trip; v5 restore keeps the phone's attempts; counts include `sentencesDone` |
-| `tests/sentence/lessonFlow.test.ts` | The step order `learn → quiz → sentence → done`; the quiz is saved before the sentence step; skipping changes no cards |
-| `tests/sentence/betaSwitch.test.ts` | On by default; when off, no sentence step, no downloads, sections hidden; turning off keeps attempts; `paused` in `latest.json` acts as off; older settings without the keys load with defaults (on) |
+| `tests/sentence/lessonFlow.test.ts` | The item order `learn → quiz (cloze items, then sentence items) → done`; the quiz is saved before the first sentence item; skipping changes no cards |
+| `tests/sentence/betaSwitch.test.ts` | On by default; when off, no sentence items in the quiz, no downloads, sections hidden; turning off keeps attempts; `paused` in `latest.json` acts as off; older settings without the keys load with defaults (on) |
 | `ml/sentence-grader/tests/` (pytest + jest) | Conjugator table (§7.4.1); every corruption op on fixture sentences; split leakage (no `source_id` or gold near-duplicate across splits); Claude output validator; threshold calibration; parity gate |
 | Manual, on device | 50 sentences typed in romaji and with a Japanese keyboard; airplane mode after download; oldest test iPhone: load <1.5s, predict <300ms, extra memory <200MB |
 
@@ -625,7 +624,7 @@ content/sentences/points.json, feedback.json (+ schemas)        new content
 src/sentence/{precheck,normalize,tokenizer,input,grader,calibrate,hints,modelStore,repo}.ts
 src/sentence/grader.dev.ts                                      dev-only fake
 src/components/SentenceWriter.tsx, LessonDone.tsx
-src/app/lessons.tsx                                             'sentence' step
+src/app/lessons.tsx                                             sentence items in the quiz
 src/app/sentence/[id].tsx, sentence/download.tsx, _layout.tsx
 src/app/grammar/[id].tsx, (tabs)/grammar.tsx, progress.tsx, settings.tsx (Sentence practice section)
 src/state/settings.ts                                           sentence_practice_enabled, grader_auto_download

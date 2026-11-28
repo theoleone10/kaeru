@@ -6,7 +6,6 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Icon } from '@/components/Icon';
 import { LessonContent } from '@/components/LessonContent';
 import { ReviewSession } from '@/components/ReviewSession';
-import { SentenceWriter } from '@/components/SentenceWriter';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { StreakExtended } from '@/components/StreakExtended';
@@ -16,7 +15,7 @@ import type { GrammarPoint } from '@/content/types';
 import { useToday } from '@/daily/useToday';
 import { saveQuizResults } from '@/db/repo';
 import { lessonsLearnedToday, nextLessonBatch } from '@/srs/lessons';
-import { buildQuiz, cardsFromQuiz, type QuizAnswer, type QuizItem } from '@/srs/quiz';
+import { buildQuiz, cardsFromQuiz, QUIZ_PER_POINT, type QuizAnswer, type QuizItem } from '@/srs/quiz';
 import { sentencePracticeOn } from '@/sentence/grader';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
@@ -46,10 +45,7 @@ export default function Lessons() {
   });
 
   const [index, setIndex] = useState(0);
-  const [step, setStep] = useState<'learn' | 'quiz' | 'sentence'>('learn');
-  /** Which point the sentence step is on; past the end means the sentences are over. */
-  const [sentenceIndex, setSentenceIndex] = useState(0);
-  const [sentencesCorrect, setSentencesCorrect] = useState(0);
+  const [step, setStep] = useState<'learn' | 'quiz'>('learn');
   const [quizItems, setQuizItems] = useState<QuizItem[]>([]);
   const [passed, setPassed] = useState<Map<string, boolean> | null>(null);
   /** Whether today already counted for the streak when the quiz ended. */
@@ -73,18 +69,21 @@ export default function Lessons() {
   };
 
   const startQuiz = () => {
-    setQuizItems(buildQuiz(batch));
+    setQuizItems(buildQuiz(batch, Math.random, QUIZ_PER_POINT, sentencePracticeOn(settings)));
     setStep('quiz');
   };
 
+  /**
+   * Called once, when the last cloze item is done and before any sentence item, so the
+   * points are in reviews even if the learner quits while writing sentences. Sentence
+   * items never reach here: they don't affect scheduling.
+   */
   const finishQuiz = async (answers: QuizAnswer[]) => {
     setMetBefore(streak.goalMetToday);
     const seeds = cardsFromQuiz(batch, answers, Date.now());
     await saveQuizResults(db, seeds, answers);
     setPassed(new Map(seeds.map((s) => [s.card.grammar_id, s.passed])));
     await refresh();
-    // The quiz is saved, so leaving during the sentence step loses nothing.
-    if (sentencePracticeOn(settings)) setStep('sentence');
   };
 
   const header = (
@@ -127,7 +126,8 @@ export default function Lessons() {
     );
   }
 
-  if (step === 'quiz' || step === 'sentence') {
+  if (step === 'quiz') {
+    const sentenceTotal = quizItems.filter((q) => q.kind === 'sentence').length;
     return (
       <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: colors.background }}>
         <ReviewSession
@@ -150,7 +150,7 @@ export default function Lessons() {
                 stats={[
                   { label: 'Learned', value: String(batch.length), tone: 'accent' },
                   { label: 'Quiz', value: summary.reviewed ? `${summary.correct}/${summary.reviewed}` : '—', tone: 'green' },
-                  ...(step === 'sentence' ? [{ label: 'Sentences', value: `${sentencesCorrect}/${batch.length}`, tone: 'accent' as const }] : []),
+                  ...(sentenceTotal > 0 ? [{ label: 'Sentences', value: `${summary.sentencesCorrect}/${sentenceTotal}`, tone: 'accent' as const }] : []),
                 ]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
@@ -159,24 +159,6 @@ export default function Lessons() {
             );
           }}
         />
-        {step === 'sentence' && sentenceIndex < batch.length && (
-      <View style={[StyleSheet.absoluteFill, { backgroundColor: colors.background }]}>
-        <View style={[styles.header, { paddingTop: insets.top + spacing.sm }]}>
-          <Pressable onPress={() => router.back()} accessibilityRole="button" accessibilityLabel="Close lessons" hitSlop={8} style={styles.close}>
-            <Icon name="close" size={22} color={colors.textFaint} strokeWidth={2.4} />
-          </Pressable>
-          <T variant="small" style={{ flex: 1, fontWeight: '700' }} jp={false}>
-            {`Quiz · sentence ${sentenceIndex + 1} of ${batch.length}`}
-          </T>
-        </View>
-        <ScrollView contentContainerStyle={{ padding: 20, paddingBottom: insets.bottom + spacing.xxl }} keyboardShouldPersistTaps="handled">
-          <SentenceWriter key={batch[sentenceIndex].id} point={batch[sentenceIndex]} source="lesson" onDone={(r) => {
-            if (r?.verdict === 'correct') setSentencesCorrect((n) => n + 1);
-            setSentenceIndex((i) => i + 1);
-          }} />
-        </ScrollView>
-      </View>
-        )}
       </View>
     );
   }

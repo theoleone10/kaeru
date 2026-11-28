@@ -16,8 +16,9 @@ import { spacing } from '@/theme/colors';
 /**
  * "Use it in a sentence": the learner writes a sentence with `point`, it's checked on the
  * phone and saved. `onDone` gets the verdict when they move on (Next, Later or Skip).
+ * `embedded` drops the big heading, for use as a question inside the lesson quiz.
  */
-export function SentenceWriter({ point, source, onDone }: { point: GrammarPoint; source: AttemptSource; onDone: (result: GradeResult | null) => void }) {
+export function SentenceWriter({ point, source, onDone, embedded = false }: { point: GrammarPoint; source: AttemptSource; onDone: (result: GradeResult | null) => void; embedded?: boolean }) {
   const db = useSQLiteContext();
   const { colors, settings, refresh } = useApp();
   const [text, setText] = useState('');
@@ -48,7 +49,7 @@ export function SentenceWriter({ point, source, onDone }: { point: GrammarPoint;
   return (
     <View style={{ gap: spacing.md }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm }}>
-        <T variant="heading">Use it in a sentence</T>
+        {!embedded && <T variant="heading">Use it in a sentence</T>}
         <Pill label="BETA" tone="accent" />
       </View>
       <T variant="body">

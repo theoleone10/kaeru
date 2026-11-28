@@ -20,12 +20,15 @@ import { FONTS, radius, spacing } from '../theme/colors';
 import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
 import { Mascot } from './Mascot';
+import { SentenceWriter } from './SentenceWriter';
 import { Button, ProgressBar, T } from './ui';
 
 interface Current {
   /** Absent in a quiz: quiz answers don't touch the SRS until the quiz is over. */
   card?: StoredCard;
   retry?: boolean;
+  /** A sentence-writing quiz item: `example` is unused. */
+  sentence?: boolean;
   point: GrammarPoint;
   example: Example;
   shownAt: number;
@@ -42,6 +45,14 @@ type Phase =
 export interface SessionSummary {
   reviewed: number;
   correct: number;
+  /** Quiz only: sentence items answered correctly (they never count in `reviewed` or `correct`). */
+  sentencesCorrect: number;
+}
+
+/** Index of the first sentence item in a quiz queue (its length when there is none). */
+function firstSentence(items: readonly QuizItem[]): number {
+  const i = items.findIndex((q) => q.kind === 'sentence');
+  return i < 0 ? items.length : i;
 }
 
 /** Whether the on-screen keyboard is up (so the bottom safe-area padding can go). */
@@ -73,8 +84,10 @@ function retryMessage(r: NonNullable<Extract<Phase, { kind: 'answering' }>['retr
 /**
  * The review loop, shared by grammar reviews and the post-lesson quiz.
  * `onlyIds` limits the session to specific grammar points. With `quiz`, it asks the
- * given sentences instead of due cards (a missed sentence comes back once at the end)
- * and hands the answers to `quiz.onComplete` before showing the empty state.
+ * given items instead of due cards (a missed cloze sentence comes back once, after the
+ * other cloze items). `quiz.onComplete` gets the cloze answers once, as soon as the last
+ * cloze item is done and before any sentence-writing item, so the caller can save then.
+ * Sentence items are never scored here; only how many were correct is in the summary.
  */
 export function ReviewSession({
   onlyIds,
@@ -101,7 +114,7 @@ export function ReviewSession({
   const [current, setCurrent] = useState<Current | null>(null);
   const [phase, setPhase] = useState<Phase>({ kind: 'loading' });
   const [input, setInput] = useState('');
-  const [summary, setSummary] = useState<SessionSummary>({ reviewed: 0, correct: 0 });
+  const [summary, setSummary] = useState<SessionSummary>({ reviewed: 0, correct: 0, sentencesCorrect: 0 });
   const [combo, setCombo] = useState(0);
   const comboBefore = useRef(0);
   const inputRef = useRef<TextInput>(null);
@@ -109,10 +122,12 @@ export function ReviewSession({
   const busy = useRef(false);
   const quizQueue = useRef<QuizItem[]>(quiz ? [...quiz.items] : []);
   const quizAnswers = useRef<QuizAnswer[]>([]);
+  const quizSaved = useRef(false);
   const quizRef = useRef(quiz);
   // Read when the queue is built, so changing the setting doesn't restart a session.
   const maxPerDay = useRef(settings.grammarMaxReviewsPerDay);
   const [quizLeft, setQuizLeft] = useState(quiz?.items.length ?? 0);
+  const [sentencesDone, setSentencesDone] = useState(0);
   const keyboardShown = useKeyboardShown();
 
   /**
@@ -137,12 +152,22 @@ export function ReviewSession({
   const advance = useCallback(
     async (rest: StoredCard[]) => {
       if (quizRef.current) {
+        // The cloze part is over once only sentence items (or nothing) are left: save it now.
+        if (!quizSaved.current && quizQueue.current.every((q) => q.kind === 'sentence')) {
+          quizSaved.current = true;
+          await quizRef.current.onComplete(quizAnswers.current);
+        }
         const item = quizQueue.current.shift();
         setQuizLeft(quizQueue.current.length);
         if (!item) {
-          await quizRef.current.onComplete(quizAnswers.current);
           setCurrent(null);
           setPhase({ kind: 'done', nextDue: null, held: 0 });
+          return;
+        }
+        if (item.kind === 'sentence') {
+          setCurrent({ point: item.point, sentence: true, example: item.point.examples[0], shownAt: Date.now() });
+          setInput('');
+          setPhase({ kind: 'answering' });
           return;
         }
         setCurrent({ point: item.point, example: item.example, retry: item.retry, shownAt: Date.now() });
@@ -190,7 +215,7 @@ export function ReviewSession({
   };
 
   const submit = async () => {
-    if (!current || busy.current) return;
+    if (!current || current.sentence || busy.current) return;
     if (phase.kind === 'result') return next();
     if (phase.kind !== 'answering') return;
     const answer = settings.romajiInput ? finalizeInput(input) : input.trim();
@@ -209,11 +234,12 @@ export function ReviewSession({
       if (!current.card) {
         // Quiz: remember the answer; a first-try miss is asked again at the end.
         quizAnswers.current.push({ pointId: current.point.id, exampleId: current.example.id, correct, retry: !!current.retry, at: now });
-        if (!correct && !current.retry) quizQueue.current.push({ point: current.point, example: current.example, retry: true });
+        // The missed sentence comes back after the other cloze items, before any sentence item.
+        if (!correct && !current.retry) quizQueue.current.splice(firstSentence(quizQueue.current), 0, { kind: 'cloze', point: current.point, example: current.example, retry: true });
         setQuizLeft(quizQueue.current.length);
         setInput(answer);
         setPhase({ kind: 'result', correct, answer, logId: quizAnswers.current.length });
-        if (!current.retry) setSummary((s) => ({ reviewed: s.reviewed + 1, correct: s.correct + (correct ? 1 : 0) }));
+        if (!current.retry) setSummary((s) => ({ ...s, reviewed: s.reviewed + 1, correct: s.correct + (correct ? 1 : 0) }));
         comboBefore.current = combo;
         setCombo(correct ? combo + 1 : 0);
         Haptics.notificationAsync(correct ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error);
@@ -227,7 +253,7 @@ export function ReviewSession({
       if (requeued) setQueue((q) => [...q, graded.card]);
       setInput(answer);
       setPhase({ kind: 'result', correct, answer, logId, requeued });
-      setSummary((s) => ({ reviewed: s.reviewed + 1, correct: s.correct + (correct ? 1 : 0) }));
+      setSummary((s) => ({ ...s, reviewed: s.reviewed + 1, correct: s.correct + (correct ? 1 : 0) }));
       comboBefore.current = combo;
       setCombo(correct ? combo + 1 : 0);
       Haptics.notificationAsync(correct ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Error);
@@ -244,15 +270,15 @@ export function ReviewSession({
     try {
       if (!current.card) {
         const a = quizAnswers.current.pop();
-        if (a && !a.correct && !a.retry) quizQueue.current.pop();
+        if (a && !a.correct && !a.retry) quizQueue.current.splice(firstSentence(quizQueue.current) - 1, 1);
         setQuizLeft(quizQueue.current.length);
         setCurrent({ ...current, shownAt: Date.now() });
-        if (!current.retry) setSummary((s) => ({ reviewed: s.reviewed - 1, correct: s.correct - (phase.correct ? 1 : 0) }));
+        if (!current.retry) setSummary((s) => ({ ...s, reviewed: s.reviewed - 1, correct: s.correct - (phase.correct ? 1 : 0) }));
       } else {
         if (phase.requeued) setQueue((q) => q.slice(0, -1));
         const restored = await undoReview(db, phase.logId);
         if (restored) setCurrent({ ...current, card: restored, shownAt: Date.now() });
-        setSummary((s) => ({ reviewed: s.reviewed - 1, correct: s.correct - (phase.correct ? 1 : 0) }));
+        setSummary((s) => ({ ...s, reviewed: s.reviewed - 1, correct: s.correct - (phase.correct ? 1 : 0) }));
       }
       setCombo(comboBefore.current);
       setInput(phase.answer);
@@ -301,35 +327,66 @@ export function ReviewSession({
   const result = phase.kind === 'result' ? phase : null;
   const retry = phase.kind === 'answering' ? phase.retry : undefined;
   const inputBorder = retry ? colors.notice : input ? colors.accentInk : colors.borderStrong;
-  const done = summary.reviewed;
+  const done = summary.reviewed + sentencesDone;
   const line = lines[point.level] ?? lines.N5;
+
+  const topRow = (
+    <View style={[styles.topRow, !onClose && { paddingLeft: 20 }]}>
+      {closeButton}
+      <View style={{ flex: 1 }}>
+        <ProgressBar value={done / Math.max(1, done + remaining)} height={14} color={colors.correct} />
+      </View>
+      <View style={styles.combo} accessibilityLabel={`${combo} correct in a row`}>
+        <Icon name="flame" size={combo > 0 ? 22 : 20} color={combo > 0 ? colors.flame : colors.textFaint} filled cutout={combo > 0 ? '#FFD27A' : colors.background} />
+        <T variant="heading" color={combo > 0 ? colors.flameText : colors.textFaint} style={{ fontSize: 17, lineHeight: 22 }} jp={false}>
+          {combo}
+        </T>
+      </View>
+    </View>
+  );
+  const chipRow = (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+      <View style={[styles.levelChip, { backgroundColor: line.soft }]}>
+        <T variant="small" color={line.ink} style={{ fontSize: 12, lineHeight: 16, fontWeight: '800' }} jp={false}>
+          {point.level}
+        </T>
+      </View>
+      <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
+        {current.retry ? 'Try again · ' : ''}
+        {remaining} left
+      </T>
+    </View>
+  );
+
+  if (current.sentence) {
+    // The writer lives in the scroll area, so KeyboardAvoidingView's padding shrinks the
+    // scroll view and the learner can scroll the input above the keyboard.
+    return (
+      <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
+        {topRow}
+        <ScrollView contentContainerStyle={[styles.scroll, { paddingBottom: keyboardShown ? spacing.md : spacing.lg + bottomInset }]} keyboardShouldPersistTaps="handled">
+          {chipRow}
+          <SentenceWriter
+            key={point.id}
+            point={point}
+            source="lesson"
+            embedded
+            onDone={(r) => {
+              setSentencesDone((n) => n + 1);
+              if (r?.verdict === 'correct') setSummary((s) => ({ ...s, sentencesCorrect: s.sentencesCorrect + 1 }));
+              next();
+            }}
+          />
+        </ScrollView>
+      </KeyboardAvoidingView>
+    );
+  }
 
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
-      <View style={[styles.topRow, !onClose && { paddingLeft: 20 }]}>
-        {closeButton}
-        <View style={{ flex: 1 }}>
-          <ProgressBar value={done / Math.max(1, done + remaining)} height={14} color={colors.correct} />
-        </View>
-        <View style={styles.combo} accessibilityLabel={`${combo} correct in a row`}>
-          <Icon name="flame" size={combo > 0 ? 22 : 20} color={combo > 0 ? colors.flame : colors.textFaint} filled cutout={combo > 0 ? '#FFD27A' : colors.background} />
-          <T variant="heading" color={combo > 0 ? colors.flameText : colors.textFaint} style={{ fontSize: 17, lineHeight: 22 }} jp={false}>
-            {combo}
-          </T>
-        </View>
-      </View>
+      {topRow}
       <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <View style={[styles.levelChip, { backgroundColor: line.soft }]}>
-            <T variant="small" color={line.ink} style={{ fontSize: 12, lineHeight: 16, fontWeight: '800' }} jp={false}>
-              {point.level}
-            </T>
-          </View>
-          <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
-            {current.retry ? 'Try again · ' : ''}
-            {remaining} left
-          </T>
-        </View>
+        {chipRow}
 
         <View style={{ gap: 14, paddingTop: spacing.sm }}>
           <ClozeSentence example={example} state={result ? (result.correct ? 'correct' : 'wrong') : 'empty'} typed={result ? undefined : input.trim()} size={30} />
