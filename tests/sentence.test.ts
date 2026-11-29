@@ -50,7 +50,7 @@ describe('sentence content', () => {
   });
 
   // Levels whose sentence content is written (task C1). Add a level here once it's done.
-  const LEVELS_WITH_CONTENT = ['N5'];
+  const LEVELS_WITH_CONTENT = ['N5', 'N4', 'N3', 'N2', 'N1'];
 
   it.each(LEVELS_WITH_CONTENT)('has prompts and hints for every %s point', (level) => {
     const points = curriculum.filter((p) => p.level === level);

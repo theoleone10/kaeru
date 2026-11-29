@@ -1144,62 +1144,59 @@
     "こんな",
     "そんな",
     "どんな"
+   ],
+   "sentence_prompts": [
+    "Ask a friend what kind of music they like.",
+    "Say you've always wanted this kind of bag.",
+    "Say you'd like to become a person like that one over there."
    ]
   },
   "n4-potential": {
    "target_forms": [
-    "たべられません",
-    "食べられません",
-    "およげません",
-    "こられます",
-    "のめません",
-    "来られます",
-    "泳げません",
-    "飲めません",
-    "よめます",
-    "読めます"
-   ]
+    "[えけげせてねべめれ](る|ます|ません|な[いく]|なかった|た|て)",
+    "られ",
+    "でき(る|ます|ません|な|た|て)"
+   ],
+   "sentence_prompts": [
+    "Say whether you can swim.",
+    "Say a food you can't eat.",
+    "Ask a friend if they can come to your party on Saturday."
+   ],
+   "accept_note": "In casual speech you will also hear 食べれる and 見れる, without ら."
   },
   "n4-mieru-kikoeru": {
    "target_forms": [
-    "きこえません",
-    "聞こえません",
-    "きこえます",
-    "みえません",
-    "聞こえます",
-    "見えません",
-    "みえます",
-    "見えます",
-    "みえて",
-    "見えて"
+    "見え",
+    "みえ",
+    "聞こえ",
+    "きこえ"
+   ],
+   "sentence_prompts": [
+    "Say what you can see from your window.",
+    "Tell a speaker you can't hear them at the back.",
+    "Say you can hear birds outside."
    ]
   },
   "n4-volitional": {
    "target_forms": [
-    "かえろう",
-    "やすもう",
-    "いこう",
-    "ねよう",
-    "もとう",
-    "休もう",
-    "寝よう",
-    "帰ろう",
-    "持とう",
-    "行こう"
+    "[おこごそとのぼもろよ]う([。、？！?!」よねかぜ]|$)"
+   ],
+   "sentence_prompts": [
+    "Invite a friend to go home together.",
+    "You're tired after a long walk. Suggest to a friend that you take a break.",
+    "Decide out loud that you will go to bed early tonight."
    ]
   },
   "n4-you-to-omou": {
    "target_forms": [
-    "かえろう",
-    "つくろう",
-    "はしろう",
-    "かおう",
-    "しよう",
-    "作ろう",
-    "帰ろう",
-    "買おう",
-    "走ろう"
-   ]
+    "うと(思|おも)"
+   ],
+   "sentence_prompts": [
+    "Say what you're thinking of cooking tonight.",
+    "Say what you plan to buy with your next bonus.",
+    "Say something you plan to start doing next year."
+   ],
+   "accept_note": "と思っています suggests a plan you have had for a while; と思います is often a decision you are making now."
   },
   "n4-to-omou": {
    "target_forms": [
@@ -1209,17 +1206,32 @@
     "来ない",
     "だ",
     "と"
+   ],
+   "sentence_prompts": [
+    "Say whether you think it'll rain tomorrow.",
+    "Give your opinion of a movie you saw recently.",
+    "Say you don't think a friend will come today."
    ]
   },
   "n4-to-iu": {
    "target_forms": [
     "という",
     "と"
+   ],
+   "sentence_prompts": [
+    "Report what your teacher said about tomorrow.",
+    "Ask how to say \"thank you\" in Japanese.",
+    "Ask if someone knows a restaurant called Sakura."
    ]
   },
   "n4-ka-na": {
    "target_forms": [
     "かな"
+   ],
+   "sentence_prompts": [
+    "Wonder out loud whether it'll be sunny tomorrow.",
+    "Wonder whether a friend is coming to the party.",
+    "You're waiting for a bus. Wish out loud that it would hurry up."
    ]
   },
   "n4-na-naa": {
@@ -1229,197 +1241,197 @@
     "なぁ",
     "なあ",
     "な"
+   ],
+   "sentence_prompts": [
+    "A friend has a new car. Say how lucky they are.",
+    "Say to yourself how much you want to go to Japan.",
+    "Comment to a friend on how hot it is today."
    ]
   },
   "n4-zo-ze": {
    "target_forms": [
     "ぜ",
     "ぞ"
+   ],
+   "sentence_prompts": [
+    "Psych yourself up before a big game.",
+    "Warn a friend that the road is dangerous.",
+    "Invite a buddy out for a drink tonight."
    ]
   },
   "n4-sa-particle": {
    "target_forms": [
     "さ"
+   ],
+   "sentence_prompts": [
+    "A friend is worried about a test. Reassure them that it will be fine.",
+    "Shrug off a task as easy.",
+    "Tell a friend casually that anyone makes mistakes."
    ]
   },
   "n4-wa-kashira": {
    "target_forms": [
     "かしら",
     "わ"
+   ],
+   "sentence_prompts": [
+    "Wonder elegantly whether it'll be sunny tomorrow.",
+    "Wonder whether this dress suits you.",
+    "Say softly that you are going home now."
    ]
   },
   "n4-te-miru": {
    "target_forms": [
-    "いってみました",
-    "のぼってみたい",
-    "行ってみました",
-    "きいてみます",
-    "登ってみたい",
-    "聞いてみます",
-    "たべてみて",
-    "食べてみて",
-    "きてみて",
-    "着てみて"
-   ]
+    "[てで]み[たてるまよなろせれ]"
+   ],
+   "sentence_prompts": [
+    "Ask a shop assistant if you can try on a jacket.",
+    "Say a mountain you would like to try climbing someday.",
+    "Say you tried a new ramen shop last weekend."
+   ],
+   "accept_note": "みる is written in hiragana in this pattern."
   },
   "n4-te-shimau": {
    "target_forms": [
-    "ちこくしてしまいました",
-    "なくしてしまいました",
-    "わすれてしまいました",
-    "無くしてしまいました",
-    "遅刻してしまいました",
-    "なくしちゃいました",
-    "やってしまいました",
-    "わすれちゃいました",
-    "忘れてしまいました",
-    "遅刻しちゃいました",
-    "忘れちゃいました",
-    "たべてしまった",
-    "食べてしまった",
-    "たべちゃった",
-    "食べちゃった"
+    "[てで]しま[うわいえおっ]",
+    "[ちじ]ゃ(う|った|って|いま|わな|お)"
+   ],
+   "sentence_prompts": [
+    "Say you accidentally left your umbrella on the train.",
+    "Say you've completely finished your homework.",
+    "Say you overslept and were late."
    ]
   },
   "n4-chau": {
    "target_forms": [
-    "わすれちゃった",
-    "たべちゃった",
-    "のんじゃった",
-    "忘れちゃった",
-    "食べちゃった",
-    "飲んじゃった",
-    "いっちゃう",
-    "ねちゃった",
-    "寝ちゃった",
-    "行っちゃう"
+    "[ちじ]ゃ(う|った|って|いま|わな|お)"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you forgot your homework (oops).",
+    "Confess to a friend that you ate the whole cake.",
+    "Tell a friend to hurry or the train will leave."
    ]
   },
   "n4-te-oku": {
    "target_forms": [
-    "ひやしておきました",
-    "冷やしておきました",
-    "あけておいて",
-    "しておきます",
-    "よんでおいて",
-    "読んでおいて",
-    "開けておいて"
-   ]
+    "[てで]お([くかきけこ]|いて|いた)"
+   ],
+   "sentence_prompts": [
+    "Say what you will do to get ready before a trip.",
+    "Ask someone to leave the window open.",
+    "Offer to call a coworker for your boss so it's taken care of."
+   ],
+   "accept_note": "ておく often pairs with 前に or までに."
   },
   "n4-toku": {
    "target_forms": [
-    "あけといて",
-    "かっといた",
-    "ひやしとく",
-    "よんどいて",
-    "冷やしとく",
-    "読んどいて",
-    "買っといた",
-    "開けといて",
-    "かいとく",
-    "書いとく"
+    "[とど]い[てた]",
+    "[とど]く([。、？！?!ねよ]|$)",
+    "[とど]か(な|ず)",
+    "[とど]きま"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you will put the drinks in the fridge for later.",
+    "Tell a friend you've already bought the tickets.",
+    "Ask a friend to read something before tomorrow."
    ]
   },
   "n4-teru": {
    "target_forms": [
-    "たべてない",
-    "食べてない",
-    "しってる",
-    "すんでる",
-    "ふってる",
-    "住んでる",
-    "知ってる",
-    "降ってる",
-    "してる"
+    "[てで](る|た|ない|なかった|て|ます|ません|ました)"
+   ],
+   "sentence_prompts": [
+    "Ask a friend what they are doing right now.",
+    "Tell a friend where your brother lives.",
+    "Tell a friend you haven't eaten yet."
    ]
   },
   "n4-transitive-intransitive": {
    "target_forms": [
-    "こわしました",
-    "はじまります",
-    "あきました",
-    "おちました",
-    "壊しました",
-    "始まります",
-    "落ちました",
-    "開きました",
-    "けして",
-    "しめて",
-    "消して",
-    "閉めて"
+    "を",
+    "が",
+    "[開閉始止入出落壊消付点]"
+   ],
+   "sentence_prompts": [
+    "Ask someone to close the window because it is cold.",
+    "Say what time your class starts.",
+    "Say that the wind opened the door."
    ]
   },
   "n4-te-aru": {
    "target_forms": [
-    "かいてありません",
-    "書いてありません",
-    "あけてあります",
-    "おいてあります",
-    "かけてあります",
-    "掛けてあります",
-    "置いてあります",
-    "開けてあります",
-    "してあります"
-   ]
+    "[てで]あ[るりっ]"
+   ],
+   "sentence_prompts": [
+    "Say that the hotel has already been booked.",
+    "Say there's a note left on the desk.",
+    "Say a calendar has been hung on the wall."
+   ],
+   "accept_note": "てある often hints at preparation: something was done so it is ready."
   },
   "n4-te-iku-kuru": {
    "target_forms": [
-    "なってきました",
-    "もっていきます",
-    "持っていきます",
-    "持って行きます",
-    "かってきます",
-    "買ってきます",
-    "買って来ます",
-    "つれてきて",
-    "ふえていく",
-    "増えていく",
-    "連れてきて",
-    "連れて来て"
+    "[てで]い[くかきけこっ]",
+    "[てで](行|来)",
+    "てき[たてま]",
+    "てくる",
+    "てこ[なよい]",
+    "んで(き[たてま]|くる|こ[なよい])"
+   ],
+   "sentence_prompts": [
+    "Say you'll take an umbrella with you today.",
+    "Tell someone you'll pop out to buy bread and be right back.",
+    "Say it's been getting colder lately."
    ]
   },
   "n4-dasu": {
    "target_forms": [
-    "はしりだしました",
-    "わらいだしました",
-    "なきだしました",
-    "ふりだしました",
-    "泣き出しました",
-    "笑い出しました",
-    "走り出しました",
-    "降り出しました"
+    "[いきぎしちびみりえけげせねべめれ]出[しすさせそ]",
+    "[きぎしちびみり]だし(ま|た|て)",
+    "[きぎしちびみり]だ[すさせそ]"
+   ],
+   "sentence_prompts": [
+    "Say it suddenly started to rain.",
+    "Say the baby suddenly burst into tears.",
+    "Say a dog suddenly started running."
    ]
   },
   "n4-hajimeru-owaru": {
    "target_forms": [
-    "あるきつづけました",
-    "さきはじめました",
-    "よみおわりました",
-    "読み終わりました",
-    "しはじめました",
-    "咲き始めました",
-    "歩き続けました",
-    "し始めました",
-    "たべおわった",
-    "食べ終わった"
+    "[いきぎしちびみりえけげせねべめれ](始め|終わ|続け|はじめ|おわ|つづけ|終え|おえ)"
+   ],
+   "sentence_prompts": [
+    "Say when you started studying Japanese.",
+    "Ask a friend if they have finished reading a book.",
+    "Say how long you kept walking yesterday."
    ]
   },
   "n4-ageru": {
    "target_forms": [
-    "あげました",
-    "上げました",
-    "あげます",
-    "やります",
-    "あげる",
-    "上げる"
+    "あげ",
+    "上げ",
+    "やりま",
+    "やる"
+   ],
+   "sentence_prompts": [
+    "Say what you gave a friend for their birthday.",
+    "Say that one coworker gave another some flowers.",
+    "Offer a friend a book you no longer need."
    ]
   },
   "n4-kureru": {
    "target_forms": [
-    "くださいました",
-    "下さいました",
-    "くれました",
-    "くれた"
+    "くれ",
+    "くださっ",
+    "くださいま[しす]",
+    "くださる",
+    "下さ[っる]",
+    "下さいま[しす]"
+   ],
+   "sentence_prompts": [
+    "Say what your father gave you.",
+    "Say what a friend gave you for your birthday.",
+    "Say that your teacher kindly gave you a dictionary."
    ]
   },
   "n4-morau": {
@@ -1428,76 +1440,99 @@
     "もらいました",
     "貰いました",
     "頂きました",
-    "から"
+    "から",
+    "もら[うわいえおっ]",
+    "貰",
+    "いただ[くかきけこい]",
+    "頂",
+    "もら[うわいえおっ]",
+    "貰",
+    "いただ[くかきけこい]",
+    "頂"
+   ],
+   "sentence_prompts": [
+    "Say what you got from a friend.",
+    "Ask a friend what they got for their birthday.",
+    "Say you received a bonus from your company."
    ]
   },
   "n4-te-ageru": {
    "target_forms": [
-    "おしえてあげました",
-    "もってあげました",
-    "持ってあげました",
-    "教えてあげました",
-    "みてあげました",
-    "よんであげます",
-    "見てあげました",
-    "読んであげます"
+    "[てで](あげ|上げ|さしあげ|差し上げ|やっ|やり|やる)"
+   ],
+   "sentence_prompts": [
+    "Say you showed a lost tourist the way to the station.",
+    "Say you read a book to your little brother.",
+    "Say you helped carry your grandmother's bags."
    ]
   },
   "n4-te-kureru": {
    "target_forms": [
-    "てつだってくれません",
-    "おくってくれました",
-    "してくださいました",
-    "つくってくれました",
-    "手伝ってくれません",
-    "とってくれました",
-    "作ってくれました",
-    "撮ってくれました",
-    "送ってくれました"
-   ]
+    "[てで]くれ",
+    "[てで](くださ|下さ)(っ|る|いま[しす]|いませ)"
+   ],
+   "sentence_prompts": [
+    "Say a friend gave you a ride to the station.",
+    "Say your mother made you a packed lunch.",
+    "Ask a friend if they could give you a hand."
+   ],
+   "accept_note": "てくれる shows gratitude. Without it, the sentence just reports what happened."
   },
   "n4-te-morau": {
    "target_forms": [
-    "てつだってもらいました",
-    "なおしていただきました",
-    "おくってもらいました",
-    "手伝ってもらいました",
-    "直していただきました",
-    "きってもらいました",
-    "とってもらえません",
-    "切ってもらいました",
-    "撮ってもらえません",
-    "送ってもらいました"
+    "[てで](もら|貰|いただ|頂)"
+   ],
+   "sentence_prompts": [
+    "Say you got your hair cut at the salon.",
+    "Say a friend helped you with your homework.",
+    "Ask a stranger if they could take your photo."
    ]
   },
   "n4-te-kudasaimasenka": {
    "target_forms": [
     "いただけませんか",
     "くださいませんか",
-    "くれない"
-   ]
+    "くれない",
+    "いただけな",
+    "くれません",
+    "いただけな",
+    "くれません"
+   ],
+   "sentence_prompts": [
+    "Politely ask someone to speak a little more slowly.",
+    "Politely ask a coworker to check a document.",
+    "Casually ask a friend to lend you a pen."
+   ],
+   "accept_note": "ていただけないでしょうか is even more polite, good for big favours."
   },
   "n4-te-choudai": {
    "target_forms": [
     "ちょうだい"
+   ],
+   "sentence_prompts": [
+    "As a parent, ask your child to go to bed early.",
+    "Ask a family member to buy milk on the way home.",
+    "Ask your mother to give you an apple."
    ]
   },
   "n4-te-kure": {
    "target_forms": [
     "くれ"
+   ],
+   "sentence_prompts": [
+    "Bluntly ask a close friend to give you a hand.",
+    "Tell a buddy not to worry, in a blunt way.",
+    "Bluntly tell a friend to lend you a book."
    ]
   },
   "n4-te-hoshii": {
    "target_forms": [
-    "いわないでほしい",
-    "言わないでほしい",
-    "やすんでほしい",
-    "なってほしい",
-    "なって欲しい",
-    "休んでほしい",
-    "きてほしい",
-    "来てほしい",
-    "来て欲しい"
+    "[てで](ほし|欲し)"
+   ],
+   "sentence_prompts": [
+    "Say you want a friend to come to your party.",
+    "Say you want spring to come soon.",
+    "Ask someone not to tell anyone your secret, by saying what you want."
    ]
   },
   "n4-te-yokatta": {
@@ -1506,50 +1541,71 @@
     "すみません",
     "よかった",
     "良かった",
-    "くれて"
+    "くれて",
+    "くださって",
+    "[てで]ありがとう",
+    "[てで]ごめん",
+    "くださって",
+    "[てで]ありがとう",
+    "[てで]ごめん"
+   ],
+   "sentence_prompts": [
+    "Tell someone you are glad you got to meet them.",
+    "Apologise for being late.",
+    "Thank a friend for helping you."
    ]
   },
   "n4-tara": {
    "target_forms": [
-    "ひまだったら",
-    "やすかったら",
-    "あたったら",
-    "安かったら",
-    "当たったら",
-    "暇だったら",
-    "ついたら",
-    "ふったら",
-    "着いたら",
-    "降ったら"
-   ]
+    "[ただ]ら(?![しけくき])"
+   ],
+   "sentence_prompts": [
+    "Ask someone to call you once they get to the station.",
+    "Say what you'll do if it rains tomorrow.",
+    "Ask a friend what they'd do if they won the lottery."
+   ],
+   "accept_note": "たらどうですか makes a gentle suggestion: \"Why don't you…?\""
   },
   "n4-ba": {
    "target_forms": [
-    "やすければ",
-    "いそげば",
-    "よければ",
-    "安ければ",
-    "良ければ",
-    "すれば",
-    "のめば",
-    "急げば",
-    "飲めば"
+    "[えけげせてねべめれ]ば"
+   ],
+   "sentence_prompts": [
+    "Say that if it's cheap, you'll buy it.",
+    "Say that if you hurry, you'll make it in time.",
+    "Ask what you should do."
    ]
   },
   "n4-to-conditional": {
    "target_forms": [
     "と"
+   ],
+   "sentence_prompts": [
+    "Explain what happens when you press a button on a machine.",
+    "Give someone directions: say what they will see if they go straight.",
+    "Say what always happens to your face when you drink alcohol."
    ]
   },
   "n4-nara": {
    "target_forms": [
     "なら"
-   ]
+   ],
+   "sentence_prompts": [
+    "A friend is going to Kyoto. Recommend the best season to go.",
+    "Recommend a good restaurant for sushi.",
+    "A friend is tired. Advise them to rest."
+   ],
+   "accept_note": "なら is a favourite pattern for recommendations and advice."
   },
   "n4-to-ii": {
    "target_forms": [
     "といい",
     "ばいい"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you hope it will be sunny tomorrow.",
+    "Tell a friend you hope they pass their exam.",
+    "Ask what time you should arrive."
    ]
   },
   "n4-nai-to-ikenai": {
@@ -1558,21 +1614,26 @@
     "なくてはなりません",
     "ないといけません",
     "ないといけない",
-    "ないと"
+    "ないと",
+    "なくちゃ",
+    "なきゃ",
+    "なくちゃ",
+    "なきゃ"
+   ],
+   "sentence_prompts": [
+    "Say you have to go home now.",
+    "Say you have to take medicine every day.",
+    "Say you have to hand in a report by tomorrow."
    ]
   },
   "n4-cha-dame": {
    "target_forms": [
-    "およいじゃ",
-    "たべちゃ",
-    "のんじゃ",
-    "よんじゃ",
-    "泳いじゃ",
-    "読んじゃ",
-    "食べちゃ",
-    "飲んじゃ",
-    "ねちゃ",
-    "寝ちゃ"
+    "[ちじ]ゃ(だめ|ダメ|駄目|いけ|いかん)"
+   ],
+   "sentence_prompts": [
+    "Tell a child they mustn't swim here.",
+    "Tell a friend they mustn't eat the cake yet.",
+    "Tell a child not to read other people's diaries."
    ]
   },
   "n4-temo": {
@@ -1584,34 +1645,68 @@
     "食べても",
     "高くても",
     "しても",
-    "でも"
+    "でも",
+    "(?<!と)[てで]も",
+    "(?<!と)[てで]も"
+   ],
+   "sentence_prompts": [
+    "Say you'll go even if it rains.",
+    "Say that no matter what you eat, you don't gain weight.",
+    "Say you want to buy something even if it is expensive."
    ]
   },
   "n4-demo-suggestion": {
    "target_forms": [
     "でも"
-   ]
+   ],
+   "sentence_prompts": [
+    "Invite a coworker for some tea or something.",
+    "Suggest seeing a movie or something this weekend.",
+    "Suggest to a bored friend that they read a book or something."
+   ],
+   "accept_note": "でも makes an invitation sound relaxed and unpushy."
   },
   "n4-question-word-demo": {
    "target_forms": [
     "でも"
+   ],
+   "sentence_prompts": [
+    "Tell a guest that any drink is fine.",
+    "Tell a friend they can call you any time.",
+    "Say that convenience stores are everywhere."
    ]
   },
   "n4-number-mo": {
    "target_forms": [
     "も"
+   ],
+   "sentence_prompts": [
+    "Complain that you waited three whole hours.",
+    "Say you've never been to Hokkaido, not even once.",
+    "Say that not a single person came to the party."
    ]
   },
   "n4-node": {
    "target_forms": [
     "なので",
     "ので"
-   ]
+   ],
+   "sentence_prompts": [
+    "Politely say you'll take a taxi because it's raining.",
+    "Ask your boss if you can go home early because you have a headache.",
+    "Explain politely that you were late because the roads were busy."
+   ],
+   "accept_note": "ので is the usual choice for polite explanations and excuses."
   },
   "n4-noni": {
    "target_forms": [
     "なのに",
     "のに"
+   ],
+   "sentence_prompts": [
+    "Complain that you still have a fever even though you took medicine.",
+    "Say you have to go to work even though it's Sunday.",
+    "Say a friend didn't come even though they promised."
    ]
   },
   "n4-kedo": {
@@ -1619,163 +1714,216 @@
     "けれども",
     "けれど",
     "けど"
+   ],
+   "sentence_prompts": [
+    "Say a shop is expensive but tasty.",
+    "Say you want to go, but you don't have time.",
+    "Politely get a coworker's attention before asking something."
    ]
   },
   "n4-shi": {
    "target_forms": [
     "だし",
     "し"
+   ],
+   "sentence_prompts": [
+    "Give two reasons why you like your apartment.",
+    "Give two good points about a friend.",
+    "Say you'll stay home today because it's raining (and there are other reasons)."
    ]
   },
   "n4-tame-ni": {
    "target_forms": [
     "ために",
     "為に"
+   ],
+   "sentence_prompts": [
+    "Say why you're studying Japanese, using your goal.",
+    "Say you work hard every day for your family.",
+    "Say you're saving money to buy a house."
    ]
   },
   "n4-you-ni-purpose": {
    "target_forms": [
     "ように"
+   ],
+   "sentence_prompts": [
+    "Say you'll write something down so you don't forget it.",
+    "Ask someone to speak loudly so people at the back can hear.",
+    "Make a wish that you pass your exam."
    ]
   },
   "n4-no-ni-purpose": {
    "target_forms": [
     "のに"
+   ],
+   "sentence_prompts": [
+    "Say what a certain kitchen tool is used for.",
+    "Say how long it takes you to get to work.",
+    "Say a dictionary is handy for looking up kanji."
    ]
   },
   "n4-you-ni-naru": {
    "target_forms": [
-    "みなくなりました",
-    "ようになりました",
-    "見なくなりました"
+    "ように(な|成)",
+    "なくな[りるっ]"
+   ],
+   "sentence_prompts": [
+    "Say you've become able to speak some Japanese.",
+    "Say you've recently started running every morning.",
+    "Say you don't watch TV much anymore."
    ]
   },
   "n4-you-ni-suru": {
    "target_forms": [
-    "ようにしています",
-    "ようにします",
-    "ようにして"
+    "ように(し|する|さ)"
+   ],
+   "sentence_prompts": [
+    "Say you make a point of eating vegetables every day.",
+    "Say you try not to drink coffee late at night.",
+    "Ask everyone to make sure they are not late."
    ]
   },
   "n4-koto-ni-suru": {
    "target_forms": [
-    "ことにしています",
-    "ことにしました",
-    "ことにします"
+    "ことに(し|する)",
+    "事に(し|する)"
+   ],
+   "sentence_prompts": [
+    "Say you've decided to study abroad next year.",
+    "Say you've decided to quit something for your health.",
+    "Describe a personal rule you keep, such as when you get up."
    ]
   },
   "n4-koto-ni-naru": {
    "target_forms": [
-    "ことになっています",
-    "ことになりました"
-   ]
+    "ことにな[りるっ]",
+    "事にな[りるっ]"
+   ],
+   "sentence_prompts": [
+    "Announce that you're being transferred to another city next month.",
+    "Modestly announce that you're getting married.",
+    "Explain a rule about taking off your shoes in a room."
+   ],
+   "accept_note": "ことになりました is a modest way to share your own news."
   },
   "n4-yotei": {
    "target_forms": [
     "よてい",
     "予定"
+   ],
+   "sentence_prompts": [
+    "Say where you're scheduled to go next month.",
+    "Say what time a meeting is scheduled to start.",
+    "Say you were supposed to go home tomorrow, but the plan changed."
    ]
   },
   "n4-koto-ga-aru": {
    "target_forms": [
-    "ことがあります",
-    "こともあります"
+    "こと[がも]あ",
+    "事[がも]あ"
+   ],
+   "sentence_prompts": [
+    "Say that you sometimes skip breakfast when you are busy.",
+    "Say that the trains are sometimes late.",
+    "Say you occasionally go to the office on Sundays."
    ]
   },
   "n4-sugiru": {
    "target_forms": [
-    "むずかしすぎます",
-    "たべすぎました",
-    "食べすぎました",
-    "食べ過ぎました",
-    "しずかすぎて",
-    "のみすぎない",
-    "難しすぎます",
-    "難し過ぎます",
-    "飲みすぎない",
-    "飲み過ぎない",
-    "たかすぎて",
-    "静かすぎて",
-    "静か過ぎて",
-    "高すぎて",
-    "高過ぎて"
+    "すぎ",
+    "過ぎ"
+   ],
+   "sentence_prompts": [
+    "Say you ate too much yesterday.",
+    "Say a bag is too expensive to buy.",
+    "Tell someone not to drink too much."
    ]
   },
   "n4-yasui-nikui": {
    "target_forms": [
-    "あるきにくい",
-    "わかりやすい",
-    "分かりやすい",
-    "かきやすい",
-    "ひきやすい",
-    "よみにくい",
-    "書きやすい",
-    "歩きにくい",
-    "読みにくい"
+    "[いきぎしちにびみりえけげせねべめれ](やす|にく)"
+   ],
+   "sentence_prompts": [
+    "Say a pen is easy to write with.",
+    "Say some shoes are hard to walk in.",
+    "Say a teacher's explanation was easy to understand."
    ]
   },
   "n4-kata": {
    "target_forms": [
-    "つかいかた",
-    "はなしかた",
-    "いきかた",
-    "いれかた",
-    "かきかた",
-    "使い方",
-    "入れ方",
-    "書き方",
-    "行き方",
-    "話し方"
+    "[いきぎしちにびみりえけげせねべめれ]方",
+    "見方",
+    "仕方",
+    "[いきぎしちにびみりえけげせねべめれ]かた"
+   ],
+   "sentence_prompts": [
+    "Ask someone to show you how to use a machine.",
+    "Say you don't know how to write a kanji.",
+    "Ask someone how to get to the station."
    ]
   },
   "n4-sa": {
    "target_forms": [
-    "べんりさ",
-    "あつさ",
-    "おもさ",
-    "たかさ",
-    "ふかさ",
-    "便利さ",
-    "暑さ",
-    "深さ",
-    "重さ",
-    "高さ"
+    "さ[はがをにでのもや]"
+   ],
+   "sentence_prompts": [
+    "Ask how tall a mountain is, using a noun for \"height\".",
+    "Say you still aren't used to the summer heat.",
+    "Say you were surprised by how convenient something is."
    ]
   },
   "n4-hodo-nai": {
    "target_forms": [
     "ほど"
+   ],
+   "sentence_prompts": [
+    "Say today isn't as cold as yesterday.",
+    "Say you're not as tall as your brother.",
+    "Say a test wasn't that difficult."
    ]
   },
   "n4-zutsu": {
    "target_forms": [
     "ずつ"
+   ],
+   "sentence_prompts": [
+    "Ask everyone to take two each.",
+    "Say you're getting better little by little.",
+    "Say how many new kanji you learn each day."
    ]
   },
   "n4-me-ordinal": {
    "target_forms": [
     "め",
     "目"
+   ],
+   "sentence_prompts": [
+    "Say this is your second time in Japan.",
+    "Tell someone to turn right at the third corner.",
+    "Point out which person in a row is your brother, counting from the right."
    ]
   },
   "n4-ga-suru": {
    "target_forms": [
-    "がしました",
-    "がします"
+    "がし[またてな]",
+    "がする",
+    "がすれ"
+   ],
+   "sentence_prompts": [
+    "Say something smells good from the kitchen.",
+    "Say you heard a strange noise outside.",
+    "Say you have a feeling something good will happen today."
    ]
   },
   "n4-sou-appearance": {
    "target_forms": [
-    "おもしろそう",
-    "おいしそう",
-    "げんきそう",
-    "美味しそう",
-    "ふりそう",
-    "よさそう",
-    "元気そう",
-    "良さそう",
-    "降りそう",
-    "面白そう"
+    "[^いだるた\\s、。！？]そう"
+   ],
+   "sentence_prompts": [
+    "Say a cake looks delicious.",
+    "Say it looks like it is going to rain.",
+    "Say a friend looked well when you saw them."
    ]
   },
   "n4-sou-hearsay": {
@@ -1783,7 +1931,14 @@
     "おいしいそう",
     "美味しいそう",
     "そうです",
-    "だそう"
+    "だそう",
+    "そうだ",
+    "そうだ"
+   ],
+   "sentence_prompts": [
+    "Pass on what the weather forecast says about tomorrow.",
+    "Say you heard a coworker is getting married.",
+    "Say you heard there was a big earthquake yesterday."
    ]
   },
   "n4-you-da": {
@@ -1791,7 +1946,14 @@
     "のように",
     "ようです",
     "なよう",
-    "のよう"
+    "のよう",
+    "よう(だ|でし)",
+    "よう(だ|でし)"
+   ],
+   "sentence_prompts": [
+    "Say it seems no one is in the room.",
+    "Say a coworker seems to have caught a cold.",
+    "Say something is like a dream."
    ]
   },
   "n4-mitai": {
@@ -1799,11 +1961,21 @@
     "みたいな",
     "みたいに",
     "みたい"
+   ],
+   "sentence_prompts": [
+    "Tell a friend it looks like it's raining outside.",
+    "Say something feels like a dream.",
+    "Say someone laughed like a child."
    ]
   },
   "n4-rashii": {
    "target_forms": [
     "らしい"
+   ],
+   "sentence_prompts": [
+    "Pass on a rumour that a coworker quit their job.",
+    "Say it's apparently going to snow tomorrow.",
+    "Say you heard the new station is very convenient."
    ]
   },
   "n4-kamo-shirenai": {
@@ -1813,18 +1985,33 @@
     "かもしれない",
     "かも知れない",
     "かも"
+   ],
+   "sentence_prompts": [
+    "Say it might rain tomorrow.",
+    "Tell someone you might be a little late.",
+    "You have a fever. Say it might be a cold."
    ]
   },
   "n4-darou": {
    "target_forms": [
     "だろうか",
     "だろう"
+   ],
+   "sentence_prompts": [
+    "Guess, in plain style, that it'll probably be sunny tomorrow.",
+    "Tell a friend \"I told you so!\"",
+    "Wonder if a story is really true."
    ]
   },
   "n4-no-question": {
    "target_forms": [
     "なの",
     "の"
+   ],
+   "sentence_prompts": [
+    "A friend looks down. Casually ask what is wrong.",
+    "Ask a friend if they aren't going to the party.",
+    "Casually explain to a friend that you have a headache."
    ]
   },
   "n4-hazu": {
@@ -1833,167 +2020,183 @@
     "はずです",
     "のはず",
     "はず"
+   ],
+   "sentence_prompts": [
+    "Say a friend should be arriving soon.",
+    "Say the bank should be closed because it's Sunday.",
+    "Say the train was supposed to arrive at ten."
    ]
   },
   "n4-kadouka": {
    "target_forms": [
     "かどうか"
+   ],
+   "sentence_prompts": [
+    "Say you don't know whether a friend will come.",
+    "Ask someone to check whether a story is true.",
+    "Say you can't remember whether you locked the door."
    ]
   },
   "n4-embedded-question": {
    "target_forms": [
     "か"
+   ],
+   "sentence_prompts": [
+    "Ask someone if they know where the station is.",
+    "Ask someone to tell you what time the meeting starts.",
+    "Say you don't know what someone is thinking."
    ]
   },
   "n4-no-wa-cleft": {
    "target_forms": [
     "のは"
+   ],
+   "sentence_prompts": [
+    "Say what food you like most, putting the food at the end.",
+    "Say who it was that came yesterday.",
+    "Say what the most important thing is, putting it at the end."
    ]
   },
   "n4-tagaru": {
    "target_forms": [
-    "いきたがっています",
-    "行きたがっています",
-    "さむがっています",
-    "したがっています",
-    "ほしがっています",
-    "欲しがっています",
-    "寒がっています",
-    "こわがります",
-    "怖がります"
+    "たが[っらりるれ]",
+    "(ほし|欲し|さむ|寒|こわ|怖|いや|嫌|いた|痛|あつ|暑|はずかし|恥ずかし|うれし|嬉し|かなし|悲し|さびし|寂し)が[っらりるれ]"
+   ],
+   "sentence_prompts": [
+    "Say what your little brother wants to play.",
+    "Say your kids want a dog.",
+    "Say your cat seems to feel cold."
    ]
   },
   "n4-passive": {
    "target_forms": [
-    "うたわれています",
-    "たべられました",
-    "ほめられました",
-    "歌われています",
-    "褒められました",
-    "食べられました",
-    "ふまれました",
-    "踏まれました",
-    "ふられて",
-    "降られて"
+    "[あかがさたなばまらわ]れ[るまたてなず]",
+    "られ",
+    "され"
+   ],
+   "sentence_prompts": [
+    "Say your teacher praised you, starting from you.",
+    "Say someone stepped on your foot on the train.",
+    "Say you got caught in the rain."
    ]
   },
   "n4-causative": {
    "target_forms": [
-    "あそばせました",
-    "かんがえさせて",
-    "たべさせました",
-    "食べさせました",
-    "かかせました",
-    "書かせました",
-    "遊ばせました",
-    "させました",
-    "考えさせて"
-   ]
+    "[あかがさたなばまらわ]せ[るまたてなずら]",
+    "させ"
+   ],
+   "sentence_prompts": [
+    "Say your mother made you eat vegetables.",
+    "Say you let your kids play in the park.",
+    "Politely ask to be allowed to think about something for a while."
+   ],
+   "accept_note": "〜させてください is a polite way to ask permission to do something yourself."
   },
   "n4-causative-passive": {
    "target_forms": [
-    "かきなおさせられました",
-    "書き直させられました",
-    "たべさせられました",
-    "食べさせられました",
-    "待たせられました",
-    "飲ませられました",
-    "のまされました",
-    "またされました",
-    "待たされました",
-    "飲まされました",
-    "させられます"
+    "せられ",
+    "[あかがたばまらわ]され"
+   ],
+   "sentence_prompts": [
+    "Say you were made to eat vegetables as a child.",
+    "Complain that you were kept waiting for an hour.",
+    "Say you were made to drink a lot at a work party."
    ]
   },
   "n4-imperative": {
    "target_forms": [
-    "がんばれ",
-    "とまれ",
-    "止まれ",
-    "頑張れ",
-    "こい",
-    "しろ",
-    "ねろ",
-    "寝ろ",
-    "来い"
+    "[えけげせべめれ]([！!。」]|$|よ)",
+    "ろ([！!。」]|$|よ)",
+    "(来|こ)い([！!。」]|$|よ)"
+   ],
+   "sentence_prompts": [
+    "Cheer on a runner in a race.",
+    "Shout a warning to someone to stop.",
+    "Report that your teacher told you to be quiet, using a quote."
    ]
   },
   "n4-na-prohibitive": {
    "target_forms": [
-    "あきらめるな",
-    "あそぶな",
-    "さわるな",
-    "はいるな",
-    "諦めるな",
-    "するな",
-    "入るな",
-    "触るな",
-    "遊ぶな"
+    "[うくぐすつぬぶむる]な([！!。」、]|$|よ)"
+   ],
+   "sentence_prompts": [
+    "Shout at someone not to touch something dangerous.",
+    "Tell a friend bluntly not to give up.",
+    "Report that your father told you not to play until late, using a quote."
    ]
   },
   "n4-nasai": {
    "target_forms": [
-    "あらいなさい",
-    "えらびなさい",
-    "たべなさい",
-    "洗いなさい",
-    "選びなさい",
-    "食べなさい",
-    "しなさい",
-    "ねなさい",
-    "寝なさい"
+    "なさい"
+   ],
+   "sentence_prompts": [
+    "As a parent, tell your child to go to bed.",
+    "As a parent, tell your child to wash their hands before dinner.",
+    "Write a test instruction telling students to choose the correct answer."
    ]
   },
   "n4-honorific-o-ni-naru": {
    "target_forms": [
-    "おかえりになりました",
-    "おもどりになります",
-    "およみになりました",
-    "お帰りになりました",
-    "お読みになりました",
-    "おつかいください",
-    "お戻りになります",
-    "おまちください",
-    "お使いください",
-    "お待ちください"
+    "[おご][一-龯々ぁ-ん]{1,6}?にな[りるっれら]",
+    "[おご][一-龯々ぁ-ん]{1,6}?ください"
+   ],
+   "sentence_prompts": [
+    "Ask politely whether the company president has read a document.",
+    "Tell a customer to please wait here.",
+    "Say politely that your teacher has already gone home."
    ]
   },
   "n4-humble-o-suru": {
    "target_forms": [
-    "ごあんないいたします",
-    "お持ちいたします",
-    "お調べいたします",
-    "お送りいたします",
-    "ごれんらくします",
-    "ご案内いたします",
-    "ご連絡いたします",
-    "おおくりします",
-    "おしらべします",
-    "おもちします",
-    "お持ちします",
-    "お調べします",
-    "お送りします",
-    "ご案内します",
-    "ご連絡します"
+    "[おご][一-龯々ぁ-ん]{1,6}?(し[まてた]|する|いた[しす])"
+   ],
+   "sentence_prompts": [
+    "Offer to carry a guest's bags.",
+    "Tell a client you'll get in touch later.",
+    "Tell a visitor you will show them to the meeting room."
    ]
   },
   "n4-special-keigo": {
    "target_forms": [
-    "いらっしゃいます",
-    "おっしゃいました",
-    "めしあがって",
-    "召し上がって",
-    "まいります",
-    "もうします",
-    "参ります",
-    "申します"
+    "いらっしゃ",
+    "おっしゃ",
+    "召し上が",
+    "めしあが",
+    "参[りるっら]",
+    "まい[りるっら]",
+    "申[しすさせ]",
+    "もうし(ます|まし|あげ)",
+    "ご覧",
+    "ごらん",
+    "拝見",
+    "はいけん",
+    "なさ[いっるらり]",
+    "いたし",
+    "いたす",
+    "おりま",
+    "いただ",
+    "頂",
+    "存じ",
+    "ぞんじ"
+   ],
+   "sentence_prompts": [
+    "Introduce yourself by name very politely.",
+    "Ask your teacher politely what time they will come tomorrow.",
+    "Offer food to a guest very politely."
    ]
   },
   "n4-gozaimasu": {
    "target_forms": [
     "ございません",
     "でございます",
-    "ございます"
+    "ございます",
+    "ございました",
+    "ございました"
+   ],
+   "sentence_prompts": [
+    "As hotel staff, tell a guest where the restroom is.",
+    "As a shop assistant, ask a customer if they have any questions.",
+    "As restaurant staff, apologise that the restaurant is full today."
    ]
   },
   "n4-tokoro": {
@@ -2008,20 +2211,22 @@
     "着いたところ",
     "ところ",
     "所"
+   ],
+   "sentence_prompts": [
+    "Tell someone you're just about to head out.",
+    "Say you're in the middle of eating dinner.",
+    "Say you've just arrived at the station."
    ]
   },
   "n4-bakari": {
    "target_forms": [
-    "はじめたばかり",
-    "おきたばかり",
-    "かったばかり",
-    "たべたばかり",
-    "始めたばかり",
-    "買ったばかり",
-    "起きたばかり",
-    "食べたばかり",
-    "きたばかり",
-    "来たばかり"
+    "[ただ]ばかり",
+    "[ただ]ばっか"
+   ],
+   "sentence_prompts": [
+    "Say you've only just come to Japan.",
+    "Say you're full because you just ate.",
+    "Say you lost an umbrella you had just bought."
    ]
   },
   "n4-aida": {
@@ -2030,78 +2235,107 @@
     "あいだ",
     "間に",
     "間"
+   ],
+   "sentence_prompts": [
+    "Say where you stayed for the whole summer break.",
+    "Say you cleaned while the kids were sleeping.",
+    "Say what you did the whole time you were on the train."
    ]
   },
   "n4-uchi-ni": {
    "target_forms": [
     "うちに",
     "内に"
+   ],
+   "sentence_prompts": [
+    "Tell a guest to eat while the food is still warm.",
+    "Say you want to travel while you are young.",
+    "Suggest going home before it gets dark."
    ]
   },
   "n4-made-ni": {
    "target_forms": [
     "までに",
     "まで"
+   ],
+   "sentence_prompts": [
+    "Ask someone to hand in a report by Friday.",
+    "Say you'll be home by seven.",
+    "Say how much weight you want to lose before summer."
    ]
   },
   "n4-mama": {
    "target_forms": [
     "のまま",
     "まま"
+   ],
+   "sentence_prompts": [
+    "Ask guests not to come in with their shoes on.",
+    "Say you fell asleep with the TV on.",
+    "Say a town hasn't changed since the old days."
    ]
   },
   "n4-nakute": {
    "target_forms": [
-    "ねむれなくて",
-    "わからなくて",
-    "分からなくて",
-    "できなくて",
-    "眠れなくて",
-    "こなくて",
-    "来なくて"
+    "なくて"
+   ],
+   "sentence_prompts": [
+    "Say you were worried because a friend didn't show up.",
+    "Say you had trouble because you couldn't understand the language.",
+    "Say you're disappointed you couldn't pass an exam."
    ]
   },
   "n4-naide": {
    "target_forms": [
-    "つかわないで",
-    "たべないで",
-    "のらないで",
-    "もたないで",
-    "乗らないで",
-    "使わないで",
-    "持たないで",
-    "食べないで",
-    "ねないで",
-    "寝ないで"
+    "ないで"
+   ],
+   "sentence_prompts": [
+    "Say you went to school without eating breakfast.",
+    "Say you walked home instead of taking the bus.",
+    "Say you went out without an umbrella."
    ]
   },
   "n4-zu-ni": {
    "target_forms": [
-    "あきらめずに",
-    "つかわずに",
-    "いわずに",
-    "たべずに",
-    "使わずに",
-    "言わずに",
-    "諦めずに",
-    "食べずに",
-    "せずに"
+    "ずに"
+   ],
+   "sentence_prompts": [
+    "Say someone went home without saying anything.",
+    "Say you took a test without studying, in a more formal style.",
+    "Encourage someone not to give up."
    ]
   },
   "n3-you-ni-iu": {
    "target_forms": [
     "ように"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that your doctor told you not to eat sweets.",
+    "Ask a coworker to tell the manager to call you back.",
+    "Say your teacher told the class to bring a dictionary tomorrow."
+   ],
+   "accept_note": "〜ように言われた is the natural way to say \"I was told to…\"."
   },
   "n3-to-iu-noun": {
    "target_forms": [
     "という"
+   ],
+   "sentence_prompts": [
+    "Say you heard a rumour that a shop near the station is closing.",
+    "Recommend a book or a song to a friend, giving its title.",
+    "Say you have a strong wish to live abroad someday."
    ]
   },
   "n3-to-iu-no-wa": {
    "target_forms": [
     "というのは"
-   ]
+   ],
+   "sentence_prompts": [
+    "Explain to a friend what a Japanese word you know means.",
+    "Ask what a Japanese festival or custom is.",
+    "Explain the real reason a shop was closed today."
+   ],
+   "accept_note": "Ending with のことです or という意味です makes a definition sound complete."
   },
   "n3-to-iu-koto": {
    "target_forms": [
@@ -2109,23 +2343,44 @@
     "ということだ",
     "ということは",
     "ということ"
+   ],
+   "sentence_prompts": [
+    "Pass on what an announcement said: the train will be late.",
+    "The lights in a shop are off. Say what that means.",
+    "Sum up what someone just told you: so the trip is cancelled?"
    ]
   },
   "n3-to-iu-ka": {
    "target_forms": [
     "っていうか",
     "というか"
+   ],
+   "sentence_prompts": [
+    "Describe a friend more precisely: not just a friend, more like family.",
+    "Say a movie wasn't exactly boring, more like hard to follow.",
+    "Casually change the subject with a friend and say you're hungry."
    ]
   },
   "n3-tte": {
    "target_forms": [
     "って"
-   ]
+   ],
+   "sentence_prompts": [
+    "Tell a friend that a classmate says they can't come today.",
+    "Ask a friend casually if a certain food is any good.",
+    "Tell a friend what you heard about tomorrow's weather."
+   ],
+   "accept_note": "At the end of a sentence, って on its own already means \"they said\"."
   },
   "n3-tte-ba": {
    "target_forms": [
     "ったら",
     "ってば"
+   ],
+   "sentence_prompts": [
+    "Your friend keeps asking if you're OK. Insist that you're fine.",
+    "Your friend isn't listening. Call for their attention again.",
+    "Complain, half fondly, that your mother forgot her phone again."
    ]
   },
   "n3-kke": {
@@ -2133,12 +2388,22 @@
     "でしたっけ",
     "だっけ",
     "っけ"
+   ],
+   "sentence_prompts": [
+    "Ask a friend what time the party starts again.",
+    "You forgot a coworker's name. Ask politely what it was.",
+    "Remember fondly something you often did as a child."
    ]
   },
   "n3-kai-dai": {
    "target_forms": [
     "かい",
     "だい"
+   ],
+   "sentence_prompts": [
+    "As a kind old man, ask a child if they're doing well.",
+    "As a father, ask your son where he's going.",
+    "As a grandfather, ask what's wrong."
    ]
   },
   "n3-yagaru": {
@@ -2146,6 +2411,11 @@
     "やがった",
     "やがって",
     "やがれ"
+   ],
+   "sentence_prompts": [
+    "As an angry character, complain that a rival lied again.",
+    "Complain angrily that someone ate your cake without asking.",
+    "Curse the rain for starting just as you went out."
    ]
   },
   "n3-janai-ka": {
@@ -2153,66 +2423,126 @@
     "じゃないですか",
     "じゃないか",
     "じゃない"
+   ],
+   "sentence_prompts": [
+    "Point out to a friend that you told them so.",
+    "Gently suggest that a jacket would suit your friend.",
+    "Politely bring up something everyone knows, like trains in Tokyo being crowded."
    ]
   },
   "n3-jan": {
    "target_forms": [
     "じゃん"
+   ],
+   "sentence_prompts": [
+    "Tell a friend their new haircut looks great.",
+    "Remind a friend, a bit annoyed, that you told them so.",
+    "Tell a friend a game turned out easier than you expected."
    ]
   },
   "n3-toka": {
    "target_forms": [
     "とか"
+   ],
+   "sentence_prompts": [
+    "Say what you do on days off, giving a couple of examples.",
+    "Tell a friend a few foods you like.",
+    "Pass on something you vaguely heard about a classmate."
    ]
   },
   "n3-nante": {
    "target_forms": [
     "なんて"
+   ],
+   "sentence_prompts": [
+    "Say you can't believe you won a prize.",
+    "Say, dismissively, that you hate Mondays.",
+    "Reply modestly when someone praises your cooking."
    ]
   },
   "n3-kurai-degree": {
    "target_forms": [
     "くらい",
     "ぐらい"
+   ],
+   "sentence_prompts": [
+    "Say you were so hungry you could eat anything.",
+    "Say a show was so funny your stomach hurt.",
+    "Tell a friend they could at least reply to your message."
    ]
   },
   "n3-sae": {
    "target_forms": [
     "でさえ",
     "さえ"
+   ],
+   "sentence_prompts": [
+    "Say you were so busy you didn't even have time for lunch.",
+    "Say even your teacher didn't know the answer.",
+    "Say a friend can't even cook rice."
    ]
   },
   "n3-sae-ba": {
    "target_forms": [
     "さえ"
+   ],
+   "sentence_prompts": [
+    "Say you can sleep anywhere as long as you have a pillow.",
+    "Say you'll pass the test as long as you study.",
+    "Say you're happy as long as you have coffee in the morning."
    ]
   },
   "n3-koso": {
    "target_forms": [
     "からこそ",
     "こそ"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that this year you'll definitely quit smoking.",
+    "Someone thanks you for your help. Reply that you're the grateful one.",
+    "Say it's precisely because you love your job that it feels hard."
+   ],
+   "accept_note": "こちらこそ is the standard reply when someone thanks or greets you first."
   },
   "n3-dake-de-naku": {
    "target_forms": [
     "だけじゃなく",
     "だけでなく"
+   ],
+   "sentence_prompts": [
+    "Say a friend can play not only the guitar but also the piano.",
+    "Say a café is not only cheap but also quiet.",
+    "Say a festival is popular not only with locals but with tourists too."
    ]
   },
   "n3-bakari": {
    "target_forms": [
     "ばかり"
+   ],
+   "sentence_prompts": [
+    "Complain that your brother does nothing but play video games.",
+    "Say it's been nothing but hot days lately.",
+    "Tell a child to stop watching TV all the time and do their homework."
    ]
   },
   "n3-shika-nai": {
    "target_forms": [
-    "しかありません",
-    "しかない"
+    "しか(な[いかく]|あり)"
+   ],
+   "sentence_prompts": [
+    "The last bus has gone. Say you'll have no choice but to walk home.",
+    "Say you have no choice but to wait for the rain to stop.",
+    "Your phone is broken. Say you'll just have to buy a new one."
    ]
   },
   "n3-hodo": {
    "target_forms": [
     "ほど"
+   ],
+   "sentence_prompts": [
+    "Say you laughed so hard your stomach hurt.",
+    "Say a movie was so scary you couldn't sleep.",
+    "Say a test was surprisingly easy."
    ]
   },
   "n3-ba-hodo": {
@@ -2225,85 +2555,105 @@
     "考えるほど",
     "広いほど",
     "ほど"
+   ],
+   "sentence_prompts": [
+    "Say the more you use a new phone, the easier it gets.",
+    "Say the cheaper a plane ticket is, the better.",
+    "Say the more you read about a topic, the more interesting it becomes."
    ]
   },
   "n3-you-to-suru": {
    "target_forms": [
-    "おもいだそう",
-    "あやまろう",
-    "でかけよう",
-    "出かけよう",
-    "思い出そう",
-    "おきよう",
-    "起きよう",
-    "たとう",
-    "立とう",
-    "謝ろう"
+    "[おこごそとのぼもろよ]うと(し|す)"
+   ],
+   "sentence_prompts": [
+    "Say you tried to open a jar but it wouldn't open.",
+    "Say a friend called just as you were about to go to bed.",
+    "Say your little brother won't even try to listen."
    ]
   },
   "n3-sasete-morau": {
    "target_forms": [
-    "かんがえさせてもらえます",
-    "やすませていただけません",
-    "かえらせていただきます",
-    "休ませていただけません",
-    "帰らせていただきます",
-    "考えさせてもらえます",
-    "させていただきます",
-    "つかわせてもらって",
-    "使わせてもらって"
+    "せて(もら|いただ|頂)",
+    "せてください"
+   ],
+   "sentence_prompts": [
+    "At a meeting, offer politely to present your idea.",
+    "Ask a shop owner politely if you could take a photo of the shop.",
+    "Ask your boss politely if you could think about it until tomorrow."
    ]
   },
   "n3-rareru-honorific": {
    "target_forms": [
-    "かえられました",
-    "かかれました",
-    "帰られました",
-    "書かれました",
-    "よまれます",
-    "読まれます",
-    "こられた",
-    "されます",
-    "来られた"
+    "[かがさたなばまらわ]れ(る|ます|ました|ません|た|て|ない|なかった)"
+   ],
+   "sentence_prompts": [
+    "Ask your teacher politely what time they usually get up.",
+    "Say respectfully that your manager has gone out.",
+    "Ask a guest politely when they arrived in Tokyo."
    ]
   },
   "n3-ni-tsuite": {
    "target_forms": [
     "についての",
     "について"
+   ],
+   "sentence_prompts": [
+    "Say what you want to write your essay about.",
+    "Ask your teacher a question about the homework.",
+    "Say what you talked about with a friend yesterday."
    ]
   },
   "n3-ni-totte": {
    "target_forms": [
     "にとって"
+   ],
+   "sentence_prompts": [
+    "Say something that is difficult for beginners.",
+    "Say what a pet means to you or your family.",
+    "Say why a smartphone is necessary for students today."
    ]
   },
   "n3-ni-taishite": {
    "target_forms": [
-    "にたいして",
-    "にたいする",
-    "に対して",
-    "に対する"
+    "に(対|たい)(し|する)"
+   ],
+   "sentence_prompts": [
+    "Say staff should be polite toward customers.",
+    "Say many people are against a new school rule.",
+    "Contrast yourself and a friend: you get up early, whereas they sleep late."
    ]
   },
   "n3-ni-kanshite": {
    "target_forms": [
-    "にかんして",
-    "にかんする",
-    "に関して",
-    "に関する"
+    "に(関|かん)(し|する)"
+   ],
+   "sentence_prompts": [
+    "In a business email, ask if there are any questions regarding the schedule.",
+    "Say the company will announce information regarding a new product.",
+    "Say formally that a coworker knows a lot about computers."
    ]
   },
   "n3-ni-yotte": {
    "target_forms": [
     "によって",
     "による"
+   ],
+   "sentence_prompts": [
+    "Say who painted a famous picture, using the passive.",
+    "Say prices differ from shop to shop.",
+    "Say that many trains stopped because of the snow."
    ]
   },
   "n3-ni-yoru-to": {
    "target_forms": [
     "によると",
     "によれば"
+   ],
+   "sentence_prompts": [
+    "Pass on what the weather forecast says about the weekend.",
+    "Say what a friend told you about a new restaurant.",
+    "Report what the news said about a festival."
    ]
   },
   "n3-to-shite": {
@@ -2311,14 +2661,21 @@
     "としての",
     "としては",
     "として"
+   ],
+   "sentence_prompts": [
+    "Say you work part-time as an English teacher.",
+    "Say what you feel responsible for as an older brother or sister.",
+    "Give your personal view on a plan, speaking from your own standpoint."
    ]
   },
   "n3-ni-kurabete": {
    "target_forms": [
-    "にくらべると",
-    "にくらべて",
-    "に比べると",
-    "に比べて"
+    "に(比|くら)べ"
+   ],
+   "sentence_prompts": [
+    "Compare this summer with last summer.",
+    "Compare your hometown with a big city.",
+    "Compare your life now with ten years ago."
    ]
   },
   "n3-no-kawari-ni": {
@@ -2326,6 +2683,11 @@
     "かわりに",
     "代わりに",
     "替わりに"
+   ],
+   "sentence_prompts": [
+    "Say you drank tea instead of coffee this morning.",
+    "Say you went to a meeting in place of a sick coworker.",
+    "Say a friend helps you with English in exchange for Japanese lessons."
    ]
   },
   "n3-tame-reason": {
@@ -2334,21 +2696,35 @@
     "ため",
     "為に",
     "為"
+   ],
+   "sentence_prompts": [
+    "Write a notice: the shop is closed today for repairs.",
+    "Tell your teacher formally that you'll be absent because of a fever.",
+    "Write a notice: an event was cancelled due to strong winds."
    ]
   },
   "n3-okage-de": {
    "target_forms": [
-    "おかげさまで",
-    "おかげで",
-    "お陰様で",
-    "お陰で"
-   ]
+    "おかげ",
+    "お陰"
+   ],
+   "sentence_prompts": [
+    "Thank a friend: say you passed because of their help.",
+    "Say you feel better thanks to a good night's sleep.",
+    "Someone asks how you've been. Reply politely that you're well."
+   ],
+   "accept_note": "おかげさまで is the polite reply when someone asks how you or your family are."
   },
   "n3-sei-de": {
    "target_forms": [
     "せいか",
     "せいで",
     "せい"
+   ],
+   "sentence_prompts": [
+    "Say you couldn't sleep because of the noise next door.",
+    "Say you were late because the bus was late.",
+    "Apologise: say it's your fault the plan failed."
    ]
   },
   "n3-wake": {
@@ -2359,111 +2735,165 @@
     "わけ",
     "訳だ",
     "訳"
-   ]
+   ],
+   "sentence_prompts": [
+    "A friend lived in France for years. Say no wonder their French is good.",
+    "You find out today is a holiday. Say that's why the train is empty.",
+    "A friend ran a marathon yesterday. Say no wonder they look tired."
+   ],
+   "accept_note": "どうりで at the start makes \"no wonder\" even clearer."
   },
   "n3-wake-ga-nai": {
    "target_forms": [
-    "わけがありません",
-    "訳がありません",
-    "わけがない",
-    "訳がない"
+    "(わけ|訳)[がは]?(ない|なかった|ありません)"
+   ],
+   "sentence_prompts": [
+    "Say there's no way you can finish the work by tomorrow.",
+    "Say there's no way your honest friend stole the money.",
+    "Say there's no way a small child could lift that heavy box."
    ]
   },
   "n3-wake-de-wa-nai": {
    "target_forms": [
-    "わけじゃありません",
-    "わけではありません",
-    "訳ではありません",
-    "わけじゃない",
-    "わけではない",
-    "訳ではない"
+    "(わけ|訳)(では|じゃ|でも)(な|あり)"
+   ],
+   "sentence_prompts": [
+    "Say it's not that you dislike sports; you just don't have time.",
+    "Say not every student hates homework.",
+    "Say it's not that you're angry, just tired."
    ]
   },
   "n3-wake-ni-wa-ikanai": {
    "target_forms": [
-    "わけにはいきません",
-    "わけにはいかない",
-    "訳にはいきません",
-    "訳にはいかない"
+    "(わけ|訳)に[はも]?い[かき]"
+   ],
+   "sentence_prompts": [
+    "Say you can't very well leave work early on a busy day.",
+    "Say you can't very well refuse your boss's invitation.",
+    "Say you're the team leader, so you have to go to the meeting."
    ]
   },
   "n3-hazu-ga-nai": {
    "target_forms": [
-    "はずがありません",
-    "はずはありません",
-    "はずがない",
-    "はずはない"
+    "(はず|筈)[がはも]?(ない|なかった|ありません)"
+   ],
+   "sentence_prompts": [
+    "Say your careful friend can't possibly have forgotten the meeting.",
+    "Say a cheap watch can't possibly be real gold.",
+    "Say the shop can't possibly be closed on a Saturday."
    ]
   },
   "n3-ni-chigainai": {
    "target_forms": [
-    "にちがいありません",
-    "に違いありません",
-    "にちがいない",
-    "に違いない"
+    "に(違|ちが)い(な|あり)"
+   ],
+   "sentence_prompts": [
+    "Your friend has been smiling all day. Say something good must have happened.",
+    "Say a lost umbrella must belong to a classmate.",
+    "Say the train must be late because of the snow."
    ]
   },
   "n3-to-wa-kagiranai": {
    "target_forms": [
-    "とはかぎりません",
-    "とはかぎらない",
-    "とは限りません",
-    "とは限らない"
-   ]
+    "とは(限|かぎ)[らり]"
+   ],
+   "sentence_prompts": [
+    "Say a famous movie isn't necessarily interesting.",
+    "Say being good at a sport doesn't always mean you can teach it.",
+    "Say trains aren't always on time, even in Japan."
+   ],
+   "accept_note": "必ずしも earlier in the sentence makes \"not necessarily\" even clearer."
   },
   "n3-mono-da": {
    "target_forms": [
-    "ものではありません",
-    "もんじゃありません",
-    "ものです",
-    "ものだ",
-    "物です",
-    "物だ"
+    "(もの|もん|物)(だ|です|でし|では|じゃ)"
+   ],
+   "sentence_prompts": [
+    "Remember fondly something you often did as a student.",
+    "Say what people should do when they meet someone for the first time.",
+    "Say how quickly children grow up, with strong feeling."
    ]
   },
   "n3-koto-da": {
    "target_forms": [
     "ことです",
     "ことだ"
+   ],
+   "sentence_prompts": [
+    "Advise a friend who wants to get better at Japanese.",
+    "Advise someone who wants to sleep better.",
+    "Advise a friend who wants to save money not to buy things on impulse."
    ]
   },
   "n3-beki": {
    "target_forms": [
     "べき"
+   ],
+   "sentence_prompts": [
+    "Recommend a place everyone ought to visit in your country.",
+    "Say you should have saved more money.",
+    "Say what you think people shouldn't do on trains."
    ]
   },
   "n3-rashii-typical": {
    "target_forms": [
-    "らしくない",
-    "らしい",
-    "らしく"
+    "らし[いくさか]"
+   ],
+   "sentence_prompts": [
+    "Say today feels like real autumn weather.",
+    "Say a friend's rude comment wasn't like them.",
+    "Tell a boy to act more like a big brother."
    ]
   },
   "n3-ppoi": {
    "target_forms": [
-    "っぽい",
-    "っぽく"
+    "っぽ[いくかけさ]"
+   ],
+   "sentence_prompts": [
+    "Describe the colour of a jacket as bluish.",
+    "Say a friend tends to get bored easily.",
+    "Say a friend's style looks quite grown-up."
    ]
   },
   "n3-gachi": {
    "target_forms": [
     "がち"
+   ],
+   "sentence_prompts": [
+    "Say people tend to stay up late on weekends.",
+    "Say you tend to forget things when you're busy.",
+    "Say the weather has been mostly cloudy this week."
    ]
   },
   "n3-gimi": {
    "target_forms": [
     "ぎみ",
     "気味"
+   ],
+   "sentence_prompts": [
+    "Say you've got a bit of a cold today.",
+    "Say you've been a bit tired since last week.",
+    "Tell a friend you're a little stressed these days."
    ]
   },
   "n3-zurai": {
    "target_forms": [
     "づらい"
+   ],
+   "sentence_prompts": [
+    "Say this pen is hard to write with.",
+    "Say it's awkward to ask your teacher a personal question.",
+    "Say it's hard to walk because your foot hurts."
    ]
   },
   "n3-darake": {
    "target_forms": [
     "だらけ"
+   ],
+   "sentence_prompts": [
+    "Say your shoes are covered in mud.",
+    "Say your car got covered in scratches.",
+    "Say the street is full of trash after the festival."
    ]
   },
   "n3-muki-muke": {
@@ -2472,78 +2902,85 @@
     "むけ",
     "向き",
     "向け"
+   ],
+   "sentence_prompts": [
+    "Say a hiking course is suitable for beginners.",
+    "Say a magazine is made for young women.",
+    "Say a menu is designed for foreign tourists."
    ]
   },
   "n3-kakeru": {
    "target_forms": [
-    "しにかけました",
-    "死にかけました",
-    "わすれかけて",
-    "いいかけて",
-    "忘れかけて",
-    "言いかけて",
-    "たべかけ",
-    "よみかけ",
-    "読みかけ",
-    "食べかけ"
+    "[いきぎしちにびみりえけげせてねべめれ寝]かけ"
+   ],
+   "sentence_prompts": [
+    "Say there's a half-drunk coffee on the table.",
+    "Say you started reading a book but stopped halfway.",
+    "Say you nearly fell asleep in class."
    ]
   },
   "n3-kiru": {
    "target_forms": [
-    "はしりきりました",
-    "うりきれました",
-    "たべきれません",
-    "よみきりました",
-    "売り切れました",
-    "読み切りました",
-    "走り切りました",
-    "食べ切れません",
-    "つかれきって",
-    "疲れ切って"
+    "[いきぎしちにびみりえけげせてねべめれ]切[らりるれろっ]",
+    "[いきぎしちにびみりえけげせてねべめれ]き(ら|り|る|れな|れま|れる|っ)"
+   ],
+   "sentence_prompts": [
+    "Say you used up all your phone data this month.",
+    "Say there's too much homework to finish in one day.",
+    "Say you swam the whole race to the end."
    ]
   },
   "n3-ppanashi": {
    "target_forms": [
-    "あけっぱなし",
-    "たちっぱなし",
-    "だしっぱなし",
-    "つけっぱなし",
-    "ぬぎっぱなし",
-    "出しっぱなし",
-    "立ちっぱなし",
-    "脱ぎっぱなし",
-    "開けっぱなし"
+    "っぱなし"
+   ],
+   "sentence_prompts": [
+    "Say you left the TV on all night.",
+    "Tell your roommate not to leave the door open.",
+    "Say you were sitting nonstop all day at work."
    ]
   },
   "n3-tsutsu-aru": {
    "target_forms": [
-    "かいふくしつつあります",
-    "あがりつつあります",
-    "かわりつつあります",
-    "上がりつつあります",
-    "回復しつつあります",
-    "変わりつつあります",
-    "ふえつつある",
-    "へりつつある",
-    "増えつつある",
-    "減りつつある"
+    "つつあ"
+   ],
+   "sentence_prompts": [
+    "Report that the number of people working from home is rising.",
+    "Say a city's air is gradually getting cleaner.",
+    "Write that some old customs are slowly disappearing."
    ]
   },
   "n3-ippou-da": {
    "target_forms": [
     "いっぽう",
     "一方"
+   ],
+   "sentence_prompts": [
+    "Say your rent just keeps going up.",
+    "Say the number of children in your town keeps falling.",
+    "Say a traffic problem keeps getting worse."
    ]
   },
   "n3-tabi-ni": {
    "target_forms": [
     "たびに",
     "度に"
+   ],
+   "sentence_prompts": [
+    "Say you buy too much every time you go to the supermarket.",
+    "Say you think of your grandmother every time you eat a certain dish.",
+    "Say it rains every time you wash your car."
    ]
   },
   "n3-totan": {
    "target_forms": [
-    "とたん"
+    "とたん",
+    "途端"
+   ],
+   "sentence_prompts": [
+    "Say your phone rang the moment you sat down.",
+    "Say you felt hungry the moment you smelled the curry.",
+    "Say a child started crying the moment the mother left."
    ]
   },
   "n3-toori": {
@@ -2551,29 +2988,54 @@
     "とおり",
     "どおり",
     "通り"
+   ],
+   "sentence_prompts": [
+    "Say you cooked a dish exactly as the recipe said.",
+    "Say the test was just as difficult as you'd thought.",
+    "Say the train arrived on schedule."
    ]
   },
   "n3-to-tomo-ni": {
    "target_forms": [
     "とともに",
     "と共に"
+   ],
+   "sentence_prompts": [
+    "In a speech, say you want to work together with your colleagues.",
+    "Say that as a city grows, its traffic gets worse.",
+    "Say people's lifestyles change with the times."
    ]
   },
   "n3-ni-tsurete": {
    "target_forms": [
-    "につれて"
+    "につれ"
+   ],
+   "sentence_prompts": [
+    "Say that as you got older, you came to like vegetables.",
+    "Say that as the exam got closer, you got more nervous.",
+    "Say that as winter comes, the days get shorter."
    ]
   },
   "n3-saichuu": {
    "target_forms": [
     "さいちゅう",
     "最中"
+   ],
+   "sentence_prompts": [
+    "Say it started raining right in the middle of a picnic.",
+    "Say someone knocked right while you were taking a shower.",
+    "Tell a friend you're in the middle of cooking right now."
    ]
   },
   "n3-te-kara-de-nai-to": {
    "target_forms": [
     "からでなければ",
     "からでないと"
+   ],
+   "sentence_prompts": [
+    "Say you can't go out until you've finished your homework.",
+    "Say you can't enter the pool without showering first.",
+    "Say you can't answer until you've checked your schedule."
    ]
   },
   "n3-tokoro-datta": {
@@ -2582,6 +3044,11 @@
     "ところでした",
     "所だった",
     "所でした"
+   ],
+   "sentence_prompts": [
+    "Say you nearly forgot a friend's birthday.",
+    "Say you almost got on the wrong train.",
+    "Say you nearly dropped your phone in the river."
    ]
   },
   "n3-ba-yokatta": {
@@ -2590,71 +3057,83 @@
     "なければ良かった",
     "ばよかった",
     "ば良かった"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say you should have bought the tickets earlier.",
+    "Say you wish you hadn't eaten so much.",
+    "Say you should have checked the weather."
+   ],
+   "accept_note": "Adding のに, as in ばよかったのに, makes the regret stronger."
   },
   "n3-tara-dou": {
    "target_forms": [
-    "やすんだら",
-    "いったら",
-    "かったら",
-    "休んだら",
-    "行ったら",
-    "買ったら",
-    "ねたら",
-    "みたら",
-    "寝たら"
+    "[ただ]ら(どう|いかが|？|\\?|$)"
+   ],
+   "sentence_prompts": [
+    "Suggest that a friend with a headache take some medicine.",
+    "Suggest that a lonely classmate join a club.",
+    "Suggest that a tired coworker take a day off."
    ]
   },
   "n3-temo-kamawanai": {
    "target_forms": [
-    "かまいません",
-    "かまわない",
-    "構いません",
-    "構わない"
+    "(かま|構)(わな|いま)"
+   ],
+   "sentence_prompts": [
+    "Tell a guest they may use the phone.",
+    "Ask a shop clerk if it's all right to pay by card.",
+    "Tell someone it's fine if they don't finish today."
    ]
   },
   "n3-nakucha": {
    "target_forms": [
-    "いかなくちゃ",
-    "おきなくちゃ",
-    "かわなくちゃ",
-    "行かなくちゃ",
-    "買わなくちゃ",
-    "起きなくちゃ",
-    "いかなきゃ",
-    "おきなきゃ",
-    "かわなきゃ",
-    "しなくちゃ",
-    "行かなきゃ",
-    "買わなきゃ",
-    "起きなきゃ",
-    "しなきゃ"
+    "なくちゃ",
+    "なきゃ"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you've gotta go home now.",
+    "Say you need to buy eggs on the way home.",
+    "Say you have to finish a report tonight."
    ]
   },
   "n3-te-shou-ga-nai": {
    "target_forms": [
-    "しかたがない",
-    "しょうがない",
-    "たまりません",
-    "たまらない",
-    "仕方がない",
-    "堪りません",
-    "堪らない"
+    "[てで](しょうが[なあね]|仕方が?[なあ]|しかたが?[なあ]|たま[らり]|堪[らり])"
+   ],
+   "sentence_prompts": [
+    "Say you're unbearably cold today.",
+    "Say you've been dying to eat ramen all day.",
+    "Say you're so nervous about tomorrow you can hardly stand it."
    ]
   },
   "n3-ni-shite-wa": {
    "target_forms": [
     "にしては"
+   ],
+   "sentence_prompts": [
+    "Say it's cold for May.",
+    "Say a child draws very well for a seven-year-old.",
+    "Say a restaurant is quiet for a Friday night."
    ]
   },
   "n3-ni-shite-mo": {
    "target_forms": [
     "にしても"
+   ],
+   "sentence_prompts": [
+    "Say that even if you're busy, you should eat breakfast.",
+    "Say that whether you take the bus or the train, it takes an hour.",
+    "Say that even if a gift is small, you're happy to get it."
    ]
   },
   "n3-to-shitemo": {
    "target_forms": [
     "としても"
+   ],
+   "sentence_prompts": [
+    "Say that even if you won the lottery, you'd keep working.",
+    "Say that even if it snows, you'll go to school.",
+    "Say that even if you leave now, you won't make the train."
    ]
   },
   "n3-to-shitara": {
@@ -2662,23 +3141,43 @@
     "としたら",
     "とすると",
     "とすれば"
+   ],
+   "sentence_prompts": [
+    "Ask a friend where they'd live if they could live anywhere.",
+    "Ask a friend what they'd do with one free week.",
+    "Reason from a rumour: if it's true, the shop will close."
    ]
   },
   "n3-kuse-ni": {
    "target_forms": [
-    "くせに",
+    "くせ(に|して)",
     "癖に"
+   ],
+   "sentence_prompts": [
+    "Complain that your brother never cleans, yet complains about the mess.",
+    "Complain that a coworker is new, yet acts like the boss.",
+    "Tease a friend who says they're on a diet but eats cake."
    ]
   },
   "n3-wari-ni": {
    "target_forms": [
     "わりに",
     "割に"
+   ],
+   "sentence_prompts": [
+    "Say a hotel was clean considering how cheap it was.",
+    "Say a phone is light considering how big it is.",
+    "Say a city is quiet considering its size."
    ]
   },
   "n3-kara-ni-wa": {
    "target_forms": [
     "からには"
+   ],
+   "sentence_prompts": [
+    "Say that now that you've started a marathon, you'll finish it.",
+    "Say that since you're going to Japan, you want to try lots of food.",
+    "Say that if you're going to apologise, you should do it properly."
    ]
   },
   "n3-ba-ii-noni": {
@@ -2687,46 +3186,54 @@
     "ば良いのに",
     "いいのに",
     "良いのに"
+   ],
+   "sentence_prompts": [
+    "Say you wish summer vacation were longer.",
+    "Say you wish your friend would call more often.",
+    "Say a busy coworker should just ask for help."
    ]
   },
   "n3-zu": {
    "target_forms": [
-    "おもわず",
-    "しられず",
-    "知られず",
-    "いわず",
-    "やまず",
-    "思わず",
-    "止まず",
-    "言わず",
-    "せず"
+    "[あかがさたなばまらわいきぎしちにびみりえけげせてでねべめれ見来寝出]ず(?![つかっ])"
+   ],
+   "sentence_prompts": [
+    "Write that a man left the shop without paying.",
+    "Write that you studied all night without sleeping.",
+    "Write that someone went to work without eating breakfast."
    ]
   },
   "n3-de-aru": {
    "target_forms": [
-    "ではない",
-    "であり",
-    "である"
+    "であ[るりっろ]",
+    "ではな[いく]"
+   ],
+   "sentence_prompts": [
+    "Write a formal sentence saying what the capital of your country is.",
+    "Write, in essay style, what the biggest problem in your city is.",
+    "Write formally that someone is both a teacher and a musician."
    ]
   },
   "n2-nomi": {
    "target_forms": [
     "のみならず",
     "のみ"
-   ]
+   ],
+   "sentence_prompts": [
+    "Write a notice saying the car park is for staff only.",
+    "Write a formal rule saying photos may only be taken in the lobby.",
+    "In a formal style, say a problem affects not only students but teachers too."
+   ],
+   "accept_note": "In speech, だけ is the natural choice. Save のみ for signs, notices and formal writing."
   },
   "n2-makuru": {
    "target_forms": [
-    "あそびまくった",
-    "うたいまくって",
-    "かいまくって",
-    "ときまくった",
-    "とりまくった",
-    "撮りまくった",
-    "歌いまくって",
-    "解きまくった",
-    "買いまくって",
-    "遊びまくった"
+    "まく[らりるれろっ]"
+   ],
+   "sentence_prompts": [
+    "Tell a friend you ate tons of food on your trip.",
+    "Tell a friend you played games nonstop all weekend.",
+    "Tell a friend you danced like crazy at the festival."
    ]
   },
   "n2-eru-uru": {
@@ -2737,12 +3244,24 @@
     "得ない",
     "うる",
     "える",
-    "得る"
-   ]
+    "得る",
+    "得ま"
+   ],
+   "sentence_prompts": [
+    "Say that a mistake like this could happen to anyone.",
+    "React to a strange rumour by saying it's impossible.",
+    "Say formally that prices could rise again next year."
+   ],
+   "accept_note": "あり得ない is also everyday slang for \"no way!\""
   },
   "n2-tsutsu": {
    "target_forms": [
     "つつ"
+   ],
+   "sentence_prompts": [
+    "Say you kept watching videos even though you knew you should be studying.",
+    "Say you walked along the beach while enjoying the sunset.",
+    "Say you ate the cake even though you knew it was bad for your diet."
    ]
   },
   "n2-kaneru": {
@@ -2750,32 +3269,64 @@
     "かねます",
     "かねて",
     "かねる"
-   ]
+   ],
+   "sentence_prompts": [
+    "As a shop clerk, politely refuse to give a customer a discount.",
+    "As a hotel receptionist, say politely that you can't give out another guest's room number.",
+    "Say in a formal meeting that you can't agree with the plan."
+   ],
+   "accept_note": "わかりかねます is a polite way to tell a customer you're not able to say."
   },
   "n2-kanenai": {
    "target_forms": [
     "かねない"
+   ],
+   "sentence_prompts": [
+    "Warn a friend that driving while tired could cause an accident.",
+    "Say that skipping sleep before the exam could make you fail.",
+    "Say that a certain coworker is just the type to forget the meeting."
    ]
   },
   "n2-mai": {
    "target_forms": [
     "まい"
+   ],
+   "sentence_prompts": [
+    "Say you've decided never to eat at that restaurant again.",
+    "Guess, in a formal style, that he probably won't change his mind.",
+    "Say you tried not to laugh, but couldn't stop."
    ]
   },
   "n2-de-arou": {
    "target_forms": [
     "であろう"
+   ],
+   "sentence_prompts": [
+    "In an essay, predict that robots will do more jobs in the future.",
+    "In a report, say the new station will probably bring more tourists to the town.",
+    "In a speech, say that climate change will likely be the biggest problem of this century."
    ]
   },
   "n2-ageku": {
    "target_forms": [
-    "あげく"
+    "あげく",
+    "挙げ?句"
+   ],
+   "sentence_prompts": [
+    "Say that after arguing for hours, you and your friend still decided nothing.",
+    "Say that after queueing for two hours, the tickets sold out.",
+    "Say that after asking lots of people for directions, you still got lost."
    ]
   },
   "n2-sue-ni": {
    "target_forms": [
     "すえ",
     "末"
+   ],
+   "sentence_prompts": [
+    "Say that after thinking hard for weeks, you decided to change jobs.",
+    "Say that after years of hard work, your friend finally passed the exam.",
+    "Say that after much discussion, the family chose a name for the baby."
    ]
   },
   "n2-nu": {
@@ -2786,70 +3337,120 @@
     "知らん",
     "せぬ",
     "ぬ"
+   ],
+   "sentence_prompts": [
+    "Describe, in a dramatic style, an unexpected event on your trip.",
+    "Say, in a story-like style, that a stranger's dog followed you home.",
+    "Play a grumpy old man: say you don't know anything about it."
    ]
   },
   "n2-zaru-wo-enai": {
    "target_forms": [
-    "ざるをえなかった",
-    "ざるを得なかった",
-    "せざるをえない",
-    "せざるを得ない",
-    "ざるをえない",
-    "ざるを得ない"
+    "ざるを(得|え)"
+   ],
+   "sentence_prompts": [
+    "Say that because of the typhoon, the school had no choice but to close.",
+    "Say that since your boss asked, you have no choice but to work on Saturday.",
+    "Say that the trip was so expensive you had no choice but to give it up."
    ]
   },
   "n2-gatai": {
    "target_forms": [
-    "がたい"
+    "がたい",
+    "難い"
+   ],
+   "sentence_prompts": [
+    "Say that the news about your favourite band breaking up is hard to believe.",
+    "Say that what the politician did is unforgivable.",
+    "Say that the pain of losing your pet was hard to bear."
    ]
   },
   "n2-nagara-although": {
    "target_forms": [
     "ながら"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say your apartment is old but comfortable.",
+    "Say politely that, unfortunately, you can't come to the party.",
+    "Say that your friend knew the answer but didn't tell you."
+   ],
+   "accept_note": "Adding も (ながらも) makes the contrast even clearer."
   },
   "n2-ni-mo-kakawarazu": {
    "target_forms": [
-    "にもかかわらず"
+    "にもかかわらず",
+    "にも(関|拘)わらず"
+   ],
+   "sentence_prompts": [
+    "Say that despite the heavy snow, the train ran on time.",
+    "Say that even though it was a holiday, your father went to work.",
+    "Say that despite being warned, your friend went out in the storm."
    ]
   },
   "n2-ni-kakawarazu": {
    "target_forms": [
     "にかかわらず",
     "をとわず",
-    "を問わず"
-   ]
+    "を問わず",
+    "に(関|拘)わらず"
+   ],
+   "sentence_prompts": [
+    "Write a job ad saying anyone can apply, regardless of nationality.",
+    "Say that the shop is open every day, whatever the season.",
+    "Say that this sport is popular with men and women alike."
+   ],
+   "accept_note": "を問わず is the standard wording in job ads: 経験を問わず."
   },
   "n2-ni-kagirazu": {
    "target_forms": [
-    "にかぎって",
-    "にかぎらず",
-    "にかぎる",
-    "に限って",
-    "に限らず",
-    "に限る"
+    "に(限|かぎ)[らっるり]"
+   ],
+   "sentence_prompts": [
+    "Say that not only Tokyo but many Japanese cities are full of tourists.",
+    "Complain that the printer always breaks on the day you're busiest.",
+    "Say that on a cold night, nothing beats hot ramen."
    ]
   },
   "n2-dokoro-ka": {
    "target_forms": [
     "どころか",
     "どころ"
+   ],
+   "sentence_prompts": [
+    "Say that far from losing weight, you put on three kilos.",
+    "Say you can't even cook rice, let alone a full meal.",
+    "Say that instead of saying sorry, your brother started laughing."
    ]
   },
   "n2-mono-no": {
    "target_forms": [
     "ものの"
+   ],
+   "sentence_prompts": [
+    "Say you joined a gym but haven't gone once.",
+    "Say you've studied Japanese for years but still get nervous speaking it.",
+    "Say that the hotel was cheap, but it was clean."
    ]
   },
   "n2-kara-koso": {
    "target_forms": [
     "からこそ"
+   ],
+   "sentence_prompts": [
+    "Tell a friend it's precisely because you trust them that you're sharing a secret.",
+    "Say it's precisely because the exam is hard that passing it means so much.",
+    "Say it's precisely because you failed once that you know what to do now."
    ]
   },
   "n2-kara-to-itte": {
    "target_forms": [
-    "からといって",
+    "からと(いっ|言っ)て",
     "からって"
+   ],
+   "sentence_prompts": [
+    "Say that just because something is popular, it isn't necessarily good.",
+    "Tell a friend that being tired is no reason to skip class.",
+    "Say that just because someone is quiet doesn't mean they're unfriendly."
    ]
   },
   "n2-ue-de": {
@@ -2860,68 +3461,110 @@
     "上で",
     "上に",
     "上は"
-   ]
+   ],
+   "sentence_prompts": [
+    "Ask someone to read the contract carefully before signing it.",
+    "Say the room is small, and on top of that it's expensive.",
+    "Ask what's important when learning a new language."
+   ],
+   "accept_note": "上に only stacks points that pull the same way: good + good, or bad + bad."
   },
   "n2-ijou": {
    "target_forms": [
     "いじょう",
     "以上"
+   ],
+   "sentence_prompts": [
+    "Say that now you've signed up for the marathon, you have to finish it.",
+    "Say that as long as you're on the team, you should follow its rules.",
+    "Say that since you've decided to move to Japan, you'll learn the language properly."
    ]
   },
   "n2-shidai": {
    "target_forms": [
     "しだい",
     "次第"
-   ]
+   ],
+   "sentence_prompts": [
+    "Write to a customer that you'll call them as soon as the item arrives.",
+    "Ask a coworker to email you as soon as the meeting ends.",
+    "Say that the price depends on the size."
+   ],
+   "accept_note": "〜次第、ご連絡いたします is a set phrase in business emails."
   },
   "n2-ni-sai-shite": {
    "target_forms": [
-    "にあたって",
-    "にさいして",
-    "にあたり",
-    "に際して"
+    "に(際|さい)し",
+    "に(あ|当)た[っり]"
+   ],
+   "sentence_prompts": [
+    "Write a notice asking new employees to bring ID on their first day at the company.",
+    "Open a formal speech at the launch of a new store.",
+    "Write a notice asking guests to read the rules when they check in."
    ]
   },
   "n2-wo-megutte": {
    "target_forms": [
     "をめぐって",
     "をめぐる"
+   ],
+   "sentence_prompts": [
+    "Say the two brothers are fighting over their father's house.",
+    "Say there's a heated debate over the new tax.",
+    "Say that several cities competed over hosting the Olympics."
    ]
   },
   "n2-ni-motozuite": {
    "target_forms": [
-    "にもとづいた",
-    "にもとづいて",
-    "に基づいた",
-    "に基づいて",
-    "にそって",
-    "に沿って"
+    "に(基|もと)づ[いきく]",
+    "に(沿|そ)[っい]"
+   ],
+   "sentence_prompts": [
+    "Say that the film is based on a true story.",
+    "Say the teacher made the test based on the textbook.",
+    "Say you walked along the river to the station."
    ]
   },
   "n2-wo-hajime": {
    "target_forms": [
     "をはじめとして",
     "をはじめ"
+   ],
+   "sentence_prompts": [
+    "Say that many famous people, starting with the prime minister, came to the event.",
+    "Say that Japanese food, starting with ramen, is popular abroad.",
+    "Say that everyone in your family, starting with your grandmother, loves this show."
    ]
   },
   "n2-ni-oujite": {
    "target_forms": [
-    "におうじた",
-    "におうじて",
-    "に応じた",
-    "に応じて"
+    "に(応|おう)じ"
+   ],
+   "sentence_prompts": [
+    "Say that the price changes according to the size.",
+    "Say the teacher gives homework that matches each student's level.",
+    "Say you choose your clothes depending on the weather."
    ]
   },
   "n2-ni-kuwaete": {
    "target_forms": [
-    "にくわえて",
-    "はもちろん",
-    "に加えて"
+    "に(加|くわ)え",
+    "はもちろん"
+   ],
+   "sentence_prompts": [
+    "Say that on top of the rain, the train was late too.",
+    "Say the job pays well, and on top of that the hours are short.",
+    "Say that kids, of course, but adults too love this park."
    ]
   },
   "n2-nai-koto-ni-wa": {
    "target_forms": [
     "ないことには"
+   ],
+   "sentence_prompts": [
+    "Say you can't tell if a jacket fits unless you try it on.",
+    "Say the party can't start unless the host arrives.",
+    "Say that unless you save money, you can't travel abroad."
    ]
   },
   "n2-ka-no-you-ni": {
@@ -2929,6 +3572,11 @@
     "かのような",
     "かのように",
     "かのよう"
+   ],
+   "sentence_prompts": [
+    "Say your cat acts as if it owns the house.",
+    "Say he talked as if he were an expert, though he wasn't.",
+    "Say the room was so quiet it was as if no one lived there."
    ]
   },
   "n2-ni-suginai": {
@@ -2939,106 +3587,185 @@
     "に過ぎません",
     "にすぎない",
     "に過ぎない"
+   ],
+   "sentence_prompts": [
+    "Say that what you heard is only a rumour.",
+    "Say modestly that you're just a part-timer, so you can't decide.",
+    "Say the plan is nothing more than an idea for now."
    ]
   },
   "n2-bakari-ka": {
    "target_forms": [
     "ばかりでなく",
     "ばかりか"
+   ],
+   "sentence_prompts": [
+    "Say that not only did you miss the bus, but it started raining too.",
+    "Say your neighbour not only helped you move but even cooked you dinner.",
+    "Say this phone is not only expensive but also breaks easily."
    ]
   },
   "n2-koto-wa-nai": {
    "target_forms": [
     "ことはありません",
-    "ことはない"
+    "ことはない",
+    "ることない"
+   ],
+   "sentence_prompts": [
+    "Tell a nervous friend there's no need to worry about the interview.",
+    "Tell a coworker there's no need to apologise.",
+    "Tell your guest there's no need to bring anything."
    ]
   },
   "n2-osore-ga-aru": {
    "target_forms": [
-    "おそれがあります",
-    "恐れがあります",
-    "おそれがある",
-    "恐れがある"
+    "(おそれ|恐れ)[がも](ある|あり|あっ)"
+   ],
+   "sentence_prompts": [
+    "Write a weather warning saying heavy snow could stop the trains.",
+    "Warn that leaving the door unlocked could lead to a break-in.",
+    "Write a news line saying a big earthquake could hit this area."
    ]
   },
   "n2-you-ga-nai": {
    "target_forms": [
-    "ようがない"
+    "よう[がも](ない|なかった|ありません|なく)"
+   ],
+   "sentence_prompts": [
+    "Say you don't have their address, so there's no way to send the letter.",
+    "Say the view was so beautiful there's no way to describe it.",
+    "Say that without a key, there's no way to get into the house."
    ]
   },
   "n2-zu-ni-wa-irarenai": {
    "target_forms": [
-    "ずにはいられなかった",
-    "せずにはいられない",
-    "ないではいられない",
-    "ずにはいられない"
+    "ずにはいられ",
+    "ないではいられ"
+   ],
+   "sentence_prompts": [
+    "Say that when you see puppies, you can't help smiling.",
+    "Say you couldn't help laughing at your friend's joke.",
+    "Say you can't help worrying when your sister travels alone."
    ]
   },
   "n2-te-naranai": {
    "target_forms": [
     "でならない",
-    "ならない"
-   ]
+    "ならない",
+    "[てで]なりません",
+    "[てで]ならなかった"
+   ],
+   "sentence_prompts": [
+    "Say you're terribly worried about your exam results.",
+    "Say you can't shake the feeling that someone is watching you.",
+    "Say you're terribly sad that your best friend is moving away."
+   ],
+   "accept_note": "〜気がしてならない is one of the most natural uses."
   },
   "n2-kko-nai": {
    "target_forms": [
     "っこない"
+   ],
+   "sentence_prompts": [
+    "Tell a friend there's no way you can finish the report by tomorrow.",
+    "Tell a friend there's no way you'll ever win the lottery.",
+    "Tell a friend there's no way you'll make the last train now."
    ]
   },
   "n2-ni-kimatte-iru": {
    "target_forms": [
-    "にきまっている",
-    "に決まっている",
-    "にきまってる",
-    "に決まってる"
+    "に(決|き)まって"
+   ],
+   "sentence_prompts": [
+    "Tell a friend the lottery email is obviously a scam.",
+    "Say a taxi is obviously faster than walking.",
+    "Tell a friend that if they don't sleep, they're bound to be tired tomorrow."
    ]
   },
   "n2-mono-ga-aru": {
    "target_forms": [
-    "ものがある"
+    "ものが(ある|あり)"
+   ],
+   "sentence_prompts": [
+    "Say there's something moving about this old song.",
+    "Say there's something amazing about how fast your little brother learns.",
+    "Say there's something sad about leaving your hometown."
    ]
   },
   "n2-to-iu-mono-da": {
    "target_forms": [
     "というものじゃない",
     "というものではない",
-    "というもの"
+    "というもの",
+    "というもん",
+    "ってもん"
+   ],
+   "sentence_prompts": [
+    "Say that helping people in trouble is what kindness is all about.",
+    "Say that studying for long hours doesn't necessarily mean you'll pass.",
+    "Say that breaking a promise like that is simply rude."
    ]
   },
   "n2-nuku": {
    "target_forms": [
-    "ぬいた",
-    "ぬこう",
-    "抜いた",
-    "抜こう"
+    "抜[かきくけこい]",
+    "ぬ[かきくけこい]"
+   ],
+   "sentence_prompts": [
+    "Say you ran the marathon all the way to the finish.",
+    "Say you thought it through carefully before choosing your university.",
+    "Encourage a teammate to see the project through to the end."
    ]
   },
   "n2-te-koso": {
    "target_forms": [
-    "てこそ"
+    "[てで]こそ"
+   ],
+   "sentence_prompts": [
+    "Say that only by living abroad do you really learn a language.",
+    "Say a team only becomes strong by practising together.",
+    "Say that only by actually travelling there can you understand a country."
    ]
   },
   "n2-koto-dakara": {
    "target_forms": [
     "ことだから"
+   ],
+   "sentence_prompts": [
+    "Guess that your always-punctual friend has already arrived.",
+    "Guess that your forgetful dad will lose his glasses again.",
+    "Guess that your kind grandmother will forgive you."
    ]
   },
   "n2-ni-hoka-naranai": {
    "target_forms": [
-    "にほかなりません",
-    "にほかならない",
-    "に他なりません",
-    "に他ならない"
+    "に(ほか|他)な[らり]"
+   ],
+   "sentence_prompts": [
+    "Say this victory is nothing other than the result of the team's hard work.",
+    "Say she got the job precisely because she prepared so well.",
+    "Say his silence is nothing other than a sign of guilt."
    ]
   },
   "n2-mono-nara": {
    "target_forms": [
-    "ものなら"
+    "ものなら",
+    "もんなら"
+   ],
+   "sentence_prompts": [
+    "Say that if you could, you'd quit your job and travel the world.",
+    "Say that if you dare touch your sister's phone, she'll be furious.",
+    "Say that if you could go back in time, you'd redo high school."
    ]
   },
   "n2-koto-kara": {
    "target_forms": [
     "ことから"
+   ],
+   "sentence_prompts": [
+    "Say the street is called Sakura Street because many cherry trees grow there.",
+    "Say that since his shoes were wet, he must have walked in the rain.",
+    "Say the island is called Cat Island because it's shaped like a cat."
    ]
   },
   "n2-hanmen": {
@@ -3047,25 +3774,42 @@
     "はんめん",
     "一方",
     "反面"
+   ],
+   "sentence_prompts": [
+    "Say that city life is convenient, but on the other hand it's noisy.",
+    "Say your job is interesting, but on the other hand it's very tiring.",
+    "Compare: your older sister loves sports, whereas you prefer reading."
    ]
   },
   "n2-ni-hanshite": {
    "target_forms": [
-    "にはんして",
-    "にはんする",
-    "に反して",
-    "に反する"
+    "に(反|はん)[しす]"
+   ],
+   "sentence_prompts": [
+    "Say that, contrary to the forecast, it snowed all day.",
+    "Say that, against his parents' wishes, he became a musician.",
+    "Say that dumping rubbish here is against city rules."
    ]
   },
   "n2-ni-shiro": {
    "target_forms": [
     "にしろ",
     "にせよ"
+   ],
+   "sentence_prompts": [
+    "Say that whether you go or not, you should tell the host.",
+    "Say that even if you're tired, you should at least reply to messages.",
+    "Say that whatever the reason, being late twice is a problem."
    ]
   },
   "n2-tsuide-ni": {
    "target_forms": [
     "ついでに"
+   ],
+   "sentence_prompts": [
+    "Say that while you were at the station, you also bought a train pass.",
+    "Ask a family member to buy eggs too while they're at the supermarket.",
+    "Say that while walking the dog, you posted a letter."
    ]
   },
   "n2-mono-dakara": {
@@ -3075,22 +3819,42 @@
     "もんだから",
     "もので",
     "もんで"
+   ],
+   "sentence_prompts": [
+    "Apologise to your teacher for being late because the train stopped.",
+    "Explain to a friend that you ate the whole cake because it was so good.",
+    "Explain to your boss that you missed the call because your phone was on silent."
    ]
   },
   "n2-koto-ni": {
    "target_forms": [
     "ことに"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that, unfortunately, the concert was cancelled.",
+    "Say that, to your surprise, your little brother cleaned his room.",
+    "Say that, to your delight, you won a free trip."
+   ],
+   "accept_note": "Handy openers: 残念なことに, 驚いたことに, 幸いなことに, 困ったことに."
   },
   "n2-te-hajimete": {
    "target_forms": [
-    "てはじめて",
-    "て初めて"
+    "[てで](はじめて|初めて)"
+   ],
+   "sentence_prompts": [
+    "Say that only after living alone did you see how hard your mother worked.",
+    "Say you only noticed your mistake after your boss pointed it out.",
+    "Say you only learned how hard teaching is after becoming a teacher."
    ]
   },
   "n2-ta-tokoro-de": {
    "target_forms": [
     "ところで"
+   ],
+   "sentence_prompts": [
+    "Tell a friend that even if they call him now, he won't answer.",
+    "Say that no matter how much you complain, nothing will change.",
+    "Say that even if you buy an expensive bag, no one will notice."
    ]
   },
   "n2-mono-ka": {
@@ -3098,21 +3862,33 @@
     "ものですか",
     "ものか",
     "もんか"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say you'll never go back to that rude shop.",
+    "Say angrily that you won't lose to your rival.",
+    "Say there's no way you'd believe his excuses."
+   ],
+   "accept_note": "Say it with falling intonation: it's a refusal, not a question."
   },
   "n2-wo-kikkake-ni": {
    "target_forms": [
-    "をきっかけにして",
-    "がきっかけで",
-    "をきっかけに"
+    "[をが]きっかけ",
+    "を契機に"
+   ],
+   "sentence_prompts": [
+    "Say a trip to Kyoto got you interested in Japanese history.",
+    "Say you started running after your doctor's warning.",
+    "Say a friend's advice was what got you started learning Japanese."
    ]
   },
   "n2-wo-chuushin-ni": {
    "target_forms": [
-    "をちゅうしんとした",
-    "をちゅうしんに",
-    "を中心とした",
-    "を中心に"
+    "を(中心|ちゅうしん)(に|と)"
+   ],
+   "sentence_prompts": [
+    "Say this game is popular mainly among high-school students.",
+    "Say today's lesson will focus on kanji.",
+    "Say the town grew up around the castle."
    ]
   },
   "n2-ni-watatte": {
@@ -3120,6 +3896,11 @@
     "にわたって",
     "にわたり",
     "にわたる"
+   ],
+   "sentence_prompts": [
+    "Say the festival lasts for a whole week.",
+    "Say that heavy rain fell across the whole region for two days.",
+    "Say your grandfather worked at the same company for forty years."
    ]
   },
   "n2-wo-tsuujite": {
@@ -3128,12 +3909,21 @@
     "をとおして",
     "を通して",
     "を通じて"
+   ],
+   "sentence_prompts": [
+    "Say you met your partner through a dating app.",
+    "Say this island is warm all year round.",
+    "Say you learned a lot through your part-time job."
    ]
   },
   "n2-to-iu-yori": {
    "target_forms": [
-    "っていうより",
-    "というより"
+    "(と|って)(いう|言う)より"
+   ],
+   "sentence_prompts": [
+    "Say it's not so much cold today as freezing.",
+    "Say your teacher is more like a friend than a teacher.",
+    "Say you're not angry so much as disappointed."
    ]
   },
   "n2-ni-tomonatte": {
@@ -3144,12 +3934,22 @@
     "に伴って",
     "に伴い",
     "に伴う"
+   ],
+   "sentence_prompts": [
+    "Say that as the population ages, more hospitals are needed.",
+    "Write a notice saying all flights are cancelled because of the typhoon.",
+    "Say that as technology develops, our jobs are changing."
    ]
   },
   "n2-amari": {
    "target_forms": [
     "あまりに",
     "あまり"
+   ],
+   "sentence_prompts": [
+    "Say you were so happy you jumped up and down.",
+    "Say you worried so much you couldn't eat.",
+    "Say you were so surprised you dropped your cup."
    ]
   },
   "n2-ni-sakidatte": {
@@ -3160,6 +3960,11 @@
     "に先立って",
     "に先立ち",
     "に先立つ"
+   ],
+   "sentence_prompts": [
+    "Write a notice saying there will be a short talk before the concert.",
+    "Write that the guide will explain the schedule before the tour.",
+    "Write a notice asking passengers to check their tickets before departure."
    ]
   },
   "n2-wo-komete": {
@@ -3168,6 +3973,11 @@
     "をこめて",
     "を込めた",
     "を込めて"
+   ],
+   "sentence_prompts": [
+    "Say you cooked dinner for your mother with love.",
+    "Say the students sang with all their hearts at graduation.",
+    "Say you made a present for your teacher, full of gratitude."
    ]
   },
   "n2-wa-tomokaku": {
@@ -3176,27 +3986,44 @@
     "ならともかく",
     "はさておき",
     "はともかく"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that never mind the looks, this car is very reliable.",
+    "Say that the price aside, the design is great.",
+    "In a meeting, put the small talk aside and move to the main topic."
+   ],
+   "accept_note": "冗談はさておき is a handy way to get back to business."
   },
   "n2-nuki-de": {
    "target_forms": [
-    "をぬきにしては",
-    "を抜きにしては",
-    "ぬきにして",
-    "抜きにして",
-    "ぬきで",
-    "抜きで"
-   ]
+    "(抜|ぬ)き[でにの]"
+   ],
+   "sentence_prompts": [
+    "Order a burger without onions.",
+    "Say you skipped lunch and worked all afternoon.",
+    "Say a picnic without your best friend wouldn't be any fun."
+   ],
+   "accept_note": "冗談抜きで means \"seriously, no joke\"."
   },
   "n2-you-de-wa": {
    "target_forms": [
     "ようじゃ",
     "ようでは"
+   ],
+   "sentence_prompts": [
+    "Tell a new coworker that if they can't use email, they won't last in this job.",
+    "Say that if you get tired after a short walk, you can't climb Mt Fuji.",
+    "Say that if you can't get up at five, you can't work at a bakery."
    ]
   },
   "n2-koto-ka": {
    "target_forms": [
     "ことか"
+   ],
+   "sentence_prompts": [
+    "Exclaim how many times you've told your little brother to tidy his room.",
+    "Say how happy you were when your old friend visited.",
+    "Say how much you've missed home this year."
    ]
   },
   "n2-ni-shite-mireba": {
@@ -3204,11 +4031,21 @@
     "にしてみれば",
     "にしたら",
     "にすれば"
+   ],
+   "sentence_prompts": [
+    "Say that from the teacher's point of view, phones in class are annoying.",
+    "Say that from your dog's point of view, a whole day alone must be boring.",
+    "Say that from a tourist's point of view, Tokyo's trains are confusing."
    ]
   },
   "n2-ni-kakete-wa": {
    "target_forms": [
     "にかけては"
+   ],
+   "sentence_prompts": [
+    "Say that when it comes to singing, no one in your class beats your friend.",
+    "Say that when it comes to remembering names, you're confident.",
+    "Say your grandfather is an expert when it comes to fishing."
    ]
   },
   "n2-kara-suru-to": {
@@ -3216,22 +4053,42 @@
     "からすると",
     "からすれば",
     "からして"
+   ],
+   "sentence_prompts": [
+    "Judging from the dark clouds, say it will probably rain.",
+    "Say that from a child's point of view, the rule might seem unfair.",
+    "Say that even the poster makes the film look scary."
    ]
   },
   "n2-jou": {
    "target_forms": [
     "じょう",
     "上"
+   ],
+   "sentence_prompts": [
+    "Say you left the club for health reasons.",
+    "Say that, from experience, mornings are the best time to study.",
+    "Say that because of your position at work, you can't comment."
    ]
   },
   "n2-ge": {
    "target_forms": [
     "げ"
+   ],
+   "sentence_prompts": [
+    "Describe a child in the park who looks lonely.",
+    "Say the new student looked anxious on the first day.",
+    "Say the old couple were chatting happily on the bench."
    ]
   },
   "n2-koto-naku": {
    "target_forms": [
     "ことなく"
+   ],
+   "sentence_prompts": [
+    "Say the shop has stayed open for 100 years without ever closing.",
+    "Say she kept practising without ever giving up.",
+    "Say he finished the race without stopping once."
    ]
   },
   "n2-ni-soui-nai": {
@@ -3240,106 +4097,207 @@
     "相違ありません",
     "にそういない",
     "に相違ない"
+   ],
+   "sentence_prompts": [
+    "In a formal report, say the fire must have started in the kitchen.",
+    "Write formally that this painting must be by a famous artist.",
+    "Write formally that this letter must be from the same person."
    ]
   },
   "n2-to-ieba": {
    "target_forms": [
-    "といったら",
-    "というと",
-    "といえば"
+    "(と|って)(いえば|言えば|いうと|言うと|いったら|言ったら)"
+   ],
+   "sentence_prompts": [
+    "Say what food first comes to mind when you think of summer.",
+    "Your friend mentions Kyoto. Bring up the temple trip you took there.",
+    "Say what people first think of when they hear \"Hokkaido\"."
    ]
   },
   "n1-beku": {
    "target_forms": [
     "べく"
-   ]
+   ],
+   "sentence_prompts": [
+    "Write a news-style sentence: a company built a new factory to increase production.",
+    "Say, in a formal style, that someone moved to Tokyo to pursue their dream.",
+    "Write that the police began a search in order to find a missing child."
+   ],
+   "accept_note": "する usually becomes すべく, as in 実現すべく."
   },
   "n1-bekarazu": {
    "target_forms": [
     "べからざる",
     "べからず"
+   ],
+   "sentence_prompts": [
+    "Write a stern, old-style sign forbidding photos inside a temple.",
+    "Write an old-fashioned school rule telling students not to run in the corridor.",
+    "Write formally that electricity is indispensable to modern life."
    ]
   },
   "n1-sura": {
    "target_forms": [
     "ですら",
     "すら"
+   ],
+   "sentence_prompts": [
+    "Say you were so tired you couldn't even take a bath.",
+    "Say that even a famous doctor couldn't find the cause of an illness.",
+    "Say that you've never even been to the next town."
    ]
   },
   "n1-meku": {
    "target_forms": [
     "めいた",
-    "めいて"
-   ]
+    "めいて",
+    "めく",
+    "めき"
+   ],
+   "sentence_prompts": [
+    "Say that the weather has started to feel like autumn.",
+    "Describe a stranger with a mysterious smile.",
+    "Say that a message from a friend had a slightly secretive tone."
+   ],
+   "accept_note": "めいた + noun is the most common form: 謎めいた笑み."
   },
   "n1-kirai-ga-aru": {
    "target_forms": [
     "きらいがある"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that your boss tends to decide things without listening to others.",
+    "Say that people today tend to rely too much on their phones.",
+    "Say that a friend tends to put things off until the last minute."
+   ],
+   "accept_note": "Write it in hiragana; the kanji 嫌い isn't used here."
   },
   "n1-karou": {
    "target_forms": [
     "かろう"
+   ],
+   "sentence_prompts": [
+    "In an old-fashioned style, say how painful it must be for someone who lost their pet.",
+    "Say you'll go running every morning, whether it's hot or cold.",
+    "In a samurai-drama tone, tell someone their plan is good."
    ]
   },
   "n1-mamire": {
    "target_forms": [
     "まみれ"
+   ],
+   "sentence_prompts": [
+    "Describe your clothes after a long run in the summer heat.",
+    "Describe a dog after playing in a muddy field.",
+    "Describe an old box you found in the attic, covered in dust."
    ]
   },
   "n1-zukume": {
    "target_forms": [
     "ずくめ",
     "づくめ"
+   ],
+   "sentence_prompts": [
+    "Describe a mysterious visitor dressed all in black.",
+    "Say that this month has been full of nothing but good news.",
+    "Complain that your dormitory is nothing but rules."
    ]
   },
   "n1-ga-hayai-ka": {
    "target_forms": [
     "がはやいか",
     "が早いか"
+   ],
+   "sentence_prompts": [
+    "Say that the cat ran out the moment the door opened.",
+    "Say that a singer's tickets sold out the moment sales began.",
+    "Say that the students started chatting the moment the teacher left."
    ]
   },
   "n1-ya-inaya": {
    "target_forms": [
     "やいなや",
     "や否や"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that the dog started barking the moment it saw its owner.",
+    "Say that a man left the room as soon as the meeting ended.",
+    "Say that your father fell asleep the moment he lay down."
+   ],
+   "accept_note": "否や is read いなや; や on its own is an even shorter literary version."
   },
   "n1-sobakara": {
    "target_forms": [
     "そばから"
+   ],
+   "sentence_prompts": [
+    "Complain that your little brother eats the snacks as soon as you buy them.",
+    "Say that you forget people's names as soon as you hear them.",
+    "Say that the garden fills with leaves again as soon as you sweep it."
    ]
   },
   "n1-omoikiya": {
    "target_forms": [
     "とおもいきや",
     "と思いきや"
+   ],
+   "sentence_prompts": [
+    "Say you thought a restaurant would be empty, but it was packed.",
+    "Say you expected your friend to be late, but she arrived first.",
+    "Say you thought you'd lost your wallet, but it was in your bag."
    ]
   },
   "n1-gatera": {
    "target_forms": [
     "がてら"
+   ],
+   "sentence_prompts": [
+    "Say you walked the dog and bought a newspaper on the way.",
+    "Say you went to see the cherry blossoms and had lunch by the river while you were out.",
+    "Say you visited your old school while sightseeing in your hometown."
    ]
   },
   "n1-n-bakari": {
    "target_forms": [
     "んばかり"
-   ]
+   ],
+   "sentence_prompts": [
+    "Describe a child who looks about to burst into tears after dropping an ice cream.",
+    "Describe a fan who was so excited she almost jumped.",
+    "Describe a stadium after a goal, with cheers loud enough to shake it."
+   ],
+   "accept_note": "Set phrases like 割れんばかりの拍手 and あふれんばかりの笑顔 are worth learning whole."
   },
   "n1-wa-oroka": {
    "target_forms": [
     "はおろか"
+   ],
+   "sentence_prompts": [
+    "Say you don't even have time for lunch, let alone a holiday.",
+    "Say your grandfather can't even send an email, let alone use social media.",
+    "Say you can't even read a menu in Chinese, let alone a newspaper."
    ]
   },
   "n1-wo-motte": {
    "target_forms": [
     "をもちまして",
     "をもって"
-   ]
+   ],
+   "sentence_prompts": [
+    "Write a shop notice saying it will close for good at the end of this month.",
+    "Write formally that the winners will be told by email.",
+    "Write that someone learned the danger of the sea through personal experience."
+   ],
+   "accept_note": "In announcements, をもちまして is even more polite."
   },
   "n1-nara-dewa": {
    "target_forms": [
     "ならでは"
+   ],
+   "sentence_prompts": [
+    "Recommend a dish you can only eat in Hokkaido.",
+    "Praise a small family hotel for a warm service only a small place can offer.",
+    "Talk about a festival that only your town has."
    ]
   },
   "n1-ni-itatte": {
@@ -3352,6 +4310,11 @@
     "に至っても",
     "に至るまで",
     "に至って"
+   ],
+   "sentence_prompts": [
+    "Say that the company only apologised once the problem made the front page.",
+    "Say that the shop sells everything from food right down to furniture.",
+    "Say your whole family loves sport, and your grandmother, for one, jogs every morning."
    ]
   },
   "n1-wo-kawakiri-ni": {
@@ -3360,53 +4323,85 @@
     "を皮切りとして",
     "をかわきりに",
     "を皮切りに"
+   ],
+   "sentence_prompts": [
+    "Say that a band's world tour starts in London and then moves to other cities.",
+    "Say that after one customer complained, many others followed.",
+    "Say that a café chain opened in Osaka first and then spread across Japan."
    ]
   },
   "n1-wo-yoso-ni": {
    "target_forms": [
     "をよそに"
+   ],
+   "sentence_prompts": [
+    "Say that a company raised its prices despite customers' complaints.",
+    "Say that a singer quit her group despite her fans' expectations.",
+    "Say that your friend went climbing alone, ignoring his family's worries."
    ]
   },
   "n1-tomo-naru-to": {
    "target_forms": [
     "ともなると",
     "ともなれば"
+   ],
+   "sentence_prompts": [
+    "Say that once you're a company president, you rarely get a day off.",
+    "Say that come August, this beach is full of tourists.",
+    "Say that once you're in your last year of high school, you have to study seriously."
    ]
   },
   "n1-taru-mono": {
    "target_forms": [
     "たるもの"
+   ],
+   "sentence_prompts": [
+    "Write a stern line about what a police officer must always do.",
+    "Say that a captain must never abandon the team.",
+    "Write about what a true professional must never do."
    ]
   },
   "n1-to-atte": {
    "target_forms": [
     "とあって"
+   ],
+   "sentence_prompts": [
+    "Say that because it was the first snow of the year, the ski slopes were crowded.",
+    "Say that since a popular actor was appearing, the cinema was full.",
+    "Say that because it was her first job interview, she couldn't sleep."
    ]
   },
   "n1-zu-ni-wa-okanai": {
    "target_forms": [
-    "ないではおかない",
-    "ずにはおかない"
-   ]
+    "ないではお[かき]",
+    "ずにはお[かき]"
+   ],
+   "sentence_prompts": [
+    "Say that this novel will surely make its readers cry.",
+    "Say that the detective is determined to find the truth.",
+    "Say that the new law is bound to cause arguments."
+   ],
+   "accept_note": "With a causative verb (感動させる, 考えさせる), ずにはおかない sounds especially natural."
   },
   "n1-zu-ni-wa-sumanai": {
    "target_forms": [
-    "せずにはすまない",
-    "せずには済まない",
-    "ないではすまない",
-    "ないでは済まない",
-    "ずにはすまない",
-    "ずには済まない",
-    "ではすまない",
-    "では済まない"
+    "ずには(済|す)(ま|みま)",
+    "では(済|す)(ま|みま)"
+   ],
+   "sentence_prompts": [
+    "Say that since you lost a friend's book, you'll have to buy a new one.",
+    "Say that after such a big mistake, the manager can't avoid explaining it to the client.",
+    "Say that this time, an apology alone won't be enough."
    ]
   },
   "n1-wo-kinjienai": {
    "target_forms": [
-    "をきんじえなかった",
-    "を禁じ得なかった",
-    "をきんじえない",
-    "を禁じ得ない"
+    "を(禁|きん)じ(得|え)"
+   ],
+   "sentence_prompts": [
+    "Write formally that you couldn't hold back tears during a friend's wedding speech.",
+    "Write that you can't help feeling angry at a company's lies.",
+    "Write that you feel deep sympathy for people who lost their homes."
    ]
   },
   "n1-te-yamanai": {
@@ -3414,7 +4409,13 @@
     "やまなかった",
     "やみません",
     "やまない"
-   ]
+   ],
+   "sentence_prompts": [
+    "End a formal letter by wishing the reader success.",
+    "Write that you sincerely hope for the team's victory.",
+    "Write that a writer loved his hometown all his life."
+   ],
+   "accept_note": "〜てやみません is a classic way to close a formal letter or speech."
   },
   "n1-kiwamarinai": {
    "target_forms": [
@@ -3422,29 +4423,55 @@
     "極まりない",
     "きわまる",
     "極まる"
+   ],
+   "sentence_prompts": [
+    "Say that driving on icy roads is extremely dangerous.",
+    "Say that a late-night phone call from a stranger was a terrible nuisance.",
+    "Write that a company's response to complaints was utterly irresponsible."
    ]
   },
   "n1-n-ga-tame": {
    "target_forms": [
     "んがため"
+   ],
+   "sentence_prompts": [
+    "Write that an athlete trained day and night in order to win a gold medal.",
+    "Write that a scientist risked everything to prove her theory.",
+    "Write that a man worked three jobs in order to support his family."
    ]
   },
   "n1-nari": {
    "target_forms": [
-    "なり"
+    "[うくぐすつぬぶむる]なり(?!ま)"
+   ],
+   "sentence_prompts": [
+    "Say that your brother ran to the fridge the moment he got home.",
+    "Say that a customer started shouting as soon as he came into the shop.",
+    "Say that your friend burst out laughing as soon as she saw your new haircut."
    ]
   },
   "n1-nari-ni": {
    "target_forms": [
     "なりに",
     "なりの"
+   ],
+   "sentence_prompts": [
+    "Say that you tried your best in your own way, even if the result was bad.",
+    "Say that a small town has its own kind of charm.",
+    "Say that teenagers have their own worries too."
    ]
   },
   "n1-made-mo-nai": {
    "target_forms": [
-    "までもない",
-    "までもなく"
-   ]
+    "までもな",
+    "までもありません"
+   ],
+   "sentence_prompts": [
+    "Say there's no need to call a taxi because the station is close.",
+    "Say that, needless to say, safety comes first.",
+    "Say the answer is so obvious there's no need to check."
+   ],
+   "accept_note": "言うまでもなく (needless to say) is the form you'll meet most."
   },
   "n1-ni-taru": {
    "target_forms": [
@@ -3454,65 +4481,117 @@
     "に足りない",
     "にたる",
     "に足る"
+   ],
+   "sentence_prompts": [
+    "Say that a report contains data you can rely on.",
+    "Say that a rival team is nothing to be afraid of.",
+    "Say that a complaint you received was a trivial matter."
    ]
   },
   "n1-de-wa-arumaishi": {
    "target_forms": [
     "じゃあるまいし",
     "ではあるまいし"
-   ]
+   ],
+   "sentence_prompts": [
+    "Tell your mother you're not a child, so you can cook for yourself.",
+    "Tell a friend it's not the end of the world, so there's no need to worry so much.",
+    "Tell a coworker you're not a robot, so you need a break."
+   ],
+   "accept_note": "じゃあるまいし is the form you'll hear most in conversation."
   },
   "n1-to-bakari-ni": {
    "target_forms": [
     "とばかりに"
+   ],
+   "sentence_prompts": [
+    "Describe a dog that brought its lead as if to say \"let's go for a walk\".",
+    "Describe a boss who looked at his watch as if to say \"you're late\".",
+    "Describe a player who seized the chance and attacked."
    ]
   },
   "n1-mono-wo": {
    "target_forms": [
-    "ものを"
+    "ものを([。、！？!?…]|$)"
+   ],
+   "sentence_prompts": [
+    "Say that if you'd only asked, I would have lent you the money.",
+    "Say that if he'd just apologised, his girlfriend would have forgiven him.",
+    "Say that if you'd checked the weather, you wouldn't have got wet."
    ]
   },
   "n1-wo-yogi-naku": {
    "target_forms": [
-    "をよぎなくされた",
-    "をよぎなくされて",
-    "を余儀なくされた",
-    "を余儀なくされて"
+    "を(余儀|よぎ)なく"
+   ],
+   "sentence_prompts": [
+    "Write, news-style, that a train line had to stop running because of heavy snow.",
+    "Write that a factory was forced to close because of the recession.",
+    "Write that a player had to retire because of an injury."
    ]
   },
   "n1-to-iedomo": {
    "target_forms": [
     "といえども",
     "とはいえ"
+   ],
+   "sentence_prompts": [
+    "Say that even a champion makes mistakes sometimes.",
+    "Say that although it's a holiday, you still have to work.",
+    "Say that even the company president must follow the rules."
    ]
   },
   "n1-de-are": {
    "target_forms": [
-    "であろうと",
-    "であれ"
+    "であれ",
+    "であろう[とが]"
+   ],
+   "sentence_prompts": [
+    "Say that whoever the customer is, you should treat them politely.",
+    "Say that whether it's a weekday or the weekend, the shop is always busy.",
+    "Say that whoever wins, it will be a great match."
    ]
   },
   "n1-zujimai": {
    "target_forms": [
     "せずじまい",
     "ずじまい"
+   ],
+   "sentence_prompts": [
+    "Say you never got to see the cherry blossoms this year.",
+    "Say you left Japan without ever trying natto.",
+    "Say you never found out who sent you the flowers."
    ]
   },
   "n1-beku-mo-nai": {
    "target_forms": [
     "べくもなかった",
     "べくもない"
+   ],
+   "sentence_prompts": [
+    "Say that a beginner could never hope to beat the champion.",
+    "Say that as a child, you had no way of knowing your parents' worries.",
+    "Say that a handmade bag is beyond comparison with a cheap copy."
    ]
   },
   "n1-ni-koshita-koto-wa-nai": {
    "target_forms": [
-    "にこしたことはない",
-    "に越したことはない"
+    "に(越|こ)したことは"
+   ],
+   "sentence_prompts": [
+    "Advise someone that arriving early for an interview is always best.",
+    "Say that it's best to keep spare batteries in case of a disaster.",
+    "Say that the quieter a hotel room is, the better."
    ]
   },
   "n1-wo-mono-tomo-sezu": {
    "target_forms": [
     "をものともせず"
+   ],
+   "sentence_prompts": [
+    "Describe a climber who reached the top despite a snowstorm.",
+    "Describe a young woman who started a business despite everyone's doubts.",
+    "Describe a runner who finished a race undaunted by a leg injury."
    ]
   },
   "n1-ga-saigo": {
@@ -3521,13 +4600,25 @@
     "らさいご",
     "が最後",
     "ら最後"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that once your sister starts talking on the phone, she won't stop for hours.",
+    "Say that once you get under a warm kotatsu, you can't get out.",
+    "Say that once you miss this train, there isn't another one until morning."
+   ],
+   "accept_note": "In speech, たら最後 is more common: 始めたら最後."
   },
   "n1-kiri": {
    "target_forms": [
     "っきり",
     "きり"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say a friend borrowed your book a year ago and never gave it back.",
+    "Say you want to spend the weekend alone with your partner, just the two of you.",
+    "Say this is the last time you'll lend him money."
+   ],
+   "accept_note": "In casual speech, っきり is common: 二人っきり, これっきり."
   },
   "n1-ikan": {
    "target_forms": [
@@ -3536,21 +4627,31 @@
     "いかんによらず",
     "いかんでは",
     "いかんで"
+   ],
+   "sentence_prompts": [
+    "Write that the tour may be cancelled depending on the weather.",
+    "Write a formal notice saying anyone can apply, regardless of age.",
+    "Write that your pay will change depending on your results."
    ]
   },
   "n1-ni-kakotsukete": {
    "target_forms": [
     "にかこつけて"
+   ],
+   "sentence_prompts": [
+    "Say your coworker used a cold as an excuse to skip the party.",
+    "Say someone used a business trip to Hawaii as an excuse for a holiday.",
+    "Say you used your exams as an excuse not to clean your room."
    ]
   },
   "n1-ni-taenai": {
    "target_forms": [
-    "にたえません",
-    "に堪えません",
-    "にたえない",
-    "に堪えない",
-    "にたえる",
-    "に堪える"
+    "に(堪|た)え"
+   ],
+   "sentence_prompts": [
+    "Say that a scene in a war film was too cruel to watch.",
+    "Write a formal thank-you saying you are deeply grateful for everyone's kindness.",
+    "Say that an amateur's painting is good enough to be shown in a gallery."
    ]
   },
   "n1-ni-soku-shite": {
@@ -3559,11 +4660,21 @@
     "にそくして",
     "に即した",
     "に即して"
+   ],
+   "sentence_prompts": [
+    "Write that the city needs a plan that fits the needs of its elderly residents.",
+    "Write that teachers should teach in line with each student's level.",
+    "Write that a school changed its rules to suit the times."
    ]
   },
   "n1-katagata": {
    "target_forms": [
     "かたがた"
+   ],
+   "sentence_prompts": [
+    "Write that you visited a client to say hello and to thank them.",
+    "Begin a letter saying you are writing both to report your news and to thank the reader.",
+    "Write that you visited a sick colleague, partly to wish her well."
    ]
   },
   "n1-nagara-ni": {
@@ -3571,48 +4682,94 @@
     "ながらにして",
     "ながらに",
     "ながらの"
+   ],
+   "sentence_prompts": [
+    "Describe a street of old wooden houses that hasn't changed since long ago.",
+    "Describe a girl telling her story through her tears.",
+    "Say that with online classes you can study at a university without leaving home."
    ]
   },
   "n1-to-mo-naku": {
    "target_forms": [
     "ともなしに",
     "ともなく"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say you were idly listening to the radio while cooking.",
+    "Say that the smell of curry drifted in from somewhere.",
+    "Say that people started singing, without anyone in particular starting it."
+   ],
+   "accept_note": "Repeating the verb is typical: 見るともなく見る."
   },
   "n1-to-areba": {
    "target_forms": [
     "とあれば"
+   ],
+   "sentence_prompts": [
+    "Say that if it's for your family, you'd work any number of hours.",
+    "Say that if it's a free concert, you'd happily queue for hours.",
+    "Say that if necessary, you'll come in on Sunday."
    ]
   },
   "n1-nara-iza-shirazu": {
    "target_forms": [
-    "ならいざしらず",
-    "はいざしらず"
+    "(なら|は)いざ(しら|知ら)ず"
+   ],
+   "sentence_prompts": [
+    "Say it'd be one thing for a new employee, but a manager shouldn't make that mistake.",
+    "Say this noise might be fine at the weekend, but not on a weekday night.",
+    "Say things may have been different in the old days, but now everyone needs a phone."
    ]
   },
   "n1-wo-oite": {
    "target_forms": [
     "をおいて"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that no one but her can lead this project.",
+    "Say that if you want the freshest sushi, there's nowhere but this fish market.",
+    "Say that only your grandmother can make this dish."
+   ],
+   "accept_note": "ほかに is optional but common: 彼をおいてほかにいない."
   },
   "n1-ni-hikikae": {
    "target_forms": [
     "にひきかえ"
+   ],
+   "sentence_prompts": [
+    "Say that unlike your hard-working sister, you're lazy.",
+    "Say that unlike the noisy city, your hometown is very quiet.",
+    "Say that unlike in the last game, the team played really well today."
    ]
   },
   "n1-majiki": {
    "target_forms": [
     "まじき"
+   ],
+   "sentence_prompts": [
+    "Say that a doctor sharing patients' secrets is unacceptable for a doctor.",
+    "Write that a politician's lie was unforgivable for someone in his position.",
+    "Say that a police officer driving drunk is unthinkable."
    ]
   },
   "n1-te-kara-to-iu-mono": {
    "target_forms": [
     "からというもの"
+   ],
+   "sentence_prompts": [
+    "Say that ever since you got a dog, you go for a walk every day.",
+    "Say that ever since you moved to the countryside, you sleep better.",
+    "Say that ever since your friend started her new job, she's always busy."
    ]
   },
   "n1-tomo-arou": {
    "target_forms": [
     "ともあろう"
+   ],
+   "sentence_prompts": [
+    "Express shock that a famous chef served old fish.",
+    "Express shock that a bank, of all places, lost its customers' money.",
+    "Express surprise that a judge told a lie."
    ]
   },
   "n1-kara-aru": {
@@ -3620,33 +4777,65 @@
     "からある",
     "からする",
     "からの"
+   ],
+   "sentence_prompts": [
+    "Say a fisherman caught a fish weighing at least 30 kilos.",
+    "Say a famous artist's painting costs at least ten million yen.",
+    "Say that 50,000 or more people came to the festival."
    ]
   },
   "n1-to-wa": {
    "target_forms": [
     "とは"
+   ],
+   "sentence_prompts": [
+    "Express your shock that your quiet classmate became a famous singer.",
+    "Say you never imagined the test would be this easy.",
+    "Express surprise at running into your teacher at a rock concert."
    ]
   },
   "n1-dani": {
    "target_forms": [
     "だに"
+   ],
+   "sentence_prompts": [
+    "Say that it's frightening even to imagine losing your job.",
+    "Say that you never even dreamed you'd live abroad.",
+    "Say that the guard stood without moving a muscle."
    ]
   },
   "n1-to-kitara": {
    "target_forms": [
     "ときたら"
+   ],
+   "sentence_prompts": [
+    "Complain about a roommate who never washes the dishes.",
+    "Complain about a train line that's always late.",
+    "Complain about your dog, which chews everything."
    ]
   },
   "n1-no-itari": {
    "target_forms": [
     "のいたり",
     "の至り"
-   ]
+   ],
+   "sentence_prompts": [
+    "In a speech, say that being invited here today is a great honour.",
+    "Apologise very formally for causing so much trouble.",
+    "Say that you dyed your hair green in your youthful folly."
+   ],
+   "accept_note": "若気の至り is the one everyday use, said with a wry smile about your younger self."
   },
   "n1-ni-shite": {
    "target_forms": [
     "にして"
-   ]
+   ],
+   "sentence_prompts": [
+    "Say that a writer won her first prize at the age of eighty.",
+    "Say that only a master chef could make a dish like this.",
+    "Say that the house burned down in an instant."
+   ],
+   "accept_note": "With はじめて, 〜にしてはじめて means \"only when (someone or something) …\"."
   }
  }
 }
