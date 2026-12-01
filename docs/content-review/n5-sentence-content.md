@@ -185,3 +185,23 @@ Prompts (•) and the accept note (✓, if any), then the hints by error type.
 | `n5-ta-hou-ga-ii` | 〜たほうがいい | • Give advice to a friend who has a cold.<br>• Advise someone to take an umbrella.<br>• Advise someone not to push themselves too hard.<br>✓ *Adding よ makes advice sound caring.* | **connection**: Use the た-form + ほうがいいです (寝たほうがいい), or the ない-form for "better not" (しないほうがいい). Not なかったほうがいい.<br>**meaning**: たほうがいい is advice: "you'd better". It is fairly direct, so take care with superiors. |
 | `n5-nakereba` | 〜なければなりません | • Say what time you have to get up tomorrow.<br>• Say you have to take medicine.<br>• Say what you have to do tonight. | **connection**: Take the ない-form, drop the い, and add ければなりません: 行かない → 行かなければなりません.<br>**meaning**: なければなりません is "must, have to", usually because of rules or circumstances.<br>**lookalike**: なくてもいい means "don't have to"; なければなりません means "must". Here the point is なければなりません. |
 | `n5-nakute-mo-ii` | 〜なくてもいい | • Tell someone they don't have to come tomorrow.<br>• Ask if you need to take off your shoes.<br>• Tell someone there's no need to hurry. | **connection**: Take the ない-form, change い to くて, and add もいい: 行かない → 行かなくてもいいです. Not ないでもいい.<br>**meaning**: なくてもいい says something isn't necessary: "don't have to". It doesn't forbid anything; "must not" is てはいけません. |
+
+## C2 corruption rules
+
+Rules for all 96 N5 points (task C2, spec §7.3, §7.4 D4). Rule counts: connection 50 (39 points), lookalike 57 (24 points: 38 with error type connection, 16 lookalike, 3 meaning), drop 26 (11 points), particle 12 (12 points), register 11 points. 27 points have only a note, because no rule was safe enough. Each note says why.
+
+The connection-type lookalikes are misconjugated forms that learners really write: 食べって, 行いた, 話って, 飲んて, 書きて, 高いでした, 寒いになる, 早い起きます, なくてください, ませんました, いくない, 買あない. They apply only to the exact words listed, because the target forms are too loose for general rules.
+
+### Please check first
+
+- **Te-form connection rules may be thrown away by the guard.** The targets `[てで]ください`, `[てで]い…`, `[てで]もいい`, `[てで]はいけ` and `[てで]から` include the verb's て. Changing the verb (待って → 待つ) can remove the target. This affects n5-te-kudasai, n5-te-imasu, n5-te-imasu-state, n5-te-mo-ii, n5-te-wa-ikemasen and n5-te-kara.
+- **n5-ga-suki, が→を** is the riskiest rule. Positives match every が, and が→を stays correct with potential verbs and たい (日本語を話せる, 水を飲みたい).
+- **n5-de-place and n5-ichiban, で→に**: stays correct with 座る, 生まれる and with end times (五時で終わる → 五時に終わる).
+- **n5-de-means, で→と**: stays correct after groups (一人で, みんなで, 家族で).
+- **n5-ni-target, に→を**: some verbs take both (子どもに/を教える).
+- **n5-ga-arimasu-imasu, がいます↔があります**: 子どもがある is old-fashioned but still heard.
+- **n5-adverbs-ku-ni, 早く → 早い**: correct when 早く ends the sentence (もっと早く。).
+- **n5-i-adjectives, くありません → いじゃありません**: grammatical before か (高いじゃありませんか, a rhetorical question).
+- **n5-ta-hou-ga-ii, drop ほうがいい → ほういい**: very casual speech sometimes drops が.
+- **n5-question-word-ka and n5-dake**: with a negative verb the swap stays correct (何か食べない？ → 何も食べない？).
+- **Single-kana targets** (な, の, だ, しか, 時) also match inside other words. The connection rules assume the pipeline only fires on a whole token. Points whose only target is a single particle kana stay note-only.

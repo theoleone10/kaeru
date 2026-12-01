@@ -44,5 +44,9 @@ yarn-error.*
 # secrets
 .env
 
+# Sentence-grader pipeline outputs (spec §7.2)
+ml/sentence-grader/data/
+ml/sentence-grader/out/
+
 # Supabase CLI local state
 supabase/.temp/

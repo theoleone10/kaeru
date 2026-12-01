@@ -52,6 +52,56 @@ describe('sentence content', () => {
   // Levels whose sentence content is written (task C1). Add a level here once it's done.
   const LEVELS_WITH_CONTENT = ['N5', 'N4', 'N3', 'N2', 'N1'];
 
+  describe('corruption rules (C2)', () => {
+    type Rules = {
+      connection?: { slot: string; from: string[]; to: string[] }[];
+      particle?: { from: string; to: string[] }[];
+      register?: string;
+      lookalike?: { swap: string; with: string; error: string }[];
+      drop?: { from: string; to: string }[];
+      note?: string;
+    };
+    const rules = require('../ml/sentence-grader/config/corruptions.json').points as Record<string, Rules>;
+    const forms: string[] = require('../ml/sentence-grader/config/corruptions.schema.json').$defs.form.enum;
+
+    it('has rules for every grammar point, and nothing else', () => {
+      const ids = new Set(curriculum.map((p) => p.id));
+      for (const p of curriculum) expect([p.id, Boolean(rules[p.id])]).toEqual([p.id, true]);
+      for (const id of Object.keys(rules)) expect([id, ids.has(id)]).toEqual([id, true]);
+    });
+
+    it('gives every point at least one operation, or a note saying why not', () => {
+      for (const [id, r] of Object.entries(rules)) {
+        const ops = ['connection', 'particle', 'register', 'lookalike', 'drop'].filter((k) => k in r);
+        expect([id, ops.length > 0 || Boolean(r.note)]).toEqual([id, true]);
+      }
+    });
+
+    it('uses known forms, and never swaps something for itself', () => {
+      for (const [id, r] of Object.entries(rules)) {
+        for (const c of r.connection ?? []) {
+          expect([id, ['before', 'after'].includes(c.slot)]).toEqual([id, true]);
+          for (const f of [...c.from, ...c.to]) expect([id, f, forms.includes(f)]).toEqual([id, f, true]);
+          expect([id, c.to.filter((f) => c.from.includes(f))]).toEqual([id, []]);
+        }
+        for (const p of r.particle ?? []) expect([id, p.to.includes(p.from)]).toEqual([id, false]);
+        if (r.register) expect([id, ['casual', 'polite', 'formal'].includes(r.register)]).toEqual([id, true]);
+        for (const l of r.lookalike ?? []) {
+          expect([id, l.with !== l.swap, ['lookalike', 'meaning', 'connection', 'register'].includes(l.error)]).toEqual([id, true, true]);
+        }
+        for (const d of r.drop ?? []) expect([id, d.to !== d.from]).toEqual([id, true]);
+      }
+    });
+
+    // D4 needs a corrupted sentence to still use the target (except drop), so the piece it swaps must be the target.
+    it('swaps and drops only text that matches the point', () => {
+      for (const [id, r] of Object.entries(rules)) {
+        for (const l of r.lookalike ?? []) expect([id, l.swap, usesTarget(id, l.swap)]).toEqual([id, l.swap, true]);
+        for (const d of r.drop ?? []) expect([id, d.from, usesTarget(id, d.from)]).toEqual([id, d.from, true]);
+      }
+    });
+  });
+
   it.each(LEVELS_WITH_CONTENT)('has prompts and hints for every %s point', (level) => {
     const points = curriculum.filter((p) => p.level === level);
     expect(points.length).toBeGreaterThan(0);

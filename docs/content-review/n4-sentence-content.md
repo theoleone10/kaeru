@@ -224,3 +224,21 @@ Prompts (•) and the accept note (✓, if any), then the hints by error type.
 | `n4-nakute` | 〜なくて (reason) | • Say you were worried because a friend didn't show up.<br>• Say you had trouble because you couldn't understand the language.<br>• Say you're disappointed you couldn't pass an exam. | **connection**: Drop the い of the ない-form and add くて: 来なくて, わからなくて, 眠れなくて.<br>**meaning**: なくて gives a negative reason, and the second part is usually a feeling or a situation, not a request or intention.<br>**lookalike**: ないで means "without doing"; なくて gives a reason: "because … didn't". Here the point is the reason. |
 | `n4-naide` | 〜ないで (without) | • Say you went to school without eating breakfast.<br>• Say you walked home instead of taking the bus.<br>• Say you went out without an umbrella. | **connection**: Use the ない-form + で: 食べないで, 持たないで. Not the ます form (食べませんで ✗).<br>**meaning**: ないで means doing the main action "without" doing something else, or "instead of" it. なくて gives a reason, which is different. |
 | `n4-zu-ni` | 〜ずに | • Say someone went home without saying anything.<br>• Say you took a test without studying, in a more formal style.<br>• Encourage someone not to give up. | **connection**: Take the ない-form, drop ない, and add ずに: 言わずに, 食べずに. する is irregular: せずに (not しずに).<br>**meaning**: ずに means "without doing", like ないで, but sounds more formal or written. |
+
+## C2 corruption rules
+
+All 98 N4 points have an entry. Counts (rules / points): connection 36 / 32, drop 66 / 22, lookalike 52 / 13, particle 2 / 2, register 2 / 2. Lookalike labels: connection 26, meaning 12, register 8, lookalike 6. 34 points have only a note, because every operation I could think of would also produce correct sentences.
+
+Please check first:
+- `n4-made-ni`, lookalike までに → まで: wrong for one-time actions (金曜日までレポートを出して), but can be correct with ongoing ones (朝まで読む).
+- `n4-special-keigo`, いらっしゃいますか → 参りますか (register): wrong about a superior, but 電車が参りますか-style polite use exists.
+- `n4-special-keigo`, 召し上がる → いただく (register): wrong when the eater is the listener or a superior, which is nearly always the case with 召し上がる.
+- `n4-transitive-intransitive`, 閉めて → 閉まって, 消して → 消えて, etc.: labelled `meaning`; `lookalike` would also be defensible.
+- `n4-you-to-omou`, 〜ようと思 → 〜ましょうと思: labelled `lookalike` (ましょう is a real point); `connection` would also fit.
+- `n4-cha-dame`, んじゃだめ → んちゃだめ: also hits そんなんじゃだめ (の + じゃ). The result is still wrong.
+- `n4-tokoro`, connection to ます: safe only if V-masu is the non-past ます. 調べましたところ (= when I checked) is valid formal speech.
+- `n4-ka-na`, connection to だ: watch どうだかな and なんだかな, which are set phrases. かな also matches inside 静かな.
+- `n4-zo-ze` and `n4-sa-particle`, register casual: watch ぞ／ぜ／さ inside quotes in polite sentences.
+- `n4-rashii`, `n4-ka-na`, `n4-sa-particle`, `n4-tagaru`: the target text also appears inside other words (すばらしい, さん, したがって). The script should only act when the match starts on a word boundary.
+- Loose target_forms ("と", "の", "な", "か", "も", "さ", "し", "でも", "間") make Tatoeba positives unreliable for to-omou, to-conditional, no-question, na-naa, embedded-question, number-mo, shi, temo, aida and others. That is a C1 issue; I left those points without rules.
+- Left out on purpose because the swap is still correct: ので → から, ために → ように (家族のように), おいしそう → おいしいそう (grammatical hearsay), 出す → 始める, ことにする ↔ ことになる.

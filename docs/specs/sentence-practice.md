@@ -310,7 +310,8 @@ Run them as normal Claude Code sessions in this repo, a level at a time ("Do C1 
 Each corruption records `{text, point_id, error_type, op, rule_id, source_id}`.
 
 Guards:
-- The corrupted sentence must still pass `precheck` target matching, except for `drop`. Otherwise it would be a `missing_target` case, which the prechecks already handle.
+- The corrupted sentence must still pass `precheck` target matching, except for `drop`, `lookalike`, and a `particle` swap inside the target (all change the target text on purpose). A particle swap touches only the particle inside or right before the target, never another one in the sentence. Otherwise it would be a `missing_target` case, which the prechecks already handle. In the app, a lookalike sentence that fails the target match is caught by the prechecks as `missing_target`; training on it still teaches the model the confusion for sentences where the lookalike sits beside a loose target match.
+- Apply each rule at the target match itself, not at a loose match inside a longer word (週末 for 末, しまい for まい): `04_corrupt.py` uses the match position the C2 rule names, and the C4 spot check watches for this.
 - It must differ from the original.
 - A rule whose spot-check error rate (C4) is **above 10%** is turned off.
 

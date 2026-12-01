@@ -141,3 +141,27 @@ Prompts (•) and the accept note (✓, if any), then the hints by error type.
 | `n1-to-kitara` | 〜ときたら | • Complain about a roommate who never washes the dishes.<br>• Complain about a train line that's always late.<br>• Complain about your dog, which chews everything. | **connection**: ときたら follows a noun, and the complaint comes after it: うちの息子ときたら、….<br>**meaning**: ときたら introduces a topic the speaker is fed up with, usually someone or something close to them. A complaint always follows, never praise.<br>**register**: ときたら is colloquial and doesn't suit formal writing. |
 | `n1-no-itari` | 〜の至り | • In a speech, say that being invited here today is a great honour.<br>• Apologise very formally for causing so much trouble.<br>• Say that you dyed your hair green in your youthful folly.<br>✓ *若気の至り is the one everyday use, said with a wry smile about your younger self.* | **connection**: の至り follows a noun with の: 光栄の至りです. It usually ends the sentence with です or でございます.<br>**meaning**: の至り expresses the utmost degree of a feeling, mostly in speeches and formal greetings: 光栄の至り, 恐縮の至り, 感激の至り. 若気の至り means "youthful folly".<br>**register**: Apart from 若気の至り, の至り is very formal, so keep the rest of the sentence polite: 光栄の至りです. |
 | `n1-ni-shite` | 〜にして | • Say that a writer won her first prize at the age of eighty.<br>• Say that only a master chef could make a dish like this.<br>• Say that the house burned down in an instant.<br>✓ *With はじめて, 〜にしてはじめて means "only when (someone or something) …".* | **connection**: にして follows a noun: 四十歳にして, 彼にして. It is often followed by はじめて: 彼にしてはじめてできる.<br>**meaning**: にして stresses that something happened only at a certain level or age, or only for a certain person. It can also mean "both … and": 医者にして作家.<br>**lookalike**: にしては means "for a …, unexpectedly" (子どもにしては上手); にして means "only at" or "only for". Here the point is にして. |
+
+## C2 corruption rules
+
+Rules for all 65 N1 points. Counts by operation:
+- connection: 79 rules on 65 points (every point has at least one)
+- lookalike: 8 swaps on 7 points
+- drop: 5 points
+- register (formal): 6 points (べく, を禁じ得ない, てやまない, を余儀なくされる, かたがた, いかん)
+- particle: 2 points (はおろか, まじき)
+- points with only a note: 0
+
+Most rules put の or だ between a noun and the target (泥のまみれ ✗), or use the wrong verb form before it. Many lookalike swaps were left out because the result often stays correct (e.g. まみれ → だらけ, がてら → ながら).
+
+### Please check first
+- `n1-zu-ni-wa-sumanai`: ずには済まない → ずに済む. It flips the meaning. It should clash with the のだから reason, but it is still grammatical.
+- `n1-zu-ni-wa-okanai`: ずにはおかない → ずにはいられない. Clearly wrong with a thing as subject (映画は…). With a person as subject it may only sound odd.
+- `n1-to-iedomo`: といえども → というと. Usually nonsense, but a few sentences might still read as "speaking of X".
+- `n1-mamire`: まみれ → ずくめ. Watch nouns like 借金ずくめ.
+- `n1-kara-aru`: からある ↔ からする (size versus price). からの positives from Tatoeba are noisy (東京からの手紙).
+- `n1-wa-oroka`: particle も → が/を. Only the も in the second half may be swapped.
+- `n1-majiki`: particle に → を/が. Only the に right before あるまじき may be swapped.
+- `n1-nari` and `n1-karou`: the target match overlaps the verb or adjective token, so the connection rule needs care in the pipeline.
+- Register "formal" on 6 points: casual speech with these is a style clash rather than a hard error. の至り, べからず and だに were left out on purpose (若気の至り, proverbs and 微動だに are everyday).
+- Noisy target regexes (とは, にして, だに, きり, にたえ, からの) match other words in Tatoeba. The corruptions stay wrong there, but the positives are mislabelled.

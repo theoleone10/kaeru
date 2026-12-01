@@ -168,3 +168,21 @@ Prompts (•) and the accept note (✓, if any), then the hints by error type.
 | `n2-koto-naku` | 〜ことなく | • Say the shop has stayed open for 100 years without ever closing.<br>• Say she kept practising without ever giving up.<br>• Say he finished the race without stopping once. | **connection**: ことなく goes after the dictionary form: 休むことなく. Not the ない-form (休まないことなく ✗).<br>**meaning**: ことなく is a formal "without doing", often stressing that something never stopped or never happened.<br>**register**: ことなく is formal and written. In casual talk, ないで or ずに sounds natural. |
 | `n2-ni-soui-nai` | 〜に相違ない | • In a formal report, say the fire must have started in the kitchen.<br>• Write formally that this painting must be by a famous artist.<br>• Write formally that this letter must be from the same person. | **connection**: に相違ない follows a plain form. A noun or な-adjective comes straight before it, with no だ: 事実に相違ない.<br>**meaning**: に相違ない expresses strong certainty: "must be, no doubt". It's the stiff, written form of に違いない.<br>**register**: に相違ない is formal and written. In speech, に違いない is far more common. |
 | `n2-to-ieba` | 〜といえば／〜というと／〜といったら | • Say what food first comes to mind when you think of summer.<br>• Your friend mentions Kyoto. Bring up the temple trip you took there.<br>• Say what people first think of when they hear "Hokkaido". | **connection**: といえば, というと and といったら go straight after a noun: 日本といえば.<br>**meaning**: They bring up a topic that something reminded you of, or name the first thing that comes to mind. といったら can also express strong feeling. |
+
+## C2 corruption rules
+
+Points with each operation (rule count in brackets): connection 73 (108), lookalike 10 (14), drop 4 (8), register 3, particle 2. One point (`n2-to-ieba`) has only a note.
+
+Most rules are connection rules. Many tempting particle and lookalike swaps were left out because the result is still good Japanese.
+
+**Please check first**
+
+- Precheck guard: 9 of the 14 lookalikes (and every を/が particle swap I skipped) produce text that no longer matches `target_forms`. The §7.4 guard would throw them away. Only つつ→つつある, に限らず→に限り and てならない→てはならない survive. Decide if lookalike should be exempt like drop.
+- `n2-mono-nara`: swapping potential ↔ volitional (行けるものなら ↔ 行こうものなら). Usually wrong, but I'm not sure every case is.
+- `n2-kaneru`: かねる→かねない. 賛成しかねない is grammatical, just the other point. Labelled lookalike for that reason.
+- `n2-te-naranai`: てならない→てはならない. Sometimes a grammatical "must not" sentence comes out.
+- `n2-kara-suru-to`: Nだからして might pass as old "therefore" だからして.
+- `n2-nomi`: Nだのみ can read as 〜頼み (神だのみ) in rare cases.
+- `n2-te-koso` drop of て, `n2-te-hajimete` drops after っ/ん only: safe on paper, but check the output shape.
+- Loose `target_forms` (まい, ぬ, げ, 上, 末, ことに, ところで, ものの, 一方) pull in sentences that aren't the point. The rules only fire after a matching form, but spot-check that they anchor on the real target and not inside 週末, しまい, 上げる and similar words.
+- `n2-koto-dakara` and `n2-tsuide-ni` particle rules must swap only the の directly before the target.

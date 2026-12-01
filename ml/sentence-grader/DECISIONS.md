@@ -1,0 +1,28 @@
+# Decisions
+
+Dated log of choices for the sentence grader (terms check, labeler choice, model choice).
+
+## 2026-12-01 — Terms check (§7.1)
+
+Checked today by reading the live pages.
+
+**Anthropic Consumer Terms** (https://www.anthropic.com/legal/consumer-terms), "Effective: Oct 8, 2025".
+- Section 3 "Use of our Services", prohibited item 2 reads: "To develop any products or services that compete with our Services, including to develop or train any artificial intelligence or machine learning algorithms or models or resell the Services."
+- The Consumer Terms don't name Claude Code. They cover Claude.ai, Claude Pro "and other products and services that we may offer for individuals, along with any associated apps, software, and websites."
+
+**Anthropic Usage Policy** (https://www.anthropic.com/legal/aup), page shows "Effective: Nov 12, 2026".
+- It names Claude Code as covered ("apps (such as Claude.ai and Claude Code)").
+- Under "Universal Usage Standards" → "Do Not Abuse Our Platform": "Use outputs to train an AI model (e.g., “model scraping” or “model distillation”) without prior authorization from Anthropic".
+- This policy also covers the API, so the spec's API fallback (§7.5.3) does not by itself avoid this clause.
+
+**Decision** (made by the owner, 2026-12-01): proceed as the spec says.
+- The owner reads the Consumer Terms clause as aimed at products that compete with Anthropic's services. A small on-device grammar-checking classifier does not compete.
+- C1–C2 (app content and corruption config) are ordinary software work.
+- C3–C4 run in Claude Code sessions on the subscription, as §7.5.2 describes.
+- The owner accepts the risk from the Usage Policy's "train an AI model … without prior authorization" clause. This reading does not settle that clause.
+
+**Revisit:** if the terms change, or before P3 (the full C3–C4 run).
+
+**Fallbacks if this changes:**
+- Ask Anthropic for authorization.
+- Drop Claude-written training data and have the native speaker cover C3/C4.

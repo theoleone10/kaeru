@@ -185,3 +185,31 @@ Prompts (•) and the accept note (✓, if any), then the hints by error type.
 | `n3-ba-ii-noni` | 〜ばいいのに | • Say you wish summer vacation were longer.<br>• Say you wish your friend would call more often.<br>• Say a busy coworker should just ask for help. | **connection**: Use the ば-form + いいのに: 止めばいいのに. Nouns and な-adjectives take ならいいのに: 休みならいいのに. たらいいのに also works.<br>**meaning**: ばいいのに wishes things were different ("I wish…"), often with frustration. About someone else, it's gentle criticism: "you should just…". |
 | `n3-zu` | 〜ず (formal negative) | • Write that a man left the shop without paying.<br>• Write that you studied all night without sleeping.<br>• Write that someone went to work without eating breakfast. | **connection**: ず goes on the ない-stem: 言わない → 言わず, 食べない → 食べず. する becomes せず, not しず, and 来る becomes 来ず (こず).<br>**meaning**: ず is the written "not": it links clauses like ないで ("without") or なくて ("not …, so"). It doesn't end a modern sentence on its own.<br>**register**: ず is formal and written. In conversation, ないで or なくて sounds more natural, apart from set phrases like 思わず. |
 | `n3-de-aru` | 〜である | • Write a formal sentence saying what the capital of your country is.<br>• Write, in essay style, what the biggest problem in your city is.<br>• Write formally that someone is both a teacher and a musician. | **connection**: である follows nouns and な-adjectives: 首都である, 大切である. Not after い-adjectives (高いである ✗). The linking form is であり, and the negative is ではない.<br>**meaning**: である is the written "is": it replaces だ and です in essays, reports and the news. In daily conversation it sounds like reading an essay aloud.<br>**register**: である is formal written style. Don't mix it with です / ます in the same text. |
+
+## C2 corruption rules
+
+Rules for all 83 N3 points (to be merged into `ml/sentence-grader/config/corruptions.json`).
+
+| Operation | Points | Rules |
+|---|---|---|
+| connection | 59 | 80 |
+| drop | 14 | 37 |
+| lookalike | 4 | 4 |
+| register | 3 | 3 |
+| particle | 2 | 2 |
+
+19 points have only a note: their target regex starts inside a verb, matches too many other words, or every likely swap stays grammatical. Many ます-stem rules were left out because the stem is often also a noun (休み, 遊び, 読み物).
+
+### Please check first
+
+- `n3-okage-de` lookalike おかげで → せいで: positives that use おかげで sarcastically become correct.
+- `n3-ni-yotte` lookalike によって → によると: 人によると違う is odd, but maybe not wrong.
+- `n3-ni-yoru-to` lookalike によると → によって: 調査によって…分かった can stay correct.
+- `n3-kai-dai` かい → だい and register: the target also matches 誰かいる and ください.
+- `n3-jan` register: the target also matches じゃんけん.
+- `n3-ni-kurabete` particle に → を and `n3-temo-kamawanai` も → は: they must only touch the particle inside the target. Any other に or も must be left alone.
+- `n3-to-wa-kagiranai` drop と限らない: non-standard, but sometimes written.
+- `n3-kara-ni-wa` 来てからには: I believe this is wrong, but please confirm.
+- `n3-you-to-suru` drops (起きようしました): そうとし was left out because of そうとしか思えない.
+- `n3-tokoro-datta`: the textbook error 遅れたところだった was left out, because たところだった can be correct.
+- Lookalikes and the particle swaps remove the target text, so the precheck guard in D4 would drop them. The pipeline needs to exempt them, like `drop`.
