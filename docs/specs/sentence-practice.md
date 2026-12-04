@@ -642,16 +642,16 @@ CLAUDE.md
 ---
 
 ## 13. Milestones
-| Phase | Deliverable | Exit criterion |
-|---|---|---|
-| **P0: UI with the dev grader** | Beta switch (§3.6), lesson step, point-screen section, map badge, migration 17, backup v6, all with prechecks only | Flow tests and backup tests pass; works in Expo Go in `__DEV__` |
-| **P1: Terms and content** | Terms check (§7.1); C1–C2 for all levels, reviewed | Decision recorded; content tests pass (target_forms match every example) |
-| **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns |
-| **P3: Data and gold** | D1–D6 and C3–C4 for all points; gold set (§7.7) | Dataset report written; gold set finished |
-| **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model |
-| **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline |
-| **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects |
-| **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met on the learner-written gold subset, reports under 3% of checks, no `paused` needed |
+| Phase | Deliverable | Exit criterion | Status |
+|---|---|---|---|
+| **P0: UI with the dev grader** | Beta switch (§3.6), lesson step, point-screen section, map badge, migration 17, backup v6, all with prechecks only | Flow tests and backup tests pass; works in Expo Go in `__DEV__` | Built |
+| **P1: Terms and content** | Terms check (§7.1); C1–C2 for all levels, reviewed | Decision recorded; content tests pass (target_forms match every example) | Done (content reviewed 2026-12-03) |
+| **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns | In progress |
+| **P3: Data and gold** | D1–D6 and C3–C4 for all points; gold set (§7.7) | Dataset report written; gold set finished | Not started |
+| **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model | Not started |
+| **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline | Not started |
+| **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects | Not started |
+| **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met on the learner-written gold subset, reports under 3% of checks, no `paused` needed | Not started |
 
 ---
 

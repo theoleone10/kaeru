@@ -23,6 +23,17 @@ Everything except native Sign in with Apple runs in Expo Go (review reminders ar
 | `npm run typecheck` | TypeScript |
 | `npm run lint` | ESLint (expo config) |
 
+## Working with Claude Code
+
+- To save tokens, give multi-file work to subagents. Always set the model:
+  - `haiku` for simple, mechanical work.
+  - `sonnet` for normal engineering.
+  - `opus` for hard or high-stakes work.
+- Don't spawn a subagent for a single quick lookup.
+- For small, self-contained text tasks, use OmniRoute, the local AI gateway at `http://localhost:20128/v1`. Call it with `node C:/Users/theoh/.claude/scripts/omniroute-ask.mjs` and send the prompt on stdin.
+- Never send OmniRoute secrets, personal information, private code or private documents.
+- Check its replies before you use them.
+
 ## Editing grammar content
 
 Content lives in `content/n5.json` … `content/n1.json`, one file per level, in curriculum order (simplest first). The shape is described by `content/grammar.schema.json`, so VS Code will autocomplete and flag mistakes. After editing, run `npm test` — the content test checks things like:

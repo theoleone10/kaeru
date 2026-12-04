@@ -1,0 +1,125 @@
+// Validates Claude's C3/C4 outputs (spec 7.5.1). Bad lines move to data/claude/rejects.jsonl and the file keeps only good lines.
+// A queue item gets queue/<task>/<id>.done only when its file is complete and clean; otherwise the marker is removed (back in the queue).
+import fs from 'node:fs';
+import path from 'node:path';
+import { curriculum } from '../../../src/content/loader';
+import { normalizeSentence, precheck } from '../../../src/sentence/precheck';
+import { config, p, readJsonl, warn, levelOf } from '../src/lib';
+
+const claudeDir = p(config.paths.claude);
+const rejectsFile = path.join(claudeDir, 'rejects.jsonl');
+const REGISTERS = ['casual', 'polite', 'written'];
+const WRONG = ['meaning', 'unnatural', 'ungrammatical'];
+let rejectCount = 0;
+
+function reject(task: string, id: string, line: string, reason: string) {
+  fs.appendFileSync(rejectsFile, JSON.stringify({ task, id, reason, line }) + '\n');
+  rejectCount++;
+}
+function parse(file: string): { line: string; obj: any }[] {
+  return fs.readFileSync(file, 'utf8').split('\n').filter((l) => l.trim()).map((line) => {
+    try { return { line, obj: JSON.parse(line) }; } catch { return { line, obj: null }; }
+  });
+}
+const done = (task: string, id: string, ok: boolean) => {
+  const f = p(`${config.paths.queue}/${task}/${id}.done`);
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  if (ok) fs.writeFileSync(f, ''); else fs.rmSync(f, { force: true });
+};
+const words = (s: unknown) => (typeof s === 'string' ? s.trim().split(/\s+/).filter(Boolean).length : 99);
+
+// Level vocabulary is a proxy (there is no JLPT word list in the repo): kanji seen in the lessons up to this level plus the starter deck.
+const LV = ['N5', 'N4', 'N3', 'N2', 'N1'];
+const kanjiRe = /[㐀-鿿]/gu;
+const known = new Map<string, Set<string>>();
+function knownKanji(level: string): Set<string> {
+  if (!known.has(level)) {
+    const s = new Set<string>();
+    const upTo = LV.indexOf(level);
+    for (const pt of curriculum) if (LV.indexOf(pt.level) <= upTo) for (const e of pt.examples) for (const k of e.japanese.match(kanjiRe) ?? []) s.add(k);
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    for (const w of require('../../../content/starter-words.json').words) for (const k of (w[0] + w[3]).replace(/\{([^|}]*)\|[^}]*\}/g, '$1').match(kanjiRe) ?? []) s.add(k);
+    known.set(level, s);
+  }
+  return known.get(level)!;
+}
+
+// ---------- C3 ----------
+const positives = fs.existsSync(p(config.paths.data + '/positives.jsonl')) ? readJsonl(p(config.paths.data + '/positives.jsonl')) : [];
+if (!positives.length) warn('data/positives.jsonl missing; duplicate check against positives skipped');
+const posText = new Map<string, Set<string>>();
+for (const x of positives) (posText.get(x.point_id) ?? posText.set(x.point_id, new Set()).get(x.point_id)!).add(x.text);
+const fillFile = p(config.paths.queue + '/C3-fill.txt');
+const fillNeed = new Map<string, number>(fs.existsSync(fillFile) ? fs.readFileSync(fillFile, 'utf8').split('\n').filter(Boolean).map((l) => l.split(/\s+/)).map(([id, n]) => [id, Number(n)]) : []);
+
+const c3Dir = path.join(claudeDir, 'C3');
+const c3Files = fs.existsSync(c3Dir) ? fs.readdirSync(c3Dir).filter((f) => f.endsWith('.jsonl')).sort() : [];
+if (!c3Files.length) warn('no C3 outputs in data/claude/C3 yet');
+for (const f of c3Files) {
+  const pid = path.basename(f, '.jsonl');
+  const good: string[] = [];
+  const seen = new Set<string>();
+  const n: Record<string, number> = { correct: 0, meaning: 0, unnatural: 0, ungrammatical: 0 };
+  let bad = 0;
+  for (const { line, obj } of parse(path.join(c3Dir, f))) {
+    const why = (() => {
+      if (!obj || typeof obj !== 'object') return 'not a JSON object';
+      if (typeof obj.text !== 'string') return 'text must be a string';
+      const text = normalizeSentence(obj.text);
+      const len = [...text].length;
+      if (len < config.c3.min_chars || len > config.c3.max_chars) return `text must be ${config.c3.min_chars}-${config.c3.max_chars} characters, got ${len}`;
+      if (obj.label !== 'correct' && obj.label !== 'incorrect') return 'label must be correct or incorrect';
+      if (obj.label === 'correct' && obj.error_type !== null) return 'error_type must be null for a correct sentence';
+      if (obj.label === 'incorrect' && !WRONG.includes(obj.error_type)) return `error_type must be one of ${WRONG.join('|')}`;
+      if (!REGISTERS.includes(obj.register)) return `register must be one of ${REGISTERS.join('|')}`;
+      if (typeof obj.note !== 'string' || words(obj.note) > 15) return 'note must be a string of at most 15 words';
+      const pc = precheck(pid, text);
+      if (pc) return `precheck: ${pc}`;
+      if (seen.has(text) || posText.get(pid)?.has(text)) return 'duplicate';
+      seen.add(text);
+      return null;
+    })();
+    if (why) { bad++; reject('C3', pid, line, why); continue; }
+    good.push(line);
+    n[obj.label === 'correct' ? 'correct' : obj.error_type]++;
+    const unknown = new Set((obj.text.match(kanjiRe) ?? []).filter((k: string) => !knownKanji(levelOf(pid)).has(k)));
+    if (unknown.size > 2) warn(`${pid}: kanji beyond ${levelOf(pid)} lessons (${[...unknown].join('')}) in ${obj.text}`);
+  }
+  if (bad) fs.writeFileSync(path.join(c3Dir, f), good.map((l) => l + '\n').join(''));
+  const short = [
+    ...Object.entries(config.c3.per_point).filter(([k, v]) => n[k] < v).map(([k, v]) => `${k} ${n[k]}/${v}`),
+    ...(n.correct < (fillNeed.get(pid) ?? 0) ? [`correct ${n.correct}/${fillNeed.get(pid)}`] : []),
+  ];
+  const ok = !bad && !short.length;
+  done('C3', pid, ok);
+  console.error(`C3 ${pid}: ${good.length} ok, ${bad} rejected${short.length ? ', short: ' + short.join(', ') : ''}${ok ? ', done' : ''}`);
+}
+
+// ---------- C4 ----------
+const c4Dir = path.join(claudeDir, 'C4');
+const c4Files = fs.existsSync(c4Dir) ? fs.readdirSync(c4Dir).filter((f) => f.endsWith('.jsonl')).sort() : [];
+if (!c4Files.length) warn('no C4 outputs in data/claude/C4 yet');
+for (const f of c4Files) {
+  const batch = path.basename(f, '.jsonl');
+  const inFile = p(`${config.paths.data}/c4_batches/${batch}.jsonl`);
+  if (!fs.existsSync(inFile)) { warn(`C4 ${batch}: no input batch ${inFile}; run c4_batches.ts`); continue; }
+  const want = new Set(readJsonl(inFile).map((r) => r.id));
+  const seen = new Set<string>();
+  const good: string[] = [];
+  let bad = 0;
+  for (const { line, obj } of parse(path.join(c4Dir, f))) {
+    const why = !obj || typeof obj !== 'object' ? 'not a JSON object'
+      : !want.has(obj.id) ? 'id is not in this batch'
+      : seen.has(obj.id) ? 'duplicate id'
+      : typeof obj.really_wrong !== 'boolean' || typeof obj.error_type_ok !== 'boolean' ? 'really_wrong and error_type_ok must be booleans'
+      : typeof obj.note !== 'string' || words(obj.note) > 15 ? 'note must be a string of at most 15 words' : null;
+    if (why) { bad++; reject('C4', batch, line, why); continue; }
+    seen.add(obj.id);
+    good.push(line);
+  }
+  if (bad) fs.writeFileSync(path.join(c4Dir, f), good.map((l) => l + '\n').join(''));
+  const ok = !bad && seen.size === want.size;
+  done('C4', batch, ok);
+  console.error(`C4 ${batch}: ${good.length}/${want.size} ok, ${bad} rejected${ok ? ', done' : ''}`);
+}
+if (rejectCount) console.error(`${rejectCount} lines rejected (data/claude/rejects.jsonl); their items are back in the queue`);

@@ -26,3 +26,10 @@ Checked today by reading the live pages.
 **Fallbacks if this changes:**
 - Ask Anthropic for authorization.
 - Drop Claude-written training data and have the native speaker cover C3/C4.
+
+## 2026-12-03 — Content review (§13 P1)
+
+The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sheets in `docs/content-review/`.
+
+- P1 is done.
+- P2 (pilot) is started.

@@ -1,0 +1,26 @@
+{
+  "name": "kaeru-sentence-grader",
+  "private": true,
+  "description": "Offline data pipeline for the sentence grader (spec: docs/specs/sentence-practice.md section 7). Never bundled in the app.",
+  "scripts": {
+    "pilot:pick": "tsx scripts/00_pick_pilot.ts",
+    "cards": "tsx scripts/01_cards.ts",
+    "positives": "tsx scripts/02_positives.ts",
+    "positives:pilot": "tsx scripts/02_positives.ts --pilot",
+    "assemble": "tsx scripts/05_assemble.ts",
+    "split": "tsx scripts/06_split.ts",
+    "c4:batches": "tsx scripts/c4_batches.ts",
+    "validate": "tsx scripts/validate_claude.ts",
+    "test": "tsx --test \"tests/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "seek-bzip": "^2.0.0",
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.4",
+    "tsx": "^4.20.0",
+    "typescript": "~6.0.3"
+  }
+}

@@ -47,6 +47,9 @@ yarn-error.*
 # Sentence-grader pipeline outputs (spec §7.2)
 ml/sentence-grader/data/
 ml/sentence-grader/out/
+ml/sentence-grader/.venv/
+ml/sentence-grader/**/__pycache__/
+ml/sentence-grader/**/.pytest_cache/
 
 # Supabase CLI local state
 supabase/.temp/

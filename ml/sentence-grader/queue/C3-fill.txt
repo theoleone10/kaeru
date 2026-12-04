@@ -1,0 +1,11 @@
+n2-kaneru 4
+n2-kanenai 42
+n2-ni-kagirazu 10
+n2-kara-koso 50
+n2-nai-koto-ni-wa 50
+n2-bakari-ka 12
+n2-te-koso 43
+n2-koto-dakara 43
+n2-tsuide-ni 45
+n2-ni-kakete-wa 36
+n2-ni-soui-nai 55

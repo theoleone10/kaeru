@@ -1,0 +1,49 @@
+# Caps, ratios, seeds and paths for the sentence-grader pipeline (spec 7.4). Paths are relative to ml/sentence-grader/.
+seed: 20261204            # every sampling step hashes this with the row id, so reruns give the same output
+
+paths:
+  data: data
+  raw: data/raw
+  queue: queue
+  claude: data/claude
+  pilot: config/pilot.json
+  corruptions: config/corruptions.json
+  reports: reports
+  gold: data/gold.jsonl   # {text} per line; never shown to Claude sessions (7.7)
+
+tatoeba:
+  base: https://downloads.tatoeba.org/exports/per_language/jpn/   # checked 2026-12-04
+  files:
+    sentences: jpn_sentences_detailed.tsv.bz2   # id, lang, text, username, added, modified
+    user_languages: jpn_user_languages.tsv.bz2  # lang, level, username, details
+    links: jpn-eng_links.tsv.bz2                # jpn id, eng id
+  native_level: 5
+  max_download_bytes: 20000000        # compressed size cap, downloads are untrusted
+  max_unpacked_bytes: 300000000
+  min_chars: 5
+  max_chars: 40
+
+positives:
+  cap_per_point: 400
+  fill_below: 60           # points with fewer positives go on queue/C3-fill.txt
+
+c3:
+  per_point: { meaning: 6, unnatural: 4, ungrammatical: 3 }
+  min_chars: 5
+  max_chars: 30
+
+c4:
+  batch_size: 100
+  pilot_batches: 3         # pilot: 300 corruptions, round-robin over rule_id so every rule is checked
+  full_sample_rate: 0.03
+
+assemble:
+  correct_share: 0.4
+  max_error_type_share: 0.3
+  jaccard: 0.9
+  ngram: 5
+  disabled_rules: []       # rule_ids whose C4 error rate is above 10%
+
+split:
+  val_fraction: 0.1
+  gold_jaccard: 0.9
