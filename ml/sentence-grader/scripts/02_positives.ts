@@ -54,10 +54,9 @@ async function main() {
     }
   }
 
-  // 2. Tatoeba: owner is native (level 5) or the sentence has an English link; 5-40 chars; no ASCII letters.
-  const [sentences, langs, links] = await Promise.all([T.files.sentences, T.files.user_languages, T.files.links].map(fetchExport));
+  // 2. Tatoeba: owner is native (level 5); 5-40 chars; no ASCII letters.
+  const [sentences, langs] = await Promise.all([T.files.sentences, T.files.user_languages].map(fetchExport));
   const natives = new Set(tsv(langs).filter((r) => r[0] === 'jpn' && Number(r[1]) === T.native_level).map((r) => r[2]));
-  const linked = new Set(tsv(links).map((r) => r[0]));
   let total = 0, kept = 0;
   const seen = new Set<string>();
   for (const [sid, lang, raw, owner] of tsv(sentences)) {
@@ -65,7 +64,7 @@ async function main() {
     total++;
     // eslint-disable-next-line no-control-regex
     if (/[\u0000-\u001f\u007f]/.test(raw)) continue;
-    if (!(linked.has(sid) || natives.has(owner))) continue;
+    if (!natives.has(owner)) continue;
     const text = normalizeSentence(raw);
     const n = [...text].length;
     if (n < T.min_chars || n > T.max_chars || /[A-Za-z]/.test(text) || seen.has(text)) continue;
@@ -75,7 +74,7 @@ async function main() {
       if (precheck(pt.id, text) === null) byPoint.get(pt.id)!.tatoeba.push({ id: `t${sid}#${pt.id}`, text, point_id: pt.id, source: 'tatoeba' });
     }
   }
-  console.error(`tatoeba: ${total} jpn sentences, ${kept} after filters, ${natives.size} native owners, ${linked.size} linked`);
+  console.error(`tatoeba: ${total} jpn sentences, ${kept} after filters, ${natives.size} native owners`);
 
   // 3. Balance: Kaeru examples always stay; Tatoeba fills up to the cap by seeded sampling.
   const out: Pos[] = [];

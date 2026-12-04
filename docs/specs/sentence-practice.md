@@ -287,7 +287,7 @@ Run them as normal Claude Code sessions in this repo, a level at a time ("Do C1 
 **D2: Correct sentences.** `scripts/02_positives.ts` collects them from:
 1. **Kaeru examples:** all 2,106, labelled with their own point.
 2. **Tatoeba:** download the Japanese sentence export (`jpn_sentences.tsv.bz2` from downloads.tatoeba.org/exports/per_language/jpn/; check the current path). Licence CC BY 2.0 FR, with some sentences CC0; credit it in `DATA_LICENSES.md`. No Tatoeba text ships in the app. Quality filter:
-   - Keep sentences whose owner is listed as a native Japanese speaker (`user_languages` export, level 5), or that are linked to an English translation.
+   - Keep sentences whose owner is listed as a native Japanese speaker (`user_languages` export, level 5). An English link alone is not enough: it let in about 96% of sentences.
    - Keep 5–40 characters.
    - Drop sentences with ASCII letters.
 3. **Matching:** run each sentence through the app's own `precheck.ts` target matching for every point. Each match becomes `{text, point_id, source}`, and one sentence can match several points.

@@ -1,0 +1,5 @@
+# Training (spec 7.8). Install torch first: pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+transformers==4.48.3
+sentencepiece
+protobuf
+numpy

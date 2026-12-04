@@ -33,3 +33,9 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 
 - P1 is done.
 - P2 (pilot) is started.
+
+## 2026-12-04 — Pilot choices made by the owner
+
+- Turned off seven politeness rules (`register:0` for n5-da, deshita, desu, masen, masenka, mashita, masu). Claude's spot check called endings like ますだ broken grammar, not a politeness mistake. They are listed in `disabled_rules` in `config/pipeline.yaml`.
+- Tatoeba sentences must belong to a native speaker. An English link no longer counts.
+- Other rules stay on until the native speaker's grades are in. The pilot sheet was drawn before these two changes and stays valid for grading.

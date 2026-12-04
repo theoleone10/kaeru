@@ -10,7 +10,7 @@ export interface Config {
   seed: number;
   paths: Record<'data' | 'raw' | 'queue' | 'claude' | 'pilot' | 'corruptions' | 'reports' | 'gold', string>;
   tatoeba: {
-    base: string; files: Record<'sentences' | 'user_languages' | 'links', string>;
+    base: string; files: Record<'sentences' | 'user_languages', string>;
     native_level: number; max_download_bytes: number; max_unpacked_bytes: number; min_chars: number; max_chars: number;
   };
   positives: { cap_per_point: number; fill_below: number };
