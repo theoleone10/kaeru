@@ -42,15 +42,15 @@ def main():
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     def batch(rows, aug):
         c = [cards[r["point_id"]] for r in rows]
-        x = tok([f"[{k['level']}] {k['title']}：{k['meaning']}" for k in c],
-                [augment(r["text"], rng) if aug else r["text"] for r in rows],
+        # This tokenizer doesn't separate text pairs, so the separator is written out.
+        x = tok([f"[{k['level']}] {k['title']}：{k['meaning']}{tok.sep_token}{augment(r['text'], rng) if aug else r['text']}"
+                 for k, r in zip(c, rows)],
                 padding=True, truncation=True, max_length=192, return_tensors="pt")
         y = torch.tensor([float(r["label"] == "correct") for r in rows])
         e = torch.tensor([TYPES.index(r["error_type"]) if r["error_type"] else -100 for r in rows])
         x = {k: x[k].cuda() for k in ("input_ids", "attention_mask")}
         return x, y.cuda(), e.cuda()
-    # The two segments must really be joined by a separator token.
-    assert tok.sep_token_id in tok("あ", "い")["input_ids"][1:-1], "tokenizer does not put [SEP] between the two parts"
+    assert tok.sep_token_id in tok(f"あ{tok.sep_token}い")["input_ids"][1:-1], "separator is not read as one token"
     model = Grader().cuda()
     heads = [*model.ok.parameters(), *model.err.parameters()]
     opt = torch.optim.AdamW([{"params": model.enc.parameters(), "lr": 3e-5}, {"params": heads, "lr": 1e-4}], weight_decay=.01)
