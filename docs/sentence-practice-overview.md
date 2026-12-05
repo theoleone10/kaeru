@@ -60,15 +60,17 @@ The model only learns what the examples show. The C4 spot check found "loose mat
 
 ## How much data
 
-Counts as of 2026-12-05, before the loose-match fixes and the D4 rerun:
+First full dataset, 2026-12-05 (`ml/sentence-grader/reports/dataset-2026-12-05.md`):
 
-| Source | Sentences | Label |
+| Source | Available | Label |
 |---|---|---|
-| AI-written (C3) | 9,573 | 4,094 correct, 5,479 wrong (2,526 meaning, 1,685 unnatural, 1,268 ungrammatical) |
-| Code-made mistakes (D4) | 34,465 | wrong. Will shrink a little once loose matches and the three disabled rules are taken out |
+| AI-written (C3) | about 9,900 | 5,479 wrong (2,526 meaning, 1,685 unnatural, 1,268 ungrammatical), the rest correct |
+| Code-made mistakes (D4) | 34,033 (plus kana-only copies) | wrong |
 | Kaeru lesson examples | 2,106 | correct |
-| Tatoeba (native speakers) | up to 400 per point | correct. Far more than the mix can use |
+| Tatoeba (native speakers) | 106,454 matches, up to 400 per point | correct. Far more than the mix can use |
 
-**Expected training set:** roughly **55,000–65,000 rows**. The wrong sentences set the size: about 40,000 wrong rows, plus correct rows downsampled to make up about 40% of the mix, gives about 65,000. Capping the most common error type (`connection`) at 30% may trim it further. That's below the spec's original estimate of 80k–120k, mainly because fewer code-made mistakes survived the rules than expected. If that turns out to be too little, the options are more corruption rules, more C3 sentences per point, or letting correct sentences take a larger share. The 2,000-sentence gold set is held out on top of this.
+**Training set: 38,532 rows** (15,413 correct, 23,119 wrong), split into 34,677 for training and 3,855 for validation. The 2,000-sentence gold set is held out on top of this.
+
+The size is set by the rule that no error type may be over 30% of the dataset. Code-made `connection` errors are the large majority of wrong sentences (about 26,000), so the cap keeps 11,559 of them, and correct sentences are then cut to keep the 40/60 mix. Raising the cap to 40% would give about 58,000 rows, but with `connection` making up two thirds of the wrong ones. More rows of other error types (more C3 sentences, more particle and lookalike rules) is the way to grow the set without that imbalance.
 
 The pilot dataset (40 points, `ml/sentence-grader/reports/dataset-2026-12-04.md`) had 5,900 rows, and a pilot model trained on it learned.
