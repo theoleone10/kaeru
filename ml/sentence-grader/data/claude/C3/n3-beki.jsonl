@@ -1,0 +1,13 @@
+{"text": "電気がついているから、彼は家にいるべきだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "べき means should; a guess needs はず."}
+{"text": "空が暗いから、もうすぐ雨が降るべきです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "べき is a moral should, not a prediction."}
+{"text": "新幹線は十時に着くべきです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Scheduled arrival is はず; べき says it ought to, morally."}
+{"text": "社長、明日は早く来るべきですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "べき is a strong judgement, too blunt toward a president."}
+{"text": "天気予報によると、明日は雪が降るべきだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reported forecast needs そうだ or はず, not べき."}
+{"text": "財布がないから、電車で落とすべきだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A guess about the past is not べき, which means should."}
+{"text": "人は毎日、自分の名前を百回書くべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "べき is used correctly but states an absurd principle."}
+{"text": "魚は空を飛ぶべきだと私は思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but nobody says fish ought to fly."}
+{"text": "学生は毎晩、教室の机で寝るべきです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd principle no native would state seriously."}
+{"text": "駅のホームでは、黙って後ろ向きに歩くべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd rule; natives would not say this."}
+{"text": "困っている人に助けるべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "助ける takes を for the person helped, not に."}
+{"text": "部屋は毎日きれいくするべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "きれい is a na-adjective; it needs にする, not きれいく."}
+{"text": "人の話は最後までに聞くべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "までに is wrong here; 最後まで is needed."}

@@ -1,0 +1,13 @@
+{"text": "この雑誌は、二十代の女性向きに作られた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Made on purpose for a group needs 向け, not 向き."}
+{"text": "この部屋は、南向けなので日当たりがいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Direction a room faces is 南向き, not 向け."}
+{"text": "この車は、アメリカ向きに作って輸出している。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Designed for a market needs 向け."}
+{"text": "この辞書は外国人学習者向きに編集された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Designed for an audience needs 向け."}
+{"text": "彼は静かな性格で、図書館の仕事向けです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Natural suitability of a person is 向き, not 向け."}
+{"text": "このスマホは、お年寄り向きに特別に設計された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Deliberate design for a group needs 向け."}
+{"text": "私は犬向けの映画を、毎日一人で見ています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: a film made for dogs, watched by the speaker."}
+{"text": "このカバンは宇宙人向けで、地球の人は使いません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd product description."}
+{"text": "彼女は魚向けの音楽を、毎晩部屋で聞いています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: music for fish."}
+{"text": "この辞書は、鳥向きで、毎日朝ご飯の後に読みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd claim about a bird dictionary."}
+{"text": "この映画は子ども向けですが、大人も楽しいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "楽しいます is a broken verb form."}
+{"text": "この店は若い人向けのお店で、音楽がうるさかたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "うるさかたです is a broken past form."}
+{"text": "旅行者向けの地図を、駅で貰うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "貰うました is broken; it should be もらいました."}

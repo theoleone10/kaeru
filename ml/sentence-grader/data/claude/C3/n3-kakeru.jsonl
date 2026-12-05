@@ -1,0 +1,13 @@
+{"text": "全部食べかけたので、お皿は空になりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かける means half-done; an empty plate means finished."}
+{"text": "宿題を最後までやりかけて、全部終わりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かける means unfinished; it contradicts completing it."}
+{"text": "明日の朝、私はこの本を読みかけるつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かける is not intention; it means partly done."}
+{"text": "昨日、友達にメールを書きかけて、送りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sending means it was finished, not half-written."}
+{"text": "友達にありがとうと言いかけて、全部言った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "言いかけ means stopped midway, not said in full."}
+{"text": "このケーキは食べかけで、まだ誰も口をつけていない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "食べかけ means partly eaten, not untouched."}
+{"text": "机の上には、書きかけの鉛筆があります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "A pencil cannot be half-written; the object is wrong."}
+{"text": "彼は食べかけのくつを、冷蔵庫に入れました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: half-eaten shoes."}
+{"text": "飲みかけの水を、別の飲みかけの水に入れて混ぜた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, needless repetition."}
+{"text": "歩きかけの道路を、二十回も見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Roads cannot be half-walked; the phrase is odd."}
+{"text": "読みかけの本を、バスの中にわすれてしましました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しましました is broken; it should be しまいました."}
+{"text": "彼は何か言いかけて、急に黙るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "黙るた is a broken past form (黙った)."}
+{"text": "飲みかけのコーヒーが、机を置いてあります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Place needs に: 机に置いてあります."}

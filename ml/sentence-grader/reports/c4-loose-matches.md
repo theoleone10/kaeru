@@ -14,3 +14,6 @@ From the C4 spot check (batches 01-07). Labels (wrong) are right; error types or
 Loose matches: インフレについていく→について · ものの言い方→ものの · ながら "while" / 生まれながらに→ながら(も) · にせよ (command of する)→にせよ · 私のみたい→のみ · というものがある→ものがある · 寄ってくる→によって · ため purpose→ため reason · 当てにしても→にしても · であれば→であれ · かのような→のような · ないでくれ→ないで "without" · いい加減にしたら→にしたら · 常日頃から→からすると · 完全に→になる · なくてはいけない→なくて (reason) · で一番→で (means) · 後にして→にして
 Rules failing twice: n2-bakari-ka:lookalike:0 (drops か: should be connection) · n2-nagara-although:connection:0 · n2-ni-shiro:connection:0
 Keigo: n4-special-keigo:lookalike:0/2 humble いただく labelled register.
+
+## Too strict (target_forms miss valid forms)
+- n3-zurai: `づらい` rejects past づらかった (C3 agent, 2026-12-05)

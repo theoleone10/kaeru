@@ -53,3 +53,4 @@
 {"text": "気の短い部長なら、会議中に怒鳴りかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
 {"text": "薬の量を間違えると、命を落としかねないのです。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
 {"text": "この寒さでは、水道の水が凍りかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "放っておくと、彼は一人で全部背負いかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "かねない warns of a bad outcome."}

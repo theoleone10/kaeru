@@ -1,0 +1,13 @@
+{"text": "子どものころからの夢なので、医者になるまいと決めた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "まい is negative resolve; this resolve is positive."}
+{"text": "大好きな歌手だから、そのコンサートには必ず行くまい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "まい means will not; the intent here is positive."}
+{"text": "一生懸命練習したから、きっと優勝するまい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "まい says probably won't; context expects winning."}
+{"text": "昨日はひどい嵐で、船は一隻も出るまい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "まい is non-past; it cannot describe yesterday."}
+{"text": "試験に合格するために、毎日勉強するまいと誓った。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "まい resolves not to; purpose clause wants to."}
+{"text": "来週のパーティーには、友達もみんな来るまいと楽しみにしている。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "まい guesses they won't come; mismatches anticipation."}
+{"text": "私は朝ごはんにパンを食べまい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "まい is dramatic; odd for a trivial breakfast."}
+{"text": "母に頼まれたが、コンビニには行くまいと思う。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff まい for a small errand; ないつもり is natural."}
+{"text": "ゲームの順番を待ちながら、私は笑うまいと思っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Literary まい clashes with trivial polite setting."}
+{"text": "今日の昼ごはんは、ラーメンは食べるまいよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "まい with よ in casual chat; nobody says it."}
+{"text": "二度と嘘をつくまいと、昨日の夜に決めるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "決めるました is broken; まい itself is fine."}
+{"text": "この雨では、彼は会議を来るまい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "来る takes に/へ, not を; まい is fine."}
+{"text": "同じ失敗を繰り返すまいと、強いく決心した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "強いく is a broken adverb; まい is fine."}

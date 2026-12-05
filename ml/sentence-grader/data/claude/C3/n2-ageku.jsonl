@@ -1,0 +1,63 @@
+{"text":"長い間努力したあげく、ついに夢の大学に合格した。","label":"incorrect","error_type":"meaning","register":"written","note":"あげく needs a disappointing result; passing is good."}
+{"text":"たくさん練習したあげく、大会で優勝できた。","label":"incorrect","error_type":"meaning","register":"casual","note":"あげく cannot lead to a happy result like winning."}
+{"text":"少し考えたあげく、簡単に答えが出た。","label":"incorrect","error_type":"meaning","register":"casual","note":"No long troublesome process, no bad result."}
+{"text":"ずっと探したあげく、素敵な家が見つかって幸せだ。","label":"incorrect","error_type":"meaning","register":"polite","note":"あげく does not fit a happy outcome; 末 would."}
+{"text":"長い手術のあげく、彼は元気に退院した。","label":"incorrect","error_type":"meaning","register":"written","note":"あげく implies an unwelcome result; recovery is welcome."}
+{"text":"何度も練習したあげく、スピーチは大成功だった。","label":"incorrect","error_type":"meaning","register":"polite","note":"あげく with a great success is the wrong nuance."}
+{"text":"朝ごはんを食べたあげく、会社へ行った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"No long troublesome process; あげく is odd for a routine."}
+{"text":"顔を洗ったあげく、歯をみがいた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Plain sequence of routine acts; use てから."}
+{"text":"駅まで歩いたあげく、電車に乗った。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Ordinary sequence, no struggle to justify あげく."}
+{"text":"友達に手紙を書いたあげく、切手をはった。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Mundane steps; あげく suggests a troublesome outcome."}
+{"text":"さんざん迷ったあげく、結局何も買わなかたい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買わなかたい is a broken past negative."}
+{"text":"長い議論のあげく、計画は中止になるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"なるました is a broken ます form."}
+{"text":"何時間も待ったあげく、友達を会えなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"会う takes に, not を; あげく is fine."}
+{"text":"何時間も話し合ったあげく、何も決まらなかった。","label":"correct","error_type":null,"register":"casual","note":"Long talk, disappointing outcome."}
+{"text":"二時間も並んだあげく、チケットは売り切れだった。","label":"correct","error_type":null,"register":"casual","note":"Long queue, then bad result."}
+{"text":"道を何人にも聞いたあげく、また迷ってしまった。","label":"correct","error_type":null,"register":"casual","note":"Troublesome process ending badly."}
+{"text":"彼は遊びすぎたあげく、試験に落ちた。","label":"correct","error_type":null,"register":"casual","note":"Bad result after too much play."}
+{"text":"さんざん文句を言ったあげく、彼は帰ってしまった。","label":"correct","error_type":null,"register":"casual","note":"Long complaining ends unwelcome."}
+{"text":"夜中まで飲んだあげく、終電を逃した。","label":"correct","error_type":null,"register":"casual","note":"Late drinking, then missed last train."}
+{"text":"長い待ち時間のあげく、診察は五分で終わった。","label":"correct","error_type":null,"register":"polite","note":"Noun + の + あげく; disappointing."}
+{"text":"兄は食べすぎたあげく、お腹を壊した。","label":"correct","error_type":null,"register":"casual","note":"Overeating leads to bad result."}
+{"text":"何度も修理したあげく、車は動かなくなった。","label":"correct","error_type":null,"register":"polite","note":"Repeated repairs, then failure."}
+{"text":"彼女は悩んだあげく、結局会社を辞めた。","label":"correct","error_type":null,"register":"polite","note":"Long worry ending in quitting."}
+{"text":"嘘を重ねたあげく、彼は信用を失った。","label":"correct","error_type":null,"register":"written","note":"Piled lies, lost trust."}
+{"text":"長い口論のあげく、二人は別れてしまった。","label":"correct","error_type":null,"register":"written","note":"Long quarrel ending in a breakup."}
+{"text":"一日中歩き回ったあげくに、財布を落としたと気づいた。","label":"correct","error_type":null,"register":"polite","note":"あげくに with a bad discovery."}
+{"text":"さんざん値切ったあげく、店主に怒られた。","label":"correct","error_type":null,"register":"casual","note":"Long haggling, angry shopkeeper."}
+{"text":"何軒も探したあげく、欲しい本は見つからなかった。","label":"correct","error_type":null,"register":"polite","note":"Many shops, no book."}
+{"text":"無理をして働いたあげく、父は倒れてしまった。","label":"correct","error_type":null,"register":"written","note":"Overwork ends in collapse."}
+{"text":"彼は迷いに迷ったあげく、全部断ってしまった。","label":"correct","error_type":null,"register":"casual","note":"Long hesitation, bad end."}
+{"text":"説明を何度も聞いたあげく、やはり分からなかった。","label":"correct","error_type":null,"register":"polite","note":"Repeated listening, still lost."}
+{"text":"長時間の会議のあげく、結論は先送りになった。","label":"correct","error_type":null,"register":"written","note":"Long meeting, nothing decided."}
+{"text":"犬は吠え続けたあげく、疲れて寝てしまった。","label":"correct","error_type":null,"register":"casual","note":"Long barking then collapse."}
+{"text":"だらだら準備したあげく、約束に遅れた。","label":"correct","error_type":null,"register":"casual","note":"Slow prep ending late."}
+{"text":"雨の中を走ったあげく、電車に間に合わなかった。","label":"correct","error_type":null,"register":"polite","note":"Effort wasted: missed the train."}
+{"text":"長い裁判のあげく、会社は負けてしまった。","label":"correct","error_type":null,"register":"written","note":"Long trial, loss."}
+{"text":"飲み過ぎたあげくに、道端で寝てしまった。","label":"correct","error_type":null,"register":"casual","note":"Over-drinking, sleeping outdoors."}
+{"text":"さんざん待たされたあげく、予約は取り消された。","label":"correct","error_type":null,"register":"polite","note":"Long wait, cancelled booking."}
+{"text":"隣の人とけんかをしたあげく、引っ越すことになった。","label":"correct","error_type":null,"register":"polite","note":"Neighbour quarrel forces a move."}
+{"text":"彼は何度も失敗したあげく、研究をあきらめた。","label":"correct","error_type":null,"register":"written","note":"Repeated failure, giving up."}
+{"text":"何日も悩んだあげく、結局元の計画に戻した。","label":"correct","error_type":null,"register":"polite","note":"Days of worry, back to start."}
+{"text":"長い間無視したあげく、突然助けを求めてきた。","label":"correct","error_type":null,"register":"casual","note":"Ignored for ages, then asks for help."}
+{"text":"母は料理を作りすぎたあげく、残りを全部捨てた。","label":"correct","error_type":null,"register":"casual","note":"Excess cooking, waste."}
+{"text":"何度も電話したあげく、結局誰も出なかった。","label":"correct","error_type":null,"register":"polite","note":"Repeated calls, nobody answered."}
+{"text":"彼はギャンブルにはまったあげく、家を売った。","label":"correct","error_type":null,"register":"written","note":"Gambling ends in selling the house."}
+{"text":"値段を比べ続けたあげく、結局買えなかった。","label":"correct","error_type":null,"register":"polite","note":"Long comparing, bought nothing."}
+{"text":"渋滞に巻き込まれたあげく、道を間違えた。","label":"correct","error_type":null,"register":"polite","note":"Traffic jam then wrong turn."}
+{"text":"授業を休んだあげく、単位まで落としてしまった。","label":"correct","error_type":null,"register":"casual","note":"Skipping class ends badly."}
+{"text":"ずっと我慢したあげく、彼女は大声で泣き出した。","label":"correct","error_type":null,"register":"written","note":"Long patience, outburst."}
+{"text":"手続きでたらい回しにされたあげく、断られた。","label":"correct","error_type":null,"register":"polite","note":"Runaround then refusal."}
+{"text":"何度も練習をさぼったあげく、本番で失敗した。","label":"correct","error_type":null,"register":"casual","note":"Skipped practice, failed on stage."}
+{"text":"夜遅くまで騒いだあげく、近所に叱られた。","label":"correct","error_type":null,"register":"casual","note":"Late noise, scolded."}
+{"text":"長い待ち時間のあげくに、サービスも最悪だった。","label":"correct","error_type":null,"register":"casual","note":"あげくに after a noun phrase."}
+{"text":"彼は上司と争った挙句、会社を追い出された。","label":"correct","error_type":null,"register":"written","note":"Kanji 挙句; bad outcome."}
+{"text":"山で道に迷った挙げ句、携帯の電池も切れた。","label":"correct","error_type":null,"register":"polite","note":"Kanji 挙げ句; worsening trouble."}
+{"text":"一時間も探したあげく、鍵はかばんの中にあった。","label":"correct","error_type":null,"register":"casual","note":"Long search, silly outcome."}
+{"text":"泣いて頼んだあげく、結局ことわられた。","label":"correct","error_type":null,"register":"casual","note":"Pleading then refusal."}
+{"text":"彼は何度も転職したあげく、また無職になった。","label":"correct","error_type":null,"register":"written","note":"Many job changes, unemployed again."}
+{"text":"友人との長電話のあげく、勉強する時間がなくなった。","label":"correct","error_type":null,"register":"polite","note":"Long call wastes study time."}
+{"text":"コンビニを三軒回ったあげく、全部売り切れだった。","label":"correct","error_type":null,"register":"casual","note":"Three stores, all sold out."}
+{"text":"何年も借金を放っておいたあげく、家を取られた。","label":"correct","error_type":null,"register":"written","note":"Ignored debt ends in loss."}
+{"text":"さんざん笑われたあげく、誰も手伝ってくれなかった。","label":"correct","error_type":null,"register":"casual","note":"Mocked, then no help."}
+{"text":"長い旅のあげく、着いた宿は閉まっていた。","label":"correct","error_type":null,"register":"polite","note":"Long trip, closed inn."}

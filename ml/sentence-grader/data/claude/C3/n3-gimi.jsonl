@@ -1,0 +1,37 @@
+{"text": "今日は風邪気味で、四十度の高熱があります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 means slight; a 40-degree fever is not."}
+{"text": "最近、仕事が順調で、私は元気気味です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 describes mild unwelcome states, not good health."}
+{"text": "大雪のため、電車は完全に止まり気味です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 means slightly; completely stopped contradicts it."}
+{"text": "ご飯をおいしく食べて、私は健康気味です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 is for slight unwelcome states, not good health."}
+{"text": "三日間ほとんど寝ていないので、死にそうなほど疲れ気味です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 means a little; extreme exhaustion does not fit."}
+{"text": "毎日たくさん練習して、ピアノが上手気味になった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "気味 is for unwelcome states, not improvement."}
+{"text": "祖父の友達の犬の飼い主の弟は、昨日から風邪気味です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "私は今、トマト気味で、少しおなかがいっぱいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "トマト気味 is not a real combination."}
+{"text": "この冷蔵庫は、遅れ気味で、よく冷えています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "A fridge being 遅れ気味 is odd and contradicts itself."}
+{"text": "彼女の顔は、犬気味だと私は思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "気味 is not used to compare looks."}
+{"text": "最近、少し太り気味なので、毎日歩くています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歩くています is broken; it should be 歩いています."}
+{"text": "昨日から風邪気味で、薬をのみで、早く寝ました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "のみで is wrong; the て form is 飲んで."}
+{"text": "今日は、授業に遅れ気味で、先生に怒れました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "怒れました is broken; it should be 怒られました."}
+{"text": "昨日から、少し風邪気味で、のどが痛いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + 気味 for a mild cold."}
+{"text": "今週は寝不足気味なので、早く寝ます。", "label": "correct", "error_type": null, "register": "polite", "note": "Mild lack of sleep."}
+{"text": "最近、仕事が遅れ気味で、心配です。", "label": "correct", "error_type": null, "register": "polite", "note": "ます-stem + 気味 for slight delay."}
+{"text": "彼は疲れ気味なのか、元気がない。", "label": "correct", "error_type": null, "register": "casual", "note": "Slightly tired, a mild state."}
+{"text": "ゲームのやりすぎで、目が疲れ気味だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Mildly tired eyes."}
+{"text": "運動不足気味なので、毎朝歩いている。", "label": "correct", "error_type": null, "register": "casual", "note": "A slight lack of exercise."}
+{"text": "試験前で、みんな緊張気味です。", "label": "correct", "error_type": null, "register": "polite", "note": "Slight tension before an exam."}
+{"text": "年末は仕事が忙しく、残業が増え気味だ。", "label": "correct", "error_type": null, "register": "written", "note": "ます-stem 増え + 気味 for a slight trend."}
+{"text": "最近ストレス気味なので、温泉に行きたい。", "label": "correct", "error_type": null, "register": "casual", "note": "Mild stress."}
+{"text": "このところ、食べすぎ気味です。", "label": "correct", "error_type": null, "register": "polite", "note": "Slightly overeating lately."}
+{"text": "授業に遅れ気味の生徒が増えている。", "label": "correct", "error_type": null, "register": "written", "note": "気味の before a noun."}
+{"text": "彼女は最近、やせ気味で、少し心配です。", "label": "correct", "error_type": null, "register": "polite", "note": "Slightly thin, a mild concern."}
+{"text": "景気は、今、下がり気味だと言われている。", "label": "correct", "error_type": null, "register": "written", "note": "A slight downward trend."}
+{"text": "風邪気味なので、今日は早く帰ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Slight cold as a reason."}
+{"text": "最近、物価が上がり気味で、生活が大変です。", "label": "correct", "error_type": null, "register": "polite", "note": "Prices rising slightly."}
+{"text": "試合の前から、チーム全体が焦り気味だった。", "label": "correct", "error_type": null, "register": "written", "note": "Past: the team was a bit anxious."}
+{"text": "週末ずっと寝ていたので、少し太り気味だ。", "label": "correct", "error_type": null, "register": "casual", "note": "A slight weight gain."}
+{"text": "最近は、少し忘れ気味で、メモを取っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Slightly forgetful lately."}
+{"text": "疲れ気味のときは、甘いものが食べたくなる。", "label": "correct", "error_type": null, "register": "casual", "note": "気味のとき: when a bit tired."}
+{"text": "弟は受験前で、イライラ気味です。", "label": "correct", "error_type": null, "register": "polite", "note": "Katakana noun + 気味, a mild irritated state."}
+{"text": "朝から頭痛気味で、仕事に集中できません。", "label": "correct", "error_type": null, "register": "polite", "note": "A mild headache."}
+{"text": "今日は朝から、少し緊張気味だね。", "label": "correct", "error_type": null, "register": "casual", "note": "Slightly nervous today."}
+{"text": "引っ越しの準備で、最近は睡眠不足気味です。", "label": "correct", "error_type": null, "register": "polite", "note": "Mild sleep shortage."}
+{"text": "彼はここ数日、遅刻気味なので注意された。", "label": "correct", "error_type": null, "register": "casual", "note": "A mild lateness trend."}

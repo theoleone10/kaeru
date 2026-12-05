@@ -21,3 +21,14 @@
 {"text": "会員の方に限り、無料でご利用いただけます。", "label": "correct", "error_type": null, "register": "written", "note": "に限り: only X, on notices."}
 {"text": "写真を撮りたい時に限って、電池が切れている。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: of all times or people."}
 {"text": "日本に限らず、多くの国で子どもが減っています。", "label": "correct", "error_type": null, "register": "polite", "note": "に限らず: not only X."}
+{"text": "この店はランチに限らず、夜も人気だ。", "label": "correct", "error_type": null, "register": "casual", "note": "に限らず: not only lunch."}
+{"text": "田中さんに限って、遅刻するはずがない。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: of all people, not him."}
+{"text": "大事な会議の日に限って、寝坊してしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: bad luck on a key day."}
+{"text": "寒い夜は、温かい鍋に限ります。", "label": "correct", "error_type": null, "register": "polite", "note": "に限る: nothing beats hot pot."}
+{"text": "先着五十名に限り、プレゼントをお渡しします。", "label": "correct", "error_type": null, "register": "polite", "note": "に限り on a notice: only first 50."}
+{"text": "この病気は高齢者に限らず、若い人もかかる。", "label": "correct", "error_type": null, "register": "written", "note": "に限らず: not only the elderly."}
+{"text": "勉強に限らず、スポーツも大切だ。", "label": "correct", "error_type": null, "register": "written", "note": "に限らず: not only study."}
+{"text": "眠れない夜は、本を読むに限ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + に限る for a personal preference."}
+{"text": "出かける直前に限って、子どもが泣き出す。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: always the worst moment."}
+{"text": "学生に限り、入場料が半額です。", "label": "correct", "error_type": null, "register": "polite", "note": "に限り: only for students."}
+{"text": "風邪の時は、ゆっくり休むに限る。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + に限る: resting is best."}

@@ -1,0 +1,13 @@
+{"text": "私は来月からお酒をやめることです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ことだ advises others; it cannot state your own plan."}
+{"text": "僕は明日から毎朝走ることだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ことだ is advice to someone, not a statement about yourself."}
+{"text": "風邪を早く治したいなら、熱が下がることだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Advice needs an action the listener controls; fever dropping is not."}
+{"text": "眠れないなら、自然に眠くなることです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Becoming sleepy is not an action one can be advised to do."}
+{"text": "部長、疲れているなら、少し休むことですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Firm ことだ advice is rude to a superior."}
+{"text": "春になると、桜が咲くことだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことだ is advice, not a description of what happens."}
+{"text": "宇宙に行きたいなら、毎日空を見つめることだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but nobody would give this as advice."}
+{"text": "眠れないなら、夜中に大声で歌うことです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd advice; singing loudly will not help sleep."}
+{"text": "友達を作りたいなら、知らない人に百回話しかけることだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurdly extreme advice no native would give."}
+{"text": "泳ぎが上手になりたいなら、お風呂の中で泳ぐことです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but a strange, impractical thing to advise."}
+{"text": "日本語が上手になりたいなら、毎日新聞が読むことだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "新聞が読む is wrong; the object needs を."}
+{"text": "風邪をひきたくなければ、手を洗ったて、うがいをすることだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "洗ったて is not a valid て form; target is fine."}
+{"text": "お金をためたいなら、毎月給料を貯金へすることだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "貯金へする is wrong; 貯金する or 貯金に回す."}

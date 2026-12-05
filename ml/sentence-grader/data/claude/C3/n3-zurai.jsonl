@@ -1,0 +1,58 @@
+{"text": "この紙は水に濡れても、破れづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No person is doing anything; use 破れにくい."}
+{"text": "この木は固くて、燃えづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Fire has no human doer; use 燃えにくい."}
+{"text": "この野菜は、夏でも腐りづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rotting has no human doer; use 腐りにくい."}
+{"text": "この地方は、冬でも雪が積もりづらい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Natural process, no doer; use 積もりにくい."}
+{"text": "今年の夏は、雨が降りづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Weather has no doer; use 降りにくい."}
+{"text": "この石は、時間がたっても溶けづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Objective property, no doer; use 溶けにくい."}
+{"text": "毎朝、犬におはようと言いづらいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but no reason to feel awkward greeting a dog."}
+{"text": "私は自分の名前を書きづらいので、他人に書かせます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: nobody finds writing their own name awkward."}
+{"text": "冷蔵庫を開けづらいから、冷蔵庫に話しかけます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsensical response to a mild awkwardness."}
+{"text": "歯を磨きづらいので、毎朝歯医者に電話します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd consequence; natives would not say this."}
+{"text": "先生には、少し頼みづらいので、友達に相談しるつもりです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しる is a broken verb form (する)."}
+{"text": "そのことは先生に言いづらいけど、勇気を出して言たんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言た is a broken past form (言った)."}
+{"text": "足が痛くて、階段が上がりづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Physical discomfort makes climbing hard."}
+{"text": "この箸は太すぎて、使いづらいね。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to use for the person."}
+{"text": "先生には、ちょっと聞きづらい質問です。", "label": "correct", "error_type": null, "register": "polite", "note": "Emotionally awkward to ask."}
+{"text": "友達にお金を貸してとは頼みづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Emotionally hard to ask."}
+{"text": "このペンは、細かい字が書きづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to write with."}
+{"text": "この薬は苦くて、飲みづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Unpleasant to take."}
+{"text": "雨の日は、傘をさすと前が見づらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Hard to see for the person."}
+{"text": "上司に反対意見は言いづらいものだ。", "label": "correct", "error_type": null, "register": "written", "note": "Emotional difficulty speaking up."}
+{"text": "このいすは低すぎて、立ちづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Physically hard to stand up from."}
+{"text": "会社では、私用の電話がしづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "する becomes しづらい."}
+{"text": "髪が長いと、プールで泳ぎづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to swim comfortably."}
+{"text": "この靴下は小さくて、はきづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to put on."}
+{"text": "彼の気持ちを思うと、本当のことは伝えづらい。", "label": "correct", "error_type": null, "register": "written", "note": "Emotionally hard to tell."}
+{"text": "字が小さくて、地図が読みづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to read."}
+{"text": "みんなが見ている前では、謝りづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Embarrassing to apologise in public."}
+{"text": "暗い道は、一人で歩きづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Uneasy to walk alone."}
+{"text": "その話題は、彼の前では出しづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Awkward to bring up."}
+{"text": "このふたは固くて、開けづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard for the person to open."}
+{"text": "眠くて、目が開けづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Physically hard to keep eyes open."}
+{"text": "この説明では、わかりづらいと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to understand."}
+{"text": "遠くて、友達の家へは行きづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Inconvenient to go."}
+{"text": "授業中は、手を挙げづらい雰囲気だった。", "label": "correct", "error_type": null, "register": "written", "note": "づらい before a noun, awkward atmosphere."}
+{"text": "コートが重くて、動きづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Physically hard to move."}
+{"text": "のどが痛くて、ご飯が食べづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Painful to eat."}
+{"text": "この部屋は狭くて、寝づらいんです。", "label": "correct", "error_type": null, "register": "polite", "note": "Uncomfortable to sleep in."}
+{"text": "彼女には、好きだと言いづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Emotionally hard to confess."}
+{"text": "初めてのお店は、入りづらいですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Awkward to enter."}
+{"text": "名前を忘れたので、もう一度聞きづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Embarrassing to ask again."}
+{"text": "長いスカートは、自転車に乗りづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Awkward to ride in."}
+{"text": "マスクをすると、息がしづらいですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Uncomfortable to breathe."}
+{"text": "まわりが静かすぎて、話しづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to talk."}
+{"text": "この席は、前の人の頭で黒板が見づらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to see the board."}
+{"text": "昨日けんかしたので、彼には話しかけづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to approach."}
+{"text": "厚い手袋だと、スマホが使いづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to operate."}
+{"text": "この服はきつくて、着づらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Uncomfortable to put on."}
+{"text": "悲しいことが多くて、笑いづらい時期でした。", "label": "correct", "error_type": null, "register": "written", "note": "Emotionally hard to laugh."}
+{"text": "かたいパンは、子どもが食べづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard for kids to eat."}
+{"text": "新しい学校では、友達が作りづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to make friends."}
+{"text": "エレベーターを乗って上がりづらいので、階段を使った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "乗る takes に, not を."}
+{"text": "声が小さい人の話は、聞き取りづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to catch."}
+{"text": "頼まれると、断りづらい性格です。", "label": "correct", "error_type": null, "register": "polite", "note": "Hard to refuse; づらい before a noun."}
+{"text": "人が多くて、大きな荷物では電車に乗りづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to board."}
+{"text": "この本は字が多くて、読みづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Hard to read."}
+{"text": "靴ひもがほどけると、走りづらいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Hard to run."}
+{"text": "みんなが帰ると、一人では残りづらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Awkward to stay behind."}
+{"text": "夜遅くは、近所に電話をかけづらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Awkward to phone."}
