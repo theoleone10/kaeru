@@ -1,0 +1,13 @@
+{"text": "駅に着くや否や、私に電話してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "や否や cannot lead into a request."}
+{"text": "明日、会社に着くや否や、会議に出るつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "や否や narrates past events, not plans."}
+{"text": "家に帰るや否や、宿題をしろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "や否や cannot be followed by a command."}
+{"text": "試験が終わるや否や、遊びたいと思っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A wish is not an instant following action."}
+{"text": "彼は大学を卒業するや否や、二十年後に社長になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Twenty years later is not 'the instant'."}
+{"text": "雨が降るや否や、傘を持っていきなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command; や否や needs a real past event."}
+{"text": "彼は水を飲むや否や、水を飲んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Repeats the same action; nobody says this."}
+{"text": "朝になるや否や、夜になった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd sequence for や否や."}
+{"text": "ねえ、ご飯を食べるや否や、歯を磨くよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff や否や in chatty speech about a routine."}
+{"text": "授業が始まるや否や、授業が始まった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Same event twice; unnatural."}
+{"text": "ドアが開くや否や、犬が飛び出してきるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "きるた is a broken past of くる."}
+{"text": "彼は席に着くや否や、話し始めいた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話し始めいた is a broken verb form."}
+{"text": "新製品は発売されるや否や、売り切れるだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Verb plus だ is ungrammatical here."}

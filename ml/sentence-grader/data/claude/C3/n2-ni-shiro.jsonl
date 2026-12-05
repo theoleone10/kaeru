@@ -1,0 +1,14 @@
+{"text":"どんな理由があるにせよ、人を傷つけてはいけない。","label":"correct","error_type":null,"register":"written","note":"Whatever the reason, concession."}
+{"text":"昨日行ったにしろ、勉強しました。","label":"incorrect","error_type":"meaning","register":"casual","note":"にしろ concedes a possibility; it is not for a real fact."}
+{"text":"今日は日曜日にしろ、会社は休みです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fixed fact does not take a concessive にしろ."}
+{"text":"疲れたにしろ、眠くなったから寝た。","label":"incorrect","error_type":"meaning","register":"casual","note":"Real situation, not a conceded possibility."}
+{"text":"冬にせよ、とても寒いです。","label":"incorrect","error_type":"meaning","register":"written","note":"A real, fixed condition does not take にせよ."}
+{"text":"試験に合格したにせよ、とても喜んでいる。","label":"incorrect","error_type":"meaning","register":"casual","note":"Real fact, not a concession."}
+{"text":"ここは図書館にしろ、静かにしましょうね。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fixed fact; にしろ concedes a possibility."}
+{"text":"パンにしろ、ごはんにしろ、パンにしろ、毎朝食べている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd repetition of the pattern."}
+{"text":"いずれにせよ、いずれにせよ、いずれにせよ、明日行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repetition."}
+{"text":"朝ごはんにしろ、昼ごはんにしろ、夕ごはんにしろ、全部食べた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd use for a plain list of meals."}
+{"text":"冗談にせよ、そんなことを言うはいけない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"言うはいけない is broken; should be 言ってはいけない."}
+{"text":"先生にせよ、犬にせよ、猫にせよ、みな朝ごはんを食べる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd list with にせよ."}
+{"text":"来るにしろ来ないにしろ、返事をしくてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しくて is a broken te-form."}
+{"text":"どちらにせよ、今週中に終わらせなければならなかい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ならなかい is a broken negative."}

@@ -1,0 +1,56 @@
+{"text": "子どもの服は泥ずくめになっていた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Mud and dirt is 泥まみれ, not ずくめ."}
+{"text": "古い本棚は、ほこりずくめだった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Dust is まみれ, not ずくめ."}
+{"text": "走り終わった彼は汗ずくめで倒れ込んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Sweaty is 汗まみれ or 汗だく, not ずくめ."}
+{"text": "猫にひっかかれて、腕は傷ずくめです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Covered in scratches is 傷だらけ."}
+{"text": "雨のあと、道はごみずくめだった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Litter everywhere is ごみだらけ."}
+{"text": "修理の人の手は、油ずくめだった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Smeared with oil is 油まみれ."}
+{"text": "私の部屋は机ずくめの教室みたいだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "ずくめ does not combine with plain objects like 机."}
+{"text": "弟の頭の中は、ゲームずくめだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Natives say ゲームばかり; ゲームずくめ is odd."}
+{"text": "引き出しの中は、靴下ずくめでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "ずくめ is not used for a pile of objects."}
+{"text": "このメニューは、お皿ずくめだと思う。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "お皿ずくめ is not a natural phrase."}
+{"text": "黒ずくめの男が玄関に立ちていた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "立ちていた is a broken て-form; ずくめ is fine."}
+{"text": "今年はいいことずくめの一年だたった。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "だたった is a broken past of だ."}
+{"text": "結婚式はごちそうずくめで、たくさん食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken ます form."}
+{"text": "黒ずくめの女の人が、バス停で待っていた。", "label": "correct", "error_type": null, "register": "written", "note": "黒ずくめ: dressed entirely in black."}
+{"text": "あの人はいつも黒ずくめの服を着ている。", "label": "correct", "error_type": null, "register": "casual", "note": "黒ずくめの + noun for all-black clothes."}
+{"text": "黒ずくめの集団が、夜の公園に集まった。", "label": "correct", "error_type": null, "register": "written", "note": "Group all in black, narrative style."}
+{"text": "ライブには黒ずくめで行くつもりです。", "label": "correct", "error_type": null, "register": "polite", "note": "黒ずくめで as a manner phrase."}
+{"text": "彼女は黒ずくめだったので、すぐ目立った。", "label": "correct", "error_type": null, "register": "casual", "note": "黒ずくめだった as predicate."}
+{"text": "葬式の日、親戚はみんな黒ずくめだった。", "label": "correct", "error_type": null, "register": "written", "note": "All in black at a funeral."}
+{"text": "黒ずくめの警備員が、入口を守っていた。", "label": "correct", "error_type": null, "register": "written", "note": "Guard dressed all in black."}
+{"text": "ハロウィンの夜、黒ずくめの魔女が歩いていた。", "label": "correct", "error_type": null, "register": "written", "note": "A witch dressed in black only."}
+{"text": "花嫁は白ずくめの衣装で、教会に入った。", "label": "correct", "error_type": null, "register": "written", "note": "白ずくめ: entirely white clothing."}
+{"text": "雪の日、彼は白ずくめの格好で現れた。", "label": "correct", "error_type": null, "register": "written", "note": "All-white outfit."}
+{"text": "病院の廊下は白ずくめで、少し怖かった。", "label": "correct", "error_type": null, "register": "casual", "note": "Everything white; ずくめ for a scene."}
+{"text": "赤ずくめのサンタが、店の前で笑っていた。", "label": "correct", "error_type": null, "register": "written", "note": "All red outfit."}
+{"text": "今月は、いいことずくめで気分がいいです。", "label": "correct", "error_type": null, "register": "polite", "note": "A month full of nothing but good things."}
+{"text": "転職してから、いいことずくめの毎日だ。", "label": "correct", "error_type": null, "register": "casual", "note": "いいことずくめの + noun."}
+{"text": "旅行は天気もよく、いいことずくめだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Trip with only good things."}
+{"text": "合格も決まって、いいことずくめの春になった。", "label": "correct", "error_type": null, "register": "written", "note": "A spring of nothing but good news."}
+{"text": "最近はいいことずくめで、少し怖いくらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Positive run of luck."}
+{"text": "先週はいやなことずくめで、休みたかった。", "label": "correct", "error_type": null, "register": "casual", "note": "ずくめ can also describe a run of bad things."}
+{"text": "引っ越しの日は、困ったことずくめだった。", "label": "correct", "error_type": null, "register": "casual", "note": "A day of nothing but troubles."}
+{"text": "彼の人生は、苦労ずくめだったと言われる。", "label": "correct", "error_type": null, "register": "written", "note": "A life of nothing but hardship."}
+{"text": "祖母の誕生日は、ごちそうずくめだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Feast of nothing but fine dishes."}
+{"text": "お正月は、ごちそうずくめで太ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "New Year, one feast dish after another."}
+{"text": "ホテルの夕食は、ごちそうずくめでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Dinner of nothing but delicacies."}
+{"text": "パーティーでは、ごちそうずくめの料理が並んだ。", "label": "correct", "error_type": null, "register": "written", "note": "ごちそうずくめの + noun."}
+{"text": "社長の家での食事は、ごちそうずくめだった。", "label": "correct", "error_type": null, "register": "written", "note": "A meal of nothing but treats."}
+{"text": "この寮は、規則ずくめで息が詰まりそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "A dorm full of nothing but rules."}
+{"text": "新しい職場は規則ずくめで、自由がありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Workplace full of rules."}
+{"text": "規則ずくめの学校生活に、みんな疲れていた。", "label": "correct", "error_type": null, "register": "written", "note": "規則ずくめの + noun."}
+{"text": "あの寮は、規則ずくめだと聞いている。", "label": "correct", "error_type": null, "register": "casual", "note": "Hearsay about rule-filled dorm."}
+{"text": "この会社は、決まりごとずくめで窮屈だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Nothing but fixed rules; stifling."}
+{"text": "しきたりずくめの家に、私は嫁いだ。", "label": "correct", "error_type": null, "register": "written", "note": "A house full of customs."}
+{"text": "約束事ずくめの世界で、彼は育った。", "label": "correct", "error_type": null, "register": "written", "note": "A world made up of conventions."}
+{"text": "今日の旅は、楽しいことずくめでした。", "label": "correct", "error_type": null, "register": "polite", "note": "A trip of only fun things."}
+{"text": "夏休みは、楽しいことずくめだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Summer break full of fun."}
+{"text": "留学生活は、驚きずくめの毎日だった。", "label": "correct", "error_type": null, "register": "written", "note": "Days full of nothing but surprises."}
+{"text": "初めての海外は、驚きずくめでした。", "label": "correct", "error_type": null, "register": "polite", "note": "First trip abroad: constant surprises."}
+{"text": "新婚旅行は、ぜいたくずくめの一週間だった。", "label": "correct", "error_type": null, "register": "written", "note": "A week of nothing but luxury."}
+{"text": "社長の暮らしは、ぜいたくずくめだそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "A life of luxury only."}
+{"text": "新しい生活は、初めてづくめで忙しい。", "label": "correct", "error_type": null, "register": "casual", "note": "づくめ spelling: everything is a first."}
+{"text": "入学したばかりで、毎日が初めてずくめだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Every day brings only firsts."}
+{"text": "今回の出張は、結構ずくめの旅でした。", "label": "correct", "error_type": null, "register": "polite", "note": "結構ずくめ: everything splendid."}
+{"text": "新しい町は発見ずくめで、散歩が楽しい。", "label": "correct", "error_type": null, "register": "casual", "note": "Constant discoveries."}
+{"text": "この国の生活は、制限ずくめで不便だった。", "label": "correct", "error_type": null, "register": "written", "note": "A life of nothing but restrictions."}

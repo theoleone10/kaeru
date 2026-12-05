@@ -1,0 +1,38 @@
+{"text":"この通りは、桜の木が多いことから、桜通りと呼ばれている。","label":"correct","error_type":null,"register":"written","note":"Origin of a street name."}
+{"text":"靴がぬれていたことから、雨の中を歩いたとわかった。","label":"correct","error_type":null,"register":"written","note":"Evidence leading to a conclusion."}
+{"text":"形が猫に似ていることから、この島は猫島と名付けられた。","label":"correct","error_type":null,"register":"written","note":"Origin of the island's name."}
+{"text":"床に足あとが残っていたことから、誰かが入ったと考えられる。","label":"correct","error_type":null,"register":"written","note":"Footprints as evidence."}
+{"text":"彼は毎日図書館にいることから、本の虫と呼ばれている。","label":"correct","error_type":null,"register":"casual","note":"Nickname origin."}
+{"text":"窓が開いていたことから、犯人は庭から逃げたと思われる。","label":"correct","error_type":null,"register":"written","note":"Inference from an open window."}
+{"text":"昔、ここに市場があったことから、市場町と呼ばれた。","label":"correct","error_type":null,"register":"written","note":"Name comes from a past fact."}
+{"text":"彼女がいつも笑顔であることから、好かれているとわかります。","label":"correct","error_type":null,"register":"polite","note":"Evidence from her constant smile."}
+{"text":"川の水が少ないことから、今年は雨が少なかったと考えられる。","label":"correct","error_type":null,"register":"written","note":"Inference from low river water."}
+{"text":"顔が赤いことから、彼がお酒を飲んだとわかりました。","label":"correct","error_type":null,"register":"polite","note":"Red face as evidence."}
+{"text":"山の形が帽子に似ていることから、帽子山と呼ばれている。","label":"correct","error_type":null,"register":"written","note":"Origin of a mountain name."}
+{"text":"雪がよく降ることから、この地方は雪国と呼ばれる。","label":"correct","error_type":null,"register":"written","note":"Name from a characteristic fact."}
+{"text":"日本は地震が多いことから、建物の安全が重視されている。","label":"correct","error_type":null,"register":"written","note":"Fact leading to a conclusion."}
+{"text":"手紙の字が乱れていたことから、急いで書いたとわかった。","label":"correct","error_type":null,"register":"written","note":"Messy writing as evidence."}
+{"text":"店の前に長い列があることから、人気があるとわかります。","label":"correct","error_type":null,"register":"polite","note":"The queue shows popularity."}
+{"text":"犬が吠えなかったことから、犯人は知り合いだと推理された。","label":"correct","error_type":null,"register":"written","note":"Deduction from the silent dog."}
+{"text":"魚が多く取れることから、この港は魚の町として知られる。","label":"correct","error_type":null,"register":"written","note":"Reputation from a fact."}
+{"text":"二人の名前が同じであることから、兄弟だと思われた。","label":"correct","error_type":null,"register":"written","note":"Inference from matching names."}
+{"text":"家の中が静かなことから、誰もいないとわかった。","label":"correct","error_type":null,"register":"written","note":"な-adjective plus ことから as evidence."}
+{"text":"駅が海の近くにあることから、海駅と名付けられた。","label":"correct","error_type":null,"register":"written","note":"Naming origin."}
+{"text":"夜になると星がよく見えることから、星ヶ丘と呼ばれる。","label":"correct","error_type":null,"register":"written","note":"Place name origin."}
+{"text":"毎年同じ時期に鳥が来ることから、渡り鳥の通り道だとわかった。","label":"correct","error_type":null,"register":"written","note":"Pattern as evidence."}
+{"text":"大きな足あとがあることから、熊が出たのだと考えられる。","label":"correct","error_type":null,"register":"written","note":"Footprints suggest a bear."}
+{"text":"頭が痛いことから、今日は学校を休みます。","label":"incorrect","error_type":"meaning","register":"polite","note":"ことから is for evidence or origin, not a personal reason."}
+{"text":"疲れたことから、早く寝ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Simple personal reason needs から or ので."}
+{"text":"雨が降っていることから、傘を持ってきてください。","label":"incorrect","error_type":"meaning","register":"polite","note":"ことから cannot lead into a request."}
+{"text":"お腹がすいたことから、ラーメンを食べに行こう。","label":"incorrect","error_type":"meaning","register":"casual","note":"Personal reason plus volition does not fit."}
+{"text":"友達と約束があることから、今日は先に帰ります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Simple personal reason; use ので."}
+{"text":"時間がないことから、急いで来なさい。","label":"incorrect","error_type":"meaning","register":"casual","note":"ことから cannot be followed by a command."}
+{"text":"空が青いことから、空は青いと考えられる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Circular; the fact is the conclusion."}
+{"text":"彼の名前が田中であることから、田中という名前だとわかる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Tautology."}
+{"text":"犬が犬であることから、犬は犬と呼ばれています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Circular; nobody explains a name this way."}
+{"text":"私の家は駅から近いことから、私の家と呼んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd origin for a plain word."}
+{"text":"窓が割れていたことから、泥棒が入たとわかりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"入た is a broken past form."}
+{"text":"形が似ているいることから、この岩は亀岩と呼ばれる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"似ているいる is a doubled verb ending."}
+{"text":"この町は桜が多いことから、桜町とよばれるている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"よばれるている is a broken form."}
+{"text":"電気がついていることから、まだ彼は起きているとわかります。","label":"correct","error_type":null,"register":"polite","note":"Light on as evidence."}
+{"text":"祖母が毎朝歩くことから、健康に気をつけているとわかります。","label":"correct","error_type":null,"register":"polite","note":"Daily walk as evidence."}

@@ -54,3 +54,4 @@
 {"text": "寂しがり屋の祖母のことだから、電話を待っているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
 {"text": "早起きの祖父のことだから、もう散歩に出ただろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
 {"text": "正義感の強い彼のことだから、黙っていないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text":"料理が苦手な父のことだから、カレーを焦がしたでしょう。","label":"correct","error_type":null,"register":"polite","note":"Guess based on knowing Dad's cooking."}

@@ -54,3 +54,5 @@
 {"text": "練習を休まず続けてこそ、結果が出ます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
 {"text": "苦い経験をしてこそ、大人になれるんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
 {"text": "人に読まれてこそ、本は生きる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text":"経験を積んでこそ、一人前の医者になれる。","label":"correct","error_type":null,"register":"written","note":"Only by gaining experience does one become a real doctor."}
+{"text":"自分の足で歩いてこそ、町の良さがわかります。","label":"correct","error_type":null,"register":"polite","note":"Only by walking yourself do you see a town's charm."}

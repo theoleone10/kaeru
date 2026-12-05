@@ -1,0 +1,16 @@
+{"text":"車は便利な反面、維持費が高い。","label":"correct","error_type":null,"register":"written","note":"Two sides of one thing."}
+{"text":"父は厳しい一方で、とても家族思いです。","label":"correct","error_type":null,"register":"polite","note":"Contrasting traits of one person."}
+{"text":"田舎の暮らしは静かな反面、不便なこともある。","label":"correct","error_type":null,"register":"written","note":"Quiet but inconvenient."}
+{"text":"兄は背が高い反面、弟は野球が好きです。","label":"incorrect","error_type":"meaning","register":"polite","note":"反面 needs one subject with two sides; no contrast here."}
+{"text":"この店は安い反面、料理もおいしい。","label":"incorrect","error_type":"meaning","register":"casual","note":"反面 needs a contrast; both points are good."}
+{"text":"彼は親切な一方で、とても優しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast; 一方で needs opposing sides."}
+{"text":"新しいスマホは軽い反面、とても持ちやすい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Both are positive; no contrast."}
+{"text":"この町は人口が増える反面、人がどんどん多くなっている。","label":"incorrect","error_type":"meaning","register":"written","note":"Restates the same thing; no contrast."}
+{"text":"彼女は頭がいい反面、成績もいつも一番だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Success follows from smartness; no contrast."}
+{"text":"ぼくは遊ぶのが楽しい反面、手洗いが若干面倒であると言えるよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Stiff register in a child's speech."}
+{"text":"日本は島国である反面、島国である。","label":"incorrect","error_type":"unnatural","register":"written","note":"Tautology."}
+{"text":"私の弟は背が高い一方で、私の兄の身長は高くありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needlessly wordy and stiff comparison."}
+{"text":"朝ごはんを食べた反面、昼ごはんも食べた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"No contrast; absurd use."}
+{"text":"都会は便利な反面、空気がきたないて、人も多いです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きたないて is a broken form."}
+{"text":"兄は元気な一方、弟は部屋で本をよむます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"よむます is a broken polite form."}
+{"text":"この車は安い反面、修理にお金をかかる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle: お金がかかる."}
