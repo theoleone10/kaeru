@@ -1,0 +1,67 @@
+{"text": "年齢のいかんにかかわらず、三十歳以上のみ応募できます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts 'regardless of age' by restricting applicants to 30 and older."}
+{"text": "国籍のいかんによらず、日本人のみが採用対象です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts 'regardless of nationality' by limiting eligibility to Japanese nationals."}
+{"text": "業績のいかんによって、賞与は常に一律支給される。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "'Depending on performance' conflicts with always paying a flat-rate bonus."}
+{"text": "収入のいかんで、すべての世帯が同額を負担する。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "'Depending on income' conflicts with every household paying the exact same amount."}
+{"text": "得点のいかんによらず、点数が高い人ほど上位になる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "'Regardless of score' directly contradicts ranking people by higher scores."}
+{"text": "天候のいかんでは、雨でも晴れでも必ず実施します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Depending on weather' conflicts with holding the event rain or shine."}
+{"text": "机の脚の本数のいかんで、今日の夕飯の味噌汁が変わる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd causal link and awkward possessive chains nobody would say."}
+{"text": "靴下の色のいかんによらず、犬は毎日四本の足で歩きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but pairing sock color with how dogs walk is absurd."}
+{"text": "私の兄の友達の家の庭の広さのいかんによって決まります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but six chained の possessives sound completely unnatural."}
+{"text": "空腹度のいかんにかかわらず、私は体内に食事を投入します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 'inserting meals into the body' is unnatural phrasing."}
+{"text": "交渉のいかんで、契約条件が大きく変わるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "変わるます is a broken polite form; いかんで is used correctly."}
+{"text": "事情のいかんにかかわらず、無断欠勤は一切認めるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "認めるない is a broken negative form; いかんにかかわらず is fine."}
+{"text": "予算のいかんによって、計画の実現が難しいくなります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "難しいくなります fails to drop い before く; target is fine."}
+{"text": "天候のいかんで、屋外ツアーは中止となります。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal notice using いかんで for outcome depending on weather."}
+{"text": "対応いかんで、顧客からの信頼が大きく変わる。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus いかんで expressing that trust depends on response."}
+{"text": "今期の業績いかんで、来年度の給与が決まります。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal business statement that salary depends on current performance."}
+{"text": "審査のいかんで、融資の可否が判断される。", "label": "correct", "error_type": null, "register": "written", "note": "Written style using いかんで for loan approval depending on review."}
+{"text": "交渉の結果いかんで、契約するかどうかが決まる。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + いかんで: the outcome depends on it."}
+{"text": "治療の経過いかんで、退院の日程を調整します。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal explanation that discharge schedule depends on treatment progress."}
+{"text": "住民の意見いかんで、再開発の案を修正する。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating plan revisions depend on residents' opinions."}
+{"text": "市場の動向いかんで、生産台数を見直します。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal business phrasing that output depends on market trends."}
+{"text": "初期対応のいかんで、被害の規模が左右される。", "label": "correct", "error_type": null, "register": "written", "note": "Written style showing damage scale depends on initial response."}
+{"text": "選手の体調いかんで、先発メンバーを選びます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal statement that starting lineup depends on player condition."}
+{"text": "本人の意欲いかんで、昇進の道が開かれる。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating promotion prospects depend on personal motivation."}
+{"text": "検査の結果いかんでは、入院が必要になります。", "label": "correct", "error_type": null, "register": "polite", "note": "いかんでは properly introduces a possible outcome depending on test results."}
+{"text": "調査のいかんでは、契約を解除せざるを得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written style for contract cancellation depending on investigation."}
+{"text": "回答のいかんでは、法的措置を検討いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal notice that legal action may follow depending on reply."}
+{"text": "景気のいかんでは、増税が見送られることもある。", "label": "correct", "error_type": null, "register": "written", "note": "Written style using いかんでは for possible tax hike postponement."}
+{"text": "状況のいかんでは、式典を延期する場合があります。", "label": "correct", "error_type": null, "register": "polite", "note": "Official polite notice that ceremony may be postponed depending on conditions."}
+{"text": "面接の評価いかんでは、不採用となることもある。", "label": "correct", "error_type": null, "register": "written", "note": "Written style showing rejection is possible depending on interview evaluation."}
+{"text": "協議のいかんでは、新たな合意に至る可能性もある。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written statement of possible agreement depending on talks."}
+{"text": "積雪量のいかんでは、列車が運休になる恐れがある。", "label": "correct", "error_type": null, "register": "written", "note": "Formal warning that trains may stop depending on snowfall depth."}
+{"text": "出席者の人数いかんでは、会場を変更いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite notice that venue may change depending on attendee count."}
+{"text": "弁明のいかんでは、処分を重くすることもあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal statement that penalty may increase depending on explanation."}
+{"text": "商品の品質いかんによって、販売価格が異なります。", "label": "correct", "error_type": null, "register": "polite", "note": "いかんによって expresses that selling price varies by product quality."}
+{"text": "指導者の手腕いかんによって、組織の未来は変わる。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating an organization's future depends on leadership skill."}
+{"text": "稼働率のいかんによって、工場の収益は変動する。", "label": "correct", "error_type": null, "register": "written", "note": "Written business statement that revenue varies with operating rate."}
+{"text": "過失の程度いかんによって、賠償額が決まります。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal explanation that compensation depends on degree of fault."}
+{"text": "気象条件のいかんによって、作物の出来が左右される。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating crop yield depends on weather conditions."}
+{"text": "貢献度のいかんによって、報奨金の額が算出されます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite statement that bonus amount depends on contribution level."}
+{"text": "解釈のいかんによって、条文の意味が大きく変わる。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written sentence saying legal meaning depends on interpretation."}
+{"text": "応募者の適性いかんによって、担当業務を割り振ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite HR notice assigning duties depending on applicant aptitude."}
+{"text": "投票率のいかんによって、選挙の結果は大きく動く。", "label": "correct", "error_type": null, "register": "written", "note": "News-style written sentence that election outcomes depend on turnout."}
+{"text": "利用頻度のいかんによって、割引率が設定されます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite notice that discount rate depends on usage frequency."}
+{"text": "準備のいかんによって、講演の成否が決まる。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating lecture success depends on preparation."}
+{"text": "年齢のいかんによらず、どなたでも応募できます。", "label": "correct", "error_type": null, "register": "polite", "note": "Official polite notice using いかんによらず for open eligibility."}
+{"text": "経験のいかんによらず、意欲のある人材を募集します。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal recruiting notice inviting applicants regardless of experience."}
+{"text": "学歴のいかんによらず、実力で評価される制度だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating evaluation is by merit regardless of education."}
+{"text": "国籍のいかんによらず、基本的人権は尊重される。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written statement that human rights apply regardless of nationality."}
+{"text": "役職のいかんによらず、全員が規則を守るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Written statement that rules apply to all regardless of rank."}
+{"text": "金額のいかんによらず、領収書の発行が必要です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite business rule requiring receipts regardless of the amount."}
+{"text": "事情のいかんによらず、期限後の提出は認めません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal policy rejecting late submissions regardless of circumstances."}
+{"text": "成否のいかんによらず、挑戦した意義は大きい。", "label": "correct", "error_type": null, "register": "written", "note": "Written style saying the challenge matters regardless of success."}
+{"text": "使用状況のいかんによらず、開封後の交換は不可です。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal store policy refusing exchanges after opening regardless of condition."}
+{"text": "居住地のいかんによらず、オンラインで受講できる。", "label": "correct", "error_type": null, "register": "written", "note": "Written notice stating online classes are available regardless of residence."}
+{"text": "天候いかんによらず、展示会は屋内で開催されます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite notice that indoor exhibition proceeds regardless of weather."}
+{"text": "性別のいかんにかかわらず、平等な機会が与えられる。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written statement guaranteeing equal opportunity regardless of gender."}
+{"text": "収入のいかんにかかわらず、全ての世帯が対象です。", "label": "correct", "error_type": null, "register": "polite", "note": "Official polite notice covering all households regardless of income."}
+{"text": "結果のいかんにかかわらず、全力を尽くすことが大切だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written style emphasizing full effort regardless of outcome."}
+{"text": "理由のいかんにかかわらず、当日キャンセルは有料です。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal policy charging for same-day cancellations regardless of reason."}
+{"text": "動機のいかんにかかわらず、暴力行為は許されない。", "label": "correct", "error_type": null, "register": "written", "note": "Written statement condemning violence regardless of motive."}
+{"text": "職歴のいかんにかかわらず、研修制度を利用できます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite company notice offering training regardless of work history."}
+{"text": "規模のいかんにかかわらず、安全基準は同一である。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written statement that safety standards apply regardless of scale."}
+{"text": "所属のいかんにかかわらず、自由に意見を述べてよい。", "label": "correct", "error_type": null, "register": "written", "note": "Written policy allowing free expression regardless of affiliation."}
+{"text": "立場のいかんにかかわらず、説明責任を果たすべきです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite statement requiring accountability regardless of position."}
+{"text": "勝敗のいかんにかかわらず、健闘をたたえ合った。", "label": "correct", "error_type": null, "register": "written", "note": "Written style describing mutual praise regardless of winning or losing."}
+{"text": "内容のいかんにかかわらず、個人情報は厳重に管理します。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal privacy notice protecting all personal data regardless of content."}

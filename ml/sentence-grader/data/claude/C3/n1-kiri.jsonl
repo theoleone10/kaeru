@@ -1,0 +1,13 @@
+{"text": "先週この店へ行ったきり、毎日通っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "た-form + きり means not since; contradicts going every day."}
+{"text": "兄に傘を貸したきり、すぐ翌日に返してもらった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "た-form + きり implies never returned; contradicts getting it back."}
+{"text": "社長は新方針を示したきり、何度も説明会を開いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "た-form + きり means no follow-up; contradicts holding repeated briefings."}
+{"text": "ここで買うのはこれっきりなので、来月も買います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "これっきり means this last time only; contradicts buying next month."}
+{"text": "一回きりのチャンスだから、何度でもやり直せる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "一回きり means one time only; contradicts being able to redo it."}
+{"text": "病人に付きっきりであるため、一度も顔を見ていない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "付きっきり means staying constantly beside someone; contradicts never seeing them."}
+{"text": "私は一人きりで自分の部屋に存在しています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 部屋にいます, not 存在しています."}
+{"text": "私の父の妹の夫の会社の猫が逃げたきり戻らない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but five chained の possessives sound absurdly unnatural."}
+{"text": "彼はその本を手に取ったきり、眼球を動かさなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 眼球を動かさなかった is robotic; natives say 目を離さなかった."}
+{"text": "おいしいケーキを摂取するのはこれっきりにします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 摂取する is overly clinical for eating delicious cake."}
+{"text": "鍵をなくしたきり、家の中を探しても見つかるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見つかるません is a broken polite negative; なくしたきり is fine."}
+{"text": "手紙を出したが、それっきり一度も返事が来るない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "来るない is a broken negative of 来る; それっきり is fine."}
+{"text": "あの作家は受賞したきり、新作を一冊も書きていない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "書きていない uses a broken て-form; 受賞したきり is fine."}

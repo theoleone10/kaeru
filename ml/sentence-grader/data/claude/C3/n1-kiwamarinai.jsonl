@@ -1,0 +1,62 @@
+{"text": "この道は危険極まりないので、子供でも安全に歩けます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "極まりない intensifies danger; it does not negate it."}
+{"text": "彼の対応は失礼極まりないので、顧客から好評だった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "極まりない means utterly rude, not polite, contradicting praise."}
+{"text": "無責任極まりない部長なので、安心して仕事を任せられる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "極まりない intensifies irresponsibility; trusting him contradicts its meaning."}
+{"text": "不愉快極まりない接客のおかげで、楽しく買い物できた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "極まりない means utterly unpleasant, contradicting an enjoyable shopping experience."}
+{"text": "少し困った程度なので、迷惑極まりないと言えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "極まりない expresses an extreme degree, contradicting a slight trouble."}
+{"text": "危険極まる作業ですが、安全面には一切問題ありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "危険極まる means extremely dangerous, contradicting having no safety issues."}
+{"text": "私の母の姉の夫の犬の行動は迷惑極まりない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward chain of five possessives; target usage is fine."}
+{"text": "人間の目で道を見ないで運転するのは危険極まりない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Robotic phrasing 人間の目で; natives say 前を見ないで."}
+{"text": "店員が客の耳に暴言を届けるのは不愉快極まりない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Unnatural wording 客の耳に暴言を届ける; target is fine."}
+{"text": "自分自身の足で他人の足を踏むのは無礼極まる行為です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant 自分自身の足で sounds robotic; target is fine."}
+{"text": "約束を破るて謝らない態度は不誠実極まりない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "破るて is a broken て-form of 破る; target is fine."}
+{"text": "説明を全くするないのは無責任極まりないと思います。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するない is a broken negative form; target is fine."}
+{"text": "人の話を聞くないで批判するのは失礼極まる行為です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "聞くないで should be 聞かないで; target structure is fine."}
+{"text": "凍結した道路を走ることは危険極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective stem 危険 plus 極まりない for extreme danger."}
+{"text": "深夜に知らない人から電話が来るのは迷惑極まりないですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Expresses utter nuisance formally with 迷惑極まりない."}
+{"text": "苦情に対する会社の対応は無責任極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "無責任極まりない emphasizes utterly irresponsible corporate behavior."}
+{"text": "会議中に居眠りをするとは不謹慎極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "不謹慎極まりない intensifies disapproval of sleeping during a meeting."}
+{"text": "一方的に契約を打ち切るのは不誠実極まりないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 不誠実極まりない in polite speech for extreme dishonesty."}
+{"text": "予選で敗退してしまい、残念極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "残念極まりない conveys deep regret over losing in qualifiers."}
+{"text": "店員の横柄な言葉遣いは不愉快極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "不愉快極まりない expresses strong displeasure at rude staff speech."}
+{"text": "個人情報をずさんに扱うのは非常識極まりない行為です。", "label": "correct", "error_type": null, "register": "polite", "note": "非常識極まりない modifies a noun to condemn reckless data handling."}
+{"text": "今回の不祥事は誠に遺憾極まりない事態である。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written style pairing 遺憾極まりない with である."}
+{"text": "年上の人に挨拶もしないとは無礼極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "無礼極まりない strongly criticizes failing to greet an elder."}
+{"text": "この規則は一部の人だけに有利で、不公平極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "不公平極まりない emphasizes extreme unfairness of the rule."}
+{"text": "彼の言い訳は不自然極まりないと感じました。", "label": "correct", "error_type": null, "register": "polite", "note": "不自然極まりない with と感じました for an utterly unnatural excuse."}
+{"text": "厨房が油まみれで、不潔極まりない店だった。", "label": "correct", "error_type": null, "register": "written", "note": "不潔極まりない modifies 店 to describe extreme filth."}
+{"text": "弱い動物をいじめるのは残酷極まりない行為だ。", "label": "correct", "error_type": null, "register": "written", "note": "残酷極まりない intensifies condemnation of animal cruelty."}
+{"text": "部下に責任を押しつけるとは卑怯極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "卑怯極まりない condemns shifting blame onto a subordinate."}
+{"text": "あの長時間の講義は退屈極まりないものでした。", "label": "correct", "error_type": null, "register": "polite", "note": "退屈極まりない expresses utter boredom in polite past tense."}
+{"text": "彼の無責任極まりない発言に、皆があきれた。", "label": "correct", "error_type": null, "register": "written", "note": "Na-adjective + 極まりない for strong criticism."}
+{"text": "逆転ホームランで勝つとは痛快極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "Positive use: 痛快極まりない expresses utter exhilaration."}
+{"text": "自分の都合だけで予定を変えるのは身勝手極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "身勝手極まりない strongly criticizes selfish schedule changes."}
+{"text": "理由も言わずに減給するとは理不尽極まりない話です。", "label": "correct", "error_type": null, "register": "polite", "note": "理不尽極まりない describes an utterly unreasonable pay cut."}
+{"text": "確認もせずに噂を広めるのは軽率極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "軽率極まりない condemns spreading unverified rumors."}
+{"text": "他人を見下すような発言は傲慢極まりないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "傲慢極まりない intensifies criticism of condescending remarks."}
+{"text": "嫌がる客に契約を迫る手法は強引極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "強引極まりない describes an utterly pushy sales tactic."}
+{"text": "言い争いで相手の悪口を言うのは幼稚極まりないですね。", "label": "correct", "error_type": null, "register": "polite", "note": "幼稚極まりない criticizes childish name-calling in an argument."}
+{"text": "駅まで歩いて四十分もかかり、不便極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "不便極まりない emphasizes extreme inconvenience of location."}
+{"text": "指導者の曖昧極まりない説明に市民は怒った。", "label": "correct", "error_type": null, "register": "written", "note": "曖昧極まりない modifies 説明 for an utterly vague explanation."}
+{"text": "台風の中を海へ泳ぎに行くなど無謀極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "無謀極まりない strongly criticizes reckless swimming during a typhoon."}
+{"text": "案内板が一つもなく、不親切極まりない施設です。", "label": "correct", "error_type": null, "register": "polite", "note": "不親切極まりない describes an utterly unhelpful facility."}
+{"text": "あの判決は証拠を無視した不当極まりないものだ。", "label": "correct", "error_type": null, "register": "written", "note": "不当極まりない expresses strong objection to an unjust ruling."}
+{"text": "同じ議論を何時間も繰り返すのは不毛極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "不毛極まりない describes an utterly fruitless repetitive debate."}
+{"text": "今後の見通しは不安定極まりないと言えます。", "label": "correct", "error_type": null, "register": "polite", "note": "不安定極まりない with と言えます for an utterly unstable outlook."}
+{"text": "荷物を投げ入れる配達員の態度は乱暴極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "乱暴極まりない criticizes extremely rough package handling."}
+{"text": "嘘をつきながら偉そうに語る姿は滑稽極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "滑稽極まりない expresses utter absurdity of a boastful liar."}
+{"text": "点検を怠って事故を起こすとは怠慢極まりない。", "label": "correct", "error_type": null, "register": "written", "note": "怠慢極まりない condemns extreme negligence causing an accident."}
+{"text": "失礼極まる発言に対し、すぐ謝罪を求めました。", "label": "correct", "error_type": null, "register": "polite", "note": "失礼極まる modifies 発言 to describe utterly rude remarks."}
+{"text": "無免許で高速道路を走る危険極まる行為が摘発された。", "label": "correct", "error_type": null, "register": "written", "note": "危険極まる modifies 行為 in formal news reporting."}
+{"text": "不愉快極まる噂を流され、大変困っています。", "label": "correct", "error_type": null, "register": "polite", "note": "不愉快極まる modifies 噂 for an utterly unpleasant rumor."}
+{"text": "電車内で大声を出す迷惑極まる客がいた。", "label": "correct", "error_type": null, "register": "written", "note": "迷惑極まる modifies 客 to describe an utterly disruptive passenger."}
+{"text": "政治家の無責任極まる発言が批判を浴びている。", "label": "correct", "error_type": null, "register": "written", "note": "無責任極まる modifies 発言 in journalistic style."}
+{"text": "非常識極まる行動は絶対に許されません。", "label": "correct", "error_type": null, "register": "polite", "note": "非常識極まる modifies 行動 in a firm polite statement."}
+{"text": "遺憾極まる事件の再発防止を強く望みます。", "label": "correct", "error_type": null, "register": "polite", "note": "遺憾極まる modifies 事件 in formal polite speech."}
+{"text": "弱者を狙う卑劣極まる詐欺に怒りを覚える。", "label": "correct", "error_type": null, "register": "written", "note": "卑劣極まる modifies 詐欺 to condemn a despicable scam."}
+{"text": "権力を振りかざす横暴極まる振る舞いに呆れました。", "label": "correct", "error_type": null, "register": "polite", "note": "横暴極まる modifies 振る舞い for utterly tyrannical conduct."}
+{"text": "不衛生極まる環境で食品を製造していたそうだ。", "label": "correct", "error_type": null, "register": "written", "note": "不衛生極まる modifies 環境 for extremely unsanitary conditions."}
+{"text": "初対面の人に年齢を聞くのは失礼きわまりないですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana form きわまりない after 失礼 in polite commentary."}
+{"text": "あの舞台はユーモアにあふれ、愉快きわまりない。", "label": "correct", "error_type": null, "register": "written", "note": "Positive use: 愉快きわまりない expresses utter delight."}
+{"text": "準備不足でお粗末きわまりない発表になってしまった。", "label": "correct", "error_type": null, "register": "written", "note": "お粗末きわまりない modifies 発表 for an utterly shoddy presentation."}
+{"text": "危険きわまる崖の近くには入らないでください。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana form きわまる modifying 崖 in a polite warning."}
+{"text": "無礼きわまる手紙を受け取り、言葉を失いました。", "label": "correct", "error_type": null, "register": "polite", "note": "無礼きわまる modifies 手紙 to describe an utterly rude letter."}

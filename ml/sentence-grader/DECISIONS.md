@@ -47,3 +47,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - C3 and C4 run as Claude Code subagents (subscription path, §7.5.2). The terms were not re-checked before this step.
 - OmniRoute (free third-party models) was tried for C3 fill sentences and rejected: most of its "correct" やがる sentences were broken Japanese.
 - Pilot C4 batches renamed `C4-P1`..`C4-P3`; the full sample is `C4-01`..`C4-11` (1,034 of 34,465 corruptions, 3%).
+
+## 2026-12-05 — Gemini writes C3 from chunk 36 on
+
+- The owner now has Google AI Pro (Gemini, through the Antigravity CLI) and chose to trust Gemini for C3. The earlier choices to keep C3 on Claude and to reject third-party models were made before Gemini was available.
+- From chunk 36, C3 sentences are written by Gemini 4 Neon (high effort) via `~/.claude/bin/gem pro`, one call per point, with the same prompt (`prompts/C3-judgment.md`) and the same validator.
+- Claude coordinates the run and spot-checks the output. It does not rewrite every line.
+- Chunks 1–35 stay as Claude wrote them. Report Gemini's share in the dataset report, so its labels can be checked separately against the gold set.
+- Google's terms on training models with Gemini output were not checked before this step.

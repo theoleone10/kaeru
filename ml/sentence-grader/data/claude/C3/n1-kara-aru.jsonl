@@ -1,0 +1,13 @@
+{"text": "三センチからある短い鉛筆を使っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "からある marks a large size, not a short 3cm pencil."}
+{"text": "五十円からする安いガムをコンビニで買った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からする stresses a high price, not cheap 50-yen gum."}
+{"text": "この指輪は二百万円からあるそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "からある is for size or weight; prices require からする."}
+{"text": "重さ五十キロからする鉄の塊を持ち上げた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "からする is for prices; heavy weight requires からある."}
+{"text": "狭いホールで四人からの聴衆が拍手を送った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "からの emphasizes a huge crowd, not just four listeners."}
+{"text": "十グラムからある軽い手紙をポストに入れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からある marks surprising weight, not a light 10g letter."}
+{"text": "私の母の姉の夫の弟が五十キロからある米を買った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Long chain of の possessives sounds unnatural."}
+{"text": "私は百万円からする自転車を足で動かしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Natives say 自転車に乗る, not 足で動かす."}
+{"text": "五万人からの人間が公園の中に存在している。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Calling park visitors 人間 who 存在している sounds robotic."}
+{"text": "五十メートルからある塔を見上げる行為を行った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "見上げる行為を行った is stiff; natives simply say 見上げた."}
+{"text": "三十キロからある大きな魚を市場で買いて帰りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いて is an invalid て-form of 買う; からある is fine."}
+{"text": "三百万円からするピアノなんて、簡単には買えるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買えるない is a broken negative form; からする is fine."}
+{"text": "二万人からの参加者が訪れたが、当日は寒いかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "寒いかった is an invalid past conjugation; からの is fine."}

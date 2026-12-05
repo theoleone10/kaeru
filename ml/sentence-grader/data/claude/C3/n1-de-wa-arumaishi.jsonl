@@ -1,0 +1,60 @@
+{"text": "お金持ちじゃあるまいし、高級車を買おう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed logic: denying being rich contradicts proposing to buy a luxury car."}
+{"text": "日本の首都は大阪ではあるまいし、東京だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses ではあるまいし for a neutral factual correction instead of dismissing an attitude."}
+{"text": "人間じゃあるまいし、毎日ご飯を食べるよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "First clause denies being human, contradicting the ordinary human habit of eating daily."}
+{"text": "雨が降るわけではあるまいし、傘を持っていこう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed logic: denying rain contradicts deciding to bring an umbrella."}
+{"text": "昨日は休みではあるまいし、会社に行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Uses ではあるまいし as a factual past cause instead of an evaluative dismissal."}
+{"text": "失敗したわけではあるまいし、深く反省しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradicts the dismissal by demanding deep remorse when no failure happened."}
+{"text": "氷じゃあるまいし、日光の下で液体にならないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 溶けない rather than 日光の下で液体にならない."}
+{"text": "鳥ではあるまいし、自分の二つの腕で空を飛べません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 自分の二つの腕で空を飛ぶ is overly literal and awkward."}
+{"text": "赤ちゃんじゃあるまいし、靴を自分の足に装着して。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 靴を履いて instead of 足に装着して."}
+{"text": "初めて会うわけではあるまいし、私の名前を脳に保存して。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 覚えて instead of 脳に保存して."}
+{"text": "ロボットじゃあるまいし、一日中働くないよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "働くない is a broken negative form; target is fine."}
+{"text": "医者ではあるまいし、正確な診断は無理なです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "無理なです wrongly puts な before です; target is fine."}
+{"text": "モデルじゃあるまいし、そんなに細いなる必要はない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "細いなる is missing く conjugation before なる; target is fine."}
+{"text": "中学生じゃあるまいし、忘れ物くらい気をつけなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Spoken じゃあるまいし after noun to scold carelessness."}
+{"text": "新入社員じゃあるまいし、敬語くらい使えるでしょ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun plus じゃあるまいし expressing an obvious expectation."}
+{"text": "超能力者じゃあるまいし、人の心までは読めないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses an unreasonable expectation with an obviously untrue comparison."}
+{"text": "鉄人じゃあるまいし、徹夜が続いたら倒れるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun plus じゃあるまいし pointing out a human limit."}
+{"text": "大スターじゃあるまいし、変装なんてしなくていいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses excessive behavior with spoken じゃあるまいし."}
+{"text": "他人じゃあるまいし、遠慮せず何でも相談してよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural spoken use encouraging a close friend not to hold back."}
+{"text": "お客さんじゃあるまいし、自分の皿くらい片付けて。", "label": "correct", "error_type": null, "register": "casual", "note": "Spoken criticism telling someone to clean up after themselves."}
+{"text": "昔じゃあるまいし、今はスマホで何でも調べられる。", "label": "correct", "error_type": null, "register": "casual", "note": "Contrasts the present with the past using じゃあるまいし."}
+{"text": "真冬じゃあるまいし、厚手のコートはまだ早いよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses wearing a heavy coat too early in the season."}
+{"text": "戦場じゃあるまいし、そんなにピリピリするなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Tells someone to relax by dismissing an exaggerated comparison."}
+{"text": "お姫様じゃあるまいし、何でも人任せにするなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Spoken rebuke dismissing entitled behavior."}
+{"text": "辞書じゃあるまいし、難しい単語は全部知らないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural defense against an unrealistic expectation of vocabulary knowledge."}
+{"text": "探偵じゃあるまいし、人の秘密まで調べないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses the idea of prying into others' secrets."}
+{"text": "犯罪者じゃあるまいし、堂々と顔を上げなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Encourages someone to stop acting guilty."}
+{"text": "一流シェフじゃあるまいし、家庭料理で十分だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses perfectionism about home cooking."}
+{"text": "借金取りじゃあるまいし、玄関を強く叩くなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Complains about loud knocking using an exaggerated comparison."}
+{"text": "猫じゃあるまいし、熱いスープくらい飲めるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Idiomatic dismissal of being treated as overly sensitive to heat."}
+{"text": "専門家ではあるまいし、細かい仕組みはわかりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite use of ではあるまいし to explain a reasonable limit."}
+{"text": "聖人ではあるまいし、誰にでも欠点はありますよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses ではあるまいし to dismiss expecting perfection in people."}
+{"text": "機械ではあるまいし、適度な休憩が必要です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite remark justifying the need for rest."}
+{"text": "お遊びではあるまいし、もう少し真剣にやりましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite criticism urging a more serious attitude."}
+{"text": "初対面ではあるまいし、そんなに緊張しないでください。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite reassurance telling someone not to be overly nervous."}
+{"text": "映画の世界ではあるまいし、都合よく解決しませんよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Dismisses an overly idealistic expectation in polite speech."}
+{"text": "部外者ではあるまいし、意見を出しても構いませんよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Encourages participation by noting the listener belongs to the group."}
+{"text": "万能薬ではあるまいし、一つの施策で全ては解決しない。", "label": "correct", "error_type": null, "register": "written", "note": "Editorial style ではあるまいし dismissing unrealistic expectations of a policy."}
+{"text": "江戸時代ではあるまいし、古い慣習に縛られるべきではない。", "label": "correct", "error_type": null, "register": "written", "note": "Written commentary criticizing adherence to outdated customs."}
+{"text": "天才ではあるまいし、努力なしに成果は得られない。", "label": "correct", "error_type": null, "register": "written", "note": "Written remark emphasizing the necessity of effort."}
+{"text": "私有地ではあるまいし、公共の場を独占するのは不当だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written critique condemning monopolizing public space."}
+{"text": "独裁国家ではあるまいし、批判を封じることは許されない。", "label": "correct", "error_type": null, "register": "written", "note": "Op-ed style ではあるまいし rejecting suppression of criticism."}
+{"text": "見世物ではあるまいし、じろじろ見るのは失礼だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Criticizes staring using noun plus ではあるまいし."}
+{"text": "軍隊ではあるまいし、もう少し自由にやらせてくれ。", "label": "correct", "error_type": null, "register": "casual", "note": "Complains about overly strict control."}
+{"text": "地球が滅びるわけじゃあるまいし、落ち着きなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb plus わけじゃあるまいし calming an overreaction."}
+{"text": "命を取られるわけじゃあるまいし、思い切って挑戦しなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Idiomatic encouragement dismissing excessive fear of failure."}
+{"text": "悪さをしたわけじゃあるまいし、こそこそ隠れるなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Past verb plus わけじゃあるまいし criticizing furtive behavior."}
+{"text": "ただで貰うわけじゃあるまいし、文句くらい言わせてよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Justifies complaining since the speaker is paying."}
+{"text": "毎日食べるわけじゃあるまいし、たまには贅沢しよう。", "label": "correct", "error_type": null, "register": "casual", "note": "Dismisses hesitation about an occasional treat."}
+{"text": "明日引っ越すわけじゃあるまいし、慌てて荷造りするな。", "label": "correct", "error_type": null, "register": "casual", "note": "Tells someone not to rush packing unnecessarily."}
+{"text": "遊んでいたわけじゃあるまいし、疲れるのも当然だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Sympathetic remark validating fatigue after hard work."}
+{"text": "一人で背負うわけじゃあるまいし、みんなに頼っていいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Reassures someone they can rely on the team."}
+{"text": "永遠に続くわけではあるまいし、もう少し辛抱しましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite encouragement to endure a temporary hardship."}
+{"text": "約束を破ったわけではあるまいし、謝る必要はありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Past verb plus わけではあるまいし dismissing an unnecessary apology."}
+{"text": "すぐに決めるわけではあるまいし、じっくり考えてください。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite advice not to rush an important decision."}
+{"text": "閉店するわけではあるまいし、また今度来ましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Reassures that they can visit the shop another time."}
+{"text": "今すぐ出発するわけではあるまいし、お茶でも飲みましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite suggestion to relax before leaving."}
+{"text": "全てを失ったわけではあるまいし、再起の道は残されている。", "label": "correct", "error_type": null, "register": "written", "note": "Written encouragement noting recovery is still possible."}
+{"text": "資金が尽きたわけではあるまいし、計画中止は早計だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written argument against prematurely canceling a project."}
+{"text": "誰かに見られるわけではあるまいし、部屋着のままでいいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Passive verb plus わけではあるまいし dismissing the need to dress up."}

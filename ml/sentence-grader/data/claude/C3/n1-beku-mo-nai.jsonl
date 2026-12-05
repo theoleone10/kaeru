@@ -1,0 +1,68 @@
+{"text": "眼鏡を忘れたため、黒板の字を読むべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses べくもない for simple inability; use 読めない instead."}
+{"text": "水泳が苦手なため、深い海で泳ぐべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Uses べくもない for plain inability; 泳げない is required."}
+{"text": "免許を持っていないため、車を運転すべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses べくもない for plain inability; use 運転できない."}
+{"text": "丁寧に説明されたため、手順を理解すべくもなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts べくもなかった; careful explanation makes understanding possible."}
+{"text": "名簿に載っている以上、参加者の名を知るべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts べくもない; names on a roster are easily known."}
+{"text": "健康のためにも、夜遅くに甘い物を食べるべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses べくもない for advice; means impossible, not should not."}
+{"text": "私の父の弟の友達の妻の気持ちは知るべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the excessive chain of の possessives is unnatural."}
+{"text": "一匹の蚊の将来の人生設計など知るべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but wondering about a mosquito's life plan is absurd."}
+{"text": "道の端の小石が持つ悲しみなど想像すべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but imagining a roadside pebble's sorrow is absurd."}
+{"text": "丸いボールの形が丸いことは疑うべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but stating a round ball is round is tautological."}
+{"text": "資料を全部読みてみたが、原因は知るべくもなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読みて is a broken て-form of 読む; target is fine."}
+{"text": "賛同者が集まるない状況では、実現は望むべくもない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "集まるない is a broken negative of 集まる; target is fine."}
+{"text": "当時は幼いかったため、結末は想像すべくもなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "幼いかった is a broken past tense of 幼い; target is fine."}
+{"text": "初心者が王者に勝つことなど望むべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもない expresses an unattainable hope for a beginner."}
+{"text": "幼い私に両親の悩みなど知るべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもなかった shows a child had no way of knowing."}
+{"text": "職人の鞄は安価な模造品とは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない states a handmade bag is beyond comparison."}
+{"text": "彼の誠実さは誰もが認めており、疑うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "疑うべくもない indicates his sincerity is beyond doubt."}
+{"text": "この予算では、大規模な改修は望むべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもない shows major renovation is impossible on this budget."}
+{"text": "連絡が途絶えた今、彼の居場所は知るべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもない means there is no way to know his whereabouts."}
+{"text": "名店の味は、市販の冷凍食品とは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない highlights an incomparable difference in quality."}
+{"text": "あの大地震の発生を事前に予測すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "する becomes すべくもなかった to show the quake was unpredictable."}
+{"text": "被災者の深い悲しみは、部外者には想像すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "想像すべくもない expresses impossibility for outsiders to fathom grief."}
+{"text": "選手の突然の引退は、誰にも予想すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "予想すべくもなかった shows nobody could have foreseen the retirement."}
+{"text": "赤字続きの企業に賃上げなど期待すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "期待すべくもない means a raise cannot possibly be expected."}
+{"text": "人手不足が深刻化し、値上げは避けるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "避けるべくもない states price hikes are completely unavoidable."}
+{"text": "突然の訃報に、彼女の動揺は隠すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "隠すべくもなかった shows her shock was impossible to conceal."}
+{"text": "彼が事件に関与したことは、争うべくもない事実だ。", "label": "correct", "error_type": null, "register": "written", "note": "争うべくもない modifies 事実 to mean an indisputable fact."}
+{"text": "社長である以上、経営責任から逃れるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "逃れるべくもない expresses that escaping responsibility is impossible."}
+{"text": "時代の大きな流れには、個人の力で抗うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "抗うべくもない conveys that an individual cannot resist historical tides."}
+{"text": "十年修行しても、師匠の域には及ぶべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "及ぶべくもない states one could never match the master's level."}
+{"text": "確定した最高裁の判決を覆すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "覆すべくもない expresses that overturning a final ruling is impossible."}
+{"text": "これほど明確な証拠があれば、罪を否定すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "否定すべくもない shows guilt cannot possibly be denied."}
+{"text": "専門知識のない私には、その論文は理解すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "理解すべくもない expresses complete inability to fathom a technical paper."}
+{"text": "情報が不足しており、噂の真偽は判断すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "判断すべくもない states judging the rumor's truth is impossible."}
+{"text": "事件の全貌は、現場を見ただけでは把握すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "把握すべくもない means the full picture cannot be grasped."}
+{"text": "この改革が社会に与える影響は測るべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "測るべくもない expresses that the impact is immeasurable."}
+{"text": "津波の勢いは激しく、堤防でも防ぐべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "防ぐべくもなかった shows the tsunami could not be stopped."}
+{"text": "博士の研究成果の価値は、疑うべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal statement that the research value is beyond doubt."}
+{"text": "生演奏の迫力は、録音とは比べるべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite comparison stating live music is in another league."}
+{"text": "短期間での劇的な改善は、望むべくもないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite opinion that rapid dramatic improvement cannot be hoped for."}
+{"text": "十年後の世界の様子など、知るべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression that knowing the distant future is impossible."}
+{"text": "あの時の恐怖は、未経験者には想像すべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite use of 想像すべくもない for unimaginable fear."}
+{"text": "当時の市民には、戦争の結末など知るべくもなかったのです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past explanation that citizens had no way of knowing."}
+{"text": "この失態の重大さは、疑うべくもない事実です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite sentence with 疑うべくもない modifying 事実."}
+{"text": "相場の急落は、専門家にも予測すべくもなかったのです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past use of 予測すべくもなかった for an unpredictable crash."}
+{"text": "これだけの戦力差では、勝利は期待すべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite judgment that victory cannot possibly be expected."}
+{"text": "彼の落胆ぶりは、周囲の目にも隠すべくもなかったのです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past explanation that his disappointment was unmistakable."}
+{"text": "両社の技術力は、もはや比べるべくもないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite opinion that two companies' capabilities are incomparable."}
+{"text": "この古文書の作者が誰なのか、今となっては知るべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもない shows the ancient author can never be known."}
+{"text": "病状が悪化した今、完全な回復は望むべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもない expresses that full recovery is beyond hope."}
+{"text": "天然の宝石の輝きは、人工石とは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない contrasts natural gems with synthetic stones."}
+{"text": "この計画が失敗に終わることは、最初から疑うべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "疑うべくもなかった states the plan's failure was certain from the start."}
+{"text": "閉ざされた村の内情は、旅人には知るべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもなかった shows travelers could not learn internal affairs."}
+{"text": "あの豪雨による被害の規模は、当初予想すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "予想すべくもなかった expresses the disaster scale was unforeseeable."}
+{"text": "戦火の中で暮らした祖父の苦労は、私には想像すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "想像すべくもない conveys wartime hardship is unimaginable."}
+{"text": "信頼を失った政治家に、再選など望むべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもない means reelection is completely out of reach."}
+{"text": "両者の意見の対立は深く、分裂は避けるべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "避けるべくもなかった states the split was inevitable."}
+{"text": "わずかな手がかりだけでは、犯人像を推測すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "推測すべくもない shows guessing the culprit's profile is impossible."}
+{"text": "長年鍛えた選手の体力には、一般人は敵うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "敵うべくもない expresses ordinary people could never match an athlete."}
+{"text": "面接官の表情から、合否を判断すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "判断すべくもなかった shows the outcome could not be read."}
+{"text": "通信網がない時代、遠方の状況は把握すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "把握すべくもなかった means grasping distant events was impossible."}
+{"text": "証拠が一切ないため、潔白を証明すべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "証明すべくもなかった shows proving innocence was impossible."}
+{"text": "彼の作品が後世に残した功績は、疑うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "疑うべくもない affirms his lasting legacy is beyond doubt."}
+{"text": "この厳しい条件では、目標を達成すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "達成すべくもない states reaching the goal is impossible."}
+{"text": "記録が焼失した今、当時の実態は知るべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもない means past reality cannot be known after records burned."}
+{"text": "原作の奥深さは、二時間の映画とは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない places the novel's depth beyond comparison."}
+{"text": "無名の劇団が初演で満席になるなど望むべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもなかった shows a sold-out debut was beyond hope."}
+{"text": "資金不足の現状では、計画の実現は期待すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "期待すべくもない states realizing the plan cannot be expected."}
