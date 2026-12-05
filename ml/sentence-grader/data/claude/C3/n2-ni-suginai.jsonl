@@ -10,3 +10,4 @@
 {"text": "私が食べたのは、お皿の上のりんごに過ぎない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Strange template-like use."}
 {"text": "私は一社員に過ぎませんから、ここで決めるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "決めるません is a broken negative; target fine."}
 {"text": "あれは単なる風に過ぎないから、怖いがらないで。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "怖いがらないで is broken; should be 怖がらないで."}
+{"text": "彼の説明は言い訳に過ぎませんので、誰も信じりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "信じりません is a broken form; target fine."}

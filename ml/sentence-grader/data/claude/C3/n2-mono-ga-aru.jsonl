@@ -10,3 +10,4 @@
 {"text": "自動販売機の前に立つと、心に響くものがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd, nobody says this about a vending machine."}
 {"text": "この絵には、見るた人を感動させるものがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "見るた is a broken form; target fine."}
 {"text": "彼の歌には、心に響くものがある、毎日聞きりたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "聞きりたい is a broken form; target fine."}
+{"text": "古い町のしずかさには、落ち着くものがあり、また行きてたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きてたい is a broken form; target fine."}

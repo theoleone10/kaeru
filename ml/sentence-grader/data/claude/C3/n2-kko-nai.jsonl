@@ -51,3 +51,6 @@
 {"text": "初めてで、いきなりうまくいきっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
 {"text": "一週間で十キロやせっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
 {"text": "風邪の時に走って、よくなりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "毎日走っているから、マラソンも完走できっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない denies chance; clashes with the positive reason."}
+{"text": "あの子は頭がいいから、この問題もすぐ分かりっこない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Strong denial clashes with the positive reason."}
+{"text": "準備は完璧だから、きっと成功しっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない cannot express confident success."}

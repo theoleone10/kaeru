@@ -48,3 +48,5 @@
 {"text": "そのまま食べると、お腹をこわすおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
 {"text": "人手が足りず、計画が遅れるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
 {"text": "試合中に雨が降ると、中止になるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "津波のおそれがあるため、高い所へ逃げてください。", "label": "correct", "error_type": null, "register": "polite", "note": "Warning with おそれがある."}
+{"text": "乾燥が続くと、山火事のおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus の plus おそれがある."}

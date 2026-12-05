@@ -10,3 +10,4 @@
 {"text": "水を飲まずにはいられないほど、水が好きだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward exaggeration, nobody says it."}
 {"text": "彼の話を聞いて、大きいな声で笑わずにはいられなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "大きいな is a broken adjective form; target fine."}
 {"text": "悲しい映画で見て、泣かずにはいられなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "で for を is wrong; target fine."}
+{"text": "おいしい匂いで台所へ行きて、味見せずにはいられない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きて is not a て form; target fine."}
