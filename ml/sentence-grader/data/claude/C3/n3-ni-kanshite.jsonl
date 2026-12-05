@@ -1,0 +1,13 @@
+{"text": "兄は旅行に関して、窓を開けました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に関して needs information, not opening a window."}
+{"text": "会社は新製品に関して、学校へ走りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に関して does not go with running."}
+{"text": "私は昨日の事故に関して、コーヒーを飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に関して does not go with drinking."}
+{"text": "社長は契約に関して、ご飯を食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に関して does not go with eating."}
+{"text": "課長は予算に関して、歩いています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に関して does not go with walking."}
+{"text": "先生は宿題に関して、傘を買った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に関して does not go with buying an umbrella."}
+{"text": "昨日の夕ご飯に関して、会社で記者会見を開きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: press conference about dinner."}
+{"text": "私の好きな色に関して、国に正式に報告しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: official report on a favorite color."}
+{"text": "母の誕生日のケーキに関して、法律が決まりました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: a law about a birthday cake."}
+{"text": "私の犬の名前に関する法律を、毎日読みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: a law about a dog's name."}
+{"text": "新製品に関して、来週発表するます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するます is a broken polite form."}
+{"text": "契約に関して、部長が説明しますた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しますた is a broken past."}
+{"text": "環境に関する本を読むました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むました is a broken polite past."}

@@ -1,0 +1,13 @@
+{"text": "初めて海を見るたびに、とても感動しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たびに means every time; 初めて is one time."}
+{"text": "私は一度だけ富士山に登るたびに、写真を撮った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Every-time clashes with only once."}
+{"text": "彼女が結婚するたびに、これが最初で最後でした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Repeated marriages clash with first and last."}
+{"text": "この本を読むたびに、まだ読んだことがありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Every time reading contradicts never read."}
+{"text": "ここに来るたびに、今日が初めての来店です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Every time clashes with first visit."}
+{"text": "友達に会うたびに、一人で家にいました。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Meeting friends clashes with staying home alone."}
+{"text": "私は息をするたびに、空気を吸います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautology no one would say."}
+{"text": "ご飯を食べるたびに、口を開けます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Trivially obvious, odd with たびに."}
+{"text": "朝起きるたびに、目を開けます。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless obvious statement."}
+{"text": "歩くたびに、足を動かします。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Tautology."}
+{"text": "この道を通るたびに、猫がいるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "いるました is a broken verb form."}
+{"text": "旅行のたびに、友達にお土産を買うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うました is a broken verb form."}
+{"text": "新しい服を見るたびに、買いたいくなる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買いたいくなる is a broken form."}

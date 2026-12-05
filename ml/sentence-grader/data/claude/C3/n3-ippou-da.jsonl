@@ -1,0 +1,20 @@
+{"text": "町の子どもの数は、減る一方です。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus 一方だ for a steady decline."}
+{"text": "最近、体重が増える一方で困っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Trend that keeps going, with worry."}
+{"text": "家賃は上がる一方だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Rent keeps rising; unwelcome trend."}
+{"text": "交通渋滞は、年々ひどくなる一方です。", "label": "correct", "error_type": null, "register": "polite", "note": "Worsening trend with 一方だ."}
+{"text": "私の貯金は、減る一方だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Savings keep shrinking."}
+{"text": "この町の人口は、減る一方である。", "label": "correct", "error_type": null, "register": "written", "note": "Written register, ongoing decline."}
+{"text": "彼の借金は、増える一方だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Past ongoing trend, worsening."}
+{"text": "毎日、ご飯を食べる一方です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "一方だ needs a change trend, not a routine action."}
+{"text": "今朝、急に電車が止まる一方でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A single event is not an ongoing trend."}
+{"text": "私は毎週、友達に会う一方です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a changing trend."}
+{"text": "彼は毎週日曜日にテニスをする一方だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Habit, not a trend of change."}
+{"text": "うちの犬は庭で遊ぶ一方です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Playing is not a change trend."}
+{"text": "宿題が終わる一方だから、もうすぐ寝ます。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A single completion is not a trend."}
+{"text": "お茶碗のご飯は、食べるたびに減る一方です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious fact framed as a worrying trend."}
+{"text": "私の影は、夕方になると長くなる一方です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Natural daily cycle, not a one-way trend."}
+{"text": "今朝から、時計の針が進む一方です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Trivial constant motion, odd for 一方だ."}
+{"text": "うちのテレビは、毎晩古くなる一方です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Silly claim of nightly aging."}
+{"text": "人口が減る一方だ、町は静かなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "静かなりました is a broken form."}
+{"text": "ガソリンの値段が上がる一方ですが、みんな困ってるでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "困ってるでした is a broken form."}
+{"text": "ごみは増える一方だで、市が困っている。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "一方だで is a broken connection elsewhere."}

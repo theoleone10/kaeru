@@ -1,0 +1,13 @@
+{"text": "先生が言ったとおり、全然違う結果になりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とおり means matching; 'completely different' clashes."}
+{"text": "思ったとおり、予想外の結果でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Just as thought vs unexpected result."}
+{"text": "説明書のとおりに、わざと違う順番で組み立てた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Exactly as instructions vs deliberately different."}
+{"text": "レシピどおりに、好きなように味つけしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Following the recipe clashes with freestyle seasoning."}
+{"text": "いつもどおり、今日は初めて遅刻した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "As usual vs first time."}
+{"text": "約束どおり、約束を破って来なかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "As promised vs breaking the promise."}
+{"text": "私は水が流れるとおりに、水を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Strange comparison, nobody says it."}
+{"text": "犬は犬のとおりに、ワンと鳴いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless, tautological comparison."}
+{"text": "私は自分の顔のとおりに、鏡の前で笑いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd comparison to one's own face."}
+{"text": "彼はテーブルのとおりに、お皿を置きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd noun for とおり."}
+{"text": "先生が言ったとおり、宿題を出すました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出すました is a broken verb form."}
+{"text": "説明書のとおりに、机を組み立てるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "組み立てるました is a broken verb form."}
+{"text": "予定どおり、会議は十時に始まるでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "始まるでした is a broken past."}

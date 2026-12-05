@@ -1,0 +1,13 @@
+{"text": "宿題を半分だけやり切りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "切る means completely; 'only half' contradicts it."}
+{"text": "彼は「たぶん大丈夫だ」と言い切った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "言い切る is flat assertion; たぶん clashes."}
+{"text": "途中でやめて、その本を読み切った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "読み切る means finished to the end; quit midway clashes."}
+{"text": "今日のお金は、半分残して使い切りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "使い切る means used up everything."}
+{"text": "五キロのうち三キロだけ走り切りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "走り切る means the whole distance."}
+{"text": "少しだけ食べ切って、残りは捨てました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "食べ切る means all of it, not a little."}
+{"text": "私は靴下を履き切って、とても疲れました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but absurd effort for putting on socks."}
+{"text": "朝、私はカーテンを開け切ったことに感動した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd to stress completing a trivial act."}
+{"text": "僕は一個のあめをなめ切って、達成感を覚えた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strange sense of achievement over one candy."}
+{"text": "彼は財布から千円札を一枚、取り出し切りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "切る for taking out one bill is odd."}
+{"text": "大きいなケーキを全部食べ切りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大きいな is a wrong adjective form."}
+{"text": "この小説を一晩で読み切りました、とても面白いだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "面白いだった is a broken past."}
+{"text": "彼は最後まで走り切りましたが、タイムは悪いくなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "悪いくなかった is a broken negative."}

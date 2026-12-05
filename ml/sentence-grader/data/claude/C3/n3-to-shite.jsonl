@@ -1,0 +1,13 @@
+{"text": "私はバスとして学校へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "として is a role, not a means; use で."}
+{"text": "鉛筆として手紙を書きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "として is a role, not a tool; use で."}
+{"text": "彼は鳥として、空を飛んでいる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "として is not \"like\"; use のように."}
+{"text": "彼女は雪として白い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "として is not \"like\"; use のように."}
+{"text": "兄は猫として、静かに歩きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "として is not \"like\"; use のように."}
+{"text": "東京として、友達に会いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "として is a role, not a place; use で."}
+{"text": "私は私として、私の仕事をしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Empty: a role of oneself as oneself."}
+{"text": "彼は人間として、毎朝ご飯を食べています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd role: human for eating breakfast."}
+{"text": "彼は兄としての兄として、弟を助けました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repetitive nonsense."}
+{"text": "私は朝ごはんを食べる人として、パンを食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, circular role."}
+{"text": "私は先生として、学校で教えるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "教えるます is a broken polite form."}
+{"text": "親としての責任が重いくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "重いくなりました is a broken adjective."}
+{"text": "兄として、弟を助けるたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "助けるたい is a broken たい form."}

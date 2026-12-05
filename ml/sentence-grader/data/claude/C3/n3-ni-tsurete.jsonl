@@ -1,0 +1,13 @@
+{"text": "雨が降るにつれて、傘を持って行きなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "につれて cannot end in a command."}
+{"text": "年をとるにつれて、旅行しようと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "につれて cannot lead to intention."}
+{"text": "電話が鳴るにつれて、私は出た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A one-off event, not gradual change."}
+{"text": "昨日、財布を落とすにつれて、困りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Single event is not gradual."}
+{"text": "寒くなるにつれて、コートを買ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Request after につれて is wrong."}
+{"text": "春になるにつれて、明日は旅行に行きたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Desire after につれて is wrong."}
+{"text": "息を吸うにつれて、空気が入ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological use."}
+{"text": "時計の針が進むにつれて、時間が経ちました。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Obvious, circular."}
+{"text": "私は食べるにつれて、口を動かしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Silly pairing, no real change."}
+{"text": "年をとるにつれて、私は年を一つずつとりました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and odd."}
+{"text": "日本語が上手になるにつれて、友達が増えるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "増えるました is a broken verb form."}
+{"text": "時間が経つにつれて、悲しみは薄いれた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "薄いれた is a broken form."}
+{"text":"年をとるにつれて、野菜が好きくなりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"好きくなりました is a broken form."}
