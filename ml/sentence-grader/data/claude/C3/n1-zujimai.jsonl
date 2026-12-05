@@ -1,0 +1,67 @@
+{"text": "その映画はまだ見ずじまいですが、明日見ます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずじまい requires a missed chance, not something still possible tomorrow."}
+{"text": "昼ごはんを食べずじまいなので、これから食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずじまい cannot describe an action you are about to do now."}
+{"text": "来月の視察は、工場を見学せずじまいの予定である。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ずじまい is for a past missed chance, not a future plan."}
+{"text": "今年は風邪を引かずじまいで、本当にうれしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ずじまい expresses regret over an unfulfilled intent, not joy avoiding illness."}
+{"text": "嫌いな虫を見ずじまいだったので、ほっとした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ずじまい carries regret, not relief at avoiding something disliked."}
+{"text": "事故に遭わずじまいに終わって、安心しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずじまい is for regretted missed actions, not relief avoiding accidents."}
+{"text": "兄の友達の姉の夫の車に乗らずじまいだった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needlessly long chain of possessives makes the sentence unnatural."}
+{"text": "買ってきたお茶を、体に入れずじまいでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 飲まずじまい rather than 体に入れずじまい."}
+{"text": "庭の石に名前を尋ねずじまいで、夏が終わった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but asking a garden stone its name is absurd."}
+{"text": "私は私の部屋で、私の服を畳まずじまいでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Unnaturally repeats 私 and 私の three times in one sentence."}
+{"text": "急いで帰りて、お礼を言わずじまいだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "帰りて is a broken て-form; 言わずじまい is fine."}
+{"text": "結局説明を聞かずじまいで、内容が分かるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "分かるない is a broken negative form; 聞かずじまい is fine."}
+{"text": "店が遠いて、とうとう行かずじまいでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遠いて is a broken adjective て-form; 行かずじまい is fine."}
+{"text": "今年はとうとう桜を見ずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 見ずじまい with とうとう for a missed seasonal chance."}
+{"text": "納豆を一度も食べずじまいで帰国しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 食べずじまいで for leaving without ever trying natto."}
+{"text": "花の送り主は、結局分からずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 分からずじまい with 結局 for something never discovered."}
+{"text": "冬の間、新しいコートを一度も着ずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 着ずじまい politely for a coat never worn all winter."}
+{"text": "割引券をもらったのに、使わずじまいで期限が切れた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 使わずじまいで for a coupon that expired unused."}
+{"text": "母に連絡しようと思いつつ、せずじまいで夜になった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses せずじまい as the する form for an unmade call."}
+{"text": "その件については、最後まで話し合わずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses ずじまいに終わる formally for a matter never discussed."}
+{"text": "気になっていた喫茶店に、とうとう寄らずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 寄らずじまい with とうとう for a cafe never visited."}
+{"text": "時間が足りず、最後の問題に答えずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 答えずじまい for an exam question left unanswered."}
+{"text": "あの映画の結末は、結局知らずじまいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 知らずじまいです for never learning how a movie ended."}
+{"text": "勇気が出なくて、彼に気持ちを伝えずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 伝えずじまい for feelings never expressed due to nerves."}
+{"text": "計画は予算不足のため、実現せずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 実現せずじまいに終わる formally for an unrealized plan."}
+{"text": "せっかくの連休なのに、どこへも行かずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 行かずじまい for spending a holiday without going anywhere."}
+{"text": "年賀状を買ったのに、出さずじまいで一月が終わった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 出さずじまいで for New Year cards never sent."}
+{"text": "上司に相談する機会がなく、確認せずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 確認せずじまい politely for failing to check with a boss."}
+{"text": "体調を崩して、今年の夏は海で泳がずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 泳がずじまい for missing out on swimming all summer."}
+{"text": "講演会の後、講師に質問せずじまいで帰ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 質問せずじまいで for leaving without asking a question."}
+{"text": "頂いたお菓子は、開けずじまいで賞味期限が過ぎました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 開けずじまいで politely for sweets that expired unopened."}
+{"text": "原因は不明のままで、事件は解決せずじまいとなった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 解決せずじまいとなった formally for an unsolved case."}
+{"text": "欲しかった限定品を、結局買わずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 買わずじまい with 結局 for missing a limited item."}
+{"text": "喧嘩したまま、親友に謝らずじまいで転校した。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 謝らずじまいで for transferring schools without apologizing."}
+{"text": "お誘いのメールに、返事せずじまいで当日が過ぎた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 返事せずじまいで for missing an event without replying."}
+{"text": "委員会の提案は、採決されずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses passive 採決されずじまいに終わる for a motion never voted on."}
+{"text": "予約した旅館に、急用で泊まらずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 泊まらずじまい for a booked stay missed due to errands."}
+{"text": "祖父に昔話を聞こうと思いながら、聞かずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 聞かずじまい for regret over never hearing grandfather's stories."}
+{"text": "庭の草むしりを、週末もせずじまいで月曜になった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses せずじまいで for weeding left undone over the weekend."}
+{"text": "あの作家には、一度もお目にかからずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses お目にかからずじまい politely for never meeting an author."}
+{"text": "両社の交渉は、合意に至らずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 至らずじまいに終わる formally for talks ending without agreement."}
+{"text": "お祝いのワインを、結局飲まずじまいで年を越した。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 飲まずじまいで for wine left unopened into the new year."}
+{"text": "試験勉強をほとんどせずじまいで、本番を迎えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses せずじまいで politely for facing an exam without studying."}
+{"text": "手紙を書いたのに、相手に渡さずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 渡さずじまい for a written letter never handed over."}
+{"text": "調査報告書は、公開されずじまいである。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 公開されずじまいである formally for an unpublished report."}
+{"text": "京都に三年住んだのに、金閣寺を訪れずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 訪れずじまい for never visiting Kinkakuji while living nearby."}
+{"text": "譲り受けたギターを、一度も弾かずじまいで手放した。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 弾かずじまいで for parting with a guitar never played."}
+{"text": "締め切りを忘れ、応募せずじまいに終わりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 応募せずじまいに終わる politely for missing an application deadline."}
+{"text": "隣の席の同級生と、卒業まで話さずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 話さずじまい for never talking to a classmate before graduation."}
+{"text": "責任者は最後まで謝罪せずじまいで辞任した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 謝罪せずじまいで formally for resigning without apologizing."}
+{"text": "壊れた自転車を、直さずじまいで処分しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 直さずじまいで politely for discarding a broken bike unrepaired."}
+{"text": "山小屋まで行ったのに、頂上には登らずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 登らずじまい for stopping short of the mountain summit."}
+{"text": "その法案は今国会で審議されずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 審議されずじまいに終わる formally for a bill never debated."}
+{"text": "パーティーでは緊張して、誰とも踊らずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 踊らずじまい politely for leaving a party without dancing."}
+{"text": "図書館で借りた辞書を、一度も引かずじまいで返した。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 引かずじまいで for returning a dictionary without consulting it."}
+{"text": "新しい制度は十分に周知されずじまいで廃止された。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 周知されずじまいで formally for a system abolished unpublicized."}
+{"text": "せっかく招待されたのに、都合がつかず参加せずじまいだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 参加せずじまい for missing an event despite an invitation."}
+{"text": "会議で意見があったのに、発言せずじまいでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 発言せずじまい politely for staying silent in a meeting."}
+{"text": "あの店の名物ラーメンを、とうとう味わわずじまいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 味わわずじまい with とうとう for never tasting famous ramen."}
+{"text": "結局、部屋の片付けをせずじまいで客が来てしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses せずじまいで for guests arriving before cleaning the room."}
+{"text": "期待された新薬は、実用化されずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 実用化されずじまいに終わる formally for a drug never deployed."}
+{"text": "当選した招待券を、利用せずじまいで残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses 利用せずじまいで politely for regret over unused tickets."}
+{"text": "留学中、現地の友達を作らずじまいで帰ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 作らずじまいで for returning from study abroad without local friends."}
+{"text": "当事者からの説明は、ついに聞かれずじまいだった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 聞かれずじまい with ついに for an explanation never heard."}
+{"text": "データを整理せずじまいで、パソコンが壊れてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 整理せずじまいで for a computer breaking before organizing data."}
+{"text": "恩師にお礼の手紙を書かずじまいで、季節が過ぎた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses 書かずじまいで for never writing a thank-you letter."}
+{"text": "駅前の新しい商業施設は、開業せずじまいに終わった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses 開業せずじまいに終わる formally for a facility that never opened."}

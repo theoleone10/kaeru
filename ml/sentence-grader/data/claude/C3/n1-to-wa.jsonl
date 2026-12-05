@@ -1,0 +1,13 @@
+{"text": "予想どおり、あの店が繁盛するとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "予想どおり contradicts とは, which expresses surprise at unexpected outcomes."}
+{"text": "予定どおり十時に会議が始まるとは思いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A meeting starting on schedule is expected, clashing with とは."}
+{"text": "当然の結果だが、氷が熱で溶けるとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Ice melting from heat is an obvious fact, not surprising."}
+{"text": "少しも意外ではないが、彼が優勝者とは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "少しも意外ではない directly contradicts the surprise expressed by とは."}
+{"text": "確実に合格するとわかっていた試験に受かるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Passing an exam you knew you would pass is not surprising."}
+{"text": "自分で電源を切った直後に画面が消えるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "The screen turning off after cutting power is expected, not shocking."}
+{"text": "私の友達の兄の会社の社長が宝くじに当たるとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Excessive chain of の possessives; grammatical but very unnatural."}
+{"text": "祖母が足を使って速く移動して完走するとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "足を使って速く移動して is clumsy phrasing; natives simply say 走って."}
+{"text": "真夏に空の上から白い雪が下に降るとは驚きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "空の上から白い雪が下に降る is overly redundant; natives just say 雪が降る."}
+{"text": "病院の質素な食事の味がおいしい味だとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "味がおいしい味だ is awkwardly redundant; natives say 食事がおいしい."}
+{"text": "一度も練習するないで、ピアノを完璧に弾くとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "練習するないで is a broken negative form; should be 練習しないで."}
+{"text": "あんなに高いかった美術品が偽物だったとは驚きです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "高いかった is a broken past tense; should be 高かった."}
+{"text": "去年壊れるた古時計が突然動き出すとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "壊れるた is a broken past conjugation; should be 壊れた."}

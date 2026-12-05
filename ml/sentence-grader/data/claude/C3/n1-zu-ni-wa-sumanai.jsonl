@@ -1,0 +1,53 @@
+{"text": "冬になれば、この山は雪が降らずには済まない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Snow falling is a natural phenomenon, not a social obligation."}
+{"text": "どうしても欲しいので、この靴を買わずには済みません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot use ずには済まない for personal wishes or desires."}
+{"text": "暇な休日は、家で漫画を読まずには済まない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reading comics for leisure is not a social obligation."}
+{"text": "事前に修理したおかげで、買い替えずには済まなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts おかげで; states unavoidable replacement instead of avoiding it."}
+{"text": "今回は大成功だったので、謝るだけでは済みません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: a huge success requires no apology or penalty."}
+{"text": "眠くなったので、今すぐ寝ずには済まない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Sleepiness is a physical need, not a social obligation."}
+{"text": "私の兄の友達の母の傘を壊し、新品を買わずには済まない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of four possessives makes the sentence unnatural."}
+{"text": "遅刻したので、上司の前で頭を下に動かさずには済みません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 頭を下げる instead of 頭を下に動かす."}
+{"text": "山田は山田のミスを、山田が説明せずには済まない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward triple repetition of the subject's name sounds unnatural."}
+{"text": "約束に遅れたので、お詫びを差し上げずには済みません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but お詫びを差し上げる is unnatural; natives say お詫びする."}
+{"text": "無断で記事を書きてしまい、訂正せずには済まない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "書きて is a broken て-form of 書く; target is fine."}
+{"text": "大きいな損害を出したので、説明するだけでは済みません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大きいな is an ungrammatical adjective form; target is fine."}
+{"text": "ルールを守るなかったから、罰金を払わないでは済まないよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "守るなかった is a broken negative past; target is fine."}
+{"text": "友達の本をなくしたから、新しいのを買わずには済まない。", "label": "correct", "error_type": null, "register": "casual", "note": "Social duty to replace a friend's lost book."}
+{"text": "これほどの失敗では、課長が取引先に説明せずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "する becomes せずには済まない for unavoidable business duty."}
+{"text": "契約違反が発覚した以上、違約金を払わずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Unavoidable obligation to pay a penalty after contract breach."}
+{"text": "お世話になった恩師の式には、出席せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Social duty to attend a respected mentor's ceremony."}
+{"text": "事故の原因が判明したので、対策を見直さずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Unavoidable institutional duty to revise safety measures."}
+{"text": "隣家の窓を割ってしまったので、修理せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Moral duty to repair a neighbor's broken window."}
+{"text": "不正が報じられたからには、大臣も辞任せずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Social accountability forcing a minister's resignation."}
+{"text": "大事な約束を破ったので、きちんと謝罪せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Moral obligation to apologize after breaking an important promise."}
+{"text": "親戚の葬式だから、忙しくても行かずにはすまないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Family obligation to attend a relative's funeral."}
+{"text": "借りたお金は、どんなに苦しくても返さずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Moral obligation to repay borrowed money."}
+{"text": "論文に重大な誤りが見つかり、訂正せずには済まなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past unavoidable academic duty to correct a major error."}
+{"text": "部長に直接頼まれたので、引き受けずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Workplace obligation to accept a manager's direct request."}
+{"text": "住民から苦情が相次ぎ、市も調査せずには済まなくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Public pressure making an official investigation unavoidable."}
+{"text": "引っ越してきたばかりなので、近所に挨拶せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Social custom obligating greetings to new neighbors."}
+{"text": "証拠が出た以上、彼も自分の非を認めずには済まないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Evidence makes admitting fault socially unavoidable."}
+{"text": "個人情報が漏れたので、顧客全員に通知せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Corporate duty to notify customers after a data leak."}
+{"text": "遅刻を繰り返したため、始末書を書かずには済まなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Unavoidable workplace consequence of repeated lateness."}
+{"text": "お祝いをいただいたので、お返しを贈らずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Social duty to send a return gift."}
+{"text": "これだけ赤字が続けば、計画を中止せずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Sustained losses make canceling the project unavoidable."}
+{"text": "嘘がばれたら、本当のことを話さずには済まないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Once exposed, telling the truth becomes unavoidable."}
+{"text": "不良品が見つかったので、全品を回収せずには済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Corporate responsibility to recall defective products."}
+{"text": "証人として呼ばれた以上、法廷で証言せずには済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Civic duty to testify when summoned as a witness."}
+{"text": "店の展示品を落としたので、買い取らないでは済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "ないでは済まない for duty to pay for damaged merchandise."}
+{"text": "同僚の送別会だから、少しは顔を出さないでは済まないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Social obligation to appear at a coworker's farewell party."}
+{"text": "これほど批判が集まれば、発言を撤回しないでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Public criticism makes retracting the remark unavoidable."}
+{"text": "母の誕生日を忘れたから、今夜電話しないではすまないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Family obligation to call after forgetting a birthday."}
+{"text": "大きな手違いがあったので、先方へ伺わないでは済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Business duty to visit the client after a serious error."}
+{"text": "約束の期日に遅れたので、理由を報告しないでは済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Obligation to report the reason for missing a deadline."}
+{"text": "規約を破った選手は、厳しい処分を受けないでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Rule violation makes disciplinary action unavoidable."}
+{"text": "担当した仕事なので、最後まで仕上げないでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Professional duty to finish one's assigned work."}
+{"text": "大切な書類を汚したので、作り直さないでは済みませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Past polite form for obligation to redo soiled documents."}
+{"text": "大きな罪を犯したからには、償わないでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Moral duty to atone for a serious wrong."}
+{"text": "今回ばかりは、謝るだけでは済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Related だけでは済まない meaning an apology alone is insufficient."}
+{"text": "飲酒運転は重大な犯罪であり、罰金だけでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "だけでは済まない showing a fine alone will not suffice."}
+{"text": "これだけ大きな事件になると、他人事では済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Idiomatic では済まない showing it cannot be treated as unrelated."}
+{"text": "そんな無責任な言い訳では済みませんよ。", "label": "correct", "error_type": null, "register": "polite", "note": "では済まない rejecting an irresponsible excuse as insufficient."}
+{"text": "二度も同じ過ちを犯したら、注意だけではすまないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Repeated mistakes cannot end with just a warning."}
+{"text": "機密を漏らしたとなれば、減給処分だけでは済まないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Leaking secrets brings consequences beyond a pay cut."}
+{"text": "けが人が出た以上、単なる事故では済みません。", "label": "correct", "error_type": null, "register": "polite", "note": "With injuries involved, it cannot pass as a simple accident."}
+{"text": "ここまで信用を失っては、口先の反省だけでは済まない。", "label": "correct", "error_type": null, "register": "written", "note": "Severe loss of trust requires more than empty remorse."}

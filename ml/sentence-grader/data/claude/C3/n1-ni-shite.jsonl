@@ -1,0 +1,13 @@
+{"text": "素人の私にしてこの難問は解けなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして means even an expert failed; an amateur failing is expected."}
+{"text": "兄は教師にして、妹は看護師をしている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして links two roles of one person, not two different subjects."}
+{"text": "高校生にして毎日制服で登校します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にして marks a notable milestone; wearing a uniform is ordinary for students."}
+{"text": "祖父は庭で犬にして猫を二匹飼っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にして links two traits of one entity, not two separate animals."}
+{"text": "大雪にして、新幹線の運転が見合わされた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして cannot express cause or reason; use のため or で instead."}
+{"text": "高熱にして、彼女は面接を受けに行った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして cannot express concession; use にもかかわらず or なのに instead."}
+{"text": "その少年は一瞬にして弁当を胃の中に運んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 弁当を胃の中に運んだ is robotic; natives say 弁当を食べた."}
+{"text": "私の母の姉の夫の兄は学者にして詩人だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of の possessives; target にして is used correctly."}
+{"text": "彼は十八歳にして自分の頭髪を全部数え終えた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but counting every hair on one's head is an absurd situation."}
+{"text": "名優にして初めて涙を目から外へ出せます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 涙を目から外へ出す is unnatural; natives say 涙を流す."}
+{"text": "台風は一瞬にして畑の作物をすべて倒すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "倒すた is a broken past form of 倒す; にして is fine."}
+{"text": "熟練の整備士にして、その故障の原因が分かるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "分かるない is a broken negative of 分かる; にして is fine."}
+{"text": "試験は難しいかったが、娘は十五歳にして合格しました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "難しいかった is a broken past adjective; にして is used correctly."}

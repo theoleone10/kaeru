@@ -1,0 +1,62 @@
+{"text": "運転には免許が必須なので、取るに越したことはありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "License is strictly required; に越したことはない only expresses optional preference."}
+{"text": "法律上の義務なので、税金を納めるに越したことはない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Paying taxes is a legal requirement, not merely preferable advice."}
+{"text": "立ち入り禁止なので、中に入るに越したことはない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に越したことはない means best to, not must not; contradicts prohibition."}
+{"text": "熱があるときは、無理をして働くに越したことはないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Wrong polarity: recommends overworking with a fever instead of avoiding it."}
+{"text": "大切な約束には遅刻するに越したことはありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Recommends being late; に越したことはない must describe something desirable."}
+{"text": "試合に勝つには、練習を休むに越したことはないね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradicts winning; に越したことはない recommends a beneficial action, not skipping."}
+{"text": "喉が渇いたら、水を口に入れるに越したことはありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 水を飲む, not 水を口に入れる."}
+{"text": "私の母の姉の家の庭は広いに越したことはないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives that no native speaker would say."}
+{"text": "自分の頭の髪の毛はきれいに洗うに越したことはない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly redundant wording; natives simply say 髪を洗う."}
+{"text": "食べ物は歯で小さくして胃に送るに越したことはないね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Robotic literal phrasing; natives say よく噛んで食べる instead."}
+{"text": "資料をよく読みてから、会議に出るに越したことはない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読みて is a broken て form; target structure is fine."}
+{"text": "雨が降るないうちに、急いで帰るに越したことはないよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "降るない is a broken negative; target structure is fine."}
+{"text": "荷物は軽いくて、持ちやすいに越したことはありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "軽いくて is a broken adjective form; target is fine."}
+{"text": "面接には早めに着くに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus に越したことはありません for interview advice."}
+{"text": "災害に備え、予備の電池を持つに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus に越したことはない for disaster preparedness."}
+{"text": "ホテルの部屋は静かに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "な-adjective drops だ before に越したことはない."}
+{"text": "データはこまめに保存するに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus に越したことはない for sensible precaution."}
+{"text": "曇りの日は傘を持って行くに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Common-sense weather advice using plain verb form."}
+{"text": "契約書は隅々まで読むに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite common-sense advice before signing a contract."}
+{"text": "何より健康に越したことはないですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus に越したことはない for general ideal."}
+{"text": "家は駅から近いに越したことはないよね。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective directly precedes に越したことはない."}
+{"text": "パスワードは複雑にするに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Written security advice using plain verb form."}
+{"text": "冬は風邪をひかないに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Negative plain verb precedes に越したことはない naturally."}
+{"text": "建設現場で事故は起きないに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Negative verb with に越したことはない for ideal safety outcome."}
+{"text": "大切な写真は印刷して残すに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite practical advice using plain verb form."}
+{"text": "出発前に時刻を調べるに越したことはないね。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual travel advice with plain verb form."}
+{"text": "薬の注意書きは確認するに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Common-sense safety advice in polite form."}
+{"text": "履歴書の字は丁寧に書くに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "General job-hunting advice using plain verb."}
+{"text": "台所はいつも清潔に越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective drops だ before polite に越したことはありません."}
+{"text": "毎日履く靴は丈夫に越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "な-adjective stem 丈夫 directly before に越したことはない."}
+{"text": "刺身の魚は新鮮に越したことはないね。", "label": "correct", "error_type": null, "register": "casual", "note": "な-adjective stem 新鮮 expresses clear preference."}
+{"text": "試験の前夜はよく寝るに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Common-sense study advice using plain verb."}
+{"text": "各種の手続きは簡単に越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective drops だ to state general preference."}
+{"text": "空港へは余裕を持って向かうに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite travel advice using plain dictionary form."}
+{"text": "真冬のコートは暖かいに越したことはないよね。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective 暖かい expresses desirable feature."}
+{"text": "勉強机の照明は明るいに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective 明るい with polite に越したことはありません."}
+{"text": "通学用の自転車は軽いに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective 軽い expresses casual practical preference."}
+{"text": "報告書に載せる数値は正確に越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective 正確 drops だ in written advice."}
+{"text": "店員の対応は親切に越したことはないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective 親切 with polite opinion framing."}
+{"text": "登山は無理せず引き返すに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb expresses prudent mountain safety advice."}
+{"text": "食材は無駄にしないに越したことはないね。", "label": "correct", "error_type": null, "register": "casual", "note": "Negative verb form expresses sensible everyday habit."}
+{"text": "夏は日焼け止めを塗るに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite seasonal advice with plain verb form."}
+{"text": "わからないことは質問するに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual learning advice using plain verb form."}
+{"text": "出かける前にスマホを充電するにこしたことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Kana にこしたことはない used naturally in casual advice."}
+{"text": "人気の店は予約しておくに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus に越したことはありません for dining advice."}
+{"text": "翻訳の誤りは少ないに越したことはないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective 少ない with written だろう ending."}
+{"text": "駐車場のスペースは広いに越したことはないね。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective 広い expresses practical preference."}
+{"text": "発表の資料はわかりやすいに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective わかりやすい in general presentation advice."}
+{"text": "病気は治療より予防に越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun 予防 directly precedes に越したことはありません."}
+{"text": "洗濯物を干す前に天気を見るにこしたことはないね。", "label": "correct", "error_type": null, "register": "casual", "note": "Kana にこしたことはない for everyday household advice."}
+{"text": "家電の保証書は保管しておくに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Practical written advice using plain verb form."}
+{"text": "借金はしないに越したことはないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative verb with polite opinion ending."}
+{"text": "暑い日はこまめに水分をとるに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual summer health advice using plain verb."}
+{"text": "在宅勤務の回線は速いに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective 速い expresses remote-work preference."}
+{"text": "来客前に相手の好みを聞くに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "General hospitality advice using plain verb form."}
+{"text": "合鍵は一つ作っておくにこしたことはないですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana にこしたことはない in polite practical advice."}
+{"text": "近所の人とは揉めないに越したことはないよね。", "label": "correct", "error_type": null, "register": "casual", "note": "Negative verb expresses common-sense social advice."}
+{"text": "台風の前に窓を補強しておくに越したことはない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb expresses prudent typhoon precaution."}
+{"text": "不調を感じたら受診するに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite health advice using plain verb form."}
+{"text": "旅先の挨拶くらい覚えるに越したことはないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual travel advice with plain verb form."}
+{"text": "進路の選択肢は多いに越したことはないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective 多い in formal career advice."}
+{"text": "毎日の暮らしは穏やかに越したことはありません。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective 穏やか drops だ before に越したことはありません."}

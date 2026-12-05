@@ -1,0 +1,68 @@
+{"text": "花粉症でくしゃみをせずにはおきません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずにはおかない cannot express an involuntary reflex; use ずにはいられない."}
+{"text": "悲しくて涙を流さずにはおきませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Expresses an uncontrollable emotional urge, not determination or causing an effect."}
+{"text": "気が向いたときだけ掃除をせずにはおきません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Acting on a casual whim contradicts the strong determination of ずにはおかない."}
+{"text": "お金が一円もないので買わずにはおきません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずにはおかない means definitely doing something, contradicting having no money."}
+{"text": "つまらない話なので皆を感動させずにはおかない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being a boring story contradicts inevitably moving everyone."}
+{"text": "興味が全くないので調べないではおかない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Having zero interest contradicts the fierce determination of ないではおかない."}
+{"text": "私の兄の友達の犬の写真は私を感動させずにはおかない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Excessive possessive chain and overly grand tone for a dog photo."}
+{"text": "この白い消しゴムは見る人間を驚かせずにはおかない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly dramatic claim about a plain eraser with awkward 見る人間."}
+{"text": "その鉛筆の丸さは私の脳を感心させずにはおきません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Bizarre collocation 脳を感心させる and absurd topic for formal grammar."}
+{"text": "この冷たい水は飲む人の口の中を喜ばせないではおかない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward phrasing 口の中を喜ばせる and overblown style for plain water."}
+{"text": "昨日買いた漫画は読者を笑わせずにはおかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "買いた is a broken past tense of 買う; target is fine."}
+{"text": "この小説はとても長いな話で、読者を魅了せずにはおかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "長いな wrongly attaches な to an い-adjective; target is fine."}
+{"text": "彼女は手紙を書きて、真相を明かさないではおきません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書きて is a broken て-form of 書く; target is fine."}
+{"text": "この小説は読者を泣かせずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative with ずにはおかない saying the novel inevitably makes readers cry."}
+{"text": "その刑事は真相を突き止めずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Expresses the detective's firm determination to uncover the truth."}
+{"text": "新しい法律は議論を呼ばずにはおかないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "States that the new law will inevitably spark debate."}
+{"text": "彼の熱演は観客を魅了せずにはおきませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Correct する form せずにはおきません for inevitable captivation."}
+{"text": "このニュースは世間に衝撃を与えずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Says the news is bound to shock the public."}
+{"text": "あの絵画の美しさは訪れる人を圧倒せずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses せずにはおかない for an inevitably overwhelming impression."}
+{"text": "その発言は市民の反発を招かないではおかない。", "label": "correct", "error_type": null, "register": "written", "note": "ないではおかない expresses inevitable backlash from citizens."}
+{"text": "彼女は目標を達成せずにはおかない人だ。", "label": "correct", "error_type": null, "register": "written", "note": "Describes her unwavering resolve to achieve her goals."}
+{"text": "この音楽は聴く人の心を揺さぶらずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite form stating the music inevitably stirs listeners' hearts."}
+{"text": "大幅な値上げは消費者の不満を引き起こさずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Expresses inevitable consumer dissatisfaction from a steep price hike."}
+{"text": "あの選手の活躍は全国を熱狂させずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past causative showing the athlete inevitably excited the nation."}
+{"text": "この番組は環境問題に目を向けさせずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative showing the program inevitably draws attention to environmental issues."}
+{"text": "記者の執念は不正を暴かずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past form showing relentless determination exposed the misconduct."}
+{"text": "その知らせは家族を不安にさせずにはおきませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past tense for inevitably making the family anxious."}
+{"text": "この喜劇は誰でも笑わせないではおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite ないではおきません with causative verb for inevitable laughter."}
+{"text": "一度引き受けた仕事はやり遂げずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Expresses strong resolve to finish any accepted job."}
+{"text": "山頂からの絶景は登山者を感心させずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Says the summit view inevitably impresses climbers."}
+{"text": "その名店の味は食通をも驚かせずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite causative showing the food inevitably amazes connoisseurs."}
+{"text": "この事件は国民に深い疑問を抱かせずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative stating the incident inevitably raises deep public doubts."}
+{"text": "彼はその仮説を証明せずにはおかないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Conveys his strong determination to prove the hypothesis."}
+{"text": "古い写真は見る者に当時を思い出させずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative saying old photos inevitably bring back memories."}
+{"text": "今回の不祥事は企業の信用を揺るがさないではおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Says the scandal will inevitably shake corporate credibility."}
+{"text": "この新技術は私たちの暮らしを変えずにはおかないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite prediction that new technology will surely transform daily life."}
+{"text": "父は納得するまで議論を続けずにはおかない性格だ。", "label": "correct", "error_type": null, "register": "written", "note": "Describes someone's insistence on debating until convinced."}
+{"text": "この詩は読む者の胸を打たないではおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite ないではおきません meaning the poem inevitably touches hearts."}
+{"text": "野党は政府の責任を追及せずにはおかない構えだ。", "label": "correct", "error_type": null, "register": "written", "note": "Formal news style showing determination to press for accountability."}
+{"text": "その悲劇は人々の同情を呼ばずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past form saying the tragedy inevitably drew public sympathy."}
+{"text": "この発見は歴史の常識を覆さずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "States that the discovery will inevitably overturn conventional wisdom."}
+{"text": "あの監督の新作は世界中の注目を集めずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Says the new work is bound to attract global attention."}
+{"text": "どんな苦労があっても夢を叶えずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite pledge of firm resolve to achieve one's dream."}
+{"text": "この報告は関係者に危機感を抱かせずにはおかないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite forecast of an inevitable sense of crisis among stakeholders."}
+{"text": "彼の無責任な態度は周囲を怒らせないではおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past causative showing his attitude inevitably angered others."}
+{"text": "この公演は子どもたちに夢を与えずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite form stating the performance will surely inspire children."}
+{"text": "研究チームは原因を解明しないではおかないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Correct しないではおかない showing resolve to identify the cause."}
+{"text": "その一言は彼の誇りを傷つけずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past form meaning that remark inevitably hurt his pride."}
+{"text": "この改革は業界全体に大きな変化をもたらさずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "States that the reform will inevitably bring industry-wide change."}
+{"text": "彼女は濡れ衣を晴らさずにはおきませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past showing firm resolve to clear a false accusation."}
+{"text": "美しい夕焼けは旅人の足を止めさせずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative saying the sunset inevitably makes travelers stop."}
+{"text": "この決定は現場に混乱を招かずにはおかないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite prediction that the decision will inevitably cause confusion."}
+{"text": "あいつには必ず借りを返さずにはおかないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual spoken determination to settle the score with him."}
+{"text": "この体験記は多くの人の共感を呼ばないではおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Says the memoir will inevitably evoke wide empathy."}
+{"text": "あの失敗は彼を成長させずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Causative past saying that failure inevitably helped him grow."}
+{"text": "この制度の欠陥は早晩波紋を広げずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Formal style stating the flaw will inevitably cause repercussions."}
+{"text": "彼はどんな手を使ってでも決着をつけずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Shows fierce determination to settle the matter by any means."}
+{"text": "この絵本は子どもの想像力を広げずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite form meaning the picture book surely expands imagination."}
+{"text": "あの演説は聴衆に強い印象を残さないではおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past ないではおかなかった for inevitably leaving a lasting impression."}
+{"text": "この古い寺院の静けさは訪問者を癒やさずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite statement that the temple's stillness inevitably soothes visitors."}
+{"text": "次の大会では絶対に優勝せずにはおかないぞ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual emphatic determination to win the next tournament."}
+{"text": "その証言は裁判の流れを変えないではおきませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past saying the testimony inevitably shifted the trial."}
+{"text": "この手紙は受け取った人を励まさずにはおかないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite prediction that the letter will surely encourage its recipient."}
+{"text": "彼女の粘り強さは周囲を感嘆させずにはおかなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Causative past meaning her persistence inevitably drew admiration."}
+{"text": "この危機を乗り越え、必ず約束を果たさずにはおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite pledge of firm determination to fulfill the promise."}
+{"text": "彼の作品は見る者に人生を見つめ直させずにはおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative showing the artwork inevitably prompts reflection on life."}
+{"text": "この確かな証拠は誰をも納得させないではおかない。", "label": "correct", "error_type": null, "register": "written", "note": "Causative ないではおかない saying solid evidence inevitably convinces everyone."}
+{"text": "あの社長は一度決めた計画を実行しないではおきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite しないではおきません expressing resolve to carry out plans."}

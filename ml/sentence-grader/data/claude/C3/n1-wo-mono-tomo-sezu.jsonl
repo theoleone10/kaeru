@@ -1,0 +1,63 @@
+{"text": "彼は厳しい寒さをものともせず、登山を諦めた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradiction: をものともせず requires pushing through, not giving up."}
+{"text": "彼女は周囲の賛成をものともせず、店を開いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "周囲の賛成 is supportive, not an obstacle to overcome."}
+{"text": "隊員たちは好天候をものともせずに頂上へ着きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "好天候 is favorable weather, not a hardship or danger."}
+{"text": "彼は強い批判をものともせず、すぐに辞任しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Resigning immediately contradicts being undaunted by criticism."}
+{"text": "私は大きな困難をものともせず、見事に成功しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "をものともせず admires others; using it for yourself sounds boastful."}
+{"text": "彼は豊かな才能をものともせず、名曲を生み出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "豊かな才能 is an asset, not a hardship to defy."}
+{"text": "彼の兄の友人の父は嵐をものともせず進んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward chain of の possessives makes the subject unnatural."}
+{"text": "彼女は膝の痛みをものともせず、両足を前に動かし続けた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 歩き続けた instead of 両足を前に動かし続けた."}
+{"text": "彼はとても痛い怪我の痛みをものともせずに戦いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant phrasing とても痛い怪我の痛み sounds unnatural to natives."}
+{"text": "その人間は激しい雪をものともせず、山の上の部分に到着した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stilted wording その人間 and 山の上の部分 instead of 頂上."}
+{"text": "彼は強い風をものともせず、高い山を最後まで登りた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "登りた is a broken past form of 登る; target is fine."}
+{"text": "彼女は厳しい反対をものともせず、自分の店を開くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "開くました attaches ました to dictionary form; target is fine."}
+{"text": "医師は深刻な危険をものともせずに、現地で働くている。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "働くている is a broken ている form; target is fine."}
+{"text": "登山家は猛吹雪をものともせず、山頂へたどり着いた。", "label": "correct", "error_type": null, "register": "written", "note": "Climber braving a blizzard to reach the summit."}
+{"text": "若い女性は周囲の疑問をものともせず、起業しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Woman starting a business despite widespread doubt."}
+{"text": "ランナーは足の痛みをものともせずに完走した。", "label": "correct", "error_type": null, "register": "written", "note": "Runner finishing a race undaunted by leg pain."}
+{"text": "消防士たちは猛火をものともせず、住民を救出した。", "label": "correct", "error_type": null, "register": "written", "note": "Firefighters rescuing residents despite raging flames."}
+{"text": "船長は荒波をものともせずに船を進めました。", "label": "correct", "error_type": null, "register": "polite", "note": "Captain steering the ship forward despite rough waves."}
+{"text": "探検家は酷暑をものともせず、砂漠を横断した。", "label": "correct", "error_type": null, "register": "written", "note": "Explorer crossing the desert undaunted by intense heat."}
+{"text": "科学者は度重なる失敗をものともせず、研究を続けた。", "label": "correct", "error_type": null, "register": "written", "note": "Scientist continuing research undeterred by repeated failures."}
+{"text": "彼女は貧しさをものともせずに大学を卒業しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Graduating from university despite poverty."}
+{"text": "記者は身の危険をものともせず、紛争地を取材した。", "label": "correct", "error_type": null, "register": "written", "note": "Reporter covering a conflict zone despite personal danger."}
+{"text": "画家は世間の批判をものともせず、独自の画風を貫いた。", "label": "correct", "error_type": null, "register": "written", "note": "Painter keeping an original style despite public criticism."}
+{"text": "救助隊は激しい豪雨をものともせずに捜索を続けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Rescue team continuing a search despite heavy rain."}
+{"text": "祖母は高齢をものともせず、毎日畑仕事をしています。", "label": "correct", "error_type": null, "register": "polite", "note": "Grandmother farming daily undaunted by old age."}
+{"text": "選手は強い重圧をものともせず、見事な演技を見せた。", "label": "correct", "error_type": null, "register": "written", "note": "Athlete performing brilliantly despite intense pressure."}
+{"text": "開発チームは資金難をものともせずに新製品を作った。", "label": "correct", "error_type": null, "register": "written", "note": "Team creating a new product despite funding trouble."}
+{"text": "父は大病をものともせず、再び職場へ復帰しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Father returning to work after overcoming serious illness."}
+{"text": "冒険家は厳寒をものともせず、北極点を目指した。", "label": "correct", "error_type": null, "register": "written", "note": "Adventurer heading for the North Pole despite extreme cold."}
+{"text": "少年は言葉の壁をものともせずに現地で友達を作った。", "label": "correct", "error_type": null, "register": "written", "note": "Boy making local friends undaunted by a language barrier."}
+{"text": "歌手は高熱をものともせず、舞台に立ち続けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Singer staying on stage despite a high fever."}
+{"text": "弁護士は数々の妨害をものともせず、真実を追い求めた。", "label": "correct", "error_type": null, "register": "written", "note": "Lawyer pursuing the truth despite repeated interference."}
+{"text": "職人たちは不況をものともせずに伝統を守っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Artisans preserving tradition despite economic recession."}
+{"text": "監督は劣勢をものともせず、強気な作戦を選んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Coach choosing a bold strategy despite a disadvantage."}
+{"text": "彼女は偏見をものともせず、初の女性校長になりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Becoming the first female principal despite prejudice."}
+{"text": "市民たちは厳しい弾圧をものともせず、自由を訴えた。", "label": "correct", "error_type": null, "register": "written", "note": "Citizens demanding freedom in defiance of harsh oppression."}
+{"text": "その作家は持病をものともせずに大作を書き上げた。", "label": "correct", "error_type": null, "register": "written", "note": "Author finishing a major work despite chronic illness."}
+{"text": "看護師たちは激しい疲労をものともせず、患者を支えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Nurses supporting patients undaunted by extreme fatigue."}
+{"text": "彼は相次ぐ挫折をものともせず、再挑戦しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Trying again undaunted by successive setbacks."}
+{"text": "飛行士は濃霧をものともせずに無事着陸を果たした。", "label": "correct", "error_type": null, "register": "written", "note": "Pilot landing safely despite thick fog."}
+{"text": "農家の人々は長雨をものともせず、収穫を終えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Farmers completing the harvest despite prolonged rain."}
+{"text": "チームは主力の欠場をものともせず、決勝へ進んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Team reaching the finals despite losing a key player."}
+{"text": "若き社長は激しい競争をものともせずに事業を広げた。", "label": "correct", "error_type": null, "register": "written", "note": "Young president expanding the business despite fierce competition."}
+{"text": "彼は体の不自由をものともせず、世界を旅しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Traveling the world undaunted by physical disability."}
+{"text": "建築家は厳しい制約をものともせず、名建築を生んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Architect creating a great building despite strict constraints."}
+{"text": "村人たちは深刻な被害をものともせず、復興を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Villagers starting reconstruction undaunted by severe damage."}
+{"text": "彼女は孤独をものともせずに海外で学び続けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Continuing studies abroad undaunted by loneliness."}
+{"text": "漁師たちは強い寒風をものともせず、朝早く出港した。", "label": "correct", "error_type": null, "register": "written", "note": "Fishermen setting sail early despite freezing winds."}
+{"text": "新人は強敵をものともせずに堂々と試合を進めました。", "label": "correct", "error_type": null, "register": "polite", "note": "Rookie competing boldly against a strong opponent."}
+{"text": "研究者は設備不足をものともせず、新薬を発見した。", "label": "correct", "error_type": null, "register": "written", "note": "Researcher discovering a new drug despite scarce equipment."}
+{"text": "兄は家族の反対をものともせず、海外へ移住しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Older brother moving abroad despite family opposition."}
+{"text": "演奏家は指の震えをものともせず、最後まで弾き切った。", "label": "correct", "error_type": null, "register": "written", "note": "Musician finishing the piece despite trembling fingers."}
+{"text": "彼は激しい逆風をものともせずに自転車をこぎ続けた。", "label": "correct", "error_type": null, "register": "written", "note": "Cycling onward undaunted by fierce headwinds."}
+{"text": "教師は厳しい環境をものともせず、子供たちを導いた。", "label": "correct", "error_type": null, "register": "written", "note": "Teacher guiding children despite harsh conditions."}
+{"text": "少女は激しい嵐をものともせずに犬を探し続けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Girl searching for her dog despite a fierce storm."}
+{"text": "政治家は激しい非難をものともせず、改革を断行した。", "label": "correct", "error_type": null, "register": "written", "note": "Politician pushing through reforms despite fierce criticism."}
+{"text": "その俳優は厳しい評価をものともせず、演技を磨いた。", "label": "correct", "error_type": null, "register": "written", "note": "Actor refining his craft despite harsh reviews."}
+{"text": "彼女は体格差をものともせずに大会で優勝しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Winning the tournament undaunted by a size disadvantage."}
+{"text": "技術者は数々の難題をものともせず、橋を完成させた。", "label": "correct", "error_type": null, "register": "written", "note": "Engineer completing the bridge despite tough challenges."}
+{"text": "隊員たちは深い積雪をものともせず、山道を進みました。", "label": "correct", "error_type": null, "register": "polite", "note": "Team advancing along a mountain trail despite deep snow."}
+{"text": "挑戦者は幾多の困難をものともせずに頂点に立った。", "label": "correct", "error_type": null, "register": "written", "note": "Challenger reaching the top despite countless hardships."}
+{"text": "医者は感染の恐れをものともせず、治療に当たりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Doctor treating patients undaunted by infection risk."}
+{"text": "選手団は長旅の疲れをものともせず、初戦で快勝した。", "label": "correct", "error_type": null, "register": "written", "note": "Team winning the opening match despite travel fatigue."}

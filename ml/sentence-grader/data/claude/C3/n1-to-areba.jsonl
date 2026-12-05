@@ -1,0 +1,63 @@
+{"text": "明日雨が降るとあれば、道が濡れます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば cannot express ordinary physical results like wet roads."}
+{"text": "ボタンを押すとあれば、電気がつきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば does not fit automatic mechanical cause-and-effect conditions."}
+{"text": "夢を叶えるためとあれば、努力したくない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "とあれば implies strong willingness, clashing with refusing effort."}
+{"text": "トイレとあれば、二階の奥にあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば cannot mark ordinary topic conditions; use なら."}
+{"text": "水とあれば、沸点は百度である。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "とあれば cannot state general scientific facts about a noun."}
+{"text": "今日が月曜日とあれば、明日は火曜日だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "とあれば cannot express simple calendar facts; use なら."}
+{"text": "私の母の姉の夫の頼みとあれば、引き受けます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain makes the sentence sound robotic."}
+{"text": "健康のためとあれば、毎日口で野菜を食べる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives never specify eating with one's mouth."}
+{"text": "勝利のためとあれば、毎日走ることを行う。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "走ることを行う is robotic circumlocution; natives say 走る."}
+{"text": "親友の結婚式とあれば、宇宙服を着て出席します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but wearing a spacesuit to a wedding is absurd."}
+{"text": "必要とあれば、今夜中に書類を書きて提出します。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書きて is not a valid て form; とあれば is fine."}
+{"text": "娘のためとあれば、どんなに高いくても買う。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "高いくても is a broken い-adjective conjugation; target is fine."}
+{"text": "住民の安全のためとあれば、調査を諦めるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "諦めるない is a broken negative form; とあれば is fine."}
+{"text": "家族のためとあれば、何時間でも働きます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows strong willingness to work for family."}
+{"text": "故郷の発展のためとあれば、協力を惜しまない。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses readiness to support one's hometown."}
+{"text": "研究のためとあれば、海外へも赴任します。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows commitment to relocate for research."}
+{"text": "生徒の成長のためとあれば、休日の指導も辞さない。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば highlights a teacher's dedication to students."}
+{"text": "愛猫のためとあれば、高価な餌でも買います。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to splurge for a pet."}
+{"text": "環境保護のためとあれば、多少の不便は我慢する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば accepts inconvenience for environmental protection."}
+{"text": "祖母の介護のためとあれば、仕事を調整します。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows commitment to adjust work for family care."}
+{"text": "会社の再建のためとあれば、減給も受け入れる。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses accepting a pay cut to rebuild."}
+{"text": "芸術のためとあれば、貧しい生活も苦にならない。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows devotion to art despite poverty."}
+{"text": "患者の命を救うためとあれば、夜中でも駆けつけます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば conveys a doctor's readiness to rush out."}
+{"text": "恋人の笑顔のためとあれば、遠くても会いに行きます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows eagerness to travel far for a partner."}
+{"text": "伝統を守るためとあれば、若手も厳しい稽古に耐える。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses enduring hard training for tradition."}
+{"text": "必要とあれば、日曜日でも出社いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "必要とあれば expresses readiness to work on Sunday."}
+{"text": "無料のコンサートとあれば、何時間でも並びます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows eagerness to queue for a free concert."}
+{"text": "恩師のお願いとあれば、喜んでお引き受けします。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows glad compliance with a mentor's request."}
+{"text": "限定品とあれば、発売直後に売り切れることも多い。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば explains strong demand for limited-edition goods."}
+{"text": "緊急事態とあれば、会議を中断せざるを得ない。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば indicates an emergency compelling immediate action."}
+{"text": "お客様の要望とあれば、仕様の変更も検討します。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows business flexibility for a client's request."}
+{"text": "半額セールとあれば、多少混んでいても出かけます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to brave crowds for half-price."}
+{"text": "兄の結婚式とあれば、遠方からでも必ず参列する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows strong resolve to attend a brother's wedding."}
+{"text": "特売日とあれば、主婦たちは開店前から集まる。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows special motivation to gather for a sale."}
+{"text": "師匠の誘いとあれば、他の予定を変更して伺います。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば expresses rearranging plans for a master's invitation."}
+{"text": "歴史的な試合とあれば、高額なチケットも売れる。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば explains high demand for a historic match."}
+{"text": "新作の発表会とあれば、記者は全国から集まります。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows strong draw of a new product launch."}
+{"text": "祖父の希望とあれば、可能な限り叶えてあげたいです。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば expresses devotion to fulfilling a grandfather's wish."}
+{"text": "町の大きな祭りとあれば、住民総出で準備に励む。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows community enthusiasm for a major festival."}
+{"text": "災害時の支援とあれば、自衛隊は直ちに出動する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば conveys immediate mobilization for disaster relief."}
+{"text": "部長のご指名とあれば、精一杯務めさせていただきます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows earnest acceptance of a manager's nomination."}
+{"text": "名店の味とあれば、一時間待つ価値はあります。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば justifies waiting long for a renowned restaurant."}
+{"text": "国の危機とあれば、国民は一丸となって立ち向かう。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses national unity during a crisis."}
+{"text": "彼女が望むとあれば、どんな場所へでも同行します。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus とあれば shows readiness to accompany her."}
+{"text": "安く買えるとあれば、少し遠い店まで足を運びます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば after potential verb shows extra effort for savings."}
+{"text": "真実がわかるとあれば、危険を冒しても取材する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses taking risks to uncover the truth."}
+{"text": "おいしい料理が食べられるとあれば、どこへでも行きます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to go anywhere for good food."}
+{"text": "誰かの役に立つとあれば、ボランティアにも参加します。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば expresses readiness to volunteer when helpful."}
+{"text": "健康にいいとあれば、苦い薬でも毎日飲みます。", "label": "correct", "error_type": null, "register": "polite", "note": "Adjective plus とあれば shows enduring bitterness for health."}
+{"text": "昇進につながるとあれば、資格試験にも挑戦する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses tackling an exam for promotion."}
+{"text": "絶景が見られるとあれば、早朝の出発も平気です。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows cheerfully leaving early for a great view."}
+{"text": "人気歌手が来るとあれば、会場は満員になるだろう。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば predicts a packed hall for a famous singer."}
+{"text": "彼に会えるとあれば、雨の中でも待っていられます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to wait in rain to see him."}
+{"text": "専門家に教われるとあれば、高い受講料でも払います。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば justifies high tuition for expert instruction."}
+{"text": "息子が喜ぶとあれば、夜更かししてでも作り上げます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば expresses staying up late to please one's son."}
+{"text": "契約が取れるとあれば、週末の商談にも応じます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to negotiate on weekends for deals."}
+{"text": "記録が更新できるとあれば、選手は全力を出し切る。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば highlights an athlete's all-out effort for a record."}
+{"text": "犯人が捕まるとあれば、目撃証言に協力いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows readiness to testify to catch a culprit."}
+{"text": "古い文献が残っているとあれば、現地まで調査に行く。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses traveling on-site for rare documents."}
+{"text": "両親が安心するとあれば、こまめに連絡を入れます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows checking in often to reassure one's parents."}
+{"text": "費用が抑えられるとあれば、新しい手法を導入する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses adopting a new method to cut costs."}
+{"text": "後輩が困っているとあれば、放ってはおけません。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば conveys inability to ignore a junior in trouble."}
+{"text": "名作の続編が出るとあれば、発売日に必ず購入する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows eagerness to buy a sequel on release day."}

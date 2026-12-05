@@ -1,0 +1,13 @@
+{"text": "重要な契約なので、内容を確かめるまでもありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Important contracts must be checked; までもありません wrongly implies it is unnecessary."}
+{"text": "言うまでもなく、秘密のパスワードは九八七六です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "言うまでもなく means needless to say, which contradicts revealing a secret password."}
+{"text": "ここは禁煙なので、たばこを吸うまでもありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Non-smoking means smoking is prohibited, not merely unnecessary to bother doing."}
+{"text": "大きな失敗をしたから、わざわざ謝るまでもない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A huge mistake requires an apology; までもない is for trivial matters."}
+{"text": "重傷を負ったため、医師の診察を受けるまでもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A serious injury requires medical care, contradicting までもない meaning no need."}
+{"text": "犯人が誰か全く不明なので、捜査するまでもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "An unknown culprit requires investigation; までもない wrongly implies it is obvious."}
+{"text": "私の母の姉の夫の家の猫は言うまでもなく動物だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the five-part possessive chain sounds absurdly unnatural."}
+{"text": "すぐ隣なので、自動車の内部に乗るまでもありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 車に乗る rather than 自動車の内部に乗る."}
+{"text": "近所の店なので、地図を視覚で観察するまでもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 地図を視覚で観察する is unnaturally wordy for 地図を見る."}
+{"text": "軽い風邪だから、薬という物質を飲むまでもない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but calling medicine 薬という物質 is bizarrely unnatural."}
+{"text": "荷物がとても軽いくて、手伝いを頼むまでもありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "軽いくて is a broken て-form of 軽い; までもありません is fine."}
+{"text": "言うまでもなく、練習なしでは試合に勝つない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "勝つない is a broken negative of 勝つ; 言うまでもなく is fine."}
+{"text": "会議は中止になりたから、資料を作るまでもない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なりた is a broken past form of なる; までもない is fine."}

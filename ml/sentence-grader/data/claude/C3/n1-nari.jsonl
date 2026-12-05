@@ -1,0 +1,13 @@
+{"text": "部長は明日戻るなり、新しい計画を発表する予定です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be used for future plans or schedules."}
+{"text": "会社に着くなり、すぐ私に連絡してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be followed by a request or command."}
+{"text": "私は食堂へ入るなり、カレーを注文したい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり cannot express the speaker's own desire or intention."}
+{"text": "歌手が舞台に立つなり、観客から大きな拍手が起きた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なり requires the same person as subject of both clauses."}
+{"text": "父は手紙を読むなり、三日後にやっと返事を書いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり means immediately; a three-day delay contradicts it."}
+{"text": "もし姉が財布を拾うなり、交番へ届けるはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be used for hypothetical conditions with もし."}
+{"text": "上司は封筒を開けるなり、口から大きな音声を出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 口から音声を出す is unnatural for shouting."}
+{"text": "彼は自分の頭の上の自分の帽子を脱ぐなり、床に投げた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain 自分の頭の上の自分の帽子 is unnatural."}
+{"text": "妹は椅子に座るなり、直ちに昼食の摂取を実行しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff phrasing 昼食の摂取を実行 is unnatural for eating lunch."}
+{"text": "兄はスープを飲むなり、舌の上で熱さを経験した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 舌の上で熱さを経験する is unnatural wording."}
+{"text": "選手はバトンを受けるなり、全速力で前へ走るて行った。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "走るて is a broken て form; なり is used correctly."}
+{"text": "子供はリンゴを噛むなり、とても甘いくて驚きました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "甘いくて is a broken adjective form; なり is fine."}
+{"text": "祖父は荷物を下ろすなり、すぐ隣のソファを座った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "座る takes に, not を; なり is used correctly."}

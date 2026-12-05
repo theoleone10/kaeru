@@ -1,0 +1,67 @@
+{"text": "社長ともあろう人が、社員を大切にして立派です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ともあろう expresses shock or criticism, not praise."}
+{"text": "名医ともあろう者が、患者を救って素晴らしい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう is for criticism, not praising a doctor."}
+{"text": "王者ともあろう人が、見事に優勝して感心した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう cannot express admiration for expected success."}
+{"text": "初心者ともあろう者が、基本を間違えるとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう requires high standing, not a beginner."}
+{"text": "幼児ともあろう者が、漢字を読めないなんて。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A toddler lacks the standing required by ともあろう."}
+{"text": "一般人ともあろう人が、専門用語を知らないとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう cannot be used for an ordinary person."}
+{"text": "裁判官ともあろう人が、真実でない言葉を口から出すとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 嘘をつく instead of this."}
+{"text": "シェフともあろう人が、古い魚を客の胃に送るとは驚きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but sending food to a stomach is unnatural."}
+{"text": "校長ともあろう者が、私の母の姉の夫の傘を盗むなんて。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless four-possessive chain makes the sentence unnatural."}
+{"text": "銀行ともあろう機関が、客のお金をなくす行為をするとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stilted phrasing; natives simply say お金をなくす."}
+{"text": "弁護士ともあろう人が、法律を守るないとは呆れる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "守るない is a broken negative; ともあろう is fine."}
+{"text": "名料理人ともあろう者が、古いかった魚を出すなんて。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "古いかった is a broken past adjective; target is fine."}
+{"text": "記者ともあろう人が、嘘の記事を書くたとは驚きです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くた is a broken past verb; ともあろう is fine."}
+{"text": "有名な料理人ともあろう者が、古い魚を出すとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a renowned chef served old fish."}
+{"text": "大手銀行ともあろう会社が、顧客の預金を失うとは。", "label": "correct", "error_type": null, "register": "written", "note": "Disbelief that a major bank lost customer deposits."}
+{"text": "社長ともあろう者が、責任から逃げるなんてひどい。", "label": "correct", "error_type": null, "register": "casual", "note": "Criticism of a company president avoiding responsibility."}
+{"text": "役員ともあろう方が、会議に遅刻するとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that an executive was late to a meeting."}
+{"text": "会計士ともあろう人が、計算を間違えるとは呆れます。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperation that an accountant made a calculation mistake."}
+{"text": "老舗ともあろう店が、品質をごまかすとは許せない。", "label": "correct", "error_type": null, "register": "written", "note": "Outrage that a long-established shop faked quality."}
+{"text": "部長ともあろう者が、部下に罪を着せるなんて。", "label": "correct", "error_type": null, "register": "casual", "note": "Disgust that a department head blamed a subordinate."}
+{"text": "支配人ともあろう人が、客に暴言を吐くとは信じられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Disbelief that a manager verbally abused a guest."}
+{"text": "経営者ともあろう者が、赤字を隠蔽するとは遺憾だ。", "label": "correct", "error_type": null, "register": "written", "note": "Formal criticism of a business leader hiding losses."}
+{"text": "実業家ともあろう人が、詐欺に遭うとは情けないです。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a businessman fell for a scam."}
+{"text": "裁判官ともあろう者が、法廷で嘘をつくとは驚きだ。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a judge lied in court."}
+{"text": "市長ともあろう人が、賄賂を受け取るなんて許せません。", "label": "correct", "error_type": null, "register": "polite", "note": "Outrage that a mayor accepted a bribe."}
+{"text": "警察官ともあろう者が、万引きをするとは言語道断だ。", "label": "correct", "error_type": null, "register": "written", "note": "Strong condemnation of a police officer shoplifting."}
+{"text": "政治家ともあろう人が、公約を忘れるとは嘆かわしい。", "label": "correct", "error_type": null, "register": "written", "note": "Lamenting that a politician forgot campaign promises."}
+{"text": "検察官ともあろう者が、証拠を隠すとは許しがたい。", "label": "correct", "error_type": null, "register": "written", "note": "Condemnation of a prosecutor hiding evidence."}
+{"text": "弁護士ともあろう方が、契約書を読まないとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that a lawyer skipped reading a contract."}
+{"text": "知事ともあろう人が、公費を私用するなんて信じられない。", "label": "correct", "error_type": null, "register": "casual", "note": "Disbelief that a governor misused public funds."}
+{"text": "外交官ともあろう者が、相手国の礼儀を知らないとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a diplomat lacked knowledge of etiquette."}
+{"text": "議員ともあろう人が、国会で居眠りをするとは情けない。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a lawmaker dozing off in parliament."}
+{"text": "消防士ともあろう者が、火の不始末を起こすなんて。", "label": "correct", "error_type": null, "register": "casual", "note": "Disbelief that a firefighter caused a careless fire."}
+{"text": "税務署長ともあろう者が、脱税をするとは呆れました。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperation that a tax chief committed tax evasion."}
+{"text": "首相ともあろう人が、国民の前で失言するとは残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment at a prime minister making a public gaffe."}
+{"text": "大学教授ともあろう者が、論文を盗用するとは恥ずべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a university professor plagiarizing a paper."}
+{"text": "校長ともあろう人が、校則を破るなんて呆れました。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperation that a principal broke school rules."}
+{"text": "医師ともあろう者が、急患の診察を断るなんてひどい。", "label": "correct", "error_type": null, "register": "casual", "note": "Outrage that a doctor refused an emergency patient."}
+{"text": "科学者ともあろう人が、実験データを改ざんするとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a scientist falsified experimental data."}
+{"text": "薬剤師ともあろう者が、薬の量を間違えるとは怖いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Alarm that a pharmacist miscalculated a drug dosage."}
+{"text": "学者ともあろう方が、根拠のない噂を信じるとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that a scholar believed an unfounded rumor."}
+{"text": "名門大学ともあろう学校が、入試で不正を行うとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a prestigious university rigged entrance exams."}
+{"text": "歴史家ともあろう人が、有名な年号を間違えるとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that a historian got a famous date wrong."}
+{"text": "外科医ともあろう者が、手術前に手を洗わないとは。", "label": "correct", "error_type": null, "register": "written", "note": "Disbelief that a surgeon skipped washing hands before surgery."}
+{"text": "病院長ともあろう人が、患者の個人情報を漏らすとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a hospital director leaked patient data."}
+{"text": "専門家ともあろう者が、初歩的な誤りを犯すとは残念だ。", "label": "correct", "error_type": null, "register": "written", "note": "Disappointment that an expert made a basic mistake."}
+{"text": "プロ選手ともあろう者が、ルールを無視するとは呆れる。", "label": "correct", "error_type": null, "register": "written", "note": "Exasperation that a pro athlete ignored the rules."}
+{"text": "日本代表ともあろう人が、試合を途中で諦めるなんて。", "label": "correct", "error_type": null, "register": "casual", "note": "Disappointment that a national team player gave up."}
+{"text": "監督ともあろう人が、選手の前で暴れるとは見苦しいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Criticism of a coach losing his temper before players."}
+{"text": "審判ともあろう者が、不公平な判定をするとは許せません。", "label": "correct", "error_type": null, "register": "polite", "note": "Outrage that a referee made an unfair call."}
+{"text": "横綱ともあろう者が、礼儀を欠くとは嘆かわしい。", "label": "correct", "error_type": null, "register": "written", "note": "Lamenting that a sumo grand champion lacked manners."}
+{"text": "金メダリストともあろう人が、練習を怠るとはがっかりです。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a gold medalist neglected training."}
+{"text": "名門チームともあろう組織が、八百長をするとは信じがたい。", "label": "correct", "error_type": null, "register": "written", "note": "Disbelief that a prestigious team fixed a match."}
+{"text": "棋士ともあろう者が、対局中に不正を働くとは遺憾だ。", "label": "correct", "error_type": null, "register": "written", "note": "Formal regret that a pro player cheated mid-match."}
+{"text": "主将ともあろう者が、仲間を見捨てるなんてありえない。", "label": "correct", "error_type": null, "register": "casual", "note": "Disbelief that a team captain abandoned teammates."}
+{"text": "有名な作家ともあろう人が、他人の文章を写すとは残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a famous author copied another's text."}
+{"text": "編集長ともあろう者が、裏付けなしで記事を出すとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a chief editor published an unverified article."}
+{"text": "大女優ともあろう方が、セリフを忘れるとは驚きでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that a veteran actress forgot her lines."}
+{"text": "建築家ともあろう人が、安全基準を軽視するとは許せない。", "label": "correct", "error_type": null, "register": "written", "note": "Outrage that an architect disregarded safety standards."}
+{"text": "一流の職人ともあろう者が、道具の手入れを怠るとは。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a master craftsman neglecting his tools."}
+{"text": "指揮者ともあろう人が、本番で楽譜を忘れるなんて。", "label": "correct", "error_type": null, "register": "casual", "note": "Disbelief that a conductor forgot the score onstage."}
+{"text": "有名画家ともあろう者が、偽物を本物と偽って売るとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a famous painter sold a forgery."}
+{"text": "機長ともあろう者が、飲酒して乗務するとは信じられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Disbelief that an airline captain flew while intoxicated."}
+{"text": "船長ともあろう人が、乗客より先に逃げるなんてひどい。", "label": "correct", "error_type": null, "register": "casual", "note": "Outrage that a ship captain fled before passengers."}
+{"text": "大手鉄道会社ともあろう企業が、安全点検を省くとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a major railway skipped safety checks."}
+{"text": "指導者ともあろう人が、感情に任せて怒鳴るとは残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a leader yelled out of emotion."}
+{"text": "師匠ともあろう人が、弟子の手柄を横取りするとは。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a master stealing a disciple's credit."}

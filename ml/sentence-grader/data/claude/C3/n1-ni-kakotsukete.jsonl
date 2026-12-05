@@ -1,0 +1,66 @@
+{"text": "強い台風にかこつけて、町の停電が続いている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "An inanimate blackout cannot use a typhoon as a pretext."}
+{"text": "加齢にかこつけて、髪の毛が白くなってきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hair graying is involuntary and cannot involve a pretext."}
+{"text": "親切な案内にかこつけて、駅にたどり着けました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No pretence exists here; reaching the station needs おかげで."}
+{"text": "心からの反省にかこつけて、正直に謝罪しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sincere apology contradicts にかこつけて, which implies a false pretext."}
+{"text": "転倒にかこつけて、右足の骨を折ってしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Breaking a bone is accidental, not an intentional pretext."}
+{"text": "大雪にかこつけて、山の木々が何本も折れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Trees breaking under snow is physical cause, not an excuse."}
+{"text": "用事にかこつけて、彼は靴を足に装着して外へ出た。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 靴を履く, not 靴を足に装着する."}
+{"text": "兄の友人の姉の引っ越しにかこつけて、海へ行った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but the four-noun possessive chain sounds very unnatural."}
+{"text": "調査にかこつけて、私は目でその美しい絵画を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 目で見る is needlessly redundant here."}
+{"text": "買い物にかこつけて、彼はパンを歯で細かく砕いて食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 歯で細かく砕いて食べる is bizarrely robotic phrasing."}
+{"text": "試験勉強にかこつけて、部屋の掃除をまったくするない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "するない is a broken negative form; にかこつけて is fine."}
+{"text": "取材にかこつけて、有名なカフェで紅茶を飲みて休みました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲みて is an invalid て form; にかこつけて is used properly."}
+{"text": "残業にかこつけて、帰宅が遅いくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遅いく is a broken adjective conjugation; にかこつけて is fine."}
+{"text": "同僚は風邪にかこつけて、忘年会を欠席した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses a cold as an excuse to skip the party."}
+{"text": "ハワイ出張にかこつけて、休暇を満喫しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a business trip as a pretext for a holiday."}
+{"text": "試験にかこつけて、部屋の片付けを後回しにした。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses exams as an excuse to avoid tidying up."}
+{"text": "体調不良にかこつけて、会議を早退しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses feeling unwell as a pretext to leave early."}
+{"text": "彼は急用にかこつけて、その場から抜け出した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses urgent business as an excuse to slip away."}
+{"text": "挨拶にかこつけて、好きな人の家を訪ねた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses paying a greeting as a pretext to visit."}
+{"text": "視察にかこつけて、部長は温泉街へ出かけました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses an inspection as a pretext for a hot spring trip."}
+{"text": "資料探しにかこつけて、書店で漫画を立ち読みした。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses looking for materials as a pretext to read manga."}
+{"text": "打ち合わせにかこつけて、高級店で食事をしました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a meeting as a pretext for fine dining."}
+{"text": "残業にかこつけて、夫は毎晩遅くまで飲んでいる。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses overtime as an excuse to drink out late."}
+{"text": "研修にかこつけて、週末に古い友人と再会しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a training trip as a pretext to meet a friend."}
+{"text": "腰痛にかこつけて、重い荷物を一切運ばない。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses back pain as an excuse to avoid heavy lifting."}
+{"text": "彼女は相談にかこつけて、先輩を食事に誘った。", "label": "correct", "error_type": null, "register": "written", "note": "Uses seeking advice as a pretext for a dinner date."}
+{"text": "忘れ物にかこつけて、もう一度教室へ戻りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a forgotten item as a pretext to return."}
+{"text": "お見舞いにかこつけて、近くの洋菓子店へ寄った。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a hospital visit as an excuse to visit a bakery."}
+{"text": "買い出しにかこつけて、一人で甘い物を食べました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses running errands as a pretext to eat sweets."}
+{"text": "兄は受験にかこつけて、親戚の集まりを避けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses entrance exams as an excuse to skip a gathering."}
+{"text": "接待にかこつけて、私用の飲食代を経費で落とした。", "label": "correct", "error_type": null, "register": "written", "note": "Uses client entertainment as a pretext to expense personal meals."}
+{"text": "物価高にかこつけて、不当な値上げを行う店がある。", "label": "correct", "error_type": null, "register": "written", "note": "Uses inflation as a pretext for unfair price hikes."}
+{"text": "不景気にかこつけて、社員の給料を大幅に下げた。", "label": "correct", "error_type": null, "register": "written", "note": "Uses recession as a pretext to slash employee wages."}
+{"text": "治安維持にかこつけて、市民の自由を制限している。", "label": "correct", "error_type": null, "register": "written", "note": "Uses public order as a pretext to curb freedoms."}
+{"text": "改革にかこつけて、反対派の議員を排除したのだ。", "label": "correct", "error_type": null, "register": "written", "note": "Uses reform as a pretext to oust rival lawmakers."}
+{"text": "予算不足にかこつけて、福祉事業を縮小しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses budget shortfalls as an excuse to cut welfare."}
+{"text": "人手不足にかこつけて、サービス低下を放置している。", "label": "correct", "error_type": null, "register": "written", "note": "Uses staff shortages as an excuse for poor service."}
+{"text": "慈善事業にかこつけて、多額の寄付金を集めていた。", "label": "correct", "error_type": null, "register": "written", "note": "Uses charity work as a pretext to collect donations."}
+{"text": "安全点検にかこつけて、住宅に侵入した男が捕まった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses a safety check as a pretext for intrusion."}
+{"text": "取材にかこつけて、人気俳優の私生活を探っている。", "label": "correct", "error_type": null, "register": "written", "note": "Uses reporting as a pretext to pry into private life."}
+{"text": "伝統の継承にかこつけて、古い規則を守り続けている。", "label": "correct", "error_type": null, "register": "written", "note": "Uses tradition as an excuse to keep outdated rules."}
+{"text": "災害復旧にかこつけて、不要な道路工事を進めた。", "label": "correct", "error_type": null, "register": "written", "note": "Uses disaster recovery as a pretext for unneeded projects."}
+{"text": "環境保護にかこつけて、新たな税金を導入しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses environmental protection as a pretext for new taxes."}
+{"text": "業務効率化にかこつけて、長年働いた職員を解雇した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses efficiency as a pretext to dismiss veteran staff."}
+{"text": "現地調査にかこつけて、議員が海外旅行を楽しんだ。", "label": "correct", "error_type": null, "register": "written", "note": "Uses field research as a pretext for foreign travel."}
+{"text": "健康診断にかこつけて、午後から映画を見に行きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a health checkup as a pretext to see a movie."}
+{"text": "市場調査にかこつけて、競合社の内情を盗み見た。", "label": "correct", "error_type": null, "register": "written", "note": "Uses market research as a pretext to spy on rivals."}
+{"text": "国境警備にかこつけて、隣国へ軍隊を派遣した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses border security as a pretext to send troops."}
+{"text": "誕生日にかこつけて、高価な腕時計を買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a birthday as an excuse to buy a watch."}
+{"text": "お祝いにかこつけて、昼間からワインを開けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a celebration as an excuse to drink early."}
+{"text": "体力づくりにかこつけて、高いジムに入会しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses building stamina as an excuse to join a gym."}
+{"text": "悪天候にかこつけて、朝のジョギングをやめた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses bad weather as an excuse to skip jogging."}
+{"text": "渋滞にかこつけて、待ち合わせに遅刻しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses traffic jams as an excuse for arriving late."}
+{"text": "法事にかこつけて、地元の海で一日中遊んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a memorial service as a pretext for beach fun."}
+{"text": "帰省にかこつけて、昔の恋人に会いに行きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses going home as a pretext to see an ex."}
+{"text": "引っ越しにかこつけて、古い家具を全部処分した。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses moving house as an excuse to discard old furniture."}
+{"text": "卒論にかこつけて、アルバイトをずっと休んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a thesis as an excuse to skip part-time work."}
+{"text": "子供の用事にかこつけて、町内会の当番を断りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses a child's errands as an excuse to decline duty."}
+{"text": "英語の勉強にかこつけて、海外ドラマばかり見ている。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses English study as an excuse to binge TV shows."}
+{"text": "父は仕事の疲れにかこつけて、休日も寝てばかりいる。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses work fatigue as an excuse to sleep all weekend."}
+{"text": "散歩にかこつけて、毎朝カフェで新聞を読みます。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses taking a walk as a pretext for cafe time."}
+{"text": "部屋の修理にかこつけて、大家が中を覗きに来た。", "label": "correct", "error_type": null, "register": "written", "note": "Uses room repairs as a pretext to snoop inside."}
+{"text": "記念日にかこつけて、少し贅沢な旅館に泊まりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses an anniversary as an excuse for a luxury inn."}
+{"text": "営業回りにかこつけて、公園のベンチで昼寝をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses sales calls as a pretext to nap outdoors."}
+{"text": "就活にかこつけて、ゼミの発表を他の人に任せました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses job hunting as an excuse to offload a presentation."}
+{"text": "弟は腹痛にかこつけて、面倒な草むしりから逃げた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a stomachache as an excuse to escape weeding."}

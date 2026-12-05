@@ -1,0 +1,66 @@
+{"text": "新しい先生ときたら、説明がとても分かりやすいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら requires a complaint; praising a teacher's clear lessons contradicts it."}
+{"text": "親友の健太ときたら、困った時に必ず助けてくれる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら expresses exasperation, not gratitude for a reliable friend."}
+{"text": "あの先輩ときたら、誰にでも親切で本当に尊敬しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら introduces complaints, never genuine admiration or praise."}
+{"text": "今度の新人ときたら、仕事が早くて本当に助かる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら cannot be followed by praise for a helpful newcomer."}
+{"text": "隣の奥さんときたら、毎日笑顔で挨拶してくれて嬉しい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら signals frustration, clashing with happiness over a friendly neighbor."}
+{"text": "この病院ときたら、看護師さんが皆優しくて安心できます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら only fits exasperated complaints, not reassuring praise."}
+{"text": "私の父の弟の妻の犬ときたら、毎晩音を口から出す。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stacked possessives and 音を口から出す instead of 吠える sound bizarre."}
+{"text": "うちの猫ときたら、私の机の上の紙を歯で小さく切る。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 破る or 噛みちぎる instead of 歯で小さく切る."}
+{"text": "あの同僚ときたら、会議中に目を閉じて睡眠を実行します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "睡眠を実行します is robotic; natives say 居眠りします."}
+{"text": "このエアコンときたら、冷たい空気の製造をすぐ停止します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "冷たい空気の製造を停止します is unnatural; natives say 冷えなくなります."}
+{"text": "うちの弟ときたら、朝になっても全然起きるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "起きるない is a broken negative form; ときたら is used correctly."}
+{"text": "このパソコンときたら、急に画面が消えるて困ります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "消えるて is a broken て-form; ときたら is fine."}
+{"text": "隣の部屋ときたら、夜中まで音楽がうるさいくて眠れない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "うるさいくて is a broken い-adjective conjugation; ときたら is fine."}
+{"text": "ルームメイトときたら、食べた皿を全然洗わない。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun plus ときたら introducing an exasperated complaint about a roommate."}
+{"text": "この路線ときたら、雨が降るとすぐ遅れます。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about a familiar train line using ときたら."}
+{"text": "うちの犬ときたら、スリッパまで噛んでボロボロにする。", "label": "correct", "error_type": null, "register": "casual", "note": "Colloquial exasperation about a pet's bad habit after ときたら."}
+{"text": "うちの夫ときたら、脱いだ靴下をそのままにします。", "label": "correct", "error_type": null, "register": "polite", "note": "Family topic with ときたら followed by a typical domestic complaint."}
+{"text": "妹ときたら、断りもせずに私の服を着ていく。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural complaint about a sister using Noun plus ときたら."}
+{"text": "兄貴ときたら、待ち合わせに一度も時間通り来ない。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual complaint about an older brother's chronic lateness."}
+{"text": "姉ときたら、朝のお風呂が長すぎて困ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite spoken complaint about a sibling using ときたら."}
+{"text": "父ときたら、テレビをつけっぱなしで寝てしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated remark about a parent's habit after ときたら."}
+{"text": "娘ときたら、食事中もスマホから目を離しません。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural polite complaint about a daughter using ときたら."}
+{"text": "祖父ときたら、熱があっても病院へ行こうとしません。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperated complaint about a stubborn family member."}
+{"text": "彼氏ときたら、私の誕生日を今年も忘れていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural complaint about a boyfriend using ときたら."}
+{"text": "彼女ときたら、履かない靴ばかり買ってくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual exasperation about a partner's spending habit."}
+{"text": "妻ときたら、ネット通販で無駄遣いばかりします。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about a spouse's habit with ときたら."}
+{"text": "飼い猫ときたら、毎朝五時に私を起こしにくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated complaint about a pet after Noun plus ときたら."}
+{"text": "上司ときたら、退社直前に急ぎの仕事を頼んできます。", "label": "correct", "error_type": null, "register": "polite", "note": "Workplace complaint about a boss using ときたら."}
+{"text": "後輩ときたら、何度教えてもメモを取ろうとしない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural frustration about a junior colleague with ときたら."}
+{"text": "隣の同僚ときたら、仕事中に噂話ばかりしています。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about a coworker's behavior using ときたら."}
+{"text": "社長ときたら、気分次第で方針をコロコロ変える。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual workplace complaint after Noun plus ときたら."}
+{"text": "あのバイトときたら、当日に休む連絡ばかりしてきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperated complaint about an unreliable part-time worker."}
+{"text": "取引先の担当者ときたら、返信がいつも一週間後です。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about a slow business contact."}
+{"text": "このプリンターときたら、急いでいる時に限って詰まる。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated complaint about a familiar office machine."}
+{"text": "私のスマホときたら、半日もたたずに電池が切れる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural frustration about one's own phone using ときたら."}
+{"text": "うちのネット回線ときたら、会議の途中でよく切れます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about unreliable home internet with ときたら."}
+{"text": "古い洗濯機ときたら、回すたびにすごい音がします。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about a noisy household appliance."}
+{"text": "マンションのエレベーターときたら、遅くて階段の方が早い。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyday annoyance about one's building elevator using ときたら."}
+{"text": "今年の夏ときたら、夜になっても全く涼しくならない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural complaint about oppressive seasonal heat."}
+{"text": "最近の物価ときたら、上がるばかりで家計が苦しいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite exasperation about rising everyday prices."}
+{"text": "隣の住人ときたら、ゴミの分別を全然守りません。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about a neighbor's bad manners."}
+{"text": "大家さんときたら、水漏れを頼んでもちっとも直さない。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual complaint about an unresponsive landlord using ときたら."}
+{"text": "今年の梅雨ときたら、降ったりやんだりで本当に嫌です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about annoying rainy-season weather."}
+{"text": "健二ときたら、借りた漫画を半年たっても返さない。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual exasperation about a close friend with ときたら."}
+{"text": "由美ときたら、約束の前日にいつもドタキャンする。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural complaint about a flaky friend using ときたら."}
+{"text": "あいつときたら、毎週のように宿題を見せてと頼んでくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Colloquial complaint about an annoying classmate."}
+{"text": "あの教授ときたら、課題の量が多すぎて終わりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite student complaint about a professor using ときたら."}
+{"text": "応援しているチームときたら、今年も最下位で終わった。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated remark about one's favorite sports team."}
+{"text": "この区役所ときたら、手続きに二時間も待たされます。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about long waits at a local office."}
+{"text": "うちの近所のバスときたら、一時間に一本しか来ない。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyday complaint about an infrequent neighborhood bus."}
+{"text": "あの宅配業者ときたら、時間通りに来た試しがありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about an unreliable delivery service."}
+{"text": "このアプリときたら、更新するたびに使いにくくなる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural frustration about a frequently used app."}
+{"text": "会社の食堂ときたら、値段が上がったのに量まで減った。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual complaint about one's workplace cafeteria."}
+{"text": "弟ときたら、部屋の片付けを一年もしていない。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated complaint about a messy younger brother."}
+{"text": "母ときたら、毎日電話をかけてきて心配しすぎです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about an overprotective mother using ときたら."}
+{"text": "叔父ときたら、お酒を飲むと同じ説教を繰り返す。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural family complaint about an uncle after ときたら."}
+{"text": "私ときたら、肝心な時にいつも鍵を忘れてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Self-exasperated complaint using 私ときたら."}
+{"text": "最近のドラマときたら、展開が読めすぎてつまらないです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about predictable TV dramas."}
+{"text": "近所のカラスときたら、朝早くからゴミ袋を荒らす。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyday neighborhood complaint using Noun plus ときたら."}
+{"text": "職場の暖房ときたら、冬でも全然部屋が暖まりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about weak office heating."}
+{"text": "中古で買った車ときたら、修理代ばかりかかって参る。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual exasperation about a troublesome used car."}
+{"text": "駅前の交差点ときたら、夕方になるといつも大渋滞です。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural complaint about a congested local intersection."}
+{"text": "今年の花粉ときたら、薬を飲んでも鼻水が止まりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about severe seasonal pollen."}
+{"text": "リーダーときたら、問題が起きるとすぐ人に押し付ける。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural frustration about an irresponsible team leader."}
+{"text": "近所のスーパーときたら、夕方はレジの列が長すぎる。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyday annoyance about a local grocery store."}
+{"text": "甥っ子ときたら、遊びに来るたびにおもちゃを散らかす。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated family complaint about a young nephew."}

@@ -1,0 +1,42 @@
+{"text": "冬とはいえ、今日はコートを着て出かけました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast: wearing a coat in winter is completely expected."}
+{"text": "医者といえども、病気の知識が豊富である。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No concession: doctors are expected to know about illnesses."}
+{"text": "大雨が降ったとはいえ、道がぬれている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No contrast: wet roads are the expected result of heavy rain."}
+{"text": "十分勉強したといえども、無事に合格した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No contrast: passing after studying enough is the expected outcome."}
+{"text": "高い店とはいえ、料理がとてもおいしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast: good food at an expensive restaurant is expected."}
+{"text": "休日といえども、家でゆっくり休むつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No concession: resting at home on a holiday is normal."}
+{"text": "私の母の妹の息子とはいえ、私のお金は貸せません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain instead of いとこ, plus redundant 私の."}
+{"text": "忙しいとはいえ、毎日ご飯を口の中に入れます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say ご飯を食べる, not 口の中に入れる."}
+{"text": "疲れたとはいえ、私は自分の両足で地面を歩いて帰る。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Bizarrely redundant phrasing 自分の両足で地面を歩く; target is fine."}
+{"text": "名探偵といえども、頭の上の毛の本数は数えられない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd situation and awkward phrasing 頭の上の毛の本数."}
+{"text": "親友といえども、この嘘は許しない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "許しない is a broken negative of 許す; target is fine."}
+{"text": "安いとはいえ、品質が悪いくて買えませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "悪いくて is a broken て-form of 悪い; target is fine."}
+{"text": "休養中とはいえ、毎日少し本を読みて過ごします。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読みて is a broken て-form of 読む; target is fine."}
+{"text": "王者といえども、油断すれば負けることがある。", "label": "correct", "error_type": null, "register": "written", "note": "といえども after noun conceding that even a champion can lose."}
+{"text": "社長といえども、社内の規定には従うべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "といえども after noun showing company rules apply even to presidents."}
+{"text": "祝日とはいえ、締切が近いので出社します。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after noun contrasting a holiday with having to work."}
+{"text": "たとえ家族といえども、プライバシーは尊重すべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "たとえ paired with といえども to concede family closeness."}
+{"text": "いかに大金持ちといえども、時間は買えない。", "label": "correct", "error_type": null, "register": "written", "note": "いかに paired with といえども to concede great wealth."}
+{"text": "いかに安全な車といえども、事故は起こり得る。", "label": "correct", "error_type": null, "register": "written", "note": "いかに with といえども conceding high safety while noting risk."}
+{"text": "古い建物といえども、歴史的な価値は高い。", "label": "correct", "error_type": null, "register": "written", "note": "といえども conceding age while affirming historical value."}
+{"text": "小さな島といえども、独自の文化が根付いている。", "label": "correct", "error_type": null, "register": "written", "note": "といえども conceding small size while highlighting distinct culture."}
+{"text": "ベテランといえども、基本の確認は欠かせません。", "label": "correct", "error_type": null, "register": "polite", "note": "といえども in polite formal style conceding veteran status."}
+{"text": "大臣といえども、法の下では一般市民と同じだ。", "label": "correct", "error_type": null, "register": "written", "note": "といえども conceding high rank under equality before the law."}
+{"text": "天才といえども、日々の努力なしに成功できません。", "label": "correct", "error_type": null, "register": "polite", "note": "といえども conceding genius while stressing daily effort."}
+{"text": "一度勝ったといえども、気を緩めてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "といえども after plain past verb warning against complacency."}
+{"text": "おとなしい犬といえども、驚かせると噛みます。", "label": "correct", "error_type": null, "register": "polite", "note": "といえども after noun conceding docility while warning of danger."}
+{"text": "たとえ非常時といえども、冷静な判断が求められる。", "label": "correct", "error_type": null, "register": "written", "note": "たとえ with といえども conceding an emergency requires calm judgment."}
+{"text": "とはいえ、計画を今すぐ中止するわけにもいかない。", "label": "correct", "error_type": null, "register": "written", "note": "Sentence-initial とはいえ introducing a contrasting practical constraint."}
+{"text": "とはいえ、一人で全部抱え込むのは無理があります。", "label": "correct", "error_type": null, "register": "polite", "note": "Sentence-initial とはいえ shifting to a realistic limitation."}
+{"text": "とはいえ、最初から完璧にできる人なんていないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Sentence-initial とはいえ in casual speech offering a counterpoint."}
+{"text": "秋とはいえ、日中はまだ半袖で過ごせます。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after noun contrasting autumn with warm daytime weather."}
+{"text": "熱が下がったとはいえ、まだ無理しないほうがいいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "とはいえ after plain past verb advising caution after fever drops."}
+{"text": "近いとはいえ、歩くと三十分はかかります。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after i-adjective contrasting closeness with walking time."}
+{"text": "田舎とはいえ、駅前には大きなスーパーがある。", "label": "correct", "error_type": null, "register": "written", "note": "とはいえ after noun contrasting rural setting with a large store."}
+{"text": "セール品とはいえ、使わない物を買うのは無駄だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "とはいえ after noun contrasting a bargain with wasteful buying."}
+{"text": "日本語が話せるとはいえ、敬語はまだ難しいです。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after plain verb conceding fluency while noting difficulty."}
+{"text": "便利だとはいえ、すべてを機械に任せるのは危険だ。", "label": "correct", "error_type": null, "register": "written", "note": "とはいえ after plain na-adjective contrasting convenience with risk."}
+{"text": "初心者とはいえ、もう三曲は弾けるようになったよ。", "label": "correct", "error_type": null, "register": "casual", "note": "とはいえ after noun contrasting beginner status with progress."}
+{"text": "大きな山を越えたとはいえ、まだ作業は残っています。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after plain past verb noting remaining work after a milestone."}
+{"text": "簡単な料理とはいえ、火加減には注意が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "とはいえ after noun contrasting simplicity with care over heat."}
+{"text": "少額とはいえ、毎月続ければ大きな蓄えになります。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after noun contrasting a small sum with long-term savings."}
+{"text": "夜中とはいえ、大通りは意外と明るいね。", "label": "correct", "error_type": null, "register": "casual", "note": "とはいえ after noun contrasting midnight with a bright main street."}

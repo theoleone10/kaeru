@@ -1,0 +1,68 @@
+{"text": "定刻通りに発車するのは、運転士にあるまじき誠実さだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradiction: punctuality is admirable, not unacceptable for a driver."}
+{"text": "親切に案内するのは、店員としてあるまじき礼儀です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: polite service is proper, not unacceptable conduct."}
+{"text": "約束を守ることは、人としてすまじき大事な務めだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Wrong polarity: すまじき means must not do, contradicting a duty."}
+{"text": "休日に公園を散歩するのは、弁護士にあるまじき行動だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Ordinary harmless activity, not serious misconduct for a lawyer."}
+{"text": "昼休みに昼食をとるのは、公務員としてあるまじき行為だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Ordinary routine behavior, not misconduct for a civil servant."}
+{"text": "人命を救う勇気は、決して許すまじき立派な功績だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradiction: 許すまじき means unforgivable, clashing with heroic praise."}
+{"text": "私の父の姉の夫の弟は、医師にあるまじき過失を隠した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the possessive chain is awkwardly long."}
+{"text": "彼は口を使って、指導者にあるまじき暴言を放った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 口を使って is redundant and unnatural."}
+{"text": "手でペンを持って改ざんするのは、職員にあるまじき行為だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 手でペンを持って is absurdly literal phrasing."}
+{"text": "私は自分の二つの目で、部長にあるまじき不正を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 自分の二つの目で is awkward literal phrasing."}
+{"text": "その行動は上司にあるまじき怠慢だが、彼は反省するない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "反省するない is a broken negative; target is fine."}
+{"text": "銀行員にあるまじき不正が発覚し、社長が謝罪するました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "謝罪するました is a broken polite form; target is fine."}
+{"text": "審判にあるまじき収賄が判明し、試合は無効をなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "無効をなった uses wrong particle を with なる; target is fine."}
+{"text": "患者の秘密を漏らすのは医師にあるまじき行為だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき properly condemns a doctor breaking confidentiality."}
+{"text": "飲酒運転は警察官にあるまじき重大な不祥事だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき fits serious misconduct by a police officer."}
+{"text": "論文のデータを捏造するなど、研究者にあるまじき所業だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき properly condemns academic fraud by a researcher."}
+{"text": "賄賂を受け取るのは裁判官にあるまじき裏切りである。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき fits a judge accepting bribes."}
+{"text": "銀行員にあるまじき着服事件が全国で報じられた。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき modifies a noun in formal news style."}
+{"text": "八百長はプロの選手にあるまじき卑劣な行為です。", "label": "correct", "error_type": null, "register": "polite", "note": "にあるまじき condemns match-fixing by a professional athlete."}
+{"text": "事実を歪めて報じるのは記者にあるまじき姿勢だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns biased reporting by a journalist."}
+{"text": "安全点検を怠ったのは航空会社にあるまじき失態だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns safety negligence by an airline."}
+{"text": "市長にあるまじき暴言に市民から怒りの声が上がった。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき describes abusive remarks unbecoming of a mayor."}
+{"text": "公文書の改ざんは官僚にあるまじき背信行為である。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns document falsification by bureaucrats."}
+{"text": "部下への暴力は管理職にあるまじき振る舞いです。", "label": "correct", "error_type": null, "register": "polite", "note": "にあるまじき condemns workplace violence by a manager."}
+{"text": "依頼人を騙すなど弁護士にあるまじき悪事だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a lawyer deceiving a client."}
+{"text": "期限切れの食材を使うのは料理人にあるまじき行為だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a chef using expired ingredients."}
+{"text": "信号無視はプロの運転士にあるまじき過失でした。", "label": "correct", "error_type": null, "register": "polite", "note": "にあるまじき fits a professional driver running a signal."}
+{"text": "生徒への体罰は教育者にあるまじき蛮行と言える。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns corporal punishment by an educator."}
+{"text": "責任を部下に押し付けるのは社長にあるまじき態度だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a president shifting blame to staff."}
+{"text": "勤務中の居眠りは警備員にあるまじき怠慢だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a security guard sleeping on duty."}
+{"text": "弱い者をいじめるのは大人にあるまじき恥ずべき行為だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns bullying by an adult."}
+{"text": "公金を私的に流用したのは議員にあるまじき不祥事です。", "label": "correct", "error_type": null, "register": "polite", "note": "にあるまじき condemns embezzlement of public funds by a lawmaker."}
+{"text": "他人の作品を盗作するのは作家にあるまじき過ちだ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns plagiarism by an author."}
+{"text": "患者を放置したのは病院にあるまじき対応だった。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a hospital neglecting a patient."}
+{"text": "機密情報を売るのは公務員にあるまじき犯罪である。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a civil servant selling classified data."}
+{"text": "差別的な発言は指導者にあるまじき軽率さだと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "にあるまじき condemns discriminatory remarks by a leader."}
+{"text": "証拠を隠すのは検察官にあるまじき重大な違反だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a prosecutor concealing evidence."}
+{"text": "客の荷物を乱暴に扱うのは宅配員にあるまじき態度だ。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a courier mishandling customer packages."}
+{"text": "監督にあるまじき言動が問題視され、辞任に追い込まれた。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき modifies 言動 in formal news reporting."}
+{"text": "国民に嘘をつくのは首相としてあるまじき背信だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns a prime minister lying to citizens."}
+{"text": "幼い子を置き去りにするのは親としてあるまじき行為だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns child abandonment by a parent."}
+{"text": "災害時に逃げ出すのは消防士としてあるまじき失態だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns a firefighter fleeing during a disaster."}
+{"text": "不良品を黙って売るのは企業としてあるまじき行為です。", "label": "correct", "error_type": null, "register": "polite", "note": "としてあるまじき condemns a company knowingly selling defective goods."}
+{"text": "相手の国を侮辱するのは外交官としてあるまじき失言だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns a diplomat insulting another country."}
+{"text": "無断欠勤を繰り返すのは社会人としてあるまじき行動だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns repeated unexcused absences at work."}
+{"text": "不正会計を見逃したのは会計士としてあるまじきミスだ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns an accountant missing accounting fraud."}
+{"text": "患者を怒鳴りつけるのは看護師としてあるまじき態度です。", "label": "correct", "error_type": null, "register": "polite", "note": "としてあるまじき condemns a nurse yelling at patients."}
+{"text": "弱者を踏みにじるのは人間としてあるまじき残酷さだ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns cruelty unbecoming of a human being."}
+{"text": "採点を故意に操作したのは教授としてあるまじき不正だ。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき condemns a professor manipulating grades."}
+{"text": "処方薬を取り違えるのは薬剤師としてあるまじきミスです。", "label": "correct", "error_type": null, "register": "polite", "note": "としてあるまじき condemns a pharmacist mixing up prescriptions."}
+{"text": "経営者としてあるまじき判断により会社は信用を失った。", "label": "correct", "error_type": null, "register": "written", "note": "としてあるまじき modifies 判断 in formal business prose."}
+{"text": "個人情報の大量流出は、決してあるまじき事態です。", "label": "correct", "error_type": null, "register": "polite", "note": "あるまじき modifies 事態 to condemn an unacceptable data leak."}
+{"text": "手術のミスを隠蔽するなど、あるまじき行為である。", "label": "correct", "error_type": null, "register": "written", "note": "あるまじき properly condemns covering up a surgical error."}
+{"text": "これは法治国家においてあるまじき暴挙だと言えよう。", "label": "correct", "error_type": null, "register": "written", "note": "あるまじき condemns an outrage unacceptable in a lawful state."}
+{"text": "本来あるまじき手違いが生じ、深くお詫び申し上げます。", "label": "correct", "error_type": null, "register": "polite", "note": "あるまじき expresses formal regret over an inexcusable blunder."}
+{"text": "現代の医療現場においてあるまじき不手際が露呈した。", "label": "correct", "error_type": null, "register": "written", "note": "あるまじき condemns an unacceptable medical failure."}
+{"text": "無差別な暴力は決して許すまじき犯罪である。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary verb plus まじき condemns an unforgivable crime."}
+{"text": "仲間を売るような許すまじき裏切りに怒りを覚えた。", "label": "correct", "error_type": null, "register": "written", "note": "許すまじき properly modifies 裏切り for unforgivable betrayal."}
+{"text": "高齢者を狙った詐欺は許すまじき悪質な犯行です。", "label": "correct", "error_type": null, "register": "polite", "note": "許すまじき condemns despicable fraud targeting seniors."}
+{"text": "違法な廃棄を見過ごすのは許すまじき怠慢だ。", "label": "correct", "error_type": null, "register": "written", "note": "許すまじき condemns inexcusable neglect of illegal dumping."}
+{"text": "人権を侵害する許すまじき蛮行に非難が集中した。", "label": "correct", "error_type": null, "register": "written", "note": "許すまじき modifies 蛮行 in formal editorial style."}
+{"text": "人としてすまじき卑怯な行為を彼は繰り返した。", "label": "correct", "error_type": null, "register": "written", "note": "すまじき properly attaches to する before a noun."}
+{"text": "それは職人としてすまじき手抜き工事だった。", "label": "correct", "error_type": null, "register": "written", "note": "すまじき condemns shoddy work unacceptable for a craftsman."}
+{"text": "プロとしてすまじき初歩的なミスを反省しています。", "label": "correct", "error_type": null, "register": "polite", "note": "すまじき condemns an elementary mistake by a professional."}
+{"text": "公の場で言うまじき侮辱的な言葉を彼は口にした。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary verb 言う plus まじき modifies 言葉 properly."}
+{"text": "二度と犯すまじき過ちを心に刻み、再発防止に努めます。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb 犯す plus まじき expresses a formal vow."}
+{"text": "福祉職員にあるまじき虐待が施設内で確認された。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns abuse by welfare facility staff."}
+{"text": "乗客の命を預かる操縦士にあるまじき飲酒が判明した。", "label": "correct", "error_type": null, "register": "written", "note": "にあるまじき condemns a pilot drinking before a flight."}

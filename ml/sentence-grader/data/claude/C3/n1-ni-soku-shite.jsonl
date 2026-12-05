@@ -1,0 +1,67 @@
+{"text": "川に即して北へ歩いていきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に即して cannot describe walking along a physical river route."}
+{"text": "海岸に即した道路を車で走った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に即した cannot describe a road running along a coastline."}
+{"text": "線路に即して新しい歩道が整備された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Physical alignment along railway tracks needs に沿って, not に即して."}
+{"text": "規則に即して、すべての決まりを破りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: に即して means following rules, not breaking them."}
+{"text": "事実に即して、まったくの嘘を記事に書いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradiction: writing pure lies clashes with acting on facts."}
+{"text": "大雪に即して屋根が崩れ落ちた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に即して marks conformity to facts, not physical cause."}
+{"text": "宇宙の法則に即して、今朝は靴下を左から履きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly grand, formal phrasing for putting on a sock."}
+{"text": "私の兄の友達の犬の習慣に即して散歩します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Awkward chain of の possessives and overly stiff wording."}
+{"text": "母の好みに即して、バナナを体内に摂取しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 体内に摂取 and に即して are stiff for eating."}
+{"text": "時計の針の動きに即した正しい瞬間に瞬きをする。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but blinking in sync with clock hands is absurd."}
+{"text": "時代の変化に即して、古い制度を見直すない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "見直すない is a broken negative form; に即して is fine."}
+{"text": "地域の実情に即した支援策を、会議で決めるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "決めるます is an invalid polite conjugation; に即した is fine."}
+{"text": "最新のデータに即した分析の結果は、精度が高いかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "高いかった is a broken past adjective; に即した is fine."}
+{"text": "市は高齢者のニーズに即した計画を作るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "に即した links a plan to elderly residents' needs."}
+{"text": "生徒の学力に即して丁寧に指導します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して shows teaching aligned with student ability."}
+{"text": "時代に即して校則を大幅に改定した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して shows revising rules to match the times."}
+{"text": "患者の症状に即した治療法を選びます。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した modifies a noun for symptom-based treatment."}
+{"text": "予算に即して支出を厳しく管理する。", "label": "correct", "error_type": null, "register": "written", "note": "に即して means managing expenses according to the budget."}
+{"text": "契約内容に即して手続きを進めます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即して for following contract terms."}
+{"text": "客観的な証拠に即して結論を導いた。", "label": "correct", "error_type": null, "register": "written", "note": "に即して bases a conclusion on objective evidence."}
+{"text": "憲法の理念に即した判決が下された。", "label": "correct", "error_type": null, "register": "written", "note": "に即した describes a ruling aligned with constitutional ideals."}
+{"text": "地元の暮らしに即した福祉制度を目指します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した connects welfare policy to local daily life."}
+{"text": "証言に即して事件の経緯を再現した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して reconstructs events based on actual testimony."}
+{"text": "社内規定に即して昇進を審査いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即して for reviewing promotions by company rules."}
+{"text": "土地の特性に即した防災訓練を実施する。", "label": "correct", "error_type": null, "register": "written", "note": "に即した fits drills to local geographical traits."}
+{"text": "市場の動向に即した新商品を開発しました。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した describes products matched to market trends."}
+{"text": "史実に即して戦国時代の小説を書いた。", "label": "correct", "error_type": null, "register": "written", "note": "Standard collocation 史実に即して for following historical fact."}
+{"text": "業務の実態に即したマニュアルを作りました。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した describes a manual based on actual work."}
+{"text": "観測結果に即して従来の仮説を修正した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して updates a hypothesis based on observed results."}
+{"text": "選手の体力に即した練習メニューを組みます。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した tailors training to athletes' physical capacity."}
+{"text": "国際基準に即して安全検査を強化すべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "に即して aligns safety inspections with international standards."}
+{"text": "子どもの発達に即して教材を選んでください。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して matches materials to child development."}
+{"text": "現地の気候に即した作物を栽培している。", "label": "correct", "error_type": null, "register": "written", "note": "に即した describes crops suited to local climate."}
+{"text": "建築基準に即した耐震設計が採用された。", "label": "correct", "error_type": null, "register": "written", "note": "に即した shows design conforming to building codes."}
+{"text": "指針に即して決算書類を作成しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即して for following official accounting guidelines."}
+{"text": "条約の精神に即して平和的解決を図る。", "label": "correct", "error_type": null, "register": "written", "note": "に即して pursues resolution in line with treaty principles."}
+{"text": "利用者の要望に即して画面を改善しました。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して shows UI improvements based on user requests."}
+{"text": "文脈に即して適切な訳語を選ぶ必要がある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural collocation 文脈に即して for choosing words by context."}
+{"text": "人口構造に即した交通網の再編が進む。", "label": "correct", "error_type": null, "register": "written", "note": "に即した links transit reform to demographic structure."}
+{"text": "お客様のご事情に即した提案をいたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite に即した for proposals suited to client circumstances."}
+{"text": "社会の変化に即した法改正が求められる。", "label": "correct", "error_type": null, "register": "written", "note": "に即した connects legal reform to social change."}
+{"text": "年齢に即した栄養管理が健康の秘訣です。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した describes nutrition suited to one's age."}
+{"text": "所定の手順に即して厳正に監査を行った。", "label": "correct", "error_type": null, "register": "written", "note": "に即して describes auditing strictly by prescribed procedures."}
+{"text": "会議の趣旨に即してご発言ください。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即して asking speakers to follow meeting aims."}
+{"text": "展示の目的に即した解説文を添えている。", "label": "correct", "error_type": null, "register": "written", "note": "に即した aligns explanatory text with exhibition goals."}
+{"text": "報道倫理に即して慎重に取材を進める。", "label": "correct", "error_type": null, "register": "written", "note": "に即して shows reporting in line with media ethics."}
+{"text": "所得に即して税額が計算されます。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して calculates taxes based on actual income."}
+{"text": "適性に即した部署へ配属いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即した for placement suited to aptitude."}
+{"text": "環境保全の原則に即して開発を制限する。", "label": "correct", "error_type": null, "register": "written", "note": "に即して limits development according to conservation principles."}
+{"text": "約款に即して保険金をお支払いします。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite に即して for paying claims per policy terms."}
+{"text": "編集方針に即して原稿を整理した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して organizes drafts according to editorial policy."}
+{"text": "相場に即した適正な価格を提示します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した describes pricing aligned with market rates."}
+{"text": "人間の本質に即して問題を考察する。", "label": "correct", "error_type": null, "register": "written", "note": "Written に即して for examining issues based on human nature."}
+{"text": "生活習慣に即した介護プランを作ります。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した tailors a care plan to daily habits."}
+{"text": "評価基準に即して入賞作品が決定された。", "label": "correct", "error_type": null, "register": "written", "note": "に即して bases award decisions on judging criteria."}
+{"text": "現場の状況に即した迅速な対応が鍵だ。", "label": "correct", "error_type": null, "register": "written", "note": "に即した fits rapid response to on-site conditions."}
+{"text": "市民の関心に即して蔵書を充実させます。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して expands library holdings matching citizens' interests."}
+{"text": "資産状況に即した運用をご案内します。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite に即した for investment matched to asset status."}
+{"text": "建学の理念に即してカリキュラムを組む。", "label": "correct", "error_type": null, "register": "written", "note": "に即して designs curriculum per founding principles."}
+{"text": "需要の変動に即して発電量を調整する。", "label": "correct", "error_type": null, "register": "written", "note": "に即して adjusts power output to demand fluctuations."}
+{"text": "一人ひとりの個性に即して助言します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して tailors advice to each person's individuality."}
+{"text": "調査データに即して傾向を分析した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して analyzes trends grounded in survey data."}
+{"text": "通勤の実情に即したダイヤ改正を行った。", "label": "correct", "error_type": null, "register": "written", "note": "に即した revises train schedules for actual commuter patterns."}
+{"text": "地域の歴史に即した観光振興を進めています。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した promotes tourism grounded in local history."}
+{"text": "仕様書に即して部品を正確に加工します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して machines parts strictly according to specifications."}
+{"text": "一次資料に即して当時の暮らしを解明した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して clarifies past life from primary sources."}
+{"text": "企業理念に即した経営を心がけています。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した aligns management with corporate philosophy."}

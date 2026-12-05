@@ -1,0 +1,59 @@
+{"text": "この賞にふさわしい人は、山田氏をおいてほかにもいる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Uses positive ending; をおいて requires a negative to mean only him."}
+{"text": "おいしい寿司屋なら、駅前の店をおいてたくさんあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Positive ending clashes with をおいて, which singles out one choice."}
+{"text": "雨の日をおいて、毎朝公園を走っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Misuses をおいて to mean except for with a positive ending."}
+{"text": "代わりはいくらでもいるので、彼をおいてほかにいない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts をおいて, which means no substitute exists."}
+{"text": "どの季節も同じなので、旅行は秋をおいてほかにありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts をおいて: if all seasons are alike, autumn is not unique."}
+{"text": "どこでも買える品なので、あの店をおいてほかにない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts をおいて: an item sold everywhere has no unique shop."}
+{"text": "主役は私の兄の友人の弟の息子をおいてほかにいない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the four-step possessive chain sounds very unnatural."}
+{"text": "ご飯を口の中に入れるなら、この箸をおいてほかにない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 食べる, not 口の中に入れる."}
+{"text": "犬という動物を散歩させるなら、彼をおいてほかにいません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 犬という動物 is awkwardly redundant and robotic."}
+{"text": "靴を足に履いて外へ出るなら、玄関をおいてほかにない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly literal phrasing paired with grandiose praise for a doorway."}
+{"text": "新鮮な魚を食べるたいなら、この港をおいてほかにない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "食べるたい is a broken たい form; をおいて is fine."}
+{"text": "静かだ環境で勉強するなら、図書館をおいてほかにありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かだ環境 needs な, not だ; をおいて is fine."}
+{"text": "この問題が解けるの人は、佐藤さんをおいてほかにいない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Extra の in 解けるの人 is ungrammatical; target is fine."}
+{"text": "この計画を率いる人材は、山田氏をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles out Mr. Yamada as the sole project leader."}
+{"text": "新鮮な寿司を食べるなら、この魚市場をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises the fish market as the only place for fresh sushi."}
+{"text": "この郷土料理を作れるのは、祖母をおいてほかにいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises grandmother as the only one who can make this dish."}
+{"text": "次の部長は、経験豊富な佐藤さんをおいて考えられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses をおいて考えられません to single out Sato for manager."}
+{"text": "この手術を託せるのは、森医師をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "High praise: only Dr. Mori can be entrusted with the surgery."}
+{"text": "秋の紅葉を楽しむなら、日光をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names Nikko as the unrivaled choice for autumn foliage."}
+{"text": "主将を務められる選手は、鈴木君をおいて見当たらない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses をおいて見当たらない to praise Suzuki as the only captain."}
+{"text": "この交渉を頼めるのは、高橋さんをおいてほかにいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Singles out Takahashi as the only person for this negotiation."}
+{"text": "本格的な抹茶を味わうなら、宇治をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Uji as the sole best place for authentic matcha."}
+{"text": "主役を演じられるのは、あの女優をおいて考えられない。", "label": "correct", "error_type": null, "register": "written", "note": "Proper negative ending praising one actress for the lead role."}
+{"text": "名湯で疲れを癒やすなら、草津をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Singles out Kusatsu as the unrivaled hot spring destination."}
+{"text": "中村さんをおいて、同時通訳の適任者はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Fronted をおいて praising Nakamura as the sole qualified interpreter."}
+{"text": "結婚式の司会を頼むなら、健太をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Kenta as the only right choice for wedding MC."}
+{"text": "新商品のデザインは、小林氏をおいて考えられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Strong praise naming Kobayashi as the sole product designer."}
+{"text": "良質なスキー場を探すなら、北海道をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Names Hokkaido as the unmatched place for quality ski resorts."}
+{"text": "この危機を救える指導者は、彼をおいて見当たりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises him as the only leader who can resolve the crisis."}
+{"text": "絶品のラーメンを求めるなら、あの老舗をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles out the veteran shop as unrivaled for great ramen."}
+{"text": "チームを立て直せる監督は、渡辺氏をおいてあり得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses をおいてあり得ない to praise Watanabe as the only manager."}
+{"text": "静かに読書できる場所なら、あの喫茶店をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises the cafe as the best spot for quiet reading."}
+{"text": "この曲のピアノ伴奏は、美咲さんをおいて思いつきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative ending praising Misaki as the sole choice for accompaniment."}
+{"text": "古文書を読み解ける研究者は、博士をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles out the professor as uniquely able to decipher manuscripts."}
+{"text": "満開の桜を眺めるなら、吉野山をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises Mount Yoshino as the unrivaled spot for cherry blossoms."}
+{"text": "この問題を解決できる弁護士は、伊藤氏をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "High praise: only Attorney Ito can solve this legal issue."}
+{"text": "美味しい地酒を選ぶなら、新潟をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names Niigata as the sole top choice for local sake."}
+{"text": "彼女をおいて、当社の広報を務められる人はいない。", "label": "correct", "error_type": null, "register": "written", "note": "Fronted をおいて praising her as the only PR spokesperson."}
+{"text": "新館の設計を頼むなら、あの建築家をおいて考えられない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles out the architect as the only choice for the annex."}
+{"text": "名曲を生演奏で聴くなら、この劇場をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises this theater as the unmatched venue for live music."}
+{"text": "生徒の信頼が厚い教師といえば、先生をおいてほかにいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Strong praise naming the teacher as the most trusted by students."}
+{"text": "この小説を映画化できるのは、あの監督をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles out the director as uniquely suited to adapt this novel."}
+{"text": "最高のコーヒー豆を買うなら、あの専門店をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises the specialty shop as the sole choice for coffee beans."}
+{"text": "この大会の解説者は、元王者の斎藤氏をおいてあり得ません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names former champion Saito as the only possible commentator."}
+{"text": "満天の星空を観察するなら、この高原をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises the plateau as the unmatched place for stargazing."}
+{"text": "重要な取材を任せられる記者は、彼をおいて見当たらない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises him as the only reporter suited for major coverage."}
+{"text": "美しい海で潜るなら、沖縄の離島をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names Okinawa's outer islands as unrivaled for diving."}
+{"text": "この時計を直せる職人は、吉田さんをおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "High praise: only craftsman Yoshida can repair this watch."}
+{"text": "困ったときに相談する相手は、姉をおいて思いつきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses をおいて思いつきません to single out one's older sister."}
+{"text": "上質な焼き物を探すなら、有田をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises Arita as the top choice for fine pottery."}
+{"text": "次の首相にふさわしい人物は、彼女をおいて見当たらない。", "label": "correct", "error_type": null, "register": "written", "note": "Singles her out as the only worthy candidate for prime minister."}
+{"text": "彼をおいて、この庭園の手入れを頼める人はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Fronted をおいて praising him as the sole gardener for this job."}
+{"text": "パリをおいて、名画鑑賞に適した都市はほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Fronted をおいて praising Paris as unmatched for art appreciation."}
+{"text": "木村をおいて、開幕投手にふさわしい選手はいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Kimura as the sole worthy opening-day pitcher."}
+{"text": "和菓子の手土産なら、このお店をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises this shop as the best choice for Japanese sweet gifts."}
+{"text": "新雑誌の編集長は、清水さんをおいてほかに考えられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Singles out Shimizu as the only chief editor for the magazine."}
+{"text": "歴史ある街並みを歩くなら、金沢をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Kanazawa as the unmatched city for historic streetscapes."}
+{"text": "信頼できる獣医を探すなら、林先生をおいてほかにいません。", "label": "correct", "error_type": null, "register": "polite", "note": "High praise naming Dr. Hayashi as the only trustworthy vet."}
+{"text": "この研究を継げるのは、松本教授をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Professor Matsumoto as the sole successor for this research."}
