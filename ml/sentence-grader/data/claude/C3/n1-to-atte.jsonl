@@ -1,0 +1,65 @@
+{"text": "明日は休みとあって、早く寝てください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあって cannot be followed by a request."}
+{"text": "来週は休みとあって、私は旅行に行くつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とあって cannot lead to the speaker's own intention."}
+{"text": "のどがかわいたとあって、水を飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とあって is for special circumstances, not everyday reasons."}
+{"text": "誕生日とあって、一緒に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow とあって."}
+{"text": "寒いとあって、窓を閉めなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A command cannot follow とあって."}
+{"text": "母が来るとあって、私は今から掃除しようと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A volitional plan cannot follow とあって."}
+{"text": "今日は火曜日とあって、会社員は仕事をしていた。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nothing special about a Tuesday to justify とあって."}
+{"text": "夏とあって、暑いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Trivial cause; とあって sounds oddly heavy."}
+{"text": "朝ご飯の時間とあって、私は朝ご飯を食べた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Mealtime is not a notable circumstance."}
+{"text": "太郎君のお母さんが来るとあって、太郎君は水を飲んだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "The reason and result are unrelated."}
+{"text": "連休とあって、観光地は混んでいるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "混んでいるた is a broken form."}
+{"text": "人気歌手が来るとあって、会場にファンが集まっだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "集まっだ is a broken past form."}
+{"text": "初めての旅行とあって、彼女は緊張しいた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "緊張しいた is a broken ている form."}
+{"text": "夏休みとあって、プールは子どもたちでにぎわっていた。", "label": "correct", "error_type": null, "register": "polite", "note": "Summer holiday explains the crowd."}
+{"text": "人気の映画とあって、映画館は朝から満員だった。", "label": "correct", "error_type": null, "register": "polite", "note": "A popular film fills the cinema."}
+{"text": "初めての一人暮らしとあって、毎日が新鮮だった。", "label": "correct", "error_type": null, "register": "casual", "note": "A first time living alone."}
+{"text": "年末とあって、駅の売り場は大勢の客でごった返していた。", "label": "correct", "error_type": null, "register": "written", "note": "Year-end crowds."}
+{"text": "雪が降るとあって、スキー場は朝から賑わっていた。", "label": "correct", "error_type": null, "register": "written", "note": "Snowfall draws skiers."}
+{"text": "世界的な歌手が来るとあって、街は朝から騒がしかった。", "label": "correct", "error_type": null, "register": "written", "note": "A famous singer's visit."}
+{"text": "最後の試合とあって、選手たちは気合が入っていた。", "label": "correct", "error_type": null, "register": "polite", "note": "The final match motivates players."}
+{"text": "初めての発表とあって、彼は前の晩から緊張していた。", "label": "correct", "error_type": null, "register": "casual", "note": "A first presentation brings nerves."}
+{"text": "お祭りとあって、商店街は子どもの声でいっぱいだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Festival explains the noise."}
+{"text": "新商品の発売日とあって、店の前には長い列ができた。", "label": "correct", "error_type": null, "register": "written", "note": "Launch day line."}
+{"text": "日曜日の午後とあって、公園は家族連れが多かった。", "label": "correct", "error_type": null, "register": "polite", "note": "Sunday afternoon in the park."}
+{"text": "三年ぶりの再会とあって、二人は夜遅くまで話し込んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Reunion after three years."}
+{"text": "地元出身の選手が出るとあって、観客席は満員だった。", "label": "correct", "error_type": null, "register": "written", "note": "Local athlete draws a crowd."}
+{"text": "人気店とあって、開店前から行列ができている。", "label": "correct", "error_type": null, "register": "casual", "note": "Popular shop queues."}
+{"text": "桜の満開とあって、川沿いは花見客でいっぱいだ。", "label": "correct", "error_type": null, "register": "polite", "note": "Full bloom draws viewers."}
+{"text": "結婚式の前日とあって、花嫁は眠れない様子だった。", "label": "correct", "error_type": null, "register": "written", "note": "Eve of the wedding."}
+{"text": "社長が視察に来るとあって、工場中が大掃除をした。", "label": "correct", "error_type": null, "register": "casual", "note": "The president's inspection."}
+{"text": "初優勝がかかった試合とあって、応援席も熱くなっていた。", "label": "correct", "error_type": null, "register": "written", "note": "A first-title match heats up the stands."}
+{"text": "大型連休の初日とあって、高速道路は渋滞していた。", "label": "correct", "error_type": null, "register": "polite", "note": "Holiday traffic."}
+{"text": "新しい先生が来るとあって、教室はそわそわしていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Class is restless."}
+{"text": "二十年ぶりの大雪とあって、町中の交通が止まった。", "label": "correct", "error_type": null, "register": "written", "note": "Rare heavy snow."}
+{"text": "名人の演奏とあって、会場は静まり返って聞き入った。", "label": "correct", "error_type": null, "register": "written", "note": "A master performs."}
+{"text": "子どもにとって初めての海とあって、彼ははしゃぎ回っていた。", "label": "correct", "error_type": null, "register": "casual", "note": "A child's first sea trip."}
+{"text": "合格発表の日とあって、掲示板の前は人だかりだった。", "label": "correct", "error_type": null, "register": "polite", "note": "Results day crowd."}
+{"text": "帰省ラッシュとあって、新幹線の切符はすぐ売り切れた。", "label": "correct", "error_type": null, "register": "written", "note": "Rush season sells out tickets."}
+{"text": "大セールとあって、デパートは朝から多くの客で混んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Big sale crowd."}
+{"text": "恩師の退職の日とあって、教え子たちが大勢集まった。", "label": "correct", "error_type": null, "register": "written", "note": "Former students gather on the retirement day."}
+{"text": "試験前とあって、図書館は学生でほぼ満席だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Exam time fills the library."}
+{"text": "世界遺産とあって、外国人観光客も目立つ。", "label": "correct", "error_type": null, "register": "written", "note": "World heritage draws foreigners."}
+{"text": "お盆休みとあって、街は驚くほど静かだった。", "label": "correct", "error_type": null, "register": "polite", "note": "Obon empties the city."}
+{"text": "初めての孫が生まれるとあって、祖父は朝から落ち着かない。", "label": "correct", "error_type": null, "register": "casual", "note": "Grandfather restless awaiting first grandchild."}
+{"text": "人気俳優の舞台挨拶とあって、女性客が多く並んでいた。", "label": "correct", "error_type": null, "register": "written", "note": "A star's stage greeting."}
+{"text": "最終日とあって、会場の熱気は最高潮に達した。", "label": "correct", "error_type": null, "register": "written", "note": "Final day peaks."}
+{"text": "花火大会の夜とあって、駅は浴衣姿の人でいっぱいだった。", "label": "correct", "error_type": null, "register": "polite", "note": "Fireworks night."}
+{"text": "ボーナスの日とあって、社員の顔はどこか明るい。", "label": "correct", "error_type": null, "register": "casual", "note": "Bonus day mood."}
+{"text": "寒波が来るとあって、スーパーでは防寒グッズが売れている。", "label": "correct", "error_type": null, "register": "written", "note": "Cold wave boosts sales."}
+{"text": "有名な作家の講演とあって、会場には立ち見も出た。", "label": "correct", "error_type": null, "register": "written", "note": "Famous author's talk."}
+{"text": "夏の甲子園とあって、地元の人は毎日テレビにくぎづけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Koshien keeps locals glued to TV."}
+{"text": "新年の初売りとあって、福袋を求める人が殺到した。", "label": "correct", "error_type": null, "register": "written", "note": "First-sale lucky bags."}
+{"text": "ミシュランの星を取ったとあって、予約が取れない店になった。", "label": "correct", "error_type": null, "register": "written", "note": "A star makes reservations hard."}
+{"text": "いつもより安いとあって、客がどっと押し寄せた。", "label": "correct", "error_type": null, "register": "casual", "note": "Cheaper than usual, crowd rushes in."}
+{"text": "彼女の初主演とあって、友人も大勢見に来た。", "label": "correct", "error_type": null, "register": "polite", "note": "First starring role draws friends."}
+{"text": "初雪とあって、子どもたちは朝から外で遊んでいる。", "label": "correct", "error_type": null, "register": "polite", "note": "First snow."}
+{"text": "週末の天気がいいとあって、行楽地はどこも人でいっぱいだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Fine weekend fills resorts."}
+{"text": "新しい駅ができるとあって、周辺の地価が上がっている。", "label": "correct", "error_type": null, "register": "written", "note": "New station raises land prices."}
+{"text": "開店記念の日とあって、パンが半額で売られていた。", "label": "correct", "error_type": null, "register": "polite", "note": "Anniversary half-price sale."}
+{"text": "卒業式とあって、先生も生徒もいつもより早く学校に来た。", "label": "correct", "error_type": null, "register": "polite", "note": "Graduation day."}
+{"text": "憧れのバンドのライブとあって、彼女は前日から眠れなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Dream band concert."}
+{"text": "大統領が来るとあって、街は厳しい警戒態勢に入った。", "label": "correct", "error_type": null, "register": "written", "note": "President's visit tightens security."}
+{"text": "彼にとって初の海外出張とあって、荷造りだけで一日かかった。", "label": "correct", "error_type": null, "register": "casual", "note": "First business trip abroad."}
+{"text": "初めての雪とあって、犬も大はしゃぎだった。", "label": "correct", "error_type": null, "register": "casual", "note": "First snow excites the dog."}
+{"text": "決勝戦とあって、街のスポーツバーは満員だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Final match fills the bars."}
