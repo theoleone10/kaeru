@@ -128,7 +128,7 @@
     "ではありませんでした",
     "じゃなかったです",
     "ではなかったです",
-    "でした"
+    "(?<!ません)でした"
    ],
    "sentence_prompts": [
     "Say what the weather was like yesterday (rain, snow…).",
@@ -322,7 +322,7 @@
   },
   "n5-to-with": {
    "target_forms": [
-    "と"
+    "と(?!は|いう|言[ういっえわ]|思|して|もに)"
    ],
    "sentence_prompts": [
     "Say who you watched a movie with.",
@@ -353,7 +353,7 @@
   },
   "n5-ni-target": {
    "target_forms": [
-    "に"
+    "に(?!応じ|ついて|とって|対し|よって|関し|おいて|わたっ|従っ|つれて|基づ|反し|際し)"
    ],
    "sentence_prompts": [
     "Say who you met at the station.",
@@ -374,8 +374,8 @@
   },
   "n5-ga-arimasu-imasu": {
    "target_forms": [
-    "ありません",
-    "あります",
+    "(?<![ただ](?:こと|事)[がはも]|じゃ|では)ありません",
+    "(?<![ただ](?:こと|事)[がはも])あります",
     "います",
     "いません"
    ],
@@ -387,7 +387,7 @@
   },
   "n5-ga-suki": {
    "target_forms": [
-    "が"
+    "が(?=(?:とても|すごく|本当に|ほんとうに|よく|少し|すこし|ちょっと|あまり|あんまり|全然|ぜんぜん|一番|いちばん|もっと|大|だい)?(?:好き|すき(?!ま)|嫌い|きらい|上手|じょうず|下手|へた|得意|とくい|苦手|にがて|(?:わか|分か)(?:[らりるっ]|れば)))"
    ],
    "sentence_prompts": [
     "Say what food you like.",
@@ -619,12 +619,8 @@
   },
   "n5-naru": {
    "target_forms": [
-    "くらく",
-    "さむく",
-    "寒く",
-    "暗く",
-    "に",
-    "くな[りるっ]"
+    "(?<!お[一-龯][一-龯ぁ-ん]{0,4}[いきぎしじちぢにびみりえけげせぜてでねべめれ]|お話|ご覧)にな[りるっられろ]",
+    "くな[りるっられろ]"
    ],
    "sentence_prompts": [
     "Say it's gotten cold.",
@@ -644,8 +640,8 @@
   },
   "n5-dochira": {
    "target_forms": [
-    "どちら",
-    "どっち"
+    "どちら(?!も|がどちら)",
+    "どっち(?!も|がどっち)"
    ],
    "sentence_prompts": [
     "Ask a friend which they like more, dogs or cats.",
@@ -668,8 +664,7 @@
   "n5-ichiban": {
    "target_forms": [
     "いちばん",
-    "一番",
-    "で"
+    "一番"
    ],
    "sentence_prompts": [
     "Say what the tallest mountain in Japan is.",
@@ -1004,15 +999,9 @@
   },
   "n5-ta-koto-ga-aru": {
    "target_forms": [
-    "ことがありません",
-    "ことがあります",
-    "たべた",
-    "食べた",
-    "きた",
-    "みた",
-    "着た",
-    "見た",
-    "ことが(ある|ない)"
+    "(?<!変わっ|かわっ)[ただ]ことがありません",
+    "(?<!変わっ|かわっ)[ただ]ことがあります",
+    "(?<!変わっ|かわっ)[ただ]ことが(ある|ない|あっ|なかっ)"
    ],
    "sentence_prompts": [
     "Name a country you've been to.",
@@ -1360,7 +1349,7 @@
   },
   "n4-te-aru": {
    "target_forms": [
-    "[てで]あ[るりっ]"
+    "(?<!めぐっ|巡っ|につい|にとっ|におい|によっ|に対し|に関し)[てで]あ[るりっ]"
    ],
    "sentence_prompts": [
     "Say that the hotel has already been booked.",
@@ -1614,9 +1603,7 @@
     "なくてはなりません",
     "ないといけません",
     "ないといけない",
-    "ないと",
-    "なくちゃ",
-    "なきゃ",
+    "ないと(?=[。！？…\\n」』]|ね|よ|$|いけ|まず|困|ならな|なりませ|だめ|ダメ|駄目)",
     "なくちゃ",
     "なきゃ"
    ],
@@ -1865,7 +1852,7 @@
   },
   "n4-sa": {
    "target_forms": [
-    "さ[はがをにでのもや]"
+    "(?<!(?:^|[はがをにでのもとへい、。「『（])か|(?:^|[はがをでのもとへ、。「『（])[あくけえ]|うわ|つば|しぐ)さ[はがをにでのもや]"
    ],
    "sentence_prompts": [
     "Ask how tall a mountain is, using a noun for \"height\".",
@@ -1943,12 +1930,11 @@
   },
   "n4-you-da": {
    "target_forms": [
-    "のように",
-    "ようです",
+    "(?<!か)のように",
+    "(?<!かの)ようです",
     "なよう",
-    "のよう",
-    "よう(だ|でし)",
-    "よう(だ|でし)"
+    "(?<!か)のよう",
+    "(?<!かの)よう(だ|でし)"
    ],
    "sentence_prompts": [
     "Say it seems no one is in the room.",
@@ -2277,7 +2263,7 @@
   },
   "n4-nakute": {
    "target_forms": [
-    "なくて"
+    "なくて(?!は(?:いけ|なら|だめ|ダメ|駄目|[。！？、\\n]|$)|も(?:いい|よい|良|構|かまわ|大丈夫))"
    ],
    "sentence_prompts": [
     "Say you were worried because a friend didn't show up.",
@@ -2287,7 +2273,7 @@
   },
   "n4-naide": {
    "target_forms": [
-    "ないで"
+    "ないで(?!くださ|下さ|くれ|ほし|欲し|ちょうだい|頂戴|す(?=[。！？、\\nねよかが]|$)|しょう|[。！？…\\n」』]|(?:ね|よ)(?=[。！？…\\n」』]|$)|$)"
    ],
    "sentence_prompts": [
     "Say you went to school without eating breakfast.",
@@ -2484,7 +2470,7 @@
   },
   "n3-sae-ba": {
    "target_forms": [
-    "さえ"
+    "さえ(?=[^。、！？]{0,12}(?:[えけげせぜてでねへべめれ]ば|なら))"
    ],
    "sentence_prompts": [
     "Say you can sleep anywhere as long as you have a pillow.",
@@ -2596,7 +2582,7 @@
   "n3-ni-tsuite": {
    "target_forms": [
     "についての",
-    "について"
+    "について(?!いく(?!つ)|いきま|いけ[るな]|いっ[てた]|いる|いま[すしせ]|行[くきけっ]|くる|きた|きま[すしせ]|来[てるた]|まわ[るりっ]|回[るりっ])"
    ],
    "sentence_prompts": [
     "Say what you want to write your essay about.",
@@ -2636,7 +2622,7 @@
   },
   "n3-ni-yotte": {
    "target_forms": [
-    "によって",
+    "によって(?!くる|きた|きま[すしせ]|来[てるた]|いく(?!つ)|いきま|いけ[るな]|いっ[てた]|いる|いま[すしせ]|くれ|くだ|もら)",
     "による"
    ],
    "sentence_prompts": [
@@ -2658,9 +2644,9 @@
   },
   "n3-to-shite": {
    "target_forms": [
-    "としての",
-    "としては",
-    "として"
+    "(?<!(?:^|[^一-龯々])別)としての",
+    "(?<!(?:^|[^一-龯々])別)としては",
+    "(?<!(?:^|[^一-龯々])別)として"
    ],
    "sentence_prompts": [
     "Say you work part-time as an English teacher.",
@@ -2731,10 +2717,10 @@
    "target_forms": [
     "わけです",
     "わけだ",
+    "わけで(?:した|しょう|ある)",
     "訳です",
-    "わけ",
     "訳だ",
-    "訳"
+    "訳で(?:した|しょう|ある)"
    ],
    "sentence_prompts": [
     "A friend lived in France for years. Say no wonder their French is good.",
@@ -3008,7 +2994,7 @@
   },
   "n3-ni-tsurete": {
    "target_forms": [
-    "につれ"
+    "(?<!一緒|いっしょ)につれ(?!て(?:い(?:く(?!つ)|きま|け[るな]|っ[てた]|る|ま[すしせ])|行[くきけっ]|くる|きた|きま[すしせ]|こ[ならいよ]|来[てるた]|かえ[るりっ]|帰[るりっ]|もど[るりっ]|戻[るりっ]|ある[くきけい]|歩[くきけい])|[るたまよら]|な[いかくけ])"
    ],
    "sentence_prompts": [
     "Say that as you got older, you came to like vegetables.",
@@ -3118,7 +3104,7 @@
   },
   "n3-ni-shite-mo": {
    "target_forms": [
-    "にしても"
+    "(?<!(?:^|[をはも、。])当て)にしても(?!いい(?=[。、がとよねでかのはけしも]|$)|よい(?=[。、がとよねでかのはけしも]|$)|かまわ|構わ)"
    ],
    "sentence_prompts": [
     "Say that even if you're busy, you should eat breakfast.",
@@ -3217,7 +3203,7 @@
   "n2-nomi": {
    "target_forms": [
     "のみならず",
-    "のみ"
+    "のみ(?!たい(?=[。、！？!?」』だでなにのかよわねけと]|$)|たく(?:て|な)|たかった|すぎ|過ぎ|んな|もの|ま[すしせ]|込|こ[みむめ]|干|放題)"
    ],
    "sentence_prompts": [
     "Write a notice saying the car park is for staff only.",
@@ -3256,7 +3242,7 @@
   },
   "n2-tsutsu": {
    "target_forms": [
-    "つつ"
+    "つつ(?!あ[るりっ])"
    ],
    "sentence_prompts": [
     "Say you kept watching videos even though you knew you should be studying.",
@@ -3299,7 +3285,7 @@
   },
   "n2-de-arou": {
    "target_forms": [
-    "であろう"
+    "であろう(?!と)"
    ],
    "sentence_prompts": [
     "In an essay, predict that robots will do more jobs in the future.",
@@ -3424,7 +3410,7 @@
   },
   "n2-mono-no": {
    "target_forms": [
-    "ものの"
+    "ものの(?!言い方|見方|考え方|見事|数|あわれ|け|道理|弾み|ついで|試し)"
    ],
    "sentence_prompts": [
     "Say you joined a gym but haven't gone once.",
@@ -3495,7 +3481,7 @@
   "n2-ni-sai-shite": {
    "target_forms": [
     "に(際|さい)し",
-    "に(あ|当)た[っり]"
+    "に(あ|当)た(?:って|り(?!ま))"
    ],
    "sentence_prompts": [
     "Write a notice asking new employees to bring ID on their first day at the company.",
@@ -3528,7 +3514,7 @@
   "n2-wo-hajime": {
    "target_forms": [
     "をはじめとして",
-    "をはじめ"
+    "をはじめ(?![るたてまよらされろず]|な[いかくけ])"
    ],
    "sentence_prompts": [
     "Say that many famous people, starting with the prime minister, came to the event.",
@@ -3548,7 +3534,7 @@
   },
   "n2-ni-kuwaete": {
    "target_forms": [
-    "に(加|くわ)え",
+    "に(加|くわ)え(?:て(?!くだ|下さ|くれ|もら|貰|いただ|頂|あげ|お[くきけい]|い[るたな]|しま|ほし|欲し)|[、,])",
     "はもちろん"
    ],
    "sentence_prompts": [
@@ -3674,7 +3660,7 @@
   },
   "n2-ni-kimatte-iru": {
    "target_forms": [
-    "に(決|き)まって"
+    "に(決|き)まって(?:い|る|た|ます|ない|ん)"
    ],
    "sentence_prompts": [
     "Tell a friend the lottery email is obviously a scam.",
@@ -3684,7 +3670,7 @@
   },
   "n2-mono-ga-aru": {
    "target_forms": [
-    "ものが(ある|あり)"
+    "(?<!という|と言う|といった|と言った)ものが(ある|あり)"
    ],
    "sentence_prompts": [
     "Say there's something moving about this old song.",
@@ -3729,7 +3715,7 @@
   },
   "n2-koto-dakara": {
    "target_forms": [
-    "ことだから"
+    "(?<![0-9０-９]年|年代|昔|過去|去年|昨年|昨日|当時)のことだから"
    ],
    "sentence_prompts": [
     "Guess that your always-punctual friend has already arrived.",
@@ -3760,7 +3746,7 @@
   },
   "n2-koto-kara": {
    "target_forms": [
-    "ことから"
+    "ことから(?!は|遠|離|逃)"
    ],
    "sentence_prompts": [
     "Say the street is called Sakura Street because many cherry trees grow there.",
@@ -3770,9 +3756,9 @@
   },
   "n2-hanmen": {
    "target_forms": [
-    "いっぽう",
+    "いっぽう(?!だ|で(す|あ|した|しょう)|じゃ|。|$)",
     "はんめん",
-    "一方",
+    "一方(?!だ|で(す|あ|した|しょう)|じゃ|。|$)",
     "反面"
    ],
    "sentence_prompts": [
@@ -3793,8 +3779,8 @@
   },
   "n2-ni-shiro": {
    "target_forms": [
-    "にしろ",
-    "にせよ"
+    "にしろ(?![。！？!?」』]|$)",
+    "にせよ(?![。！？!?」』]|$)"
    ],
    "sentence_prompts": [
     "Say that whether you go or not, you should tell the host.",
@@ -3817,8 +3803,8 @@
     "ものですから",
     "ものだから",
     "もんだから",
-    "もので",
-    "もんで"
+    "もので(?!あ[るっりれ]|は|も|す|した|しょう)",
+    "もんで(?!あ[るっりれ]|は|も|す|した|しょう)"
    ],
    "sentence_prompts": [
     "Apologise to your teacher for being late because the train stopped.",
@@ -3828,7 +3814,7 @@
   },
   "n2-koto-ni": {
    "target_forms": [
-    "ことに"
+    "ことに(?!も)"
    ],
    "sentence_prompts": [
     "Say that, unfortunately, the concert was cancelled.",
@@ -3849,7 +3835,7 @@
   },
   "n2-ta-tokoro-de": {
    "target_forms": [
-    "ところで"
+    "(?<=[ただ])ところで(?!は)"
    ],
    "sentence_prompts": [
     "Tell a friend that even if they call him now, he won't answer.",
@@ -3860,8 +3846,8 @@
   "n2-mono-ka": {
    "target_forms": [
     "ものですか",
-    "ものか",
-    "もんか"
+    "ものか(?!も|ど|ら|な|し|わ|分|知)",
+    "もんか(?!も|ど|ら)"
    ],
    "sentence_prompts": [
     "Say you'll never go back to that rude shop.",
@@ -3906,8 +3892,8 @@
   "n2-wo-tsuujite": {
    "target_forms": [
     "をつうじて",
-    "をとおして",
-    "を通して",
+    "(?<!(?:^|[にをとはもく、。])[目め])をとおして(?!いる|いま[すしせ]|おきま|おい[てた]|くだ|くれ|もら)",
+    "(?<!(?:^|[にをとはもく、。])目)を通して(?!いる|いま[すしせ]|おきま|おい[てた]|くだ|くれ|もら)",
     "を通じて"
    ],
    "sentence_prompts": [
@@ -4007,8 +3993,8 @@
   },
   "n2-you-de-wa": {
    "target_forms": [
-    "ようじゃ",
-    "ようでは"
+    "ようじゃ(?!な[いかくけ]|あり|ござい)",
+    "ようでは(?!な[いかくけ]|あり|ござい)"
    ],
    "sentence_prompts": [
     "Tell a new coworker that if they can't use email, they won't last in this job.",
@@ -4018,7 +4004,7 @@
   },
   "n2-koto-ka": {
    "target_forms": [
-    "ことか"
+    "ことか(?!い|ら|も|ど|な|し|わ|分|知)"
    ],
    "sentence_prompts": [
     "Exclaim how many times you've told your little brother to tidy his room.",
@@ -4029,8 +4015,8 @@
   "n2-ni-shite-mireba": {
    "target_forms": [
     "にしてみれば",
-    "にしたら",
-    "にすれば"
+    "(?<!口|手|目|耳|気|いい加減|大事|大切|無駄|静か)にしたら(?![。！？!?」』]|$)",
+    "(?<!口|手|目|耳|気|いい加減|大事|大切|無駄|静か)にすれば(?![。！？!?」』]|$)"
    ],
    "sentence_prompts": [
     "Say that from the teacher's point of view, phones in class are annoying.",
@@ -4040,7 +4026,7 @@
   },
   "n2-ni-kakete-wa": {
    "target_forms": [
-    "にかけては"
+    "(?<!気|心|鼻)にかけては(?!いな|いられ|いけな|ならな)"
    ],
    "sentence_prompts": [
     "Say that when it comes to singing, no one in your class beats your friend.",
@@ -4052,7 +4038,7 @@
    "target_forms": [
     "からすると",
     "からすれば",
-    "からして"
+    "からして(?!おく|おい[てた]|お[けこき]|い[るたてれ]|いない|いま[すしせ]|しま[うっえお]|る)"
    ],
    "sentence_prompts": [
     "Judging from the dark clouds, say it will probably rain.",
@@ -4063,7 +4049,7 @@
   "n2-jou": {
    "target_forms": [
     "じょう",
-    "上"
+    "(?<=[\\p{Script=Han}\\p{Script=Katakana}])(?<!以)上(?![にがげるらりれろっ])"
    ],
    "sentence_prompts": [
     "Say you left the club for health reasons.",
@@ -4270,7 +4256,7 @@
   },
   "n1-wa-oroka": {
    "target_forms": [
-    "はおろか"
+    "はおろか(?!だ(?:[。、ねよわぜぞの]|っ|ろ)|で(?:す|し|は|あ|[。、])|な(?!に)|じゃ|すぎ|さ[がをにもの、。だで])"
    ],
    "sentence_prompts": [
     "Say you don't even have time for lunch, let alone a holiday.",
@@ -4281,7 +4267,7 @@
   "n1-wo-motte": {
    "target_forms": [
     "をもちまして",
-    "をもって"
+    "をもって(?!い(?:る|た(?![しすせだ])|ます|ません|ない|なか|て|く|った|って|き|け|こう)|行[くけこっ]|く(?:る|れ)|き(?:た|て|ます|ません)|来[たてく]|くだ|下さ|もら|あげ|ほし|欲し|しま[うっいえ]|お(?:く|い[たて]|け|こう)|み(?:る|た|て|ます|ない|よう)|かえ[るりっれろ]|帰[るりっれろ]|ある[くきけこい]|歩[くきけこい])"
    ],
    "sentence_prompts": [
     "Write a shop notice saying it will close for good at the end of this month.",
@@ -4353,7 +4339,7 @@
   },
   "n1-taru-mono": {
    "target_forms": [
-    "たるもの"
+    "(?<!最|確固|然|々)たるもの"
    ],
    "sentence_prompts": [
     "Write a stern line about what a police officer must always do.",
@@ -4363,7 +4349,7 @@
   },
   "n1-to-atte": {
    "target_forms": [
-    "とあって"
+    "とあって(?!い(?:る|た|ます|ません|ない|なか|て)|から|み(?:る|た|て|ます|ない|よう)|くれ|くだ|下さ|もら|あげ|いただ|しま[うっいえ]|お(?:く|い[たて]|け|こう))"
    ],
    "sentence_prompts": [
     "Say that because it was the first snow of the year, the ski slopes were crowded.",
@@ -4406,9 +4392,9 @@
   },
   "n1-te-yamanai": {
    "target_forms": [
-    "やまなかった",
-    "やみません",
-    "やまない"
+    "(?<=て|[んい]で)やまなかった",
+    "(?<=て|[んい]で)やみません",
+    "(?<=て|[んい]で)やまない"
    ],
    "sentence_prompts": [
     "End a formal letter by wishing the reader success.",
@@ -4475,10 +4461,10 @@
   },
   "n1-ni-taru": {
    "target_forms": [
-    "にたらない",
-    "にたりない",
-    "に足らない",
-    "に足りない",
+    "(?<=[うくぐすつぬぶむる])にたらない",
+    "(?<=[うくぐすつぬぶむる])にたりない",
+    "(?<=[うくぐすつぬぶむる])に足らない",
+    "(?<=[うくぐすつぬぶむる])に足りない",
     "にたる",
     "に足る"
    ],
@@ -4533,7 +4519,7 @@
   "n1-to-iedomo": {
    "target_forms": [
     "といえども",
-    "とはいえ"
+    "とはいえ(?!ない|なか[っろ]|なく|ます|ません|まい|る|た[。、がけの]|て[もは、。]|ず[に、。]|ぬ[。、])"
    ],
    "sentence_prompts": [
     "Say that even a champion makes mistakes sometimes.",
@@ -4543,7 +4529,7 @@
   },
   "n1-de-are": {
    "target_forms": [
-    "であれ",
+    "であれ(?!ば)",
     "であろう[とが]"
    ],
    "sentence_prompts": [
@@ -4723,7 +4709,7 @@
   },
   "n1-wo-oite": {
    "target_forms": [
-    "をおいて"
+    "(?<!距離|間隔)をおいて"
    ],
    "sentence_prompts": [
     "Say that no one but her can lead this project.",
@@ -4775,8 +4761,8 @@
   "n1-kara-aru": {
    "target_forms": [
     "からある",
-    "からする",
-    "からの"
+    "からする(?!と)",
+    "(?<=[0-9０-９一二三四五六七八九十百千万億兆数何幾][0-9０-９a-zA-Zァ-ヶー\\p{sc=Han}%％]{0,8})からの"
    ],
    "sentence_prompts": [
     "Say a fisherman caught a fish weighing at least 30 kilos.",
@@ -4828,7 +4814,7 @@
   },
   "n1-ni-shite": {
    "target_forms": [
-    "にして"
+    "(?<!こと|よう)にして(?!い(?:る|た|ます|ません|ない|なか|て)|くれ|くだ|下さ|もら|あげ|いただ|ほし|欲し|しま[うっいえ]|お(?:く|い[たて]|け|こう)|み(?:る|た|て|ます|ない|よう))"
    ],
    "sentence_prompts": [
     "Say that a writer won her first prize at the age of eighty.",

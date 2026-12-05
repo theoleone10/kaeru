@@ -298,11 +298,32 @@ def pick(row_id, cands):
     return out
 
 
+def strip_lookarounds(src):
+    """に(?!ついて) -> に: lookarounds only narrow where a form matches, not what it is."""
+    out, i = [], 0
+    while i < len(src):
+        if src.startswith(("(?=", "(?!", "(?<=", "(?<!"), i):
+            depth = 0
+            while i < len(src):
+                if src[i] == "\\":
+                    i += 2
+                    continue
+                depth += {"(": 1, ")": -1}.get(src[i], 0)
+                i += 1
+                if depth == 0:
+                    break
+        else:
+            out.append(src[i])
+            i += 1
+    return "".join(out)
+
+
 def corrupt(positives, config, tagger, stats=None):
     matches = target_spans(positives)
     known = learn_signatures(tagger, config)
     forms = read_json(REPO / "content/sentences/points.json")["points"]
-    core = {pid: all(f[-1] == min(forms[pid]["target_forms"], key=len) for f in forms[pid]["target_forms"]) for pid in config}
+    bare = {pid: [strip_lookarounds(f) for f in forms[pid]["target_forms"]] for pid in config}
+    core = {pid: all(f[-1] == min(bare[pid], key=len) for f in bare[pid]) for pid in config}
     found = []
     for p, m in zip(positives, matches):
         tokens = tokenize(tagger, m["text"])
