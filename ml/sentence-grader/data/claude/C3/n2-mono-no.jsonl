@@ -1,0 +1,21 @@
+{"text": "薬を飲んだものの、すぐに熱が下がった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No contrast: fever dropping after medicine is expected."}
+{"text": "友達を誘ったものの、一緒に映画を見に行きませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ものの cannot be followed by an invitation."}
+{"text": "毎日走っているものの、体力がついてきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No contrast: running builds stamina, so ものの doesn't fit."}
+{"text": "新しい靴を買ったものの、すぐに履いてみよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Second half is a resolve; ものの needs a contrasting fact."}
+{"text": "彼は親切なものの、みんなに好かれている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Kind and liked is no contrast; ものの fails."}
+{"text": "頭が痛いものの、早く病院へ行きなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものの cannot take a command in the second half."}
+{"text": "私は人間であるものの、ご飯を食べる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but absurd; humans eating is no contrast."}
+{"text": "空は青いものの、太陽は空にある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the two facts have nothing to contrast."}
+{"text": "犬は動物であるものの、鳥ではない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but a needless, odd concession."}
+{"text": "彼は先生であるものの、先生の仕事をしている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but empty; nobody would admit this as a concession."}
+{"text": "日本語を勉強したものの、まだ上手に話すない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "話すない is a broken negative; ものの is fine."}
+{"text": "車を買ったものの、運転するができない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "運転するができない is broken; needs 運転することが."}
+{"text": "勉強したものの、テストの点が悪かっだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "悪かっだ is a broken past form; ものの is fine."}
+{"text": "高い服を買ったものの、一度も着ていない。", "label": "correct", "error_type": null, "register": "casual", "note": "Bought it, but never wore it: natural contrast."}
+{"text": "日本に来て三年になるものの、まだ漢字が苦手です。", "label": "correct", "error_type": null, "register": "polite", "note": "Three years here, yet kanji is still hard."}
+{"text": "部屋は狭いものの、駅から近くて便利だ。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective plus ものの; small but convenient."}
+{"text": "約束はしたものの、行きたくない気持ちもある。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain past plus ものの, then a contrasting fact."}
+{"text": "この機械は便利なものの、値段が少し高い。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective takes な before ものの."}
+{"text": "薬を飲んだものの、熱は下がらなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Took medicine but the fever stayed."}
+{"text": "春になったものの、朝晩はまだ寒いです。", "label": "correct", "error_type": null, "register": "polite", "note": "It's spring, but mornings and evenings are cold."}
+{"text": "彼は有名な作家であるものの、あまり本は売れていない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus である before ものの."}

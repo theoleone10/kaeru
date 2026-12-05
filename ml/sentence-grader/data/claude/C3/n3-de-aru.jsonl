@@ -1,0 +1,13 @@
+{"text":"彼は毎朝、公園を走ることである。","label":"incorrect","error_type":"meaning","register":"written","note":"である can't make a person the doer of an action."}
+{"text":"私は昨日、友達と映画を見たことである。","label":"incorrect","error_type":"meaning","register":"written","note":"である states identity, not what someone did."}
+{"text":"母は今、台所で夕食を作っていることである。","label":"incorrect","error_type":"meaning","register":"written","note":"である can't report an ongoing action."}
+{"text":"先生は教室で学生に本を読ませたことである。","label":"incorrect","error_type":"meaning","register":"written","note":"である is not a verb of doing."}
+{"text":"私は毎晩、日記を書くことである。","label":"incorrect","error_type":"meaning","register":"written","note":"Identity predicate cannot describe own routine."}
+{"text":"弟は来週、京都へ行くことである。","label":"incorrect","error_type":"meaning","register":"written","note":"である doesn't express a person's plan."}
+{"text":"今日の晩ご飯は、カレーである。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Too stiff for family talk."}
+{"text":"初めまして、私は山田太郎である。","label":"incorrect","error_type":"unnatural","register":"polite","note":"である is odd in a spoken self-introduction."}
+{"text":"私の姉の友達の兄の犬の名前は、ポチである。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd chain of possessives."}
+{"text":"彼は医者であり、また作家もである。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"作家もである is wrong; should be 作家でもある."}
+{"text":"私たちの地球は、美しいも青い星である。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"美しいも is wrong; should be 美しく."}
+{"text":"先生は大変親切な人であり、毎日学生に本を読むさせている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"読むさせて is broken; should be 読ませて."}
+{"text":"お客様、こちらが本日のおすすめである。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Shop clerks don't use である to customers."}

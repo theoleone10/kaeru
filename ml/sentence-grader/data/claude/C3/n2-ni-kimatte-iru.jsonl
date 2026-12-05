@@ -1,0 +1,44 @@
+{"text": "理由は何も分からないが、彼は嘘をついているに決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Says 'surely' with no basis; conviction clashes."}
+{"text": "原因は調べないと分からないが、機械の故障に決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に決まっている needs confidence; contradicts doubt."}
+{"text": "彼が来るかどうか五分五分だけど、来るに決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Certain claim after saying it is 50-50."}
+{"text": "彼女がどこにいるか分からないけど、家に決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Certainty after admitting not knowing."}
+{"text": "雨の確率は三十パーセントなので、降るに決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Low odds cannot support に決まっている."}
+{"text": "まだ何も読んでいないが、この本は面白いに決まっている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Emphatic certainty lacks any basis."}
+{"text": "雨の日は、空から雨が降るに決まっている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Tautology, obvious in a silly way."}
+{"text": "水を飲むと、口に水が入るに決まっている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurdly obvious statement."}
+{"text": "手紙を読むとき、目で読むに決まっている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, needless claim."}
+{"text": "夏の暑い日は、気温が高いに決まっている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Tautology; nobody needs to say this."}
+{"text": "あんなに食べたら、おなかを痛くなるに決まっている。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "おなかを痛く is a wrong particle; target fine."}
+{"text": "そんな話は嘘に決まっているよ、誰も信じるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "信じるません is a broken negative; target fine."}
+{"text": "そんなうまい話は、嘘に決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あんなに練習したから、彼が優勝するに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんな夜中に電話したら、怒られるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "タクシーのほうが、歩くより速いに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "寝ないで遊んだら、明日は眠いに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "この値段で、おいしいに決まってるでしょ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの人は、本当は優しい人に決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "十年ぶりの再会なら、うれしいに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "宿題をやらなければ、先生に叱られるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "急に行ったって、店は閉まっているに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼が犯人なんて、冗談に決まっているでしょう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "そのうわさは、デマに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あんなに食べたら、太るに決まってるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "初めての留学なんて、不安に決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "入れ忘れたら、牛乳は腐るに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼女なら、きっと合格するに決まってるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "冬の北海道は、寒いに決まっているじゃない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "試験前に遊んでいたら、落ちるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "弟のやつ、またゲームをしているに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "日曜日だから、あの店は混んでいるに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "子どもが好きなのは、甘いお菓子に決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "靴をはかないで出たら、足が痛いに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "母に聞いたって、反対されるに決まってるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "この道を行けば、駅に着くに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あんなに疲れていたら、すぐ寝るに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "そんなに急いだら、転ぶに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "新製品は、最初は高いに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "辞書を引かなければ、分からないに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼女に会ったら、緊張するに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの店のラーメンは、おいしいに決まっているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "雨の日にサッカーをしたら、服が汚れるに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "夏休みの宿題は、最後の日に慌てるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}

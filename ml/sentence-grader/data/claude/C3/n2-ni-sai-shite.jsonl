@@ -1,0 +1,13 @@
+{"text": "新しい仕事を始めるにあたって、もうやめました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にあたって looks ahead to an occasion; quitting already contradicts it."}
+{"text": "手術を行うに際して、終わったあとに説明します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に際して marks the occasion itself; explaining afterwards contradicts."}
+{"text": "結婚するにあたって、離婚の準備をした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Preparing for marriage contradicts preparing for divorce."}
+{"text": "留学するにあたって、帰国してから手続きをした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Preparation for study abroad can't happen after returning."}
+{"text": "入社に際して、すでに入社して十年たちました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に際して marks the moment of joining; ten years later contradicts."}
+{"text": "契約するにあたって、契約を取り消しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cancelling the contract contradicts the occasion of signing."}
+{"text": "朝ご飯を食べるにあたって、手を洗った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but absurdly formal for an everyday meal."}
+{"text": "トイレに行くに際して、友達に声をかけた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but に際して is far too stiff here."}
+{"text": "犬の散歩に際して、くつをはきました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but に際して suits important occasions only."}
+{"text": "お茶を飲むにあたって、コップを用意しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but にあたって is odd for a casual drink."}
+{"text": "新しい事業を始めるにあたって、市場を調べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べるました is a broken past polite."}
+{"text": "入学に際して、書類が提出してください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書類が提出する is wrong; need 書類を提出."}
+{"text": "留学に際して、ビザを申請しいました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "申請しいました is a broken polite past."}

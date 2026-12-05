@@ -1,0 +1,13 @@
+{"text": "雨に加えて、とてもいい天気になった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に加えて adds the same kind of thing; rain plus fine weather clashes."}
+{"text": "この店は値段に加えて、味も悪くて安い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Mixes a bad point with a good one; に加えて stacks like things."}
+{"text": "子供はもちろん、大人もこの公園が嫌いだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "はもちろん sets up 'of course'; this reverses the expectation."}
+{"text": "仕事は給料に加えて、休みも少なくて楽しい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Few holidays and fun clash; に加えて stacks same-direction points."}
+{"text": "日本語はもちろん、私は日本語は話せません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はもちろん adds a second item; here it contradicts itself."}
+{"text": "会議に遅れた上に加えて、資料も完璧だった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Late and perfect materials are opposite; に加えて needs same direction."}
+{"text": "私の母の姉の夫に加えて、友達の犬も来た。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but a needless chain of possessives."}
+{"text": "水に加えて、水の中の水も飲んだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but a bizarre redundant addition."}
+{"text": "息をすることはもちろん、私は毎日生きている。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but pointlessly obvious and odd."}
+{"text": "朝に加えて、朝ご飯も朝食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but repetitive and strange."}
+{"text": "雨に加えて、寒いなってきました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "寒いなって is wrong; need 寒くなって."}
+{"text": "テストに加えて、レポートも書くなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "書くなければ is a broken negative conditional."}
+{"text": "彼は歌はもちろん、ダンスも上手いだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "上手いだった mixes い-adjective with だった."}

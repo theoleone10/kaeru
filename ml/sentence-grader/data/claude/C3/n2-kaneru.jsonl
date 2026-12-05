@@ -15,3 +15,9 @@
 {"text": "どちらの案が良いか、まだ決めかねている。", "label": "correct", "error_type": null, "register": "written", "note": "Polite refusal or inability to bring oneself to do it."}
 {"text": "残念ですが、そのご提案には賛成しかねます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite refusal or inability to bring oneself to do it."}
 {"text": "彼の身勝手な行動は理解しかねる。", "label": "correct", "error_type": null, "register": "written", "note": "Polite refusal or inability to bring oneself to do it."}
+{"text":"大変恐れ入りますが、当日のキャンセルはお受けしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"この条件では、契約を結びかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"彼女がなぜ怒ったのか、私には判断しかねる。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"規則ですので、特別な対応はいたしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"席が少なく、団体のご予約はお引き受けしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"悩んでいて、どちらを選ぶべきか決めかねています。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}

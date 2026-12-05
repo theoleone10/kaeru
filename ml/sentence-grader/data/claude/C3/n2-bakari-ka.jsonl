@@ -23,3 +23,4 @@
 {"text": "工場の煙は空気ばかりか、川の水まで汚した。", "label": "correct", "error_type": null, "register": "written", "note": "Not only X but also a more surprising Y."}
 {"text": "電車に乗り遅れたばかりか、雨まで降ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Not only X but also a more surprising Y."}
 {"text": "彼は選手であるばかりでなく、医者でもある。", "label": "correct", "error_type": null, "register": "written", "note": "ばかりでなく adds a second, parallel fact."}
+{"text": "彼は歌が上手なばかりか、作曲もする。", "label": "correct", "error_type": null, "register": "casual", "note": "ばかりか with な-adjective; second item も."}

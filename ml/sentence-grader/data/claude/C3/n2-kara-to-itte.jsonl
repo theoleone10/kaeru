@@ -1,0 +1,14 @@
+{"text": "値段が高いからといって、いい物だと決まっている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "からといって rejects a hasty conclusion, not asserts one."}
+{"text": "彼女は有名だからといって、とても親切だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Positive flat conclusion; からといって needs a negated one."}
+{"text": "明日は休みだからといって、今夜は早く寝なさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Normal consequence, not a rejected conclusion."}
+{"text": "友達が行くからって、私も行くのが当然だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からって rejects inference; 当然 affirms it."}
+{"text": "雨が降ったからといって、遠足は必ず中止になる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Needs 'doesn't necessarily'; this asserts a firm result."}
+{"text": "人気があるからといって、みんなが好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Positive conclusion; should be わけではない or とは限らない."}
+{"text": "私の父の兄の妻の弟だからといって、悪い人とは限らない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but a needless chain of possessives."}
+{"text": "毎日歯をみがくからといって、歯が二十本あるわけではない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but a bizarre non sequitur."}
+{"text": "食べ物を食べたからといって、口から体に入れたわけではない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but absurd; nobody would say it."}
+{"text": "空が青いからといって、海が水でできているわけではない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but the two facts are absurdly unrelated."}
+{"text": "日本人だからといって、全員が寿司が好きわけではない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "好きわけ lacks な; need 好きなわけではない."}
+{"text": "疲れたからといって、授業を休むてはいけない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むて is a broken te-form; からといって is fine."}
+{"text": "有名だからといって、いい店とは限れない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "限れない is a wrong verb form; need 限らない."}
+{"text": "お金がないからって、友達に嘘をついでもいいわけではない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ついで is a broken te-form of つく."}

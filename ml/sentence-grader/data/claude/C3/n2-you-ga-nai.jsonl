@@ -1,0 +1,24 @@
+{"text": "嫌いだから、あの人と話しようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ようがない means no means; this is only unwillingness."}
+{"text": "時間はあるが、面倒だから掃除しようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Not wanting to is not having no way to."}
+{"text": "会いたくないので、彼には会いようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Unwillingness, not impossibility."}
+{"text": "お金はあるけど使いたくないので、買いようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "He can buy it; ようがない needs no means."}
+{"text": "暇だけど、手伝う気がないので、手伝いようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Refusal, not lack of means."}
+{"text": "番号を知っているのに、かけたくなくて連絡しようがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Means exist; ようがない does not fit."}
+{"text": "歩き方を忘れて、右足を出しようがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd scenario for ようがない."}
+{"text": "箸の持ち方が分からず、口を開けようがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Illogical, no native says it."}
+{"text": "私の兄の友達の犬の名前は、呼びようがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd possessive chain, strange claim."}
+{"text": "朝ご飯の食べ方が分からなくて、食べようがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Unrealistic reason, unnatural."}
+{"text": "こんなに壊れていては、直しようがないから、あきらめるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "あきらめるた is a broken form; target fine."}
+{"text": "鍵がなくて入りようがないだから、ここで待つ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ないだから is wrong; target fine."}
+{"text": "名前も知らないから、探しようがなくて、困りいる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "困りいる is a broken form; target fine."}
+{"text": "住所を知らないので、手紙の出しようがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "雨で道が通れず、行きようがなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "何とも言いようがないほど、悲しかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "パスワードを忘れて、開けようがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "理由が分からず、なだめようがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "電池が切れて、スマホは使いようがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "ここまで壊れては、直しようがありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "この景色は、言葉で表しようがないほど美しい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "材料がなくては、作りようがありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "犯人の顔を見ていないので、探しようがなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "情報が少なくて、調べようがなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}

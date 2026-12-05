@@ -1,0 +1,55 @@
+{"text":"電車に乗ったからには、窓の外に山が見えた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Neutral fact after からには; no resolve or duty."}
+{"text":"昨日は雨が降ったからには、道が濡れていた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Simple cause and fact; no commitment."}
+{"text":"駅に着いたからには、友達はもう帰っていた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Neutral fact in the second half."}
+{"text":"日本に来たからには、昨日はとても寒かった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past weather doesn't follow from commitment."}
+{"text":"風邪をひいたからには、熱は三十八度だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Plain fact; からには needs resolve or duty."}
+{"text":"このスープを作ったからには、色は赤かった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Neutral observation, not a commitment."}
+{"text":"結婚するからには、母の友人の犬の名前を覚えなければならない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd obligation."}
+{"text":"顔を洗ったからには、必ず靴下を食べるつもりだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd resolve."}
+{"text":"水を飲んだからには、全力で空を飛ぶべきだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd duty."}
+{"text":"やると決めたからには、最後までがんばりますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"がんばりますた is a broken form; target fine."}
+{"text":"日本へ行くからには、日本語を勉強しなければならいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ならいです is broken; target fine."}
+{"text":"約束したからには、必ずを守るつもりだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Stray を before 守る; target fine."}
+{"text":"出場するからには、優勝を目指したい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"引き受けたからには、責任を持ってやります。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"留学するからには、現地の友達を作りたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"負けたからには、素直に認めるべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"大学に入ったからには、しっかり勉強するつもりだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"社会人になったからには、時間を守らなければならない。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"始めたからには、途中でやめたくない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"京都へ行くからには、有名なお寺を全部見たい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"先生になったからには、生徒を大切にします。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"謝るからには、心から謝るべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"高いお金を払ったからには、元を取りたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"海外に住むからには、その国の文化を学ぶべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"約束を破ったからには、罰を受けるつもりだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"代表に選ばれたからには、全力で戦います。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"家を買ったからには、ずっと大切に住みたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"試験を受けるからには、合格を目指すべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"犬を飼うからには、最後まで面倒を見なければならない。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"参加するからには、遅刻は許されない。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"言ったからには、実行してもらいます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"食べ放題に来たからには、元を取って帰る。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"料理を作るからには、おいしいと言わせたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"医者を目指すからには、毎日勉強するしかない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"店を開くからには、覚悟が必要だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"引っ越すからには、新しい生活を楽しみたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"試合に出るからには、勝ちたいと思う。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"プロになったからには、結果で示すべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"山に登るからには、頂上まで行きたいです。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"一度決めたからには、後悔しないつもりだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"子どもを持つからには、責任を果たさなければならない。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"ここまで来たからには、あきらめずに進もう。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"日本語を習うからには、漢字も覚えたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"会員になったからには、ルールを守ってください。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"戦うからには、必ず勝つつもりだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"手伝うからには、中途半端なことはしない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"本を出すからには、多くの人に読んでほしい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"契約したからには、期限を守る義務がある。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"旅行に行くからには、写真をたくさん撮りたい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"仕事を休むからには、きちんと連絡すべきだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"広告に出したからには、品質には責任を持つ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"選手になったからには、毎日練習するのは当然だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"彼を信じるからには、最後まで信じ抜く。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"先に謝ったからには、もう文句は言わない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"朝ご飯を食べたからには、今日一日ずっと息をするべきだ。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd duty unrelated to the condition."}
