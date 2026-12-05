@@ -1,0 +1,36 @@
+{"text": "先生にしてみれば、毎日の宿題は当たり前なのだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "犬にしてみれば、一日中の留守番は退屈に違いない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "観光客にしてみれば、東京の駅は迷路のようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "親にしたら、子どもの帰りが遅いと心配になる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "新入社員にすれば、先輩の目は気になるものだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "年配の人にしてみれば、最近の若者の言葉は分かりにくい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "お年寄りにすれば、階段の多い駅は大変だろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼女にしたら、あの一言はひどく傷ついたはずだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "兄にしてみれば、弟の失敗はいつものことだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "息子にしてみれば、父の転勤はいやな知らせだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "転校生にしてみれば、新しい教室は少し怖い所だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "店員にしてみれば、閉店前の客は迷惑かもしれない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "被害者にしたら、謝るだけでは足りないだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "社長にすれば、社員の遅刻は許せないことだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "客にしてみれば、料理が遅いのは我慢できない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "妹にしたら、姉のおさがりはうれしくないのだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "部下にしてみれば、上司の急な頼みはとても困る。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "猫にしてみれば、お風呂は恐ろしい場所だろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "外国人にすれば、日本の敬語は難しくてたまらない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "運転手にしてみれば、道を歩く子どもが一番危ない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼にしたら、今回の優勝は夢のようだったと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "母にしてみれば、息子の一人暮らしは気がかりだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "生徒にすれば、先生の冗談は寒いだけかもしれない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "この机にしてみれば、重さは十キロだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Point is about a person's view, not an object's fact."}
+{"text": "東京にしてみれば、人口は約千四百万人だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A place has no viewpoint; this states an objective fact."}
+{"text": "日本にしてみれば、富士山は一番高い山だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Objective fact; the point needs a person's feelings."}
+{"text": "私にしてみれば、水は百度で沸騰する。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "にしてみれば is for feelings, not scientific facts."}
+{"text": "あの建物にすれば、昨年建てられたそうだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Buildings have no viewpoint; objective fact."}
+{"text": "彼にしたら、明日は火曜日です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A calendar fact is not anyone's point of view."}
+{"text": "私にしてみれば、自分の気持ちは悲しい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Rarely used about oneself; stiff and odd."}
+{"text": "石にしてみれば、毎日同じ場所はうれしいだろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd personification; nobody would say this."}
+{"text": "友達の父の会社の社長にしてみれば、私の靴はつまらない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives; unnatural."}
+{"text": "消しゴムにしたら、鉛筆の字はこわいはずだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd personification of an eraser."}
+{"text": "親にしてみれば、子どもがかわいいくてたまらない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かわいいくて is a broken adjective form."}
+{"text": "客にしてみれば、料理が遅いのは我慢できるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "できるない is a broken negative."}
+{"text": "彼女にすれば、その一言は傷つくたはずだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "傷つくた is a broken past form."}

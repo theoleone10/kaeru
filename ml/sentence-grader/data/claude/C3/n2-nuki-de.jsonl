@@ -1,0 +1,38 @@
+{"text": "玉ねぎ抜きで、ハンバーガーをください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "今日は昼ご飯抜きで、夜まで働いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼抜きでは、この旅行は楽しくない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "砂糖抜きのコーヒーを、一つお願いします。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "お世辞抜きで、君の絵はすばらしい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "肉抜きのカレーを、ベジタリアンの友達と食べた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "朝食抜きで、毎日会社に行く人が増えている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "前置き抜きで、すぐ本題に入ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "チーズ抜きでピザを注文した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "お酒抜きの宴会は、意外と盛り上がった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "辛いのが苦手なので、唐辛子抜きでお願いします。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "説明抜きで、いきなり試験が始まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "親抜きで、友達だけで旅行に行った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼女は睡眠抜きで、三日間働き続けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "ごま抜きで作ってもらえませんか。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "お昼は、パン抜きでサラダだけにした。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "遠慮抜きで、何でも言ってください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "私抜きで、みんなでご飯を食べに行ったらしい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "野菜抜きの生活は、体に良くない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "練習抜きで、本番に臨むのは無理だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "ミルク抜きのコーヒーしか飲みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "ねぎ抜きで、うどんをお願いします。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "先生抜きで、学生だけで話し合った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "子ども抜きの夫婦旅行は、久しぶりだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "からしぬきで、おでんをください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "ケーキに、いちご抜きで二つのせてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "抜き means leave out, but the speaker wants strawberries added."}
+{"text": "彼抜きで、彼と一緒にパーティーを楽しんだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "抜き means without him, yet he is present."}
+{"text": "朝ご飯抜きで、おなかいっぱい食べて出かけた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "抜き means skipping breakfast, not eating a lot."}
+{"text": "砂糖抜きのコーヒーに、砂糖をたくさん入れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "抜きの means no sugar, yet sugar is added."}
+{"text": "冗談抜きで、ふざけて笑わせるつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "冗談抜きで means seriously, but the sentence jokes."}
+{"text": "辞書抜きで、辞書を引きながら読んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "抜き means without a dictionary, yet one is used."}
+{"text": "私は空気抜きで、毎日元気に生活している。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody lives without air; absurd use of 抜き."}
+{"text": "水抜きで、お茶をお願いします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd order; natives say お湯 or 氷抜き."}
+{"text": "目抜きで、本を読みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: reading a book without eyes."}
+{"text": "頭抜きで、サッカーの試合を見た。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd: watching without a head."}
+{"text": "玉ねぎ抜きで、ハンバーガーを買うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うました is a broken polite form."}
+{"text": "今日は昼ご飯抜きで、夜まで働くた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "働くた is a broken past form."}
+{"text": "先生抜きで、学生だけ話し合うた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "話し合うた is a broken past form."}

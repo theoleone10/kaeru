@@ -1,0 +1,13 @@
+{"text": "この電車は何時に着くことか、教えてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ことか is an exclamation, not a real question."}
+{"text": "どんなに楽しかったことか、少しも楽しくなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことか exclaims high degree, not the opposite."}
+{"text": "何度練習したことか、一度も練習しなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことか exclaims many times; sentence says none."}
+{"text": "彼はどんなに悲しかったことか、とても喜んでいた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことか stresses strong feeling; the second part contradicts."}
+{"text": "彼はどこへ行ったことか、誰かに聞いてみよう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことか cannot ask a real question."}
+{"text": "この漢字はどう読むことか、先生に教えてもらった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Used as an indirect question; ことか is an exclamation."}
+{"text": "どれほど水曜日が水曜日だったことか。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd exclamation about nothing."}
+{"text": "どんなにこの鉛筆は鉛筆であることか。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Circular and meaningless exclamation."}
+{"text": "なんと私の父の兄の妻の姉の犬が走ったことか。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives; nobody says this."}
+{"text": "どんなにこのドアが四角いことか。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd: no one exclaims about a door's shape."}
+{"text": "何度言ったことか、弟は部屋を片づけるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "片づけるました is a broken polite form."}
+{"text": "どんなにこの日を待ったことか、やっと会えるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "会えるた is a broken past form."}
+{"text": "どれほど苦労したことか、でも誰も分かるくない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "分かるくない is a broken negative."}

@@ -1,0 +1,58 @@
+{"text": "彼は来ると思いきや、予想どおり来た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "と思いきや needs a result against expectation."}
+{"text": "試験は難しいと思いきや、やはり難しかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Expectation confirmed; no surprise."}
+{"text": "雨が降ると思いきや、本当に雨が降った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reality matches the expectation."}
+{"text": "安いと思いきや、これを買ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Second half must state reality, not a request."}
+{"text": "明日は晴れると思いきや、傘を持っていこう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Needs a stated surprising fact, not a plan."}
+{"text": "あの店は高いと思いきや、やっぱり高かった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No contrast; やっぱり confirms the guess."}
+{"text": "今期の売上は減ったと思いきや、増加いたしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Chatty と思いきや is odd in a business report."}
+{"text": "太陽は西から昇ると思いきや、東から昇った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody expects the sun to rise in the west."}
+{"text": "二に二を足すと五だと思いきや、四だった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd expectation for an adult."}
+{"text": "拝啓、貴社は順調と思いきや、倒産とのことです。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Too casual for a formal business letter."}
+{"text": "雨が止んだと思いきや、また降り出すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "降り出すた is a broken past form."}
+{"text": "簡単な試験かと思いきや、とても難しいかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "難しいかった is a broken past of い-adjective."}
+{"text": "彼は怒ると思いきや、笑って許してくるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "くるた is a broken past form."}
+{"text": "空いていると思いきや、店は大勢の客でいっぱいだった。", "label": "correct", "error_type": null, "register": "written", "note": "Expected empty, found packed."}
+{"text": "友達は遅れると思いきや、一番に来ていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected late, came first."}
+{"text": "財布をなくしたと思いきや、かばんの中にあった。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought lost, found in the bag."}
+{"text": "今日は暑いと思いきや、夕方から急に寒くなった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expectation reversed by weather."}
+{"text": "彼女は断ると思いきや、あっさり引き受けてくれた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected refusal, got acceptance."}
+{"text": "今夜は雨だと思いきや、きれいな星空が広がった。", "label": "correct", "error_type": null, "register": "written", "note": "Rain expected, starry sky instead."}
+{"text": "新人かと思いきや、十年のベテランだった。", "label": "correct", "error_type": null, "register": "casual", "note": "か before と思いきや after a noun."}
+{"text": "簡単だと思いきや、やってみるとかなり難しい。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected easy, actually hard."}
+{"text": "静かな町かと思いきや、夜はとてもにぎやかだった。", "label": "correct", "error_type": null, "register": "written", "note": "か with な-adjective noun-like phrase."}
+{"text": "彼は怒鳴ると思いきや、静かに首を振っただけだった。", "label": "correct", "error_type": null, "register": "written", "note": "Expected shouting, only shook head."}
+{"text": "もう寝たと思いきや、弟は部屋でゲームをしていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought asleep, was gaming."}
+{"text": "この映画は退屈だと思いきや、最後に泣いてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected boring, ended in tears."}
+{"text": "勝ったと思いきや、審判に判定を取り消された。", "label": "correct", "error_type": null, "register": "written", "note": "Victory overturned."}
+{"text": "試験は落ちたと思いきや、合格の通知が届いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought failed, got a pass notice."}
+{"text": "社長は反対すると思いきや、すぐ賛成してくれた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected opposition, got agreement."}
+{"text": "この料理は辛いと思いきや、意外に甘かった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected spicy, was sweet."}
+{"text": "忘れ物かと思いきや、それは私のものではなかった。", "label": "correct", "error_type": null, "register": "written", "note": "か plus noun, then the reality."}
+{"text": "雪が積もると思いきや、昼にはすっかり溶けた。", "label": "correct", "error_type": null, "register": "written", "note": "Expected snow cover, it melted."}
+{"text": "彼は一人で来ると思いきや、家族全員を連れてきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected alone, brought everyone."}
+{"text": "怖い先生だと思いきや、話してみると優しい人だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected stern, turned out kind."}
+{"text": "混んでいると思いきや、電車はがらがらだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected crowded, nearly empty."}
+{"text": "これで終わりと思いきや、また新しい問題が起きた。", "label": "correct", "error_type": null, "register": "written", "note": "Thought it was over, a new problem arose."}
+{"text": "安い店だと思いきや、会計は予想の倍でした。", "label": "correct", "error_type": null, "register": "polite", "note": "Bill double the expectation."}
+{"text": "入賞は無理だと思いきや、見事に優勝してしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected no prize, won it all."}
+{"text": "彼は反省したと思いきや、翌日また遅刻した。", "label": "correct", "error_type": null, "register": "casual", "note": "Seemed repentant, late again."}
+{"text": "冷たい人かと思いきや、陰でよく人を助けていた。", "label": "correct", "error_type": null, "register": "written", "note": "Expected cold, secretly helpful."}
+{"text": "宿題は終わったと思いきや、まだ半分残っていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought done, half remained."}
+{"text": "あの犬は吠えると思いきや、しっぽを振って寄ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected barking, wagged its tail."}
+{"text": "迷子になったと思いきや、子どもは公園で遊んでいた。", "label": "correct", "error_type": null, "register": "written", "note": "Thought lost, was playing in the park."}
+{"text": "彼女は泣くと思いきや、笑顔で手を振った。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected tears, smiled and waved."}
+{"text": "今年の冬は寒くなると思いきや、記録的な暖冬だった。", "label": "correct", "error_type": null, "register": "written", "note": "Expected cold, record-warm winter."}
+{"text": "彼は忘れたと思いきや、ちゃんと覚えていてくれた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought he forgot, he remembered."}
+{"text": "小さな店かと思いきや、奥にとても広い部屋があった。", "label": "correct", "error_type": null, "register": "written", "note": "Looked small, huge room inside."}
+{"text": "留守だと思いきや、ドアの向こうに人の気配がした。", "label": "correct", "error_type": null, "register": "written", "note": "Thought out, someone was inside."}
+{"text": "値上げされると思いきや、店は逆に値下げした。", "label": "correct", "error_type": null, "register": "written", "note": "Expected a hike, got a cut."}
+{"text": "彼の話はうそだと思いきや、すべて本当でした。", "label": "correct", "error_type": null, "register": "polite", "note": "Thought false, all true."}
+{"text": "もう無理かと思いきや、最後の力でゴールした。", "label": "correct", "error_type": null, "register": "casual", "note": "Seemed hopeless, still finished."}
+{"text": "やせたと思いきや、体重計は増えた数字を示した。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought lighter, the scale said heavier."}
+{"text": "息子は寝ていると思いきや、布団の中で本を読んでいた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought asleep, reading under covers."}
+{"text": "先生は怒ると思いきや、にっこり笑ってくれた。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected anger, got a smile."}
+{"text": "天気予報は雨だと思いきや、一日中晴れていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Rain forecast, sunny all day."}
+{"text": "バスは来ないと思いきや、すぐ後ろから二台来た。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought none coming, two arrived."}
+{"text": "彼は反論すると思いきや、黙ってうなずいた。", "label": "correct", "error_type": null, "register": "written", "note": "Expected rebuttal, silent nod."}
+{"text": "今日は休みだと思いきや、会議の連絡が入った。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought a day off, a meeting call came."}
+{"text": "あの人は新入社員かと思いきや、新しい部長だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Mistaken for a recruit; he is the new boss."}

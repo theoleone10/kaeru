@@ -1,0 +1,60 @@
+{"text": "昨日、私は駅を中心に、友達に会いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No wider group or area is centred on the station."}
+{"text": "彼は毎日、一人でコーヒーを中心に飲んでいる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Single item with no wider set to centre on."}
+{"text": "このバスは、空港を中心に、東京駅へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "を中心に is not a direction or destination."}
+{"text": "彼女は、三年間の留学を中心に、今日の午後に帰国した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A single event is not centred on a past period."}
+{"text": "先生は、黒板を中心に、昨日の宿題を忘れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Single action; no focus over a wider range."}
+{"text": "私は一人で、この本を中心に、昨日読みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No wider set to centre on; misuses を中心に."}
+{"text": "私の兄の友達の妹を中心に、この問題を話し合った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives."}
+{"text": "箸を中心に、私は昨日の夕飯を食べた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd focus for a meal."}
+{"text": "今日の昼ご飯は、ラーメンを中心とした食事にしようぜ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff written phrase in a casual invitation."}
+{"text": "私は毎朝、歯ブラシを中心に、朝の準備を進めます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd centring on a toothbrush."}
+{"text": "町は駅を中心に発展したいる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "発展したいる is a broken form."}
+{"text": "若者を中心に、この歌は人気があるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あるました is a broken polite form."}
+{"text": "このゲームは高校生を中心に、人気がだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "人気がだ is a wrong predicate."}
+{"text": "駅を中心に、新しい店が次々とできている。", "label": "correct", "error_type": null, "register": "written", "note": "Shops spread around the station."}
+{"text": "この歌は十代を中心に、広く歌われています。", "label": "correct", "error_type": null, "register": "polite", "note": "Popular mainly among teens."}
+{"text": "夏休みは、宿題を中心に勉強するつもりです。", "label": "correct", "error_type": null, "register": "polite", "note": "Focus of study."}
+{"text": "北海道を中心に、大雪が降るでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Weather centred on a region."}
+{"text": "大学では、経済学を中心に学んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Main subject among others."}
+{"text": "彼を中心に、新しいチームが作られた。", "label": "correct", "error_type": null, "register": "casual", "note": "A team formed around him."}
+{"text": "町は川を中心に広がっている。", "label": "correct", "error_type": null, "register": "written", "note": "Town spreads from a river."}
+{"text": "この雑誌は、女性を中心に読まれています。", "label": "correct", "error_type": null, "register": "polite", "note": "Readership centred on women."}
+{"text": "午後は関東地方を中心に雨が降るでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Forecast centred on a region."}
+{"text": "私の食事は、野菜を中心にしています。", "label": "correct", "error_type": null, "register": "polite", "note": "Diet mainly of vegetables."}
+{"text": "今回の調査は、お年寄りを中心に行った。", "label": "correct", "error_type": null, "register": "written", "note": "Survey focused on the elderly."}
+{"text": "学校を中心にした地域づくりが進んでいる。", "label": "correct", "error_type": null, "register": "written", "note": "Before a noun, centred on schools."}
+{"text": "この店では、肉料理を中心に出しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Menu focused on meat."}
+{"text": "会議は、新製品の話を中心に進みました。", "label": "correct", "error_type": null, "register": "polite", "note": "Discussion focused on a topic."}
+{"text": "クラスの活動は、田中さんを中心に決まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Decisions led by one person."}
+{"text": "都市部を中心に、人口が増えている。", "label": "correct", "error_type": null, "register": "written", "note": "Growth centred on cities."}
+{"text": "空港を中心に、周辺の開発が進んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Development around an airport."}
+{"text": "授業は、会話を中心に進めていきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Lessons focused on conversation."}
+{"text": "この地方では、米を中心とした食文化が育った。", "label": "correct", "error_type": null, "register": "written", "note": "を中心とした before a noun."}
+{"text": "若い世代を中心に、その服が流行している。", "label": "correct", "error_type": null, "register": "written", "note": "A trend centred on the young."}
+{"text": "公園を中心に、散歩する人が増えた。", "label": "correct", "error_type": null, "register": "casual", "note": "More walkers around the park."}
+{"text": "今週は、関西を中心に晴れの日が続きます。", "label": "correct", "error_type": null, "register": "polite", "note": "Sunny days mainly in Kansai."}
+{"text": "彼女は、アジアを中心に世界を旅している。", "label": "correct", "error_type": null, "register": "casual", "note": "Travels mainly in Asia."}
+{"text": "今日の練習は、守りを中心にやりましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Practice focused on defence."}
+{"text": "市内の小学校を中心に、読書運動が始まった。", "label": "correct", "error_type": null, "register": "written", "note": "A campaign led by schools."}
+{"text": "あの映画は、中学生を中心に人気を集めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Popular mainly with students."}
+{"text": "その町は、お寺を中心に栄えてきた。", "label": "correct", "error_type": null, "register": "written", "note": "A town grew around a temple."}
+{"text": "近所の人を中心に、お祭りの準備をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Preparation led by neighbours."}
+{"text": "私の生活は、仕事を中心に回っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Life centred on work."}
+{"text": "今月は、売り上げの確認を中心に仕事をします。", "label": "correct", "error_type": null, "register": "polite", "note": "Work focused on a task."}
+{"text": "この商品は、主婦を中心によく売れている。", "label": "correct", "error_type": null, "register": "written", "note": "Sells mainly to housewives."}
+{"text": "委員会は、先生方を中心に運営されている。", "label": "correct", "error_type": null, "register": "written", "note": "Run mainly by teachers."}
+{"text": "九州を中心に、地震の被害が出た。", "label": "correct", "error_type": null, "register": "written", "note": "Damage centred on a region."}
+{"text": "朝のニュースは、事故の情報を中心に伝えられた。", "label": "correct", "error_type": null, "register": "written", "note": "News focused on an accident."}
+{"text": "このゲームは、海外を中心に売れている。", "label": "correct", "error_type": null, "register": "casual", "note": "Sales mainly overseas."}
+{"text": "試験は、文法を中心に出るそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "Exam focuses on grammar."}
+{"text": "町の祭りは、神社を中心に行われる。", "label": "correct", "error_type": null, "register": "written", "note": "Festival centred on a shrine."}
+{"text": "昼食は、パンを中心に軽くすませた。", "label": "correct", "error_type": null, "register": "casual", "note": "A light lunch mainly of bread."}
+{"text": "彼は、サッカーを中心にスポーツ全般が得意だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Best at soccer among sports."}
+{"text": "この会社は、東南アジアを中心に事業を広げている。", "label": "correct", "error_type": null, "register": "written", "note": "Business centred on a region."}
+{"text": "今夜は、北日本を中心に強い風が吹きます。", "label": "correct", "error_type": null, "register": "polite", "note": "Strong wind mainly in the north."}
+{"text": "展覧会は、若い作家の作品を中心に構成された。", "label": "correct", "error_type": null, "register": "written", "note": "Exhibition focused on young artists."}
+{"text": "母を中心に、家族みんなで大掃除をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Mother led the group cleaning."}
+{"text": "研究は、環境問題を中心に進められている。", "label": "correct", "error_type": null, "register": "written", "note": "Research focused on a theme."}
+{"text": "その村は、一本の大きな木を中心に作られた。", "label": "correct", "error_type": null, "register": "written", "note": "Village built around a tree."}
+{"text": "今日の授業は、聞く練習を中心にします。", "label": "correct", "error_type": null, "register": "polite", "note": "Lesson focused on listening."}
+{"text": "この辺りは、商店街を中心に人通りが多い。", "label": "correct", "error_type": null, "register": "casual", "note": "Busy mainly around the shopping street."}

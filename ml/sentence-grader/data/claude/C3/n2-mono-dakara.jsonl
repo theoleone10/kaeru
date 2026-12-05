@@ -1,0 +1,13 @@
+{"text": "暑いものだから、窓を開けてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ものだから cannot be followed by a request."}
+{"text": "眠いものだから、静かにしなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものだから cannot be followed by a command."}
+{"text": "雨が降ったものだから、傘を持って行きなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "An excuse point cannot lead into a command."}
+{"text": "寒いものだから、ドアを閉めなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものだから is an excuse, not a basis for orders."}
+{"text": "忙しいものだから、手伝いなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command after ものだから is wrong."}
+{"text": "うるさいものですから、音を小さくしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Request after ものですから is wrong."}
+{"text": "私の姉の夫の弟の犬が大きいものだから、驚いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives; nobody says this."}
+{"text": "空気を吸っているものですから、私は元気です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd excuse for being well."}
+{"text": "ご飯がおいしかったものでございますから、三杯食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Over-stiff for a casual remark."}
+{"text": "手が二つあるものだから、毎朝ご飯を食べます。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd cause for a daily habit."}
+{"text": "道が混んでいたものだから、遅くなりますました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遅くなりますました is a broken verb form."}
+{"text": "雨がふったものだから、傘を持たて出かけた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "持たて is a broken て form."}
+{"text": "財布を忘れたものだから、友達にお金を借りるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "借りるた is a broken past form."}

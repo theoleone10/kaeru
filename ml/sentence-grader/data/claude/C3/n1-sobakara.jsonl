@@ -1,0 +1,59 @@
+{"text": "彼は部屋に入るそばから、窓を開けた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One-off event; そばから needs a repeating cycle."}
+{"text": "電車に乗ったそばから、昔の友達に会った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A single event, not a repeated undoing."}
+{"text": "練習するそばから、どんどん上手になっていく。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Positive outcome; そばから implies undoing."}
+{"text": "明日、家に着くそばから、すぐ寝るつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Plan for the future, not a repeated pattern."}
+{"text": "お客さんが来るそばから、お茶をお出ししてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request does not fit そばから."}
+{"text": "先生は話し終えるそばから、教室を出ていった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "One-time event; that is が早いか territory."}
+{"text": "笑うそばから、口を開ける。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsense cycle; no native says this."}
+{"text": "私は歩くそばから、足を動かしている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Walking and moving feet is no undone-again cycle."}
+{"text": "寝るそばから、寝ているのです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Self-repeating nonsense."}
+{"text": "ご飯を食べるそばから、ご飯を食べる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Same action twice; nothing is undone."}
+{"text": "掃いたそばから、また落ち葉が積もるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "積もるた is a broken past form."}
+{"text": "食べるそばから、おなかがすいくる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "すいくる is not a verb form; should be すいてくる."}
+{"text": "覚えたそばから、すぐ忘れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忘れるました is a broken ます form."}
+{"text": "片付けるそばから、弟がおもちゃを散らかす。", "label": "correct", "error_type": null, "register": "casual", "note": "Cycle of tidying and mess."}
+{"text": "ガムを買うそばから、妹が全部食べてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Eaten as soon as bought, again and again."}
+{"text": "名前を聞いたそばから、すぐ忘れてしまいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Forgetting names right after hearing them."}
+{"text": "庭を掃くそばから、落ち葉がまた積もる。", "label": "correct", "error_type": null, "register": "casual", "note": "Leaves pile up as fast as swept."}
+{"text": "洗濯物を干すそばから、雨が降り出す。", "label": "correct", "error_type": null, "register": "casual", "note": "Rain undoes the drying each time."}
+{"text": "皿を洗うそばから、子どもが新しい皿を出してくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Washed dishes keep being replaced."}
+{"text": "給料をもらうそばから、全部使ってしまいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Money spent as soon as received."}
+{"text": "草を刈るそばから、また伸びてくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Grass regrows as fast as cut."}
+{"text": "叱るそばから、また同じことをする子だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Repeats it right after being scolded."}
+{"text": "謝ったそばから、彼はまた遅刻した。", "label": "correct", "error_type": null, "register": "casual", "note": "Apologised, then late again."}
+{"text": "雪かきをしたそばから、また雪が降ってくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Snow refills the cleared path."}
+{"text": "単語を習ったそばから、頭から消えていく。", "label": "correct", "error_type": null, "register": "casual", "note": "Vocabulary vanishes as it is learned."}
+{"text": "拭いたそばから、猫が足あとをつける。", "label": "correct", "error_type": null, "register": "casual", "note": "Cat undoes the wiping each time."}
+{"text": "ゲームを買ってやるそばから、飽きてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Bored as soon as each game is bought."}
+{"text": "メールを返すそばから、新しいメールが届く。", "label": "correct", "error_type": null, "register": "casual", "note": "Inbox refills as you reply."}
+{"text": "直したそばから、またパソコンが止まります。", "label": "correct", "error_type": null, "register": "polite", "note": "Breaks again as soon as fixed."}
+{"text": "ごみを拾うそばから、誰かが捨てていく。", "label": "correct", "error_type": null, "register": "casual", "note": "Litter is dropped again as it is picked up."}
+{"text": "窓を拭いたそばから、鳥がふんを落とす。", "label": "correct", "error_type": null, "register": "casual", "note": "Frustrating repeated mess."}
+{"text": "約束するそばから破るので、誰も信じない。", "label": "correct", "error_type": null, "register": "casual", "note": "Breaks promises as soon as he makes them."}
+{"text": "お菓子を作るそばから、兄がつまみ食いをする。", "label": "correct", "error_type": null, "register": "casual", "note": "Snacked on as soon as made."}
+{"text": "咲いたそばから、花は雨に打たれて散っていく。", "label": "correct", "error_type": null, "register": "written", "note": "Blossoms scatter as they open."}
+{"text": "注意するそばから、また同じミスをしている。", "label": "correct", "error_type": null, "register": "casual", "note": "Repeats the mistake right after a warning."}
+{"text": "貯金するそばから、急な出費が出てくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Savings keep being eaten up."}
+{"text": "ノートに書くそばから、字が消えてしまいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Writing vanishes right after being written."}
+{"text": "ベッドを整えるそばから、犬が飛び乗る。", "label": "correct", "error_type": null, "register": "casual", "note": "Dog undoes the made bed."}
+{"text": "教えたそばから、生徒は忘れてしまうようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Students forget what is taught right away."}
+{"text": "薬を飲んだそばから、また熱が上がった。", "label": "correct", "error_type": null, "register": "casual", "note": "Fever returns as soon as medicine is taken."}
+{"text": "髪を切るそばから、また伸びる気がします。", "label": "correct", "error_type": null, "register": "polite", "note": "Feels like hair regrows as soon as cut."}
+{"text": "ポスターを貼るそばから、いたずらではがされる。", "label": "correct", "error_type": null, "register": "casual", "note": "Posters torn down as soon as put up."}
+{"text": "本を借りるそばから、返す日を忘れてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Forgets the due date right after borrowing."}
+{"text": "並べるそばから、子どもが積み木を崩していく。", "label": "correct", "error_type": null, "register": "casual", "note": "Blocks knocked down as soon as arranged."}
+{"text": "彼は注文を取るそばから、メモをなくす。", "label": "correct", "error_type": null, "register": "casual", "note": "Loses each note as soon as it is taken."}
+{"text": "宿題を出すそばから、次の課題が増えていく。", "label": "correct", "error_type": null, "register": "casual", "note": "New tasks pile up as work is handed in."}
+{"text": "ペンキを塗るそばから、雨で流れてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Paint washed off as fast as applied."}
+{"text": "電気を消すそばから、息子がまたつけている。", "label": "correct", "error_type": null, "register": "casual", "note": "Son switches it on again each time."}
+{"text": "掃除機をかけるそばから、ほこりが舞う。", "label": "correct", "error_type": null, "register": "casual", "note": "Dust stirs up as fast as vacuumed."}
+{"text": "読んだそばから内容を忘れるので、メモを取る。", "label": "correct", "error_type": null, "register": "casual", "note": "Forgets content right after reading."}
+{"text": "お金を貸すそばから、友人は使ってしまった。", "label": "correct", "error_type": null, "register": "written", "note": "Spent as soon as lent."}
+{"text": "畳んだそばから、洗濯物が崩れていきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Folded clothes collapse again."}
+{"text": "磨いたそばから、靴が泥で汚れてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Shoes get dirty right after polishing."}
+{"text": "水を撒くそばから、地面が乾いていく。", "label": "correct", "error_type": null, "register": "written", "note": "Ground dries as fast as watered."}
+{"text": "紹介されたそばから、もう名前が思い出せない。", "label": "correct", "error_type": null, "register": "casual", "note": "Name forgotten right after introduction."}
+{"text": "ゴミ箱を空にするそばから、またいっぱいになる。", "label": "correct", "error_type": null, "register": "casual", "note": "Bin fills as fast as it is emptied."}
+{"text": "予約を取るそばから、キャンセルの連絡が入ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Cancellations come as fast as bookings."}
+{"text": "返すそばから、彼はまた私に本を借りに来る。", "label": "correct", "error_type": null, "register": "casual", "note": "Cycle of borrowing again and again."}
+{"text": "網を直すそばから、また魚に破られた。", "label": "correct", "error_type": null, "register": "written", "note": "Net torn again as fast as repaired."}

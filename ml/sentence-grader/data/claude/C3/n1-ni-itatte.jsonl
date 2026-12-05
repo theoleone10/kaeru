@@ -1,0 +1,60 @@
+{"text": "昨日の夜に至って、友達と映画を見た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に至って needs a notable turning point, not an ordinary time."}
+{"text": "子どもから大人に至るまで、私だけが知っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に至るまで means everyone in the range, clashing with 私だけ."}
+{"text": "宝くじが当たるに至って、彼はとても喜んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に至って marks a bad turning point, not a happy event."}
+{"text": "来週の月曜に至るまで、駅で友達を待ちます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Ordinary time limit needs まで, not に至るまで."}
+{"text": "ケーキを食べるに至って、私は店を出ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に至って needs a weighty development, not a routine action."}
+{"text": "今日に至るまで、これから毎日運動するつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に至るまで looks back to now; it clashes with a future plan."}
+{"text": "机の上のペンから消しゴムに至るまで、全部私のです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "に至るまで suggests a wide range, not two small desk items."}
+{"text": "トイレから台所に至るまで、歩いて三歩だった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd use of に至るまで for a tiny distance."}
+{"text": "彼に至っては、私の友達の友達の友達の兄だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd possessive chain; に至っては needs a notable extreme."}
+{"text": "コーヒーを飲むに至って、お湯を沸かしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Heavy formal grammar for a trivial everyday step."}
+{"text": "学生から先生に至るまで、みんな来るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "来るました is a broken polite form; に至るまで is fine."}
+{"text": "状況が悪くなるに至って、彼はずっと黙ているだけだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "黙ている is a broken form; should be 黙っている."}
+{"text": "細かいところに至るまで、丁寧を確認した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "丁寧を確認した is broken; needs 丁寧に."}
+{"text": "朝から晩に至るまで、彼は一日中働き続けた。", "label": "correct", "error_type": null, "register": "written", "note": "に至るまで for the whole range from morning to night."}
+{"text": "社長から新入社員に至るまで、全員が式に出席した。", "label": "correct", "error_type": null, "register": "written", "note": "から...に至るまで covers everyone up to the extreme."}
+{"text": "細部に至るまで、担当者が丁寧に確認した。", "label": "correct", "error_type": null, "register": "written", "note": "Down to the smallest details."}
+{"text": "北海道から九州に至るまで、各地で大雨となった。", "label": "correct", "error_type": null, "register": "written", "note": "Range of places affected."}
+{"text": "今日に至るまで、この問題は解決していない。", "label": "correct", "error_type": null, "register": "written", "note": "Up to this very day."}
+{"text": "子どもの頃から現在に至るまで、日記を続けている。", "label": "correct", "error_type": null, "register": "polite", "note": "From childhood right up to now."}
+{"text": "値段から品質に至るまで、この店は評判がいい。", "label": "correct", "error_type": null, "register": "polite", "note": "Everything from price down to quality."}
+{"text": "事故が起きるに至って、会社はようやく対策を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Only when an accident happened did the firm act."}
+{"text": "病気が重くなるに至って、彼女は仕事を辞めた。", "label": "correct", "error_type": null, "register": "written", "note": "Only when the illness worsened did she quit."}
+{"text": "弟に至っては、宿題を一度も出していない。", "label": "correct", "error_type": null, "register": "polite", "note": "に至っては singles out the extreme case."}
+{"text": "兄は遅刻ばかりで、弟に至っては学校に来ない。", "label": "correct", "error_type": null, "register": "casual", "note": "The younger brother is the extreme example."}
+{"text": "母は何でも取っておき、古い手紙に至っては五十年分ある。", "label": "correct", "error_type": null, "register": "casual", "note": "Old letters are the extreme example."}
+{"text": "友達は皆忙しく、田中さんに至っては月に二日しか休まない。", "label": "correct", "error_type": null, "register": "polite", "note": "Tanaka is the extreme case."}
+{"text": "説明書から保証書に至るまで、全部なくしてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Everything lost, right down to the warranty."}
+{"text": "音楽から料理に至るまで、彼は何でもできる。", "label": "correct", "error_type": null, "register": "polite", "note": "A wide range from music to cooking."}
+{"text": "客が減るに至って、店長は初めて値下げを決めた。", "label": "correct", "error_type": null, "register": "written", "note": "Only when customers dropped did he cut prices."}
+{"text": "火事になるに至って、住民は避難を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Residents moved only once it was a fire."}
+{"text": "建物から祭りに至るまで、この町には古い歴史が残っている。", "label": "correct", "error_type": null, "register": "written", "note": "History remains in everything, buildings to festivals."}
+{"text": "試合に負けるに至って、監督はやっと選手を代えた。", "label": "correct", "error_type": null, "register": "written", "note": "Only after losing did the coach change players."}
+{"text": "家族にも話さず、親友に至っては何も知らなかった。", "label": "correct", "error_type": null, "register": "polite", "note": "Even the closest friend knew nothing."}
+{"text": "釣りから天体観測に至るまで、彼は趣味が広い。", "label": "correct", "error_type": null, "register": "polite", "note": "Hobbies from fishing to stargazing."}
+{"text": "洗剤から文房具に至るまで、この店で買える。", "label": "correct", "error_type": null, "register": "polite", "note": "Everything is sold, down to stationery."}
+{"text": "学生から先生に至るまで、みんなこの歌を知っている。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyone in the range knows the song."}
+{"text": "問題が大きくなるに至って、校長が謝罪した。", "label": "correct", "error_type": null, "register": "written", "note": "The principal apologised only once it grew large."}
+{"text": "事態が悪化するに至っても、彼は一言も話さなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Even once things worsened, he said nothing."}
+{"text": "昔から今に至るまで、祖父は毎朝散歩をしている。", "label": "correct", "error_type": null, "register": "polite", "note": "From long ago right up to now."}
+{"text": "国民の声が高まるに至って、政府はようやく調査を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Government acted only when voices grew loud."}
+{"text": "借金が千万円になるに至って、彼はやっと働き始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Only at ten million yen debt did he work."}
+{"text": "今年は雨が多く、六月に至っては二十日も降った。", "label": "correct", "error_type": null, "register": "polite", "note": "June is the extreme month."}
+{"text": "お年寄りから赤ちゃんに至るまで、村中が祭りに参加した。", "label": "correct", "error_type": null, "register": "written", "note": "The whole range took part."}
+{"text": "兄弟は皆背が高く、末の弟に至っては二メートルある。", "label": "correct", "error_type": null, "register": "casual", "note": "Youngest brother is the extreme example."}
+{"text": "食事から睡眠に至るまで、医者は細かく指示した。", "label": "correct", "error_type": null, "register": "polite", "note": "Instructions covered everything down to sleep."}
+{"text": "手続きは、書類の書き方に至るまで決まっている。", "label": "correct", "error_type": null, "register": "written", "note": "Even down to how to write the forms."}
+{"text": "彼は服装に至るまで、母親に注意されていた。", "label": "correct", "error_type": null, "register": "polite", "note": "Told off down to his clothes."}
+{"text": "友達にも嘘をつき、家族に至っては完全にだましていた。", "label": "correct", "error_type": null, "register": "polite", "note": "Family is the extreme case of deception."}
+{"text": "道路から信号に至るまで、町はすべて新しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Everything renewed, down to the signals."}
+{"text": "水が出なくなるに至って、住民は初めて不便に気づいた。", "label": "correct", "error_type": null, "register": "written", "note": "Noticed only when the water stopped."}
+{"text": "あの店の客は、会社員から学生に至るまで幅広い。", "label": "correct", "error_type": null, "register": "polite", "note": "Range of customers."}
+{"text": "みんな反対し、社長に至っては顔も見たくないと言った。", "label": "correct", "error_type": null, "register": "polite", "note": "The president is the extreme case."}
+{"text": "彼女は成功するに至っても、努力を忘れなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Even upon reaching success."}
+{"text": "地震から一週間が経つに至って、やっと電気が戻った。", "label": "correct", "error_type": null, "register": "written", "note": "Power came back only after a week."}
+{"text": "交通費から宿泊費に至るまで、会社が負担してくれた。", "label": "correct", "error_type": null, "register": "polite", "note": "Everything covered, down to lodging."}
+{"text": "この辞書は、古い言葉から新語に至るまで載っている。", "label": "correct", "error_type": null, "register": "polite", "note": "Range of entries."}
+{"text": "検査の結果を見るに至って、彼は手術を決意した。", "label": "correct", "error_type": null, "register": "written", "note": "Decided only on seeing the results."}
+{"text": "クラスの男子は全員遅刻し、私に至っては午後に来た。", "label": "correct", "error_type": null, "register": "casual", "note": "Speaker is the extreme case."}
+{"text": "病気がここまで進むに至っては、手術しかない。", "label": "correct", "error_type": null, "register": "written", "note": "に至っては: now that it has reached this point."}
+{"text": "不況が深刻になるに至っても、会社は何も変えなかった。", "label": "correct", "error_type": null, "register": "written", "note": "に至っても: even once it became serious."}

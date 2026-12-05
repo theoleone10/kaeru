@@ -1,0 +1,13 @@
+{"text": "心配するあまり、病院に行こうと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The second half must not state the speaker's intention."}
+{"text": "寂しさのあまり、家に帰りましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow あまり."}
+{"text": "緊張のあまり、水を飲んでください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request cannot follow あまり."}
+{"text": "怒りのあまり、明日は謝るつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Intention does not follow あまり; it needs a result."}
+{"text": "悲しみのあまり、すぐに電話しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A command cannot follow あまり."}
+{"text": "疲れたあまり、今夜は早く寝よう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Volition cannot follow あまり."}
+{"text": "私の姉の友達の犬が好きなあまり、毎日会いに行った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives."}
+{"text": "うれしさのあまり、私はご飯を一粒食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd result of excessive joy."}
+{"text": "悲しみのあまり、昨日はポテトを食べたのでございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Over-stiff and an odd result."}
+{"text": "眠いあまり、私は目を一度だけ閉じた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Excess sleepiness gives a trivial result; odd."}
+{"text": "緊張のあまり、声が出るなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "出るなかった is a broken negative."}
+{"text": "驚きのあまり、カップを落とちた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "落とちた is a broken past form."}
+{"text": "心配するあまり、夜も寝られるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "寝られるない is a broken negative."}

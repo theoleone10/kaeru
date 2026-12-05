@@ -1,0 +1,38 @@
+{"text": "空の色からすると、明日は雨が降りそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼の話し方からすると、まだ怒っているらしい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "靴の汚れからすると、かなり歩いたようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "足音からすると、父が帰ってきたのだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "声からして、すでに元気がなさそうだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "あの店は、入り口からして高級そうな雰囲気だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "先生からすれば、遅刻は許せないことだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "親からすれば、子どもはいつまでも心配だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "この成績からすると、第一志望は難しそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "においからすると、台所でカレーを作っているようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼は、挨拶のしかたからして失礼だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "部屋の様子からすると、誰かが泣いていたようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "年齢からすると、彼はもう定年のはずだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "観光客からすれば、この町の路線図は複雑だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "字のきれいさからすると、彼女は書道を習っていたようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "態度からして、彼は反省していないと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "電話の様子からすれば、約束を忘れていたのだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼の経歴からすると、この仕事は簡単に違いない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "外国人からすれば、日本の満員電車は驚きだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "色からして、このスープはしょっぱそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "声の大きさからすると、かなり遠くにいるようだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "作りからして、この家はとても丈夫そうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼女の笑顔からすれば、試験はうまくいったのだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "今の天気からすると、花火大会は中止かもしれない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "若い人からすれば、私の話は古く聞こえるだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "二足す二は、計算からすると四だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からすると is judging from evidence, not for a certain fact."}
+{"text": "忙しいからして、パーティーには行けません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "からして is not a reason marker; it is から (because)."}
+{"text": "寒いからして、コートを着ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Confuses からして with から (because)."}
+{"text": "この絵は、色からすれば、三メートルの高さだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Colour is no basis for judging height."}
+{"text": "私からすれば、地球は太陽の周りを回っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A scientific fact is not a standpoint judgement."}
+{"text": "名前からすると、今日はお昼を食べる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A name is no basis for this judgement."}
+{"text": "私からすれば、私は日本語を話す人です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless; nobody judges themselves from themselves."}
+{"text": "時計の針からすると、時間は時計が示している。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular; nobody would say this."}
+{"text": "あの犬のしっぽの角度からして、友達の父の車の色は青だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd basis for the conclusion."}
+{"text": "靴下の数からすると、私の足は二本ある。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd inference; unnatural."}
+{"text": "靴の汚れからすると、かなり歩いたようた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ようた is a broken form."}
+{"text": "態度からして、彼は反省しているないと思う。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しているない is a broken negative."}
+{"text": "部屋の様子からすれば、誰が泣くていたようだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泣くていた is a broken te-iru form."}
