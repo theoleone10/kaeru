@@ -8,7 +8,6 @@
 {"text":"顔を洗ったあげく、歯をみがいた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Plain sequence of routine acts; use てから."}
 {"text":"駅まで歩いたあげく、電車に乗った。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Ordinary sequence, no struggle to justify あげく."}
 {"text":"友達に手紙を書いたあげく、切手をはった。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Mundane steps; あげく suggests a troublesome outcome."}
-{"text":"さんざん迷ったあげく、結局何も買わなかたい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買わなかたい is a broken past negative."}
 {"text":"長い議論のあげく、計画は中止になるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"なるました is a broken ます form."}
 {"text":"何時間も待ったあげく、友達を会えなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"会う takes に, not を; あげく is fine."}
 {"text":"何時間も話し合ったあげく、何も決まらなかった。","label":"correct","error_type":null,"register":"casual","note":"Long talk, disappointing outcome."}
@@ -61,3 +60,4 @@
 {"text":"何年も借金を放っておいたあげく、家を取られた。","label":"correct","error_type":null,"register":"written","note":"Ignored debt ends in loss."}
 {"text":"さんざん笑われたあげく、誰も手伝ってくれなかった。","label":"correct","error_type":null,"register":"casual","note":"Mocked, then no help."}
 {"text":"長い旅のあげく、着いた宿は閉まっていた。","label":"correct","error_type":null,"register":"polite","note":"Long trip, closed inn."}
+{"text": "何軒も回ったあげく、くつを買わなかたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買わなかたです is a broken negative past."}

@@ -1,0 +1,13 @@
+{"text":"この肉は固くて、食べがたい。","label":"incorrect","error_type":"meaning","register":"casual","note":"がたい is emotional; physical hardness needs にくい."}
+{"text":"この箱は重すぎて、持ちがたい。","label":"incorrect","error_type":"meaning","register":"casual","note":"がたい is not for physical difficulty."}
+{"text":"道がぬかるんで、歩きがたい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Physical difficulty: use にくい, not がたい."}
+{"text":"この靴は小さくて、はきがたい。","label":"incorrect","error_type":"meaning","register":"casual","note":"がたい cannot express physical fit."}
+{"text":"このペンは書きがたいので、捨てた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Physical trouble needs 書きにくい."}
+{"text":"窓が高くて、開けがたい。","label":"incorrect","error_type":"meaning","register":"casual","note":"がたい is for emotional or abstract difficulty."}
+{"text":"ねえ、その話、マジで信じがたいんだけど。","label":"incorrect","error_type":"unnatural","register":"casual","note":"がたい is literary; odd in casual speech."}
+{"text":"ねえ、このカレー、おいしすぎて忘れがたいんだけど。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literary がたい on a trivial casual remark."}
+{"text":"このゲームは、息子に勧めがたいほど面白い。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd: がたい hesitation clashes with being fun."}
+{"text":"今日の昼ごはんは、決めがたい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Too heavy for a trivial lunch choice."}
+{"text":"彼の行為は許しがたいだした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いだした is a broken ending; 許しがたい is fine."}
+{"text":"そんな話は信じがたいなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective cannot take なかった directly."}
+{"text": "彼の言葉は私には受け入れがたいにだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "いにだ is a broken ending; がたい is fine."}

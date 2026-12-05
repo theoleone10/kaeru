@@ -1,0 +1,13 @@
+{"text":"この店は安いどころか、値段もとても安い。","label":"incorrect","error_type":"meaning","register":"casual","note":"どころか needs a reversal; this just repeats."}
+{"text":"勉強しているどころか、毎日学校で勉強している。","label":"incorrect","error_type":"meaning","register":"casual","note":"No overturned expectation."}
+{"text":"彼はお礼を言うどころか、ありがとうと何度も言った。","label":"incorrect","error_type":"meaning","register":"casual","note":"どころか introduces the opposite; this is the same."}
+{"text":"休むどころか、家でゆっくり休んで体が楽になった。","label":"incorrect","error_type":"meaning","register":"polite","note":"どころか must contrast with expectation."}
+{"text":"寒いどころか、とても寒くて震えている。","label":"incorrect","error_type":"meaning","register":"casual","note":"どころか must reverse; here it agrees."}
+{"text":"優勝どころか、決勝まで進んで、優勝した。","label":"incorrect","error_type":"meaning","register":"casual","note":"どころか denies; the result matches."}
+{"text":"食べるどころか、私は毎日食べ物を口に入れている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Tautology; どころか has nothing to overturn."}
+{"text":"雨どころか、雨水が空から降っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd restatement."}
+{"text":"時計どころか、時間を知る道具を持っていない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless circumlocution."}
+{"text":"学校どころか、学ぶ場所に毎日通っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd paraphrase; no real contrast."}
+{"text":"休むどころか、前より忙しくなるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"なるました is a broken ます form."}
+{"text":"漢字どころか、ひらがなを読めるない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"読めるない is a broken negative."}
+{"text":"雨どころか、雪まで降ってるた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"降ってるた is a broken past."}
