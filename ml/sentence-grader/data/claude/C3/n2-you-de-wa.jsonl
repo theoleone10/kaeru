@@ -45,3 +45,18 @@
 {"text": "朝起きられないようでは、仕事は続くない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "続くない is a broken negative."}
 {"text": "ゲームばかりするようでは、先生に叱るれる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "叱るれる is a broken passive."}
 {"text": "毎朝遅刻するようでは、友達に嫌われるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "嫌われるない is a broken negative."}
+{"text": "メールも打てないようでは、この仕事は務まりません。", "label": "correct", "error_type": null, "register": "polite", "note": "ようでは after negative plain verb warns of job failure."}
+{"text": "交通ルールを知らないようでは、運転は危険です。", "label": "correct", "error_type": null, "register": "polite", "note": "ようでは warns that not knowing traffic rules makes driving dangerous."}
+{"text": "そんなに不注意なようでは、大きな事故を起こしますよ。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective plus なようでは warns that carelessness causes serious accidents."}
+{"text": "練習を怠けるようでは、発表会には出られません。", "label": "correct", "error_type": null, "register": "polite", "note": "ようでは warns that slacking off prevents joining the recital."}
+{"text": "散歩を嫌がるようでは、犬は飼えませんよ。", "label": "correct", "error_type": null, "register": "polite", "note": "ようでは warns that disliking walks means you cannot keep a dog."}
+{"text": "包丁も使えないようじゃ、一人暮らしは大変だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual ようじゃ warns that lacking knife skills makes living alone tough."}
+{"text": "ろくに泳げないようじゃ、深い海には入れないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual ようじゃ warns that poor swimming prevents entering deep water."}
+{"text": "道にすぐ迷うようじゃ、配達のバイトはきついよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual ようじゃ warns that getting lost easily makes delivery work hard."}
+{"text": "あんなに態度が悪いようじゃ、誰も助けてくれないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "い-adjective plus casual ようじゃ warns that bad attitude alienates helpers."}
+{"text": "注意されただけで怒るようでは、どこでも働けないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "ようでは warns that getting angry at feedback prevents keeping any job."}
+{"text": "赤字が続くようでは、工場の閉鎖は避けられない。", "label": "correct", "error_type": null, "register": "written", "note": "Written ようでは warns that ongoing deficits lead to factory closure."}
+{"text": "国民の声を無視するようでは、政権の維持は困難だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written ようでは warns ignoring citizens makes maintaining power difficult."}
+{"text": "根拠のない主張を繰り返すようでは、説得力に欠ける。", "label": "correct", "error_type": null, "register": "written", "note": "Written ようでは warns that baseless claims undermine persuasiveness."}
+{"text": "若者が離れていくようでは、町の活気は戻らない。", "label": "correct", "error_type": null, "register": "written", "note": "Written ようでは warns that youth leaving prevents the town's revival."}
+{"text": "計画があいまいなようでは、予算は承認されない。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective plus なようでは warns vague plans fail budget approval."}

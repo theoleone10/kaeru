@@ -57,3 +57,6 @@
 {"text": "不況で、ボーナスはおろか、給料も下がった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "山奥では、携帯電話はおろか、ラジオさえ入らない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "彼は朝ごはんはおろか、水さえ飲まずに出かけた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "この時計は修理はおろか、電池交換もできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus はおろか with も and negative for basic-to-hard contrast."}
+{"text": "被害者は賠償はおろか、謝罪さえ受けていない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus はおろか with さえ in a formal negative statement."}
+{"text": "強風で看板はおろか、大木まで倒れた。", "label": "correct", "error_type": null, "register": "written", "note": "はおろか with まで showing extreme wind damage beyond the expected."}

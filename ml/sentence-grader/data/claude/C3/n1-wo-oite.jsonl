@@ -57,3 +57,5 @@
 {"text": "歴史ある街並みを歩くなら、金沢をおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Kanazawa as the unmatched city for historic streetscapes."}
 {"text": "信頼できる獣医を探すなら、林先生をおいてほかにいません。", "label": "correct", "error_type": null, "register": "polite", "note": "High praise naming Dr. Hayashi as the only trustworthy vet."}
 {"text": "この研究を継げるのは、松本教授をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Professor Matsumoto as the sole successor for this research."}
+{"text": "被災地支援の調整役は、藤本氏をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus をおいてほかにいない praises Fujimoto as the only fit choice."}
+{"text": "日本史の入門書なら、この一冊をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus をおいてほかにありません singles out this book as unmatched."}

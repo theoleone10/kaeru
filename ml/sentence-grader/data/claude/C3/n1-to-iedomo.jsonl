@@ -40,3 +40,21 @@
 {"text": "簡単な料理とはいえ、火加減には注意が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "とはいえ after noun contrasting simplicity with care over heat."}
 {"text": "少額とはいえ、毎月続ければ大きな蓄えになります。", "label": "correct", "error_type": null, "register": "polite", "note": "とはいえ after noun contrasting a small sum with long-term savings."}
 {"text": "夜中とはいえ、大通りは意外と明るいね。", "label": "correct", "error_type": null, "register": "casual", "note": "とはいえ after noun contrasting midnight with a bright main street."}
+{"text": "プロといえども、本番前は緊張するものだ。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + といえども conceding pro status before nerves."}
+{"text": "たとえ親しい間柄といえども、礼儀は大切だ。", "label": "correct", "error_type": null, "register": "written", "note": "たとえ pairs with といえども for a strong concession."}
+{"text": "いかに高度な技術といえども、万能ではない。", "label": "correct", "error_type": null, "register": "written", "note": "いかに pairs with といえども to concede advanced technology."}
+{"text": "名門校といえども、毎年優勝できるわけではない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + といえども contrasting prestige with uncertain victory."}
+{"text": "専門書といえども、誤植が全くないとは言えません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal といえども in polite speech conceding authoritative status."}
+{"text": "長い歴史があるといえども、改革は避けられない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb + といえども conceding tradition before inevitable reform."}
+{"text": "たとえ小さな傷といえども、早めの手当てが必要です。", "label": "correct", "error_type": null, "register": "polite", "note": "たとえ + noun + といえども stressing care for minor injuries."}
+{"text": "穏やかな海といえども、天候次第で急変する。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + といえども warning that calm seas can shift."}
+{"text": "経験が浅いといえども、責任は他の社員と同じです。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain adjective + といえども conceding limited experience in polite speech."}
+{"text": "中古とはいえ、新品と変わらないくらいきれいだね。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + とはいえ contrasting secondhand status with like-new condition."}
+{"text": "趣味とはいえ、毎日三時間も練習するのはすごいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + とはいえ conceding hobby status before impressive dedication."}
+{"text": "引っ越しが済んだとはいえ、片付けはこれからです。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain past verb + とはいえ conceding the move finished while unpacking remains."}
+{"text": "駅弁とはいえ、地元の食材を使っていて本格的です。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + とはいえ contrasting a simple bento with authentic quality."}
+{"text": "とはいえ、予算が限られているのも事実だ。", "label": "correct", "error_type": null, "register": "written", "note": "Sentence-initial とはいえ introducing a realistic budget caveat."}
+{"text": "とはいえ、急な予定変更は少し困りますね。", "label": "correct", "error_type": null, "register": "polite", "note": "Sentence-initial とはいえ politely softening a complaint about changes."}
+{"text": "景気が回復したとはいえ、物価高はまだ続いている。", "label": "correct", "error_type": null, "register": "written", "note": "Plain past verb + とはいえ contrasting recovery with ongoing inflation."}
+{"text": "無料とはいえ、会員登録の手続きが少し面倒だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + とはいえ conceding free access before noting tedious signup."}
+{"text": "短編小説とはいえ、読後の余韻が深く残る作品だ。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + とはいえ contrasting short length with lasting emotional impact."}

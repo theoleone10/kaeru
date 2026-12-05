@@ -55,3 +55,12 @@
 {"text": "早起きの祖父のことだから、もう散歩に出ただろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
 {"text": "正義感の強い彼のことだから、黙っていないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
 {"text":"料理が苦手な父のことだから、カレーを焦がしたでしょう。","label":"correct","error_type":null,"register":"polite","note":"Guess based on knowing Dad's cooking."}
+{"text": "旅行好きな先輩のことだから、連休は海外へ行くでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Knowing their travel-loving senior, guessing they will go abroad."}
+{"text": "寒がりな妻のことだから、もう暖房をつけているはずだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Guessing his cold-sensitive wife already turned on the heater."}
+{"text": "手先が器用な木村さんのことだから、すぐ直せるはずです。", "label": "correct", "error_type": null, "register": "polite", "note": "Knowing Kimura is handy, guessing they can fix it quickly."}
+{"text": "せっかちな夫のことだから、待てずに先に行っただろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Knowing her impatient husband, guessing he went ahead without waiting."}
+{"text": "実力のある高橋選手のことだから、決勝でも勝つであろう。", "label": "correct", "error_type": null, "register": "written", "note": "Written style guessing a skilled athlete will win the final."}
+{"text": "礼儀正しい新人のことだから、お礼状も出すと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Knowing the polite newcomer, guessing they will send thanks."}
+{"text": "音楽に詳しい健太のことだから、その曲も知っていると思う。", "label": "correct", "error_type": null, "register": "casual", "note": "Knowing Kenta's music knowledge, guessing he knows that song."}
+{"text": "計画的な中村氏のことだから、準備は済んでいるはずである。", "label": "correct", "error_type": null, "register": "written", "note": "Written style guessing methodical Mr. Nakamura already finished preparing."}
+{"text": "絵が得意な同級生のことだから、表紙を任されるに違いない。", "label": "correct", "error_type": null, "register": "casual", "note": "Guessing an artistic classmate will be chosen for the cover."}

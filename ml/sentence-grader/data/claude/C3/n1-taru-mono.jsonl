@@ -58,3 +58,9 @@
 {"text": "投手たるもの、ピンチでも落ち着いていなければならない。", "label": "correct", "error_type": null, "register": "casual", "note": "A pitcher stays calm."}
 {"text": "市民たるもの、ごみのルールは守るべきだ。", "label": "correct", "error_type": null, "register": "polite", "note": "Citizens should follow trash rules."}
 {"text": "大人たるもの、約束の時間には遅れるべきではない。", "label": "correct", "error_type": null, "register": "polite", "note": "Adults shouldn't be late."}
+{"text": "職人たるもの、道具の手入れを怠ってはならない。", "label": "correct", "error_type": null, "register": "written", "note": "Artisan role paired with たるもの and a firm written prohibition."}
+{"text": "作家たるもの、独自の視点を持ち続けるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Role noun plus たるもの setting a professional standard with べきだ."}
+{"text": "指揮者たるもの、曲の解釈に妥協してはなりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Conductor role with たるもの and a formal polite prohibition."}
+{"text": "王者たるものは、常に品格を保たなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "Champion role with たるものは and a strong written duty."}
+{"text": "登山家たるもの、天候の急変に備えるべきである。", "label": "correct", "error_type": null, "register": "written", "note": "Mountaineer role using たるもの with a formal written obligation."}
+{"text": "師匠たるもの、弟子の成長を温かく見守るべきです。", "label": "correct", "error_type": null, "register": "polite", "note": "Master role paired with たるもの and a polite formal べきです."}

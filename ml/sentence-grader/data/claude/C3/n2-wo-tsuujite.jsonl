@@ -11,3 +11,15 @@
 {"text": "留学を通じて、多くの友達ができるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できるました should be できました."}
 {"text": "仕事を通じて、人と話すの大切さを学んだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話すの大切さ should be 話す大切さ or 話すことの大切さ."}
 {"text": "この島は一年を通して、とても暖かいだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暖かいだ should be 暖かい."}
+{"text": "マッチングアプリを通して彼と出会いました。", "label": "correct", "error_type": null, "register": "polite", "note": "を通して after a noun for meeting someone via an app."}
+{"text": "アルバイトを通して接客のマナーを身につけました。", "label": "correct", "error_type": null, "register": "polite", "note": "を通して for skills learned through a deliberate experience."}
+{"text": "この公園では四季を通じてさまざまな花が楽しめる。", "label": "correct", "error_type": null, "register": "written", "note": "を通じて after 四季 means throughout all four seasons."}
+{"text": "事務所を通じて取材を申し込んだ。", "label": "correct", "error_type": null, "register": "written", "note": "を通じて after 事務所 for requesting something via an agency."}
+{"text": "インターネットを通じて世界中のニュースが読めます。", "label": "correct", "error_type": null, "register": "polite", "note": "を通じて for accessing information via the internet."}
+{"text": "サッカーを通して地元の仲間が増えたんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "を通して in casual speech for making friends through a sport."}
+{"text": "あの店は年間を通じてセールを行っています。", "label": "correct", "error_type": null, "register": "polite", "note": "を通じて after 年間 expresses something continuing all year."}
+{"text": "失敗を通して自分の弱点に気づくことがある。", "label": "correct", "error_type": null, "register": "written", "note": "を通して for gaining insight through failure."}
+{"text": "先生を通じて大学の先輩を紹介してもらいました。", "label": "correct", "error_type": null, "register": "polite", "note": "を通じて marks the teacher as the intermediary for an introduction."}
+{"text": "彼女は一生を通じて音楽を愛し続けた。", "label": "correct", "error_type": null, "register": "written", "note": "を通じて after 一生 means throughout her entire life."}
+{"text": "料理を通して外国の文化を知るのは面白いよ。", "label": "correct", "error_type": null, "register": "casual", "note": "を通して for learning about a culture through cooking."}
+{"text": "今学期を通して一度も遅刻しなかったよ。", "label": "correct", "error_type": null, "register": "casual", "note": "を通して after 今学期 means throughout the entire semester."}

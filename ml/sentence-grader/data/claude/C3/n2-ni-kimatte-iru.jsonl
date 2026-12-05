@@ -43,3 +43,5 @@
 {"text": "雨の日にサッカーをしたら、服が汚れるに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
 {"text": "夏休みの宿題は、最後の日に慌てるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
 {"text": "この時間の電話は迷惑に決まっているから、明日かけるして。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かけるして is a broken form; target fine."}
+{"text": "一人で引っ越すのは大変に決まっています。", "label": "correct", "error_type": null, "register": "polite", "note": "に決まっています after な-adjective 大変 with no だ, expressing certainty."}
+{"text": "人気バンドのチケットは、すぐ売り切れるに決まってる。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual に決まってる after plain verb 売り切れる for a confident prediction."}

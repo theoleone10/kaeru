@@ -36,3 +36,7 @@
 {"text":"この町は桜が多いことから、桜町とよばれるている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"よばれるている is a broken form."}
 {"text":"電気がついていることから、まだ彼は起きているとわかります。","label":"correct","error_type":null,"register":"polite","note":"Light on as evidence."}
 {"text":"祖母が毎朝歩くことから、健康に気をつけているとわかります。","label":"correct","error_type":null,"register":"polite","note":"Daily walk as evidence."}
+{"text": "話し方が丁寧なことから、まじめな人だとわかります。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adj plus な before ことから gives evidence for a judgement."}
+{"text": "説明が英語であることから、海外の製品だと判断した。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus である before ことから gives evidence for a conclusion."}
+{"text": "予算が大幅に増えたことから、計画の重要さがわかる。", "label": "correct", "error_type": null, "register": "written", "note": "Plain past verb plus ことから cites a fact supporting a conclusion."}
+{"text": "返事が遅いことから、今は忙しいのだと推測できます。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adj plus ことから presents evidence for an inference."}

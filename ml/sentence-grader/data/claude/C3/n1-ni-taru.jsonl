@@ -50,3 +50,6 @@
 {"text": "中身のない意見は聞くに足らない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 聞く + に足らない for an opinion not worth hearing."}
 {"text": "ありふれた模倣作は見るに足らない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 見る + に足らない for an unoriginal imitation."}
 {"text": "数秒の遅れなど取るにたらない差です。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana form にたらない in 取るにたらない for a tiny delay."}
+{"text": "その城下町は一度は訪れるに足る名所です。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb dictionary form plus に足る for a place worth visiting."}
+{"text": "一時的な株価の下落は心配するに足らない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb dictionary form plus に足らない meaning not worth worrying about."}
+{"text": "無実を証明するに足る証拠が揃った。", "label": "correct", "error_type": null, "register": "written", "note": "Verb dictionary form plus に足る for evidence good enough to prove innocence."}

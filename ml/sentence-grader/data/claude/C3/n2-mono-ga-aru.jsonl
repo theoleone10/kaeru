@@ -11,3 +11,7 @@
 {"text": "この絵には、見るた人を感動させるものがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "見るた is a broken form; target fine."}
 {"text": "彼の歌には、心に響くものがある、毎日聞きりたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "聞きりたい is a broken form; target fine."}
 {"text": "古い町のしずかさには、落ち着くものがあり、また行きてたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きてたい is a broken form; target fine."}
+{"text": "祖母の手紙には、胸を打つものがある。", "label": "correct", "error_type": null, "register": "written", "note": "Expresses a deeply moving quality felt in the grandmother's letter."}
+{"text": "冬の朝に外で働くのは、本当につらいものがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "I-adjective plain form plus ものがあります conveys a strong feeling of hardship."}
+{"text": "若い選手の活躍には、目を見張るものがある。", "label": "correct", "error_type": null, "register": "written", "note": "Marks the athletes' performance with には and expresses strong admiration."}
+{"text": "今回の決定には、少し納得できないものがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative plain form plus ものがあります expresses a strong impression of doubt."}

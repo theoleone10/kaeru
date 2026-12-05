@@ -36,3 +36,4 @@
 {"text": "靴の汚れからすると、かなり歩いたようた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ようた is a broken form."}
 {"text": "態度からして、彼は反省しているないと思う。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しているない is a broken negative."}
 {"text": "部屋の様子からすれば、誰が泣くていたようだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泣くていた is a broken te-iru form."}
+{"text": "今の売れ行きからすると、今週中に売り切れそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "からすると after a noun to infer it will sell out soon."}

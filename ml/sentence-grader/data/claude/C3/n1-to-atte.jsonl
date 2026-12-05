@@ -63,3 +63,4 @@
 {"text": "彼にとって初の海外出張とあって、荷造りだけで一日かかった。", "label": "correct", "error_type": null, "register": "casual", "note": "First business trip abroad."}
 {"text": "初めての雪とあって、犬も大はしゃぎだった。", "label": "correct", "error_type": null, "register": "casual", "note": "First snow excites the dog."}
 {"text": "決勝戦とあって、街のスポーツバーは満員だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Final match fills the bars."}
+{"text": "国宝の特別公開とあって、遠方からも多くの人が訪れた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus とあって for a special public exhibition attracting distant visitors."}

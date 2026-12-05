@@ -11,3 +11,24 @@
 {"text": "これをもちまして、式を終了いたしまました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いたしまました is a broken ます past."}
 {"text": "これをもって、会議を終わるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
 {"text": "三月をもって、工場は閉鎖されるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "今月末をもちまして、当店の営業を終了いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "をもちまして announces a formal closing date for a shop."}
+{"text": "当選者にはメールをもってご連絡いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "をもって formally indicates email as the means of notification."}
+{"text": "海の恐ろしさを身をもって知った。", "label": "correct", "error_type": null, "register": "written", "note": "Fixed phrase 身をもって expresses learning through personal experience."}
+{"text": "以上をもちまして、質疑応答を終了します。", "label": "correct", "error_type": null, "register": "polite", "note": "をもちまして formally concludes a Q&A session."}
+{"text": "今年度をもって、このサービスは終了となります。", "label": "correct", "error_type": null, "register": "polite", "note": "をもって states the formal end period of a service."}
+{"text": "誠意をもってお客様のご要望にお応えします。", "label": "correct", "error_type": null, "register": "polite", "note": "をもって expresses responding with formal sincerity."}
+{"text": "話し合いをもって問題の解決を図るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "をもって formally marks discussion as the means of resolution."}
+{"text": "厳正な審査をもって受賞作品を決定した。", "label": "correct", "error_type": null, "register": "written", "note": "をもって marks strict judging as the formal selection method."}
+{"text": "今期をもって監督を引退することを決めた。", "label": "correct", "error_type": null, "register": "written", "note": "をもって specifies the final season before formal retirement."}
+{"text": "当選発表は発送をもって代えさせていただきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal notice using をもって for shipping substituting an announcement."}
+{"text": "正午をもちまして、本日の受付を締め切ります。", "label": "correct", "error_type": null, "register": "polite", "note": "をもちまして politely announces a formal cutoff time."}
+{"text": "確かな証拠をもって彼の無実を証明した。", "label": "correct", "error_type": null, "register": "written", "note": "をもって indicates solid evidence as the means of proof."}
+{"text": "五月末をもちまして、当館は閉館いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "をもちまして announces a museum's permanent closing date."}
+{"text": "全員の賛成をもって議案が可決された。", "label": "correct", "error_type": null, "register": "written", "note": "をもって formally expresses unanimous approval passing a bill."}
+{"text": "盛大な拍手をもって選手を迎えた。", "label": "correct", "error_type": null, "register": "written", "note": "をもって expresses greeting athletes with hearty applause."}
+{"text": "言葉の重みを身をもって実感しました。", "label": "correct", "error_type": null, "register": "polite", "note": "身をもって expresses feeling the weight of words firsthand."}
+{"text": "本大会は昨日の決勝戦をもって閉幕した。", "label": "correct", "error_type": null, "register": "written", "note": "をもって marks the final match as the tournament's end."}
+{"text": "四月末をもって、この企画は打ち切りとなった。", "label": "correct", "error_type": null, "register": "written", "note": "をもって states the formal cutoff date for cancelling a project."}
+{"text": "全力をもって任務を遂行する覚悟です。", "label": "correct", "error_type": null, "register": "polite", "note": "をもって formally expresses performing a duty with full effort."}
+{"text": "投票をもって次期会長を選出することになった。", "label": "correct", "error_type": null, "register": "written", "note": "をもって marks voting as the formal method of election."}
+{"text": "今夜の放送をもちまして、この番組は幕を閉じます。", "label": "correct", "error_type": null, "register": "polite", "note": "をもちまして formally announces a broadcast program's final episode."}

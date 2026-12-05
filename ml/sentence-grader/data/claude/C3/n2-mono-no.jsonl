@@ -19,3 +19,8 @@
 {"text": "薬を飲んだものの、熱は下がらなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Took medicine but the fever stayed."}
 {"text": "春になったものの、朝晩はまだ寒いです。", "label": "correct", "error_type": null, "register": "polite", "note": "It's spring, but mornings and evenings are cold."}
 {"text": "彼は有名な作家であるものの、あまり本は売れていない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus である before ものの."}
+{"text": "ジムに入会したものの、忙しくて全然行けていません。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain past verb plus ものの contrasts joining a gym with not going."}
+{"text": "休日とはいうものの、急な仕事が入ることがある。", "label": "correct", "error_type": null, "register": "written", "note": "Set phrase とはいうものの concedes it is a holiday before a contrasting fact."}
+{"text": "見た目は地味なものの、味は本当においしいです。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective takes な before ものの to contrast appearance with taste."}
+{"text": "この旅館は古いものの、掃除が行き届いていた。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective plus ものの contrasts the inn's age with its cleanliness."}
+{"text": "せっかく早起きしたものの、雨で試合が中止になった。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain past plus ものの contrasts waking early with the canceled game."}

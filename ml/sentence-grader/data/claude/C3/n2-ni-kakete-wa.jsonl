@@ -49,3 +49,4 @@
 {"text": "販売の実績にかけては、彼が社内で群を抜いている。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
 {"text": "書道にかけては、祖父は町で知らない人がいない。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point."}
 {"text": "計算の速さにかけては、あの子は天才的だ。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point."}
+{"text": "節約にかけては、妻に勝てる人はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus にかけては praises a standout skill in saving money."}

@@ -58,3 +58,9 @@
 {"text": "チームの優勝を心から祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Sincere polite wish for the team's championship."}
 {"text": "新郎新婦の末永い幸せを祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal wedding speech wishing lasting happiness."}
 {"text": "卒業生の輝かしい前途を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal graduation message expressing high hopes."}
+{"text": "この伝統が未来へ受け継がれることを願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 願ってやみません expresses a sincere wish for a tradition to endure."}
+{"text": "海を越えて挑戦する若者たちの健闘を祈ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "祈ってやまない conveys a deep wish for young challengers' strong effort."}
+{"text": "創設者は地域医療の充実を望んでやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "望んでやまなかった expresses the founder's lasting desire to strengthen local medicine."}
+{"text": "明治の文豪たちはこの温泉地を愛してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "愛してやまなかった describes the writers' deep, enduring love for the spa town."}
+{"text": "新路線の開通による観光の活性化を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 期待してやみません expresses high formal hopes for tourism growth."}
+{"text": "技を極め続ける老舗の職人を尊敬してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 尊敬してやみません expresses deep respect for dedicated veteran artisans."}

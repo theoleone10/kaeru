@@ -11,3 +11,43 @@
 {"text":"窓を開けたまま寝るたから、風邪をひいたわけだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"寝るた is a broken form."}
 {"text":"今日は祝日だから、電車を空いているわけです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"を空いている: wrong particle with 空く."}
 {"text":"毎日野菜をたくさん食べるいるから、元気なわけだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"食べるいる is a broken form."}
+{"text": "どうりでこの道が静かなわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "どうりで with な-adjective plus なわけだ expresses \"no wonder\"."}
+{"text": "パリで育ったから、フランス語が得意なわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains why someone is good at French using なわけですね."}
+{"text": "昨日マラソンを走ったなら、足が痛いわけだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Logical conclusion from running yesterday; い-adjective before わけだよ."}
+{"text": "つまり、来週の会議は中止というわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Restates a conclusion using noun 中止 plus というわけですね."}
+{"text": "ここは駅から近いから、家賃が高いわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Draws a natural conclusion about high rent from station proximity."}
+{"text": "朝五時に起きたから、子供が眠そうなわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains why the child looks sleepy using な-adjective plus なわけですね."}
+{"text": "割引を使うと、合計で三千円になるわけです。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus わけです states a calculated total."}
+{"text": "あの店は安いから、いつも混んでいるわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain ている form before わけだ explains why the shop is crowded."}
+{"text": "風が入るから、この席は涼しいわけだね。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural conclusion explaining why the seat feels cool."}
+{"text": "人口が減っているため、利用客も減少するわけだ。", "label": "correct", "error_type": null, "register": "written", "note": "Written style stating a logical consequence with plain verb plus わけだ."}
+{"text": "姉がデザイナーだから、服に詳しいわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective 詳しい before わけですね explains their fashion knowledge."}
+{"text": "どうりで時計が動かないわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain negative verb with どうりで and わけだ means \"no wonder\"."}
+{"text": "なるほど、お二人は兄弟というわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses なるほど and noun 兄弟 plus というわけですね to confirm realization."}
+{"text": "毎日二時間学習すれば、一週間で十四時間になるわけだ。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus わけだ draws a straightforward mathematical conclusion."}
+{"text": "この薬はすぐ効くから、人気があるわけですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains the medicine's popularity with plain verb plus わけですよ."}
+{"text": "つまり、全員が賛成したということになるわけである。", "label": "correct", "error_type": null, "register": "written", "note": "Written わけである summarizes the result that everyone agreed."}
+{"text": "大雨が降ったから、川の水が増えているわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Concludes why the river rose from heavy rain using わけだ."}
+{"text": "お祭りだから、駅前がとてもにぎやかなわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective plus なわけですね explains why the station area is lively."}
+{"text": "パスワードを間違えたから、ログインできなかったわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Past negative plain verb before わけだ explains the failed login."}
+{"text": "この町は海に近いので、魚が新鮮なわけです。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective 新鮮 takes な before わけです for a clear explanation."}
+{"text": "要するに、今月は赤字というわけだ。", "label": "correct", "error_type": null, "register": "written", "note": "Restates the financial outcome using 要するに and noun plus というわけだ."}
+{"text": "入場券をもらえたので、今日は無料というわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun 無料 takes という before わけですね to restate the benefit."}
+{"text": "砂糖をたっぷり入れたから、こんなに甘いわけだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Explains why something tastes so sweet using い-adjective plus わけだよ."}
+{"text": "テストで満点を取ったから、あんなに喜んでいるわけだね。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain ている form before わけだね explains why they look happy."}
+{"text": "原料の価格が上がったため、商品も高くなった訳だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written 訳だ after plain past explains why product prices rose."}
+{"text": "このあたりは坂が多いから、自転車が少ないわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Logical conclusion explaining few bicycles due to many hills."}
+{"text": "別のかぎを使っていたから、ドアが開かなかったわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Explains why the door stayed locked with past negative plus わけだ."}
+{"text": "全員が一人千円ずつ払えば、ちょうど足りるわけです。", "label": "correct", "error_type": null, "register": "polite", "note": "Logical calculation using plain verb 足りる before わけです."}
+{"text": "彼女は毎日泳いでいるから、体力があるわけだね。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain verb ある plus わけだね explains her strong stamina."}
+{"text": "つまり、来月から新しい制度が始まる訳ですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Restates a schedule change using plain verb plus 訳ですね."}
+{"text": "この地域は雨が少ないため、農業が難しいわけである。", "label": "correct", "error_type": null, "register": "written", "note": "Written わけである after an い-adjective states a geographical consequence."}
+{"text": "ずっと立ち仕事だったから、こんなに疲れているわけですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains exhaustion from standing all day with ている plus わけですね."}
+{"text": "電車が止まったから、みんな遅刻したわけだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain past verb plus わけだ explains why everyone arrived late."}
+{"text": "この小説は映画化されたので、また売れているわけです。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains renewed book sales after a film adaptation using わけです."}
+{"text": "交通の便が良いため、観光客が多いわけである。", "label": "correct", "error_type": null, "register": "written", "note": "Written わけである explains high tourist numbers from good transport."}
+{"text": "三回連続で勝ったから、優勝というわけだね。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun 優勝 plus というわけだね concludes they won the championship."}
+{"text": "夜遅くまで働いているから、朝起きられないわけですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Explains difficulty waking up using negative potential plus わけですよ."}
+{"text": "結局、今回の失敗は準備不足が原因というわけだ。", "label": "correct", "error_type": null, "register": "written", "note": "Written summary using noun 原因 plus というわけだ."}
+{"text": "予約がいっぱいだから、今日は入れないわけか。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual わけか expresses sudden understanding after learning reservations are full."}
+{"text": "台風が近づいているから、船が出ないわけか。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual わけか expresses realization about why the boat is canceled."}

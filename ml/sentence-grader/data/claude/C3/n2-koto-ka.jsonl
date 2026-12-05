@@ -11,3 +11,35 @@
 {"text": "何度言ったことか、弟は部屋を片づけるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "片づけるました is a broken polite form."}
 {"text": "どんなにこの日を待ったことか、やっと会えるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "会えるた is a broken past form."}
 {"text": "どれほど苦労したことか、でも誰も分かるくない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "分かるくない is a broken negative."}
+{"text": "弟に部屋を片づけるよう何度言ったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何度 + plain past verb + ことか exclaims repeated reminders."}
+{"text": "昔の友達が訪ねてきて、どんなにうれしかったことか。", "label": "correct", "error_type": null, "register": "written", "note": "どんなに + past い-adjective + ことか expresses strong joy."}
+{"text": "今年はどれほど故郷が恋しかったことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + past い-adjective + ことか expresses deep longing."}
+{"text": "先生にはこれまでどれほど助けられたことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + passive past verb + ことか conveys deep gratitude."}
+{"text": "山頂から見る朝日はなんと美しいことか。", "label": "correct", "error_type": null, "register": "written", "note": "なんと + present い-adjective + ことか exclaims awe at scenery."}
+{"text": "あの映画を見て何回泣いたことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何回 + plain past verb + ことか emphasizes crying many times."}
+{"text": "彼女の一言にどんなに励まされたことか。", "label": "correct", "error_type": null, "register": "written", "note": "どんなに + passive past verb + ことか exclaims deep encouragement."}
+{"text": "あきらめようと何度思ったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何度 + plain past verb + ことか emphasizes repeated temptation to quit."}
+{"text": "母がそばにいてくれて、どれだけ心強かったことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれだけ + past い-adjective + ことか expresses strong reassurance."}
+{"text": "健康でいられることはなんと幸せなことか。", "label": "correct", "error_type": null, "register": "written", "note": "なんと + な-adjective with な + ことか expresses deep appreciation."}
+{"text": "一人で引っ越すのはどれほど大変だったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "どれほど + past な-adjective + ことか emphasizes difficulty."}
+{"text": "財布を落としたとき、どんなに焦ったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "どんなに + plain past verb + ことか expresses intense panic."}
+{"text": "新しい環境に慣れるのはいかに難しいことか。", "label": "correct", "error_type": null, "register": "written", "note": "いかに + い-adjective + ことか formally exclaims great difficulty."}
+{"text": "自分の店を持つまで何年かかったことか。", "label": "correct", "error_type": null, "register": "written", "note": "何年 + plain past verb + ことか exclaims how many years passed."}
+{"text": "あのとき正直に言わなくて、どれほど後悔したことか。", "label": "correct", "error_type": null, "register": "casual", "note": "どれほど + plain past verb + ことか emphasizes deep regret."}
+{"text": "息子の成長を見て、どんなに驚いたことか。", "label": "correct", "error_type": null, "register": "written", "note": "どんなに + plain past verb + ことか exclaims strong surprise."}
+{"text": "雪の降る夜の村はなんと静かなことか。", "label": "correct", "error_type": null, "register": "written", "note": "なんと + な-adjective with な + ことか exclaims peaceful quietness."}
+{"text": "あと一点で負けて、どれだけ悔しかったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "どれだけ + past い-adjective + ことか expresses bitter frustration."}
+{"text": "発表の資料を作るのに何時間かけたことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何時間 + plain past verb + ことか stresses long preparation time."}
+{"text": "迷子の犬が見つかって、どれほど安心したことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + plain past verb + ことか conveys immense relief."}
+{"text": "どれほど多くの人がこの曲を愛していることか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + ている plain form + ことか highlights widespread love."}
+{"text": "小学校の校庭を見て、どんなに懐かしかったことか。", "label": "correct", "error_type": null, "register": "casual", "note": "どんなに + past い-adjective + ことか expresses strong nostalgia."}
+{"text": "平和な毎日がいかに大切な宝であることか。", "label": "correct", "error_type": null, "register": "written", "note": "いかに + noun with である + ことか formally exclaims great value."}
+{"text": "子供が高熱を出した夜、どれほど心配したことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + plain past verb + ことか conveys intense parental worry."}
+{"text": "鍵をかけたか何度確かめたことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何度 + plain past verb + ことか emphasizes checking repeatedly."}
+{"text": "寒い日に飲む温かいスープはなんとおいしいことか。", "label": "correct", "error_type": null, "register": "casual", "note": "なんと + present い-adjective + ことか exclaims how delicious it is."}
+{"text": "将来の進路についてどれだけ悩んだことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれだけ + plain past verb + ことか highlights deep agonizing."}
+{"text": "祖父の病気が治るようどれほど祈ったことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれほど + plain past verb + ことか expresses heartfelt wishing."}
+{"text": "一人暮らしを始めた春はどんなに寂しかったことか。", "label": "correct", "error_type": null, "register": "written", "note": "どんなに + past い-adjective + ことか exclaims deep loneliness."}
+{"text": "幼いころ、この絵本を何回読んだことか。", "label": "correct", "error_type": null, "register": "casual", "note": "何回 + plain past verb + ことか stresses reading it countless times."}
+{"text": "つらいとき、音楽にどれだけ救われたことか。", "label": "correct", "error_type": null, "register": "written", "note": "どれだけ + passive past verb + ことか conveys how much music helped."}
+{"text": "月日がたつのはなんと早いことか。", "label": "correct", "error_type": null, "register": "written", "note": "なんと + present い-adjective + ことか exclaims how fast time passes."}

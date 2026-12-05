@@ -11,3 +11,4 @@
 {"text": "どの国の人であれ、日本の法律を守るなければなりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "守るなければ is a broken negative form; target であれ is fine."}
 {"text": "金額がいくらであろうと、自分で働きて支払うつもりだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "働きて is not a valid て form; target であろうと is fine."}
 {"text": "どの部署であろうが、報告書は速いく提出すべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "速いく is a broken adverb form; target であろうが is fine."}
+{"text": "国内であれ海外であれ、送料は一律です。", "label": "correct", "error_type": null, "register": "polite", "note": "AであれBであれ for 'whether domestic or overseas', formal polite style."}

@@ -34,3 +34,11 @@
 {"text": "親にしてみれば、子どもがかわいいくてたまらない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かわいいくて is a broken adjective form."}
 {"text": "客にしてみれば、料理が遅いのは我慢できるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "できるない is a broken negative."}
 {"text": "彼女にすれば、その一言は傷つくたはずだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "傷つくた is a broken past form."}
+{"text": "住民にしてみれば、公園がなくなるのは寂しいでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Expresses residents' sadness about losing the park."}
+{"text": "妻にしたら、もっと家事を手伝ってほしいんだろうな。", "label": "correct", "error_type": null, "register": "casual", "note": "Imagines the wife's feelings and wish for more help with housework."}
+{"text": "初心者にしてみれば、高い道具を買うのは勇気がいります。", "label": "correct", "error_type": null, "register": "polite", "note": "Captures a beginner's hesitation about buying expensive gear."}
+{"text": "ファンにすれば、十年ぶりの新曲はうれしいはずです。", "label": "correct", "error_type": null, "register": "polite", "note": "Reflects fans' excitement over a new song after ten years."}
+{"text": "受験生にしたら、夏休みも勉強ばかりできついよね。", "label": "correct", "error_type": null, "register": "casual", "note": "Sympathizes with an examinee's tough summer spent studying."}
+{"text": "作家にしてみれば、読者の感想こそが一番の喜びである。", "label": "correct", "error_type": null, "register": "written", "note": "Describes an author's joy in receiving readers' feedback."}
+{"text": "料理人にすれば、残さず食べてくれたら最高だよね。", "label": "correct", "error_type": null, "register": "casual", "note": "Shows a chef's happiness when diners finish every bite."}
+{"text": "選手にすれば、けがでの欠場ほど悔しいものはない。", "label": "correct", "error_type": null, "register": "written", "note": "Shows an athlete's frustration at missing a match due to injury."}

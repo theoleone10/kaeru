@@ -11,3 +11,49 @@
 {"text": "三十キロからある大きな魚を市場で買いて帰りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いて is an invalid て-form of 買う; からある is fine."}
 {"text": "三百万円からするピアノなんて、簡単には買えるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買えるない is a broken negative form; からする is fine."}
 {"text": "二万人からの参加者が訪れたが、当日は寒いかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "寒いかった is an invalid past conjugation; からの is fine."}
+{"text": "漁師が30キロからあるマグロを釣り上げた。", "label": "correct", "error_type": null, "register": "written", "note": "からある emphasizes the impressive weight of a 30-kilo tuna."}
+{"text": "樹齢千年の杉は高さ50メートルからある。", "label": "correct", "error_type": null, "register": "written", "note": "からある highlights the towering height of the ancient cedar."}
+{"text": "厚さ三メートルからある石垣に驚きました。", "label": "correct", "error_type": null, "register": "polite", "note": "からある stresses the remarkable thickness of the castle wall."}
+{"text": "祖父の畑で二十キロからあるカボチャが採れたよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からある emphasizes the unusually large weight of the pumpkin."}
+{"text": "漁師が40キロからあるマグロを釣り上げた。", "label": "correct", "error_type": null, "register": "written", "note": "からある emphasizes the tuna's huge weight of at least 40 kilos."}
+{"text": "庭に高さ15メートルからある大木が生えています。", "label": "correct", "error_type": null, "register": "polite", "note": "からある stresses the impressive height of the tree."}
+{"text": "あの岩は重さが3トンからあるらしいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からある expresses surprise at the boulder's heavy weight."}
+{"text": "全長20メートルからあるクジラが沖に現れた。", "label": "correct", "error_type": null, "register": "written", "note": "からある highlights the whale's massive length."}
+{"text": "この辞典は重さが5キロからあるんですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "からある emphasizes how unusually heavy the dictionary is."}
+{"text": "屋根に2メートルからある雪が積もった。", "label": "correct", "error_type": null, "register": "written", "note": "からある conveys surprise at the deep snow accumulation."}
+{"text": "水深百メートルからある湖で調査が行われた。", "label": "correct", "error_type": null, "register": "written", "note": "からある stresses the lake's great depth."}
+{"text": "祖父の畑は広さが3ヘクタールからあるそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "からある emphasizes the large area of the field."}
+{"text": "20キロからあるリュックを背負って登ったんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からある highlights the heavy weight of the backpack."}
+{"text": "あの滝は落差が80メートルからあるんだって。", "label": "correct", "error_type": null, "register": "casual", "note": "からある expresses amazement at the waterfall's drop."}
+{"text": "直径60センチからある巨大なスイカが収穫された。", "label": "correct", "error_type": null, "register": "written", "note": "からある emphasizes the unusually large watermelon diameter."}
+{"text": "厚さ3メートルからある城壁が今も残っています。", "label": "correct", "error_type": null, "register": "polite", "note": "からある stresses the remarkable thickness of the castle wall."}
+{"text": "長さが五キロからある洞窟を探検したよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からある emphasizes the impressive length of the cave."}
+{"text": "体重200キロからある熊が山道で目撃された。", "label": "correct", "error_type": null, "register": "written", "note": "からある stresses the bear's huge weight."}
+{"text": "容量500リットルからある大型冷蔵庫を買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "からある highlights the refrigerator's massive capacity."}
+{"text": "有名な画家の絵は一千万円からするそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "からする emphasizes the painting's steep price of at least 10 million yen."}
+{"text": "社長は2千万円からする高級車に乗っている。", "label": "correct", "error_type": null, "register": "written", "note": "からする stresses the high price of the luxury car."}
+{"text": "この着物、50万円からするんだって。", "label": "correct", "error_type": null, "register": "casual", "note": "からする expresses surprise at the kimono's high cost."}
+{"text": "一本30万円からするワインを開けました。", "label": "correct", "error_type": null, "register": "polite", "note": "からする highlights the expensive price of the wine."}
+{"text": "名工が作ったバイオリンは五億円からする。", "label": "correct", "error_type": null, "register": "written", "note": "からする stresses the astronomical price of the violin."}
+{"text": "80万円からするバッグなんて私には買えないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からする emphasizes how expensive the bag is."}
+{"text": "都心の新築マンションは一億円からするらしいです。", "label": "correct", "error_type": null, "register": "polite", "note": "からする stresses the steep cost of downtown apartments."}
+{"text": "一泊20万円からする旅館に泊まってみたいね。", "label": "correct", "error_type": null, "register": "casual", "note": "からする highlights the luxury inn's high nightly rate."}
+{"text": "競売で三千万円からする茶碗が落札された。", "label": "correct", "error_type": null, "register": "written", "note": "からする emphasizes the antique tea bowl's high value."}
+{"text": "あの寿司屋は一人5万円からするんですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "からする stresses the high price per person for sushi."}
+{"text": "樹齢百年の盆栽は五百万円からすることがある。", "label": "correct", "error_type": null, "register": "written", "note": "からする indicates the bonsai can cost at least 5 million yen."}
+{"text": "彼、40万円からするスーツを着てたよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からする expresses surprise at the expensive suit."}
+{"text": "この店では百万円からするネックレスも扱います。", "label": "correct", "error_type": null, "register": "polite", "note": "からする stresses the high price of the necklaces."}
+{"text": "初競りで一匹百万円からする錦鯉が売れた。", "label": "correct", "error_type": null, "register": "written", "note": "からする emphasizes the koi's remarkably high auction price."}
+{"text": "修理代だけで60万円からするって言われたよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からする conveys shock at the high repair cost."}
+{"text": "今年の夏祭りには5万人からの見物客が訪れた。", "label": "correct", "error_type": null, "register": "written", "note": "からの stresses the massive crowd of at least 50,000 festivalgoers."}
+{"text": "ドームに4万人からのファンが詰めかけました。", "label": "correct", "error_type": null, "register": "polite", "note": "からの emphasizes the huge crowd of fans at the dome."}
+{"text": "三千人からの応募者の中から一人だけ選ばれた。", "label": "correct", "error_type": null, "register": "written", "note": "からの stresses the surprisingly large pool of applicants."}
+{"text": "元日には10万人からの参拝客がこの神社に来ます。", "label": "correct", "error_type": null, "register": "polite", "note": "からの highlights the massive number of New Year worshippers."}
+{"text": "パレードには6万人からの市民が集まったんだって。", "label": "correct", "error_type": null, "register": "casual", "note": "からの expresses surprise at how many citizens gathered."}
+{"text": "台風の影響で二万人からの住民が避難を余儀なくされた。", "label": "correct", "error_type": null, "register": "written", "note": "からの emphasizes the large number of displaced residents."}
+{"text": "マラソン大会に3万人からのランナーが参加します。", "label": "correct", "error_type": null, "register": "polite", "note": "からの highlights the impressive turnout of marathon runners."}
+{"text": "連休中は毎日8万人からの観光客が押し寄せるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からの conveys surprise at the daily flood of tourists."}
+{"text": "展示会には一週間で五万人からの来場者があった。", "label": "correct", "error_type": null, "register": "written", "note": "からの emphasizes the high attendance at the exhibition."}
+{"text": "この駅は毎朝20万人からの通勤客が利用しています。", "label": "correct", "error_type": null, "register": "polite", "note": "からの stresses the huge volume of morning commuters."}
+{"text": "あの大学、毎年5万人からの受験生が受けるらしいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "からの emphasizes the massive number of exam applicants."}
+{"text": "葬儀には二千人からの弔問客が参列した。", "label": "correct", "error_type": null, "register": "written", "note": "からの highlights the large number of mourners attending."}
