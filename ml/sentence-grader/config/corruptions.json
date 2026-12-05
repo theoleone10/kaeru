@@ -2579,12 +2579,12 @@
         {
           "swap": "お待ちください",
           "with": "お待ちしてください",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "お使いください",
           "with": "お使いしてください",
-          "error": "register"
+          "error": "lookalike"
         }
       ],
       "note": "Humble する inside a request to the listener is a classic keigo error. Only whole words work: a suffix like になります does not match target_forms on its own."
@@ -2619,32 +2619,32 @@
         {
           "swap": "召し上がって",
           "with": "いただいて",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "召し上がり",
           "with": "いただき",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "召し上がる",
           "with": "いただく",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "いらっしゃいますか",
           "with": "参りますか",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "ご覧になりましたか",
           "with": "拝見しましたか",
-          "error": "register"
+          "error": "lookalike"
         },
         {
           "swap": "ご覧ください",
           "with": "拝見してください",
-          "error": "register"
+          "error": "lookalike"
         }
       ],
       "note": "Only honorific → humble, where the subject is the listener or a superior. Humble → honorific left out: 参ります → いらっしゃいます and 申します → おっしゃいます stay grammatical about a third person; おっしゃいました → 申しました is valid about your own boss to an outsider. Watch: 電車が参りますか (polite, not humble) could make いらっしゃいますか → 参りますか correct."
@@ -4892,14 +4892,13 @@
           ]
         }
       ],
-      "lookalike": [
+      "drop": [
         {
-          "swap": "ばかりか",
-          "with": "ばかり",
-          "error": "lookalike"
+          "from": "ばかりか",
+          "to": "ばかり"
         }
       ],
-      "note": "No V-te in `to`: 遅刻してばかりか could read as 'always late?'. Lookalike output fails target_forms (precheck guard). Watch: ばかりか also matches ばかりかもしれない."
+      "note": "No V-te in `to`: 遅刻してばかりか could read as 'always late?'. Drop output fails target_forms (precheck guard). Watch: ばかりか also matches ばかりかもしれない."
     },
     "n2-koto-wa-nai": {
       "connection": [

@@ -41,7 +41,7 @@ assemble:
   max_error_type_share: 0.3
   jaccard: 0.9
   ngram: 5
-  disabled_rules: ["n5-da:register:0", "n5-deshita:register:0", "n5-desu:register:0", "n5-masen:register:0", "n5-masenka:register:0", "n5-mashita:register:0", "n5-masu:register:0"]  # rule_ids whose C4 error rate is above 10%
+  disabled_rules: ["n5-da:register:0", "n5-deshita:register:0", "n5-desu:register:0", "n5-masen:register:0", "n5-masenka:register:0", "n5-mashita:register:0", "n5-masu:register:0", "n2-tsutsu:lookalike:0", "n2-nagara-although:connection:0", "n1-ni-taru:connection:1"]  # rule_ids whose C4 error rate is above 10%
 
 split:
   val_fraction: 0.1
