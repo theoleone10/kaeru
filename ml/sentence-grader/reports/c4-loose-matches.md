@@ -17,3 +17,4 @@ Keigo: n4-special-keigo:lookalike:0/2 humble いただく labelled register.
 
 ## Too strict (target_forms miss valid forms)
 - n3-zurai: `づらい` rejects past づらかった (C3 agent, 2026-12-05)
+- n1-kirai-ga-aru: rejects polite きらいがあります/ありました (C3 agent)
