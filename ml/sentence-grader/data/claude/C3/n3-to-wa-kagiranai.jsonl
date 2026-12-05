@@ -10,4 +10,4 @@
 {"text":"毎日朝が来るからといって、毎日夜が来るとは限らない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Strange scenario."}
 {"text":"有名な映画が面白いとは限らないので、いつも見に行きる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行きる is a broken verb form."}
 {"text":"スポーツが得意な人が、教えるが上手とは限りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"教えるが上手: broken nominalization."}
-{"text":"頭がいい人が、親切なとは限りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"親切なとは: な cannot precede と; should be 親切だとは."}
+{"text":"頭がいい人が、親切人とは限りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"親切人 is not a word; wrong noun compound."}

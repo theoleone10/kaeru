@@ -10,3 +10,4 @@
 {"text":"全員が賛成したわけではないので、満場一致で決まりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Not all agreed contradicts unanimous."}
 {"text":"毎日泳ぐわけではありませんが、一日も休まず泳ぎます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradicts the partial denial."}
 {"text":"嫌いなわけではありませんが、あまり食べますない。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べますない is a broken negative."}
+{"text":"パンは好きなわけではないですが、毎朝食べるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるました is a broken verb form."}
