@@ -8,6 +8,6 @@
 {"text": "うれしさのあまり、私はご飯を一粒食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd result of excessive joy."}
 {"text": "悲しみのあまり、昨日はポテトを食べたのでございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Over-stiff and an odd result."}
 {"text": "眠いあまり、私は目を一度だけ閉じた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Excess sleepiness gives a trivial result; odd."}
-{"text": "緊張のあまり、声が出るなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "出るなかった is a broken negative."}
 {"text": "驚きのあまり、カップを落とちた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "落とちた is a broken past form."}
 {"text": "心配するあまり、夜も寝られるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "寝られるない is a broken negative."}
+{"text": "不安のあまり、一晩中眠れるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "眠れるなかった is a broken negative."}

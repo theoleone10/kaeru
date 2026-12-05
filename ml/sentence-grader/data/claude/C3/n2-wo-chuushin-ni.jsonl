@@ -58,3 +58,4 @@
 {"text": "その村は、一本の大きな木を中心に作られた。", "label": "correct", "error_type": null, "register": "written", "note": "Village built around a tree."}
 {"text": "今日の授業は、聞く練習を中心にします。", "label": "correct", "error_type": null, "register": "polite", "note": "Lesson focused on listening."}
 {"text": "この辺りは、商店街を中心に人通りが多い。", "label": "correct", "error_type": null, "register": "casual", "note": "Busy mainly around the shopping street."}
+{"text": "駅前の商店街を中心に、お祭りが開かれた。", "label": "correct", "error_type": null, "register": "casual", "note": "A festival centred on a shopping street."}

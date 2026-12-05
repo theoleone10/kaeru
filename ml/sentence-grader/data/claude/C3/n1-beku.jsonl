@@ -1,0 +1,40 @@
+{"text":"会社は生産量を増やすべく、新工場を建設した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は夢を追うべく、単身東京へ移り住んだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"警察は行方不明の子どもを探すべく、捜索を始めた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"政府は景気を回復させるべく、新たな対策を発表した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼女は留学資金をためるべく、夜も働いた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"チームは優勝を果たすべく、猛練習を重ねた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"市は渋滞を解消すべく、新しい道路を整備する。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"私は母の期待に応えるべく、勉強に励んだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"医師団は患者を救うべく、徹夜で手術を続けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は失った信頼を取り戻すべく、誠実に働いた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"学会は成果を共有すべく、国際会議を開いた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"住民は町の伝統を守るべく、祭りを復活させた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は真実を伝えるべく、記者会見に臨んだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"企業は環境負荷を減らすべく、設備を改めた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"大統領は国民の不安を和らげるべく、演説を行った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は師匠の技を学ぶべく、弟子入りした。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"村は人口減少を食い止めるべく、移住者を募った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼女は事故の原因を究明すべく、現場に通った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"球団は新人を育てるべく、専用の施設を作った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"私たちは災害に備えるべく、避難訓練を行った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は家族を養うべく、二つの仕事を掛け持ちした。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"大学は優秀な人材を集めるべく、奨学金を拡充した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼女は賞を取るべく、一年かけて作品を仕上げた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"議員は法案を通すべく、各党に働きかけた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"店主は客を呼び戻すべく、メニューを一新した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は約束を果たすべく、遠い故郷へ帰った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"研究者は謎を解くべく、十年間調査を続けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"雨が降るべく、試合は中止になった。","label":"incorrect","error_type":"meaning","register":"written","note":"べく expresses purpose, not cause."}
+{"text":"私は財布をなくすべく、ひどく困っている。","label":"incorrect","error_type":"meaning","register":"written","note":"べく is a deliberate aim, not a reason."}
+{"text":"明日の朝、駅に着くべく、早く来てください。","label":"incorrect","error_type":"meaning","register":"polite","note":"べく links an aim to action, not a request."}
+{"text":"電車が遅れるべく、会議に間に合わなかった。","label":"incorrect","error_type":"meaning","register":"written","note":"Delay is not an intended aim; べく misused as cause."}
+{"text":"彼は子どもが生まれるべく、仕事を休んだ。","label":"incorrect","error_type":"meaning","register":"written","note":"The aim must be the subject's own deliberate goal."}
+{"text":"地震が起きるべく、建物が大きく揺れた。","label":"incorrect","error_type":"meaning","register":"written","note":"Non-volitional event cannot be a べく aim."}
+{"text":"パンを買うべく、近所のコンビニへ行った。","label":"incorrect","error_type":"unnatural","register":"written","note":"べく is too stiff for an everyday errand."}
+{"text":"私はお茶を飲むべく、台所でお湯を沸かした。","label":"incorrect","error_type":"unnatural","register":"written","note":"Stiff literary べく for a trivial purpose."}
+{"text":"友達と遊ぶべく、昼ご飯を急いで食べた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Too formal for a casual purpose."}
+{"text":"トイレに行くべく、授業中に手を挙げた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literary べく clashes with a mundane aim."}
+{"text":"医者になるべく、彼は毎日勉強しいる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"勉強しいる is a broken verb form."}
+{"text":"彼女は夢をかなえるべく、毎日頑張てている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"頑張てている is a broken te-form."}
+{"text":"工場を建てるべく、会社は土地を買ました。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"買ました is a broken form."}

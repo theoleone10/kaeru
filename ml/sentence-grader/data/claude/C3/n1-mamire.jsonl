@@ -1,0 +1,54 @@
+{"text":"犬は泥まみれで庭から戻ってきた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は粉まみれの手でパンをこねました。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point."}
+{"text":"倉庫の古い箱は、ほこりまみれだった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"マラソンのあと、体は汗まみれになった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"子どもは絵の具まみれの服で帰宅した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は血まみれの顔で、立ち上がった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"整備士の作業着は油まみれだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"雪まみれになって、子どもたちは笑った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"掃除のあと、私は埃まみれになりました。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point."}
+{"text":"墨まみれの筆を、水で洗った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"兄は砂まみれの靴で部屋に入った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"赤ちゃんはクリームまみれでした。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point."}
+{"text":"煤まみれの顔で、父は煙突から出てきた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"インクまみれの手で、書類に触らないで。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"工事現場の人たちは、汗と泥まみれで働いている。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"農作業のあと、長靴は泥まみれだった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"猫は埃まみれになって、押し入れから出てきた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"彼女は絵の具まみれのエプロンを洗った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"トマトソースまみれのシャツを着て、彼は笑った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"夏の部活で、みんな汗まみれだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"泥まみれのボールを、拾い上げた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"台所は油まみれで、掃除が大変だった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"古い本棚は、ほこりまみれになっていた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"転んだ子どもは、砂まみれになって泣いた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"医者は血まみれの手袋を外した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"洗車前の車は、花粉まみれだった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"雨の中の試合で、選手は泥まみれになった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は小麦粉まみれの顔で、台所に立っていた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"泥まみれのズボンを洗濯機に入れた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"作業のあと、体中が汗まみれだった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"工場の床は、油まみれで滑りやすい。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"毛布がほこりまみれになる前に、洗おう。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"泡まみれになって、犬はお風呂を嫌がった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"兄の部屋の窓は、煤まみれだった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"彼女は粉まみれになって、クッキーを焼いた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"山登りで、靴は泥まみれになった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"農家の手は、いつも土まみれだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"ペンキまみれの服は、もう着られない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"引っ越しの日、私は汗まみれで荷物を運んだ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"車の下から、油まみれの男が出てきた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text":"祖母の人形は、ほこりまみれで見つかった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"テストの答案は、間違いまみれだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まみれ is for coating; 間違いだらけ fits."}
+{"text":"彼女は幸せまみれで、毎日笑っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"まみれ is for unpleasant coating, not happiness."}
+{"text":"今日の部屋は、友達まみれで楽しかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まみれ does not fit people or good things."}
+{"text":"プレゼントまみれの誕生日で、私は嬉しかった。","label":"incorrect","error_type":"meaning","register":"polite","note":"まみれ is unpleasant coating, not gifts."}
+{"text":"机の上は、本まみれだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Books do not coat; だらけ fits."}
+{"text":"彼のレポートは、誤字まみれだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Abstract errors take だらけ, not まみれ."}
+{"text":"犬の飼い主の弟の服は、泥まみれの泥まみれだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd repetition."}
+{"text":"彼は朝からずっと、きれいな泥まみれでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd phrase; nobody says it."}
+{"text":"テーブルは、少しのほこりまみれだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"まみれ implies heavy coating, not a little."}
+{"text":"私はお風呂で、お湯まみれになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd for a normal bath."}
+{"text":"子どもは汗まみれになって、遊ぶました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"遊ぶました is a broken form."}
+{"text":"ほこりまみれの本を、拾いて読んだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"拾いて is not a て form."}
+{"text":"兄は泥まみれの服で、寝るしまった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"寝るしまった is a broken form."}

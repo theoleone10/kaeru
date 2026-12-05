@@ -1,0 +1,13 @@
+{"text":"私は今、足がとても痛かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; cannot guess own pain."}
+{"text":"この水は本当に冷たかろう、さっき触った。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; not for a known fact."}
+{"text":"昨日の映画は、私にはとても面白かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess, wrong for own experience."}
+{"text":"私は今、とても嬉しかろう、笑っている。","label":"incorrect","error_type":"meaning","register":"written","note":"Cannot guess one's own feeling."}
+{"text":"きっと、私の名前は長かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; not for known facts."}
+{"text":"私は今、この部屋が寒かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"Own sensation, not a guess."}
+{"text":"あの犬の飼い主の弟の部屋は、さぞ狭かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Needless possessive chain."}
+{"text":"トイレのスリッパは、さぞ小さかろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd situation for a literary guess."}
+{"text":"スーパーのトマトは、さぞ赤かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"No one would guess this."}
+{"text":"私のカバンの中の本は、さぞ重かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd to guess about one's own bag."}
+{"text":"さぞ寒かろう、毛布をもっと持てくれ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"持てくれ is a broken verb form."}
+{"text":"犬が死んだ人は、さぞ悲しかろう、慰めるします。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"慰めるします is broken."}
+{"text":"高かろうが安かろうが、私は買うません。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"買うません is broken."}

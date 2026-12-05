@@ -1,0 +1,13 @@
+{"text":"私は犬すら飼っていて、猫すら飼っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"すら marks an extreme, not a plain \"also\"."}
+{"text":"田中さんすら鈴木さんすら、今日の会に来ます。","label":"incorrect","error_type":"meaning","register":"polite","note":"すら is not a plain \"and also\"."}
+{"text":"私は日曜日すら月曜日すら、図書館へ行く。","label":"incorrect","error_type":"meaning","register":"casual","note":"すら emphasises an extreme case, not a list."}
+{"text":"去年の夏は、北海道すら沖縄すら楽しかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"すら does not mean \"both\"."}
+{"text":"毎日、朝ご飯すら昼ご飯すら食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"すら is not plain \"also\"."}
+{"text":"私は寿司すら、ラーメンすら大好きです。","label":"incorrect","error_type":"meaning","register":"polite","note":"すら is not for listing favorites."}
+{"text":"私は、お茶を飲むことすら、毎日している。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Extreme marker on a trivial habit is odd."}
+{"text":"私の兄の友達の妹の犬の名前すら、知りません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd possessive chain."}
+{"text":"彼は自分の名前すら、自分の名前だと言った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular and odd."}
+{"text":"私は朝、顔を洗うことすら、顔を洗います。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Redundant and unnatural."}
+{"text":"彼女は名前すら書くませんでした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"書くません is a broken form."}
+{"text":"子どもですら、その歌を歌えるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"歌えるます is a broken form."}
+{"text":"忙しくて、昼ご飯の時間すらないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ないだった is broken."}

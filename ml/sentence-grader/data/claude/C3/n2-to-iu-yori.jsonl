@@ -8,6 +8,6 @@
 {"text": "水というより、液体を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody corrects water to liquid."}
 {"text": "私の母の兄の妻は、おばというより、母の兄の妻です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly circular chain."}
 {"text": "この椅子は、椅子というより、座れる物です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "No native would reword a chair this way."}
-{"text": "彼は友達というより、兄のようなな存在だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ようなな is a doubled な."}
 {"text": "今日は暖かいというより、暑いません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "暑いません is a broken polite form."}
 {"text": "これは料理というより、芸術のだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "芸術のだ is a bad noun predicate."}
+{"text": "この部屋は広いというより、寒いなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寒いなかった is a broken negative past."}

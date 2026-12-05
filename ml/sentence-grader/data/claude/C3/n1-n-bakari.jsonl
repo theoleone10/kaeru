@@ -1,0 +1,40 @@
+{"text": "彼は泣き出さんばかりに、実際に大声で泣いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "んばかり means almost, but he really cried."}
+{"text": "疲れて倒れんばかりに、彼は元気いっぱい走った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Looking about to collapse contradicts the energy."}
+{"text": "選手は転ばんばかりに、本当に転んで足を折った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "He actually fell; んばかり is only 'almost'."}
+{"text": "彼は飛び上がらんばかりに、全然喜ばなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Looking ready to leap for joy contradicts no joy."}
+{"text": "犬は食べ物を食べんばかりに、全部食べてしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Something that really happened does not take んばかり."}
+{"text": "先生は怒らんばかりに、ずっとにこにこしていた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A smiling face does not look about to explode."}
+{"text": "ねえ、あの子、泣かんばかりだよね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Literary んばかり is stiff in casual chat."}
+{"text": "彼は水を飲まんばかりの顔で、コップを机に置いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes an ordinary drink as a dramatic look."}
+{"text": "弟は今にもトイレに行かんばかりに、玄関に座った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, mundane image for んばかり."}
+{"text": "会議室は、座らんばかりの人でいっぱいだった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Natives would not describe a crowd like this."}
+{"text": "彼女は今にも泣き出さんばかりの顔をしていたた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "していたた has a doubled past ending."}
+{"text": "会場は割れんばかりの拍手に包みまれた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "包みまれた is a broken passive."}
+{"text": "彼は「出ていけ」と言わんばかりにドアを指差すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "指差すた is a broken past form."}
+{"text": "彼女は泣き出さんばかりの声で、母に電話した。", "label": "correct", "error_type": null, "register": "written", "note": "A voice about to break into tears."}
+{"text": "スタジアムは、割れんばかりの歓声に揺れた。", "label": "correct", "error_type": null, "register": "written", "note": "Cheers loud enough to crack the hall."}
+{"text": "妹は抱きつかんばかりに喜んで、私を迎えた。", "label": "correct", "error_type": null, "register": "written", "note": "Looked about to hug."}
+{"text": "彼は今にも殴りかからんばかりの勢いだった。", "label": "correct", "error_type": null, "register": "written", "note": "On the verge of attacking."}
+{"text": "あふれんばかりの笑顔で、彼女は手を振った。", "label": "correct", "error_type": null, "register": "written", "note": "Overflowing smile."}
+{"text": "彼は「早くしろ」と言わんばかりに時計を見た。", "label": "correct", "error_type": null, "register": "casual", "note": "As if to say hurry up."}
+{"text": "店員は帰れと言わんばかりの顔で私を見た。", "label": "correct", "error_type": null, "register": "casual", "note": "A look as if saying go home."}
+{"text": "彼は倒れんばかりに疲れた様子で帰ってきた。", "label": "correct", "error_type": null, "register": "written", "note": "Looked about to collapse."}
+{"text": "古い橋は、今にも崩れんばかりに揺れていた。", "label": "correct", "error_type": null, "register": "written", "note": "Shaking as if about to collapse."}
+{"text": "子どもは飛び上がらんばかりに喜んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Nearly jumped for joy."}
+{"text": "彼女は涙がこぼれんばかりの目で私を見つめた。", "label": "correct", "error_type": null, "register": "written", "note": "Eyes about to spill tears."}
+{"text": "観客席は、立ち上がらんばかりの熱気だった。", "label": "correct", "error_type": null, "register": "written", "note": "Heat that nearly lifted people from seats."}
+{"text": "彼は土下座せんばかりの勢いで謝ったが、許されなかった。", "label": "correct", "error_type": null, "register": "written", "note": "する becomes せんばかり."}
+{"text": "社長は怒りで爆発せんばかりの顔をしていた。", "label": "correct", "error_type": null, "register": "written", "note": "する becomes せんばかり."}
+{"text": "彼は私を食べんばかりの勢いで睨みつけた。", "label": "correct", "error_type": null, "register": "written", "note": "Glared as if about to eat me."}
+{"text": "母は涙を流さんばかりに息子の帰りを喜んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Nearly weeping with joy."}
+{"text": "彼は頭を下げんばかりに、何度も頼み込んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Begged as if about to bow."}
+{"text": "会場は揺れんばかりの大きな拍手に包まれた。", "label": "correct", "error_type": null, "register": "written", "note": "Applause that nearly shook the hall."}
+{"text": "彼女はあきれて、ため息をつかんばかりだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Looked ready to sigh."}
+{"text": "客は店を出ていかんばかりに、不満そうだった。", "label": "correct", "error_type": null, "register": "written", "note": "Looked about to walk out."}
+{"text": "彼は叫ばんばかりに、窓の外を指さした。", "label": "correct", "error_type": null, "register": "written", "note": "About to shout, pointing outside."}
+{"text": "犬は飛びつかんばかりに、尻尾を振って迎えた。", "label": "correct", "error_type": null, "register": "casual", "note": "Dog nearly jumped up in welcome."}
+{"text": "彼は怒鳴らんばかりの声で、私を呼んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Called in a voice close to shouting."}
+{"text": "花は今にもこぼれ落ちんばかりに咲いていた。", "label": "correct", "error_type": null, "register": "written", "note": "Blooms so full they seem about to spill."}
+{"text": "彼は私に掴みかからんばかりに近づいてきた。", "label": "correct", "error_type": null, "register": "written", "note": "Came up as if to grab me."}
+{"text": "彼女は走り出さんばかりに、急ぎ足で歩いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Walked so fast she seemed about to run."}
+{"text": "息子は、泣かんばかりの顔で宿題を見ていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Looked ready to cry over homework."}

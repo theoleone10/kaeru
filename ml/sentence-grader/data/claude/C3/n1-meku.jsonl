@@ -1,0 +1,13 @@
+{"text":"彼は先生めいて、毎日学校で教えている。","label":"incorrect","error_type":"meaning","register":"casual","note":"めく means \"like\", but he really is a teacher."}
+{"text":"彼女は医者めいた人で、病院で働いている。","label":"incorrect","error_type":"meaning","register":"casual","note":"めく is for seeming like, not actually being."}
+{"text":"この町は都会めいた、本物の首都です。","label":"incorrect","error_type":"meaning","register":"polite","note":"めく means a touch of, not the real thing."}
+{"text":"兄は社長めいた人で、会社の社長だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"めく is not for fully being something."}
+{"text":"母は主婦めいた、三人の子を持つ主婦です。","label":"incorrect","error_type":"meaning","register":"polite","note":"めく is for seeming, not being."}
+{"text":"あれは本物の宝石めいた宝石だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"めく cannot mean the real thing."}
+{"text":"彼は朝ご飯めいた笑顔を浮かべた。","label":"incorrect","error_type":"unnatural","register":"polite","note":"めく with an arbitrary noun is odd."}
+{"text":"今日は傘めいた空だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Not a word natives form."}
+{"text":"机めいた声で彼は話した。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless pairing with めく."}
+{"text":"彼女はトマトめいた口調で答えた。","label":"incorrect","error_type":"unnatural","register":"polite","note":"めく does not attach to such a noun."}
+{"text":"彼は冗談めいた口調で話すました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すました is a broken form."}
+{"text":"彼女は謎めいた笑みを浮かべるでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"浮かべるでした is broken."}
+{"text":"最近、春めいてきて、桜が咲くいる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"咲くいる is broken."}

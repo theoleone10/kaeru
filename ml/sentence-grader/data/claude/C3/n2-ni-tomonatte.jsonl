@@ -1,0 +1,60 @@
+{"text": "私は昨日、友達に会うのに伴って、映画を見た。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Two personal one-off actions are not linked changes."}
+{"text": "朝ご飯を食べたのに伴って、歯を磨きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "One-off personal actions do not fit に伴って."}
+{"text": "今日は買い物に行くのに伴って、新しい靴を買う予定だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A personal plan is not a change in step."}
+{"text": "試験に合格するのに伴って、毎日勉強している。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Purpose, not a change that moves together."}
+{"text": "友達と会うのに伴い、ケーキを食べた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Two one-off actions; no changing relation."}
+{"text": "私は食事に伴って、財布を持って家を出た。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A personal action, not a change or event."}
+{"text": "ねえ、雨が降るのに伴って、コンビニ行こうよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff news-style phrase in a casual invitation."}
+{"text": "私の兄の友達の妹の成長に伴って、私の靴が大きくなった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd chain and link."}
+{"text": "息をするのに伴って、私は毎日生きている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd link between breathing and living."}
+{"text": "うちの猫の食事に伴い、私の昼ご飯が増えます。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd, stiff link."}
+{"text": "人口が増えるのに伴って、住宅が不足しているした。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "しているした is a doubled verb ending."}
+{"text": "技術の発展に伴って、仕事が変わてきた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "変わてきた is a broken て form."}
+{"text": "物価の上昇に伴い、生活は苦しいなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "苦しいなった is a broken い-adjective form."}
+{"text": "人口の減少に伴い、学校の数も減っている。", "label": "correct", "error_type": null, "register": "written", "note": "Two changes happening together."}
+{"text": "台風の接近に伴って、全便が欠航となります。", "label": "correct", "error_type": null, "register": "polite", "note": "A notice of cancellations."}
+{"text": "年を取るのに伴って、体力が落ちてきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb plus の before に伴って."}
+{"text": "技術の進歩に伴い、仕事の内容が変わった。", "label": "correct", "error_type": null, "register": "written", "note": "Progress changes the work."}
+{"text": "新しい駅の開業に伴って、周辺の地価が上がった。", "label": "correct", "error_type": null, "register": "written", "note": "An event and its effect."}
+{"text": "工事に伴う騒音について、お詫び申し上げます。", "label": "correct", "error_type": null, "register": "polite", "note": "に伴う before a noun."}
+{"text": "気温が下がるのに伴って、空気が乾燥してきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Changes move together."}
+{"text": "子どもの成長に伴って、服のサイズも変わる。", "label": "correct", "error_type": null, "register": "casual", "note": "Size changes as the child grows."}
+{"text": "円安に伴い、輸入品の値段が上がっている。", "label": "correct", "error_type": null, "register": "written", "note": "News-style linked changes."}
+{"text": "高齢化に伴う問題が、各地で深刻になっている。", "label": "correct", "error_type": null, "register": "written", "note": "Problems caused by ageing."}
+{"text": "組織の拡大に伴い、新しい部署が作られた。", "label": "correct", "error_type": null, "register": "written", "note": "Growth leads to new departments."}
+{"text": "インターネットの普及に伴って、生活が便利になった。", "label": "correct", "error_type": null, "register": "written", "note": "Spread of the internet changed life."}
+{"text": "法律の改正に伴い、手続きが変更されます。", "label": "correct", "error_type": null, "register": "polite", "note": "A law change alters procedures."}
+{"text": "都市の発展に伴って、緑が少なくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Development reduces greenery."}
+{"text": "事故に伴う渋滞で、バスが大幅に遅れている。", "label": "correct", "error_type": null, "register": "polite", "note": "Traffic jam resulting from an accident."}
+{"text": "季節が変わるのに伴って、街の雰囲気も変わる。", "label": "correct", "error_type": null, "register": "casual", "note": "Town mood changes with seasons."}
+{"text": "会社の合併に伴い、社名が変更されました。", "label": "correct", "error_type": null, "register": "polite", "note": "A merger led to a new name."}
+{"text": "景気の回復に伴って、求人も増えてきた。", "label": "correct", "error_type": null, "register": "written", "note": "Recovery and job offers rise together."}
+{"text": "地震に伴う火災の危険が、高まっている。", "label": "correct", "error_type": null, "register": "written", "note": "Fire risk linked to quakes."}
+{"text": "人口が増えるのに伴って、ごみの量も増えた。", "label": "correct", "error_type": null, "register": "casual", "note": "Waste grows with population."}
+{"text": "店の移転に伴い、営業時間を変更いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "A notice of changed hours."}
+{"text": "時代の変化に伴って、働き方も多様になった。", "label": "correct", "error_type": null, "register": "written", "note": "Work styles change with the times."}
+{"text": "学校の統合に伴い、通学路が変わりました。", "label": "correct", "error_type": null, "register": "polite", "note": "A merger changed school routes."}
+{"text": "物価の上昇に伴って、人々の生活が苦しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Rising prices strain lives."}
+{"text": "海外進出に伴い、英語が話せる社員が必要になった。", "label": "correct", "error_type": null, "register": "written", "note": "Expansion creates new needs."}
+{"text": "開発が進むのに伴って、森が減っていった。", "label": "correct", "error_type": null, "register": "casual", "note": "Forests shrink as development goes on."}
+{"text": "雨が強まるのに伴い、川の水位が上がった。", "label": "correct", "error_type": null, "register": "written", "note": "Water rises with rain."}
+{"text": "規制の緩和に伴って、新しい会社が増えている。", "label": "correct", "error_type": null, "register": "written", "note": "Deregulation brings new firms."}
+{"text": "昇進に伴い、仕事の責任も重くなった。", "label": "correct", "error_type": null, "register": "casual", "note": "Promotion brings responsibility."}
+{"text": "気候の変化に伴う被害が、年々広がっている。", "label": "correct", "error_type": null, "register": "written", "note": "Damage linked to climate change."}
+{"text": "システムの更新に伴って、一時的に利用できません。", "label": "correct", "error_type": null, "register": "polite", "note": "A service notice."}
+{"text": "人口の集中に伴い、住宅問題が起きている。", "label": "correct", "error_type": null, "register": "written", "note": "Concentration causes housing issues."}
+{"text": "経済の成長に伴って、国民の収入が増えた。", "label": "correct", "error_type": null, "register": "written", "note": "Growth and incomes rise together."}
+{"text": "結婚に伴う手続きは、市役所で行います。", "label": "correct", "error_type": null, "register": "polite", "note": "Procedures that come with marriage."}
+{"text": "年末が近づくのに伴って、街がにぎやかになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Town gets lively as year-end nears."}
+{"text": "需要の増加に伴い、工場の生産量が増えた。", "label": "correct", "error_type": null, "register": "written", "note": "Demand and output rise together."}
+{"text": "研究が進むのに伴って、新しい事実が分かってきた。", "label": "correct", "error_type": null, "register": "written", "note": "Findings emerge as research proceeds."}
+{"text": "規則の変更に伴い、書類の形式が新しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Rule change alters forms."}
+{"text": "道路の整備に伴って、観光客が増えている。", "label": "correct", "error_type": null, "register": "casual", "note": "Better roads bring tourists."}
+{"text": "国際化に伴い、外国語教育が重視されている。", "label": "correct", "error_type": null, "register": "written", "note": "Globalisation raises language education."}
+{"text": "退職に伴う手続きについて、ご案内します。", "label": "correct", "error_type": null, "register": "polite", "note": "Procedures that come with retirement."}
+{"text": "洪水に伴う被害の調査が始まった。", "label": "correct", "error_type": null, "register": "written", "note": "A survey of flood damage."}
+{"text": "都市の拡大に伴い、交通量が大きく増えた。", "label": "correct", "error_type": null, "register": "written", "note": "Traffic rises with city growth."}
+{"text": "景気が悪くなるのに伴って、客足も遠のいた。", "label": "correct", "error_type": null, "register": "casual", "note": "Customers drop with the economy."}
+{"text": "病気の悪化に伴い、入院が必要になった。", "label": "correct", "error_type": null, "register": "polite", "note": "Worsening illness requires admission."}
+{"text": "制度の見直しに伴って、料金が改定されます。", "label": "correct", "error_type": null, "register": "polite", "note": "Fees change with the system review."}
+{"text": "外国人観光客の増加に伴い、案内表示が多言語になった。", "label": "correct", "error_type": null, "register": "written", "note": "More tourists lead to multilingual signs."}

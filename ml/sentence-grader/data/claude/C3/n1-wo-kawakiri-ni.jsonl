@@ -1,0 +1,68 @@
+{"text": "母の誕生日を皮切りに、私は一度だけ花を贈った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "を皮切りに needs a series; 一度だけ means a single event."}
+{"text": "最後の試合を皮切りに、選手は引退した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A final game is an end, not the start of a series."}
+{"text": "駅前の店を皮切りに、この町には店が一つしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "を皮切りに implies spreading; only one shop contradicts it."}
+{"text": "東京公演を皮切りに、ツアーは東京だけで終わった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A series starting in Tokyo cannot end in Tokyo only."}
+{"text": "私は朝ご飯を皮切りに、今日は何も食べなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "を皮切りに needs follow-up events, not a single meal."}
+{"text": "来月の発売を皮切りに、先月から店を増やしている。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The follow-up cannot come before the starting event."}
+{"text": "ねえ、おやつを皮切りに、今日の晩ごはんもカレーにしようよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff を皮切りに for a snack in casual chat."}
+{"text": "彼は靴下を皮切りに、右足の靴を履いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd: dressing steps are not a spreading series."}
+{"text": "部屋のドアを皮切りとして、私は家の中に入った。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly grand phrasing for walking in a door."}
+{"text": "私は今朝、牛乳を皮切りに、パンを食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Not a natural use for a small breakfast order."}
+{"text": "京都を皮切りに、全国で店が開くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "開くました is a broken polite form."}
+{"text": "彼の発言を皮切りに、意見が次々と出るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出るた is a broken past form."}
+{"text": "大阪を皮切りに、店が全国に広げった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "広げった mixes forms; should be 広がった."}
+{"text": "ロンドンを皮切りに、バンドは世界中を回った。", "label": "correct", "error_type": null, "register": "polite", "note": "A world tour starting in London."}
+{"text": "大阪の一号店を皮切りに、店は全国に広がった。", "label": "correct", "error_type": null, "register": "written", "note": "First shop in Osaka, then nationwide."}
+{"text": "客の苦情を皮切りに、次々と不満の声が上がった。", "label": "correct", "error_type": null, "register": "written", "note": "One complaint, then many more."}
+{"text": "春の新製品を皮切りに、新しいシリーズが発売される。", "label": "correct", "error_type": null, "register": "written", "note": "Launch of a series."}
+{"text": "来週の札幌公演を皮切りに、各地で講演会を開きます。", "label": "correct", "error_type": null, "register": "polite", "note": "Series of lectures starting in Sapporo."}
+{"text": "この映画の成功を皮切りに、彼は有名になった。", "label": "correct", "error_type": null, "register": "casual", "note": "Success led to further fame."}
+{"text": "先生の質問を皮切りに、話し合いが活発になった。", "label": "correct", "error_type": null, "register": "polite", "note": "Discussion grew from one question."}
+{"text": "東京を皮切りとして、全国で展覧会を開く予定だ。", "label": "correct", "error_type": null, "register": "written", "note": "を皮切りとして variant."}
+{"text": "開会式を皮切りにして、三日間の祭りが始まった。", "label": "correct", "error_type": null, "register": "written", "note": "を皮切りにして variant."}
+{"text": "彼の優勝を皮切りに、日本選手が次々と勝った。", "label": "correct", "error_type": null, "register": "written", "note": "One win, then more."}
+{"text": "この町の工場を皮切りに、産業が発展していった。", "label": "correct", "error_type": null, "register": "written", "note": "Industry developed starting with one factory."}
+{"text": "午前の会議を皮切りに、今日は忙しい一日になった。", "label": "correct", "error_type": null, "register": "casual", "note": "The meeting started a busy series."}
+{"text": "あの歌手の新曲を皮切りに、昔の曲もまた流行している。", "label": "correct", "error_type": null, "register": "casual", "note": "A trend spreading from one song."}
+{"text": "韓国を皮切りに、アジアの国々でも販売が始まった。", "label": "correct", "error_type": null, "register": "written", "note": "Sales began in Korea, then other countries."}
+{"text": "彼の退職を皮切りに、優秀な社員が次々と辞めた。", "label": "correct", "error_type": null, "register": "written", "note": "A bad series is possible with clear follow-ups."}
+{"text": "新宿の店を皮切りに、都内に三店舗を出す計画です。", "label": "correct", "error_type": null, "register": "polite", "note": "Opening plan starting with Shinjuku."}
+{"text": "二月の大雪を皮切りに、今年は異常な天気が続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Heavy snow began a run of odd weather."}
+{"text": "私の発表を皮切りに、みんなが自分の意見を話した。", "label": "correct", "error_type": null, "register": "polite", "note": "Everyone spoke after my talk."}
+{"text": "第一回大会を皮切りに、毎年大会が開かれている。", "label": "correct", "error_type": null, "register": "written", "note": "Annual tournaments starting with the first."}
+{"text": "この一曲を皮切りに、ライブは二時間続いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Concert started with one song."}
+{"text": "福岡を皮切りに、桜の花が次々と咲き始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Blossoms started in Fukuoka."}
+{"text": "昨年の新店舗を皮切りに、会社は海外へ進出した。", "label": "correct", "error_type": null, "register": "written", "note": "Expansion began with one shop."}
+{"text": "市長の挨拶を皮切りに、式典は静かに進んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Ceremony began with the mayor's speech."}
+{"text": "あの事件を皮切りに、各地で似た事件が相次いだ。", "label": "correct", "error_type": null, "register": "written", "note": "Similar incidents followed one case."}
+{"text": "新人の発言を皮切りに、会議で自由な意見が増えた。", "label": "correct", "error_type": null, "register": "written", "note": "More opinions followed one remark."}
+{"text": "この大会を皮切りに、彼女は世界で戦うことになる。", "label": "correct", "error_type": null, "register": "written", "note": "Starting point of her world career."}
+{"text": "沖縄を皮切りに、梅雨入りが各地で発表された。", "label": "correct", "error_type": null, "register": "written", "note": "Rainy season announced region after region."}
+{"text": "夏のイベントを皮切りに、地域の活動が盛んになった。", "label": "correct", "error_type": null, "register": "written", "note": "Activities grew from one event."}
+{"text": "ネットの書き込みを皮切りに、批判が広がっていった。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism spread from one post."}
+{"text": "オーストラリアを皮切りに、海外ツアーが始まる。", "label": "correct", "error_type": null, "register": "casual", "note": "Overseas tour starting in Australia."}
+{"text": "九月の入学式を皮切りに、学校行事が続く。", "label": "correct", "error_type": null, "register": "polite", "note": "School events follow the ceremony."}
+{"text": "彼の一言を皮切りに、場の空気が変わっていった。", "label": "correct", "error_type": null, "register": "written", "note": "The mood shifted from one remark."}
+{"text": "名古屋の工場を皮切りに、新しい機械が導入された。", "label": "correct", "error_type": null, "register": "written", "note": "New machines introduced site by site."}
+{"text": "初日の公演を皮切りに、劇団は半年間各地を回る。", "label": "correct", "error_type": null, "register": "written", "note": "Troupe tours for half a year."}
+{"text": "この会議を皮切りに、来月も話し合いが続きます。", "label": "correct", "error_type": null, "register": "polite", "note": "Talks continue after this meeting."}
+{"text": "子ども向けの本を皮切りに、彼は多くの本を書いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Many books followed the first."}
+{"text": "ある小さな店を皮切りに、このパンは全国で売れた。", "label": "correct", "error_type": null, "register": "casual", "note": "Spread from one shop."}
+{"text": "三月の発表会を皮切りに、新人たちが活躍し始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Rookies began to shine from the first showing."}
+{"text": "彼女の挑戦を皮切りに、多くの女性が後に続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Many women followed her challenge."}
+{"text": "試験販売を皮切りに、商品は少しずつ店に並んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Gradual rollout from a trial."}
+{"text": "地元のテレビ出演を皮切りに、彼の人気が高まった。", "label": "correct", "error_type": null, "register": "written", "note": "Popularity grew from one appearance."}
+{"text": "この工事を皮切りに、町の整備が進められる。", "label": "correct", "error_type": null, "register": "written", "note": "Town improvements start with this work."}
+{"text": "一人の寄付を皮切りに、たくさんの人が協力した。", "label": "correct", "error_type": null, "register": "polite", "note": "One donor, then many helped."}
+{"text": "リーグ戦の初戦を皮切りに、十試合が行われる。", "label": "correct", "error_type": null, "register": "written", "note": "Ten matches starting from the opener."}
+{"text": "彼の成功を皮切りとして、同じ道を目指す人が増えた。", "label": "correct", "error_type": null, "register": "written", "note": "More people followed his path."}
+{"text": "新しい店のオープンを皮切りに、駅前が賑やかになった。", "label": "correct", "error_type": null, "register": "casual", "note": "The station area grew lively."}
+{"text": "ソウルを皮切りに、公演は五都市で行われる。", "label": "correct", "error_type": null, "register": "polite", "note": "Concerts in five cities, starting with Seoul."}
+{"text": "この小さな実験を皮切りに、研究が大きく進んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Research advanced from one experiment."}
+{"text": "年明けのセールを皮切りに、各店が値下げを始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Shops followed the first sale."}
+{"text": "最初の一人の成功を皮切りに、弟子たちも続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Disciples followed the first success."}
+{"text": "札幌の雪まつりを皮切りに、冬の催しが各地で始まる。", "label": "correct", "error_type": null, "register": "written", "note": "Winter events start with Sapporo."}
+{"text": "あの人の笑い声を皮切りに、教室中が笑いに包まれた。", "label": "correct", "error_type": null, "register": "written", "note": "Laughter spread from one person."}
+{"text": "社長の改革を皮切りに、古い制度が見直されていった。", "label": "correct", "error_type": null, "register": "written", "note": "Old rules reviewed one after another."}
+{"text": "バスの運転手の一言を皮切りに、乗客が話し始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Passengers started talking after a remark."}
+{"text": "最初の一軒を皮切りに、村の家が次々と建て替えられた。", "label": "correct", "error_type": null, "register": "written", "note": "Houses rebuilt one after another."}
