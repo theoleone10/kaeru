@@ -1,0 +1,13 @@
+{"text":"私は今朝、パンを食べたとは限りません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Own known action; not necessarily makes no sense."}
+{"text":"一たす一は、いつも二とは限らない。","label":"incorrect","error_type":"meaning","register":"casual","note":"A fixed fact cannot be only sometimes true."}
+{"text":"太陽は毎朝、東からのぼるとは限らない。","label":"incorrect","error_type":"meaning","register":"casual","note":"A universal fact; not necessarily is odd."}
+{"text":"雨が降っているのだから、道がぬれているとは限らない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Obvious result; hedging contradicts it."}
+{"text":"金魚は魚の仲間なので、動物とは限りません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fish are always animals; contradiction."}
+{"text":"ここは日本だから、日本の国とは限らないよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts itself."}
+{"text":"私の姉の友達の先生の車が、高いとは限らない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain of possessives."}
+{"text":"人間はみんな人間とは限らないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular, odd claim."}
+{"text":"水は水であるとは限りません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautology made odd."}
+{"text":"毎日朝が来るからといって、毎日夜が来るとは限らない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Strange scenario."}
+{"text":"有名な映画が面白いとは限らないので、いつも見に行きる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行きる is a broken verb form."}
+{"text":"スポーツが得意な人が、教えるが上手とは限りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"教えるが上手: broken nominalization."}
+{"text":"頭がいい人が、親切なとは限りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"親切なとは: な cannot precede と; should be 親切だとは."}

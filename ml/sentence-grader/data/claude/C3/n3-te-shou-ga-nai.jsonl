@@ -1,0 +1,13 @@
+{"text":"毎朝七時に起きてしょうがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"昨日、図書館で本を借りてたまらない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"この電車は八時に出発してたまらない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"日曜日は、母が料理を作ってしょうがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"富士山は日本で一番高くてしょうがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"この机は四角くてたまりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Describes no strong feeling; てしょうがない needs an intense feeling."}
+{"text":"私の母の姉の友達の犬が好きでたまりません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but nobody feels or says this."}
+{"text":"トイレの水が飲みたくてたまらない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but nobody feels or says this."}
+{"text":"空気を吸いたくてしょうがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but nobody feels or says this."}
+{"text":"石を食べたくてしょうがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but nobody feels or says this."}
+{"text":"友達に会いたくてたまらないから、毎日電話するます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle or verb form elsewhere; target is fine."}
+{"text":"お腹を空いてたまりません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle or verb form elsewhere; target is fine."}
+{"text":"今日は寒くてしょうがないで、早く帰りたいません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"帰りたいません is a broken negative; target is fine."}

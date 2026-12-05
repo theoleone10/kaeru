@@ -1,0 +1,12 @@
+{"text":"魚が好きなわけではないので、毎日の食事は魚だけです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Partial denial contradicts the rest."}
+{"text":"疲れているわけじゃないから、すぐに寝たい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Not tired, so wanting to sleep is illogical use."}
+{"text":"お金がないわけじゃないから、ご飯が買えない。","label":"incorrect","error_type":"meaning","register":"casual","note":"No-money denial does not explain being unable to buy."}
+{"text":"雨が降っているわけじゃないから、かさをさして出かける。","label":"incorrect","error_type":"meaning","register":"casual","note":"Denying rain does not give a reason for an umbrella."}
+{"text":"私の母の姉の夫の友達が、犬が好きなわけではない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain of possessives."}
+{"text":"私は、今日が月曜日ではないわけではありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Double negative nobody says."}
+{"text":"毎日息をしているわけじゃないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd claim built from a template."}
+{"text":"私は朝ごはんを口から食べるわけではないです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd: no one assumes otherwise."}
+{"text":"勉強が嫌いなわけではないですが、宿題を忘れでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"忘れでした is a broken form."}
+{"text":"全員が賛成したわけではないので、満場一致で決まりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Not all agreed contradicts unanimous."}
+{"text":"毎日泳ぐわけではありませんが、一日も休まず泳ぎます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradicts the partial denial."}
+{"text":"嫌いなわけではありませんが、あまり食べますない。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べますない is a broken negative."}

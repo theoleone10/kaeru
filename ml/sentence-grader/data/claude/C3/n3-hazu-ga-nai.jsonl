@@ -1,0 +1,13 @@
+{"text":"一生けんめい勉強したのだから、合格するはずがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"No-way contradicts the evidence."}
+{"text":"彼は毎日練習している選手だから、上手なはずがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Evidence points the other way."}
+{"text":"今日はお正月ですから、会社が休みのはずがありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Holiday makes closure expected, not impossible."}
+{"text":"彼女は医者だから、病気にくわしいはずがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Being a doctor supports knowing, not denying."}
+{"text":"雨が降っているから、道がぬれているはずがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Rain makes wet roads expected."}
+{"text":"昨日から何も食べていないから、お腹がすいているはずがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Fasting makes hunger expected."}
+{"text":"私の父の弟の友達の犬が、ひとりで家へ帰るはずがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain of possessives."}
+{"text":"魚が空を飛んで、私の家に来るはずがありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd template scenario."}
+{"text":"私の左足が、私の右足をおいこすはずがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd, nobody says this."}
+{"text":"地球が毎日、私のために回っているはずがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Strange, forced scenario."}
+{"text":"注意深い友達が、会議を忘れたしまうはずがない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"忘れたしまう is a broken form."}
+{"text":"安い時計が、本物金のはずがありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"本物金: missing の between nouns."}
+{"text":"土曜日に店が閉まりているはずがない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"閉まりている is a broken form."}

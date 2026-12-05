@@ -1,0 +1,13 @@
+{"text":"明日の会議には必ず出席しても構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"危ないので、ここには絶対に入っても構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"薬は一日三回、必ず飲んでも構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"宿題は毎日必ずやっても構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"とても楽しくても構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"彼の作った料理は本当においしくても構いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ても構わない grants permission; it cannot state an obligation or evaluation."}
+{"text":"パンの代わりに石を食べても構いません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd permission."}
+{"text":"私の頭の上で踊っても構いませんよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd permission."}
+{"text":"天気がよければ、空を歩いても構いません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd permission."}
+{"text":"日本の首都の東京の大きい駅の近くの店で食べても構わない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd permission."}
+{"text":"この部屋に使っても構いません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle or verb form elsewhere; target is fine."}
+{"text":"ここを座っても構いませんよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle or verb form elsewhere; target is fine."}
+{"text":"来なくても構いませんので、ゆっくり休むでください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle or verb form elsewhere; target is fine."}
