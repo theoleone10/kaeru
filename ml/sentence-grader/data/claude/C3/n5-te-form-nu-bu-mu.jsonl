@@ -1,0 +1,13 @@
+{"text":"本を読んで、一ページも読みませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Read and read nothing: contradiction."}
+{"text":"公園で遊んで、ずっと家にいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Played in the park yet stayed home."}
+{"text":"薬を飲んで、何も飲みませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Drank medicine yet drank nothing."}
+{"text":"友だちを呼んで、だれも呼びませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Called a friend yet called nobody."}
+{"text":"昨日は一日中休んで、朝から晩まで働いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Rested all day yet worked all day."}
+{"text":"友だちと並んで、一人で立っていました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Stood with a friend yet alone."}
+{"text":"水を飲んで、水を飲んで、水を飲んで、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless repetition of drinking."}
+{"text":"毎日、遊んで、読んで、飲んで、休んで、遊んで、読みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless chain of verbs."}
+{"text":"ペンを読んで、ノートを飲んで、休みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Verbs do not fit objects; absurd."}
+{"text":"毎朝、空を飲んで、雲を読んで、学校へ行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd objects for these verbs."}
+{"text":"ジュースを飲んで、宿題をしますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しますた is a broken ending; 飲んで is fine."}
+{"text":"友だちを呼んで、一緒にご飯を食べるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるます is a broken verb form."}
+{"text":"夜に本を読んで、すぐ眠るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"眠るました is a broken verb form; 読んで is fine."}

@@ -1,0 +1,13 @@
+{"text":"日本へ行くのに、毎日貯金しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"General purpose with a deliberate act needs ために."}
+{"text":"大学に入るのに、毎日勉強しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"のに purpose pairs with 使う／かかる／必要, not study."}
+{"text":"家を買うのに、毎月アルバイトをしています。","label":"incorrect","error_type":"meaning","register":"polite","note":"General purpose here needs ために."}
+{"text":"医者になるのに、毎晩図書館へ行っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"のに purpose needs use, cost or time words."}
+{"text":"地図は道を忘れるのに便利です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Handy for forgetting the way is the wrong meaning."}
+{"text":"この道具は友達を作るのに、毎日掃除しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"The purpose のに does not fit this predicate."}
+{"text":"このナイフはナイフを切るのに使います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautological, nobody says it."}
+{"text":"見るのに、目が必要です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Obvious and silly statement."}
+{"text":"歩くのに、足を使います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurdly obvious; nobody says it."}
+{"text":"ペンで書くのに、ペンを使います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Circular, odd sentence."}
+{"text":"漢字を調べるのに便利だです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"便利だです is ungrammatical."}
+{"text":"このはさみは紙を切るのに使うます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"使うます is a broken ます form."}
+{"text":"会社へ行くのに四十分かかっます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"かかっます is a broken ます form."}

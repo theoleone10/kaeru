@@ -1,0 +1,100 @@
+{"id":"t149356#n3-ni-chigainai~connection:2","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に違いない; connection fits."}
+{"id":"t194301#n4-te-kure~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てくれ; connection fits."}
+{"id":"t188156#n5-n-desu~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜んです; connection fits."}
+{"id":"k-n1-ni-soku-shite-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に即して; connection fits."}
+{"id":"k-n5-ta-form-2~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜た (plain past); connection fits."}
+{"id":"t9683905#n3-jan~register:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜じゃん; register fits."}
+{"id":"t200691#n3-temo-kamawanai~particle:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ても構わない; particle fits."}
+{"id":"t141068#n3-ni-tsuite~drop:0","really_wrong":false,"error_type_ok":false,"note":"Sentence is fine; nothing broken."}
+{"id":"k-n2-ni-tomonatte-3~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に伴って; connection fits."}
+{"id":"t11851961#n4-te-miru~drop:5","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てみる; connection fits."}
+{"id":"t184337#n1-to-iedomo~connection:0","really_wrong":true,"error_type_ok":false,"note":"とはいえない, not とはいえ; loose match."}
+{"id":"t228296#n3-to-wa-kagiranai~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜とは限らない; connection fits."}
+{"id":"t170610#n5-masen~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken Verb-ません; connection fits."}
+{"id":"t11014989#n2-ni-kagirazu~lookalike:0","really_wrong":false,"error_type_ok":false,"note":"に限り reads fine; only meaning shifts."}
+{"id":"k-n3-ippou-da-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜一方だ; connection fits."}
+{"id":"t152797#n5-te-form-nu-bu-mu~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Broken て-form: ぬ・ぶ・む → んで; connection fits."}
+{"id":"t217445#n4-darou~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜だろう; connection fits."}
+{"id":"k-n5-na-adjectives-1~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken な-adjectives; connection fits."}
+{"id":"t230731#n4-kamo-shirenai~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜かもしれない; connection fits."}
+{"id":"k-n2-to-iu-mono-da-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜というものだ／〜というものではない; connection fits."}
+{"id":"t190552#n2-kanenai~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜かねない; connection fits."}
+{"id":"t3507341#n2-mono-ka~connection:0","really_wrong":false,"error_type_ok":false,"note":"ますもんか is attested polite usage."}
+{"id":"k-n1-no-itari-1~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜の至り; connection fits."}
+{"id":"t115744#n3-hazu-ga-nai~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜はずがない; connection fits."}
+{"id":"t93049#n3-you-to-suru~drop:7","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ようとする; connection fits."}
+{"id":"t216692#n5-no-nominalizer~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜のが好き／上手; connection fits."}
+{"id":"t144166#n2-ni-motozuite~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に基づいて／〜に沿って; connection fits."}
+{"id":"t112814#n2-mono-no~connection:0","really_wrong":true,"error_type_ok":false,"note":"ものの言い方 is a noun, not ものの; loose."}
+{"id":"t156172#n4-te-miru~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てみる; connection fits."}
+{"id":"k-n1-to-areba-2~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜とあれば; connection fits."}
+{"id":"t222983#n4-te-miru~drop:6","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てみる; connection fits."}
+{"id":"t8002486#n2-nuki-de~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜抜きで／〜抜きにして; connection fits."}
+{"id":"t162713#n3-ni-yoru-to~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜によると; lookalike fits."}
+{"id":"k-n1-kirai-ga-aru-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜きらいがある; connection fits."}
+{"id":"t11005045#n2-nagara-although~connection:0","really_wrong":true,"error_type_ok":false,"note":"Simultaneous ながら, not 'although'; loose match."}
+{"id":"k-n1-tomo-arou-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ともあろう; connection fits."}
+{"id":"t91995#n1-to-mo-naku~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ともなく／〜ともなしに; lookalike fits."}
+{"id":"t10586023#n4-te-shimau~lookalike:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てしまう; connection fits."}
+{"id":"t185551#n2-kara-to-itte~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜からといって; connection fits."}
+{"id":"t114186#n4-node~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ので; connection fits."}
+{"id":"t11211792#n5-dochira~particle:0","really_wrong":false,"error_type_ok":false,"note":"へ for direction is fine."}
+{"id":"k-n2-nuku-3~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜抜く; connection fits."}
+{"id":"k-n1-kiwamarinai-4~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜極まりない／〜極まる; connection fits."}
+{"id":"k-n2-kara-koso-1~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜からこそ; lookalike fits."}
+{"id":"t8580420#n4-te-miru~drop:6","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てみる; connection fits."}
+{"id":"k-n1-beku-4~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜べく; connection fits."}
+{"id":"t200629#n2-ge~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜げ; connection fits."}
+{"id":"t168826#n1-n-bakari~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜んばかり(に); connection fits."}
+{"id":"t88355#n2-nagara-although~connection:0","really_wrong":true,"error_type_ok":false,"note":"生まれながらに is ながらに, not ながら(も)."}
+{"id":"t96692#n5-te-form-ku-gu~lookalike:2","really_wrong":true,"error_type_ok":true,"note":"Broken て-form: く → いて, ぐ → いで; connection fits."}
+{"id":"t170832#n4-te-morau~drop:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てもらう; connection fits."}
+{"id":"t204081#n3-kurai-degree~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜くらい／〜ぐらい (degree); connection fits."}
+{"id":"t112687#n2-dokoro-ka~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜どころか; connection fits."}
+{"id":"t9489089#n4-te-kudasaimasenka~drop:2","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てくださいませんか／〜ていただけませんか; connection fits."}
+{"id":"k-n3-koso-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜こそ; connection fits."}
+{"id":"t176247#n5-dake~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken だけ; lookalike fits."}
+{"id":"t3169521#n5-te-form-u-tsu-ru~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken て-form: う・つ・る → って; connection fits."}
+{"id":"t2227528#n5-da~register:0","really_wrong":true,"error_type_ok":true,"note":"Broken だ (plain です); register fits."}
+{"id":"t9755636#n3-jan~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜じゃん; connection fits."}
+{"id":"t9106975#n3-dake-de-naku~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜だけでなく; connection fits."}
+{"id":"k-n1-ni-koshita-koto-wa-nai-3~connection:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に越したことはない; connection fits."}
+{"id":"t95620#n5-question-word-ka~lookalike:2","really_wrong":true,"error_type_ok":true,"note":"Broken 何か／だれか／どこか; lookalike fits."}
+{"id":"t208453#n5-kono-sono-ano~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Broken この／その／あの／どの; lookalike fits."}
+{"id":"t9729079#n3-ppoi~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜っぽい; connection fits."}
+{"id":"t114188#n2-ni-mo-kakawarazu~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜にもかかわらず; lookalike fits."}
+{"id":"t178479#n4-te-oku~drop:5","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ておく; connection fits."}
+{"id":"t164353#n5-masen~drop:1","really_wrong":true,"error_type_ok":true,"note":"Broken Verb-ません; connection fits."}
+{"id":"k-n4-sa-particle-3~register:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜さ (sentence-ending / filler); register fits."}
+{"id":"k-n1-mono-wo-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ものを; connection fits."}
+{"id":"t191550#n2-ni-shiro~connection:0","really_wrong":true,"error_type_ok":false,"note":"にせよ is imperative of する here; loose."}
+{"id":"t9735032#n2-nomi~connection:0","really_wrong":true,"error_type_ok":false,"note":"の+みたい, not のみ; loose match."}
+{"id":"t10541586#n1-dani~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜だに; connection fits."}
+{"id":"k-n1-ni-itatte-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に至って／〜に至るまで; connection fits."}
+{"id":"t11935612#n1-to-iedomo~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜といえども／〜とはいえ; lookalike fits."}
+{"id":"t12022858#n4-te-kureru~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てくれる; connection fits."}
+{"id":"t91444#n2-ka-no-you-ni~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜かのように; connection fits."}
+{"id":"k-n1-ni-koshita-koto-wa-nai-2~connection:2","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に越したことはない; connection fits."}
+{"id":"t174095#n2-wo-megutte~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜をめぐって; connection fits."}
+{"id":"t76047#n3-ippou-da~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜一方だ; connection fits."}
+{"id":"t223914#n4-te-iku-kuru~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ていく／〜てくる; connection fits."}
+{"id":"t83789#n2-dokoro-ka~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜どころか; connection fits."}
+{"id":"k-n3-wari-ni-2~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜わりに; connection fits."}
+{"id":"t173087#n2-wo-megutte~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜をめぐって; connection fits."}
+{"id":"t94648#n5-kore-sore-are~lookalike:2","really_wrong":true,"error_type_ok":true,"note":"Broken これ／それ／あれ／どれ; lookalike fits."}
+{"id":"t193022#n3-kara-ni-wa~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜からには; connection fits."}
+{"id":"t235187#n5-masenka~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ませんか; connection fits."}
+{"id":"t10094128#n3-te-shou-ga-nai~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てしょうがない／〜てたまらない; connection fits."}
+{"id":"t5845189#n5-question-word-ka~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Broken 何か／だれか／どこか; lookalike fits."}
+{"id":"t104076#n3-gimi~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜気味; connection fits."}
+{"id":"k-n5-koto-ga-dekiru-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ことができる; connection fits."}
+{"id":"t184753#n2-te-hajimete~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てはじめて; connection fits."}
+{"id":"k-n2-mono-nara-3~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ものなら; connection fits."}
+{"id":"k-n1-majiki-2~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜まじき; connection fits."}
+{"id":"t81532#n4-rashii~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜らしい; connection fits."}
+{"id":"t8606821#n4-te-morau~drop:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てもらう; connection fits."}
+{"id":"t11027385#n2-amari~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜あまり(に); connection fits."}
+{"id":"t76001#n2-mono-ga-aru~connection:0","really_wrong":true,"error_type_ok":false,"note":"というもの 'thing called', not ものがある; loose."}
+{"id":"t83218#n4-te-iku-kuru~drop:6","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ていく／〜てくる; connection fits."}
+{"id":"t235267#n2-te-hajimete~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てはじめて; connection fits."}
+{"id":"t8748068#n1-gatera~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜がてら; connection fits."}

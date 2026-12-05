@@ -1,0 +1,13 @@
+{"text": "試験に落ちたと思うので、合格しました。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Thinking you failed does not explain passing."}
+{"text": "私は肉が嫌いだと思いますから、毎日たくさん食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Dislike contradicts eating a lot."}
+{"text": "彼はもう帰ったと思うので、まだ教室にいます。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradiction: gone home yet still in class."}
+{"text": "冬は寒いと思うので、夏にスキーに行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reason does not match the action."}
+{"text": "明日は雨が降ると思うので、傘を持たずに出かけます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Expecting rain does not lead to leaving umbrella."}
+{"text": "この店はおいしいと思うので、二度と来ません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Good opinion contradicts never returning."}
+{"text": "私は日本人だと思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody hedges about their own nationality."}
+{"text": "二たす二は四だと思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Math fact stated as a guess."}
+{"text": "今、私はここにいると思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd hedge about obvious fact."}
+{"text": "自分の名前は田中だと思う。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Hedging about own name is odd."}
+{"text": "この映画はおもしろいと思いますが、友達は見るません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るません is a broken negative."}
+{"text": "明日は雨が降ると思います、傘を持ちてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "持ちて is not a て form."}
+{"text": "彼はもう帰ったと思いますが、さっきまで教室にいるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いるました is a broken past."}

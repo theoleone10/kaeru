@@ -1,0 +1,13 @@
+{"text": "私は泳げませんから、毎日プールで泳げます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: cannot swim, yet can."}
+{"text": "漢字がぜんぜん読めますから、この手紙はわかりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Can read, yet does not understand."}
+{"text": "車がないので、どこへでも行けます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No car contradicts going anywhere."}
+{"text": "ここは禁煙ですから、たばこが吸えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No smoking, yet can smoke."}
+{"text": "私は納豆が大好きなので、納豆が食べられません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Loves it, yet cannot eat."}
+{"text": "ドアが閉まっているので、教室に入れます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Closed door contradicts being able to enter."}
+{"text": "私は自分の名前が書けます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Trivial ability for an adult."}
+{"text": "私は口でご飯が食べられます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious, odd to state."}
+{"text": "私の父の弟の友達の車は、私が運転できます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "私は一日に二十四時間、息が吸えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd claim."}
+{"text": "私は漢字が書けますが、ひらがなは読むません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むません is broken."}
+{"text": "昨日は、とても忙しいくて、映画が見に行けませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忙しいくて is a broken te-form."}
+{"text": "私は泳げますが、妹は水がこわいで、泳げません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "こわいで is wrong after い-adjective."}

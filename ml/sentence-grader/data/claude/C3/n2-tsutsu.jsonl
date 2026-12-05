@@ -1,0 +1,13 @@
+{"text": "母が台所で料理しつつ、父は居間でテレビを見た。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Both actions need the same subject."}
+{"text": "健康に良いと知りつつ、毎日運動している。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No contrast: exercising is the expected result."}
+{"text": "勉強しようと思いつつ、すぐに勉強を始めた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No contrast: the intention was simply carried out."}
+{"text": "うそだと知りつつも、彼の話を信じなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Disbelieving a known lie has no contrast."}
+{"text": "友人に長い手紙を書きつつ、ぐっすり眠っていた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Can't write while fast asleep."}
+{"text": "無駄だと知りつつも、やらないことに決めた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Not doing a useless thing has no contrast."}
+{"text": "ママ、お菓子食べつつテレビ見ていい？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Literary つつ is odd from a child."}
+{"text": "息をしつつ、鼻から空気を吸って生きている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Redundant and absurd."}
+{"text": "父の弟の友達の妻の話を聞きつつ、茶を口に入れた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Possessive chain and odd phrase for drinking."}
+{"text": "足を動かしつつ、二本の足を交互に出して駅へ行った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd description of walking."}
+{"text": "体に悪いと知りつつ、毎日お酒を飲むてしまう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "飲むて should be 飲んで."}
+{"text": "音楽を楽しみつつ、静かの道を歩いた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "静かの道 should be 静かな道."}
+{"text": "申し訳ないと思いつつも、彼の頼みを断るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "断るた should be 断った."}

@@ -1,0 +1,13 @@
+{"text": "私はジョンさんです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Never add さん to your own name."}
+{"text": "社長の山田ちゃんは、会議に来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ちゃん is too familiar for a company president."}
+{"text": "私の弟さんは、五歳です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Don't use さん for your own brother."}
+{"text": "先生に「田中ちゃん、宿題を見てください」と言いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ちゃん for a teacher is too familiar."}
+{"text": "友だちの山田様は、いつも一緒に遊びます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "様 is for customers, not casual friends."}
+{"text": "母は私に「あなたは太郎様です」と言いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "様 for one's own child is wrong."}
+{"text": "田中さんさんは会社員です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Doubled suffix; nobody says it."}
+{"text": "田中さん様は医者です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Two suffixes stacked."}
+{"text": "先生さんは教室にいます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "先生 already is the title; さん is odd."}
+{"text": "私は毎朝、鏡の私に「私さん、おはよう」と言います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: さん on 'me'."}
+{"text": "山田先生は学校に行くます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くます is a broken verb form."}
+{"text": "健太くんは毎日宿題をしるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しるます is a broken verb form."}
+{"text":"佐藤さんは毎朝パンを食べるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるます is a broken verb form."}

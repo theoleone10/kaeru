@@ -1,0 +1,13 @@
+{"text": "コーヒーを飲もうとしましたが、おいしかったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ようとする implies effort or failure; が clashes with simple enjoyment."}
+{"text": "彼は謝ろうとしないで、何度も謝りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Won't even try contradicts apologising repeatedly."}
+{"text": "食べようとしましたが、全部おいしく食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "が implies a failed attempt; it succeeded easily."}
+{"text": "彼女は走ろうとしたが、とても速く走った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Tried to run implies difficulty; fast running clashes."}
+{"text": "子どもは勉強しようとしないので、毎日自分から勉強している。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Won't even try contradicts studying voluntarily."}
+{"text": "手伝おうとしたので、何も手伝いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Tried to help contradicts helping with nothing, with ので as cause."}
+{"text": "私は毎日、息をしようとしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Breathing needs no effort; nobody says this."}
+{"text": "兄の友達の妹の先生に会おうとしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "ご飯を食べようとして、口を開けて食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless detail; ようとして here is odd."}
+{"text": "歩こうとして、足で歩こうとしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant and circular."}
+{"text": "本を読もうとしたら、眼鏡がないでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ないでした is a broken past form."}
+{"text": "窓を開けようとしたが、かたいくて開かなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かたいくて is a broken adjective form."}
+{"text": "寝ようとしたら、友達が電話をかけきた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かけきた is a broken form of かけてきた."}

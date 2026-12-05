@@ -1,0 +1,13 @@
+{"text": "母が料理をしながら、父は新聞を読みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ながら needs the same subject."}
+{"text": "私が寝ながら、弟は勉強しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Different subjects with ながら."}
+{"text": "先生が話しながら、学生が聞きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Two people's actions need とき, not ながら."}
+{"text": "家を出ながら、起きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sequential actions are not simultaneous."}
+{"text": "雨が降りながら、傘をさしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain and the person are different subjects."}
+{"text": "夜寝ながら、朝ごはんを食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sleeping at night and breakfast cannot overlap."}
+{"text": "歩きながら、私は足を動かします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious, odd second action."}
+{"text": "まばたきしながら、私は人と話します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Unnatural pairing of actions."}
+{"text": "立ちながら、私は立っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and odd."}
+{"text": "息をしながら、私は水を飲みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd to mention breathing as a parallel task."}
+{"text": "テレビを見ながら、ごはんを食べるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるます is a broken verb form."}
+{"text": "歌をうたいながら、そうじをしです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しです is a broken form."}
+{"text": "ラジオを聞きながら、料理しるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しるます is a broken verb form."}

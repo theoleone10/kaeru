@@ -1,0 +1,13 @@
+{"text": "この部屋は冷蔵庫みたいに暑いね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A fridge is cold; the simile contradicts 暑い."}
+{"text": "彼は雪みたいに真っ黒な髪だよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Snow is white; みたいに compares the wrong quality."}
+{"text": "あの犬は石みたいに速く走るよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Stones don't run fast; the simile makes no sense."}
+{"text": "このスープは氷みたいに熱いね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Ice is cold; the comparison is backwards."}
+{"text": "この道は高速道路みたいに狭いね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Highways are wide; the simile contradicts 狭い."}
+{"text": "私は今、水を飲んでいるみたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "みたい is a guess from evidence, not your own action."}
+{"text": "この猫は猫みたいに鳴くよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Tautological simile; nobody says this."}
+{"text": "あなたは私のお母さんみたいなお母さんだね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Redundant simile; unnatural."}
+{"text": "私の左手は私の左手みたいだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Comparing something to itself; nobody says this."}
+{"text": "今日は今日みたいな天気だね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Today like today; pointless comparison."}
+{"text": "田中さんは風邪みたいで、会社を休むました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むました is broken; should be 休みました."}
+{"text": "あの人は先生みたいで、とてもやさしいくて好きだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "やさしいくて is broken; should be やさしくて."}
+{"text": "外は寒いみたいだから、コートを着ていくます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いくます is broken; should be いきます."}

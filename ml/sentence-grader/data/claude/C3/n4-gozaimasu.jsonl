@@ -1,0 +1,13 @@
+{"text": "教室に学生が三人ございます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ございます is for things; people take おります."}
+{"text": "公園に子どもがたくさんございます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ございます does not fit living beings."}
+{"text": "ここに猫がございます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Animate subject; ございます replaces ある only."}
+{"text": "昨日、駅で友達に会ってございました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ございます cannot replace an action verb."}
+{"text": "私は毎朝、六時に起きてございます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ございます is not a general polite verb ending."}
+{"text": "私は毎日、学校へ行ってございます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ございます replaces ある/です, not other verbs."}
+{"text": "宇宙には星がたくさんございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Service politeness for a plain fact is odd."}
+{"text": "私の机の下に、靴下がございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Staff-style politeness for one's own sock."}
+{"text": "昨日の晩ご飯はカレーでございました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff shop politeness for a family dinner."}
+{"text": "私の弟の宿題は、算数でございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Over-formal for trivia about a brother's homework."}
+{"text": "本日はぜんぶ売り切れるました、申し訳ございません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "売り切れるました is a broken form."}
+{"text": "駅の近くにはきれい公園がございます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれい公園 needs きれいな公園."}
+{"text": "明日は日曜日ので、休みでございます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Noun plus ので needs なので."}

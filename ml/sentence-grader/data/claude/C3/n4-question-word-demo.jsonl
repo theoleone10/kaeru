@@ -1,0 +1,13 @@
+{"text": "私は昨日、どこでも行きませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Went nowhere' needs どこにも, not どこでも."}
+{"text": "教室には、誰でもいませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Nobody' needs 誰も, not 誰でも."}
+{"text": "私はこのクラスの人を誰でも知りません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Know nobody' needs 誰も; 誰でも means anyone."}
+{"text": "今日は朝から、何でも食べていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Ate nothing' needs 何も, not 何でも."}
+{"text": "あの人にはいつでも会いたくないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "'Never' needs いつも/決して; いつでも means any time."}
+{"text": "その店には、どれでもありませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Negative 'none' needs どれも, not どれでも."}
+{"text": "何でもいいので、何でもください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant repetition."}
+{"text": "誰でも来ていいので、誰でも来てください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless repetition."}
+{"text": "どこでも行けるので、どこでも行きましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Clumsy repetition."}
+{"text": "どんな人でも、どんな人でも歓迎します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless repetition."}
+{"text": "この図書館は新しいで、誰でも使えます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "新しいで is broken; should be 新しくて."}
+{"text": "静かいなので、いつでも勉強できます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かい is not a word; should be 静かな."}
+{"text": "あの人はやさしいくて、誰とでも話せます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "やさしいくて is a broken te-form."}

@@ -45,7 +45,9 @@ yarn-error.*
 .env
 
 # Sentence-grader pipeline outputs (spec §7.2)
-ml/sentence-grader/data/
+ml/sentence-grader/data/*
+!ml/sentence-grader/data/claude/
+!ml/sentence-grader/data/c4_batches/
 ml/sentence-grader/out/
 ml/sentence-grader/.venv/
 ml/sentence-grader/**/__pycache__/

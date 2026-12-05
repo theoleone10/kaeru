@@ -1,0 +1,13 @@
+{"text":"私は犬を飼ってるけど、犬は一匹もいない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Keeping dogs contradicts having none."}
+{"text":"彼はもう結婚してるから、まだ独身だよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Married state contradicts being single."}
+{"text":"毎日走ってるから、ぜんぜん運動してない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Running daily contradicts no exercise."}
+{"text":"窓が開いてるから、窓はぜんぶ閉まってる。","label":"incorrect","error_type":"meaning","register":"casual","note":"Open and closed windows contradict."}
+{"text":"この電車は止まってるから、今、速く走ってるよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Stopped train contradicts running fast."}
+{"text":"私は今、一つの口で水を飲んでる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Stating one mouth is absurd for a template sentence."}
+{"text":"私は私の足で、いま歩いてる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless possessives; nobody walks with another's feet."}
+{"text":"うちの猫は、毎日ぼくに数学を教えてる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd situation built from a template."}
+{"text":"私のお父さんの息子の私は、いま勉強してます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"わたしは毎日、学校に行くで、友だちと勉強してる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行くで is a broken connection; target fine."}
+{"text":"兄は今、へやで音楽を聞いてる、わたしの宿題をするない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"するない is a broken negative; target fine."}
+{"text":"父はまだ会社で働いてる、でも今日はいそがしいくて帰れない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いそがしいくて is broken; target fine."}
+{"text":"彼女は大阪に住んでるのに、大阪に一度も行ってない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Living there contradicts never having been."}

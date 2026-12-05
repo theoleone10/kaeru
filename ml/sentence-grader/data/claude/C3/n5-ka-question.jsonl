@@ -1,0 +1,13 @@
+{"text": "はい、私は学生ですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Answering 'yes' with a question marker."}
+{"text": "先生、おはようございますか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A greeting is not a question."}
+{"text": "プレゼントをありがとうございますか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Thanks is not a question."}
+{"text": "私の好きな食べ物はすしですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Asking about your own preference."}
+{"text": "お誕生日おめでとうございますか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Congratulations is not a question."}
+{"text": "遅れてごめんなさいか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "An apology is not a question."}
+{"text": "田中さんは田中さんですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological question."}
+{"text": "あなたは今、息をしていますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd thing to ask a stranger."}
+{"text": "あなたの鼻は顔にありますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious question nobody asks."}
+{"text": "この水は水ですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological question."}
+{"text": "あれは何でするか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "でする is a broken です form."}
+{"text": "昨日どこへ行ますか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行ます is a broken ます form."}
+{"text": "毎日何を食べるますか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるます is a broken verb form."}

@@ -1,0 +1,14 @@
+{"text": "昨日は早く起きろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Imperative cannot refer to the past."}
+{"text": "先週、駅まで走れ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command in the past makes no sense."}
+{"text": "去年の冬、友達と一緒にスキーに行け。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Imperative cannot point to a past time."}
+{"text": "おととい、全部食べろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a command."}
+{"text": "毎朝、私は早く起きろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command about speaker's own habit."}
+{"text": "昨夜、よく寝ろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a command."}
+{"text": "魚、早く空を飛べ！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd command."}
+{"text": "冷蔵庫、私に話せ！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd addressee."}
+{"text": "明日までに、月に行け。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd command."}
+{"text": "早く学校へ行きて、勉強しろ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きて is a broken て form."}
+{"text": "ご飯を食べいて、早く寝ろ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べいて is a broken て form."}
+{"text": "机、動け！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Commanding a desk is absurd."}
+{"text": "石、早く歩け！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd addressee."}
+{"text": "もっと速く走るて、早く着け！", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "走るて is a broken て form."}

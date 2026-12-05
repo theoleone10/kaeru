@@ -1,0 +1,13 @@
+{"text":"今朝、急に雪が降るようになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"ようになる is a gradual change, not a one-off event."}
+{"text":"昨日の夜、八時に寝るようになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"One-off event; ようになる needs a lasting change."}
+{"text":"先週の日曜日、友達が家に来るようになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A single visit is not a change in habit."}
+{"text":"毎日練習して、日本語が全然話せなくなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Practice should lead to ability, not loss."}
+{"text":"毎日走ったので、足が速くなくなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Running daily should not make one slower."}
+{"text":"今日、初めて納豆を食べるようになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"One-off first time is not a gradual change."}
+{"text":"私は最近、息ができるようになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Adults already breathe; absurd."}
+{"text":"私は最近、右の足で歩けるようになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd claim nobody would make."}
+{"text":"私の母の姉の夫の弟が、泳げるようになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"最近、朝ご飯を口で食べるようになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody says 口で食べる as a new habit."}
+{"text":"去年から日本語を勉強しるて、話せるようになりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"勉強しるて is a broken て form."}
+{"text":"漢字が読めるようになって、うれしいたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"うれしいた is a broken adjective past."}
+{"text":"妹は野菜も食べるようになったが、魚は食べるない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"食べるない is a broken negative."}

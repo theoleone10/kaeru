@@ -1,0 +1,13 @@
+{"text": "肉ばかり食べるので、野菜もよく食べています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ばかり means nothing but; eating vegetables contradicts it."}
+{"text": "弟はゲームばかりしていて、ゲームは全然しません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Doing nothing but games contradicts not playing at all."}
+{"text": "今週は晴ればかりで、毎日雨でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Nothing but sunny days contradicts rain every day."}
+{"text": "兄は寝てばかりいるので、一日中起きている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "寝てばかりいる means always sleeping; staying awake clashes."}
+{"text": "この店はお客さんばかりで、誰もいません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Nothing but customers contradicts nobody being there."}
+{"text": "彼はお菓子ばかり食べるので、お菓子が大嫌いだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Eating only sweets does not fit hating them."}
+{"text": "私は今日、息ばかり吸っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: nobody complains of only breathing in."}
+{"text": "母の友達の犬の飼い主ばかり来ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "空ばかり青くて、今日は空が青いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant and odd phrasing."}
+{"text": "彼は「はい」ばかり、「はい」と言います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repetitive; no native would say it."}
+{"text": "姉は遊んでばかりいて、宿題をしないます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しないます is a broken negative polite form."}
+{"text": "兄は漫画ばかり読んでいて、勉強をしくない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しくない is a broken negative of する."}
+{"text": "うちの猫は魚ばかり好んべています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "好んべています is a broken verb form."}

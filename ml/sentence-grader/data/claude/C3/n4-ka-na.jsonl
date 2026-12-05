@@ -1,0 +1,13 @@
+{"text": "絶対に明日は晴れるかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "絶対 (certainty) clashes with wondering."}
+{"text": "もちろん、この問題は簡単かな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もちろん clashes with かな wondering."}
+{"text": "間違いなく、田中さんは来るかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "間違いなく is certain; かな is doubt."}
+{"text": "確かに宿題は出したかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "確かに (definitely) conflicts with かな doubt."}
+{"text": "目の前に田中さんがいるから、田中さんはここにいるかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No reason to wonder about something visible."}
+{"text": "約束するよ、明日は必ず来るかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A promise cannot be a wondering."}
+{"text": "私は今、日本語を勉強しているかな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Wondering about own current action is odd."}
+{"text": "一たす一は二かな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody wonders about this."}
+{"text": "私は今、息をしているかな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd thing to wonder."}
+{"text": "私は人間かな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd thing to wonder about oneself."}
+{"text": "この本、おもしろいかな、読むてみたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "読むて is not a valid form."}
+{"text": "友達はもう着いたかな、電話を掛けてるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "掛けてるます mixes casual and polite broken."}
+{"text": "あの店、まだやってるかな、さっき行くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くました is a broken past."}

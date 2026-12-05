@@ -1,0 +1,13 @@
+{"text":"道に、お皿がうっかり落としてあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"てある means done on purpose; an accident does not fit."}
+{"text":"今、母が台所でカレーを作ってある。","label":"incorrect","error_type":"meaning","register":"casual","note":"てある is a result state; ongoing action needs ている."}
+{"text":"今、弟がテレビを見てあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ongoing action cannot be てある."}
+{"text":"電気は誰かが消してあるから、部屋が明るいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Light was turned off yet the room is bright: contradiction."}
+{"text":"ドアにかぎが閉めてあるので、だれでも自由に入れます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Locked door contradicts anyone entering freely."}
+{"text":"去年、私は日本で友達に会ってあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past experience is たことがある, not てある."}
+{"text":"公園のベンチの上に、昨日の天気が置いてあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Weather cannot be placed on a bench."}
+{"text":"部屋の窓に、大きな山が掛けてあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A mountain hung on a window is absurd."}
+{"text":"冷蔵庫の中に、空気が入れてあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stating air was put into the fridge is odd."}
+{"text":"あした友だちが来るから、へやをきれいを掃除してあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいを should be きれいに; target fine."}
+{"text":"ドアにかぎがかけてあります、だから入るません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"入るません is broken; target fine."}
+{"text":"壁に大きな絵が掛けてあります、とてもきれいいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいいです is broken; target fine."}
+{"text":"私の父の友だちの母の弟の車が駅前に止めてあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}

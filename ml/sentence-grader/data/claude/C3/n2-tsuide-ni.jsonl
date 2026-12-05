@@ -1,0 +1,58 @@
+{"text": "激しい雨が降ったついでに、試合が中止になった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Cause and result, not using an occasion."}
+{"text": "大きな地震が起きたついでに、家が倒れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A quake's damage is cause, not an extra action."}
+{"text": "財布を落としたついでに、とても困っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Trouble is a result, not an extra action."}
+{"text": "信号が青に変わったついでに、車が動き出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Cause and result; not one person's extra action."}
+{"text": "家でぐっすり寝ているついでに、買い物に行った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Can't shop while asleep; not one occasion."}
+{"text": "牛乳を買うついでに、外国に引っ越した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Moving abroad can't be a side errand."}
+{"text": "息を吸うついでに、息を吐いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd: breathing is not an errand."}
+{"text": "母の友達の妹の家の犬の散歩のついでに、本屋に寄った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "右足を出すついでに、左足も前に出して歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd description of walking."}
+{"text": "目を開けるついでに、まぶたを上に動かした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: both are the same movement."}
+{"text": "駅へ行くついでに、この手紙を出すてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出すて should be 出して."}
+{"text": "出かけたついでに、図書館に寄るて本を返した。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寄るて should be 寄って."}
+{"text": "掃除のついでに、古いな新聞を捨てました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "古いな新聞 should be 古い新聞."}
+{"text": "京都へ行ったついでに、古いお寺を見てきました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "犬の散歩のついでに、手紙を出してきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "銀行に行くついでに、薬屋に寄りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "台所に立ったついでに、お茶をいれてくれない？", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "仕事で大阪へ行ったついでに、おばの家を訪ねました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "自分の弁当を作るついでに、妹の分も作った。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "コピーを取るついでに、これもお願いできますか。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "病院に行ったついでに、友達の見舞いもしてきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "旅行のついでに、昔の先生に会ってきました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "車を洗うついでに、自転車も洗っておいたよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "図書館に本を返すついでに、新しい本を借りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "駅まで友達を送ったついでに、夕食を食べてきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "部屋の掃除のついでに、窓もふきました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "立ったついでに、窓を閉めてくれる？", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "会議で東京を訪れたついでに、美術館に足を運んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "母に電話したついでに、料理の作り方を聞きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "買い物のついでに、髪を切ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "空港へ迎えに行くついでに、おみやげを買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "辞書を引くついでに、似た言葉も調べた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "お見舞いのついでに、花屋をのぞいてみました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "米を買うついでに、しょうゆも頼むよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "仕事で海外に出たついでに、現地の市場を見て回った。", "label": "correct", "error_type": null, "register": "written", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "庭の草を取ったついでに、花も植えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "風呂に入るついでに、風呂場の掃除もした。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "実家に帰ったついでに、高校の友達と会いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "映画を見に行くついでに、靴も買おうよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "市役所へ行くついでに、その書類も出しておきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "パソコンを直してもらうついでに、使い方も聞いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "昼の散歩のついでに、パン屋にも行ってきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "布団を干すついでに、枕も干しておこう。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "調査のついでに、村の歴史についても話を聞いた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "ごみを出すついでに、新聞を取ってきてください。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "釣りに行ったついでに、海辺でたき火をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "歯医者に行くついでに、カフェで休みました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "ガソリンを入れるついでに、タイヤも見てもらった。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "学校に行くついでに、弟を幼稚園へ送りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "机を動かしたついでに、後ろのほこりも取った。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "温泉に行ったついでに、近くの山にも登りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "こっちに来るついでに、あの本を持ってきて。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "娘の服を買うついでに、自分の帽子も買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "通勤のついでに、クリーニングを出してくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun + のついでに: extra action added to the main one."}
+{"text": "夕飯を作るついでに、明日のおかずも用意しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "写真を整理したついでに、古い手紙も片づけた。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb + ついでに: main errand first, extra action second."}
+{"text": "出張のついでに、名物のお菓子を買ってきました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + のついでに: extra action added to the main one."}
+{"text":"郵便局へ行くついでに、パン屋に寄った。","label":"correct","error_type":null,"register":"casual","note":"Main errand first, extra action second."}

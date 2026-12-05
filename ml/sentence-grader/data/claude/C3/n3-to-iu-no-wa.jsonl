@@ -1,0 +1,13 @@
+{"text": "昨日というのは、友達と映画を見に行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Nothing is defined or explained; plain topic は fits."}
+{"text": "私というのは、毎朝六時に起きています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a definition or reason; というのは doesn't fit."}
+{"text": "「花見」というのは、とてもきれいでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A definition needs のこと/という意味, not an impression."}
+{"text": "「コンビニ」というのは、駅の前で友達に会った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Doesn't explain the word; unrelated event."}
+{"text": "店が休みだったというのは、桜がきれいだったからです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The given reason doesn't explain the closure."}
+{"text": "「祭り」というのは、先週の月曜日に行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No definition follows; というのは needs an explanation."}
+{"text": "「水」というのは、水のことです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular definition explains nothing."}
+{"text": "「犬」というのは、犬という意味です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular definition; nobody would say it."}
+{"text": "「一」というのは、数字の一のことでございます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly stiff and trivial definition."}
+{"text": "「雨」というのは、雨という意味の雨です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and wordy."}
+{"text": "「宿題」というのは、学校で勉強をすることはです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ことはです is broken; というのは is fine."}
+{"text": "「お花見」というのは、桜を見るのことです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るのこと is wrong; need 見ることです."}
+{"text": "「宿題」というのは、先生におしえるでますです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おしえるでますです is broken; というのは is fine."}

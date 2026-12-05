@@ -1,0 +1,13 @@
+{"text":"この映画は面白いけど、もう一度見たいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast; けど needs an opposing second clause."}
+{"text":"天気がいいけど、公園で散歩しました。","label":"incorrect","error_type":"meaning","register":"casual","note":"Good weather and a walk agree; no contrast."}
+{"text":"彼は優しいけど、みんなに好かれています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Kind and liked are consistent, not opposed."}
+{"text":"宿題をしたけど、全部終わりました。","label":"incorrect","error_type":"meaning","register":"casual","note":"Doing it and finishing it do not contrast."}
+{"text":"お腹がすいたけど、たくさん食べたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Hunger and wanting to eat much agree."}
+{"text":"寒いけど、厚いコートを着ています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Wearing a coat when cold is not a contrast."}
+{"text":"本研究の結果は重要だけど、今後の課題が残る。","label":"incorrect","error_type":"unnatural","register":"written","note":"けど is too casual for formal written style."}
+{"text":"首相は増税を発表したけど、批判が出た。","label":"incorrect","error_type":"unnatural","register":"written","note":"けど is odd in news writing; use が."}
+{"text":"私は人間だけど、犬ではありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd contrast nobody would state."}
+{"text":"彼は猫を飼っているけど、猫は動物です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless, odd contrast."}
+{"text":"この本は難しいけど、面白いくです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"面白いくです is a broken adjective ending."}
+{"text":"行きたいけど、時間がないます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ないます is not a verb form."}
+{"text":"天気がわるいけど、友達と遊ぶに行きました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"遊ぶに行く should be 遊びに行く."}

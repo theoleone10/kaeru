@@ -1,0 +1,13 @@
+{"text":"荷物の重さは、三時間です。","label":"incorrect","error_type":"meaning","register":"polite","note":"重さ is weight, not time."}
+{"text":"この山の高さは、とても静かです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Height cannot be quiet."}
+{"text":"友達のやさしさは、昨日駅に着きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Kindness cannot arrive."}
+{"text":"この川の長さは、五キロの重さです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Length is not weight."}
+{"text":"部屋の広さは、とても安いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Size cannot be cheap."}
+{"text":"スープの熱さを、ゆっくり食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"You cannot eat heat itself."}
+{"text":"私の母の友達の犬の足の長さを測りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"朝ご飯の前に、毎日、水の冷たさにお礼を言います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"私はお風呂の中で、お湯の熱さの数を数えています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"今朝、空気の軽さを買い物かごに入れて持ち帰りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"日本へ来りて、夏の暑さにおどろきました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"来りて is a broken て form."}
+{"text":"母は、花の美しさを見てうれしいくなりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"うれしいくなる is a broken form."}
+{"text":"あしたからべんきょうしるので、日本語の難しさを聞く。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"しる is a broken verb form."}

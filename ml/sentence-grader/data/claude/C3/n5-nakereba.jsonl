@@ -1,0 +1,13 @@
+{"text": "明日は休みですから、早く起きなければなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Holiday contradicts obligation to rise early."}
+{"text": "来週は試験がないので、勉強しなければなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No exam contradicts obligation."}
+{"text": "宿題はもう終わったので、今日は宿題をしなければなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Already done contradicts must do."}
+{"text": "ここは禁煙ですから、たばこを吸わなければなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No smoking rule, yet must smoke."}
+{"text": "来週、友達が来るので、部屋を汚さなければなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Nobody is obliged to dirty a room."}
+{"text": "私は毎日、息をしなければなりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious necessity, odd to state."}
+{"text": "私は明日、自分の右足で歩かなければなりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd obligation."}
+{"text": "私の父の弟の友達の会社に、私は行かなければなりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "明日は六時を起きなければなりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Time needs に, not を."}
+{"text": "今日は早く帰らなければなりませんから、友達と遊ぶました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊ぶました is broken."}
+{"text": "日曜日は学校がないので、学校へ行かなければいけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No school contradicts must go."}
+{"text": "学生は学校でいすにすわって、おしりをつけなければなりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly redundant obligation."}
+{"text": "夜はお茶を飲まなければいけませんが、すきくないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "すきくない is broken."}

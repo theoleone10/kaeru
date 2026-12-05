@@ -1,0 +1,13 @@
+{"text":"今日は雨ですが、傘を持って行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: umbrella follows from rain."}
+{"text":"私は疲れましたが、早く寝ます。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: sleeping early follows from tiredness."}
+{"text":"日本語は面白いですが、毎日勉強したいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: fun leads to studying."}
+{"text":"彼は有名ですが、みんなが彼を知っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: fame means being known."}
+{"text":"試験に合格しましたが、とても嬉しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: passing makes one happy."}
+{"text":"お腹がすきましたが、ご飯をたくさん食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: hunger leads to eating."}
+{"text":"私の犬は犬ですが、猫ではありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Trivial pseudo-contrast nobody says."}
+{"text":"今日は月曜日ですが、火曜日ではありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Trivial pseudo-contrast nobody says."}
+{"text":"私は男ですが、女ではありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless statement as a contrast."}
+{"text":"地球は丸いですが、四角くありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Trivial pseudo-contrast nobody says."}
+{"text":"この店は高いですが、おいしいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おいしいでした is a broken past."}
+{"text":"行きたいですが、お金をありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: お金がありません."}
+{"text":"兄は背が高いですが、弟は低くないでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"低くないでした is a broken past negative."}

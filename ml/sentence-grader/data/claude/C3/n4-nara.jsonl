@@ -1,0 +1,13 @@
+{"text": "家に帰るなら、手紙が来ていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なら cannot express a past discovery."}
+{"text": "ドアを開けるなら、猫がいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なら is not for discovering a past fact."}
+{"text": "五に二を足すなら、七になります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Automatic result needs と, not なら."}
+{"text": "氷を熱するなら、水になります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Natural result does not take なら."}
+{"text": "宿題が終わるなら、昨日すぐ寝ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なら condition with a past-fact main clause."}
+{"text": "窓を開けるなら、雪が降っていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なら cannot report a past discovery."}
+{"text": "学校に行くなら、学校に行ってください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular, nobody would say this."}
+{"text": "寿司なら、寿司がおいしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeats the topic pointlessly."}
+{"text": "眠いなら、目をつぶって眠い人になってください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Strange phrasing."}
+{"text": "富士山に登るなら、足で山を歩いて登ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly literal."}
+{"text": "疲れているなら、休むたほうがいいですよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むた is a broken form."}
+{"text": "日本へ行くなら、飛行機を乗ったほうがいいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "乗る takes に, not を."}
+{"text": "京都へ行くなら、新幹線がべんりくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "べんりくです is a broken adjective form."}

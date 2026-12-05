@@ -1,0 +1,13 @@
+{"text": "去年、日本に来たところです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たところ is for just now, not last year."}
+{"text": "十年前に結婚したところです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ところ is not for events long ago."}
+{"text": "毎朝七時に起きるところです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ところ marks one moment, not a habit."}
+{"text": "来年、日本へ行ったところです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "た + ところ cannot describe the future."}
+{"text": "来週、友達に会ったところだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Just-did ところ clashes with next week."}
+{"text": "毎週日曜日、サッカーをしているところです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ているところ is right now, not a habit."}
+{"text": "今、まばたきをしているところです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody reports blinking as an activity."}
+{"text": "今、自分の名前を言ったところです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd thing to announce as just done."}
+{"text": "今、呼吸をしているところです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Breathing is not announced like a task."}
+{"text": "今、右足を一歩前に出したところです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly detailed progress report."}
+{"text": "今ちょうど、先生を会ったところです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会う takes に, not を."}
+{"text": "今、ご飯を作ったところで、まだ食べるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べるない is a broken negative."}
+{"text": "今、手紙を書くているところです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くている is a broken ている form."}

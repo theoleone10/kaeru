@@ -1,0 +1,13 @@
+{"text": "ここは私のペンです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ここ names a place, not a thing."}
+{"text": "あそこは私の妹です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "あそこ names a place, not a person."}
+{"text": "あそこは私のすぐ隣の席です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "あそこ means far from both; contradiction."}
+{"text": "ここは私から遠い駅です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ここ is where I am; contradiction."}
+{"text": "そこは私の足元で、私は今そこにいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "そこ is near the listener, not me."}
+{"text": "ここは今日の天気です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ここ is a place, not weather."}
+{"text": "ここはここです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty tautology."}
+{"text": "私のここのここは痛いです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsense chain of ここ."}
+{"text": "トイレはどこのどこですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd doubled どこ."}
+{"text": "そこのそこにそこがあります。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsense chain of そこ."}
+{"text": "駅はどこですがか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですがか is a broken ending."}
+{"text": "ここは学校ありです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ありです is invalid; ここ is fine."}
+{"text": "あそこで走るましたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "走るました is a broken verb form."}

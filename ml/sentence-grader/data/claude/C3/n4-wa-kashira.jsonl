@@ -1,0 +1,13 @@
+{"text": "間違いなく、この答えは合っているかしら。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "間違いなく is certain; かしら is doubt."}
+{"text": "もちろん、私は明日も学校へ行くかしら。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もちろん clashes with wondering."}
+{"text": "先生はもう帰ったと、はっきり聞いたかしら。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Heard clearly conflicts with wondering."}
+{"text": "全然おいしくないわ、とてもおいしいわ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradictory statements."}
+{"text": "彼女はとても元気なので、病院に入院しているわ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Healthy does not explain being hospitalized."}
+{"text": "見て、今日はぜんぜん暑くないわ、暑くて死にそうだわ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Not hot contradicts dying of heat."}
+{"text": "私は今、息をしているかしら。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd thing to wonder."}
+{"text": "一たす一は二だわ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd soft emphasis on trivia."}
+{"text": "私は人間だわ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd statement."}
+{"text": "水は水かしら。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless wondering."}
+{"text": "あした晴れるかしら、ピクニックに行くたいわ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くたい is a broken たい form."}
+{"text": "このドレス、似合うかしら、友達にきくした。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "きくした is a broken past."}
+{"text": "私、もう家へ帰るわ、さっき電話をかけるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かけるました is a broken past."}

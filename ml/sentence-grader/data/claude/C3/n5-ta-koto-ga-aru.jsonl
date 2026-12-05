@@ -1,0 +1,13 @@
+{"text":"昨日、富士山に登ったことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Experience does not fit a specific recent day."}
+{"text":"昨日の朝、パンを食べたことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Experience does not fit yesterday morning."}
+{"text":"今朝、コーヒーを飲んだことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Experience does not fit this morning."}
+{"text":"来週、京都へ行ったことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Experience cannot refer to next week."}
+{"text":"私は一度も日本に行ったことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"一度も needs a negative."}
+{"text":"二日前、友だちに会ったことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Experience does not fit two days ago."}
+{"text":"私は息をしたことがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody states this as an experience."}
+{"text":"水を飲んだことがありますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody asks this."}
+{"text":"朝になったことがありますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd question."}
+{"text":"私は人間だったことがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd experience claim."}
+{"text":"日本でおいしいくて寿司を食べたことがあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おいしいくて is broken."}
+{"text":"先生に会ったことがあります、話すました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すました is a broken form."}
+{"text":"外国へ行ったことがありません、日本語を勉強しるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しるます is a broken form."}

@@ -1,0 +1,13 @@
+{"text": "私は魚が大きらいですから、毎日魚を食べたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hating fish contradicts wanting to eat it daily."}
+{"text": "もう十分食べたので、もっとたくさん食べたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Full already contradicts wanting more."}
+{"text": "明日は雨が降りたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain has no will; たい needs a wishing subject."}
+{"text": "財布を落としたくなかったので、わざと落としました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Did not want to drop contradicts doing it on purpose."}
+{"text": "どこにも行きたくないので、旅行に行きたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not wanting to go anywhere contradicts wanting a trip."}
+{"text": "宿題をしたいから、今日は宿題をしたくないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Wanting to and not wanting to contradict."}
+{"text": "私は私の母の友だちの犬の名前を知りたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "私は日本で空気を吸いたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody states wanting to breathe air."}
+{"text": "私は明日、三十分まばたきをしたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd wish."}
+{"text": "私は駅の入口の左の柱の右の石を見たいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of locations."}
+{"text": "友だちと一緒にケーキを作りて、食べたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "作りて is not a て form."}
+{"text": "私は大きい犬を飼いたいですが、家がせまいくて。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "せまいくて is a broken adjective form."}
+{"text": "私はピアノが上手になりたいから、毎日練習しるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "練習しるます is a broken verb form."}

@@ -1,0 +1,13 @@
+{"text": "車は暗いトンネルを通じて、隣の町に出た。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A physical route needs を通って."}
+{"text": "大きなはさみを通じて、紙を切りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A hand tool needs で."}
+{"text": "急な病気を通じて、今日は学校を休みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A cause needs で."}
+{"text": "会議は午後三時を通じて始まりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A start time needs に."}
+{"text": "昨夜の大雨を通じて、庭の木が倒れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A cause needs で or によって."}
+{"text": "私を通じて、家族は何より大切なものです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "\"For me\" needs にとって."}
+{"text": "友人の母の妹の夫の同僚を通じて、猫の名を知った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain for trivial news."}
+{"text": "ねえ、テレビを通じてアニメ見ようよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff; friends just say テレビで."}
+{"text": "私は毎朝、口を通して朝ご飯を体に入れる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd way to say eating breakfast."}
+{"text": "人生を通して、私は毎日息を吸って吐いている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd thing to state."}
+{"text": "留学を通じて、多くの友達ができるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できるました should be できました."}
+{"text": "仕事を通じて、人と話すの大切さを学んだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話すの大切さ should be 話す大切さ or 話すことの大切さ."}
+{"text": "この島は一年を通して、とても暖かいだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暖かいだ should be 暖かい."}

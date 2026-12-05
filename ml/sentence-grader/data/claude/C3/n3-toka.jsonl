@@ -1,0 +1,13 @@
+{"text": "今、目の前で雨が降っているとか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とか hearsay can't describe what you see now."}
+{"text": "私は昨日、自分で京都へ行ったとか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hearsay とか for your own experience."}
+{"text": "私の名前は山田太郎とか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Vague とか for your own exact name."}
+{"text": "自分の誕生日は五月五日とか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Vague とか for a fact you know exactly."}
+{"text": "兄の結婚式を、私は自分の目で見たとか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hearsay marker for something you witnessed."}
+{"text": "試験は絶対に三日の九時とか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Vague とか clashes with a firm statement."}
+{"text": "水とか水とか水とか飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeating the same example with とか is odd."}
+{"text": "日本の首都は東京とかです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Vague とか for a single fixed fact."}
+{"text": "一たす一は二とか、先生が言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Vague example marker for a plain fact."}
+{"text": "私の祖母の姉の孫とか、犬とか、かわいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain as an example list."}
+{"text": "休みの日は、友達と会うとか、公園に散歩するとか、しています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "公園に散歩する is wrong; should be を."}
+{"text": "ラーメンとか、カレーとか、辛いものを好きいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "好きいです is a broken form."}
+{"text": "田中さん、来月引っ越すとか、おれは聞くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "聞くました is a broken verb."}

@@ -1,0 +1,13 @@
+{"text": "私の名前は山田一郎であろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Nobody guesses their own name."}
+{"text": "私は今、ひどくおなかがすいているであろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker knows their own hunger; no guess fits."}
+{"text": "私がこの目で見たとおり、彼は昨日来たであろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A witnessed fact can't be a guess."}
+{"text": "私には兄が二人いるであろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker knows their own siblings; no guess fits."}
+{"text": "私は今、駅の前で友人を待っているであろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker's own current action is not a guess."}
+{"text": "雨が一年間降らなければ、川の水は増えるであろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No rain can't predict more river water."}
+{"text": "お母さん、今日の晩ご飯はカレーであろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Lecture-like であろう to one's mother is odd."}
+{"text": "ねえ、このケーキ、すごくおいしいであろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff であろう in friendly chat is odd."}
+{"text": "水を飲む人間の口は、水を口に入れるであろう。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd, circular way to describe drinking."}
+{"text": "国の首都の駅の前の店の裏の家の猫は増えるであろう。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd chain of possessives."}
+{"text": "技術が進めば、生活はもっと便利なになるであろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "便利なになる should be 便利になる."}
+{"text": "町の人口は減るて、学校の数も少なくなるであろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "減るて should be 減って."}
+{"text": "多くの人がこの小説を感動するであろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "感動する needs に, not を."}

@@ -1,0 +1,13 @@
+{"text": "安ければ安いほど、値段が高くなります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The more cheap cannot mean the price gets higher."}
+{"text": "静かなら静かなほど、うるさいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Quieter and noisier contradict."}
+{"text": "広ければ広いほど、部屋は狭いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The result must scale with the first half; narrow contradicts wide."}
+{"text": "若ければ若いほど、年を取っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Younger and older contradict."}
+{"text": "近ければ近いほど、遠くなります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Closer cannot make it farther."}
+{"text": "眠れば眠るほど、全然眠っていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The more you sleep contradicts not sleeping at all."}
+{"text": "水を飲めば飲むほど、水を飲みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautology; no change described."}
+{"text": "兄の友達の妹の犬は、走れば走るほど走ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain and circular result."}
+{"text": "私は寝れば寝るほど、寝ます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular; says nothing."}
+{"text": "高ければ高いほど、高いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pure tautology."}
+{"text": "読めば読むほど、本が面白いなります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "面白いなります needs くなります."}
+{"text": "使えば使うほど、便利くなります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "便利くなる is wrong; な-adjective needs になる."}
+{"text": "車は運転すれば運転するほど、上手なります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "上手なります lacks に; ば〜ほど is fine."}

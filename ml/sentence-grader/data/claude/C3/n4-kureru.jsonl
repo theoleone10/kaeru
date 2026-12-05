@@ -1,0 +1,14 @@
+{"text":"私は弟にゲームをくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker cannot be the giver of くれる."}
+{"text":"私は田中さんに手紙をくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"くれる needs a giver other than the speaker."}
+{"text":"私が友だちに傘をくれた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker gives; should be あげる."}
+{"text":"私は犬にえさをくれた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker as giver needs あげる, not くれる."}
+{"text":"私は先週、友だちにケーキをくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker giving: くれる points toward me."}
+{"text":"私は妹にきれいな花をくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Wrong direction: speaker is the giver."}
+{"text":"私の友だちの兄の奥さんの母が私に時計をくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"友だちが誕生日に私に空気をくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Giving air as a gift is absurd."}
+{"text":"友だちが私にあくびをくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody gives a yawn as a gift."}
+{"text":"友だちが私に雨をくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd object for くれる."}
+{"text":"父が時計を私にをくれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stray を after に; target fine."}
+{"text":"友だちが誕生日にケーキを持ちて来て、私にくれた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"持ちて is a broken て form."}
+{"text":"母が新しい靴がくれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Object marked with が instead of を."}
+{"text":"祖母がお金を弟にをくれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stray を after に."}

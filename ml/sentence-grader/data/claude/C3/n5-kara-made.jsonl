@@ -1,0 +1,13 @@
+{"text":"夏休みは八月から七月までです。","label":"incorrect","error_type":"meaning","register":"polite","note":"End before start: the range is reversed."}
+{"text":"会議は三時から二時までです。","label":"incorrect","error_type":"meaning","register":"polite","note":"The meeting ends before it starts."}
+{"text":"昨日は夜十二時まで勉強して、八時に寝ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Studied until midnight, yet slept at eight: contradiction."}
+{"text":"私は明日から昨日まで休みです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Tomorrow to yesterday is a reversed range."}
+{"text":"私は五歳から三歳まで日本に住んでいました。","label":"incorrect","error_type":"meaning","register":"casual","note":"Age five to three is reversed."}
+{"text":"ここから日本まで歩いて五分です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Absurd distance; the claim cannot be true as meant."}
+{"text":"教室から教室のとなりの教室まで、車で行きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Taking a car next door is odd."}
+{"text":"家からトイレまで、三時間歩きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd situation for a short trip."}
+{"text":"私は一時から一時一分まで、お昼ごはんを食べました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A one-minute lunch stated this way is odd."}
+{"text":"彼は一分から二分まで、昼ごはんを食べました。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Minute-based range for a meal is odd."}
+{"text":"銀行は九時から三時までですます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ですます is a broken ending; から and まで are fine."}
+{"text":"昨日は夜十時まで勉強するました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"勉強するました is not a valid past form."}
+{"text":"私は朝から晩まで、ゲームをするました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"するました is not a valid past form."}

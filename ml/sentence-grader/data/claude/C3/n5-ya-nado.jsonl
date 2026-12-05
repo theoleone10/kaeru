@@ -1,0 +1,13 @@
+{"text":"日本の首都は東京や大阪です。","label":"incorrect","error_type":"meaning","register":"polite","note":"や implies more items; the capital is one exact city."}
+{"text":"私の名前は田中や山田です。","label":"incorrect","error_type":"meaning","register":"polite","note":"や lists samples; a name is one exact fact."}
+{"text":"今日は月曜日や火曜日です。","label":"incorrect","error_type":"meaning","register":"polite","note":"や is not \"or\"; today is one specific day."}
+{"text":"父の車は赤や青です。","label":"incorrect","error_type":"meaning","register":"polite","note":"や implies several examples; one car has one colour."}
+{"text":"彼の誕生日は五月や六月です。","label":"incorrect","error_type":"meaning","register":"polite","note":"や cannot express uncertainty; a birthday is one date."}
+{"text":"私の国はカナダやアメリカです。","label":"incorrect","error_type":"meaning","register":"casual","note":"や suggests a sample list; one person has one country."}
+{"text":"教室に先生や人間や生徒などがいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Teachers and students are people; listing 人間 alongside is odd."}
+{"text":"私は毎日、空気や水などを食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody says 食べる for air and water."}
+{"text":"動物園で動物や動物などを見ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Listing the same word twice is absurd."}
+{"text":"机の上に机や机の上や床などがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd list; nobody lists a desk and its own top."}
+{"text":"冷蔵庫に卵や牛乳などがあるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あるます is a broken verb form; や is fine."}
+{"text":"休みの日は本や雑誌などを読むました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"読むました is not a valid past form."}
+{"text":"スーパーで野菜や果物などを買いますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買いますた is a broken past polite form."}

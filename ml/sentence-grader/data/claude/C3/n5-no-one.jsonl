@@ -1,0 +1,13 @@
+{"text": "高いのは安いので、たくさん買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Expensive one cannot be cheap."}
+{"text": "新しいのは古いので、捨てます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "New one contradicts being old."}
+{"text": "静かなのが好きなので、にぎやかなのを選びました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Likes quiet but chose lively."}
+{"text": "安いのがほしいので、一番高いのをください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Wants cheap but asks for most expensive."}
+{"text": "寒いのが好きなので、夏がいちばん好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Likes cold but favours summer."}
+{"text": "その店では、高いのと高いのと高いのを売っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeating same one three times."}
+{"text": "あの赤いのの赤いのは、私の赤いのです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stacked の with nothing distinct."}
+{"text": "私の好きなのは、好きなのが好きなのです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and odd."}
+{"text": "もっと安いのを探すました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "探すました is a broken verb."}
+{"text": "私は小さいのが好きです、大きいのは好きない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "好きない is a broken negative."}
+{"text": "黒いのを買いて、家へ帰りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いて is not a て form."}
+{"text": "小さいのが好きなのに、大きいのを選びました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Likes small yet chose big: contradiction."}
+{"text": "私の鉛筆は短いのですが、短いのです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular, pointless repetition."}

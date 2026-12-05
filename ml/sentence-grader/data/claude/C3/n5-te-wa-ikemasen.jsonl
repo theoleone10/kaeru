@@ -1,0 +1,13 @@
+{"text":"どうぞ、ここに座ってはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"どうぞ invites, which contradicts the ban."}
+{"text":"学生は毎日学校へ来なければなりませんから、来てはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradicts the obligation."}
+{"text":"明日は雨ですから、傘を持ってはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain makes a ban on umbrellas illogical."}
+{"text":"図書館は静かな所ですから、本を読んではいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Reading is exactly what a library is for."}
+{"text":"食事の前に、手を洗ってはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Washing hands before meals is not banned."}
+{"text":"空を飛んではいけません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody needs this rule; absurd."}
+{"text":"私の頭の上の雲を食べてはいけません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd prohibition."}
+{"text":"地球の裏側まで歩いて行ってはいけない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd prohibition."}
+{"text":"自分の影に話してはいけません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd rule nobody would say."}
+{"text":"教室で大きいく声で話してはいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいく is a broken adverb."}
+{"text":"夜遅く友達にの家へ行ってはいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"にの is a broken particle pair."}
+{"text":"教室でお菓子で食べてはいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: お菓子を, not で."}
+{"text":"喫煙室で、たばこを吸ってはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Smoking is the point of a smoking room."}

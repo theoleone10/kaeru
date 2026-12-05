@@ -1,0 +1,13 @@
+{"text": "私は雨が降りましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain cannot be offered; needs a doer."}
+{"text": "昨日、荷物を持ちましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shall I cannot refer to yesterday."}
+{"text": "あなたは今、窓を開けましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Offer must be by the speaker, not the listener."}
+{"text": "私は一人で、いっしょに映画を見ましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Alone contradicts together."}
+{"text": "田中さんは今、何を食べましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shall I/we cannot take a third-person subject."}
+{"text": "兄は昨日、手伝いましょうか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Offer about brother yesterday makes no sense."}
+{"text": "初めて会った人に、あなたの人生を決めましょうか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd offer to a stranger."}
+{"text": "友だちに、いっしょに息をしましょうか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd thing to suggest."}
+{"text": "私の母の友だちの犬の名前を考えましょうか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "電車の中で、大きい声で歌いましょうか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd offer in a train."}
+{"text": "窓を開けるまして、エアコンもつけましょうか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "開けるまして is a broken form."}
+{"text": "重そうですから、荷物を持つて手伝いましょうか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "持つて is not a て form."}
+{"text": "五時に駅へ行くますが、いっしょに行きましょうか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くます is a broken polite form."}

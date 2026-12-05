@@ -1,0 +1,13 @@
+{"text": "もし安かったら、昨日その靴を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hypothetical たら cannot take a past-fact main clause."}
+{"text": "もし雨が降ったら、昨日は家にいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hypothetical condition with a past main clause."}
+{"text": "お金があったら、先週旅行に行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hypothetical たら, but main clause is a past fact."}
+{"text": "財布を落としたらどうですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たらどうですか suggests a sensible action, not a mishap."}
+{"text": "風邪をひいたらどうですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Suggestion form recommending getting sick."}
+{"text": "友達に嘘をついたらどうですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Suggestion form used for a bad act."}
+{"text": "目を開けたら、私は目で部屋を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant statement of the obvious."}
+{"text": "朝起きたら、私は自分の体を起こしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant and odd."}
+{"text": "水を飲んだら、水が私の口に入りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless description of the obvious."}
+{"text": "学校に着いたら、学校に着いたと知りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular, nobody says this."}
+{"text": "駅に着いたら、友達を電話しました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Should be 友達に電話; wrong particle."}
+{"text": "ご飯を食べたら、すぐ寝るます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "寝るます is a broken polite form."}
+{"text": "仕事が終わったら、ビールを飲むです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲むです is invalid; should be 飲みます."}

@@ -1,0 +1,13 @@
+{"text":"昨日の晩ご飯は、まだ食べました。","label":"incorrect","error_type":"meaning","register":"casual","note":"まだ cannot mean already with a past verb."}
+{"text":"私は十歳なので、もう大学生です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ten-year-old cannot already be a university student."}
+{"text":"試験は来週なので、結果はもう分かりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Results cannot be known before the exam."}
+{"text":"雨がやんだので、外はまだ雨です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain stopped, so まだ (still raining) contradicts."}
+{"text":"彼は去年日本を出たので、今もまだ東京に住んでいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Left Japan, so still living in Tokyo contradicts."}
+{"text":"電車はまだ駅を出ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"まだ with past positive; should be もう."}
+{"text":"地球は今日もまだ丸いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd; nobody says the earth is still round."}
+{"text":"彼はもう私の兄の友だちの妹の先生の子どもです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"この水はまだ水です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but pointless statement."}
+{"text":"ねこはまだ四本の足で歩いています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd; cats always walk on four legs."}
+{"text":"外はまだ雨が降るています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"降るています is a broken verb form; まだ is fine."}
+{"text":"もう私は学校へ行きました、友だちを会いました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"友だちを会う: wrong particle; もう is fine."}
+{"text":"彼はまだ、とても元気ありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"元気ありません should be 元気じゃありません; まだ is fine."}

@@ -1,0 +1,13 @@
+{"text":"朝は顔を洗うし、ご飯を食べるし、学校へ行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"し lists reasons, not steps in a sequence."}
+{"text":"家に帰ったし、手を洗ったし、ご飯を食べた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Sequence of steps, not listed reasons."}
+{"text":"この店は高いし、とても安いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradictory items cannot be added up."}
+{"text":"天気が悪いし、寒いし、海へ泳ぎに行きたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Bad reasons do not lead to this conclusion."}
+{"text":"彼は嫌な人だし、意地悪だし、大好きです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Negative points cannot lead to liking him."}
+{"text":"宿題が多いし、時間がないし、のんびり遊びます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Reasons point to hurrying, not relaxing."}
+{"text":"今日は月曜日だし、空が上にあるし、カレーを食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd, unrelated reasons."}
+{"text":"このラーメンはラーメンだし、麺があるし、おいしいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Reasons are empty tautologies."}
+{"text":"本件につきましては、時間がないし、お断り申し上げます。","label":"incorrect","error_type":"unnatural","register":"written","note":"Casual し clashes with very stiff 申し上げます."}
+{"text":"私は人間だし、学生だし、よく水を飲むし、元気です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd list of unrelated reasons."}
+{"text":"安いし、おいしいし、よく行くです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くです is ungrammatical."}
+{"text":"お金がないし、時間もないし、旅行に行けるません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行けるません is a broken negative."}
+{"text":"雨が降るし、風が強いし、家にいますました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いますました is a broken past form."}

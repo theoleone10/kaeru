@@ -1,0 +1,13 @@
+{"text": "私は明日、九時にお帰りになります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific form used about oneself."}
+{"text": "私は毎朝、新聞をお読みになります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific about oneself is wrong."}
+{"text": "社長は明日、会社にお行きになります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "行く has a special form, いらっしゃる."}
+{"text": "部長はお昼にラーメンをお食べになりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "食べる needs 召し上がる, not お食べになる."}
+{"text": "私は今日、お客様の荷物をお持ちになります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own action toward a guest needs humble お持ちする."}
+{"text": "明日の会議には、ぜひお行きください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "お行きください is wrong; use いらっしゃってください."}
+{"text": "雨が朝からお降りになっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific for rain is odd."}
+{"text": "先生は毎日、床にお寝転びになります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "お〜になる with 寝転ぶ sounds absurd."}
+{"text": "空の星がきれいにお光りになっています。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody honours stars with お〜になる."}
+{"text": "先生はトイレで十分もお叫びになりました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific on an absurd action."}
+{"text": "先生はもう昼ご飯を食べるて、お出かけになりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるて is a broken て form."}
+{"text": "部長はあの資料に、もうお読みになりましたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Object particle should be を, not に."}
+{"text": "お客様、少し静かのお待ちください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静か needs に, not の."}

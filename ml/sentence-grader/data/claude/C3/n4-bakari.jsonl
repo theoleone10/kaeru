@@ -1,0 +1,13 @@
+{"text": "十年前に日本へ来たばかりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たばかり needs a recent feel; ten years is not."}
+{"text": "二十年前に卒業したばかりの学校です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Twenty years ago is not recent."}
+{"text": "子どもの時にこの町に来たばかりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Childhood is long ago; ばかり says recent."}
+{"text": "明日、家に着いたばかりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たばかり cannot describe tomorrow."}
+{"text": "来月、結婚したばかりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たばかり is about the past, not next month."}
+{"text": "来年入社したばかりの会社で働きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ばかり needs a past, recent event."}
+{"text": "私は今、まばたきをしたばかりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd thing to say one just did."}
+{"text": "今、空気を吸ったばかりなので、息が苦しいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd reasoning from just breathing in."}
+{"text": "私はさっき、自分の耳を触ったばかりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless statement; nobody says this."}
+{"text": "さっき手を洗ったばかりの猫が、本を読んでいる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd scene with a cat washing hands and reading."}
+{"text": "買ったばかりの傘を、電車に忘れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忘れるました is a broken form."}
+{"text": "引っ越したばかりの家は、とてもきれい家です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれい家 needs きれいな家."}
+{"text": "さっきお昼を食べたばかりなのに、またケーキに食べた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Object particle should be を, not に."}

@@ -1,0 +1,13 @@
+{"text": "その人は医者じゃありませんので、病院で働いています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a doctor contradicts working at hospital."}
+{"text": "今日は休みではありませんから、会社に行かなくていいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a holiday means you must go."}
+{"text": "これは私のかさじゃありませんから、私が使います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not mine, yet 'I use it'; illogical."}
+{"text": "私は先生じゃありませんが、先生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Direct self-contradiction."}
+{"text": "ここは駅じゃありませんので、電車に乗れます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a station means no trains here."}
+{"text": "雨ではありませんから、かさを持って行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No rain gives no reason for umbrella."}
+{"text": "私は私じゃありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd self-negation."}
+{"text": "空は空ではありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsense statement."}
+{"text": "この先生は先生ではありません。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd tautological negation."}
+{"text": "私の目は目じゃありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsense statement."}
+{"text": "マリアさんは日本人じゃありませんが、日本語を話すます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話すます is a broken verb form."}
+{"text": "これは私の本じゃありませんが、読むました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むました is a broken verb form."}
+{"text": "彼は先生ではありませんが、毎日学校へ行きて、働きます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is not a て form."}

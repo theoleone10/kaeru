@@ -1,0 +1,13 @@
+{"text": "家に帰ると、すぐ手を洗ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "と cannot be followed by a request."}
+{"text": "時間があると、一緒に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "と cannot be followed by an invitation."}
+{"text": "お金があると、車を買いたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "と cannot be followed by the speaker's wish."}
+{"text": "安いと、買ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Request after と is not allowed."}
+{"text": "雨が降ると、傘を持っていきませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Invitation or suggestion cannot follow と."}
+{"text": "寒いと、窓を閉めなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command cannot follow と."}
+{"text": "ご飯を食べると、私は口を動かします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Silly statement of the obvious."}
+{"text": "水を飲むと、水が私の体に入ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd and needlessly literal."}
+{"text": "目を開けると、目が開きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and strange."}
+{"text": "ドアを閉めると、ドアが閉まります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautology, nobody says it."}
+{"text": "そのスイッチを押すと、電気がつくます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "つくます is a broken polite form."}
+{"text": "冬になると、雪がたくさん降るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "降るました is a broken polite past."}
+{"text": "右に曲がると、駅があるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あるます is a broken polite form."}

@@ -1,0 +1,13 @@
+{"text":"駅で友だちに会って、友だちに会いませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: met and did not meet."}
+{"text":"店でりんごを買って、何も買いませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: bought and bought nothing."}
+{"text":"家に帰って、ずっと学校にいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: went home but stayed at school."}
+{"text":"切符を買って、お金は使いませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Buying a ticket without spending money."}
+{"text":"先生に会って、先生に一度も会いませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: met and never met."}
+{"text":"電車に乗って、電車に乗らないで家に帰りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: took and did not take the train."}
+{"text":"家に帰って、息をしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd sequence nobody states."}
+{"text":"犬が新聞を買って、家に帰りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd for a dog."}
+{"text":"私の母の姉の夫の弟の友だちを待って、帰りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"水を買って、水を口に入れて、飲みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needlessly detailed and odd."}
+{"text":"友だちを待って、公園へ行くました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くました is a broken form."}
+{"text":"本を買って、家へ帰って、ほんを読みて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"読みて is a broken form."}
+{"text":"スーパーで卵を買って、ご飯を作るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"作るました is a broken form."}

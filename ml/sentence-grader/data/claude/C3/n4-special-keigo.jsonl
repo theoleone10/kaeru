@@ -1,0 +1,13 @@
+{"text": "私が明日、そちらへいらっしゃいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific いらっしゃる used for oneself."}
+{"text": "先生が昨日、私の家に参りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble 参る used for the teacher."}
+{"text": "私は毎朝、パンを召し上がります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific 召し上がる used for oneself."}
+{"text": "お客様は昨日、この本を拝見しましたか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble 拝見 used for the guest."}
+{"text": "先生はコーヒーをいただきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble いただく for the teacher is wrong."}
+{"text": "部長は自分の名前を田中と申しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble 申す used for a superior."}
+{"text": "猫が庭にいらっしゃいます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific for a cat is odd."}
+{"text": "蚊が腕にいらっしゃいました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honouring a mosquito is absurd."}
+{"text": "虫が窓の外をご覧になっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific for an insect is odd."}
+{"text": "私は毎日、自分の顔を鏡で拝見いたします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Humble 拝見 for one's own face is absurd."}
+{"text": "お客様はこのケーキにもう召し上がりましたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Object particle should be を, not に."}
+{"text": "先生はこの公園のきれい花をご覧になりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれい花 needs きれいな花."}
+{"text": "私は昨日、友達に会うて、お土産をいただきました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会うて is a broken て form."}

@@ -1,0 +1,13 @@
+{"text": "でも、この本はとても高いし、安いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "でも: no contrast; also contradicts itself."}
+{"text": "そして、この本は高いのに安いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Self-contradictory content after そして."}
+{"text": "それから、映画館に入る前に映画を見ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "それから means next; the order is reversed."}
+{"text": "でも、彼は親切で、とても優しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "でも needs contrast; these agree."}
+{"text": "そして、私は野菜が好きなのに食べません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "そして adds; the content contradicts."}
+{"text": "それから、朝ごはんを食べる前に起きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "それから means after; the order is reversed."}
+{"text": "そして、犬は犬で、水は水です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Empty tautology nobody says."}
+{"text": "でも、私は人間で、頭が一つです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd contrast."}
+{"text": "それから、私の足は二つで、手も二つです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd list nobody would say."}
+{"text": "そして、空は空で、雲は雲です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless tautology."}
+{"text": "そして、公園で友だち会いました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "友だち会い lacks に."}
+{"text": "でも、この車はかっこいいくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "かっこいいく is a broken form."}
+{"text": "それから、学校へ行くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くました is a broken verb form."}

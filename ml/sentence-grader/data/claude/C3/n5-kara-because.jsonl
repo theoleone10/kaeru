@@ -1,0 +1,13 @@
+{"text":"雨ですから、傘を持ちません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain is no reason to skip an umbrella."}
+{"text":"熱がありますから、元気に遊びます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fever is no reason to play."}
+{"text":"試験に落ちましたから、とても嬉しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Failing is no reason for joy."}
+{"text":"明日は休みですから、早く起きなければなりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"A day off is no reason to rise early."}
+{"text":"お金がありませんから、高い車を買います。","label":"incorrect","error_type":"meaning","register":"polite","note":"No money is no reason to buy a car."}
+{"text":"日本語が上手ですから、先生の話がぜんぜん分かりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Skill is no reason for not understanding."}
+{"text":"私は人間ですから、毎日私は私です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless reasoning nobody says."}
+{"text":"私は私の父の母の姉の子どもですから、ここにいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd chain of relatives."}
+{"text":"水曜日ですから、私は靴を右足に履く。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd reason and action."}
+{"text":"疲れましたから、早い寝ます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"早い寝ます is a broken adverb."}
+{"text":"天気がいいですから、私は私の部屋の私の机で勉強します。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repeated possessives."}
+{"text":"今日は寒いですから、コートを着るません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"着るません is a broken negative."}
+{"text":"お腹がすきましたから、パンが食べて、牛乳を飲みました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"パンが食べて is wrong; should be パンを食べて."}

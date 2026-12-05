@@ -1,0 +1,100 @@
+{"id":"t81732#n2-ni-kuwaete~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: verb 加える (add me), not に加えて."}
+{"id":"k-n1-nara-dewa-1~drop:0","really_wrong":true,"error_type_ok":true,"note":"Missing の after ならでは."}
+{"id":"t101373#n3-wari-ni~drop:1","really_wrong":true,"error_type_ok":true,"note":"Missing の before 割に."}
+{"id":"k-n1-nara-dewa-3~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes ならでは directly, no だ."}
+{"id":"t3597445#n2-amari~connection:0","really_wrong":true,"error_type_ok":true,"note":"Missing の before あまり."}
+{"id":"t192778#n2-sue-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"末 needs た form or noun＋の."}
+{"id":"t92970#n2-bakari-ka~connection:1","really_wrong":true,"error_type_ok":true,"note":"Should be きれいなばかりでなく."}
+{"id":"t195008#n4-nasai~connection:0","really_wrong":true,"error_type_ok":true,"note":"なさい needs ます stem."}
+{"id":"t152339#n2-wo-hajime~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: を始めた (started a company)."}
+{"id":"t11608525#n4-te-morau~drop:0","really_wrong":true,"error_type_ok":true,"note":"て dropped: 教えもらえ is wrong."}
+{"id":"t94874#n4-te-miru~drop:1","really_wrong":true,"error_type_ok":true,"note":"て dropped: 書いみたら is wrong."}
+{"id":"k-n1-ikan-3~register:0","really_wrong":true,"error_type_ok":true,"note":"Stiff いかん clashes with casual ぜ."}
+{"id":"t174767#n4-te-shimau~drop:0","really_wrong":true,"error_type_ok":true,"note":"て dropped: 増大ししまう is wrong."}
+{"id":"t185599#n2-zaru-wo-enai~connection:0","really_wrong":true,"error_type_ok":true,"note":"ざるを得ない needs ない stem."}
+{"id":"k-n1-ikan-3~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes いかん directly, no だ."}
+{"id":"t141426#n1-ni-itatte~connection:1","really_wrong":true,"error_type_ok":true,"note":"Noun takes に至る directly, no の."}
+{"id":"t204613#n3-kai-dai~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"だい cannot follow a verb yes/no question."}
+{"id":"k-n5-adverbs-ku-ni-2~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Adverb needs 静かに, not 静かな."}
+{"id":"t221181#n2-osore-ga-aru~connection:1","really_wrong":true,"error_type_ok":true,"note":"Missing の before おそれ."}
+{"id":"t182769#n2-ni-mo-kakawarazu~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes にもかかわらず directly, no だ."}
+{"id":"k-n4-nakute-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 合格できなくて."}
+{"id":"t9058115#n4-mama~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 開けたまま."}
+{"id":"t186998#n5-mae-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"前に needs dictionary form."}
+{"id":"t208486#n3-to-shitara~connection:0","really_wrong":true,"error_type_ok":true,"note":"としたら needs plain form, not て."}
+{"id":"t144234#n2-de-arou~connection:1","really_wrong":true,"error_type_ok":true,"note":"Should be 強力であろう."}
+{"id":"t109430#n2-ka-no-you-ni~connection:1","really_wrong":true,"error_type_ok":true,"note":"ます form before かのよう is wrong."}
+{"id":"t211549#n3-dake-de-naku~connection:1","really_wrong":true,"error_type_ok":true,"note":"ます form before だけでなく is wrong."}
+{"id":"t8768320#n4-ka-na~connection:0","really_wrong":true,"error_type_ok":true,"note":"だかな is wrong; 本かな."}
+{"id":"k-n1-nara-iza-shirazu-3~connection:0","really_wrong":false,"error_type_ok":false,"note":"昔の(考え)はいざしらず reads fine."}
+{"id":"t2287147#n1-kiwamarinai~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 貧乏極まりない."}
+{"id":"t186824#n1-karou~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 忙しかろう."}
+{"id":"k-n2-te-naranai-2~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"てはならない (prohibition) wrongly used for feeling."}
+{"id":"t10588104#n2-osore-ga-aru~connection:0","really_wrong":true,"error_type_ok":true,"note":"ます form before おそれがある is wrong."}
+{"id":"t9981504#n3-kuse-ni~connection:1","really_wrong":true,"error_type_ok":true,"note":"ます form before くせに is wrong."}
+{"id":"k-n1-gatera-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"がてら needs ます stem or noun."}
+{"id":"k-n1-wo-mono-tomo-sezu-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes をものともせず directly, no だ."}
+{"id":"t183280#n4-te-miru~drop:0","really_wrong":true,"error_type_ok":true,"note":"て dropped: 気が付いみる is wrong."}
+{"id":"k-n3-okage-de-2~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"せいで used for a good outcome."}
+{"id":"t184116#n5-ichiban~particle:0","really_wrong":true,"error_type_ok":false,"note":"Wrong particle, but on 掛け, not で一番."}
+{"id":"t189022#n4-you-ni-naru~connection:0","really_wrong":true,"error_type_ok":true,"note":"ます form before ようになる is wrong."}
+{"id":"t13066212#n4-honorific-o-ni-naru~lookalike:0","really_wrong":true,"error_type_ok":false,"note":"お待ちして is humble misuse; lookalike, not register."}
+{"id":"t12037821#n4-te-miru~drop:1","really_wrong":true,"error_type_ok":true,"note":"て dropped: ノックしみた is wrong."}
+{"id":"t2098963#n3-you-to-suru~drop:0","really_wrong":true,"error_type_ok":true,"note":"と dropped from ようとする."}
+{"id":"t2985755#n3-you-to-suru~drop:5","really_wrong":true,"error_type_ok":true,"note":"と dropped from ようとする."}
+{"id":"t149202#n2-ni-mo-kakawarazu~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"にかかわらず (regardless) used for despite."}
+{"id":"t205183#n5-kore-sore-are~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"その needs a noun; wrong lookalike."}
+{"id":"t191535#n1-ni-kakotsukete~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes にかこつけて directly, no だ."}
+{"id":"t9540533#n3-gimi~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 太り気味."}
+{"id":"k-n2-ni-kimatte-iru-3~connection:1","really_wrong":true,"error_type_ok":true,"note":"Noun/な-adj takes に決まっている without な."}
+{"id":"t11469196#n4-naide~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 怒らないで."}
+{"id":"k-n1-ga-hayai-ka-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"が早いか needs a positive form."}
+{"id":"k-n4-nara-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 田中さんなら."}
+{"id":"k-n1-katagata-4~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes かたがた directly, no だ."}
+{"id":"k-n4-cha-dame-5~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Should be 読んじゃだめ."}
+{"id":"k-n1-no-itari-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 光栄の至り."}
+{"id":"t115118#n1-kiri~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 出たきり."}
+{"id":"t11027869#n5-te-form~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Should be 食べてから."}
+{"id":"t156555#n5-adverbs-ku-ni~lookalike:3","really_wrong":true,"error_type_ok":true,"note":"Adverb needs 上手に, not 上手な."}
+{"id":"k-n3-te-shou-ga-nai-2~drop:2","really_wrong":true,"error_type_ok":true,"note":"くて dropped: 会いたいたまりません is wrong."}
+{"id":"t93265#n5-tai~connection:0","really_wrong":true,"error_type_ok":true,"note":"たい cannot follow した."}
+{"id":"t159813#n3-you-to-suru~drop:3","really_wrong":true,"error_type_ok":true,"note":"と dropped from ようとする."}
+{"id":"k-n4-humble-o-suru-3~lookalike:3","really_wrong":true,"error_type_ok":true,"note":"する-noun takes ご: ご案内."}
+{"id":"k-n1-to-atte-2~connection:1","really_wrong":true,"error_type_ok":true,"note":"とあって needs plain form, not て."}
+{"id":"t207171#n1-ni-taenai~connection:1","really_wrong":true,"error_type_ok":true,"note":"Noun takes に堪える directly, no だ."}
+{"id":"t8513728#n2-ni-suginai~connection:1","really_wrong":true,"error_type_ok":true,"note":"に過ぎない needs plain form, not て."}
+{"id":"t184488#n5-ta-form~drop:0","really_wrong":true,"error_type_ok":true,"note":"Should be 帰った."}
+{"id":"t11014036#n2-koto-kara~connection:1","really_wrong":true,"error_type_ok":true,"note":"ことから needs plain form, not て."}
+{"id":"t165281#n5-dictionary-form~register:0","really_wrong":true,"error_type_ok":true,"note":"ているです is wrong; needs ています."}
+{"id":"t225055#n3-to-wa-kagiranai~drop:2","really_wrong":true,"error_type_ok":true,"note":"は dropped from とは限らない."}
+{"id":"k-n1-mamire-4~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"借金ずくめ is unnatural; まみれ needed."}
+{"id":"t205609#n3-to-shitemo~connection:0","really_wrong":true,"error_type_ok":true,"note":"としても needs plain form, not て."}
+{"id":"t220485#n2-ni-motozuite~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes に沿って directly, no だ."}
+{"id":"t226870#n3-tsutsu-aru~connection:0","really_wrong":true,"error_type_ok":true,"note":"つつある needs ます stem."}
+{"id":"k-n3-kuse-ni-4~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 下手なくせに."}
+{"id":"k-n2-hanmen-2~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 便利な反面."}
+{"id":"t88353#n1-nagara-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 生まれながら."}
+{"id":"t8210825#n4-tame-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"ます form before ために is wrong."}
+{"id":"t214364#n4-mama~drop:0","really_wrong":true,"error_type_ok":true,"note":"Missing の before まま."}
+{"id":"t12324647#n1-nari-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes なりに directly, no だ."}
+{"id":"t178124#n2-mono-dakara~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: ものではない, not ものだから."}
+{"id":"t234460#n4-humble-o-suru~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"する-noun takes ご: ご連絡."}
+{"id":"t10624568#n4-koto-ga-aru~connection:0","really_wrong":true,"error_type_ok":true,"note":"ます form before ことがある is wrong."}
+{"id":"t188665#n3-no-kawari-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"かわりに needs plain form, not て."}
+{"id":"k-n1-ni-taenai-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"に堪えない needs dictionary form."}
+{"id":"t11512758#n4-zo-ze~register:0","really_wrong":true,"error_type_ok":true,"note":"ぞです is a register clash."}
+{"id":"t94884#n3-te-shou-ga-nai~drop:5","really_wrong":true,"error_type_ok":true,"note":"くて dropped: 会いたいしかたがない is wrong."}
+{"id":"t232534#n1-n-bakari~connection:0","really_wrong":true,"error_type_ok":true,"note":"Should be 狂わんばかり."}
+{"id":"t2307197#n4-te-miru~drop:3","really_wrong":true,"error_type_ok":true,"note":"て dropped: 再検討しみます is wrong."}
+{"id":"t150536#n3-tame-reason~connection:0","really_wrong":true,"error_type_ok":true,"note":"ため needs plain form, not て."}
+{"id":"t161783#n2-you-ga-nai~connection:0","really_wrong":true,"error_type_ok":true,"note":"ようがない needs ます stem."}
+{"id":"t184601#n3-to-shitemo~connection:0","really_wrong":true,"error_type_ok":true,"note":"としても needs plain form, not て."}
+{"id":"t210787#n1-ni-taenai~connection:0","really_wrong":true,"error_type_ok":true,"note":"に堪えない needs dictionary form."}
+{"id":"t217217#n4-special-keigo~lookalike:3","really_wrong":true,"error_type_ok":false,"note":"参る for guests is humble misuse; lookalike, not register."}
+{"id":"t191007#n2-ni-tomonatte~connection:0","really_wrong":true,"error_type_ok":true,"note":"Noun takes にともない directly, no だ."}
+{"id":"t149953#n3-you-to-suru~drop:1","really_wrong":true,"error_type_ok":true,"note":"と dropped from ようとする."}
+{"id":"t175676#n2-jou~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: 上(うえ, above), not 上(じょう)."}
+{"id":"t170051#n3-wake-de-wa-nai~connection:1","really_wrong":true,"error_type_ok":true,"note":"わけではない needs plain form, not て."}
+{"id":"t4397074#n4-mieru-kikoeru~particle:0","really_wrong":true,"error_type_ok":true,"note":"見える takes が, not を."}
+{"id":"t147666#n4-made-ni~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"まで used where までに is needed."}
+{"id":"k-n1-kara-aru-4~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"からする is for prices, not size."}

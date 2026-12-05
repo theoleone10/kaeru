@@ -1,0 +1,13 @@
+{"text": "今日はテレビで野球の試合が見えました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Deliberate watching needs 見ました, not 見えました."}
+{"text": "明日、コンサートで好きな歌手の歌が聞こえます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Planned listening is not 聞こえる."}
+{"text": "眼鏡をかけていないので、遠くの字がよく見えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No glasses contradicts seeing well."}
+{"text": "部屋がとても静かなので、隣の人の声がぜんぜん聞こえません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Quiet room means sounds are heard."}
+{"text": "霧がこいので、山がはっきり見えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Thick fog contradicts clear view."}
+{"text": "耳が悪いので、遠くの小さい音もよく聞こえます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bad ears contradict hearing well."}
+{"text": "私の目は、目の前の私の鼻が見えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd statement about own nose."}
+{"text": "私は自分の声が、自分の口から聞こえます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, over-specific statement."}
+{"text": "家の中から、家の中のテーブルが見えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd to note seeing a table indoors."}
+{"text": "今、私の左手が私の左に見えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless odd statement."}
+{"text": "窓から海が見えますけど、うみがきれいいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれいいです is broken."}
+{"text": "隣の部屋から音楽が聞こえますから、うるさいくて眠れません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "うるさいくて is a broken te-form."}
+{"text": "屋上から大きい山が見えますから、写真を撮るましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "撮るましょう is broken."}

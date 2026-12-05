@@ -1,0 +1,13 @@
+{"text": "どんな人が田中さんですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Asks kind of person; needs どの人 to identify."}
+{"text": "こんなに安いので、とても高いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: cheap and expensive."}
+{"text": "今日はそんなに暑くないので、とても暑いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: not that hot, very hot."}
+{"text": "そんなことは言っていません、と私は昨日はっきり言いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Denies saying it, then says it."}
+{"text": "こんな料理は食べたことがありませんが、毎日食べています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Never eaten, yet eats daily."}
+{"text": "そんなに高いかばんをもらいましたが、安いので悲しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: so expensive, yet cheap."}
+{"text": "私の兄の友達の妹の先生の車は、どんな車ですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "あなたはどんなあなたの足を持っていますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd phrasing and question."}
+{"text": "私は毎日、こんなにたくさん息をしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "犬はどんな動物ですかと、私は犬に聞きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Asking a dog is absurd."}
+{"text": "そんなに高いかばんは買うませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うません is broken."}
+{"text": "あんな大きいの犬が、うちのとなりに住んでいる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "大きいの犬 is wrong; の after い-adjective."}
+{"text": "どんな本を読むましたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むました is broken."}

@@ -1,0 +1,13 @@
+{"text":"姉は結婚していますが、まだ彼氏もいません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Married but no boyfriend: contradiction."}
+{"text":"私の家は駅の近くに住んでいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"A house cannot live somewhere."}
+{"text":"私は昨日、田中さんの名前を知っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"State ています clashes with yesterday."}
+{"text":"弟はまだ小さいですから、結婚しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"A small child being married contradicts."}
+{"text":"姉は働いていますが、会社へ行ったことがありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Works at a company but never been: contradiction."}
+{"text":"私の祖母の姉の息子の妻の兄は大阪に住んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of relatives."}
+{"text":"私は毎朝、自分の名前を知っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody says they know their own name daily."}
+{"text":"私は今、私の体の中に住んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd statement."}
+{"text":"私の兄は東京の地球に住んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd redundant location."}
+{"text":"私は大阪を住んでいます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: 大阪に, not を."}
+{"text":"私の姉は銀行でとても忙しいく働いています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"忙しいく is a broken adverb."}
+{"text":"父は大きい会社が働いています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: 会社で, not が."}
+{"text":"私は日本の首相を知っていますが、顔も知りません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Knowing someone contradicts not knowing their face."}

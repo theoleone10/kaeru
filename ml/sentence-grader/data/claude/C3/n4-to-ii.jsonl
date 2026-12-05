@@ -1,0 +1,13 @@
+{"text": "昨日の試合に勝つといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "といい hopes for the future, not yesterday."}
+{"text": "去年の夏は涼しくなるといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Future hope form with a past time."}
+{"text": "先週の試験に合格するといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Non-past といい for a past event."}
+{"text": "おとといの会議が早く終わるといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hope form clashes with a past time."}
+{"text": "昨日の夜は星が見えるといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Future hope form with yesterday."}
+{"text": "去年の冬は雪がたくさん降るといいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "といい cannot hope about a past season."}
+{"text": "歩きたいなら、足で歩けばいいですよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Silly advice stating the obvious."}
+{"text": "水が飲みたいなら、口で水を飲めばいいですよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly literal advice."}
+{"text": "あなたの足が二本あるといいですね。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd hope."}
+{"text": "明日、太陽が昇るといいですね。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Hoping for a certainty is odd."}
+{"text": "宿題がわかりなければ、先生に聞けばいいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "わかりなければ is a broken negative."}
+{"text": "友達が日本を来るといいですね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "来る does not take を for destination."}
+{"text": "少し休めばいいですますよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いいですます is a broken ending."}

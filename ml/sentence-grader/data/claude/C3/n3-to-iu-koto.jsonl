@@ -1,0 +1,13 @@
+{"text": "私は昨日八時に寝たということです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reports hearsay or a deduction, not your own experience."}
+{"text": "私は今、とても疲れているということだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Not for your own feeling; it's hearsay or conclusion."}
+{"text": "私はこの歌が大好きだということです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not for stating your own opinion."}
+{"text": "私は先週、京都へ行ったということだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "You know your own trip; hearsay marker doesn't fit."}
+{"text": "私は明日、友達に会うつもりだということです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own intention can't be reported as hearsay."}
+{"text": "私の名前は田中ということです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody reports their own name as hearsay."}
+{"text": "一足す一は二ということだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Basic fact is not reported or deduced this way."}
+{"text": "ニュースによると、水はぬれているということです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "News would never report something so obvious."}
+{"text": "彼は人間だということは、彼は人間ということだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular conclusion explains nothing."}
+{"text": "会議は延期されたますということです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "延期されたます is broken; ということです is fine."}
+{"text": "試験は来週に行うれたということだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行うれた is a broken passive; ということだ is fine."}
+{"text": "店は今日休むいるということです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むいる is broken; ということです is fine."}
+{"text": "傘がぬれているということは、今日は晴れだったということだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Wet umbrella implies rain; conclusion is backwards."}

@@ -1,0 +1,13 @@
+{"text":"この部屋は広くて、狭いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradictory qualities cannot be joined with て."}
+{"text":"今日は暑くて、寒いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Hot and cold contradict."}
+{"text":"弟は背が高くて、低いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Tall and short contradict."}
+{"text":"先生は静かで、うるさいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Quiet and noisy contradict."}
+{"text":"彼は元気で、病気です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Healthy and sick contradict."}
+{"text":"この映画は面白くて、つまらなかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Interesting and boring contradict."}
+{"text":"このペンはハンサムで元気です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A pen cannot be handsome or lively."}
+{"text":"空は親切で安いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nonsense description of the sky."}
+{"text":"私の鉛筆は静かで安くて親切です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A pencil being kind is odd."}
+{"text":"昨日の映画は長くて面白かたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"面白かた is a broken past form."}
+{"text":"母は優しくて、料理を上手です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: 料理が上手."}
+{"text":"先生は優しくて、おもしろくないでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ないでした is a broken past negative."}
+{"text":"私の猫は白くて小さくて静かで元気できれいで優しくて有名です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd overlong string of adjectives."}

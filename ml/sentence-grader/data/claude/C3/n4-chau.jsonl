@@ -1,0 +1,13 @@
+{"text":"犬が死んじゃって、とてもうれしかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ちゃう marks regret; joy at a death clashes."}
+{"text":"宿題が全部終わっちゃって、まだ一行も書いていない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Completion contradicts having written nothing."}
+{"text":"友達にきれいな絵をもらっちゃって、とても悲しい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Receiving a nice gift then feeling sad is contradictory."}
+{"text":"財布をなくしちゃったけど、ちゃんと全部持っているよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Lost wallet contradicts having everything."}
+{"text":"全部食べちゃいましたが、まだ一口も食べていません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ate everything contradicts not eating a bite."}
+{"text":"社長、本日の会議で、私が話しちゃいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Casual ちゃう clashes with the formal address and setting."}
+{"text":"顔を洗っちゃって、ご飯を食べちゃって、寝ちゃった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Chaining ちゃう on routine actions is odd."}
+{"text":"私は日本人だけど、毎日日本語を話しちゃう。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Regretful ちゃう for ordinary native speech is odd."}
+{"text":"お葬式で、私は丁寧にお辞儀しちゃいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"ちゃう for a deliberate respectful act is odd."}
+{"text":"昨日の夜、テレビを見るて寝ちゃった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見るて is not a て form; target fine."}
+{"text":"先生に宿題を出す忘れて、怒られちゃいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"出す忘れて is broken; target fine."}
+{"text":"ケーキを食べちゃったから、おなかが痛いなった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"痛いなった is broken; should be 痛くなった."}
+{"text":"ケーキを全部作っちゃったけど、半分しかできていない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Completely made contradicts half done."}

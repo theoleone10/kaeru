@@ -1,0 +1,13 @@
+{"text": "行きたくないし、行く必要もないので、行かざるを得ない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No need to go contradicts having no choice."}
+{"text": "時間はたっぷりあるので、急がざるを得ない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Plenty of time gives no need to hurry."}
+{"text": "雨がやんで晴れたので、試合を中止せざるを得ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Good weather doesn't force a cancellation."}
+{"text": "どれでも自由に選べるので、これを選ばざるを得ません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Free choice contradicts having no choice."}
+{"text": "お金が十分あるから、旅行をあきらめざるを得ない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Enough money doesn't force giving up."}
+{"text": "病気がすっかり治ったので、入院せざるを得ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being cured doesn't force hospitalisation."}
+{"text": "私は人間なので、鼻で息を吸わざるを得ません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: breathing isn't a reluctant decision."}
+{"text": "ママ、ぼく、おしっこに行かざるを得ないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Formal phrase is odd from a small child."}
+{"text": "友達の兄の妻の上司の猫に謝らざるを得ない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives."}
+{"text": "のどが水を欲しがるので、口に水を入れざるを得ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd way to say drinking water."}
+{"text": "台風が来るたので、旅行をやめざるを得ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "来るた should be 来た."}
+{"text": "雨が強いくなったので、帰らざるを得なかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "強いくなった should be 強くなった."}
+{"text": "彼の説明は正しいだから、認めざるを得ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "正しいだから should be 正しいから."}

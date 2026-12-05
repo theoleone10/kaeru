@@ -1,0 +1,13 @@
+{"text":"明日、友だちに会いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past ました with 明日."}
+{"text":"来年、私は大学に入りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past ました with 来年."}
+{"text":"あさって、何も食べませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past negative with あさって."}
+{"text":"来月、仕事をしませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past negative with 来月."}
+{"text":"明日の朝、六時に起きませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past negative with 明日."}
+{"text":"私は昨日、息をしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to report breathing."}
+{"text":"犬は昨日、新聞を読みませんでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to report a dog not reading."}
+{"text":"私は昨日、足で歩きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd; nobody adds 足で."}
+{"text":"昨日、私は口を使って水を飲みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needlessly wordy and odd."}
+{"text":"昨日、友だちに会いて、映画を見ました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いて is not a て form; ました fine."}
+{"text":"先週、京都へ行きました、とても楽しいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"楽しいでした is broken; ました fine."}
+{"text":"朝ご飯を食べませんでした、コーヒーを飲むた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むた is a broken past."}
+{"text":"明日の夜、友だちに電話をかけました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past ました with 明日."}

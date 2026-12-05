@@ -1,0 +1,56 @@
+{"text": "毎日練習してこそ、どんどん下手になる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Practice doesn't bring getting worse."}
+{"text": "ゆっくり休んでこそ、体がひどく疲れる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rest is no condition for tiredness."}
+{"text": "昨日は駅に行ってこそ、切符を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Plain past sequence; needs てから or 行って."}
+{"text": "手を洗ってこそ、ご飯を食べてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request can't follow; needs てから."}
+{"text": "全員で協力してこそ、仕事が全く進まない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Cooperation is no condition for no progress."}
+{"text": "平気でうそをついてこそ、人に信頼される。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Lying is no condition for trust."}
+{"text": "口を開けてこそ、口が開く。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular and absurd."}
+{"text": "母の姉の友達の娘の家に行ってこそ、楽しい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "足の裏を床につけてこそ、人は床に立っている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd maxim about standing."}
+{"text": "手で冷蔵庫の戸を引いてこそ、牛乳が手に入る。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd maxim about getting milk."}
+{"text": "苦労してこそ、成功の喜びが大きいになる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "大きいになる should be 大きくなる."}
+{"text": "自分で考えてこそ、力がつくのだと思うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "思うます should be 思います."}
+{"text": "実際に会ってこそ、相手の気持ちがわかるできる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "わかるできる is broken; should be わかる."}
+{"text": "互いに信頼し合ってこそ、本当の友人と言える。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "体を動かしてこそ、ご飯がおいしいんだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "お客様に喜んでいただいてこそ、良い店と言えます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "苦しい時に助け合ってこそ、家族である。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "現地に行ってこそ、その国の文化がわかります。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "みんなで食べてこそ、鍋はうまいんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "自由は、責任を持ってこそ認められる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "漢字は何度も書いてこそ、覚えられるのです。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "本番で力を出してこそ、プロだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "健康であってこそ、人生を楽しむことができる。", "label": "correct", "error_type": null, "register": "written", "note": "であってこそ after a noun or な-adjective."}
+{"text": "基礎を学んでこそ、応用ができるようになります。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "使ってこそ、道具は価値があるんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "歴史を知ってこそ、未来を考えることができる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "親になってこそ、わかる気持ちがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "自分で働いて買ってこそ、ありがたみがわかる。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "平和であってこそ、経済も発展する。", "label": "correct", "error_type": null, "register": "written", "note": "であってこそ after a noun or な-adjective."}
+{"text": "相手の話を聞いてこそ、良い議論ができます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "山は頂上まで登ってこそ、気持ちがいい。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "法律は皆が守ってこそ、意味を持つ。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "花は毎日世話をしてこそ、きれいに咲きます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "冬は雪が降ってこそ、冬らしいと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "知識は実際に使ってこそ、身につくものだ。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "間違えてこそ、外国語は上手になるんですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "桜は青空の下で見てこそ、美しい。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "努力を重ねてこそ、夢は現実となる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "音楽は生で聞いてこそ、感動します。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "約束は守ってこそ、約束なんだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "住民が参加してこそ、町は良くなる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "チーム全員が力を合わせてこそ、勝てるのです。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "温泉はゆっくり入ってこそ、疲れが取れる。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "読者がいてこそ、作家は書き続けられる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "安全であってこそ、お客様に選ばれます。", "label": "correct", "error_type": null, "register": "polite", "note": "であってこそ after a noun or な-adjective."}
+{"text": "新鮮な魚は、刺身で食べてこそうまい。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "子どもは外で遊んでこそ、たくましく育つ。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "自分を大切にしてこそ、人にも優しくなれます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "好きなことを仕事にしてこそ、頑張れるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "厳しい冬を越えてこそ、木は強くなる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "意見を言い合ってこそ、会議をする意味があります。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "浴衣は夏祭りに着てこそ、楽しいよね。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "失敗の原因を調べてこそ、次の成功がある。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}
+{"text": "練習を休まず続けてこそ、結果が出ます。", "label": "correct", "error_type": null, "register": "polite", "note": "てこそ: only by doing this is the result real."}
+{"text": "苦い経験をしてこそ、大人になれるんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "てこそ: only by doing this is the result real."}
+{"text": "人に読まれてこそ、本は生きる。", "label": "correct", "error_type": null, "register": "written", "note": "てこそ: only by doing this is the result real."}

@@ -1,0 +1,13 @@
+{"text": "先生、早く宿題を出しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なさい is from above; a student cannot order a teacher."}
+{"text": "課長、この資料を見なさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Ordering a boss with なさい is unacceptable."}
+{"text": "社長、もっと勉強しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なさい toward a company president is rude."}
+{"text": "お母さん、早く起きなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A child ordering a parent; なさい goes downward."}
+{"text": "先輩、ちゃんと片付けなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A junior cannot order a senior with なさい."}
+{"text": "お客様、ここで靴を脱ぎなさい。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なさい to a customer is rude."}
+{"text": "犬に向かって「明日までに漢字を覚えなさい」と言った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: ordering a dog to study kanji."}
+{"text": "母は赤ちゃんに「心臓を動かしなさい」と言った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody orders a baby to move its heart."}
+{"text": "猫に「今月の家計簿をつけなさい」と言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd order to a cat."}
+{"text": "雨に「早くやみなさい」と母が叫んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Ordering the rain to stop is odd."}
+{"text": "手を洗わて、ご飯を食べなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "洗わて is a broken て form; なさい fine."}
+{"text": "ちゃんと食べるて、すぐ寝なさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べるて is not a valid て form."}
+{"text": "早く部屋に掃除しなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Object of 掃除する needs を, not に."}

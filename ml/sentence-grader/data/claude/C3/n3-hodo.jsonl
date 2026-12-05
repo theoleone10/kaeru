@@ -1,0 +1,13 @@
+{"text": "涙が出るほど、少しだけ笑いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ほど marks extreme degree; 少しだけ contradicts it."}
+{"text": "死ぬほど疲れたので、全然疲れていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Extreme tiredness contradicts not being tired."}
+{"text": "歯が痛くなるほど、全然甘くなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ほど describes extreme sweetness; 'not sweet' contradicts."}
+{"text": "立てないほど元気で、毎日走っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Extent 'can't stand' does not fit being energetic."}
+{"text": "お腹が痛くなるほど、少しだけ食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stomach ache degree needs a lot, not a little."}
+{"text": "驚くほど、みんなが予想した通りでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Surprising degree contradicts matching expectations."}
+{"text": "水を飲むほど、水を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular extent; says nothing."}
+{"text": "兄の友達の妹の犬が走るほど、私も走りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "歩けるほど元気です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Being able to walk is not a degree worth stating for an adult."}
+{"text": "箸が持てるほど、手が元気です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd extent; natives would not phrase it so."}
+{"text": "お腹が痛くなるほど食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken polite past."}
+{"text": "夜中まで眠れないほど、映画がこわいかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "こわいかった is a broken adjective past."}
+{"text": "頭が痛くなるほど勉強するいた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "勉強するいた is a broken past form."}

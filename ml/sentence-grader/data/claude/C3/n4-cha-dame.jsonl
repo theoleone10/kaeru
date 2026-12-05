@@ -1,0 +1,13 @@
+{"text": "明日までに宿題を出しちゃだめだよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Prohibition clashes with a deadline."}
+{"text": "風邪だから、早く薬を飲んじゃだめだよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Prohibition conflicts with urging to take medicine."}
+{"text": "お腹が空いたら、遠慮せずに食べちゃだめよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Encouragement cannot end in a prohibition."}
+{"text": "どうぞ、入っちゃだめです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "どうぞ invites, so prohibition clashes."}
+{"text": "遠慮しないで、たくさん飲んじゃだめよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Encouraging and forbidding at once."}
+{"text": "疲れたでしょう、ゆっくり休んじゃだめよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Sympathy then a ban on resting."}
+{"text": "自分の足で歩いちゃだめだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd prohibition."}
+{"text": "目を開けて、世界を見ちゃだめだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, needlessly literal prohibition."}
+{"text": "学校で勉強という活動をしちゃだめだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff, bookish phrasing for a casual ban."}
+{"text": "舌で言葉を話しちゃだめだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needlessly literal and absurd."}
+{"text": "このケーキを食べちゃだめだよ、わたしが作るでしたから。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "作るでした is a broken past."}
+{"text": "壁に絵をかいちゃだめだよ、先生におこらるから。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "おこらる should be おこられる."}
+{"text": "ここでサッカーしちゃだめだよ、あぶないだから。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "あぶないだから is broken; should be あぶないから."}

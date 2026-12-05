@@ -1,0 +1,13 @@
+{"text":"明日は雨が降ることになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Weather is not an arrangement; wrong use."}
+{"text":"明日は早く来ることになってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"A request cannot follow ことになる."}
+{"text":"昨日、母は財布を落とすことになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"An accident is not an arrangement."}
+{"text":"今夜は星がきれいに見えることになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Natural phenomena are not decided."}
+{"text":"私は今、とてもお腹がすくことになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Hunger is not a decided arrangement."}
+{"text":"来月、桜が咲くことになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Blossoms do not get decided."}
+{"text":"明日から、私は月へ散歩に行くことになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd announcement."}
+{"text":"この部屋では、天井を歩くことになっています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd rule."}
+{"text":"私は朝ご飯に、毎日ねこを食べることになっています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd rule."}
+{"text":"来週から、一日中息をしないことになりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd arrangement."}
+{"text":"結婚することになったので、母に電話するました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"電話するました is a broken verb."}
+{"text":"来月、東京に引っ越すことになって、友達が寂しいます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"寂しいます is a broken form."}
+{"text":"来年、アメリカへ行くことになって、勉強しりたいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しりたい is not a valid form."}

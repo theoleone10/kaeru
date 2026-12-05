@@ -1,0 +1,13 @@
+{"text": "遠くのビルを見て、この建物は高いと言いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Far from speaker needs あの."}
+{"text": "あなたの手のこの本はいくらですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Listener's book needs その."}
+{"text": "私のすぐ隣にいるあの人は私の妹です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Person next to me is この."}
+{"text": "私が今持っているそのかばんは、とても重いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bag in my hand is この."}
+{"text": "遠くの人を指して、この人はだれですかと聞いた。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Far person needs あの."}
+{"text": "このこのこの本は高いです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stuttered この, nobody says it."}
+{"text": "あの人はあの人のあの人です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsense chain of あの人."}
+{"text": "その人はその人です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty tautology."}
+{"text": "この私はこの学生です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd この before 私."}
+{"text": "この本は高いありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "高いありません is a broken negative."}
+{"text": "その学生は先生をです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "をです is an invalid ending."}
+{"text": "あの人は毎日走るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "走るました is a broken verb form."}
+{"text":"遠くの山を指して、この山は高いと言った。","label":"incorrect","error_type":"meaning","register":"casual","note":"Far from speaker needs あの."}

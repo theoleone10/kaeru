@@ -1,0 +1,13 @@
+{"text": "何も食べなかったので、ご飯を三杯食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Ate nothing contradicts three bowls."}
+{"text": "朝は何も飲まないので、毎朝コーヒーを飲みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Drinks nothing contradicts daily coffee."}
+{"text": "全部食べてしまったので、まだケーキをたくさん食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "All eaten contradicts eating more cake."}
+{"text": "言葉がわからないので、先生の話を全部理解しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not knowing words contradicts understanding all."}
+{"text": "車を持っていないので、毎日自分の車を運転して会社へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No car contradicts driving own car."}
+{"text": "犬が大きらいなので、毎日犬をなでます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hates dogs contradicts daily petting."}
+{"text": "毎朝、私は私の顔を私の手で洗います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly spells out obvious possessives."}
+{"text": "私は昨日、犬を書いて、犬を読んで、犬を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd verb and object mix."}
+{"text": "私は日本語を口で話します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant 口で; nobody says this."}
+{"text": "彼は本を目で見て、その本を読みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd redundant description."}
+{"text": "パンを食べませんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べませんです is broken."}
+{"text": "毎晩、日記を書いで、寝ます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書いで is a broken て form."}
+{"text": "毎晩、ニュースを見るませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るませんでした is broken."}

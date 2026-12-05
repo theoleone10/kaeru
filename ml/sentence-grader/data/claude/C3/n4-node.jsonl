@@ -1,0 +1,13 @@
+{"text":"先生に怒られたので、宿題を忘れました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Reason reversed: being scolded is the result, not cause."}
+{"text":"電車に乗ったので、駅に着きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"ので gives a reason, not a sequence of steps."}
+{"text":"お金がないので、高い車を買いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No money cannot be the reason for buying an expensive car."}
+{"text":"今日は暑いので、厚いコートを着ています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Heat is not a reason for a thick coat."}
+{"text":"この本は面白いので、全然読みたくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Interesting cannot be the reason for not wanting to read."}
+{"text":"宿題が終わったので、まだ遊べません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Finished homework is not a reason for being unable to play."}
+{"text":"私は人間なので、毎日息をしています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd reason; natives would never explain breathing this way."}
+{"text":"今日は水曜日なので、私は水を飲みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Wordplay reason with no real link; nobody says this."}
+{"text":"私は学生なので、私の学校へ私の自転車で行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repeated possessives."}
+{"text":"ご飯を食べたので、私はご飯を食べ終わりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Reason merely repeats the result."}
+{"text":"忙しいので、昼ご飯を食べるませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるません is a broken negative; ので is fine."}
+{"text":"寒いので、窓を閉めるてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"閉めるてください is a broken request form."}
+{"text":"雨が降っているので、バスに行きます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Means of transport needs で, not に."}

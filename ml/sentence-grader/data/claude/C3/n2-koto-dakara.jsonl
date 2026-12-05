@@ -1,0 +1,56 @@
+{"text": "時間を守る彼のことだから、今日も遅れてくるだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A punctual person doesn't support guessing lateness."}
+{"text": "けちな兄のことだから、皆にごちそうしてくれるだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Stinginess doesn't support guessing a treat."}
+{"text": "正直な彼女のことだから、またうそをつくでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honesty doesn't support guessing a lie."}
+{"text": "料理が下手な姉のことだから、おいしく作るに違いない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Being a bad cook doesn't support a good meal."}
+{"text": "泣き虫の妹のことだから、絶対に泣かないだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A crybaby doesn't support guessing no tears."}
+{"text": "無口な父のことだから、一晩中しゃべり続けるはずだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A quiet father doesn't support nonstop talking."}
+{"text": "母の妹の友達の夫の弟のことだから、来るだろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "足が二本ある父のことだから、二本の足で歩くだろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd: guessing the obvious about a body."}
+{"text": "人間である先生のことだから、息をしているでしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: nobody guesses that a person breathes."}
+{"text": "髪が黒い彼のことだから、頭に黒い髪があるだろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular guess nobody would make."}
+{"text": "優しい祖母のことだから、許すてくれるだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "許すて should be 許して."}
+{"text": "負けず嫌いな彼のことだから、毎日練習しるに違いない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "練習しる should be 練習する."}
+{"text": "忘れっぽい父のことだから、約束を忘れるているでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忘れるている should be 忘れている."}
+{"text": "寝坊ばかりする弟のことだから、まだ寝ているだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "心配性の母のことだから、駅まで迎えに来るでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "酒好きな部長のことだから、今夜も飲みに行くはずだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "努力家の彼女のことだから、必ず夢をかなえるだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "おしゃべりな田中さんのことだから、もう皆に話しただろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "負けず嫌いな妹のことだから、もう一回やると言うよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "親切な山田さんのことだから、手伝ってくれるはずです。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "方向音痴の彼のことだから、また道に迷っているんだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "慎重な社長のことだから、すぐには決めないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "猫好きの姉のことだから、きっと飼いたがるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "物知りな祖父のことだから、答えを知っているでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "あいつのことだから、どうせ宿題をやっていないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "体の強い兄のことだから、すぐに元気になるさ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "時間に正確な先生のことだから、もう来ているはずです。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "甘い物に目がない妹のことだから、全部食べたに違いない。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "経験豊かな彼のことだから、うまく解決するだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "怒りっぽい父のことだから、聞いたら怒るに決まっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "きれい好きな彼女のことだから、部屋も片づいているでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "気まぐれな彼のことだから、急に来ないかもしれない。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "勉強嫌いな弟のことだから、試験前も遊んでいるだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "明るい彼女のことだから、すぐ友達ができると思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "恥ずかしがり屋の娘のことだから、人前では歌わないだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "責任感の強い部下のことだから、最後までやるに違いない。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "買い物好きな母のことだから、また服を買ってくるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "いたずらっ子の息子のことだから、何か隠しているんだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "子ども思いの彼のことだから、誕生日には帰るでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "涙もろい姉のことだから、映画を見て泣いただろうね。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "のんびり屋の彼女のことだから、まだ準備中だと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "お酒に弱い課長のことだから、もう酔っているでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "頑固な祖父のことだから、考えを変えないだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "スポーツ万能な彼のことだから、スキーもすぐ覚えるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "食いしん坊のあの子のことだから、昼まで待てないだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "気が利く鈴木さんのことだから、予約してあるはずです。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "本が大好きな兄のことだから、図書館にいるんじゃないかな。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "飽きっぽい私の弟のことだから、三日でやめるだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "冗談好きな伯父のことだから、今のもうそでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "人のいい父のことだから、また頼まれて断れなかったんだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "仕事熱心な彼のことだから、休日も会社にいるだろう。", "label": "correct", "error_type": null, "register": "written", "note": "Person + のことだから, then a guess from their character."}
+{"text": "忘れ物の多い君のことだから、また鍵を忘れたんでしょ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "優秀な林さんのことだから、面接も問題ないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}
+{"text": "寂しがり屋の祖母のことだから、電話を待っているよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "早起きの祖父のことだから、もう散歩に出ただろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Person + のことだから, then a guess from their character."}
+{"text": "正義感の強い彼のことだから、黙っていないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Person + のことだから, then a guess from their character."}

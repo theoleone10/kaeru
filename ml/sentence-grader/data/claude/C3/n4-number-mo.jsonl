@@ -1,0 +1,13 @@
+{"text":"朝ご飯に卵を一個も食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"一〜も needs a negative; positive means nothing."}
+{"text":"教室に学生が一人もいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"一人も requires a negative verb."}
+{"text":"昨日は一度も雨が降った。","label":"incorrect","error_type":"meaning","register":"casual","note":"一度も cannot go with a positive verb."}
+{"text":"今朝は電話が一回もありました。","label":"incorrect","error_type":"meaning","register":"polite","note":"一回も needs ありません for not even once."}
+{"text":"先週、手紙を一通も書きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"一通も without a negative is wrong."}
+{"text":"冷蔵庫にりんごが一つも残っている。","label":"incorrect","error_type":"meaning","register":"casual","note":"一つも needs a negative."}
+{"text":"犬の足は四本もあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"も for an ordinary, expected amount sounds odd."}
+{"text":"一週間は七日もあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nothing surprising about seven days; も is odd."}
+{"text":"一年は十二か月もある。","label":"incorrect","error_type":"unnatural","register":"casual","note":"も stresses a normal fixed amount; nobody says it."}
+{"text":"私は目が二つもあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"も for the normal number of eyes is absurd."}
+{"text":"昨日、友達と三時間も話すました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すました is a broken ます form; も is fine."}
+{"text":"駅で二時間も待っませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"待っません is broken; も is fine."}
+{"text":"彼は一度も嘘をつかなかたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"なかたです is a broken negative; 一度も is fine."}

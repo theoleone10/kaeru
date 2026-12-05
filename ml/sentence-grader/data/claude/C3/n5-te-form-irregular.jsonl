@@ -1,0 +1,13 @@
+{"text":"友だちが来て、家にはだれも来ませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"A friend came yet nobody came."}
+{"text":"京都へ行って、ずっと東京にいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Went to Kyoto yet stayed in Tokyo."}
+{"text":"宿題をして、何もしませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Did homework yet did nothing."}
+{"text":"日本に来て、まだ一度も日本へ来たことがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Came to Japan yet never came: contradiction."}
+{"text":"散歩して、一歩も歩きませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Took a walk yet walked not one step."}
+{"text":"電話して、だれにも電話しませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Phoned yet phoned nobody."}
+{"text":"行って、来て、行って、来て、行って、来て、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless back-and-forth chain."}
+{"text":"勉強して、勉強して、勉強して、勉強しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless repetition of studying."}
+{"text":"ベッドへ行って、ベッドに来て、またベッドへ行って、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd going back and forth to the bed."}
+{"text":"掃除して、掃除して、洗濯して、掃除して、掃除しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repetition; nobody says this."}
+{"text":"毎日、図書館で勉強して、うちへ帰りませんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"帰りませんです is a broken ending."}
+{"text":"夏休みに海へ行って、友だちと遊ぶました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"遊ぶました is a broken verb form; 行って is fine."}
+{"text":"毎朝公園を散歩して、パンを食べますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べますた is a broken ending; して is fine."}

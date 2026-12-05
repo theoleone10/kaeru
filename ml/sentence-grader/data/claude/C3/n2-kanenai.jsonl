@@ -1,0 +1,55 @@
+{"text": "まじめに勉強すれば、大学に合格しかねない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Passing is good; use かもしれない."}
+{"text": "この薬を飲めば、母の病気が治りかねない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Recovery is good; かねない needs a bad result."}
+{"text": "今日は天気がいいので、楽しい遠足になりかねない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A fun trip is good; かねない needs something bad."}
+{"text": "ゆっくり休めば、すぐ元気になりかねないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Getting well is good; かねない is for bad results."}
+{"text": "申し訳ありませんが、ご質問にはお答えしかねないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Polite refusal needs かねます, not かねない."}
+{"text": "親切な彼なら、困っている人を助けかねない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Helping people is good, not a bad possibility."}
+{"text": "弟の友達の父の自転車の鍵の箱がなくなりかねない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "冷たい空気を鼻に入れると、風邪が体に入りかねない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes catching a cold this way."}
+{"text": "夜に太陽の光がないと、空が黒い色になりかねない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: warning that night gets dark."}
+{"text": "椅子に座ると、立っていない人になりかねない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd, circular warning about sitting."}
+{"text": "スピードを出すすぎると、事故を起こしかねない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出すすぎる should be 出しすぎる."}
+{"text": "このまま雨が降る続けると、川があふれかねない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "降る続ける should be 降り続ける."}
+{"text": "彼はお酒を飲むて、店で暴れかねない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "飲むて should be 飲んで."}
+{"text": "そんなに飲んだら、帰り道で倒れかねないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "一つのミスが大きな損害につながりかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "塩分を取りすぎると、体を壊しかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "この政策は国民の反発を招きかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "あの二人を隣に座らせたら、けんかになりかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "彼は約束を忘れかねないから、もう一度連絡しよう。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "大雨が続けば、橋が流されかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "睡眠不足が続くと、仕事で失敗しかねないですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "あの社長なら、急に計画を変えかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "誤った情報は社会に混乱を起こしかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "こんな薄着で出かけたら、風邪をひきかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "景気がさらに悪くなれば、会社は倒産しかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "火のそばに紙を置くと、火事になりかねないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "弟は負けたら、泣き出しかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "水不足は農業に深刻な影響を与えかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "その言い方では、相手を怒らせかねないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "パスワードが簡単だと、情報を盗まれかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "いたずら好きな妹なら、壁に絵をかきかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "このまま対立が続けば、戦争になりかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "今すぐ出ないと、最終電車に乗り遅れかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "小さな傷でも、放っておけば命に関わりかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "あいつは酔うと、知らない人に話しかけかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "この契約書のままでは、後で問題になりかねないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "森林を切りすぎると、動物が住む場所を失いかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "重い荷物を一人で運ぶと、腰を痛めかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "店員の態度が悪いと、客が離れかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "そんな冗談を言うと、誤解されかねないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "歩きながらの携帯電話は、事故を招きかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "金のためなら、彼は友達さえ裏切りかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "個人の情報が外に漏れかねない状態だ。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "毎晩夜更かしをしていたら、授業中に寝かねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "古い階段なので、急いで降りると転びかねないです。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "今年の暑さでは、米が不足しかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "子どもだけで川に行かせたら、おぼれかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "発表が遅れれば、住民の不安が広がりかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "うわさ好きな彼女に話すと、皆に広まりかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "古い建物は、強い地震で崩れかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "確認せずに送ると、別の人に届きかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "働きすぎは、心の病気の原因になりかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "気の短い部長なら、会議中に怒鳴りかねない。", "label": "correct", "error_type": null, "register": "casual", "note": "Someone is just the type to do something bad."}
+{"text": "薬の量を間違えると、命を落としかねないのです。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb stem + かねない warns of a bad outcome."}
+{"text": "この寒さでは、水道の水が凍りかねない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb stem + かねない warns of a bad outcome."}

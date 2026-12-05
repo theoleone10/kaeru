@@ -1,0 +1,13 @@
+{"text":"十年後、私は医者だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past だった with a future time."}
+{"text":"来年の春、弟は大学生だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past だった clashes with 来年."}
+{"text":"三年前、私は高校生だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Present だ with a past time."}
+{"text":"去年、この町は静かだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Present だ with 去年."}
+{"text":"あと三日で、私は十八歳だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past だった for a future birthday."}
+{"text":"先週の日曜日は雨じゃない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Present negative with a past day."}
+{"text":"私の母の姉の夫の弟の友だちは先生だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless possessive chain."}
+{"text":"この水は水だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Empty tautology."}
+{"text":"今日は二十四時間の一日だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd needless description."}
+{"text":"私の目は顔の上にある目だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Pointless self-describing statement."}
+{"text":"毎日、パンを食べるない人だ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"食べるない is a broken negative; だ fine."}
+{"text":"昨日は日曜日だった、だから本を読むた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"読むた is a broken past; だった fine."}
+{"text":"あれは私のかばんだ、とても重いくて。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"重いくて is broken; だ fine."}

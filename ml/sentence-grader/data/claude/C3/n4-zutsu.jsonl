@@ -1,0 +1,13 @@
+{"text":"私の家には、犬が二匹ずついます。","label":"incorrect","error_type":"meaning","register":"polite","note":"ずつ needs a distribution over groups."}
+{"text":"一年は、十二か月ずつあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"No distribution; ずつ does not fit."}
+{"text":"この箱には、りんごが五つずつ入っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"One box; no each."}
+{"text":"日本の人口は、一億二千万人ずつです。","label":"incorrect","error_type":"meaning","register":"polite","note":"A total, not per unit."}
+{"text":"この教室には、先生が一人ずついます。","label":"incorrect","error_type":"meaning","register":"polite","note":"One classroom; no each."}
+{"text":"富士山の高さは、三千七百メートルずつです。","label":"incorrect","error_type":"meaning","register":"polite","note":"A single measurement, not each."}
+{"text":"毎朝、髪の毛を一本ずつ数えてから、会社へ行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd routine."}
+{"text":"私は毎日、水を一滴ずつ二時間かけて飲みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"昨日、ご飯を一粒ずつ食べて、五時間かかりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"私は毎晩、足の指を一本ずつ友達に紹介します。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"先生がくるて、みんなに本を二冊ずつ配りました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"くるて is a broken て form."}
+{"text":"毎日あるくて、少しずつ体が元気になりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あるくて is a broken て form."}
+{"text":"一人ずつ名前をよぶて、教室に入ってください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"よぶて is a broken て form."}

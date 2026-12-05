@@ -1,0 +1,13 @@
+{"text":"昨日、私は友だちに会います。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with 昨日."}
+{"text":"先週、京都へ行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with 先週."}
+{"text":"去年の夏、海で泳ぎます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with 去年."}
+{"text":"三日前、友だちと映画を見ます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with a past time."}
+{"text":"昨日の朝、七時に起きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with 昨日."}
+{"text":"先月、東京に来ます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ます with 先月."}
+{"text":"私は毎日、空気を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd; nobody eats air."}
+{"text":"犬は毎日、新聞を読みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd habit for a dog."}
+{"text":"私は毎朝、足で水を飲みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd; nobody drinks with feet."}
+{"text":"私は毎日、目でご飯を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd; nobody eats with eyes."}
+{"text":"毎日、友だちを会いに学校へ行きます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"を with 会う is wrong; ます fine."}
+{"text":"毎朝、パンを食べます、コーヒーをのむて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"のむて is a broken form."}
+{"text":"毎日、新しいくて電車に乗ります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"新しいくて is broken."}

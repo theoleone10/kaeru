@@ -1,0 +1,13 @@
+{"text":"明日は地震が起きる予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Earthquakes are not planned."}
+{"text":"来週、財布をなくす予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Nobody plans to lose a wallet."}
+{"text":"今、私は頭が痛い予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present state is not a plan."}
+{"text":"先週、友達に会った予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past event; 予定 is for future plans."}
+{"text":"弟は来月、急に病気になる予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Sudden illness cannot be planned."}
+{"text":"今朝は、お腹がすく予定でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Hunger is not a plan."}
+{"text":"明日は、一日中ずっとまばたきをする予定です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd plan."}
+{"text":"私は来週、自分の影と話す予定です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd plan."}
+{"text":"今夜は、お風呂で三時間ほど息を止める予定です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd plan."}
+{"text":"今日の午後は、水を飲んで、水を飲んで、また水を飲む予定です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd schedule."}
+{"text":"切符はまだ買ませんが、来月京都へ行く予定です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買ませんis a broken form."}
+{"text":"週末は家族と、海に泳ぐに行く予定です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"泳ぐに行く is wrong; should be 泳ぎに."}
+{"text":"今日の会議は四時を始まる予定です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"始まる takes は/が, not を."}

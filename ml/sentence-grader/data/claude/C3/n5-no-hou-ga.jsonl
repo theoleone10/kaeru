@@ -1,0 +1,13 @@
+{"text":"象より蟻のほうが大きいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ants are smaller than elephants; roles reversed."}
+{"text":"夏より冬のほうが暑いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Winter is colder than summer."}
+{"text":"新幹線より自転車のほうが速いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Bullet trains are faster than bicycles."}
+{"text":"砂糖より塩のほうが甘いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Salt is not sweeter than sugar."}
+{"text":"海より池のほうが広い。","label":"incorrect","error_type":"meaning","register":"casual","note":"A pond is smaller than the sea."}
+{"text":"富士山より丘のほうが高いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"A hill is lower than Mt. Fuji."}
+{"text":"私のほうが私より背が高いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Comparing a person with themselves is absurd."}
+{"text":"兄の友だちの妹の犬のほうが、私の猫より大きいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"ご飯のほうが、ご飯より好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Comparing rice with rice is absurd."}
+{"text":"昨日の私より今日の私のほうが私です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless comparison nobody says."}
+{"text":"電車のほうが速いでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"速いでした is wrong; should be 速かったです."}
+{"text":"犬より猫のほうが静かありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"静かありません should be 静かじゃありません."}
+{"text":"コーヒーのほうが好きます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"好きます is not valid; should be 好きです."}

@@ -1,0 +1,13 @@
+{"text": "うちに猫が三台います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "台 is for machines, not animals."}
+{"text": "本を二枚買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "枚 is for flat things; books take 冊."}
+{"text": "友だちが五匹来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "匹 is for small animals, not people."}
+{"text": "昨日、ビールを三冊飲みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "冊 is for books; drinks take 杯."}
+{"text": "りんごを一人ください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "人 counts people, not apples."}
+{"text": "部屋にテレビが二本あります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "本 is for long things; TVs take 台."}
+{"text": "私は朝ご飯にりんごを千個食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd quantity for breakfast."}
+{"text": "私は今朝、水を一杯と水を一杯と水を一杯飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless repetition instead of 三杯."}
+{"text": "犬を一匹と犬を一匹と犬を一匹飼っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Natives say 三匹 once."}
+{"text": "私は毎日、足を二本使って歩いています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd thing to count."}
+{"text": "昨日、本屋で本を三冊買うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うました is a broken polite past."}
+{"text": "公園で犬が二匹遊んでるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊んでるます is a broken form."}
+{"text": "りんごを四つ食べますでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べますでした is a broken past."}

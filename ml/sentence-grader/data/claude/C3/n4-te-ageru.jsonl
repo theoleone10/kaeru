@@ -1,0 +1,13 @@
+{"text":"友だちが私に宿題を教えてあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Favour toward me needs てくれる."}
+{"text":"母が私のために弁当を作ってあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Mother doing for me is てくれる."}
+{"text":"先生が私に漢字を教えてあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Teacher helping me needs てくれる."}
+{"text":"兄は私に自転車を直してあげた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Direction wrong: favour to speaker."}
+{"text":"隣のおばあさんが私に道を教えてあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Favour to me; てあげる is outward."}
+{"text":"店員が私にコーヒーを入れてあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Done to me by another: てくれる."}
+{"text":"私は雨に傘をさしてあげました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Holding an umbrella for the rain is absurd."}
+{"text":"私は椅子に本を読んであげました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Reading to a chair is absurd."}
+{"text":"私は友だちの兄の奥さんの母に荷物を持ってあげました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"私は鏡の中の自分に手を振ってあげました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd situation for てあげる."}
+{"text":"妹にりんごを切てあげました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"切て is a broken て form."}
+{"text":"弟に本を読んであげて、とても喜んだでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"喜んだでした is a broken past."}
+{"text":"妹に新しいい服を買ってあげました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"新しいい is a broken adjective."}

@@ -1,0 +1,13 @@
+{"text": "私は二十歳でしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Guess about own age; speaker knows it."}
+{"text": "私の名前は田中でしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Guess about own name is absurd."}
+{"text": "今、私はおいしいケーキを食べているでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Guess about own current action."}
+{"text": "たぶん絶対に来るでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たぶん and 絶対 contradict."}
+{"text": "地震は昨日の朝に起きるでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Future guess with past time."}
+{"text": "私は今とても眠いでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Guess about own feeling."}
+{"text": "一足す一は二でしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Probably is odd for certain fact."}
+{"text": "あなたの右手は体の一部でしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd guess about obvious fact."}
+{"text": "大きい象は小さい蟻より大きいでしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Hedging an obvious fact is odd."}
+{"text": "昨日私が食べた朝ごはんは、私の口に入ったでしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd hedge on obvious fact."}
+{"text": "明日は田中さんが学校を来るでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学校を来る needs に or へ."}
+{"text": "あの店のラーメンは、おいしいくて安いでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おいしいくて is a broken te-form."}
+{"text": "山田さんは今、図書館で本を読むているでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むている is broken."}

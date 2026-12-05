@@ -1,0 +1,13 @@
+{"text": "机の上に新しい本がします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がする is for smell, sound, taste; existence needs ある."}
+{"text": "駅の前に大きいビルがしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A building is not a sensation; がする doesn't mean exists."}
+{"text": "この町には古いお寺がします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がする cannot say a place has a temple."}
+{"text": "来週、旅行の予定がします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A plan is not perceived; がする needs a sensation."}
+{"text": "彼の部屋に大きいテレビがしています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がする cannot describe owning or having an object."}
+{"text": "冷蔵庫に牛乳が二本がします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Counting items is ある, not がする."}
+{"text": "耳から、耳のにおいがします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but absurd source and smell."}
+{"text": "口の中で、口の味がしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Taste of the mouth itself; nobody phrases it so."}
+{"text": "この水は、水の味の味がする。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless repeated の味; absurd."}
+{"text": "友達の背中から、友達の背中の味がしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: tasting a friend's back."}
+{"text": "昨日、隣の部屋で大きな音がしまた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しまた is a broken form of しました."}
+{"text": "このスープはレモンの味がしますです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ますです stacks two polite endings."}
+{"text": "今日はいい事がありそうな気がしますた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しますた is broken; should be しました."}

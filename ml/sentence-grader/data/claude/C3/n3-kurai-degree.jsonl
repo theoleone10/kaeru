@@ -1,0 +1,13 @@
+{"text": "動けないくらい元気です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Degree 'can't move' does not fit being energetic."}
+{"text": "眠れないくらい眠いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Can't sleep from sleepiness is illogical."}
+{"text": "笑いたくなるくらい悲しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The degree example does not match sadness."}
+{"text": "結婚ぐらいしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Minimum-style ぐらい cannot go with a big matter."}
+{"text": "命ぐらい大切にしなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "'At least' ぐらい is for small things, not life."}
+{"text": "全部食べられるくらい、お腹がいっぱいだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Full stomach contradicts being able to eat everything."}
+{"text": "水が飲みたいくらい、水が飲みたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautology; the degree is the same as the quality."}
+{"text": "一足す一が分かるくらい、私は頭がいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly trivial degree example."}
+{"text": "歩けるくらい、足がついています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd degree example."}
+{"text": "靴をはけるくらい、足が二本ある。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd degree example."}
+{"text": "昨日は泣きたいくらい、とても疲れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "疲れるました is a broken past."}
+{"text": "動けないくらい、おなかがすきくて仕方ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "すきくて is a broken adjective form."}
+{"text": "先生に挨拶ぐらい、ちゃんと言うします。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言うします is a broken verb."}

@@ -1,0 +1,13 @@
+{"text": "旅行で写真を撮ったり、何もしませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たり lists actions; 'nothing' contradicts it."}
+{"text": "昨日は本を読んだり、一日中何も読みませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reading and reading nothing contradict."}
+{"text": "夏休みは海で泳いだり、一度も海へ行きませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Swam yet never went to the sea."}
+{"text": "毎日たくさん食べたり、何も食べません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Eating a lot and nothing contradict."}
+{"text": "先週は買い物をしたり、一度も外に出ませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shopping yet never went out."}
+{"text": "週末は走ったり、足が痛くて全然動けませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Running contradicts being unable to move."}
+{"text": "毎日、足で歩いたり、手で歩いたりします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd example pair."}
+{"text": "私は朝ごはんを食べたり、口を開けたりします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, redundant example."}
+{"text": "寝たり、目を閉じたりします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious and odd as a list."}
+{"text": "私は毎日、立ったり、足を使ったりします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd examples."}
+{"text": "掃除をしたり、洗濯をしたりしますです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しますです is a broken ending."}
+{"text": "本を読んだり、映画を見たりしましたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Double past polite ending is broken."}
+{"text": "休みの日は、散歩したり、友だちと会ったりしくます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しくます is a broken verb form."}

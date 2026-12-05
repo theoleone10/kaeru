@@ -1,0 +1,23 @@
+{"text": "この公園は子どもに限らず、子どもだけが入れます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "\"Not only\" contradicts \"only children\"."}
+{"text": "先着十名に限り、何人でも入場できます。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Only ten\" contradicts \"any number\"."}
+{"text": "暑くて汗が出る日は、熱いストーブに限る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A hot stove is not the best thing in heat."}
+{"text": "疲れて倒れそうな日は、寝ないで働くに限る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Working on is not best when exhausted."}
+{"text": "日本に限らず、この鳥は日本にしかいない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Not only Japan\" contradicts \"only Japan\"."}
+{"text": "東京は日本の首都に限る。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に限る gives a preference, not a fact."}
+{"text": "友達の母の姉の娘の犬に限って、そんなことはしない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "息を吸いたい時は、鼻と口に限る。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd preference; nobody recommends this."}
+{"text": "目を開けた時に限って、目が開いている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular and absurd."}
+{"text": "机に限らず、犬にも足が四本ある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd comparison of desks and dogs."}
+{"text": "忙しい日に限って、客がたくさん来るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "来るました should be 来ました."}
+{"text": "この歌は若者に限らず、お年寄りにも知るられている。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "知るられている should be 知られている."}
+{"text": "疲れた時は、熱いお風呂に入るて早く寝るに限る。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "入るて should be 入って."}
+{"text": "最近は女性に限らず、男性も肌の手入れをする。", "label": "correct", "error_type": null, "register": "written", "note": "に限らず: not only X."}
+{"text": "この店は週末に限らず、平日も混んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "に限らず: not only X."}
+{"text": "傘を持っていない日に限って、雨が降る。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: of all times or people."}
+{"text": "うちの息子に限って、そんなことをするはずがない。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: of all times or people."}
+{"text": "疲れた時は、甘いものに限るね。", "label": "correct", "error_type": null, "register": "casual", "note": "に限る: X is the best choice."}
+{"text": "夏の旅行は、やっぱり海に限る。", "label": "correct", "error_type": null, "register": "casual", "note": "に限る: X is the best choice."}
+{"text": "本日に限り、全品半額といたします。", "label": "correct", "error_type": null, "register": "written", "note": "に限り: only X, on notices."}
+{"text": "会員の方に限り、無料でご利用いただけます。", "label": "correct", "error_type": null, "register": "written", "note": "に限り: only X, on notices."}
+{"text": "写真を撮りたい時に限って、電池が切れている。", "label": "correct", "error_type": null, "register": "casual", "note": "に限って: of all times or people."}
+{"text": "日本に限らず、多くの国で子どもが減っています。", "label": "correct", "error_type": null, "register": "polite", "note": "に限らず: not only X."}
