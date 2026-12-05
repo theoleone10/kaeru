@@ -55,3 +55,10 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Claude coordinates the run and spot-checks the output. It does not rewrite every line.
 - Chunks 1–35 stay as Claude wrote them. Report Gemini's share in the dataset report, so its labels can be checked separately against the gold set.
 - Google's terms on training models with Gemini output were not checked before this step.
+
+## 2026-12-05 — First full dataset: keep the 30% cap per error type
+
+- The first full assemble gave 38,532 rows (15,413 correct, 23,119 wrong; train 34,677, val 3,855), below the spec's 80k–120k estimate.
+- The size is set by `assemble.max_error_type_share: 0.3`. About 26k of the code-made errors are `connection`, and the cap keeps 11,559 of them. A 40% cap would give about 58k rows, with `connection` making up two thirds of the wrong ones.
+- The owner chose to keep 30% for the first model, so the error types stay balanced. A 40% cap can be tried in P4 and compared on the gold set.
+- To grow the set without that imbalance, add other error types: more C3 sentences, more particle and lookalike rules.

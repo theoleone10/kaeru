@@ -2470,7 +2470,7 @@
   },
   "n3-sae-ba": {
    "target_forms": [
-    "さえ(?=[^。、！？]{0,12}(?:[えけげせぜてでねへべめれ]ば|なら))"
+    "さえ(?=[^。、！？]{0,12}(?:[えけげせぜてでねへべめれ]ば|なら|[ただ]ら|[うくぐすつぬぶむる](?:いい|よい|良い)|ます(?:いい|よい|良い)))"
    ],
    "sentence_prompts": [
     "Say you can sleep anywhere as long as you have a pillow.",
