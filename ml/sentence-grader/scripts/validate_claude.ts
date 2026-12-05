@@ -11,6 +11,10 @@ const rejectsFile = path.join(claudeDir, 'rejects.jsonl');
 const REGISTERS = ['casual', 'polite', 'written'];
 const WRONG = ['meaning', 'unnatural', 'ungrammatical'];
 let rejectCount = 0;
+// --only a,b,c limits C3/C4 to those point ids / batch names so parallel sessions don't touch each other's files
+const onlyArg = process.argv.indexOf('--only');
+const only = onlyArg >= 0 ? new Set((process.argv[onlyArg + 1] ?? '').split(',')) : null;
+const want = (f: string) => !only || only.has(path.basename(f, '.jsonl'));
 
 function reject(task: string, id: string, line: string, reason: string) {
   fs.appendFileSync(rejectsFile, JSON.stringify({ task, id, reason, line }) + '\n');
@@ -53,8 +57,8 @@ const fillFile = p(config.paths.queue + '/C3-fill.txt');
 const fillNeed = new Map<string, number>(fs.existsSync(fillFile) ? fs.readFileSync(fillFile, 'utf8').split('\n').filter(Boolean).map((l) => l.split(/\s+/)).map(([id, n]) => [id, Number(n)]) : []);
 
 const c3Dir = path.join(claudeDir, 'C3');
-const c3Files = fs.existsSync(c3Dir) ? fs.readdirSync(c3Dir).filter((f) => f.endsWith('.jsonl')).sort() : [];
-if (!c3Files.length) warn('no C3 outputs in data/claude/C3 yet');
+const c3Files = fs.existsSync(c3Dir) ? fs.readdirSync(c3Dir).filter((f) => f.endsWith('.jsonl') && want(f)).sort() : [];
+if (!c3Files.length && !only) warn('no C3 outputs in data/claude/C3 yet');
 for (const f of c3Files) {
   const pid = path.basename(f, '.jsonl');
   const good: string[] = [];
@@ -97,8 +101,8 @@ for (const f of c3Files) {
 
 // ---------- C4 ----------
 const c4Dir = path.join(claudeDir, 'C4');
-const c4Files = fs.existsSync(c4Dir) ? fs.readdirSync(c4Dir).filter((f) => f.endsWith('.jsonl')).sort() : [];
-if (!c4Files.length) warn('no C4 outputs in data/claude/C4 yet');
+const c4Files = fs.existsSync(c4Dir) ? fs.readdirSync(c4Dir).filter((f) => f.endsWith('.jsonl') && want(f)).sort() : [];
+if (!c4Files.length && !only) warn('no C4 outputs in data/claude/C4 yet');
 for (const f of c4Files) {
   const batch = path.basename(f, '.jsonl');
   const inFile = p(`${config.paths.data}/c4_batches/${batch}.jsonl`);

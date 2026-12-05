@@ -39,3 +39,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Turned off seven politeness rules (`register:0` for n5-da, deshita, desu, masen, masenka, mashita, masu). Claude's spot check called endings like ますだ broken grammar, not a politeness mistake. They are listed in `disabled_rules` in `config/pipeline.yaml`.
 - Tatoeba sentences must belong to a native speaker. An English link no longer counts.
 - Other rules stay on until the native speaker's grades are in. The pilot sheet was drawn before these two changes and stays valid for grading.
+
+## 2026-12-05 — Full run started without the native grades (§7.6)
+
+- The owner chose to skip the native speaker's pilot grading for now and start P3. `out/pilot-sheet.csv` stays ungraded. When grades arrive, check rule error rates and C3 agreement against them and turn rules off then.
+- Until then, rules are kept or cut using Claude's C4 spot check only (threshold still 10%).
+- C3 and C4 run as Claude Code subagents (subscription path, §7.5.2). The terms were not re-checked before this step.
+- OmniRoute (free third-party models) was tried for C3 fill sentences and rejected: most of its "correct" やがる sentences were broken Japanese.
+- Pilot C4 batches renamed `C4-P1`..`C4-P3`; the full sample is `C4-01`..`C4-11` (1,034 of 34,465 corruptions, 3%).
