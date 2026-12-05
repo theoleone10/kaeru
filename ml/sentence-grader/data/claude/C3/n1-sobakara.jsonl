@@ -57,3 +57,12 @@
 {"text": "予約を取るそばから、キャンセルの連絡が入ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Cancellations come as fast as bookings."}
 {"text": "返すそばから、彼はまた私に本を借りに来る。", "label": "correct", "error_type": null, "register": "casual", "note": "Cycle of borrowing again and again."}
 {"text": "網を直すそばから、また魚に破られた。", "label": "correct", "error_type": null, "register": "written", "note": "Net torn again as fast as repaired."}
+{"text": "部屋を片づけるそばから、猫が物を落とす。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "注文を受けるそばから、また電話が鳴る。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "打ち合わせの内容は、聞くそばから忘れてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "掃除をしたそばから、子どもが砂を持ち込む。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "薬を塗るそばから、傷口がまた開いてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "書類を整理するそばから、新しい書類が届く。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "洗ったそばから、あの子は泥だらけになって帰る。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "編むそばから、猫が毛糸をほどいてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "一つ直したそばから、また別の場所が壊れる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}

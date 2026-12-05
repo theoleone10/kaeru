@@ -1,0 +1,66 @@
+{"text": "京都ならではの交通渋滞に、毎日うんざりしている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ならでは praises unique value; here it is a complaint."}
+{"text": "この町ならではの悪臭で、頭が痛くなった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Negative uniqueness does not take ならでは."}
+{"text": "子どもならではの失敗に、先生はひどく怒った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ならでは is for positive qualities, not blame."}
+{"text": "どこの店にもある、この店ならではのメニューです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Something found everywhere is not 'unique to'."}
+{"text": "この店ならではのひどい接客に、客は怒って帰った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Bad service is not a quality ならでは can praise."}
+{"text": "手作りならではの不器用さに、がっかりした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ならでは needs an appreciated trait, not disappointment."}
+{"text": "この机は、机ならではの机の形をしている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular and empty; nobody says this."}
+{"text": "ねえ、このラーメン、ならではの味だよね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "No noun before ならでは; stiff and incomplete."}
+{"text": "私は、人間ならではの二本の足で歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Oddly used for an everyday trivial trait."}
+{"text": "彼ならではの、ごく普通の朝ごはんを食べた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Ordinary breakfast is not 'only he can offer'."}
+{"text": "手作りならではの温かさがあるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あるます is a broken ます form."}
+{"text": "北海道ならではの新鮮な海の幸を、思いきり味わった。", "label": "correct", "error_type": null, "register": "written", "note": "Seafood only Hokkaido can offer."}
+{"text": "この宿は、小さな宿ならではの温かい接客が自慢です。", "label": "correct", "error_type": null, "register": "polite", "note": "Warm service only a small inn can give."}
+{"text": "冬の沖縄ならではの穏やかな海を楽しんだ。", "label": "correct", "error_type": null, "register": "written", "note": "Calm sea unique to Okinawa winters."}
+{"text": "老舗ならではの落ち着いた雰囲気が心地よい。", "label": "correct", "error_type": null, "register": "written", "note": "Calm mood of an old shop."}
+{"text": "地元の人ならではの穴場を教えてもらった。", "label": "correct", "error_type": null, "register": "casual", "note": "A hidden spot only locals know."}
+{"text": "職人ならではの細かい仕事ぶりに感心した。", "label": "correct", "error_type": null, "register": "written", "note": "Admired the craftsman's detailed work."}
+{"text": "母ならではの優しい味付けで、心まで温まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Seasoning only a mother can make."}
+{"text": "この祭りは、この町ならではの伝統行事だ。", "label": "correct", "error_type": null, "register": "casual", "note": "A tradition unique to this town."}
+{"text": "田舎ならではの静かな夜が好きだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Quiet nights only the countryside has."}
+{"text": "都会ならではの便利さを、毎日感じている。", "label": "correct", "error_type": null, "register": "casual", "note": "Convenience unique to the city."}
+{"text": "春ならではの桜の香りが、町中に広がった。", "label": "correct", "error_type": null, "register": "written", "note": "A scent only spring brings."}
+{"text": "専門店ならではの品ぞろえに、思わず見入った。", "label": "correct", "error_type": null, "register": "casual", "note": "Selection only a specialist shop has."}
+{"text": "プロならではの確かな技術を見せてもらった。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill only a pro can show."}
+{"text": "女性ならではの細やかな気配りに助けられた。", "label": "correct", "error_type": null, "register": "written", "note": "Attentiveness appreciated as distinctive."}
+{"text": "現場で働く人ならではの意見は、とても貴重だ。", "label": "correct", "error_type": null, "register": "written", "note": "Views only on-site staff can give."}
+{"text": "この旅館は、温泉街ならではの趣がある。", "label": "correct", "error_type": null, "register": "written", "note": "Charm of a hot-spring town."}
+{"text": "雪国ならではの冬の遊びを、子どもに教えたい。", "label": "correct", "error_type": null, "register": "casual", "note": "Winter play only snow country has."}
+{"text": "この味は、手作りならではです。", "label": "correct", "error_type": null, "register": "polite", "note": "ならではです as predicate."}
+{"text": "海辺の町ならではの、新鮮な魚料理に舌鼓を打った。", "label": "correct", "error_type": null, "register": "written", "note": "Fresh fish only seaside towns offer."}
+{"text": "小さな店ならではの、客との距離の近さがいい。", "label": "correct", "error_type": null, "register": "casual", "note": "Closeness to customers only a small shop has."}
+{"text": "日本ならではの四季の美しさを写真に収めた。", "label": "correct", "error_type": null, "register": "written", "note": "Beauty of the four seasons unique to Japan."}
+{"text": "それは、経験豊富な先生ならではの助言だった。", "label": "correct", "error_type": null, "register": "written", "note": "Advice only an experienced teacher gives."}
+{"text": "この屋台ならではの、あの味がまた食べたい。", "label": "correct", "error_type": null, "register": "casual", "note": "A flavour only this stall has."}
+{"text": "古い町並みならではの風情に、観光客が集まる。", "label": "correct", "error_type": null, "register": "written", "note": "Charm of an old streetscape."}
+{"text": "彼女ならではの明るさが、職場を変えた。", "label": "correct", "error_type": null, "register": "written", "note": "Cheerfulness only she has."}
+{"text": "山の宿ならではの、星空の見える露天風呂に入った。", "label": "correct", "error_type": null, "register": "casual", "note": "Open-air bath only a mountain inn offers."}
+{"text": "大阪ならではの、ユーモアあふれる会話が楽しい。", "label": "correct", "error_type": null, "register": "casual", "note": "Humorous talk unique to Osaka."}
+{"text": "この絵は、若い画家ならではの自由さに満ちている。", "label": "correct", "error_type": null, "register": "written", "note": "Freedom only a young painter has."}
+{"text": "ここは、海に近い町ならではの活気がある。", "label": "correct", "error_type": null, "register": "casual", "note": "Energy typical of a port town."}
+{"text": "老人ならではの深い知恵に、何度も救われた。", "label": "correct", "error_type": null, "register": "written", "note": "Wisdom of the elderly."}
+{"text": "この製品は、日本の技術ならではの高い品質を誇る。", "label": "correct", "error_type": null, "register": "written", "note": "Quality only Japanese technology gives."}
+{"text": "雨の京都ならではの、しっとりした景色を歩いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Moist scenery unique to rainy Kyoto."}
+{"text": "地方ならではの季節の行事が、今も残っている。", "label": "correct", "error_type": null, "register": "written", "note": "Seasonal events unique to rural areas."}
+{"text": "この喫茶店ならではの、手作りのケーキが人気だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Cake only this café makes."}
+{"text": "祖母の家ならではの、畳の匂いが好きだ。", "label": "correct", "error_type": null, "register": "casual", "note": "A smell unique to grandma's house."}
+{"text": "先輩ならではの視点で、新人に助言してくれた。", "label": "correct", "error_type": null, "register": "written", "note": "Perspective only a senior has."}
+{"text": "この島ならではの美しい夕日を、毎日見ている。", "label": "correct", "error_type": null, "register": "casual", "note": "Sunsets unique to the island."}
+{"text": "ここでしか食べられない、土地ならではの郷土料理です。", "label": "correct", "error_type": null, "register": "polite", "note": "Local dish tied to the land."}
+{"text": "国産ならではの安心感が、この商品の売りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Reassurance only domestic goods give."}
+{"text": "ライブ会場ならではの迫力に、鳥肌が立った。", "label": "correct", "error_type": null, "register": "casual", "note": "Power only a live venue has."}
+{"text": "ここは、山に囲まれた村ならではの静けさだ。", "label": "correct", "error_type": null, "register": "written", "note": "Stillness of a mountain village."}
+{"text": "あのお店は、親子ならではの息の合った接客が評判だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Service in sync like only a parent and child."}
+{"text": "子ども時代ならではの、無邪気な夢を思い出した。", "label": "correct", "error_type": null, "register": "written", "note": "Innocent dreams unique to childhood."}
+{"text": "この町ならではの温かさがあるでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "北海道ならではの景色を見えました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "この味は、北海道ならではのものだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "夏祭りならではの活気に、気持ちが高まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "手作りの温かさは、家庭料理ならではだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "経験者ならではの助言が、とても役に立った。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "長年努力を重ねた人ならではの落ち着きがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "この町ならではの朝市は、観光客にも人気だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "離島ならではの静かな時間が、心を休めてくれる。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "海外の友人にも、日本ならではの文化を紹介した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "母の手料理ならではのやさしい味が懐かしい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "小さな町工場ならではの、きめ細かな対応に感動した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}

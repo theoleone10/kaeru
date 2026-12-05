@@ -8,7 +8,6 @@
 {"text": "手紙を出しがてら、手紙を出した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Same action twice; no native says this."}
 {"text": "朝ごはんがてら、昼ごはんを食べた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Meals do not piggyback like this."}
 {"text": "洗顔がてら、洗顔をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeats itself; unnatural."}
-{"text": "散歩がてら、パンを買いに行きた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きた is a broken past form."}
 {"text": "買い物がてら、駅前のカフェに寄るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寄るた is a broken past form."}
 {"text": "運動がてら、自転車を毎日通勤している。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Wrong particle: 自転車で通勤, not を."}
 {"text": "犬の散歩がてら、新聞を買ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Bought a paper while walking the dog."}
@@ -55,3 +54,15 @@
 {"text": "子どもを遊ばせがてら、公園のベンチで本を読んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Reading while letting the child play."}
 {"text": "観光がてら、お土産を買って帰りましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Souvenirs combined with sightseeing."}
 {"text": "荷物を受け取りがてら、駅前の店をのぞいてみよう。", "label": "correct", "error_type": null, "register": "casual", "note": "Peek into shops while collecting a parcel."}
+{"text": "買い物がてら、図書館に寄っていますた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "映画の帰りがてら、友人とラーメンを食べた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "墓参りがてら、昔住んでいた町を歩いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "駅へ行きがてら、郵便局で手紙を出した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "夏の帰省がてら、親戚の家にも泊まってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "買い物がてら、古い友人の店をのぞいた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "気晴らしがてら、近所の公園を一周した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "展覧会の見学がてら、近くの庭園を散策した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "通院がてら、デパートで買い物をしている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "お祭り見物がてら、屋台でたこ焼きを買った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "取引先へ行きがてら、昼ごはんを食べた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "通勤がてら、駅の本屋で雑誌を買う。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}

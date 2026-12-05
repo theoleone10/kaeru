@@ -8,6 +8,6 @@
 {"text": "朝になるや否や、夜になった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd sequence for や否や."}
 {"text": "ねえ、ご飯を食べるや否や、歯を磨くよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff や否や in chatty speech about a routine."}
 {"text": "授業が始まるや否や、授業が始まった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Same event twice; unnatural."}
-{"text": "ドアが開くや否や、犬が飛び出してきるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "きるた is a broken past of くる."}
-{"text": "彼は席に着くや否や、話し始めいた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話し始めいた is a broken verb form."}
 {"text": "新製品は発売されるや否や、売り切れるだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Verb plus だ is ungrammatical here."}
+{"text": "電車が止まるや否や、客が降りるいった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "試合が終わるや否や、観客は帰りた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}

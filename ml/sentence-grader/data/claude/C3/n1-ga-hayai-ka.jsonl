@@ -8,7 +8,6 @@
 {"text": "彼は椅子に座るが早いか、立っていた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Sitting then standing in one breath is odd."}
 {"text": "ドアを開けるが早いか、ドアが開いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Repeats the same event; no native would say it."}
 {"text": "ねえ、電話が鳴るが早いか、私は出たよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff が早いか in a chatty ねえ/よ sentence."}
-{"text": "ベルが鳴るが早いか、生徒たちは教室を飛び出すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "飛び出すた is a broken past form."}
 {"text": "彼は家に帰るが早いか、ベッドに倒れ込みた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "倒れ込みた is not a valid past form."}
 {"text": "店が開くが早いか、客が一斉に走るった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "走るった is a broken past form."}
 {"text": "犬は飼い主の姿を見るが早いか、走り出した。", "label": "correct", "error_type": null, "register": "written", "note": "The dog ran the instant it saw the owner."}
@@ -57,3 +56,10 @@
 {"text": "彼は話を終えるが早いか、さっさと帰っていった。", "label": "correct", "error_type": null, "register": "casual", "note": "Left right after finishing talking."}
 {"text": "妹は家に帰るが早いか、テレビをつけた。", "label": "correct", "error_type": null, "register": "casual", "note": "Turned on the TV right after getting home."}
 {"text": "馬はゲートが開くが早いか、勢いよく走り出した。", "label": "correct", "error_type": null, "register": "written", "note": "Horse bolted when the gate opened."}
+{"text": "弟は家に帰るが早いか、ゲームを始めるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "窓を開けるが早いか、冷たい風が吹き込んできた。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼は金を受け取るが早いか、店を飛び出した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "先生が休憩と言うが早いか、みんな立ち上がった。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "赤ちゃんは母を見るが早いか、手を伸ばした。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "駅に着くが早いか、彼は改札へ駆け出した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼は話を聞くが早いか、部屋を飛び出した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}

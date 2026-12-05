@@ -8,9 +8,6 @@
 {"text": "彼は水を飲まんばかりの顔で、コップを机に置いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes an ordinary drink as a dramatic look."}
 {"text": "弟は今にもトイレに行かんばかりに、玄関に座った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, mundane image for んばかり."}
 {"text": "会議室は、座らんばかりの人でいっぱいだった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Natives would not describe a crowd like this."}
-{"text": "彼女は今にも泣き出さんばかりの顔をしていたた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "していたた has a doubled past ending."}
-{"text": "会場は割れんばかりの拍手に包みまれた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "包みまれた is a broken passive."}
-{"text": "彼は「出ていけ」と言わんばかりにドアを指差すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "指差すた is a broken past form."}
 {"text": "彼女は泣き出さんばかりの声で、母に電話した。", "label": "correct", "error_type": null, "register": "written", "note": "A voice about to break into tears."}
 {"text": "スタジアムは、割れんばかりの歓声に揺れた。", "label": "correct", "error_type": null, "register": "written", "note": "Cheers loud enough to crack the hall."}
 {"text": "妹は抱きつかんばかりに喜んで、私を迎えた。", "label": "correct", "error_type": null, "register": "written", "note": "Looked about to hug."}
@@ -38,3 +35,13 @@
 {"text": "彼は私に掴みかからんばかりに近づいてきた。", "label": "correct", "error_type": null, "register": "written", "note": "Came up as if to grab me."}
 {"text": "彼女は走り出さんばかりに、急ぎ足で歩いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Walked so fast she seemed about to run."}
 {"text": "息子は、泣かんばかりの顔で宿題を見ていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Looked ready to cry over homework."}
+{"text": "彼女は笑い出さんばかりの顔で、私を見ていたた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "スタジアムは揺れんばかりの歓声に包むれた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "彼は「帰れ」と言わんばかりに、手を振るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "彼女は泣かんばかりに、深く頭を下げた。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "客席は割れんばかりの笑い声に包まれた。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼は今にも走り出さんばかりに足踏みしていた。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "母は今にも倒れんばかりの顔で電話に出た。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "子どもたちは、はち切れんばかりの元気で走り回った。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼は「だまれ」と言わんばかりに、私をにらんだ。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼女は今にも笑い出さんばかりの顔で私を見た。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}

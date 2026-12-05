@@ -1,0 +1,60 @@
+{"text": "机たるもの、きれいであるべきだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの is for people's roles, not objects."}
+{"text": "学生たるもの、私は毎日遊びたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たるもの needs a standard of conduct, not a personal wish."}
+{"text": "親たるもの、子どもの話を聞かなくてもよい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの sets a duty; this lowers the standard instead."}
+{"text": "警察官たるもの、嘘をついても構わない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの sets a high standard, but this permits bad conduct."}
+{"text": "昨日は医者たるもの、家で寝ていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No standard or duty is stated; it just reports an action."}
+{"text": "先生たるもの、私はとても嬉しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たるもの needs a duty clause, not a feeling."}
+{"text": "ねえ、友達たるもの、一緒にご飯を食べようよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Preachy たるもの in a casual invitation."}
+{"text": "主婦たるもの、毎日鼻をかむべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd duty for a housewife's role."}
+{"text": "会社員たるもの、毎朝水を一杯飲むべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Trivial act, not a duty of a role."}
+{"text": "おい、野球部員たるもの、今日のおやつはこれでいいよな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grand たるもの for a snack choice."}
+{"text": "教師たるもの、生徒の模範でありべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "でありべき is broken; should be であるべき."}
+{"text": "医者たるもの、患者の命を第一に考えるなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "考えるなければ is a broken conditional."}
+{"text": "警察官たるもの、いつも市民の安全を守るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A police officer's duty."}
+{"text": "キャプテンたるもの、決してチームを見捨ててはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A captain must never abandon the team."}
+{"text": "プロたるもの、言い訳はしないものだ。", "label": "correct", "error_type": null, "register": "written", "note": "A pro makes no excuses."}
+{"text": "社会人たるもの、時間は守らなければならない。", "label": "correct", "error_type": null, "register": "polite", "note": "A working adult must be punctual."}
+{"text": "武士たるもの、約束を破ってはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A samurai must keep his word."}
+{"text": "親たるもの、子どもの安全を第一に考えるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A parent's duty."}
+{"text": "リーダーたるもの、部下の意見によく耳を傾けるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A leader should listen."}
+{"text": "教師たるもの、いつも勉強を続けなければならない。", "label": "correct", "error_type": null, "register": "polite", "note": "A teacher must keep learning."}
+{"text": "裁判官たるもの、常に公平であるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A judge must be fair."}
+{"text": "医師たるもの、患者に嘘をついてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A doctor must not lie to patients."}
+{"text": "記者たるもの、事実を確かめずに書くべきではない。", "label": "correct", "error_type": null, "register": "written", "note": "A reporter must verify facts."}
+{"text": "経営者たるもの、社員の生活に責任を持つべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A manager is responsible for staff."}
+{"text": "兄たるもの、弟を守ってやらなければならない。", "label": "correct", "error_type": null, "register": "casual", "note": "An elder brother must protect his brother."}
+{"text": "男たるもの、一度言ったことは最後までやり通せ。", "label": "correct", "error_type": null, "register": "casual", "note": "Old-fashioned: see your word through."}
+{"text": "日本人たるもの、礼儀を大切にするべきだと祖父は言う。", "label": "correct", "error_type": null, "register": "casual", "note": "Grandfather's view on manners."}
+{"text": "弁護士たるもの、依頼人の秘密を守る義務がある。", "label": "correct", "error_type": null, "register": "written", "note": "A lawyer's duty of confidentiality."}
+{"text": "騎士たるもの、弱い者を助けるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A knight should help the weak."}
+{"text": "料理人たるもの、お客様の健康を第一に考えねばならない。", "label": "correct", "error_type": null, "register": "written", "note": "A cook puts diners' health first."}
+{"text": "公務員たるもの、国民全体のために働くべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A civil servant serves everyone."}
+{"text": "運転手たるもの、乗客の安全に気を配るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A driver must watch passenger safety."}
+{"text": "役者たるもの、舞台の上では私情を捨てなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "An actor drops personal feelings on stage."}
+{"text": "学生たるもの、本分は勉強だと心得るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A student's duty is study."}
+{"text": "大人たるもの、自分の言動には責任を持つべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Adults own their words and deeds."}
+{"text": "看護師たるもの、患者の不安に寄り添うべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A nurse should stay by anxious patients."}
+{"text": "主将たるもの、練習で誰よりも走らなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "A captain must run the most."}
+{"text": "教育者たるもの、子どもの可能性を信じるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "An educator should trust children."}
+{"text": "外交官たるもの、言葉の一つ一つに気をつけなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "A diplomat must watch every word."}
+{"text": "客商売たるもの、笑顔を忘れてはいけない。", "label": "correct", "error_type": null, "register": "casual", "note": "In retail, never forget to smile."}
+{"text": "消防士たるもの、いざという時に逃げてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A firefighter must not flee in a crisis."}
+{"text": "社長たるもの、まず社員の話を聞くべきだ。", "label": "correct", "error_type": null, "register": "polite", "note": "A president should listen first."}
+{"text": "研究者たるもの、データをごまかしてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A researcher must not fake data."}
+{"text": "委員長たるもの、全員の意見をまとめる力が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "A chair needs the power to unify."}
+{"text": "審判たるもの、どちらのチームにも公平でなければならない。", "label": "correct", "error_type": null, "register": "polite", "note": "A referee must be fair to both."}
+{"text": "社員たるもの、会社の信用を傷つける行動は慎むべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "An employee avoids harming trust."}
+{"text": "警察官たるもの、市民を守りなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "守りなければ is broken; should be 守らなければ."}
+{"text": "船長たるもの、最後まで船に残るべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A captain stays to the end."}
+{"text": "司会者たるもの、会場の空気を読まなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "A host must read the room."}
+{"text": "技術者たるもの、安全をおろそかにしてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "An engineer must not neglect safety."}
+{"text": "ホテルマンたるもの、お客様の名前を覚えるべきだ。", "label": "correct", "error_type": null, "register": "polite", "note": "A hotelier should remember guests' names."}
+{"text": "ピアニストたるもの、毎日の練習を欠かしてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "A pianist must practise daily."}
+{"text": "市長たるもの、市民の暮らしを一番に考えるべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "A mayor puts citizens first."}
+{"text": "守衛たるもの、夜中でも気を抜いてはいけない。", "label": "correct", "error_type": null, "register": "written", "note": "A guard must stay alert at night."}
+{"text": "先輩たるもの、後輩の見本になるべきだ。", "label": "correct", "error_type": null, "register": "casual", "note": "A senior should be a model."}
+{"text": "編集者たるもの、書き手の意図を大切にすべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "An editor respects the writer's intent."}
+{"text": "宿の主人たるもの、客を笑顔で迎えねばならない。", "label": "correct", "error_type": null, "register": "written", "note": "A host welcomes guests smiling."}
+{"text": "投手たるもの、ピンチでも落ち着いていなければならない。", "label": "correct", "error_type": null, "register": "casual", "note": "A pitcher stays calm."}
+{"text": "市民たるもの、ごみのルールは守るべきだ。", "label": "correct", "error_type": null, "register": "polite", "note": "Citizens should follow trash rules."}
+{"text": "大人たるもの、約束の時間には遅れるべきではない。", "label": "correct", "error_type": null, "register": "polite", "note": "Adults shouldn't be late."}

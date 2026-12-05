@@ -1,0 +1,13 @@
+{"text": "私は毎朝、箸をもってご飯を食べる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Everyday tools take で: 箸で食べる."}
+{"text": "昼は、ナイフをもって肉を切った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A tool in daily use takes で, not をもって."}
+{"text": "ペンをもって名前を書いてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "For a pen, use で; をもって is formal means."}
+{"text": "昨日をもって、雨が降っていた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "をもって needs an end or start point, not a plain time."}
+{"text": "本日をもって、友達と遊びに行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "をもって marks a formal cut-off, not a one-off outing."}
+{"text": "ハサミをもって、紙を切りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Plain tool use is ハサミで."}
+{"text": "ねえ、これをもって、授業は終わりだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff announcement phrase in casual chat."}
+{"text": "友達の誕生日を、メールをもってお祝いしたよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Too formal for a friendly message."}
+{"text": "私は家族に電話をもちまして、無事を伝えた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Ceremonial をもちまして for a private call."}
+{"text": "毎日、母は味噌汁を、お玉をもって混ぜている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Natives say お玉で; をもって is stiff."}
+{"text": "これをもちまして、式を終了いたしまました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いたしまました is a broken ます past."}
+{"text": "これをもって、会議を終わるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "三月をもって、工場は閉鎖されるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb form or particle elsewhere; target is fine."}
