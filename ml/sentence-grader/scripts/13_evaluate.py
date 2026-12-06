@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT))
 from src.grader import Grader, LEVELS, MAX_LEN, TYPES, read_jsonl  # noqa: E402
 
 EPS = 1e-9
-LEVEL_GAP = {"N1": 0.09}  # N1 may sit 9pp below overall (owner decision 2026-12-06, DECISIONS.md)
+LEVEL_GAP = {"N1": 0.06}  # N1 may sit 6pp below overall (owner decision 2026-12-06, DECISIONS.md)
 GATE_PASS_LINE = "Release gate: PASS"
 GATE_FAIL_LINE = "Release gate: FAIL"
 

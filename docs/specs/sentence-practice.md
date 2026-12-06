@@ -449,7 +449,7 @@ It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/
 - **Precision:** bf16 on CUDA. On MPS start with fp32, and try `torch.autocast("mps", dtype=torch.float16)` if the speed test says it helps without NaNs.
 - **Augmentation, applied on the fly:** swap full-width and half-width punctuation (p=0.2), drop the final 。 (p=0.3), and swap between 、 and no comma (p=0.1).
 - **Logging:** each epoch writes validation metrics to `out/<run>/metrics.jsonl`, and the best checkpoint is saved to `out/<run>/best/`.
-- **Choosing 70m vs 130m:** train `modernbert-ja-130m` with the same settings as the challenger. Ship it only if it beats 70m by **≥3 points of balanced accuracy on validation** and its int8 Core ML file is ≤150MB.
+- **Choosing 70m vs 130m:** train `modernbert-ja-130m` with the same settings as the challenger. Ship it only if it beats 70m by **≥3 points of balanced accuracy on validation** and its int8 Core ML file is ≤150MB. (2026-12-06: 130m was chosen at +1.0 point, because its gain is in N1; see DECISIONS.md.)
 
 ### 7.10 Calibration (`scripts/10_calibrate.py`)
 - Temperature-scale Head A on validation.
@@ -494,7 +494,7 @@ The gate:
 - Wrong sentences caught ≥85%.
 - `unsure` ≤12%.
 - The right error type, when caught, ≥70%.
-- No JLPT level more than 5 points below the overall figures, except N1, which may be up to 9 points below (DECISIONS.md, 2026-12-06).
+- No JLPT level more than 5 points below the overall figures, except N1, which may be up to 6 points below (DECISIONS.md, 2026-12-06).
 
 ### 7.13 Publish (`scripts/14_publish.ts`)
 - Upload `out/<version>/*` to Supabase Storage `grader-models/<version>/` and update `latest.json`. This needs a service key in the **local environment only**, never committed.

@@ -77,3 +77,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Calibration (§7.10) lets N1 reach 10% false accepts while keeping false rejects at 5% or less; at those limits N1 cannot be within 5 points. A scan of every threshold pair on N1 validation found one passing setting: a single cut-off that passes by under one sentence and raises N1 false rejects to about 9%, breaking the 5% limit.
 - The owner chose to allow N1 up to 9 points below overall instead, keeping false rejects low (risk 1 in the spec). Other levels keep 5 points, and the 85% overall floor still applies.
 - More N1 C3 data can still narrow the gap later.
+
+## 2026-12-06 — Ship 130m; N1 exception tightened to 6 points
+
+- 130m was retrained on the r2 data (r2-130m). PyTorch eval on validation, 70m vs 130m: balanced accuracy 96.4% vs 97.4%, correct accepted 96.0% vs 97.4%, wrong caught 96.2% vs 97.2%.
+- The gain is mostly in N1: correct accepted 91.8% vs 97.4%, wrong caught 88.0% vs 92.2%; after calibration N1 false rejects drop from 4.9% to 2.6%.
+- The spec's rule (§7.9) ships 130m only at +3 points of balanced accuracy; the gain is +1.0. The owner chose 130m anyway, because the gain is in the level that was failing and in false rejects (risk 1).
+- With 130m, N1 sits 5.03 points below overall on wrong caught (92.17% vs 97.20%), so the N1 exception is tightened from 9 to 6 points instead of removed.
+- 130m still has to meet the spec's size limit: its int8 Core ML file must be 150MB or less, checked on the macOS runner.
