@@ -382,7 +382,8 @@ The code can't make these two kinds of data:
   - **500 written by real learners**: the owner, friends, opt-in beta testers. Collect them through the app's dev build, which can export attempts as a file.
   - **900 from the pipeline:** 300 Kaeru-style positives, 300 corruptions, 300 C3.
   - **600 Tatoeba positives, plus their corruptions**, from points not in the pilot.
-- `scripts/07_gold_sheet.py` writes a CSV for Google Sheets with the columns `id, point, meaning, sentence, verdict (correct/incorrect), error_type, natural (1–3), comment`. `scripts/08_gold_import.py` reads it back, and **rows the grader is unsure about are double-checked**.
+- `npm run gold:sheet` (`scripts/07_gold_sheet.ts`) writes a CSV for Google Sheets with the columns `id, point, meaning, sentence, verdict (correct/incorrect), error_type, natural (1–3), comment`. It draws the 1,500 pipeline rows once. `npm run gold:sheet -- --learners <backup.json>…` adds learner sentences from Kaeru backup files, up to 500, as their own sheet. Drawn sentences go into `data/gold.jsonl` at once, and `06_split.ts` keeps them out of training, together with their source group and anything close to them.
+- `npm run gold:import -- <graded.csv>…` (`scripts/08_gold_import.ts`) reads a sheet back into `data/gold-graded.jsonl`. **Rows the grader is unsure about are double-checked:** rows with an unsure comment, correct but marked unnatural, or disagreeing with the pipeline's label go to `out/gold-recheck.csv`. Grade a copy of that sheet and import it; those grades are final. The import also prints label agreement for each kind of row and the rules whose corruptions were graded correct.
 - About 15 hours of native-speaker time.
 
 ### 7.8 Training on the Windows laptop (NVIDIA)
