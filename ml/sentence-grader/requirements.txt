@@ -1,5 +1,11 @@
 # Training (spec 7.8). Install torch first: pip install torch==2.7.0 --index-url https://download.pytorch.org/whl/cu128
 transformers==4.48.3
+coremltools==9.0
+scikit-learn
+safetensors
+numpy<2  # coremltools 9.0 fails converting ModernBERT with numpy 2.x
+pyyaml
 sentencepiece
 protobuf
-numpy
+fugashi
+unidic-lite

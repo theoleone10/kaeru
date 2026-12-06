@@ -1,0 +1,153 @@
+name: Convert Sentence Grader (Core ML)
+
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: Handoff run id under grader-handoff/<run>/
+        required: true
+        type: string
+      publish:
+        description: Publish to grader-models/<run>/ if parity and eval gates pass
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  convert:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: ml/sentence-grader/requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          # On macOS there is no CUDA build; PyPI torch==2.7.0 is the CPU wheel.
+          pip install torch==2.7.0
+          pip install -r ml/sentence-grader/requirements.txt
+
+      - name: Download handoff from Supabase Storage
+        env:
+          RUN_ID: ${{ inputs.run }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, re, shutil, urllib.parse, urllib.request
+          from pathlib import Path
+
+          run = os.environ["RUN_ID"]
+          assert re.fullmatch(r"[A-Za-z0-9._-]+", run), f"invalid run id: {run!r}"
+          base = os.environ["SUPABASE_URL"].rstrip("/")
+          key = os.environ["SUPABASE_SERVICE_KEY"]
+          assert base and key, "SUPABASE_URL and SUPABASE_SERVICE_KEY secrets are required"
+          headers = {"Authorization": f"Bearer {key}", "apikey": key}
+          dest = Path("ml/sentence-grader/out") / run / "handoff"
+          dest.mkdir(parents=True, exist_ok=True)
+
+          def list_prefix(prefix):
+              files, offset, limit = [], 0, 1000
+              while True:
+                  body = json.dumps({"prefix": prefix, "limit": limit, "offset": offset}).encode()
+                  req = urllib.request.Request(
+                      f"{base}/storage/v1/object/list/grader-handoff",
+                      data=body,
+                      headers={**headers, "Content-Type": "application/json"},
+                      method="POST",
+                  )
+                  with urllib.request.urlopen(req) as resp:
+                      items = json.loads(resp.read().decode("utf-8"))
+                  for item in items:
+                      name = item["name"]
+                      if name == ".emptyFolderPlaceholder":
+                          continue
+                      if not name or name.startswith("/") or ".." in Path(name).parts:
+                          raise ValueError(f"unsafe object name: {name!r}")
+                      if item.get("id") is None:
+                          files.extend(list_prefix(f"{prefix}{name}/"))
+                      else:
+                          files.append(f"{prefix}{name}")
+                  if len(items) < limit:
+                      break
+                  offset += limit
+              return files
+
+          root_prefix = f"{run}/"
+          objects = list_prefix(root_prefix)
+          if not objects:
+              raise SystemExit(f"No files found under grader-handoff/{root_prefix}")
+
+          for obj in objects:
+              rel = obj[len(root_prefix):]
+              out_path = dest / rel
+              out_path.parent.mkdir(parents=True, exist_ok=True)
+              quoted = "/".join(urllib.parse.quote(part, safe="") for part in obj.split("/"))
+              req = urllib.request.Request(
+                  f"{base}/storage/v1/object/authenticated/grader-handoff/{quoted}",
+                  headers=headers,
+              )
+              with urllib.request.urlopen(req) as resp, open(out_path, "wb") as f:
+                  shutil.copyfileobj(resp, f)
+              print(f"downloaded {rel} ({out_path.stat().st_size} bytes)")
+          PY
+
+      - name: Convert to Core ML
+        working-directory: ml/sentence-grader
+        env:
+          RUN_ID: ${{ inputs.run }}
+        run: python scripts/11_convert.py --handoff "out/$RUN_ID/handoff" --version "$RUN_ID"
+
+      - name: Check PyTorch vs Core ML parity
+        working-directory: ml/sentence-grader
+        env:
+          RUN_ID: ${{ inputs.run }}
+        run: python scripts/12_parity.py --handoff "out/$RUN_ID/handoff" --version "$RUN_ID"
+
+      - name: Evaluate Core ML model and check release gate
+        id: eval
+        working-directory: ml/sentence-grader
+        env:
+          RUN_ID: ${{ inputs.run }}
+        run: python scripts/13_evaluate.py --handoff "out/$RUN_ID/handoff" --version "$RUN_ID"
+
+      - name: Upload model and eval report artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: grader-${{ inputs.run }}
+          if-no-files-found: warn
+          path: |
+            ml/sentence-grader/out/${{ inputs.run }}/
+            !ml/sentence-grader/out/${{ inputs.run }}/handoff/**
+            ml/sentence-grader/reports/eval-${{ inputs.run }}.md
+
+      - name: Set up Node
+        if: success() && inputs.publish && steps.eval.outcome == 'success'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ml/sentence-grader/package-lock.json
+
+      - name: Install Node dependencies
+        if: success() && inputs.publish && steps.eval.outcome == 'success'
+        working-directory: ml/sentence-grader
+        run: npm ci
+
+      - name: Publish model to Supabase Storage
+        if: success() && inputs.publish && steps.eval.outcome == 'success'
+        working-directory: ml/sentence-grader
+        env:
+          RUN_ID: ${{ inputs.run }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: npx --no-install tsx scripts/14_publish.ts "$RUN_ID"
