@@ -1,5 +1,5 @@
 """Export handoff bundle for macOS Core ML conversion and optionally upload to Supabase (spec 7.8). Usage: python scripts/10b_export.py --run r1 [--upload] [--batch 64]"""
-import argparse, json, os, shutil, sys, urllib.error, urllib.parse, urllib.request
+import argparse, hashlib, json, os, shutil, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 import numpy as np
 from safetensors.torch import save_file
@@ -12,6 +12,7 @@ from src.grader import Grader, MAX_LEN, TYPES, input_text, read_jsonl  # noqa: E
 
 PARITY_ROWS = 2000
 BUCKET = "grader-handoff"
+CHUNK_BYTES = 45 * 1024 * 1024  # Supabase free plan caps uploads at 50 MB per file
 
 
 def supabase_config():
@@ -23,13 +24,10 @@ def supabase_config():
     return url, key
 
 
-def upload_file(base_url, key, run, path):
-    obj = f"{BUCKET}/{urllib.parse.quote(run, safe='')}/{urllib.parse.quote(path.name, safe='')}"
-    url = f"{base_url}/storage/v1/object/{obj}"
-    ctype = "application/json" if path.suffix == ".json" else "application/octet-stream"
-    data = path.read_bytes()
+def upload_file(base_url, key, object_name, data, ctype):
+    obj = f"{BUCKET}/" + "/".join(urllib.parse.quote(part, safe="") for part in object_name.split("/"))
     req = urllib.request.Request(
-        url,
+        f"{base_url}/storage/v1/object/{obj}",
         data=data,
         method="POST",
         headers={
@@ -43,14 +41,27 @@ def upload_file(base_url, key, run, path):
             resp.read()
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", errors="replace")
-        raise SystemExit(f"Upload failed for {path.name} (HTTP {e.code}): {body}") from None
+        raise SystemExit(f"Upload failed for {object_name} (HTTP {e.code}): {body}") from None
+    print(f"uploaded {BUCKET}/{object_name} ({len(data) / 1e6:.2f} MB)")
 
 
 def upload_handoff(handoff_dir, run):
     base_url, key = supabase_config()
+    chunks = {}
     for path in sorted(p for p in Path(handoff_dir).iterdir() if p.is_file()):
-        upload_file(base_url, key, run, path)
-        print(f"uploaded {BUCKET}/{run}/{path.name} ({path.stat().st_size / 1e6:.2f} MB)")
+        ctype = "application/json" if path.suffix == ".json" else "application/octet-stream"
+        if path.stat().st_size <= CHUNK_BYTES:
+            upload_file(base_url, key, f"{run}/{path.name}", path.read_bytes(), ctype)
+            continue
+        sha, total, n = hashlib.sha256(), 0, 0
+        with open(path, "rb") as f:
+            while data := f.read(CHUNK_BYTES):
+                sha.update(data)
+                total += len(data)
+                upload_file(base_url, key, f"{run}/{path.name}.part{n:03d}", data, ctype)
+                n += 1
+        chunks[path.name] = {"parts": n, "bytes": total, "sha256": sha.hexdigest()}
+    upload_file(base_url, key, f"{run}/chunks.json", json.dumps(chunks, indent=2).encode(), "application/json")
 
 
 def main():

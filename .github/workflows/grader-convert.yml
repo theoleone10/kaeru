@@ -42,7 +42,7 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: |
           python - <<'PY'
-          import json, os, re, shutil, urllib.parse, urllib.request
+          import hashlib, json, os, re, shutil, urllib.parse, urllib.request
           from pathlib import Path
 
           run = os.environ["RUN_ID"]
@@ -98,6 +98,28 @@ jobs:
               with urllib.request.urlopen(req) as resp, open(out_path, "wb") as f:
                   shutil.copyfileobj(resp, f)
               print(f"downloaded {rel} ({out_path.stat().st_size} bytes)")
+
+          chunks_path = dest / "chunks.json"
+          if chunks_path.exists():
+              for name, info in json.loads(chunks_path.read_text()).items():
+                  parts = [dest / f"{name}.part{i:03d}" for i in range(info["parts"])]
+                  missing = [p.name for p in parts if not p.exists()]
+                  if missing:
+                      raise SystemExit(f"missing parts for {name}: {missing}")
+                  sha, total = hashlib.sha256(), 0
+                  with open(dest / name, "wb") as out:
+                      for p in parts:
+                          with open(p, "rb") as f:
+                              while block := f.read(1 << 20):
+                                  sha.update(block)
+                                  total += len(block)
+                                  out.write(block)
+                  if total != info["bytes"] or sha.hexdigest() != info["sha256"]:
+                      raise SystemExit(f"joined {name} does not match chunks.json (bytes {total} vs {info['bytes']}, sha256 {sha.hexdigest()} vs {info['sha256']})")
+                  for p in parts:
+                      p.unlink()
+                  print(f"joined {name} from {len(parts)} parts ({total} bytes)")
+              chunks_path.unlink()
           PY
 
       - name: Convert to Core ML

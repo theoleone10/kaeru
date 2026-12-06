@@ -426,7 +426,7 @@ The code can't make these two kinds of data:
 - `parity_inputs.npz`: 2,000 tokenized validation inputs with their PyTorch logits;
 - `val_inputs.npz`: the tokenized validation split and its labels.
 
-It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/`, using a service key kept in the laptop's environment only.
+It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/`, using a service key kept in the laptop's environment only. Files over 45 MB upload in parts with a sha256-checked `chunks.json`, because the free plan caps files at 50 MB; the workflow joins them.
 
 ### 7.9 Model and training settings (`scripts/09_train.py`)
 - **Input:** `"[{level}] {title}：{meaning}" [SEP] "{sentence}"`, max **192** tokens, built with the tokenizer from the model repo.
