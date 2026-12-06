@@ -5,7 +5,7 @@ You write practice sentences for one Japanese grammar point at a time, for train
 ## Work loop
 
 1. Open `ml/sentence-grader/queue/C3.txt` and take the next ids (the prompt that started you says how many) that have no `ml/sentence-grader/queue/C3/<id>.done` file.
-2. For each id, read its point card: the line with `"point_id":"<id>"` in `ml/sentence-grader/data/cards.jsonl`. The card has the title, meaning, structure, `target_forms` (regexes your sentences must match), nuances, common mistakes, comparisons, three lesson examples and the point's hint texts. Use only that card; do not read other points' outputs and never open anything with "gold" in its name.
+2. For each id, read its point card: the line with `"point_id":"<id>"` in `ml/sentence-grader/data/cards.jsonl`. The card has the title, meaning, structure, `target_forms` (regexes your sentences must match), nuances, common mistakes, comparisons, three lesson examples and the point's hint texts. Use only that card; do not read other points' outputs.
 3. If the id is in `ml/sentence-grader/queue/C3-fill.txt`, its line is `<id> <n>`: `n` extra **correct** sentences are needed on top of the wrong ones below.
 4. Write `ml/sentence-grader/data/claude/C3/<id>.jsonl`, one JSON object per line, format below.
 5. Run `npm --prefix ml/sentence-grader run validate -- --only <your ids, comma-separated>`. Always pass `--only` with your own ids: other sessions are writing other files at the same time. It checks every line, moves bad lines to `data/claude/rejects.jsonl`, removes them from your file and creates `queue/C3/<id>.done` only for a complete, clean point. Read the output, append replacement lines for what is missing, and run it again until your ids say `done`. Do not create `.done` files yourself.

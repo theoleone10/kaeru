@@ -236,7 +236,6 @@ The plan in short:
 | Wrong sentences made by code (§7.4) | Windows laptop (WSL2) | Free |
 | Patterns, hints and corruption config (§7.3, C1–C2) | Claude Code subscription | Subscription |
 | Judgment sentences and spot checks (§7.5, C3–C4) | Subscription; **or** the API with Haiku 5.5 / Sonnet 5.5 if the terms don't allow it | Subscription, or about **$2–20** |
-| Gold test set (§7.7) | Native speaker | Their time (~15h) |
 | Training and calibration (§7.8–7.10) | Windows laptop, NVIDIA GPU | Free (electricity) |
 | Conversion to Core ML, parity check, Core ML evaluation (§7.11–7.12) | GitHub Actions **macOS** runner, started by hand | Free allowance (macOS minutes count extra; check current GitHub billing) |
 
@@ -315,14 +314,13 @@ Guards:
 - It must differ from the original.
 - A rule whose spot-check error rate (C4) is **above 10%** is turned off.
 
-**D5: Assemble.** `scripts/05_assemble.ts` merges D2–D4 with the C3 outputs, removes exact and near duplicates (character 5-gram Jaccard ≥0.9 within a point), and writes `data/dataset.jsonl`.
+**D5: Assemble.** `scripts/05_assemble.ts` merges D2–D4 with the C3 outputs, applies the AI-reviewed labels (§7.7), removes exact and near duplicates (character 5-gram Jaccard ≥0.9 within a point), and writes `data/dataset.jsonl`.
 - Target mix: **~40% correct / ~60% wrong**. Wrong rows have no error type over 30% of the total.
 - Expected size: **80k–120k rows**. `reports/dataset-<date>.md` records counts per level, point, source and error type.
 
 **D6: Split.** `scripts/06_split.ts`:
 - **Group by `source_id`**, so a correct sentence and its corruptions always land in the same split.
 - 90% train / 10% validation, stratified by level.
-- The gold set (§7.7) is excluded entirely: drop any row within 0.9 Jaccard of a gold sentence.
 
 #### 7.4.1 `src/conjugate.py`
 - A small, rule-based conjugator for verbs (godan, ichidan, する, 来る, 行く's irregular て-form) and i-/na-adjectives. It produces: dictionary, ます-stem, ます, ない, た, て, ている, volitional, potential, conditional (ば/たら), passive, causative.
@@ -351,7 +349,7 @@ The code can't make these two kinds of data:
 #### 7.5.2 Running them in Claude Code (subscription path)
 - The queues are `queue/C3.txt` (point ids) and `queue/C4.txt` (batch ids of 100 corruptions). A finished item writes `queue/<task>/<id>.done`.
 - **One session** works through a chunk and then stops. A prompt like: *"Follow `ml/sentence-grader/prompts/C3-judgment.md`. Take the next 10 undone ids from `queue/C3.txt`, write their outputs, run `npm --prefix ml/sentence-grader run validate`, fix rejects, and mark them done."* That's ~43 sessions for C3 and ~30 for C4, spread over days to stay inside usage limits.
-- Each prompt file includes the point card from D1, the error-type definitions from §6.2, five correct and five wrong examples, and the output format. Sessions must not see the gold set.
+- Each prompt file includes the point card from D1, the error-type definitions from §6.2, five correct and five wrong examples, and the output format.
 - **Optional automation:** `scripts/run_queue.sh` runs Claude Code in headless mode (`claude -p`) in a loop, one chunk per call, and stops when a call fails (usage limit reached). Check the current headless flags in the Claude Code docs before relying on it.
 
 #### 7.5.3 API path (if the terms check says no)
@@ -366,25 +364,18 @@ The code can't make these two kinds of data:
 
 ### 7.6 Pilot (do this before the full run)
 1. C1–C2 for **40 points** (20 from N5, 20 from N2). Then D1–D4 and C3–C4 for those points only.
-2. The native speaker grades **400** of the pilot rows: 200 corruptions and 200 C3 rows.
-3. Measure:
-   - The corruption error rate for each rule (from the native speaker, compared with C4's Claude spot check).
-   - C3 agreement with the native speaker.
+2. Measure:
+   - The corruption error rate for each rule from C4's Claude spot check.
    - How many sessions C3/C4 actually took.
-4. Decide, and write in `DECISIONS.md`:
-   - Which rules to keep.
-   - Whether C4 by Claude is trustworthy enough to replace the human for the remaining rules (agreement ≥90%).
+3. Decide, and write in `DECISIONS.md`:
+   - Which rules to keep (using C4's 10% error-rate cutoff).
    - Subscription or API.
-5. Train a quick 70m model on the pilot data (§7.9, 1 epoch) to confirm the setup learns.
+4. Train a quick 70m model on the pilot data (§7.9, 1 epoch) to confirm the setup learns.
 
-### 7.7 Gold test set (native speaker)
-- **2,000 sentences**, never trained on:
-  - **500 written by real learners**: the owner, friends, opt-in beta testers. Collect them through the app's dev build, which can export attempts as a file.
-  - **900 from the pipeline:** 300 Kaeru-style positives, 300 corruptions, 300 C3.
-  - **600 Tatoeba positives, plus their corruptions**, from points not in the pilot.
-- `npm run gold:sheet` (`scripts/07_gold_sheet.ts`) writes a CSV for Google Sheets with the columns `id, point, meaning, sentence, verdict (correct/incorrect), error_type, natural (1–3), comment`. It draws the 1,500 pipeline rows once. `npm run gold:sheet -- --learners <backup.json>…` adds learner sentences from Kaeru backup files, up to 500, as their own sheet. Drawn sentences go into `data/gold.jsonl` at once, and `06_split.ts` keeps them out of training, together with their source group and anything close to them.
-- `npm run gold:import -- <graded.csv>…` (`scripts/08_gold_import.ts`) reads a sheet back into `data/gold-graded.jsonl`. **Rows the grader is unsure about are double-checked:** rows with an unsure comment, correct but marked unnatural, or disagreeing with the pipeline's label go to `out/gold-recheck.csv`. Grade a copy of that sheet and import it; those grades are final. The import also prints label agreement for each kind of row and the rules whose corruptions were graded correct.
-- About 15 hours of native-speaker time.
+### 7.7 AI-reviewed rows and evaluation split
+- 1,500 pipeline sentences were graded by an AI and stored in `data/claude/reviewed.jsonl`.
+- `05_assemble.ts` applies these grades as training data: they replace the pipeline's labels (249 rows changed), rows graded `missing_target` are dropped together with their kana copies and corruptions (52 rows), and reviewed rows are always kept by the balancing step.
+- There is no separate held-out test set. `06_split.ts` excludes nothing, and evaluation and the release gate (§7.12) run on the 10% validation split. This measures agreement with the pipeline and AI labels; an independent check is optional later (§15).
 
 ### 7.8 Training on the Windows laptop (NVIDIA)
 **Why WSL2:** the pipeline uses bash scripts, `fugashi`/UniDic and the pinned PyTorch build, which all run most smoothly in Linux. WSL2 gives Linux on Windows with full access to the NVIDIA GPU.
@@ -433,9 +424,9 @@ The code can't make these two kinds of data:
 **Handing off to the macOS runner:** after calibration (§7.10), `scripts/10b_export.py` writes `out/<run>/handoff/` containing:
 - the best checkpoint (safetensors) and `thresholds.json`;
 - `parity_inputs.npz`: 2,000 tokenized validation inputs with their PyTorch logits;
-- `gold_inputs.npz`: the tokenized gold set and its labels.
+- `val_inputs.npz`: the tokenized validation split and its labels.
 
-It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/`, using a service key kept in the laptop's environment only. The gold set holds learner sentences, so it never goes in the repo or a public bucket.
+It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/`, using a service key kept in the laptop's environment only.
 
 ### 7.9 Model and training settings (`scripts/09_train.py`)
 - **Input:** `"[{level}] {title}：{meaning}" [SEP] "{sentence}"`, max **192** tokens, built with the tokenizer from the model repo.
@@ -458,7 +449,7 @@ It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/
 - **Precision:** bf16 on CUDA. On MPS start with fp32, and try `torch.autocast("mps", dtype=torch.float16)` if the speed test says it helps without NaNs.
 - **Augmentation, applied on the fly:** swap full-width and half-width punctuation (p=0.2), drop the final 。 (p=0.3), and swap between 、 and no comma (p=0.1).
 - **Logging:** each epoch writes validation metrics to `out/<run>/metrics.jsonl`, and the best checkpoint is saved to `out/<run>/best/`.
-- **Choosing 70m vs 130m:** train `modernbert-ja-130m` with the same settings as the challenger. Ship it only if it beats 70m by **≥3 points of balanced accuracy on gold** and its int8 Core ML file is ≤150MB.
+- **Choosing 70m vs 130m:** train `modernbert-ja-130m` with the same settings as the challenger. Ship it only if it beats 70m by **≥3 points of balanced accuracy on validation** and its int8 Core ML file is ≤150MB.
 
 ### 7.10 Calibration (`scripts/10_calibrate.py`)
 - Temperature-scale Head A on validation.
@@ -493,9 +484,9 @@ It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/
 - **Output files** go in `out/<version>/`: `KaeruGrader.mlpackage`, `tokenizer.json`, and `manifest.json` (format in §8), with sha256 hashes filled in.
 
 ### 7.12 Evaluation and release gate (`scripts/13_evaluate.py`)
-On the macOS runner, the script runs the **converted Core ML model** on the gold set (`gold_inputs.npz`) and writes `reports/eval-<version>.md`, which is committed. Only this report counts for the release gate. On the laptop, `scripts/13_evaluate.py --torch` gives the same report from PyTorch, for quick checks between runs. The report includes:
+On the macOS runner, the script runs the **converted Core ML model** on the validation split (`val_inputs.npz`) and writes `reports/eval-<version>.md`, which is committed. Only this report counts for the release gate. On the laptop, `scripts/13_evaluate.py --torch` gives the same report from PyTorch, for quick checks between runs. The report includes:
 - the confusion matrix,
-- per-level and per-source tables, with the learner-written subset reported separately,
+- per-level and per-source tables,
 - the 50 worst false-rejects, for review.
 
 The gate:
@@ -504,14 +495,13 @@ The gate:
 - `unsure` ≤12%.
 - The right error type, when caught, ≥70%.
 - No JLPT level more than 5 points below the overall figures.
-- Learner-written correct sentences accepted ≥88%.
 
 ### 7.13 Publish (`scripts/14_publish.ts`)
 - Upload `out/<version>/*` to Supabase Storage `grader-models/<version>/` and update `latest.json`. This needs a service key in the **local environment only**, never committed.
 - Tag the commit `grader-<version>`, so the data config, thresholds and report can always be traced.
 
 ### 7.14 Retraining later
-1. Add the reports from §10.4 and new learner sentences to the gold candidates.
+1. Label the reports from §10.4 and new learner sentences, and add them to the training data.
 2. Re-run D2–D6, plus C3 for any changed points.
 3. Retrain, compare with the last `reports/eval-*.md`, and publish only if the gate passes **and** the scores aren't worse.
 
@@ -597,7 +587,7 @@ ${bumpTriggers(['sentence_attempts'])}
 
 ### 10.4 "I think this is right"
 - Under a *Not quite* result, a small link stores `{pointId, sentence, p, errorType, modelVersion}` in `meta.grader_reports` (at most 200, local only). It does **not** award the ✓.
-- Later (v1.1, opt-in), Settings could export these reports as a file through `expo-sharing`, so they can feed the gold set (§7.7) and the next training round (§7.14).
+- Later (v1.1, opt-in), Settings could export these reports as a file through `expo-sharing`, so they can feed the next training round (§7.14).
 
 ---
 
@@ -615,7 +605,7 @@ Everything must pass `npm run test:zones`, and dates use local-time constructors
 | `tests/backup*.test.ts` (extend) | v6 round-trip; v5 restore keeps the phone's attempts; counts include `sentencesDone` |
 | `tests/sentence/lessonFlow.test.ts` | The item order `learn → quiz (cloze items, then sentence items) → done`; the quiz is saved before the first sentence item; skipping changes no cards |
 | `tests/sentence/betaSwitch.test.ts` | On by default; when off, no sentence items in the quiz, no downloads, sections hidden; turning off keeps attempts; `paused` in `latest.json` acts as off; older settings without the keys load with defaults (on) |
-| `ml/sentence-grader/tests/` (pytest + jest) | Conjugator table (§7.4.1); every corruption op on fixture sentences; split leakage (no `source_id` or gold near-duplicate across splits); Claude output validator; threshold calibration; parity gate |
+| `ml/sentence-grader/tests/` (pytest + jest) | Conjugator table (§7.4.1); every corruption op on fixture sentences; split leakage (no `source_id` across splits); Claude output validator; threshold calibration; parity gate |
 | Manual, on device | 50 sentences typed in romaji and with a Japanese keyboard; airplane mode after download; oldest test iPhone: load <1.5s, predict <300ms, extra memory <200MB |
 
 ---
@@ -647,18 +637,18 @@ CLAUDE.md
 |---|---|---|---|
 | **P0: UI with the dev grader** | Beta switch (§3.6), lesson step, point-screen section, map badge, migration 17, backup v6, all with prechecks only | Flow tests and backup tests pass; works in Expo Go in `__DEV__` | Built |
 | **P1: Terms and content** | Terms check (§7.1); C1–C2 for all levels, reviewed | Decision recorded; content tests pass (target_forms match every example) | Done (content reviewed 2026-12-03) |
-| **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns | Done, except the native speaker's grades (skipped 2026-12-05; check rules against them when they arrive) |
-| **P3: Data and gold** | D1–D6 and C3–C4 for all points; gold set (§7.7) | Dataset report written; gold set finished | In progress: C3 done (421 points; Gemini wrote the last 42) and C4 done. Fixes from the C4 findings are in: rule labels, three rules off, づらい/きらいがある forms, and `target_forms` tightened against loose matches for 57 points. Next, rerun D4 (needs Tatoeba data and the Python packages). Dataset report and gold set not started |
+| **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns | Done (2026-12-05; rules decided from C4) |
+| **P3: Data** | D1–D6, C3–C4 for all points, and AI-reviewed rows (§7.7) | Dataset report written | Done (2026-12-06): data built, AI-reviewed rows added, dataset report written (`ml/sentence-grader/reports/dataset-2026-12-06.md`) |
 | **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model | Not started |
 | **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline | Not started |
 | **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects | Not started |
-| **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met on the learner-written gold subset, reports under 3% of checks, no `paused` needed | Not started |
+| **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met, reports under 3% of checks, no `paused` needed | Not started |
 
 ---
 
 ## 14. Risks and open questions
-1. **False "not quite" on good sentences** is the worst failure for motivation. *Mitigations:* the `unsure` band, the accept target of 92% or more, and "I think this is right" reports. If the learner-written gold subset misses the target, widen the unsure band before release.
-2. **Code-made errors don't look like real learner errors.** Corruptions are cleaner and more regular than real mistakes. *Mitigations:* the C3 judgment sentences, ≥500 real learner sentences in the gold set (reported separately), and opt-in reports feeding retraining (§7.14).
+1. **False "not quite" on good sentences** is the worst failure for motivation. *Mitigations:* the `unsure` band, the accept target of 92% or more, and "I think this is right" reports. If validation or beta reports show too many false rejects, widen the unsure band.
+2. **Code-made errors don't look like real learner errors.** Corruptions are cleaner and more regular than real mistakes. *Mitigations:* the C3 judgment sentences, AI-reviewed rows (§7.7), and opt-in reports from the beta feeding retraining (§7.14).
 3. **Some corruptions are accidentally still correct** (e.g. a particle swap that also works). *Mitigations:* config-limited swaps, the C4 spot check, and turning off any rule above a 10% error rate.
 4. **Kana-only sentences** (from romaji typing) are ambiguous. They're trained on explicitly and reported separately.
 5. **Core ML conversion of ModernBERT** may give silently wrong outputs. The parity gate and the pinned toolchain cover this.
@@ -666,3 +656,10 @@ CLAUDE.md
 7. **Open: richer feedback later.** On iPhones with Apple Intelligence, Apple's on-device Foundation Models could add a free-text explanation on top of this grader. Out of scope for v1; check Apple's adapter and toolkit requirements first.
 8. **Windows training, macOS conversion.** The laptop can't run Core ML, so the release gate depends on the macOS runner (§7.11). If GitHub's macOS minutes become a problem, the fallback is borrowing any Mac for the 10–20 minute convert-and-check step.
 9. **Tatoeba coverage** of rare N1 points will be thin. C3 fill covers the gap, and its share per point is reported in the dataset report.
+
+---
+
+## 15. Later (optional)
+- Have a native speaker grade a fresh held-out sample, especially real learner sentences from the beta, as an independent check of the model and of the AI labels.
+- Re-measure the release gate (§7.12) against that held-out sample.
+- Add Lang-8 learner data if Lang-8 grants permission for commercial use (see `ml/sentence-grader/DATA_LICENSES.md`).

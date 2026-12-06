@@ -29,15 +29,28 @@ for (const f of c3Files) {
 const off = new Set(config.assemble.disabled_rules);
 const orphan = corr.filter((c) => !srcOf.has(c.source_id)).length;
 if (orphan) warn(`${orphan} corruptions point at a source_id that is not in positives.jsonl`);
-const wrongIn = [
-  ...c3.filter((r) => r.label === 'incorrect'),
-  ...corr.filter((c) => !off.has(c.rule_id)).map((c) => row({ ...c, source: srcOf.get(c.source_id) ?? 'unknown' }, 'incorrect', c.error_type)),
-];
-const correctIn = [
+const all = [
   ...positives.map((x) => row({ ...x, source_id: x.id }, 'correct', null)),
   ...kana.map((x) => row(x, 'correct', null)),
-  ...c3.filter((r) => r.label === 'correct'),
+  ...c3,
+  ...corr.filter((c) => !off.has(c.rule_id)).map((c) => row({ ...c, source: srcOf.get(c.source_id) ?? 'unknown' }, 'incorrect', c.error_type)),
 ];
+
+// Reviewed rows (data/claude/reviewed.jsonl, an AI grader's second look at 1,500 rows): their grade replaces the
+// pipeline's label. A sentence graded missing_target doesn't use its point, so it leaves the dataset with its kana
+// copy and corruptions.
+const reviewed = new Map(readOptional(p(config.paths.claude + '/reviewed.jsonl'), 'reviewed rows').map((r) => [`${r.point_id}\t${r.text}`, r]));
+const dropSources = new Set(all.filter((r) => reviewed.get(`${r.point_id}\t${r.text}`)?.error_type === 'missing_target').map((r) => r.source_id));
+let relabelled = 0;
+const kept = all.flatMap((r) => {
+  if (dropSources.has(r.source_id)) return [];
+  const rv = reviewed.get(`${r.point_id}\t${r.text}`);
+  if (!rv || (rv.label === r.label && rv.error_type === r.error_type)) return [r];
+  relabelled++;
+  return [{ ...r, label: rv.label, error_type: rv.label === 'correct' ? null : rv.error_type }];
+});
+const wrongIn = kept.filter((r) => r.label === 'incorrect');
+const correctIn = kept.filter((r) => r.label === 'correct');
 
 const { jaccard: J, ngram: N } = config.assemble;
 const correct = dedupe(correctIn, J, N);
@@ -61,9 +74,12 @@ for (let i = 0; i < 50; i++) {
   total = wKept + cKept;
 }
 const cap = Math.floor(config.assemble.max_error_type_share * total);
-const order = (a: Row, b: Row) => (hashKey(`assemble:${a.id}`) < hashKey(`assemble:${b.id}`) ? -1 : 1);
+// Reviewed rows are always kept: they come first in every cut.
+const isReviewed = (r: Row) => reviewed.has(`${r.point_id}\t${r.text}`);
+const order = (a: Row, b: Row) => Number(isReviewed(b)) - Number(isReviewed(a)) || (hashKey(`assemble:${a.id}`) < hashKey(`assemble:${b.id}`) ? -1 : 1);
 const keepWrong = [...types.values()].flatMap((v) => v.sort(order).slice(0, cap));
-const keepCorrect = fairSample(correct.kept, cKept);
+const reviewedCorrect = correct.kept.filter(isReviewed);
+const keepCorrect = [...reviewedCorrect, ...fairSample(correct.kept.filter((r) => !isReviewed(r)), Math.max(0, cKept - reviewedCorrect.length))];
 const dataset = [...keepCorrect, ...keepWrong].sort((a, b) => (a.id < b.id ? -1 : 1));
 writeJsonl(path.join(dataDir, 'dataset.jsonl'), dataset);
 
@@ -77,6 +93,7 @@ const date = new Date().toISOString().slice(0, 10);
 const report = `# Dataset ${date}
 
 Rows ${dataset.length} (correct ${keepCorrect.length}, wrong ${keepWrong.length}).
+Reviewed rows: ${reviewed.size}; relabelled ${relabelled}; dropped ${all.length - kept.length} for not using their point (with their kana copies and corruptions).
 Dropped as duplicates: correct ${correct.dropped}, wrong ${wrong.dropped}. Label conflicts (wrong text equals a correct one): ${conflicts.length}.
 Downsampled for the mix: correct ${correct.kept.length - keepCorrect.length}, wrong ${wrong.kept.length - keepWrong.length}.
 

@@ -62,3 +62,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - The size is set by `assemble.max_error_type_share: 0.3`. About 26k of the code-made errors are `connection`, and the cap keeps 11,559 of them. A 40% cap would give about 58k rows, with `connection` making up two thirds of the wrong ones.
 - The owner chose to keep 30% for the first model, so the error types stay balanced. A 40% cap can be tried in P4 and compared on the gold set.
 - To grow the set without that imbalance, add other error types: more C3 sentences, more particle and lookalike rules.
+
+## 2026-12-06 — No gold set and no native speaker; the AI-graded sheet becomes training data
+
+- The 1,500 sentences drawn for the gold set were graded by an AI, not a native speaker. The owner chose to drop the gold set and the native-speaker steps (pilot grading and gold grading) for this project.
+- The grades are in `data/claude/reviewed.jsonl`. In `05_assemble.ts` they replace the pipeline's labels (249 rows changed), sentences graded `missing_target` leave the dataset with their kana copies and corruptions (52 rows), and reviewed rows are always kept by the balancing step.
+- `06_split.ts` no longer excludes anything; the gold and pilot sheet scripts are removed. The model is evaluated on the 10% validation split instead, so the release gate (§7.12) measures agreement with the pipeline and AI labels, not with a native speaker.
+- Possible later step: have a native speaker grade a fresh held-out sample, especially real learner sentences from the beta, as an independent check (spec §15).
+- The gold files stay in `private/gold-backup/2026-12-05/` (gitignored).

@@ -9,7 +9,6 @@ paths:
   pilot: config/pilot.json
   corruptions: config/corruptions.json
   reports: reports
-  gold: data/gold.jsonl   # {text} per line; never shown to Claude sessions (7.7)
 
 tatoeba:
   base: https://downloads.tatoeba.org/exports/per_language/jpn/   # checked 2026-12-04
@@ -45,4 +44,3 @@ assemble:
 
 split:
   val_fraction: 0.1
-  gold_jaccard: 0.9

@@ -47,11 +47,11 @@ Each step feeds the next. Script names are in `ml/sentence-grader/scripts/`.
 4. **Spot check of the code (C4).** An AI reviews a random 3% of the broken sentences: is it really wrong, and is the label right? Rules wrong more than 10% of the time are turned off.
 5. **AI-written sentences (C3).** Code only makes mechanical mistakes; learners also make subtle ones. For every point, an AI writes 13 wrong sentences (6 wrong meaning, 4 unnatural, 3 broken grammar elsewhere), plus extra correct ones where Tatoeba had too few.
 6. **Assemble and split** (`05_assemble.ts`, `06_split.ts`). Mix everything, aim for about 40% correct and 60% wrong with no error type over 30%, remove near-duplicates, and split into training and validation sets.
-7. **Gold test set.** A native speaker grades 2,000 sentences the model never trains on, including 500 written by real learners. This is the honest exam.
+7. **AI-reviewed rows** (`data/claude/reviewed.jsonl`). An AI grades 1,500 sentences from the pipeline. `05_assemble.ts` applies those labels, drops rows that don't use their point (along with their kana copies and corruptions), and always keeps the reviewed rows. Evaluation uses the 10% validation split.
 8. **Train** on the Windows laptop's NVIDIA GPU (`09_train.py`).
 9. **Calibrate** (`10_calibrate.py`).
 10. **Convert to Core ML** on a macOS GitHub runner, and check the converted model gives the same answers as the original (`11_convert.py`, `12_parity.py`).
-11. **Release gate** (`13_evaluate.py`). On the gold set, it must accept at least 92% of correct sentences.
+11. **Release gate** (`13_evaluate.py`). On the validation split, it must accept at least 92% of correct sentences.
 12. **Into the app.** A native module (`modules/kaeru-grader/`), the model download, then a beta with real learners. The BETA label comes off after about a month of good results.
 
 ## Why clean data matters
@@ -60,7 +60,7 @@ The model only learns what the examples show. The C4 spot check found "loose mat
 
 ## How much data
 
-First full dataset, 2026-12-05 (`ml/sentence-grader/reports/dataset-2026-12-05.md`):
+Current dataset, 2026-12-06 (`ml/sentence-grader/reports/dataset-2026-12-06.md`):
 
 | Source | Available | Label |
 |---|---|---|
@@ -69,8 +69,8 @@ First full dataset, 2026-12-05 (`ml/sentence-grader/reports/dataset-2026-12-05.m
 | Kaeru lesson examples | 2,106 | correct |
 | Tatoeba (native speakers) | 106,454 matches, up to 400 per point | correct. Far more than the mix can use |
 
-**Training set: 38,532 rows** (15,413 correct, 23,119 wrong), split into 34,677 for training and 3,855 for validation. The 2,000-sentence gold set is held out on top of this.
+**Dataset: 38,292 rows** (15,317 correct, 22,975 wrong), split into 34,460 for training and 3,832 for validation. This includes 1,500 AI-reviewed rows (249 relabelled, 52 dropped for not using their point along with their kana copies and corruptions).
 
-The size is set by the rule that no error type may be over 30% of the dataset. Code-made `connection` errors are the large majority of wrong sentences (about 26,000), so the cap keeps 11,559 of them, and correct sentences are then cut to keep the 40/60 mix. Raising the cap to 40% would give about 58,000 rows, but with `connection` making up two thirds of the wrong ones. More rows of other error types (more C3 sentences, more particle and lookalike rules) is the way to grow the set without that imbalance.
+The size is set by the rule that no error type may be over 30% of the dataset. Code-made `connection` errors are the large majority of wrong sentences (about 26,000), so the cap keeps 11,487 of them, and correct sentences are then cut to keep the 40/60 mix. Raising the cap to 40% would give about 58,000 rows, but with `connection` making up two thirds of the wrong ones. More rows of other error types (more C3 sentences, more particle and lookalike rules) is the way to grow the set without that imbalance.
 
 The pilot dataset (40 points, `ml/sentence-grader/reports/dataset-2026-12-04.md`) had 5,900 rows, and a pilot model trained on it learned.

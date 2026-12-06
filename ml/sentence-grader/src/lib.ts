@@ -8,7 +8,7 @@ export const REPO = path.resolve(ROOT, '..', '..');
 
 export interface Config {
   seed: number;
-  paths: Record<'data' | 'raw' | 'queue' | 'claude' | 'pilot' | 'corruptions' | 'reports' | 'gold', string>;
+  paths: Record<'data' | 'raw' | 'queue' | 'claude' | 'pilot' | 'corruptions' | 'reports', string>;
   tatoeba: {
     base: string; files: Record<'sentences' | 'user_languages', string>;
     native_level: number; max_download_bytes: number; max_unpacked_bytes: number; min_chars: number; max_chars: number;
@@ -17,7 +17,7 @@ export interface Config {
   c3: { per_point: { meaning: number; unnatural: number; ungrammatical: number }; min_chars: number; max_chars: number };
   c4: { batch_size: number; pilot_batches: number; full_sample_rate: number };
   assemble: { correct_share: number; max_error_type_share: number; jaccard: number; ngram: number; disabled_rules: string[] };
-  split: { val_fraction: number; gold_jaccard: number };
+  split: { val_fraction: number };
 }
 
 export const config: Config = YAML.parse(fs.readFileSync(path.join(ROOT, 'config', 'pipeline.yaml'), 'utf8'));
