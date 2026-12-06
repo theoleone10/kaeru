@@ -45,3 +45,26 @@
 {"text": "子どもたちは、はち切れんばかりの元気で走り回った。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
 {"text": "彼は「だまれ」と言わんばかりに、私をにらんだ。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
 {"text": "彼女は今にも笑い出さんばかりの顔で私を見た。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "風船は破裂せんばかりに、さっき大きな音で破裂しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "せんばかり means almost bursting, not that it actually burst."}
+{"text": "上司は賛成だと言わんばかりに、企画をきっぱり断った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "As if agreeing contradicts firmly rejecting the proposal."}
+{"text": "その船は沈まんばかりに、もう海の底へ沈んでしまった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "んばかり means about to sink, contradicting that it already sank."}
+{"text": "番犬はかみつかんばかりに、おとなしく昼寝をしている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Looking about to bite contradicts peacefully taking a nap."}
+{"text": "観客は静かに小さく、割れんばかりの拍手を送りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "割れんばかりの means thunderous, contradicting quiet small applause."}
+{"text": "彼女は眠りに落ちんばかりに、目がさえて本を読んでいる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "About to fall asleep contradicts being wide awake reading."}
+{"text": "母は洗濯物を畳まんばかりの勢いで、居間に入ってきた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Using dramatic んばかり for folding laundry sounds absurd."}
+{"text": "机の上の鉛筆は、今にも書かんばかりに並んでいる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Pencils lined up do not look about to write; very odd."}
+{"text": "私の友達の兄の犬は、ほえんばかりの雰囲気だった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Clumsy chain of の and unnatural collocation ほえんばかりの雰囲気."}
+{"text": "客はコンビニで買い物せんばかりに、財布を取り出しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but nobody uses dramatic せんばかり for routine shopping."}
+{"text": "少年は飛び出さんばかりの勢いで、合図を待つなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "待つなかった is a broken negative form; target is fine."}
+{"text": "彼女はあふれんばかりの感謝を込めて、手紙を書くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くました is a broken polite form; target is fine."}
+{"text": "黒い雲が今にも降り出さんばかりに広がり、急に暗いくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暗いくなった is a broken adjective form; target is fine."}
+{"text": "新人選手は、弾けんばかりの若さで試合を盛り上げた。", "label": "correct", "error_type": null, "register": "written", "note": "弾けんばかりの若さ vividly describes bursting youthful energy."}
+{"text": "結果発表を待つ間、胸が張り裂けんばかりに高鳴った。", "label": "correct", "error_type": null, "register": "written", "note": "Heart pounding as if about to burst."}
+{"text": "彼は笑いをこらえ、今にも吹き出さんばかりだった。", "label": "correct", "error_type": null, "register": "written", "note": "Holding back laughter, looking about to burst out."}
+{"text": "トラはおりの中から飛びかからんばかりにほえています。", "label": "correct", "error_type": null, "register": "polite", "note": "Roaring as if about to pounce from the cage."}
+{"text": "大雨で川の堤防が、今にも決壊せんばかりの状態です。", "label": "correct", "error_type": null, "register": "polite", "note": "する becomes せんばかり; levee looks about to break."}
+{"text": "彼女は驚きのあまり、今にも気絶せんばかりでした。", "label": "correct", "error_type": null, "register": "polite", "note": "気絶せんばかり for looking about to faint from shock."}
+{"text": "猫はご飯をくれと言わんばかりに、私の足元で鳴いた。", "label": "correct", "error_type": null, "register": "written", "note": "言わんばかりに expresses the cat's gesture as if speaking."}
+{"text": "巨大な波が、防波堤を飲み込まんばかりに押し寄せた。", "label": "correct", "error_type": null, "register": "written", "note": "Waves surging as if about to swallow the breakwater."}
+{"text": "大雪の重みで、松の枝が折れんばかりにしなっていた。", "label": "correct", "error_type": null, "register": "written", "note": "Pine branches bending as if about to snap under snow."}
+{"text": "その彫刻の馬は、今にも動き出さんばかりの迫力がある。", "label": "correct", "error_type": null, "register": "written", "note": "Describes a lifelike sculpture looking about to move."}

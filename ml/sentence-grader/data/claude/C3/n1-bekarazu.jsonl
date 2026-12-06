@@ -59,3 +59,26 @@
 {"text":"欠くべからざる存在だ、彼は有名ありました。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"有名ありました is broken."}
 {"text":"人に迷惑をかけるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
 {"text":"師を敬うことを怠るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text": "安全のため、必ずシートベルトを締めるべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "べからず forbids fastening seatbelts, contradicting the safety goal."}
+{"text": "薬を飲めば、熱はすぐ下がるべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "べからず is a prohibition, not an expected result of medicine."}
+{"text": "自由に入室してよいので、遠慮なく入るべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts permission to enter freely; べからず forbids entry."}
+{"text": "それは動かすべからざる噂であり、全く信用できない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "動かすべからざる means irrefutable, contradicting an untrustworthy rumor."}
+{"text": "見過ごすべからざる問題なので、気にせず放置した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "見過ごすべからざる means unignorable, clashing with ignoring it."}
+{"text": "彼は侮るべからざる相手なので、全く警戒していない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "侮るべからざる means formidable, contradicting not being on guard."}
+{"text": "私の姉の夫の弟の部屋に勝手に入るべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain makes this solemn rule absurd."}
+{"text": "お風呂でアヒルのおもちゃを浮かべるべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Solemn classical ban is absurd for a bath toy."}
+{"text": "靴ひもを左足から先に結ぶべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stern classical prohibition is absurd for tying shoelaces."}
+{"text": "自分の目を開いたまま天井の白い色を見るべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but needlessly wordy and absurdly contrived."}
+{"text": "危険な崖に近づくべからず、絶対に登りてはいけない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "登りて is a broken て-form; 近づくべからず is fine."}
+{"text": "この規約は破るべからざる決まりで、とても厳しくかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "厳しくかった is a broken past adjective; target is fine."}
+{"text": "信頼は組織に欠くべからざる要素で、大切にしるべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "大切にしる is a broken する conjugation; target is fine."}
+{"text": "園内の動物に餌を与えるべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Stern sign rule forbidding feeding animals."}
+{"text": "人を見かけで判断すべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Classical maxim using すべからず for する-verb."}
+{"text": "この前に自転車を置くべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Traditional sign prohibiting leaving bicycles here."}
+{"text": "他言すべからずと厳しく命じられた。", "label": "correct", "error_type": null, "register": "written", "note": "Idiomatic prohibition on telling secrets, using すべからず."}
+{"text": "許可なく山菜を採るべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Stern sign prohibiting foraging without permission."}
+{"text": "電気は現代生活に欠くべからざるものです。", "label": "correct", "error_type": null, "register": "polite", "note": "べからざる + noun meaning indispensable in polite formal style."}
+{"text": "彼は動かすべからざる証拠を突きつけた。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for irrefutable evidence."}
+{"text": "これは決して曲げるべからざる原則だ。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for an unbending principle."}
+{"text": "個人の尊厳は奪うべからざるものです。", "label": "correct", "error_type": null, "register": "polite", "note": "べからざる + noun meaning inviolable, in polite formal style."}
+{"text": "ここは汚すべからざる聖地である。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for sacred ground not to be defiled."}

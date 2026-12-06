@@ -66,3 +66,26 @@
 {"text": "それにひきかえ、息子の部屋はいつも散らかっています。", "label": "correct", "error_type": null, "register": "polite", "note": "Sentence-initial それにひきかえ contrasting with son's messy room."}
 {"text": "それにひきかえ、今年の収穫量は例年の半分以下だった。", "label": "correct", "error_type": null, "register": "written", "note": "Sentence-initial それにひきかえ contrasting poor harvest this year."}
 {"text": "それにひきかえ、私はまだ基礎すら身についていません。", "label": "correct", "error_type": null, "register": "polite", "note": "Sentence-initial それにひきかえ expressing speaker's lack of basics."}
+{"text": "長男の明るさにひきかえ、次男も実に明るい性格だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Both sons are cheerful; にひきかえ requires contrast, not similarity."}
+{"text": "警報が出たのにひきかえ、学校は休校になりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "School closing after an alert is expected; にひきかえ requires contrast."}
+{"text": "この道が狭いのにひきかえ、隣の通りも同様に狭い。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Both streets are narrow; にひきかえ cannot link identical qualities."}
+{"text": "昨夜徹夜したのにひきかえ、今朝はとても眠いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sleepiness after an all-nighter is expected; にひきかえ requires contrast."}
+{"text": "原作が有名なのにひきかえ、映画版も広く知られています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Both original and film are famous; にひきかえ requires opposite states."}
+{"text": "それにひきかえ、こちらもまったく同じ結果になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "それにひきかえ introduces contrast, contradicting まったく同じ結果."}
+{"text": "甘いケーキにひきかえ、この薬は舌に苦味を発生させます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 苦い, not 舌に苦味を発生させる."}
+{"text": "足の速い選手にひきかえ、私の移動の速度は遅い性質だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 移動の速度は遅い性質だ is robotic; natives say 足が遅い."}
+{"text": "象が重いのにひきかえ、昨日のレシートの角は軽いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but contrasting an elephant with a receipt corner is absurd."}
+{"text": "よく話す同僚にひきかえ、部長は口から音声を放出しない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 口から音声を放出しない is robotic; natives say あまり話さない."}
+{"text": "旅行好きの夫にひきかえ、妻は遠くへ全然行きない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きない is a broken negative of 行く; にひきかえ is fine."}
+{"text": "旧型が揺れたのにひきかえ、新型は座席が快適かった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "快適かった misconjugates a な-adjective as an い-adjective; にひきかえ is fine."}
+{"text": "手紙をすぐ返す友人にひきかえ、彼は返事を書くません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くません uses the dictionary form before ません; にひきかえ is fine."}
+{"text": "序盤の勢いにひきかえ、終盤の展開はひどく失速した。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts strong opening momentum with disappointing late slowdown."}
+{"text": "丁寧な字にひきかえ、文章の内容はかなり雑でした。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts neat handwriting with careless writing content after noun."}
+{"text": "祭りの活気にひきかえ、翌朝の境内はひっそりしていた。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts lively festival energy with hushed shrine grounds next morning."}
+{"text": "会話が達者なのにひきかえ、漢字の読み書きが苦手です。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective plus なのにひきかえ contrasting fluent speech with weak kanji skills."}
+{"text": "企画が大胆なのにひきかえ、予算の裏付けが全く足りない。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts bold proposal with complete lack of budget backing."}
+{"text": "解説が詳しいのにひきかえ、練習問題は数が少なすぎます。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective plus のにひきかえ contrasting thorough explanations with too few exercises."}
+{"text": "語気が荒いのにひきかえ、彼の書く詩は驚くほど繊細だ。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts harsh spoken tone with remarkably delicate poetry."}
+{"text": "先輩がすぐ謝るのにひきかえ、後輩は非を認めません。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb plain plus のにひきかえ contrasting prompt apology with refusing blame."}
+{"text": "人口が減り続けるのにひきかえ、空き家は年々増えている。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts declining population with annually increasing vacant houses."}
+{"text": "それにひきかえ、この町の交通の便は本当に悪いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Sentence-initial それにひきかえ expressing dissatisfaction with poor transit access."}

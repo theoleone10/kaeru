@@ -67,3 +67,26 @@
 {"text": "厳しい人かと思いきや、実はとても面倒見がいい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "バスは遅れると思いきや、予定より早く着いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "今日は暇だと思いきや、朝から客が絶えなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "この薬は苦いと思いきや、案の定とても苦かった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No contrast: 案の定 confirms the expectation."}
+{"text": "新しい喫茶店ができたと思いきや、今度行ってみたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Second half must state unexpected reality, not a wish."}
+{"text": "締切が近いと思いきや、早く書類を出しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Cannot follow と思いきや with a command instead of reality."}
+{"text": "会場は混むと思いきや、想像どおり人でいっぱいだった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Expectation was confirmed; と思いきや requires a surprise."}
+{"text": "桜が満開だと思いきや、週末に花見をしませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Second clause must state a surprising fact, not an invitation."}
+{"text": "風邪をひいたと思いきや、医者に風邪と診断された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Diagnosis matches the guess; there is no unexpected outcome."}
+{"text": "氷は熱いと思いきや、触ると冷たかった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but nobody expects ice to be hot."}
+{"text": "遠い駅だと思いきや、私の二本の足で歩くと五分だった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd phrasing; natives simply say 歩くと五分だった."}
+{"text": "私の父の兄の妻の猫が逃げると思いきや、座った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Unnatural chain of の possessives; natives simplify the subject."}
+{"text": "重い箱だと思いきや、上方へ移動させると軽かったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Robotic phrasing; natives say 持ち上げると instead of 上方へ移動させると."}
+{"text": "すぐに壊れると思いきや、十年たっても壊れるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "壊れるない is a broken negative; と思いきや is used correctly."}
+{"text": "暗い森かと思いきや、中はとても明るいな広場だった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "明るいな is ungrammatical (い-adjective takes no な); target is fine."}
+{"text": "もう帰ったと思いきや、駅の改札で部長を会いました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会う takes に, not を; と思いきや is used properly."}
+{"text": "枯れたと思いきや、春になって新しい芽が出てきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Thought the plant died, yet new shoots sprouted."}
+{"text": "パソコンが直ったと思いきや、すぐ画面が消えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Thought the PC was fixed, but the screen went blank."}
+{"text": "ただの古い器かと思いきや、高価な美術品だった。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus かと思いきや showing surprising value."}
+{"text": "失敗したと思いきや、焼けたパンはふわふわだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected baking failure, got fluffy bread instead."}
+{"text": "楽器は弾けないと思いきや、見事な演奏を披露した。", "label": "correct", "error_type": null, "register": "written", "note": "Plain negative plus と思いきや; unexpected musical skill."}
+{"text": "難解な本だと思いきや、とても読みやすかったです。", "label": "correct", "error_type": null, "register": "polite", "note": "Expected a dense book, found it easy to read."}
+{"text": "仕事の連絡かと思いきや、昔からの友人だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Expected a work call, turned out to be an old friend."}
+{"text": "山頂は遠いと思いきや、林を抜けるとすぐ見えた。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective plus と思いきや; summit was unexpectedly close."}
+{"text": "犯人は執事かと思いきや、実は探偵本人だった。", "label": "correct", "error_type": null, "register": "written", "note": "Unexpected mystery twist after かと思いきや."}
+{"text": "頑固な汚れだと思いきや、水洗いだけで落ちました。", "label": "correct", "error_type": null, "register": "polite", "note": "Expected a stubborn stain, washed out easily with water."}

@@ -66,3 +66,26 @@
 {"text": "原作の奥深さは、二時間の映画とは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない places the novel's depth beyond comparison."}
 {"text": "無名の劇団が初演で満席になるなど望むべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもなかった shows a sold-out debut was beyond hope."}
 {"text": "資金不足の現状では、計画の実現は期待すべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "期待すべくもない states realizing the plan cannot be expected."}
+{"text": "手がふさがっており、重い荷物を運ぶべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses べくもない for simple physical inability; use 運べない instead."}
+{"text": "財布を落としてしまい、切符を買うべくもなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Uses べくもなかった for plain inability; 買えなかった is needed."}
+{"text": "図書館内では、大声で話すべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Confuses べくもない with べきではない for a prohibition."}
+{"text": "実力一位の選手なので、優勝は望むべくもないでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts べくもない; the top athlete can certainly hope to win."}
+{"text": "証言が二転三転しており、真実性は疑うべくもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts 疑うべくもない, which means beyond doubt, not doubtful."}
+{"text": "すでに満腹なので、これ以上食べるべくもないでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Misuses べくもない for plain inability to eat more; use 食べられない."}
+{"text": "右足の靴下の価値は、左足の靴下とは比べるべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but comparing a right sock's worth to a left sock's is absurd."}
+{"text": "私という人間である私には、真相は知るべくもなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the redundant self-reference 私という人間である私には is unnatural."}
+{"text": "眼球を使って見る富士山の姿は写真とは比べるべくもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 眼球を使って見る is robotic; natives say 肉眼で見る."}
+{"text": "遠い昔の過去の時代の暮らしなど想像すべくもないでしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but stacking 遠い昔の過去の時代の is needlessly redundant."}
+{"text": "予算が不十分かったため、計画の継続は望むべくもなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "不十分かった is a broken past form of a な-adjective; target is fine."}
+{"text": "陶芸家が作りた茶碗は、量産品とは比べるべくもない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "作りた is a broken past tense of 作る; target is fine."}
+{"text": "証人がいるば別ですが、経緯は知るべくもないでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いるば is a broken conditional of いる; target is fine."}
+{"text": "老舗旅館のもてなしは、格安ホテルとは比べるべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもない highlights an incomparable gap in hospitality."}
+{"text": "滅びた王朝の言語がどう響いたかは、知るべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもない shows a lost language's sound can never be known."}
+{"text": "長雨が続いたため、豊作は望むべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite judgment that a good harvest cannot be hoped for."}
+{"text": "彼女の卓越した語学力は、誰の目にも疑うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "疑うべくもない states her exceptional language skill is indisputable."}
+{"text": "別れの朝、それが最後の会話になるとは知るべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "知るべくもなかった expresses having no way to foresee a final conversation."}
+{"text": "戦後の混乱期には、安定した暮らしなど望むべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "望むべくもなかった conveys stable life was unattainable after the war."}
+{"text": "南極での越冬生活の厳しさは、想像すべくもないでしょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite use of 想像すべくもない for unimaginable Antarctic hardship."}
+{"text": "地域活性化への彼の貢献は、疑うべくもないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite opinion that his community contribution is beyond doubt."}
+{"text": "度重なる不祥事で生じた不信感は、拭うべくもない。", "label": "correct", "error_type": null, "register": "written", "note": "拭うべくもない expresses that deep distrust cannot possibly be erased."}
+{"text": "当時の医療技術は、現代のそれとは比べるべくもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "比べるべくもなかった contrasts past medical technology with modern standards."}

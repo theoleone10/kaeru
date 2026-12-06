@@ -53,3 +53,26 @@
 {"text": "その城下町は一度は訪れるに足る名所です。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb dictionary form plus に足る for a place worth visiting."}
 {"text": "一時的な株価の下落は心配するに足らない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb dictionary form plus に足らない meaning not worth worrying about."}
 {"text": "無実を証明するに足る証拠が揃った。", "label": "correct", "error_type": null, "register": "written", "note": "Verb dictionary form plus に足る for evidence good enough to prove innocence."}
+{"text": "前代未聞の事件だから、驚くにたりない出来事だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts 驚くにたりない: an unprecedented incident is clearly surprising."}
+{"text": "何の中身もない空論なので、学ぶに足る内容です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts 学ぶに足る: an empty theory is not worth learning from."}
+{"text": "卑怯な手ばかり使うため、尊敬に足る指導者だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts 尊敬に足る: a leader using cowardly tricks does not merit respect."}
+{"text": "絶景が広がる名所だから、見るに足らない場所だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts 見るに足らない: a famous spot with great views is worth seeing."}
+{"text": "会社の存続に関わる問題なので、心配するに足らない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts 心配するに足らない: a threat to company survival warrants worry."}
+{"text": "期待を全く満たさないため、満足に足る結果です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts 満足に足る: failing all expectations is not a satisfactory result."}
+{"text": "両足で地面を踏んで着いた町は、訪れるに足る名所だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Robotic phrasing 両足で地面を踏んで着いた instead of 歩いて着いた; target is fine."}
+{"text": "叔父の友人の妻の職場の同僚は、頼るに足る人です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Awkward chain of four possessives before an otherwise valid 頼るに足る."}
+{"text": "頭脳の内部で生成した案は、検討に足る内容だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Robotic wording 頭脳の内部で生成した instead of 考えた; target is fine."}
+{"text": "自分の耳の穴で聞いた噂は、信じるに足らない話です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Bizarre literal wording 耳の穴で聞いた instead of 聞いた; target is fine."}
+{"text": "その報告は正確かったから、信頼に足る資料です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "正確かった is a broken past form of な-adjective 正確; target is fine."}
+{"text": "何度も話すて決めた案は、評価に足る計画だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話すて is a broken て form of 話す; target is fine."}
+{"text": "危険性は高いくないため、恐れるに足らない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "高いくない is a broken negative form of 高い; target is fine."}
+{"text": "特筆するに足る功績を残した科学者だ。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 特筆する plus に足る for an achievement worth highlighting."}
+{"text": "この建築は後世に残すに足る文化財です。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb 残す plus に足る for architecture worth preserving."}
+{"text": "市民が納得するに足る説明が求められている。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 納得する plus に足る for an explanation convincing enough."}
+{"text": "一読するにたる優れた解説書です。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana form にたる after 一読する for a guide worth reading."}
+{"text": "あのような稚拙な反論は相手にするに足りない。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 相手にする plus に足りない for a weak rebuttal not worth engaging."}
+{"text": "小さな失敗など気にするに足らないことです。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb 気にする plus に足らない for minor mistakes not worth minding."}
+{"text": "予算のわずかな増減は問題にするにたりない。", "label": "correct", "error_type": null, "register": "written", "note": "Kana form にたりない after 問題にする for trivial budget shifts."}
+{"text": "一度の敗北など嘆くにたらないと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Kana form にたらない after 嘆く for a single defeat not worth lamenting."}
+{"text": "この計画には資金を投じるに足る価値がある。", "label": "correct", "error_type": null, "register": "written", "note": "Verb 投じる plus に足る for a plan worth investing funds in."}
+{"text": "あの料理店は遠方から足を運ぶに足る名店です。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb 足を運ぶ plus に足る for a restaurant worth traveling to."}

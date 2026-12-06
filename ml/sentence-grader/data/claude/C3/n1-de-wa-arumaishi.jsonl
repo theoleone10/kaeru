@@ -58,3 +58,26 @@
 {"text": "全てを失ったわけではあるまいし、再起の道は残されている。", "label": "correct", "error_type": null, "register": "written", "note": "Written encouragement noting recovery is still possible."}
 {"text": "資金が尽きたわけではあるまいし、計画中止は早計だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written argument against prematurely canceling a project."}
 {"text": "誰かに見られるわけではあるまいし、部屋着のままでいいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Passive verb plus わけではあるまいし dismissing the need to dress up."}
+{"text": "プロではあるまいし、完璧な演奏をしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reversed logic: denying being a pro contradicts demanding a flawless performance."}
+{"text": "休日じゃあるまいし、昼まで寝ていようよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed logic: denying it is a holiday contradicts proposing sleeping until noon."}
+{"text": "来週の会議は中止ではあるまいし、三時から始まります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Misuses ではあるまいし for a neutral schedule announcement instead of dismissing an attitude."}
+{"text": "太陽が昇るわけではあるまいし、朝になると空が明るい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Denies an obvious truth and states a neutral fact instead of a dismissal."}
+{"text": "親友じゃあるまいし、何でも相談できて嬉しいよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradicts denying close friendship with gladness to confide; misuses じゃあるまいし as although."}
+{"text": "冬眠するわけじゃあるまいし、食料を大量に買い込もう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed logic: denying hibernating contradicts proposing to stockpile large amounts of food."}
+{"text": "泥棒じゃあるまいし、私の家の私の部屋の窓から入るな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but the redundant possessive chain 私の家の私の部屋の is unnatural."}
+{"text": "幽霊じゃあるまいし、白い壁を通過して移動できないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 壁をすり抜けられない rather than 白い壁を通過して移動できない."}
+{"text": "彫刻ではあるまいし、全身の筋肉を静止させないでください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 全身の筋肉を静止させる is overly literal; natives say じっとする."}
+{"text": "演説するわけじゃあるまいし、声の音を大きくするなよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 声の音を大きくする is redundant; natives say 大声を出す."}
+{"text": "遅刻するわけじゃあるまいし、そんなに急ぎて歩くなよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "急ぎて is a broken て form of 急ぐ; target is fine."}
+{"text": "王族ではあるまいし、そんな高級品は買うませんよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うません wrongly attaches ません to dictionary form; target is fine."}
+{"text": "見物客ではあるまいし、事故現場を眺めるが失礼だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "眺めるが omits the nominalizer の before が; target is fine."}
+{"text": "夏休みじゃあるまいし、夜更かしばかりするなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Spoken じゃあるまいし scolding someone for staying up late repeatedly."}
+{"text": "鬼じゃあるまいし、少し休んだくらいで怒らないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural spoken reassurance dismissing fear of harsh anger over a short break."}
+{"text": "宝くじじゃあるまいし、運任せにするのはよくないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun plus じゃあるまいし criticizing an approach that relies purely on luck."}
+{"text": "クビになるわけじゃあるまいし、そんなに落ち込むなよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb plus わけじゃあるまいし comforting someone who is overreacting to a mistake."}
+{"text": "壊したわけじゃあるまいし、弁償しなくていいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Past verb plus わけじゃあるまいし dismissing an unnecessary offer to pay."}
+{"text": "裁判官ではあるまいし、一方的に責めるのはよくありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite ではあるまいし criticizing someone for passing one-sided judgment."}
+{"text": "ボランティアではあるまいし、タダ働きは断りましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite remark using ではあるまいし to reject working without pay."}
+{"text": "期限が過ぎたわけではあるまいし、まだ間に合いますよ。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite reassurance with わけではあるまいし that there is still enough time."}
+{"text": "慈善事業ではあるまいし、採算を無視しては続けられない。", "label": "correct", "error_type": null, "register": "written", "note": "Written ではあるまいし arguing that a business cannot ignore profitability."}
+{"text": "人命に関わるわけではあるまいし、過剰な規制は不要だ。", "label": "correct", "error_type": null, "register": "written", "note": "Written commentary using わけではあるまいし to dismiss excessive regulation."}

@@ -64,3 +64,26 @@
 {"text": "初めての雪とあって、犬も大はしゃぎだった。", "label": "correct", "error_type": null, "register": "casual", "note": "First snow excites the dog."}
 {"text": "決勝戦とあって、街のスポーツバーは満員だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Final match fills the bars."}
 {"text": "国宝の特別公開とあって、遠方からも多くの人が訪れた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus とあって for a special public exhibition attracting distant visitors."}
+{"text": "重要な会議とあって、絶対に遅刻しないでください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあって cannot be followed by a negative request."}
+{"text": "雨が降ってきたとあって、傘をさして駅まで歩いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Light rain is an everyday reason, not a special circumstance."}
+{"text": "給料日とあって、私は今夜おいしい寿司を食べたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあって describes others' actions, not the speaker's own desire."}
+{"text": "せっかくの休日とあって、部屋を掃除しよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Speaker's volition cannot follow とあって."}
+{"text": "お腹がすいたとあって、コンビニでおにぎりを買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Being hungry is an everyday reason, not a special circumstance."}
+{"text": "待望の続編とあって、その小説はまったく売れなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradictory result: とあって explains an expected outcome, not contrast."}
+{"text": "私の兄の友人の父の定年とあって、皆が祝いの言葉を言った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Four chained possessives and 言葉を言った sound very unnatural."}
+{"text": "名画の展示とあって、美術館の中に人間の体がたくさん並んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "人間の体がたくさん並んだ is bizarre; natives say 人が並んだ."}
+{"text": "五輪の開幕とあって、観客は大きな声の音を出して応援した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "大きな声の音を出して is redundant and unnatural Japanese."}
+{"text": "記念の式典とあって、出席者は黒い色の服を体に着ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "黒い色の服を体に着ました is redundant and unnatural."}
+{"text": "創業百年の記念とあって、店の前に客が長く並ばている。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "並ばている is a broken conjugation; とあって is fine."}
+{"text": "珍しい天体ショーとあって、屋上は夜まで騒がしいかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "騒がしいかった is a broken past adjective; target is fine."}
+{"text": "新路線の開通とあって、一番列車には大勢の客が乗らました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "乗らました is a broken polite past; とあって is fine."}
+{"text": "パンダの赤ちゃんが生まれたとあって、動物園は大盛況だ。", "label": "correct", "error_type": null, "register": "written", "note": "Plain past plus とあって for a notable zoo event."}
+{"text": "十年ぶりの再開とあって、温泉旅館は満室が続いています。", "label": "correct", "error_type": null, "register": "polite", "note": "Reopening after ten years naturally explains full bookings."}
+{"text": "老舗の百貨店が閉店するとあって、別れを惜しむ客が絶えない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus とあって for a landmark store closing."}
+{"text": "母の還暦祝いとあって、親戚じゅうが実家に集まった。", "label": "correct", "error_type": null, "register": "casual", "note": "A 60th birthday celebration explains relatives gathering."}
+{"text": "ドラマの撮影があるとあって、小さな港町が沸いている。", "label": "correct", "error_type": null, "register": "written", "note": "TV drama filming naturally excites a small port town."}
+{"text": "入館無料の日とあって、博物館は朝からにぎわっていました。", "label": "correct", "error_type": null, "register": "polite", "note": "Free admission day explains the busy museum."}
+{"text": "大型台風が直撃するとあって、沿岸部では避難が始まった。", "label": "correct", "error_type": null, "register": "written", "note": "A direct typhoon strike explains coastal evacuations."}
+{"text": "一日十食限定とあって、昼前にはもう売り切れていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Strict daily limit explains selling out before noon."}
+{"text": "金メダリストが来校するとあって、生徒たちは大喜びでした。", "label": "correct", "error_type": null, "register": "polite", "note": "A gold medalist's school visit naturally delights students."}
+{"text": "注目の判決が下るとあって、裁判所の前には報道陣が並んだ。", "label": "correct", "error_type": null, "register": "written", "note": "A high-profile verdict draws press to the courthouse."}

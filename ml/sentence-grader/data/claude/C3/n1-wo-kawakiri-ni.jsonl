@@ -66,3 +66,26 @@
 {"text": "社長の改革を皮切りに、古い制度が見直されていった。", "label": "correct", "error_type": null, "register": "written", "note": "Old rules reviewed one after another."}
 {"text": "バスの運転手の一言を皮切りに、乗客が話し始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Passengers started talking after a remark."}
 {"text": "最初の一軒を皮切りに、村の家が次々と建て替えられた。", "label": "correct", "error_type": null, "register": "written", "note": "Houses rebuilt one after another."}
+{"text": "一回目の授業を皮切りに、その講座は中止になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "を皮切りに expects a continuing series, not immediate cancellation."}
+{"text": "昨日の転倒を皮切りに、父は右足を骨折しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Wrong for a single accident; を皮切りに implies a spreading series."}
+{"text": "強い雨を皮切りに、今日の遠足は延期になりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Marks the start of a series, not the cause of postponement."}
+{"text": "今月末を皮切りとして、この売店は閉店します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "を皮切りとして marks the start of a series, not a closing."}
+{"text": "全国での販売を皮切りに、今は渋谷店だけで売っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "を皮切りに implies spreading outward, not shrinking to one shop."}
+{"text": "新社長の就任を皮切りに、社の方針は何一つ変わらなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Requires subsequent developments, directly contradicting 'nothing changed'."}
+{"text": "親指の爪を皮切りに、十本の指の爪を切った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grand formal phrasing is absurd for clipping one's own nails."}
+{"text": "私の家の台所を皮切りに、私の家の部屋を全部掃除した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Clumsy repeated possessives and stiff phrasing for household cleaning."}
+{"text": "一ページ目を皮切りとして、漫画を最後まで読みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly grand phrasing for simply reading a manga from page one."}
+{"text": "一円玉を皮切りに、財布の小銭を全部数えました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Overly grand expression for counting loose change in a wallet."}
+{"text": "広島での展示を皮切りに、各地で催しを行いていく。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行いていく is a broken て-form of 行う; target is fine."}
+{"text": "この研究を皮切りとして、議論が活発をなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "活発をなった uses wrong particle を instead of に; target is fine."}
+{"text": "一人の投稿を皮切りに、応援の声が次々と集まるています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "集まるています is a broken ている form of 集まる; target is fine."}
+{"text": "山手線を皮切りに、各路線で新型車両が導入された。", "label": "correct", "error_type": null, "register": "written", "note": "New trains rolled out across lines starting with Yamanote."}
+{"text": "先制点を皮切りに、チームは次々と得点を重ねた。", "label": "correct", "error_type": null, "register": "written", "note": "A scoring run starting with the opening goal."}
+{"text": "法学部を皮切りに、全学部でオンライン授業が始まります。", "label": "correct", "error_type": null, "register": "polite", "note": "Online classes rolling out across faculties starting with Law."}
+{"text": "大手銀行を皮切りとして、各社が金利を引き上げた。", "label": "correct", "error_type": null, "register": "written", "note": "Interest rate hikes spreading from major banks to other firms."}
+{"text": "神戸市を皮切りに、プラスチック削減の動きが広がった。", "label": "correct", "error_type": null, "register": "written", "note": "A plastic-reduction movement spreading from Kobe City."}
+{"text": "ゲームのヒットを皮切りに、関連グッズが次々と出た。", "label": "correct", "error_type": null, "register": "casual", "note": "Merchandise releases spreading from a hit game."}
+{"text": "パリでの個展を皮切りにして、欧州各地を巡回します。", "label": "correct", "error_type": null, "register": "polite", "note": "Solo art exhibition touring Europe starting in Paris."}
+{"text": "道の駅での販売を皮切りに、地元の野菜が全国に知られました。", "label": "correct", "error_type": null, "register": "polite", "note": "Local vegetables gained nationwide recognition starting at a roadside station."}
+{"text": "初の衛星打ち上げを皮切りとして、宇宙開発が加速した。", "label": "correct", "error_type": null, "register": "written", "note": "Space development accelerated starting with the first satellite launch."}
+{"text": "総務部を皮切りに、社内で在宅勤務が広がっていきました。", "label": "correct", "error_type": null, "register": "polite", "note": "Remote work spread across the company starting with General Affairs."}

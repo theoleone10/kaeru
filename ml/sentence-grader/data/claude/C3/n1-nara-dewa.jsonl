@@ -64,3 +64,26 @@
 {"text": "海外の友人にも、日本ならではの文化を紹介した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "母の手料理ならではのやさしい味が懐かしい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "小さな町工場ならではの、きめ細かな対応に感動した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "古い建物ならではの雨漏りに、毎年悩まされている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ならでは praises positive traits, not annoying roof leaks."}
+{"text": "誰でも簡単に作れる、彼ならではの料理ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts ならでは: if anyone can make it, it is not unique."}
+{"text": "無責任な上司ならではの丸投げに、部下は困っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ならでは cannot be used for a bad habit like dumping work."}
+{"text": "真夏ならではの熱中症で、病院に運ばれてしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Heatstroke is harmful, while ならでは highlights desirable traits."}
+{"text": "こんなに高い修理代は、故障しやすい車ならではだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Expensive repairs are negative, so ならではだ does not fit."}
+{"text": "全国共通の制服ですが、この学校ならではです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A nationwide standard uniform cannot be unique to one school."}
+{"text": "私の父の姉の犬ならではの鳴き声に感動した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Excessive possessive chain makes this sentence awkward and unnatural."}
+{"text": "水を飲む行為ならではの水分補給の喜びがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overblown, robotic phrasing for simply drinking water."}
+{"text": "消しゴムならではの消去する能力に感謝しています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but nobody thanks an eraser so formally."}
+{"text": "この公園のベンチならではの木材の板に座りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Awkward wording; natives do not describe a bench this way."}
+{"text": "南国ならではの青い海で、一日中泳ぎて楽しんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泳ぎて is a broken て form; target is fine."}
+{"text": "秋ならではの紅葉がとても美しいかったですね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "美しいかった is a broken past adjective; target is fine."}
+{"text": "名監督ならではの的確な指導を、決して忘れるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "忘れるない is a broken negative form; target is fine."}
+{"text": "紙の本ならではの、ページをめくる感触が好きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises tactile pleasure unique to physical books."}
+{"text": "繊細な筆遣いに、直筆ならではの魅力を感じる。", "label": "correct", "error_type": null, "register": "written", "note": "Delicate brushwork praised as unique to handwriting."}
+{"text": "炭火焼きならではの香ばしさが、口いっぱいに広がる。", "label": "correct", "error_type": null, "register": "written", "note": "Smoky aroma unique to charcoal grilling."}
+{"text": "天然素材ならではの肌触りのよさが人気の理由です。", "label": "correct", "error_type": null, "register": "polite", "note": "Pleasant feel unique to natural materials."}
+{"text": "映画館ならではの大画面と音響に圧倒された。", "label": "correct", "error_type": null, "register": "casual", "note": "Scale and sound unique to a movie theater."}
+{"text": "この予測できない緊張感は、生放送ならではだ。", "label": "correct", "error_type": null, "register": "written", "note": "Predicate ならではだ for excitement unique to live broadcasts."}
+{"text": "見知らぬ人との気軽な出会いは、一人旅ならではです。", "label": "correct", "error_type": null, "register": "polite", "note": "Predicate ならではです praising encounters unique to solo travel."}
+{"text": "使い込むほど味が出るのは、本革ならではの特徴だ。", "label": "correct", "error_type": null, "register": "written", "note": "Aging well is a positive trait unique to genuine leather."}
+{"text": "早朝ならではの澄んだ空気を吸って、深呼吸した。", "label": "correct", "error_type": null, "register": "casual", "note": "Crisp air appreciated as unique to early morning."}
+{"text": "幼なじみならではの気さくな冗談に、思わず笑った。", "label": "correct", "error_type": null, "register": "casual", "note": "Easygoing banter unique to childhood friends."}

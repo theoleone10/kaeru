@@ -54,3 +54,26 @@
 {"text": "いつからともなしに、同級生たちと疎遠になりました。", "label": "correct", "error_type": null, "register": "polite", "note": "いつからともなしに for gradually drifting apart unnoticed."}
 {"text": "誰からともなく賛成の声が上がり、計画が決まった。", "label": "correct", "error_type": null, "register": "written", "note": "誰からともなく for agreement voices rising spontaneously."}
 {"text": "見るともなくスマホを眺めていたら、もう深夜だった。", "label": "correct", "error_type": null, "register": "casual", "note": "見るともなく for mindlessly scrolling on a smartphone."}
+{"text": "計画通り、どこへ行くともなく駅前のホテルへ直行した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "どこへ行くともなく means aimlessly, clashing with heading straight as planned."}
+{"text": "探すともなしに、なくした鍵を二時間も必死に探しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "探すともなしに means casually, contradicting desperately searching for two hours."}
+{"text": "買う物を決めてから、何を買うともなく店へ走った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "何を買うともなく means buying nothing specific, contradicting deciding beforehand."}
+{"text": "全員を集めて、誰に言うともなしに大きな声で指示しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "誰に言うともなしに means to no one specific, clashing with giving instructions."}
+{"text": "私が最初に誘って、どちらからともなく映画へ行った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "どちらからともなく means neither initiated, contradicting explicitly inviting first."}
+{"text": "考えるともなしに、一晩中かけて論文の構成を練り上げた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "考えるともなしに means idly thinking, contradicting crafting a thesis all night."}
+{"text": "聞くともなく、私は両耳で車内放送の音波を受信した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but receiving sound waves with both ears sounds robotic."}
+{"text": "何をするともなしに、椅子に尻を乗せて時間を消費しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but placing buttocks and consuming time is bizarre phrasing."}
+{"text": "どこへ行くともなく、右足と左足を順番に動かして進んだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but moving right and left feet in turn sounds bizarre."}
+{"text": "読むともなしに、紙に印刷された黒い文字の列を視認しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but visually confirming rows of printed black letters is robotic."}
+{"text": "どちらからともなく歩き出し、二人はしばらく話すなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "話すなかった is a broken negative form; target is fine."}
+{"text": "夕方の公園は静かなで、どこからともなく笛の音がした。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "静かなで is a broken na-adjective form; target is fine."}
+{"text": "いつからともなしに、古い時計が動くなくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "動くなくなりました is a broken negative stem; target is fine."}
+{"text": "電車の窓に映る自分の顔を、見るともなく見ていた。", "label": "correct", "error_type": null, "register": "written", "note": "Repeated verb with ともなく for idly looking at one's reflection."}
+{"text": "いつからともなく、庭の柿の実が赤く色づいていました。", "label": "correct", "error_type": null, "register": "polite", "note": "いつからともなく for autumn persimmons gradually ripening unnoticed."}
+{"text": "誰に聞かせるともなしに、ベランダでギターを弾いた。", "label": "correct", "error_type": null, "register": "casual", "note": "誰に聞かせるともなしに for playing guitar without an intended audience."}
+{"text": "祭りも終盤になり、どこからともなく太鼓の音が響いた。", "label": "correct", "error_type": null, "register": "written", "note": "どこからともなく for festival drum sounds echoing from somewhere."}
+{"text": "休日の午後、何をするともなしに喫茶店で過ごしました。", "label": "correct", "error_type": null, "register": "polite", "note": "何をするともなしに for passing a quiet afternoon idly at a cafe."}
+{"text": "ゴールが決まると、誰からともなく歓声が沸き起こった。", "label": "correct", "error_type": null, "register": "written", "note": "誰からともなく for cheers spontaneously erupting after a goal."}
+{"text": "どちらからともなしに歩調を合わせて、坂道を上った。", "label": "correct", "error_type": null, "register": "written", "note": "どちらからともなしに for two people naturally matching their stride."}
+{"text": "どこからともなしに、線香の懐かしい香りが漂います。", "label": "correct", "error_type": null, "register": "polite", "note": "どこからともなしに for nostalgic incense scent wafting from somewhere."}
+{"text": "選ぶともなしに手に取った小説が、思いのほか面白かった。", "label": "correct", "error_type": null, "register": "casual", "note": "選ぶともなしに for casually picking up a novel without much thought."}
+{"text": "いつからともなしに、冬の朝が好きになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "いつからともなしに for gradually coming to like winter mornings."}

@@ -66,3 +66,26 @@
 {"text": "お祭り見物がてら、屋台でたこ焼きを買った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "取引先へ行きがてら、昼ごはんを食べた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "通勤がてら、駅の本屋で雑誌を買う。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "テレビを見がてら、机で宿題をしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Simultaneous indoor actions require ながら, not がてら."}
+{"text": "音楽を聴きがてら、部屋を掃除した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Background music while cleaning takes ながら, not がてら."}
+{"text": "通勤がてら、駅の階段で転んでしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Falling is accidental; がてら requires an intentional second purpose."}
+{"text": "ハイキングがてら、突然強い雨が降り出した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がてら needs the same actor's intentional action, not weather."}
+{"text": "帰省がてら、今年は実家に帰らなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradiction: がてら requires actually doing the first activity."}
+{"text": "彼女は涙を流しがてら、感謝の言葉を述べた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Simultaneous manner takes ながら; がてら cannot mean weeping while speaking."}
+{"text": "近所の買い物がてら、南極探検に行ってきました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "An Antarctic expedition is absurdly huge as a side errand."}
+{"text": "私の足の運動がてら、私の家の前の道を歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but excessive possessives and robotic wording sound unnatural."}
+{"text": "気晴らしがてら、カフェで液体を口に運びました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say コーヒーを飲む, not 液体を口に運ぶ."}
+{"text": "散歩がてら、自分の目で店の服を観察した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 自分の目で観察した is bizarrely clinical for browsing."}
+{"text": "出張がてら、取引先の部長に会いて話をした。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "会いて is a broken て-form (should be 会って); がてら is fine."}
+{"text": "散歩がてら、近所の喫茶店がコーヒーを飲んだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Wrong particle 喫茶店が instead of 喫茶店で; がてら is fine."}
+{"text": "下見がてら、会場の設備を詳しく調べります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べります is a broken ます-form (should be 調べます); がてら is fine."}
+{"text": "本を返しがてら、図書館で資料を探した。", "label": "correct", "error_type": null, "register": "casual", "note": "ます-stem 返し plus がてら for a combined library errand."}
+{"text": "納品がてら、新商品のカタログをお渡しします。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite business use combining a delivery with handing over catalogs."}
+{"text": "紅葉狩りがてら、渓谷の宿に一泊した。", "label": "correct", "error_type": null, "register": "written", "note": "Stayed at an inn while viewing autumn leaves."}
+{"text": "祖母の様子を見がてら、庭の草むしりをしました。", "label": "correct", "error_type": null, "register": "polite", "note": "ます-stem 見 plus がてら: checking on grandmother and weeding."}
+{"text": "参拝がてら、神社の参道で甘酒を飲みました。", "label": "correct", "error_type": null, "register": "polite", "note": "Enjoyed amazake along the approach while visiting the shrine."}
+{"text": "サイクリングがてら、湖のほとりで写真を撮った。", "label": "correct", "error_type": null, "register": "casual", "note": "Took photos by the lake during a cycling outing."}
+{"text": "結果の報告がてら、次回の企画を提案した。", "label": "correct", "error_type": null, "register": "written", "note": "Proposed the next project while reporting the results."}
+{"text": "市役所での手続きがてら、銀行でお金を下ろした。", "label": "correct", "error_type": null, "register": "casual", "note": "Withdrew cash at the bank while running city hall errands."}
+{"text": "工場の視察がてら、現場の社員と意見を交わした。", "label": "correct", "error_type": null, "register": "written", "note": "Exchanged views with staff during a factory inspection."}
+{"text": "洗車がてら、タイヤの空気圧を確認してもらった。", "label": "correct", "error_type": null, "register": "casual", "note": "Had tire pressure checked while getting a car wash."}

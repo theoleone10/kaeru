@@ -11,3 +11,26 @@
 {"text":"彼女は名前すら書くませんでした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"書くません is a broken form."}
 {"text":"子どもですら、その歌を歌えるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"歌えるます is a broken form."}
 {"text":"忙しくて、昼ご飯の時間すらないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ないだった is broken."}
+{"text": "その重い荷物は、力持ちの選手ですら持ち上げられた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ですら marks an unexpected extreme, not a strong athlete lifting weight."}
+{"text": "簡単な計算なので、数学の教授ですらすぐ解けました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A math professor solving simple arithmetic is expected, not an extreme."}
+{"text": "とても貧しいので、高級車すら買えません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "すら marks a minimal baseline in negatives, not a luxury item."}
+{"text": "初心者であるため、プロの難曲すら弾けなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A beginner failing a difficult piece is expected, not an extreme."}
+{"text": "お皿を洗ったら、コップすら棚にしまってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "すら implies an extreme; use も for a plain 'also'."}
+{"text": "この店は野菜が安く、普通の果物すら売っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Selling ordinary fruit is not extreme; use も instead of すら."}
+{"text": "暗すぎて、目の前の机を視覚で見ることすらできない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 視覚で見る is awkwardly redundant phrasing."}
+{"text": "風邪がひどくて、水を口から胃へ送ることすら辛い。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 水を飲む rather than 口から胃へ送る."}
+{"text": "緊張して、自分の足の靴を足に履くことすら忘れた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 自分の足の靴を足に履く is awkwardly redundant."}
+{"text": "雨が強くて、傘を頭の上の空間に開くことすら大変です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 頭の上の空間に開く is unnatural; say 傘をさす."}
+{"text": "電車に遅れそうになりて、挨拶すらできなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なりて is a broken て-form; 挨拶すらできなかった is fine."}
+{"text": "ベテランの職人ですら、この古い時計を直せるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "直せるない is a broken negative; ベテランの職人ですら is fine."}
+{"text": "部屋がとても静かなすぎて、咳すらためらわれます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かなすぎて is ungrammatical (should be 静かすぎて); すら is fine."}
+{"text": "有名な医師ですら、その病の原因を特定できなかった。", "label": "correct", "error_type": null, "register": "written", "note": "ですら emphasizes that even an eminent doctor failed."}
+{"text": "引っ越してから、隣の町へすら一度も行っていません。", "label": "correct", "error_type": null, "register": "polite", "note": "すら after particle へ stresses an extreme negative."}
+{"text": "あまりのショックで、声すら出ませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "すら replaces が to emphasize extreme shock."}
+{"text": "彼女とは疎遠になり、今や連絡先すら知らない。", "label": "correct", "error_type": null, "register": "written", "note": "すら replaces を to show complete estrangement."}
+{"text": "この秘密は、親友にすら打ち明けていない。", "label": "correct", "error_type": null, "register": "casual", "note": "にすら stresses keeping a secret even from a close friend."}
+{"text": "激しい吹雪で、十メートル先すら見えない。", "label": "correct", "error_type": null, "register": "written", "note": "すら highlights extreme lack of visibility in a blizzard."}
+{"text": "その古文書は、歴史学者ですら解読が難しいそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "ですら stresses extreme difficulty even for historians."}
+{"text": "寝不足が続き、本を読む集中力すら湧かない。", "label": "correct", "error_type": null, "register": "written", "note": "すら emphasizes extreme fatigue preventing even basic focus."}
+{"text": "彼は遅刻したのに、謝ることすらしなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "ことすら emphasizes failing to do the bare minimum."}
+{"text": "操作が直感的で、小学生ですらすぐ使いこなせます。", "label": "correct", "error_type": null, "register": "polite", "note": "ですら highlights how easily even young children manage it."}

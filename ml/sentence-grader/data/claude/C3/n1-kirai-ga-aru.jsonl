@@ -66,3 +66,26 @@
 {"text":"最近の私は、人の意見を疑うきらいがある。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
 {"text":"体重がふえるいるが、私は食べすぎるきらいがある。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ふえるいる is broken."}
 {"text":"彼は幼いころから、人と比べるきらいがある。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point."}
+{"text": "この業界は短期的な利益を追うきらいがある。", "label": "correct", "error_type": null, "register": "written", "note": "Critical tone for an industry's short-sighted tendency."}
+{"text": "彼は疲れると、すぐ人に当たるきらいがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite form pointing out an unfortunate personal habit."}
+{"text": "彼の議論には、飛躍のきらいがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus のきらいがある critiquing logical leaps."}
+{"text": "妹は安いものを見ると衝動買いするきらいがある。", "label": "correct", "error_type": null, "register": "casual", "note": "Dictionary form plus きらいがある for a bad habit."}
+{"text": "この部署は、問題が起きても隠すきらいがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Measured criticism of a department's undesirable tendency."}
+{"text": "世間は有名人の失敗を厳しく責めるきらいがある。", "label": "correct", "error_type": null, "register": "written", "note": "Written register describing a harsh social tendency."}
+{"text": "今回の規制には、行き過ぎのきらいがある。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus のきらいがある in a measured critique."}
+{"text": "当時の監督は、無理な練習を課すきらいがあった。", "label": "correct", "error_type": null, "register": "written", "note": "Past tense pointing out a former bad tendency."}
+{"text": "この店は、在庫を十分に確認しないきらいがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative verb form plus きらいがある for negligence."}
+{"text": "夫は、体調が悪くても病院に行かないきらいがある。", "label": "correct", "error_type": null, "register": "casual", "note": "Negative verb form describing a stubborn unhealthy habit."}
+{"text": "彼は困っている人を助けるきらいがある。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Helping others is admirable; きらいがある is for bad tendencies."}
+{"text": "この店の店員は笑顔で接客するきらいがあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Good customer service clashes with the critical tone."}
+{"text": "母は納豆のきらいがあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Confused with 嫌い; きらいがある does not mean dislike."}
+{"text": "来週の月曜日に会議を開くきらいがあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A single scheduled meeting is not a recurring tendency."}
+{"text": "私は来月、北海道へ旅行するきらいがある。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A one-time future trip is not a bad tendency."}
+{"text": "この選手は大事な試合で必ず活躍するきらいがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Praising reliable performance contradicts the negative nuance."}
+{"text": "叔父は夜に食物を胃に入れすぎるきらいがある。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 食べすぎる, not 胃に入れすぎる."}
+{"text": "私の姉の会社の部長の息子は、怠けるきらいがある。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain makes the sentence unnatural."}
+{"text": "同僚は自分の口で人の悪口を言うきらいがあります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant 自分の口で makes the phrasing unnatural."}
+{"text": "隣人は電車の中で靴を頭に乗せるきらいがある。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but an absurd situation nobody would say."}
+{"text": "友人はよく調べずに買いて、後悔するきらいがあります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いて is a broken て-form; target is fine."}
+{"text": "後輩は気分が乗るないと、仕事を放り出すきらいがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "乗るない is a broken negative; target is fine."}
+{"text": "その社員は会議を遅刻しても、謝らないきらいがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "遅刻する takes に, not を; target is fine."}

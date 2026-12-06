@@ -64,3 +64,26 @@
 {"text": "王者たるものは、常に品格を保たなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "Champion role with たるものは and a strong written duty."}
 {"text": "登山家たるもの、天候の急変に備えるべきである。", "label": "correct", "error_type": null, "register": "written", "note": "Mountaineer role using たるもの with a formal written obligation."}
 {"text": "師匠たるもの、弟子の成長を温かく見守るべきです。", "label": "correct", "error_type": null, "register": "polite", "note": "Master role paired with たるもの and a polite formal べきです."}
+{"text": "財布たるもの、軽くて丈夫でなければならない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの applies to human roles, not inanimate objects like a wallet."}
+{"text": "小説家たるもの、去年新しい本を出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの requires a normative standard, not a plain past fact."}
+{"text": "通訳たるもの、意味を間違えても問題ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの demands high standards; excusing mistakes contradicts its meaning."}
+{"text": "建築家たるもの、週末は映画を見に行く予定だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの expresses a role's duty, not a personal weekend plan."}
+{"text": "課長たるもの、この書類にサインしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たるもの states a general duty, not a direct request to someone."}
+{"text": "指導者たるもの、明日は休むかもしれない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "たるもの demands a firm standard, not uncertain speculation."}
+{"text": "宇宙飛行士たるもの、靴下は左から履くべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly trivial duty paired with the solemn たるもの."}
+{"text": "大学教授たるもの、毎晩バナナを食べねばならない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Silly dietary rule clashes with solemn たるもの."}
+{"text": "私の兄の友達の父たるもの、いつも正直であるべきだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain makes this たるもの sentence unnatural."}
+{"text": "ねえ、クラスメートたるもの、消しゴムを貸すべきだよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Overly solemn たるもの sounds preachy over borrowing an eraser."}
+{"text": "教官たるもの、基本を忘れるないで教えるべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "忘れるないで is a broken negative form; should be 忘れないで."}
+{"text": "隊長たるもの、危機でも冷静だ判断をすべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "冷静だ判断 is ungrammatical; na-adjective needs な before a noun."}
+{"text": "翻訳家たるもの、原文をよく読むて訳すべきです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むて is a broken て-form; should be 読んで."}
+{"text": "検察官たるもの、証拠に基づき真実を追究すべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Prosecutor role with たるもの stating a duty to pursue truth."}
+{"text": "機長たるもの、非常時にも取り乱してはならない。", "label": "correct", "error_type": null, "register": "written", "note": "Pilot role paired with たるもの and a firm prohibition."}
+{"text": "芸術家たるものは、世間の流行に流されるべきではない。", "label": "correct", "error_type": null, "register": "written", "note": "Artist role with たるものは expressing an artistic standard."}
+{"text": "薬剤師たるもの、薬の副作用を丁寧に説明すべきです。", "label": "correct", "error_type": null, "register": "polite", "note": "Pharmacist role with たるもの and a polite obligation."}
+{"text": "知事たるもの、被災地の復興に全力を尽くすべきである。", "label": "correct", "error_type": null, "register": "written", "note": "Governor role with たるもの and formal written べきである."}
+{"text": "獣医師たるもの、小さな命にも誠実に向き合うべきです。", "label": "correct", "error_type": null, "register": "polite", "note": "Veterinarian role using たるもの with a polite professional duty."}
+{"text": "監督たるもの、敗戦の責任を選手に押し付けてはならない。", "label": "correct", "error_type": null, "register": "written", "note": "Coach role with たるもの stating a firm leadership prohibition."}
+{"text": "学者たるもの、先入観を捨てて探究を続けねばならない。", "label": "correct", "error_type": null, "register": "written", "note": "Scholar role with たるもの and formal ねばならない obligation."}
+{"text": "会計士たるもの、わずかな計算ミスも許してはなりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Accountant role paired with たるもの and polite formal prohibition."}
+{"text": "武道家たるものは、勝敗より礼節を重んじなければならない。", "label": "correct", "error_type": null, "register": "written", "note": "Martial artist role with たるものは and a strong moral duty."}

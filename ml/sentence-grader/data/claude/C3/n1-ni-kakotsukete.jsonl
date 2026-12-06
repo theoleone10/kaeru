@@ -64,3 +64,26 @@
 {"text": "営業回りにかこつけて、公園のベンチで昼寝をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses sales calls as a pretext to nap outdoors."}
 {"text": "就活にかこつけて、ゼミの発表を他の人に任せました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses job hunting as an excuse to offload a presentation."}
 {"text": "弟は腹痛にかこつけて、面倒な草むしりから逃げた。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a stomachache as an excuse to escape weeding."}
+{"text": "強い日差しにかこつけて、洗濯物が早く乾きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Laundry cannot use sunlight as a pretext; drying is a physical effect."}
+{"text": "医師の治療にかこつけて、重い病気が完治しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Recovering from illness is genuine; use おかげで, not a pretext expression."}
+{"text": "急な寒さにかこつけて、くしゃみが止まらない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Uncontrollable sneezing is involuntary and cannot be done under a pretext."}
+{"text": "毎日の練習にかこつけて、ピアノが上達した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Improving at piano is a genuine result of practice, not a pretext."}
+{"text": "悲しい知らせにかこつけて、自然と涙があふれた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Tears welling up naturally is involuntary and contradicts using a pretext."}
+{"text": "誠実な人柄にかこつけて、彼は皆から信頼されている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being trusted for sincerity is genuine; にかこつけて requires an intentional pretext."}
+{"text": "見回りにかこつけて、彼は両方の目を閉じて睡眠した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 両方の目を閉じて睡眠した is awkwardly robotic phrasing."}
+{"text": "整理整頓にかこつけて、昔に買った過去の漫画を読んだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 昔に買った過去の is needlessly redundant phrasing."}
+{"text": "ゴミ出しにかこつけて、私は人間である隣人と話しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but calling a neighbor 人間である隣人 sounds bizarre."}
+{"text": "本の返却にかこつけて、彼女と笑い声を発生させました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 笑い声を発生させる is bizarre; natives simply say 笑う."}
+{"text": "お礼にかこつけて、憧れの先輩の家へ行きた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きた is a broken past form of 行く; にかこつけて is fine."}
+{"text": "書類の確認にかこつけて、有名なの店で昼食をとった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "有名なの店 has an invalid extra の; にかこつけて is used properly."}
+{"text": "学会にかこつけて、遠くに住む友人を会いました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会う takes に or と, not を; にかこつけて is fine."}
+{"text": "展示会にかこつけて、大阪の名物料理を食べ歩きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses an exhibition as a pretext to enjoy local food."}
+{"text": "翻訳作業にかこつけて、一週間ほど山荘にこもった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses translation work as a pretext to stay at a cabin."}
+{"text": "節電にかこつけて、管理会社が廊下の照明を暗くした。", "label": "correct", "error_type": null, "register": "written", "note": "Uses saving power as an excuse to dim hallway lights."}
+{"text": "部活にかこつけて、高校生が夜の繁華街で遊んでいた。", "label": "correct", "error_type": null, "register": "written", "note": "Uses club activities as an excuse to hang out downtown."}
+{"text": "通院にかこつけて、平日の昼にデパートで服を買った。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses a clinic visit as a pretext for weekday shopping."}
+{"text": "個人情報保護にかこつけて、説明責任を果たさない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses privacy protection as an excuse to avoid accountability."}
+{"text": "ダイエットにかこつけて、食費を大幅に削っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses dieting as an excuse to slash food expenses."}
+{"text": "資格取得にかこつけて、最新のタブレットを購入しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses studying for a qualification as an excuse to buy a tablet."}
+{"text": "花粉症にかこつけて、春の屋外イベントをすべて断った。", "label": "correct", "error_type": null, "register": "casual", "note": "Uses hay fever as an excuse to decline outdoor events."}
+{"text": "来客にかこつけて、普段は飲まない高級茶を開けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses having guests as an excuse to open fine tea."}

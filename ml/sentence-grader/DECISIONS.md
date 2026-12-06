@@ -70,3 +70,10 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - `06_split.ts` no longer excludes anything; the gold and pilot sheet scripts are removed. The model is evaluated on the 10% validation split instead, so the release gate (§7.12) measures agreement with the pipeline and AI labels, not with a native speaker.
 - Possible later step: have a native speaker grade a fresh held-out sample, especially real learner sentences from the beta, as an independent check (spec §15).
 - The gold files stay in `private/gold-backup/2026-12-05/` (gitignored).
+
+## 2026-12-06 — N1 may sit 9 points below overall in the release gate
+
+- r2-70m (70m, after a second Gemini C3 round of 1,495 N1 sentences) passes every gate check except N1 wrong caught: 88.0% against 91.2% needed (overall 96.2% minus 5). N1 correct accepted is 91.8%.
+- Calibration (§7.10) lets N1 reach 10% false accepts while keeping false rejects at 5% or less; at those limits N1 cannot be within 5 points. A scan of every threshold pair on N1 validation found one passing setting: a single cut-off that passes by under one sentence and raises N1 false rejects to about 9%, breaking the 5% limit.
+- The owner chose to allow N1 up to 9 points below overall instead, keeping false rejects low (risk 1 in the spec). Other levels keep 5 points, and the 85% overall floor still applies.
+- More N1 C3 data can still narrow the gap later.

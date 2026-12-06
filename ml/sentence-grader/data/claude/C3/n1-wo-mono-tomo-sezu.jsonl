@@ -61,3 +61,26 @@
 {"text": "挑戦者は幾多の困難をものともせずに頂点に立った。", "label": "correct", "error_type": null, "register": "written", "note": "Challenger reaching the top despite countless hardships."}
 {"text": "医者は感染の恐れをものともせず、治療に当たりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Doctor treating patients undaunted by infection risk."}
 {"text": "選手団は長旅の疲れをものともせず、初戦で快勝した。", "label": "correct", "error_type": null, "register": "written", "note": "Team winning the opening match despite travel fatigue."}
+{"text": "彼は五分の待ち時間をものともせず、列に並んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A five-minute wait is too trivial an obstacle for をものともせず."}
+{"text": "彼女は家族の温かい応援をものともせずに合格しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Warm family support is helpful, not a hardship to overcome."}
+{"text": "彼は強い恐怖をものともせず、その場から逃げ出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Running away contradicts being undaunted by fear."}
+{"text": "主催者は大型台風をものともせず、大会を中止しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Canceling the event contradicts defying the typhoon."}
+{"text": "私は厳しい逆境をものともせず、社長に上り詰めた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Using をものともせず for oneself sounds boastful; it admires others."}
+{"text": "彼は親の心配をものともせず、毎日遊び歩いている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "をものともせず admires bravery, not selfishly ignoring parents' worry."}
+{"text": "彼女は激しい吹雪をものともせず、外で紙を折り続けました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Folding paper outside in a blizzard is an absurd situation."}
+{"text": "彼は喉の渇きをものともせず、口の中に水を入れずに歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 水を飲まずに, not 口の中に水を入れずに."}
+{"text": "その医者は医者の疲労をものともせず、治療を続けた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Repeating 医者の after その医者は is awkward; natives omit it."}
+{"text": "彼女は昨日の前の日の大雨をものともせずに走りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Natives say 一昨日の大雨 instead of the clunky 昨日の前の日の大雨."}
+{"text": "棋士は不利な局面をものともせず、最後まで諦めるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "諦めるなかった is a broken negative past; をものともせず is fine."}
+{"text": "彼女は長い低迷をものともせず、ついに新しいな計画を進めた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "新しいな attaches な to an i-adjective; target is fine."}
+{"text": "司会者は喉の不調をものともせずに、原稿に読み上げました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読み上げる takes を, not に; をものともせず is used correctly."}
+{"text": "写真家は激しい砂嵐をものともせず、撮影を続けた。", "label": "correct", "error_type": null, "register": "written", "note": "Photographer continuing to shoot despite a fierce sandstorm."}
+{"text": "配達員は激しい雷雨をものともせずに荷物を届けました。", "label": "correct", "error_type": null, "register": "polite", "note": "Delivery worker delivering packages despite a heavy thunderstorm."}
+{"text": "起業家は周囲の冷笑をものともせず、市場を切り開いた。", "label": "correct", "error_type": null, "register": "written", "note": "Entrepreneur opening up a market despite public ridicule."}
+{"text": "警察官は激しい抵抗をものともせずに男を取り押さえた。", "label": "correct", "error_type": null, "register": "written", "note": "Police officer subduing a man despite fierce resistance."}
+{"text": "祖父は視力の低下をものともせず、木彫りを続けています。", "label": "correct", "error_type": null, "register": "polite", "note": "Grandfather continuing woodcarving undaunted by failing eyesight."}
+{"text": "編集長は外部の圧力をものともせず、記事を掲載した。", "label": "correct", "error_type": null, "register": "written", "note": "Chief editor publishing an article despite external pressure."}
+{"text": "ボランティアは余震をものともせずに物資を配りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Volunteers distributing supplies undaunted by aftershocks."}
+{"text": "ダンサーは長いブランクをものともせず、華麗に舞った。", "label": "correct", "error_type": null, "register": "written", "note": "Dancer performing gracefully undaunted by a long hiatus."}
+{"text": "料理人は食材の高騰をものともせず、味を守り抜きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Chef preserving food quality despite soaring ingredient costs."}
+{"text": "潜水士は暗闇と水圧をものともせずに作業を終えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Diver finishing the work despite darkness and water pressure."}

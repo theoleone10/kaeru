@@ -63,3 +63,26 @@
 {"text": "ここの料理は地元の野菜ずくめでヘルシーだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "年末は忘年会ずくめで、体が休まらない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "今週は楽しいことずくめで、あっという間だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "この報告書は誤字ずくめで、書き直しが必要です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Typos take だらけ, not ずくめ."}
+{"text": "返されたテストは間違いずくめだった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Mistakes on a test take だらけ, not ずくめ."}
+{"text": "事故の現場は血ずくめで、目を背けた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Covered in blood is 血まみれ, not ずくめ."}
+{"text": "海で遊んだあと、靴の中が砂ずくめになった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Covered in sand takes まみれ or だらけ, not ずくめ."}
+{"text": "靴だけが黒いので、黒ずくめだと言えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずくめ means entirely, not just one black item."}
+{"text": "料理が一品だけ出たので、ごちそうずくめでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずくめ means many dishes in succession, not a single one."}
+{"text": "私の父の弟の妻の車は、白ずくめの色です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Clumsy possessive chain and redundant 白ずくめの色."}
+{"text": "冷蔵庫の中が、牛乳ずくめになっている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Natives say 牛乳ばかり; 牛乳ずくめ sounds odd."}
+{"text": "私の筆箱は、鉛筆ずくめの状態です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Unnatural for plain objects with stiff 状態です phrasing."}
+{"text": "黒ずくめの人間の男性が、足を使って歩いていた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Redundant 人間の男性 and 足を使って歩く; target is fine."}
+{"text": "規則ずくめの合宿は、少しも楽しいないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "楽しいない is a broken adjective negative; ずくめ is fine."}
+{"text": "白ずくめの服を着た役者が、舞台に現れった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "現れった is a broken past form; ずくめ is fine."}
+{"text": "今回の旅はいいことずくめで、友達に話すたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "話すたい is a broken たい form; ずくめ is fine."}
+{"text": "昇進に結婚と、今年はうれしいことずくめです。", "label": "correct", "error_type": null, "register": "polite", "note": "うれしいことずくめ: a year full of happy events."}
+{"text": "彼女は頭からつま先までブランドずくめだった。", "label": "correct", "error_type": null, "register": "written", "note": "ブランドずくめ: dressed head to toe in luxury brands."}
+{"text": "今年は親戚の結婚が続き、お祝いづくめです。", "label": "correct", "error_type": null, "register": "polite", "note": "づくめ spelling for a year of constant celebrations."}
+{"text": "港町の宿で、海の幸ずくめのコースを堪能した。", "label": "correct", "error_type": null, "register": "written", "note": "海の幸ずくめの + noun for an all-seafood course."}
+{"text": "今回の撮影はトラブルずくめで、大変だった。", "label": "correct", "error_type": null, "register": "casual", "note": "トラブルずくめ: a shoot plagued by constant problems."}
+{"text": "今日は幸運づくめで、くじ引きまで当たった。", "label": "correct", "error_type": null, "register": "casual", "note": "づくめ spelling for a streak of good luck."}
+{"text": "彼の議論は理屈ずくめで、人の心に響かない。", "label": "correct", "error_type": null, "register": "written", "note": "理屈ずくめ: an argument made up purely of theory."}
+{"text": "その小説の主人公は、謎ずくめの人物だ。", "label": "correct", "error_type": null, "register": "written", "note": "謎ずくめの + noun for a thoroughly mysterious character."}
+{"text": "スタジアムの観客は、チームカラーの青ずくめだった。", "label": "correct", "error_type": null, "register": "written", "note": "青ずくめ: spectators dressed entirely in team blue."}
+{"text": "その求人は好条件ずくめで、かえって怪しいです。", "label": "correct", "error_type": null, "register": "polite", "note": "好条件ずくめ: a job listing with only great terms."}

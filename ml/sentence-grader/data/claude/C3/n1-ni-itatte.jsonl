@@ -58,3 +58,26 @@
 {"text": "クラスの男子は全員遅刻し、私に至っては午後に来た。", "label": "correct", "error_type": null, "register": "casual", "note": "Speaker is the extreme case."}
 {"text": "病気がここまで進むに至っては、手術しかない。", "label": "correct", "error_type": null, "register": "written", "note": "に至っては: now that it has reached this point."}
 {"text": "不況が深刻になるに至っても、会社は何も変えなかった。", "label": "correct", "error_type": null, "register": "written", "note": "に至っても: even once it became serious."}
+{"text": "思わぬ賞をもらうに至って、彼は大喜びした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に至って marks a serious turning point, not a positive surprise."}
+{"text": "赤字が続くに至っても、会社はすぐに計画を見直した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に至っても is concessive; it clashes with immediately revising the plan."}
+{"text": "昼休みに至るまで、あと十分しかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Ordinary upcoming time point needs まで, not に至るまで."}
+{"text": "部員は皆足が速く、部長に至っては普通の速さです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に至っては must single out an extreme case, not an average one."}
+{"text": "毎朝起きるに至って、熱いお茶を飲みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に至って marks a weighty turning point, not a daily habit."}
+{"text": "表紙から裏表紙に至るまで、一部だけ読んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に至るまで expresses totality, clashing with reading only one part."}
+{"text": "朝食から夕食に至るまで、毎日口で食べ物を食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but saying 口で食べ物を食べる is unnatural."}
+{"text": "被害が広がるに至って、市長は言葉を口から出しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 発言した, not 言葉を口から出した."}
+{"text": "みんなよく歩き、彼に至っては二本の足で三十キロ歩く。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but adding 二本の足で to walking is unnatural."}
+{"text": "雨が激しく降るに至っても、彼は雨の水にぬれ続けた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 雨の水 is redundant and unnatural."}
+{"text": "期限が迫るに至って、彼はようやく準備を始めるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "始めるた is a broken past tense; に至って is fine."}
+{"text": "深夜に至るまで、委員会の議論は終わるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "終わるなかった is broken; should be 終わらなかった."}
+{"text": "店員は皆親切で、店長に至ってはとても優しいかったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "優しいかったです is a broken past form; should be 優しかったです."}
+{"text": "新聞の一面に載るに至って、会社はようやく謝罪した。", "label": "correct", "error_type": null, "register": "written", "note": "Company apologised only once it hit the front page."}
+{"text": "食料品から家具に至るまで、ここで何でもそろいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Covers everything from groceries right down to furniture."}
+{"text": "家族は皆運動が好きで、祖母に至っては毎朝走っています。", "label": "correct", "error_type": null, "register": "polite", "note": "に至っては highlights grandmother as the extreme example."}
+{"text": "交渉が決裂するに至っても、双方は主張を曲げなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Neither side yielded even when talks broke down."}
+{"text": "証拠が公になるに至っては、もはや言い訳はできない。", "label": "correct", "error_type": null, "register": "written", "note": "Now that evidence is public, excuses are impossible."}
+{"text": "舞台の照明から衣装の柄に至るまで、監督がこだわった。", "label": "correct", "error_type": null, "register": "written", "note": "Director paid attention from lighting down to costume patterns."}
+{"text": "健康を損なうに至って、初めて生活習慣を反省した。", "label": "correct", "error_type": null, "register": "written", "note": "Reflected on habits only after damaging health."}
+{"text": "定年を迎えるに至っても、父の学ぶ意欲は衰えません。", "label": "correct", "error_type": null, "register": "polite", "note": "Father's eagerness to learn remains even at retirement."}
+{"text": "江戸時代から現代に至るまで、この伝統は守られてきた。", "label": "correct", "error_type": null, "register": "written", "note": "Tradition preserved from the Edo period up to today."}
+{"text": "あの漫画は人気で、最終巻に至っては発売日に売り切れた。", "label": "correct", "error_type": null, "register": "casual", "note": "Final volume is highlighted as the extreme case."}

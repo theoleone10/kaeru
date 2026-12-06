@@ -65,3 +65,26 @@
 {"text": "過酷な環境で働く人々に同情を禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Deep sympathy for people working in harsh conditions."}
 {"text": "名作の完結を知り、寂寥感を禁じ得ません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal sense of emptiness upon a classic work ending."}
 {"text": "若者の政治離れを思うと、憂慮を禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Deep formal concern over youth disengagement from politics."}
+{"text": "規則が緩く、校内での飲食を禁じ得ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses を禁じ得ない literally as 'cannot prohibit' an action instead of emotion."}
+{"text": "条例でも夜間の騒音を禁じ得ませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Uses を禁じ得ない to mean banning noise rather than feeling uncontrollable emotion."}
+{"text": "計画どおり無事に成功したので、落胆を禁じ得ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts meaning: を禁じ得ない affirms deep dismay despite smooth success."}
+{"text": "誠実な謝罪に満足したため、怒りを禁じ得ません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts meaning: を禁じ得ません affirms strong anger despite being satisfied."}
+{"text": "まったく興味がないため、感動を禁じ得なかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts meaning: having zero interest clashes with feeling uncontrollable emotion."}
+{"text": "冷静さを完全に保てたため、動揺を禁じ得ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts meaning: keeping total composure clashes with uncontrollable shock."}
+{"text": "食パンの耳が少し曲がっており、怒りを禁じ得ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but overwhelming formal anger over a bent bread crust is absurd."}
+{"text": "その話を耳の穴に入れて、悲しみを禁じ得ません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 耳の穴に入れる for hearing is weirdly literal and unnatural."}
+{"text": "机の上が平らであることに、深い敬意を禁じ得ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but feeling solemn respect for a flat desk is absurd."}
+{"text": "自分の手が左右に二本あり、驚きを禁じ得ません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but feeling overwhelming amazement at having two hands is absurd."}
+{"text": "深刻だ問題が続く現状に、強い懸念を禁じ得ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "深刻だ問題 uses だ before a noun (should be 深刻な問題); target is fine."}
+{"text": "被害が広がるた状況に、深い同情を禁じ得ません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "広がるた is a broken past form (should be 広がった); target is fine."}
+{"text": "正しいない報道が広まり、強い憤りを禁じ得ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "正しいない is a broken negative adjective (should be 正しくない); target is fine."}
+{"text": "故郷の古い写真を見て、懐かしさを禁じ得なかった。", "label": "correct", "error_type": null, "register": "written", "note": "Uncontrollable nostalgia upon looking at old hometown photos."}
+{"text": "相手の予想外の態度に、戸惑いを禁じ得なかった。", "label": "correct", "error_type": null, "register": "written", "note": "Formal past bewilderment at someone's unexpected attitude."}
+{"text": "別れ際の母親の笑顔を思い出し、切なさを禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Uncontrollable poignancy recalling a mother's smile at parting."}
+{"text": "助けたくても手が出せず、もどかしさを禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Strong frustration at wanting to help yet being unable to."}
+{"text": "記者への高圧的な態度には不快感を禁じ得ません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal displeasure at an overbearing attitude toward reporters."}
+{"text": "手術の成功を聞き、涙を禁じえませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal past uncontrollable tears upon hearing a surgery succeeded; kana え variant."}
+{"text": "公金の私的流用という事実には憤慨を禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Strong formal outrage over private misuse of public funds."}
+{"text": "見知らぬ土地で一人暮らしを始め、心細さを禁じ得ない。", "label": "correct", "error_type": null, "register": "written", "note": "Uncontrollable feeling of vulnerability starting life alone in an unfamiliar place."}
+{"text": "度重なる再建の失敗に、深い絶望感を禁じ得なかった。", "label": "correct", "error_type": null, "register": "written", "note": "Overwhelming despair after repeated reconstruction failures."}
+{"text": "難病に苦しむ患者を前に、無力感を禁じ得ません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal feeling of powerlessness facing patients with incurable illness."}

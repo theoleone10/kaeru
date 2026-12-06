@@ -11,3 +11,26 @@
 {"text":"彼は冗談めいた口調で話すました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すました is a broken form."}
 {"text":"彼女は謎めいた笑みを浮かべるでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"浮かべるでした is broken."}
 {"text":"最近、春めいてきて、桜が咲くいる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"咲くいる is broken."}
+{"text": "桜が満開の四月になり、すっかり秋めいてきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Full cherry blossoms in April cannot show signs of autumn."}
+{"text": "真冬の大雪が降り続き、急に春めいてきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Heavy midwinter snow contradicts feeling like spring."}
+{"text": "全員が答えを知っている謎めいた質問です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A question everyone knows the answer to is not mysterious."}
+{"text": "全国紙で公表された秘密めいた方針である。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A policy published in national newspapers is not secretive."}
+{"text": "心からの感謝を込めて、皮肉めいた言葉を贈った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Heartfelt gratitude contradicts ironic or sarcastic words."}
+{"text": "本気で怒った部長が、冗談めいた声で怒鳴った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Yelling in genuine anger contradicts a half-joking voice."}
+{"text": "私の母の姉の友人の父の手紙が謎めいている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but five chained possessives are unnatural."}
+{"text": "彼女は目玉を動かして春めいた庭を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but moving eyeballs to look is odd wording."}
+{"text": "田中さんは二つの耳で冗談めいた話を聞きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but specifying two ears to listen is unnatural."}
+{"text": "彼は口から秘密めいた発言を発生させた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but generating a remark from a mouth is robotic."}
+{"text": "秘密めいた箱を見つけたが、鍵が開くなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "開くなかった is a broken negative past; 秘密めいた is fine."}
+{"text": "皮肉めいた手紙を読みて、彼は黙り込んだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読みて is not a valid て form; 皮肉めいた is fine."}
+{"text": "夕暮れの風が秋めいて、外が涼しいくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "涼しいくなりました is a broken adjective form; 秋めいて is fine."}
+{"text": "朝晩の空気がだいぶ秋めいてきましたね。", "label": "correct", "error_type": null, "register": "polite", "note": "秋めいてきました shows the air starting to feel like autumn."}
+{"text": "見知らぬ男が謎めいた言葉を残して去った。", "label": "correct", "error_type": null, "register": "written", "note": "謎めいた modifies a noun to describe mysterious words."}
+{"text": "友人から少し秘密めいたメールが届きました。", "label": "correct", "error_type": null, "register": "polite", "note": "秘密めいた describes a message with a secretive feel."}
+{"text": "先輩は皮肉めいた言い方で私をからかった。", "label": "correct", "error_type": null, "register": "casual", "note": "皮肉めいた modifies 言い方 for a slightly sarcastic tone."}
+{"text": "弟が冗談めいた提案をしたら、全員が賛成した。", "label": "correct", "error_type": null, "register": "casual", "note": "冗談めいた describes a half-joking suggestion naturally."}
+{"text": "三月に入ると、山の景色も次第に春めく。", "label": "correct", "error_type": null, "register": "written", "note": "春めく in plain form describes scenery turning spring-like."}
+{"text": "日差しが春めき、庭の梅がほころび始めた。", "label": "correct", "error_type": null, "register": "written", "note": "春めき links clauses in written style for spring-like sunlight."}
+{"text": "少しずつ秋めく公園の並木道を歩きました。", "label": "correct", "error_type": null, "register": "polite", "note": "秋めく modifies 並木道 to describe autumn approaching."}
+{"text": "あの古びた洋館はどこか謎めいている。", "label": "correct", "error_type": null, "register": "casual", "note": "謎めいている expresses an air of mystery."}
+{"text": "今の褒め方は少し皮肉めいて聞こえました。", "label": "correct", "error_type": null, "register": "polite", "note": "皮肉めいて聞こえました describes praise that sounded slightly sarcastic."}

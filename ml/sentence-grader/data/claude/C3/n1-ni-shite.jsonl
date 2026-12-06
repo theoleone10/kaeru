@@ -11,3 +11,26 @@
 {"text": "台風は一瞬にして畑の作物をすべて倒すた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "倒すた is a broken past form of 倒す; にして is fine."}
 {"text": "熟練の整備士にして、その故障の原因が分かるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "分かるない is a broken negative of 分かる; にして is fine."}
 {"text": "試験は難しいかったが、娘は十五歳にして合格しました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "難しいかった is a broken past adjective; にして is used correctly."}
+{"text": "私は留学生にしてこの大学で学んでいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にして cannot mean in the capacity of; use として instead."}
+{"text": "この橋は最新の技術にして建設された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして cannot mark means or method; use によって instead."}
+{"text": "真夏にして、今朝はかなり肌寒いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にして cannot mean unexpectedly for; use にしては here."}
+{"text": "プロの歌手にして、人前で歌うのが得意です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にして cannot express an expected expert trait; use だけあって."}
+{"text": "会議の会場は東京にして大阪のどちらかだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして means both A and B, which contradicts どちらか."}
+{"text": "子供にして、十分な睡眠は欠かせない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "にして cannot express perspective or benefit; use にとって instead."}
+{"text": "彼女は六十歳にして初めて左足の靴下を脱いだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but removing a left sock at sixty is absurd."}
+{"text": "叔父は銀行員にして、球を棒で打つ選手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 球を棒で打つ選手 is unnatural for 野球選手."}
+{"text": "ベテラン運転手にして、四輪の乗り物を壁にぶつけた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 四輪の乗り物 is unnatural; natives say 車."}
+{"text": "専門の技師にして初めて、機械を直す行為ができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 直す行為ができます is unnatural; natives say 直せます."}
+{"text": "祖母は七十歳にして、初めて海外へ行くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くました is a broken polite past form; にして is fine."}
+{"text": "氏は政治家にして、歴史にも詳しいな学者だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "詳しいな is wrong because 詳しい is an i-adjective; にして is fine."}
+{"text": "専門家にして初めて、この古文書を読みて理解できる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読みて is a broken て form of 読む; にして is fine."}
+{"text": "その小説家は八十歳にして初の文学賞を受賞した。", "label": "correct", "error_type": null, "register": "written", "note": "にして marks a remarkable achievement at age eighty."}
+{"text": "この繊細な味は、一流の料理人にして初めて出せます。", "label": "correct", "error_type": null, "register": "polite", "note": "にして初めて stresses that only a master chef can make it."}
+{"text": "激しい火災で、古い町並みは一瞬にして失われた。", "label": "correct", "error_type": null, "register": "written", "note": "一瞬にして expresses a dramatic loss happening in an instant."}
+{"text": "彼は有名な建築家にして、優れた写真家でもあります。", "label": "correct", "error_type": null, "register": "polite", "note": "にして links two roles held simultaneously by one person."}
+{"text": "百戦錬磨の弁護士にして、その証言には言葉を失った。", "label": "correct", "error_type": null, "register": "written", "note": "にして stresses that even a veteran lawyer was stunned."}
+{"text": "弟は二十歳にして、すでに自分の会社を経営しています。", "label": "correct", "error_type": null, "register": "polite", "note": "にして highlights a notable achievement at age twenty."}
+{"text": "この年齢にして初めて、父の言葉の重みが分かった。", "label": "correct", "error_type": null, "register": "written", "note": "にして初めて marks a realization reached only at this age."}
+{"text": "将棋の名人にして、その一手は読めませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "にして emphasizes that even a shogi master missed the move."}
+{"text": "この城は歴史的遺産にして、町の象徴でもある。", "label": "correct", "error_type": null, "register": "written", "note": "にして combines two defining qualities of the castle."}
+{"text": "三度目の挑戦にして、ついに頂上へたどり着きました。", "label": "correct", "error_type": null, "register": "polite", "note": "にして marks the milestone attempt when the goal was reached."}

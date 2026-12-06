@@ -66,3 +66,26 @@
 {"text": "洗ったそばから、あの子は泥だらけになって帰る。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "編むそばから、猫が毛糸をほどいてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
 {"text": "一つ直したそばから、また別の場所が壊れる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "本を読むそばから、どんどん知識が増えて楽しい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Positive outcome; そばから implies frustrating undoing."}
+{"text": "開始の合図が鳴ったそばから、選手は走り出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "One-off event; needs が早いか or や否や instead."}
+{"text": "昨日、家を出たそばから大地震が起きた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Single past event, not a repeating cycle."}
+{"text": "仕事を終えるそばから、今夜は映画を見に行きたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One-time future wish does not fit そばから."}
+{"text": "荷物が届くそばから、早く開けてみましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Volitional invitation cannot follow そばから."}
+{"text": "彼女と話すそばから、心がとても温かくなります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Positive emotional effect; そばから requires an undone cycle."}
+{"text": "私の母の姉の夫が、買うそばから牛乳を飲み干す。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Awkward possessive chain; natives would say おじが."}
+{"text": "水を胃に送るそばから、喉の渇きが発生する。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly robotic phrasing; natives say 水を飲むそばから喉が渇く."}
+{"text": "空気を吸うそばから、すぐに息を吐いてしまう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd to frame normal breathing as an undone cycle."}
+{"text": "靴下を足に装着するそばから、穴が誕生します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff dictionary words; natives say 履く and 穴が開く."}
+{"text": "充電するそばから、電池がすぐなくなるてしまう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なくなるてしまう is a broken て-form; should be なくなってしまう."}
+{"text": "白い服を着るそばから、いつも汚いになってしまいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "汚いに is ungrammatical; い-adjectives take く, not に."}
+{"text": "パスワードを設定したそばから、もう思い出せないだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "だ cannot directly attach to the negative 思い出せない."}
+{"text": "汗を拭うそばから、また額ににじみ出てくる。", "label": "correct", "error_type": null, "register": "written", "note": "Sweat returns as fast as it is wiped away."}
+{"text": "船底の水をくみ出すそばから、海水が流れ込む。", "label": "correct", "error_type": null, "register": "written", "note": "Seawater pours in as fast as it is bailed."}
+{"text": "アイロンをかけたそばから、シャツにしわがつきます。", "label": "correct", "error_type": null, "register": "polite", "note": "Shirt wrinkles again right after being ironed."}
+{"text": "砂の城を作るそばから、波がさらっていく。", "label": "correct", "error_type": null, "register": "casual", "note": "Waves wash away the sandcastle as it is built."}
+{"text": "違法サイトを閉鎖するそばから、別のサイトが現れる。", "label": "correct", "error_type": null, "register": "written", "note": "New illegal sites appear as fast as old ones close."}
+{"text": "化粧を直したそばから、暑さで崩れてしまいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Makeup melts again right after touching it up."}
+{"text": "靴ひもを結んだそばから、すぐほどけてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Shoelaces come untied right after being tied."}
+{"text": "種をまいたそばから、鳥が食べてしまいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Birds eat the seeds as soon as they are sown."}
+{"text": "タイヤに空気を入れるそばから、少しずつ抜けていく。", "label": "correct", "error_type": null, "register": "casual", "note": "Air leaks out as soon as the tire is pumped."}
+{"text": "赤ちゃんを寝かしつけたそばから、物音で起きてしまう。", "label": "correct", "error_type": null, "register": "casual", "note": "Baby wakes up right after being put to sleep."}

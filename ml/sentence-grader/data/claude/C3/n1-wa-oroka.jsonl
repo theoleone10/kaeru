@@ -60,3 +60,26 @@
 {"text": "この時計は修理はおろか、電池交換もできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus はおろか with も and negative for basic-to-hard contrast."}
 {"text": "被害者は賠償はおろか、謝罪さえ受けていない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus はおろか with さえ in a formal negative statement."}
 {"text": "強風で看板はおろか、大木まで倒れた。", "label": "correct", "error_type": null, "register": "written", "note": "はおろか with まで showing extreme wind damage beyond the expected."}
+{"text": "一万円はおろか、百万円さえ支払えない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Reversed scale: the smaller, easier amount must come second."}
+{"text": "五分はおろか、三時間さえ待てません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reversed scale: the shorter wait should be the second item."}
+{"text": "この旅館は温泉はおろか、景観も素晴らしい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "はおろか clashes with positive praise; it marks negative or extreme cases."}
+{"text": "報告書はおろか、メモも明日までに提出してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はおろか cannot be followed by a polite request."}
+{"text": "小説はおろか、雑誌も一緒に読みましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はおろか cannot lead into an invitation or suggestion."}
+{"text": "寄付はおろか、募金にも協力してほしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "はおろか cannot express a wish or request directed at others."}
+{"text": "私の母の妹の夫は、スーツはおろか、靴下も買えない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain 私の母の妹の夫 instead of 叔父."}
+{"text": "彼は辞書はおろか、文字の並んだ紙さえ見たことがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Awkward circumlocution 文字の並んだ紙 instead of a natural noun."}
+{"text": "生後三日の赤ん坊は、納税はおろか、留守番もできない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd expectation for a newborn; no native would say this."}
+{"text": "彼女は声楽はおろか、声を口から出すことさえ苦手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant phrasing 声を口から出す instead of 声を出す."}
+{"text": "風邪を引きて、出勤はおろか、起き上がることもできない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "引きて is a broken て form (should be 引いて); target is fine."}
+{"text": "この古い機械は、動画はおろか、音声も再生できますない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できますない is a broken polite negative; はおろか is fine."}
+{"text": "停電で暗いくて、書類はおろか、手元さえ見えなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暗いくて is a broken い-adjective て form; target is fine."}
+{"text": "両国は条約はおろか、共同声明さえまとめられなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written negative with さえ for a more basic failure."}
+{"text": "新事業は黒字はおろか、初期投資も回収できていない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses も in a negative statement showing a worse business result."}
+{"text": "障害の影響で、編集はおろか、ログインさえできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative with さえ contrasting editing against basic login."}
+{"text": "その難病は、治療法はおろか、原因さえ解明されていない。", "label": "correct", "error_type": null, "register": "written", "note": "Natural formal usage: not even the cause, let alone a cure."}
+{"text": "私は作曲はおろか、楽譜を読むこともできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative contrasting composing with simply reading sheet music."}
+{"text": "火災で倉庫はおろか、隣接する民家まで全焼した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses まで to show extreme fire damage beyond the warehouse."}
+{"text": "中国語は論文はおろか、メニューも読めません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative: cannot even read a menu, let alone papers."}
+{"text": "日照りが続き、稲はおろか、雑草まで枯れてしまった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses まで for extreme drought damage extending even to weeds."}
+{"text": "緊張して、スピーチはおろか、自己紹介もできなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural contrast: could not even self-introduce, let alone give a speech."}
+{"text": "不器用なので、服作りはおろか、ボタン付けもできない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural plain negative: cannot even sew a button, let alone clothes."}

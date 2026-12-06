@@ -63,3 +63,26 @@
 {"text": "赤ちゃんは母を見るが早いか、手を伸ばした。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
 {"text": "駅に着くが早いか、彼は改札へ駆け出した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
 {"text": "彼は話を聞くが早いか、部屋を飛び出した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "仕事が終わるが早いか、飲みに行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "が早いか describes past events, not invitations."}
+{"text": "映画が始まるが早いか、スマホを見てはいけない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "が早いか cannot express rules or prohibitions."}
+{"text": "彼は入社するが早いか、半年かけて仕事を覚えた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Taking six months contradicts immediate follow-up action."}
+{"text": "故郷の歌を聴くが早いか、私はとても寂しかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Describes personal feelings rather than a vivid action."}
+{"text": "来週、桜が咲くが早いか、花見を開く予定です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "が早いか narrates real past events, not future plans."}
+{"text": "朝起きるが早いか、水を飲んだほうがいい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "が早いか cannot be used for advice or habits."}
+{"text": "私の友達の兄の犬が吠えるが早いか、隣の家の猫が逃げた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Excessive chain of の possessives makes it unnatural."}
+{"text": "昼休みになるが早いか、彼は口に食べ物を運ぶ行為をした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly literal phrasing; natives say 食べ始めた instead."}
+{"text": "目覚ましが鳴るが早いか、彼は二つの目を同時に開けました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 二つの目を同時に開けました is robotically unnatural."}
+{"text": "彼は靴を履くが早いか、自分の足を使って外へ移動した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "No native says 自分の足を使って外へ移動した; simply 外へ出た."}
+{"text": "名前を呼ばれるが早いか、彼女は舞台へ駆け上がりた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "駆け上がりた is a broken past form; should be 駆け上がった."}
+{"text": "玄関のチャイムが鳴るが早いか、母は走って出りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出りました misconjugates 出る; should be 出ました."}
+{"text": "講義が終わるが早いか、学生は教科書に片付けた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Wrong particle に for direct object of 片付ける; needs を."}
+{"text": "稲妻が光るが早いか、激しい雷鳴が響き渡った。", "label": "correct", "error_type": null, "register": "written", "note": "Thunder boomed the instant lightning flashed."}
+{"text": "鳥の群れは物音を聞くが早いか、一斉に飛び立った。", "label": "correct", "error_type": null, "register": "written", "note": "The flock took flight the instant it heard a sound."}
+{"text": "結果が発表されるが早いか、会場から歓声が上がりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Cheers erupted the moment the results were announced."}
+{"text": "鍋が煮立つが早いか、料理長は火を弱めました。", "label": "correct", "error_type": null, "register": "polite", "note": "The chef lowered the heat as soon as the pot boiled."}
+{"text": "出動命令が出たが早いか、消防士たちは車に飛び乗った。", "label": "correct", "error_type": null, "register": "written", "note": "Firefighters jumped aboard the instant dispatch orders came."}
+{"text": "ゴングが鳴ったが早いか、両選手は激しく打ち合った。", "label": "correct", "error_type": null, "register": "written", "note": "Both fighters traded blows the moment the gong rang."}
+{"text": "祖父は新聞が届くが早いか、玄関へ取りに行った。", "label": "correct", "error_type": null, "register": "casual", "note": "Grandfather went to fetch the paper upon delivery."}
+{"text": "彼女は犯行を認めるが早いか、その場に崩れ落ちた。", "label": "correct", "error_type": null, "register": "written", "note": "She collapsed the moment she confessed to the crime."}
+{"text": "焼きたてのパンが並ぶが早いか、客が次々と手に取りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Customers grabbed the fresh bread the moment it appeared."}
+{"text": "姉は給料が入るがはやいか、欲しかった靴を買いに行った。", "label": "correct", "error_type": null, "register": "casual", "note": "Sister went shopping the moment her paycheck arrived."}

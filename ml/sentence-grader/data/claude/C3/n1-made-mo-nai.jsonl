@@ -11,3 +11,26 @@
 {"text": "荷物がとても軽いくて、手伝いを頼むまでもありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "軽いくて is a broken て-form of 軽い; までもありません is fine."}
 {"text": "言うまでもなく、練習なしでは試合に勝つない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "勝つない is a broken negative of 勝つ; 言うまでもなく is fine."}
 {"text": "会議は中止になりたから、資料を作るまでもない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なりた is a broken past form of なる; までもない is fine."}
+{"text": "操作が複雑な機械なので、説明書を読むまでもない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A complex machine requires reading the manual; までもない wrongly says it is unnecessary."}
+{"text": "言うまでもなく、初対面の彼の誕生日は五月三日だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "言うまでもなく marks obvious facts, contradicting a stranger's specific birthday."}
+{"text": "雨漏りがひどいから、屋根を修理するまでもない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Severe leaks require repairs; までもない wrongly implies repairing the roof is unnecessary."}
+{"text": "冷蔵庫が空なので、食材を買いに行くまでもありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An empty fridge requires buying groceries; までもありません wrongly says it is unnecessary."}
+{"text": "冬はとても寒いから、コートを着るまでもない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Very cold winter weather requires a coat; までもない contradicts this need."}
+{"text": "暗い夜道なので、懐中電灯をつけるまでもありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A dark road needs a flashlight; までもありません wrongly claims it is unnecessary."}
+{"text": "すぐそこだから、足を交互に動かして走るまでもない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 足を交互に動かして走る is an absurdly literal way to say 走る."}
+{"text": "雨が止んだので、傘を開いて頭の上で持つまでもありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 傘をさす rather than 傘を開いて頭の上で持つ."}
+{"text": "小さな汚れなので、洗濯機を電気で作動させるまでもない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 洗濯機を回す rather than 電気で作動させる."}
+{"text": "知っている話なので、耳を使って聞き直すまでもありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 耳を使って聞き直す is weirdly redundant for 聞き直す."}
+{"text": "駅まで歩きて行けるので、車を使うまでもありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歩きて is a broken て-form of 歩く; までもありません is fine."}
+{"text": "言うまでもなく、努力をしれば結果がついてくる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "しれば is a broken conditional of する; 言うまでもなく is fine."}
+{"text": "結論はもう明らかなだから、議論するまでもない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "明らかなだから wrongly keeps な before だから; までもない is fine."}
+{"text": "言うまでもなく、作業現場では安全が第一だ。", "label": "correct", "error_type": null, "register": "written", "note": "言うまでもなく states the self-evident priority of workplace safety."}
+{"text": "駅はすぐ近くなので、タクシーを呼ぶまでもありません。", "label": "correct", "error_type": null, "register": "polite", "note": "までもありません after dictionary form 呼ぶ for an unnecessary taxi."}
+{"text": "これくらいなら、わざわざ専門家に頼むまでもないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "わざわざ pairs naturally with までもない for something too minor for experts."}
+{"text": "結果は明白であり、改めて確認するまでもない。", "label": "correct", "error_type": null, "register": "written", "note": "までもない follows dictionary form 確認する for an obvious result."}
+{"text": "軽いミスなので、そんなに気にするまでもありません。", "label": "correct", "error_type": null, "register": "polite", "note": "までもありません naturally reassures someone not to worry over a minor mistake."}
+{"text": "心配するまでもなく、新人はすぐに仕事を覚えた。", "label": "correct", "error_type": null, "register": "written", "note": "心配するまでもなく shows worrying turned out to be unnecessary."}
+{"text": "見れば一目で分かるし、わざわざ調べるまでもない。", "label": "correct", "error_type": null, "register": "casual", "note": "までもない expresses no need to check when something is obvious at a glance."}
+{"text": "言うまでもなく、お客様との信頼関係が最も重要です。", "label": "correct", "error_type": null, "register": "polite", "note": "言うまでもなく introduces the obvious importance of customer trust in polite speech."}
+{"text": "彼が自分で気づいたので、私が注意するまでもなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past までもなかった shows there turned out to be no need to warn him."}
+{"text": "どっちを選ぶか、迷うまでもないよね。", "label": "correct", "error_type": null, "register": "casual", "note": "までもない after dictionary form 迷う says the choice is obvious."}

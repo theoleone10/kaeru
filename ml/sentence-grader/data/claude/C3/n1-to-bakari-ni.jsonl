@@ -65,3 +65,26 @@
 {"text": "被告は納得できないとばかりに、裁判官を見つめました。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain negative plus とばかりに conveying silent protest."}
 {"text": "観光客はここぞとばかりに、桜の前で写真を撮り続けた。", "label": "correct", "error_type": null, "register": "written", "note": "ここぞとばかりに for seizing the blossom season."}
 {"text": "彼は「大成功だ」とばかりに、満面の笑みを浮かべました。", "label": "correct", "error_type": null, "register": "polite", "note": "Quoted thought plus とばかりに for a beaming smile."}
+{"text": "私は暑いとばかりに、エアコンの温度を下げました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot use とばかりに to describe the speaker's own action."}
+{"text": "姉は帰れとばかりに、「出て行って」と叫びました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とばかりに implies unspoken thoughts, not words actually shouted aloud."}
+{"text": "店員は安いとばかりに、商品の安さを丁寧に説明した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Explaining directly clashes with とばかりに, which conveys unspoken words."}
+{"text": "彼女は許さないとばかりに、彼を笑顔で抱きしめた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Smiling and hugging contradicts the implied message of not forgiving."}
+{"text": "弟は遠慮するなとばかりに、お菓子を全部隠しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hiding all the snacks contradicts the implied invitation not to hesitate."}
+{"text": "コーチは無理をするなとばかりに、厳しい練習を続けた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Continuing harsh training contradicts the implied message not to overdo it."}
+{"text": "父は賛成だとばかりに、自分の頭を上下に二回動かした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say うなずいた instead of moving one's head up and down."}
+{"text": "幼児は悲しいとばかりに、両目から透明な水を出しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Robotic phrasing; natives say 泣いた instead of producing clear water from both eyes."}
+{"text": "男はここぞとばかりに、自分の所有する財布から金を出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly stiff wording; natives say 財布 instead of 自分の所有する財布."}
+{"text": "同僚はもう帰るとばかりに、自分の尻を椅子から離しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 席を立った rather than lifting one's rear off the chair."}
+{"text": "客は怒ったとばかりに、代金を机に置きて帰りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "置きて is not a valid て form; とばかりに is fine."}
+{"text": "彼女はもう終わりにしろとばかりに、強いな音で本を閉じた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "強いな wrongly adds な to an i-adjective; とばかりに is fine."}
+{"text": "彼は疲れたとばかりに、すぐ椅子を座りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "座る takes に, not を; とばかりに itself is grammatical."}
+{"text": "陶芸家は失敗作だとばかりに、焼き上がった器を割った。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form plus とばかりに for an unspoken judgment of failure."}
+{"text": "歌手は「一緒に歌おう」とばかりに、マイクを客席へ向けた。", "label": "correct", "error_type": null, "register": "written", "note": "Quoted phrase plus とばかりに for inviting the audience silently."}
+{"text": "弁護士は決定的な証拠だとばかりに、一枚の写真を示しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain form plus とばかりに for presenting decisive evidence silently."}
+{"text": "審査員は不合格だとばかりに、大きくバツ印を書きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain form plus とばかりに for an unspoken rejection gesture."}
+{"text": "少年はもう怖くないとばかりに、暗い森へ足を踏み入れた。", "label": "correct", "error_type": null, "register": "written", "note": "Negative i-adjective plus とばかりに showing unspoken courage."}
+{"text": "挑戦者はここぞとばかりに、勝負の一手を指しました。", "label": "correct", "error_type": null, "register": "polite", "note": "ここぞとばかりに for seizing the decisive moment in a match."}
+{"text": "医者は異常なしとばかりに、安心した表情でカルテを閉じた。", "label": "correct", "error_type": null, "register": "written", "note": "Phrase plus とばかりに inferring reassurance from closing the chart."}
+{"text": "受付の女性は「あちらへ」とばかりに、階段の方を指さした。", "label": "correct", "error_type": null, "register": "written", "note": "Quoted phrase plus とばかりに for silently pointing the way."}
+{"text": "登山者たちは頂上が近いとばかりに、歩く速度を上げました。", "label": "correct", "error_type": null, "register": "polite", "note": "I-adjective plus とばかりに conveying climbers' unspoken eagerness."}
+{"text": "投資家たちはここぞとばかりに、値下がりした株を買い集めた。", "label": "correct", "error_type": null, "register": "written", "note": "ここぞとばかりに for investors seizing a drop in stock prices."}

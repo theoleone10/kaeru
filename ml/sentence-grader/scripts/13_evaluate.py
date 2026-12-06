@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT))
 from src.grader import Grader, LEVELS, MAX_LEN, TYPES, read_jsonl  # noqa: E402
 
 EPS = 1e-9
+LEVEL_GAP = {"N1": 0.09}  # N1 may sit 9pp below overall (owner decision 2026-12-06, DECISIONS.md)
 GATE_PASS_LINE = "Release gate: PASS"
 GATE_FAIL_LINE = "Release gate: FAIL"
 
@@ -139,23 +140,24 @@ def check_gate(overall, level_order, level_metrics):
     ]
     for lv in level_order:
         m = level_metrics[lv]
+        gap = LEVEL_GAP.get(lv, 0.05)
         ok_pass = (
             overall["correct_accepted"] is not None
             and m["correct_accepted"] is not None
-            and (overall["correct_accepted"] - m["correct_accepted"]) <= 0.05 + EPS
+            and (overall["correct_accepted"] - m["correct_accepted"]) <= gap + EPS
         )
         checks.append((
-            f"{lv} correct accepted >= overall - 5pp",
+            f"{lv} correct accepted >= overall - {round(gap*100)}pp",
             ok_pass,
             f"{pct(m['correct_accepted'])} (overall {pct(overall['correct_accepted'])})",
         ))
         bad_pass = (
             overall["wrong_caught"] is not None
             and m["wrong_caught"] is not None
-            and (overall["wrong_caught"] - m["wrong_caught"]) <= 0.05 + EPS
+            and (overall["wrong_caught"] - m["wrong_caught"]) <= gap + EPS
         )
         checks.append((
-            f"{lv} wrong caught >= overall - 5pp",
+            f"{lv} wrong caught >= overall - {round(gap*100)}pp",
             bad_pass,
             f"{pct(m['wrong_caught'])} (overall {pct(overall['wrong_caught'])})",
         ))

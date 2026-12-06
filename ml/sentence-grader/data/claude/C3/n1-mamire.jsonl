@@ -52,3 +52,26 @@
 {"text":"子どもは汗まみれになって、遊ぶました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"遊ぶました is a broken form."}
 {"text":"ほこりまみれの本を、拾いて読んだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"拾いて is not a て form."}
 {"text":"兄は泥まみれの服で、寝るしまった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"寝るしまった is a broken form."}
+{"text": "希望まみれの将来を思い描いて、わくわくします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "まみれ is for unpleasant physical coatings, not positive hope."}
+{"text": "その計画は矛盾まみれで、到底実行できない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Abstract contradictions take だらけ, not まみれ for physical coating."}
+{"text": "古い靴下は穴まみれになったので、捨てた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Holes cannot coat a surface; 穴だらけ fits here."}
+{"text": "春になると、この公園は花まみれになる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "まみれ is for messy, unpleasant coatings, not pleasant flowers."}
+{"text": "卒業式は笑顔まみれで、温かい時間になりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "まみれ cannot describe positive, non-coating things like smiles."}
+{"text": "駅前の大通りは、高層ビルまみれだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Buildings do not coat a surface; だらけ fits instead."}
+{"text": "彼は泥まみれのズボンを、両方の足から外しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say ズボンを脱ぎました instead."}
+{"text": "私は人間の体を使って、埃まみれの箱を運びました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly literal phrasing; nobody specifies using a human body."}
+{"text": "自宅にて、油まみれの皿の洗浄作業を完遂した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly stiff bureaucratic wording for washing dishes at home."}
+{"text": "私の兄の友人の隣の家の屋根は、灰まみれだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless six-step possessive chain sounds unnatural."}
+{"text": "油まみれの工具は、とても重いくて運べない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "重いくて is a broken adjective form; まみれ is fine."}
+{"text": "泥まみれの運動靴を、玄関に置くないでください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "置くないで is a broken negative form; まみれ is fine."}
+{"text": "調査員は埃まみれの記録を、書庫から見つけるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "見つけるた is a broken past form; まみれ is fine."}
+{"text": "火山が噴火し、周辺の道路は灰まみれになった。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of まみれ for volcanic ash coating roads."}
+{"text": "授業が終わると、先生の手はいつもチョークまみれです。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of まみれ for chalk dust coating hands."}
+{"text": "陶芸体験で、袖口まで粘土まみれになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of まみれ for wet clay coating sleeves."}
+{"text": "バーベキューの後片付けで、軍手が炭まみれだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of まみれ for charcoal coating work gloves."}
+{"text": "君の口元、ケチャップまみれだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural casual use of まみれ for messy ketchup."}
+{"text": "職人はセメントまみれの道具を水道で洗い流した。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of まみれの before a noun for cement."}
+{"text": "鍋をひっくり返して、床がカレーまみれになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of まみれ for curry spilled on the floor."}
+{"text": "棚を作っていたら、髪まで木くずまみれになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of まみれ for sawdust coating hair."}
+{"text": "飼い犬が噛んだぬいぐるみは、よだれまみれで臭い。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of まみれで for drool-soaked toy."}
+{"text": "グリスまみれの部品を、技師は布で丁寧に拭き取った。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of まみれの for grease-coated machine parts."}

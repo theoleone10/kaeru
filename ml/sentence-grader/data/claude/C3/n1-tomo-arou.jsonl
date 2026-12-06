@@ -65,3 +65,26 @@
 {"text": "大手鉄道会社ともあろう企業が、安全点検を省くとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a major railway skipped safety checks."}
 {"text": "指導者ともあろう人が、感情に任せて怒鳴るとは残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a leader yelled out of emotion."}
 {"text": "師匠ともあろう人が、弟子の手柄を横取りするとは。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a master stealing a disciple's credit."}
+{"text": "先輩ともあろう人が、後輩を親切に助けるとは頼もしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ともあろう is for criticism or shock, not praising a senior."}
+{"text": "大スターともあろう人が、ファンを大切にするとは喜ばしい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう criticizes bad behavior; it cannot celebrate positive conduct."}
+{"text": "ベテランともあろう者が、冷静に対処するとは心強い。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ともあろう expresses disapproval, not praise for expected competence."}
+{"text": "見習いともあろう者が、手順を間違えるなんてひどい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "An apprentice lacks the high standing required for ともあろう."}
+{"text": "通行人ともあろう人が、道を尋ねられて答えられないとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A random passerby is an ordinary person, unsuitable for ともあろう."}
+{"text": "観光客ともあろう人が、現地の歴史を知らないとは驚きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ともあろう needs high status, not an ordinary tourist."}
+{"text": "駅長ともあろう人が、勤務中に酒を体の中に入れるとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 酒を飲む instead of 酒を体の中に入れる."}
+{"text": "評論家ともあろう人が、資料を両目で見ないとは驚きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 両目で見る is awkward; natives say 読む or 目を通す."}
+{"text": "大使ともあろう方が、約束の時間より遅い時刻に来るとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Wordy translation phrasing; natives simply say 遅刻する or 遅れる."}
+{"text": "小説家ともあろう人が、文字を並べて書くのが下手なんて。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 文字を並べて書く is awkward; natives say 文章が下手."}
+{"text": "数学者ともあろう者が、簡単い計算を間違えるとは驚きです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "簡単い is a broken na-adjective form; ともあろう is fine."}
+{"text": "防衛相ともあろう人が、機密文書に紛失するとは許せない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Wrong particle に with 紛失する (needs を); target is fine."}
+{"text": "議長ともあろう者が、議論の途中で寝ってしまうなんて。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寝ってしまう is a broken て form (needs 寝て); target is fine."}
+{"text": "高級官僚ともあろう者が、公文書を勝手に破棄するとは。", "label": "correct", "error_type": null, "register": "written", "note": "Shock that a high-ranking bureaucrat arbitrarily destroyed official documents."}
+{"text": "宇宙飛行士ともあろう人が、安全手順を忘れるとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Surprise that an astronaut forgot safety procedures."}
+{"text": "獣医師ともあろう者が、動物を粗末に扱うなんてひどい。", "label": "correct", "error_type": null, "register": "casual", "note": "Outrage that a veterinarian treated an animal carelessly."}
+{"text": "住職ともあろう方が、寺の寄付金を使い込むとは嘆かわしい。", "label": "correct", "error_type": null, "register": "written", "note": "Lamenting that a head priest embezzled temple donations."}
+{"text": "国営放送ともあろう局が、誤報を訂正しないとは無責任だ。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism of a public broadcaster failing to correct misinformation."}
+{"text": "キャスターともあろう人が、本番中にスマホを見るなんて。", "label": "correct", "error_type": null, "register": "casual", "note": "Disbelief that a news anchor checked a phone on air."}
+{"text": "書道家ともあろう者が、基本的な漢字を書き間違えるとは。", "label": "correct", "error_type": null, "register": "written", "note": "Surprise that a calligrapher miswrote a basic kanji character."}
+{"text": "著名な登山家ともあろう人が、装備を確認せず登るとは。", "label": "correct", "error_type": null, "register": "written", "note": "Disbelief that a renowned mountaineer climbed without checking gear."}
+{"text": "美術館長ともあろう方が、名画の保管を怠るとは残念です。", "label": "correct", "error_type": null, "register": "polite", "note": "Disappointment that a museum director neglected storing a masterpiece."}
+{"text": "翻訳家ともあろう人が、原文の意味を取り違えるとは呆れます。", "label": "correct", "error_type": null, "register": "polite", "note": "Exasperation that a translator misunderstood the original text."}

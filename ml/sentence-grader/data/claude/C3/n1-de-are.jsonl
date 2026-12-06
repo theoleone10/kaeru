@@ -12,3 +12,26 @@
 {"text": "金額がいくらであろうと、自分で働きて支払うつもりだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "働きて is not a valid て form; target であろうと is fine."}
 {"text": "どの部署であろうが、報告書は速いく提出すべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "速いく is a broken adverb form; target であろうが is fine."}
 {"text": "国内であれ海外であれ、送料は一律です。", "label": "correct", "error_type": null, "register": "polite", "note": "AであれBであれ for 'whether domestic or overseas', formal polite style."}
+{"text": "重病であろうと、すぐに入院が必要だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Serious illness calls for hospitalization; concessive であろうと is backwards."}
+{"text": "彼の出身がどこであろうと、生まれは大阪だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "どこであろうと leaves origin open, contradicting a fixed birthplace."}
+{"text": "賛成であれ反対であれ、賛成なら挙手してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "AであれBであれ applies to both, contradicting a condition for only one."}
+{"text": "合格者であろうが、入学手続きを済ませてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only successful applicants enroll; concessive であろうが does not fit."}
+{"text": "価格がいくらであれ、安ければ購入します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "いくらであれ ignores price, contradicting the condition 安ければ."}
+{"text": "経験豊富な医師であろうが、的確な診断を下す。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Experienced doctors naturally diagnose accurately; concessive であろうが does not fit."}
+{"text": "昼であれ夜であれ、私は鼻から酸素を吸収します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 鼻から酸素を吸収します is bizarrely robotic for breathing."}
+{"text": "どの季節であろうと、私は地球の表面で生活している。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but stating one lives on Earth's surface is absurd."}
+{"text": "何曜日であろうが、私は白い米の粒を噛んで飲み込む。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 白い米の粒を噛んで飲み込む is bizarrely literal for eating rice."}
+{"text": "場所がどこであれ、私は深い睡眠を所有しています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 睡眠を所有しています is unnatural; natives say よく眠れます."}
+{"text": "社員であれ役員であれ、会議室を集合してください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会議室を集合する uses wrong particle を instead of に; target is fine."}
+{"text": "どんな料理であろうと、塩分を摂るすぎるのはよくない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "摂るすぎる attaches すぎる to dictionary form instead of stem; target is fine."}
+{"text": "どの会場であろうが、試験は同じ時刻に行うられます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行うられます is a broken passive form of 行う; target であろうが is fine."}
+{"text": "平日であれ休日であれ、この店は常に混雑しています。", "label": "correct", "error_type": null, "register": "polite", "note": "AであれBであれ for 'whether weekday or holiday', formal polite."}
+{"text": "お客様がどなたであれ、丁寧に接客いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Question word plus であれ for 'whoever the customer is'."}
+{"text": "勝者がどちらであろうと、見応えのある試合になる。", "label": "correct", "error_type": null, "register": "written", "note": "Question word plus であろうと for 'whichever side wins'."}
+{"text": "たとえ小さな約束であれ、守るのが誠意である。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus であれ expressing 'even a small promise' in written style."}
+{"text": "勤務地がどこであろうが、与えられた任務を果たす。", "label": "correct", "error_type": null, "register": "written", "note": "Question word plus であろうが for 'no matter the workplace'."}
+{"text": "成功であれ失敗であれ、挑戦から得られるものは多い。", "label": "correct", "error_type": null, "register": "written", "note": "AであれBであれ pairing opposites 'whether success or failure'."}
+{"text": "一流の選手であろうと、基礎練習は欠かせません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus であろうと for 'even a top-class athlete', polite style."}
+{"text": "どのような困難であろうが、全員で乗り越えてみせます。", "label": "correct", "error_type": null, "register": "polite", "note": "どのような plus noun and であろうが for 'no matter what hardship'."}
+{"text": "営利であれ非営利であれ、法令の遵守が求められます。", "label": "correct", "error_type": null, "register": "polite", "note": "AであれBであれ for 'whether for-profit or non-profit', formal polite."}
+{"text": "いかなる時代であれ、言葉は社会とともに変化する。", "label": "correct", "error_type": null, "register": "written", "note": "いかなる plus noun and であれ for 'in whatever era', written style."}

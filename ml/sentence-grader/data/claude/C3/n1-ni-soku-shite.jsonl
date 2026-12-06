@@ -65,3 +65,26 @@
 {"text": "仕様書に即して部品を正確に加工します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して machines parts strictly according to specifications."}
 {"text": "一次資料に即して当時の暮らしを解明した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して clarifies past life from primary sources."}
 {"text": "企業理念に即した経営を心がけています。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した aligns management with corporate philosophy."}
+{"text": "運河に即して古い建物が立ち並んでいる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に即して cannot describe buildings lined up along a physical canal."}
+{"text": "塀に即して自転車を停めてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に即して cannot describe parking physically alongside a wall."}
+{"text": "遊歩道に即したベンチでしばらく休んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に即した cannot describe a bench placed along a physical walkway."}
+{"text": "法令に即して、違法な取引を続けています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: continuing illegal deals conflicts with acting per laws."}
+{"text": "現実に即して、あり得ない空想だけを語った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradiction: telling impossible fantasies clashes with basing on reality."}
+{"text": "時刻表に即して、電車が三十分も遅れました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: a thirty-minute delay conflicts with running per timetable."}
+{"text": "室温に即して、右手の小指だけを曲げておきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but bending one pinky by room temperature is absurd."}
+{"text": "歯磨きの手順に即して、今夜も無事に歯を磨く所存です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly solemn and bureaucratic phrasing for merely brushing teeth."}
+{"text": "部長の奥様の妹の趣味に即した鉛筆を常に持参する。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward possessive chain and bizarre reason for carrying a pencil."}
+{"text": "天気予報に即して、頭髪を濡らさない道具を携帯した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but circumlocution for an umbrella sounds bizarrely unnatural."}
+{"text": "原典に即して、その論文を最後まで読むて確認した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読むて is an invalid て-form; に即して is fine."}
+{"text": "利用実態に即した新しい制度は、非常に複雑くありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "複雑くありません misconjugates a na-adjective; に即した is fine."}
+{"text": "就業規則に即して、新しい勤務形態を始まりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Intransitive 始まる cannot take を; に即して is fine."}
+{"text": "判例に即して今回の争点を整理した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して organizes legal issues according to judicial precedents."}
+{"text": "四季の移ろいに即した献立をご用意します。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite に即した matches a menu to seasonal changes."}
+{"text": "災害の規模に即して避難所を開設します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即して opens shelters according to disaster scale."}
+{"text": "原作の描写に即して舞台美術を制作した。", "label": "correct", "error_type": null, "register": "written", "note": "に即して designs stage sets faithful to original descriptions."}
+{"text": "受講者の熟練度に即した課題を配布します。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した matches assignments to learners' proficiency levels."}
+{"text": "規約に即して会員資格を更新いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に即して renews membership per official terms."}
+{"text": "土壌の性質に即した肥料の配合が不可欠だ。", "label": "correct", "error_type": null, "register": "written", "note": "に即した matches fertilizer blends to soil properties."}
+{"text": "競技規則に即して審判が公平に採点する。", "label": "correct", "error_type": null, "register": "written", "note": "に即して scores fairly according to competition rules."}
+{"text": "家族構成に即した間取りの住宅が人気です。", "label": "correct", "error_type": null, "register": "polite", "note": "に即した describes floor plans suited to family structure."}
+{"text": "出題傾向に即した演習問題に取り組む。", "label": "correct", "error_type": null, "register": "written", "note": "に即した tailors practice exercises to exam trends."}

@@ -61,3 +61,26 @@
 {"text": "費用が抑えられるとあれば、新しい手法を導入する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses adopting a new method to cut costs."}
 {"text": "後輩が困っているとあれば、放ってはおけません。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば conveys inability to ignore a junior in trouble."}
 {"text": "名作の続編が出るとあれば、発売日に必ず購入する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows eagerness to buy a sequel on release day."}
+{"text": "二と三を足すとあれば、五になります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば cannot express basic arithmetic facts; use と instead."}
+{"text": "平和のためとあれば、一切協力しません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば implies strong willingness, which contradicts refusing to cooperate."}
+{"text": "窓を開けるとあれば、外は雪だった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "とあれば cannot describe a past discovery upon doing an action."}
+{"text": "寝坊したとあれば、電車に乗り遅れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "とあれば cannot state the factual cause of a past mishap."}
+{"text": "歯を磨くとあれば、すぐに寝ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば cannot express sequential past actions; use てから instead."}
+{"text": "よく勉強したとあれば、試験に落ちました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とあれば cannot express a past concessive contrast; use のに instead."}
+{"text": "大切な会議とあれば、二つの目で資料を見ます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but specifying viewing documents with two eyes is unnatural."}
+{"text": "合格のためとあれば、教科書を茹でて食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but boiling and eating a textbook is absurd."}
+{"text": "店の評判のためとあれば、笑顔の表情を顔に作る。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "笑顔の表情を顔に作る is overly redundant; natives say 笑顔を作る."}
+{"text": "大事な面接とあれば、昨日の次の日に必ず伺います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "昨日の次の日 is unnatural circumlocution; natives simply say 今日."}
+{"text": "救助の要請とあれば、ただちに現場へ行くます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くます is a broken polite conjugation; とあれば is fine."}
+{"text": "重要な協議とあれば、休日でも会議を出席します。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出席する requires に, not を; とあれば is used correctly."}
+{"text": "難題の解決とあれば、資料を調べるながら夜を明かす。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "調べるながら is ungrammatical (should be 調べながら); target is fine."}
+{"text": "絶滅危惧種の保護のためとあれば、開発計画も見直す。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows readiness to revise plans to protect wildlife."}
+{"text": "国宝の特別展とあれば、新幹線に乗ってでも訪れます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows eagerness to travel far for a treasure exhibit."}
+{"text": "十年ぶりの同窓会とあれば、仕事をやりくりして出席する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses making room in one's schedule for a reunion."}
+{"text": "幼なじみの独立とあれば、真っ先にお祝いに参ります。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば highlights eagerness to celebrate a childhood friend's launch."}
+{"text": "流星群が観測できるとあれば、真冬の山頂にも登る。", "label": "correct", "error_type": null, "register": "written", "note": "Plain potential verb plus とあれば shows braving winter for meteors."}
+{"text": "地元の書店が存続できるとあれば、本はそこで買います。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows commitment to buy locally to keep a bookstore."}
+{"text": "誤解が解けるとあれば、何度でも丁寧に説明する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば expresses willingness to explain repeatedly to clear misunderstandings."}
+{"text": "効果が高いとあれば、値段の張る化粧品でも試します。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective plus とあれば shows readiness to try pricey effective cosmetics."}
+{"text": "演奏会が成功するとあれば、裏方の仕事も引き受けます。", "label": "correct", "error_type": null, "register": "polite", "note": "とあれば shows willingness to work backstage for a concert's success."}
+{"text": "日本代表の招集とあれば、海外組も迷わず合流する。", "label": "correct", "error_type": null, "register": "written", "note": "とあれば shows players' immediate commitment to a national team call-up."}

@@ -66,3 +66,26 @@
 {"text": "地域住民の反対をよそに、高いビルが建てられた。", "label": "correct", "error_type": null, "register": "written", "note": "Built despite residents' opposition."}
 {"text": "彼女は友達の忠告をよそに、あやしい話に乗ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Ignoring friends' advice."}
 {"text": "母の願いをよそに、妹は遠い国へ引っ越してしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Ignoring mother's wish."}
+{"text": "自分の喜びをよそに、私は笑顔で拍手しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "をよそに ignores others' concern, not your own matching joy."}
+{"text": "図書館をよそに、彼は右へ曲がって歩きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "をよそに cannot mean passing by a physical building."}
+{"text": "家族の反対をよそに、彼は引っ越しをやめた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Canceling the move obeys opposition rather than ignoring it."}
+{"text": "上司の指示をよそに、彼は命令どおりに働いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Working as ordered contradicts ignoring the boss's instructions."}
+{"text": "警察の注意をよそに、運転手は速度を落とした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Slowing down obeys the police warning instead of ignoring it."}
+{"text": "皆の応援をよそに、彼女は感謝の涙を流した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Crying in gratitude responds to cheering rather than ignoring it."}
+{"text": "兄の友達の姉の夫の忠告をよそに、私は出かけた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but the four-deep possessive chain is very unnatural."}
+{"text": "国民の期待をよそに、私は鉛筆を一本削りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd mismatch: national expectations over sharpening a single pencil."}
+{"text": "周囲の反対をよそに、彼は自分の目で本を見た。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 本を読んだ, not 自分の目で見た."}
+{"text": "親の心配をよそに、彼は馬に乗って乗馬しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 馬に乗って乗馬しました is awkwardly redundant."}
+{"text": "住民の抗議をよそに、会社は計画を変えるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "変えるなかった is a broken negative past form; target is fine."}
+{"text": "家族の心配をよそに、弟は遠くまで泳ぎていった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泳ぎて is a broken て-form of 泳ぐ; target is fine."}
+{"text": "監督の反対をよそに、選手は試合に出るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出るました is a broken polite past form; target is fine."}
+{"text": "国際社会の非難をよそに、その国は実験を行った。", "label": "correct", "error_type": null, "register": "written", "note": "Acting despite international condemnation."}
+{"text": "家族の制止をよそに、祖父は屋根の修理を始めました。", "label": "correct", "error_type": null, "register": "polite", "note": "Ignoring family attempts to stop a risky roof repair."}
+{"text": "姉の忠告をよそに、弟は貯金を全部使ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Brother spent all savings despite his sister's advice."}
+{"text": "報道陣の問いかけをよそに、彼は無言で車に乗った。", "label": "correct", "error_type": null, "register": "written", "note": "Ignoring reporters' questions and silently boarding the car."}
+{"text": "常連客の嘆きをよそに、古い喫茶店が閉店しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Old cafe closed despite regulars' sorrow."}
+{"text": "保護団体の訴えをよそに、森の伐採は進められた。", "label": "correct", "error_type": null, "register": "written", "note": "Logging proceeded despite conservation groups' appeals."}
+{"text": "親の期待をよそに、兄は受験勉強を全然していない。", "label": "correct", "error_type": null, "register": "casual", "note": "Brother ignores parents' expectations by not studying for exams."}
+{"text": "部下の不満をよそに、課長は会議を延長しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Manager extended the meeting despite subordinates' discontent."}
+{"text": "周囲の厳しい予想をよそに、新人選手が優勝した。", "label": "correct", "error_type": null, "register": "written", "note": "Rookie won contrary to harsh outside predictions."}
+{"text": "飼い主の焦りをよそに、犬は道に座り込みました。", "label": "correct", "error_type": null, "register": "polite", "note": "Dog sat down unbothered by its owner's impatience."}

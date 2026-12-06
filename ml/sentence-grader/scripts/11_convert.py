@@ -1,4 +1,4 @@
-"""Convert a handoff checkpoint to Core ML fp16 and int8 candidates (spec 7.11).
+"""Convert a handoff checkpoint to Core ML fp32 and int8 candidates (spec 7.11).
 
 Usage: python scripts/11_convert.py --handoff out/<run>/handoff [--version <v>] [--no-int8]
 """
@@ -140,13 +140,13 @@ def main():
             ct.TensorType(name="p_logit", dtype=np.float32),
             ct.TensorType(name="err_logits", dtype=np.float32),
         ],
-        compute_precision=ct.precision.FLOAT16,
+        compute_precision=ct.precision.FLOAT32,  # fp16 missed the 0.02 parity tolerance (max diff 0.045)
         minimum_deployment_target=ct.target.iOS16,
         convert_to="mlprogram",
     )
-    fp16_path = cand_dir / "fp16.mlpackage"
-    mlmodel.save(str(fp16_path))
-    print(f"saved {fp16_path}", flush=True)
+    fp32_path = cand_dir / "fp32.mlpackage"
+    mlmodel.save(str(fp32_path))
+    print(f"saved {fp32_path}", flush=True)
 
     if not a.no_int8:
         int8_path = cand_dir / "int8.mlpackage"
@@ -158,7 +158,7 @@ def main():
         except Exception as exc:
             if int8_path.exists():
                 shutil.rmtree(int8_path)
-            print(f"warning: int8 weight quantization failed ({exc}); keeping fp16 only", file=sys.stderr, flush=True)
+            print(f"warning: int8 weight quantization failed ({exc}); keeping fp32 only", file=sys.stderr, flush=True)
 
     shutil.copy2(tok_src, out_dir / "tokenizer.json")
     manifest = build_draft_manifest(version, run, thresholds)

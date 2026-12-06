@@ -38,3 +38,26 @@
 {"text":"医者になるべく、彼は毎日勉強しいる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"勉強しいる is a broken verb form."}
 {"text":"彼女は夢をかなえるべく、毎日頑張てている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"頑張てている is a broken te-form."}
 {"text":"工場を建てるべく、会社は土地を買ました。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"買ました is a broken form."}
+{"text": "物価が上昇すべく、市民の生活は苦しくなった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Rising prices are a cause, not an aim; べく means purpose."}
+{"text": "資金が尽きるべく、映画の撮影は中断された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Running out of funds is a cause, not an intended goal."}
+{"text": "試合に勝利すべく、彼は当日に高熱を出してしまった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Developing a fever is involuntary, not a deliberate action to win."}
+{"text": "赤字を減らすべく、無駄な出費をさらに増やした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Increasing wasteful spending contradicts the stated aim of cutting deficits."}
+{"text": "資格を取るべく、私は大きな不安を感じている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Feeling anxiety is an involuntary emotion, not a deliberate action."}
+{"text": "会議を早く終えるべく、静かにしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "べく requires a deliberate action, not a request to someone else."}
+{"text": "昼寝をすべく、ソファの上で毛布をかぶった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Literary べく is absurdly stiff for taking a casual nap."}
+{"text": "靴下を履くべく、玄関の床に腰を下ろした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "べく is far too lofty for simply putting on socks."}
+{"text": "爪を切るべく、引き出しから爪切りを取り出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stiff literary べく clashes with a mundane task like clipping nails."}
+{"text": "ゴミを出すべく、朝早くパジャマのまま外に出た。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Formal べく sounds absurd for taking out trash in pajamas."}
+{"text": "事件を解決すべく、刑事は捜査を諦めるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "諦めるなかった is a broken negative past form; べく is fine."}
+{"text": "歴史の真実を知るべく、彼は古文書を読みた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "読みた is a broken past form of 読む; べく is fine."}
+{"text": "安全を確保すべく、当社は設備を厳しいく点検します。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "厳しいく is a broken adverbial form; べく is used properly."}
+{"text": "宇宙の起源を探るべく、各国が共同で観測を進めた。", "label": "correct", "error_type": null, "register": "written", "note": "Natural written use of 探る plus べく for a formal aim."}
+{"text": "紛争の拡大を防ぐべく、外相は周辺国を歴訪した。", "label": "correct", "error_type": null, "register": "written", "note": "Formal news style linking a diplomatic aim to deliberate action."}
+{"text": "図書館は貴重な史料を残すべく、電子化に着手した。", "label": "correct", "error_type": null, "register": "written", "note": "残すべく expresses a formal institutional purpose for action."}
+{"text": "病気に強い作物を生み出すべく、品種改良に取り組んだ。", "label": "correct", "error_type": null, "register": "written", "note": "生み出すべく links a research goal to sustained deliberate effort."}
+{"text": "地域の産業を活性化すべく、全力を尽くしてまいります。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal speech using すべく to state a public commitment."}
+{"text": "情報漏えいを未然に防止すべく、社内規定を見直した。", "label": "correct", "error_type": null, "register": "written", "note": "防止すべく properly attaches to a する-verb stem for formal aim."}
+{"text": "彼女は国際舞台に立つべく、若くしてウィーンへ渡った。", "label": "correct", "error_type": null, "register": "written", "note": "立つべく expresses a lofty personal ambition in written style."}
+{"text": "団体は希少な野鳥を保護すべく、湿地の保全に乗り出した。", "label": "correct", "error_type": null, "register": "written", "note": "保護すべく properly states the organization's conservation goal."}
+{"text": "通勤客の利便性を高めるべく、新型車両を導入します。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal announcement using 高めるべく for a transit improvement goal."}
+{"text": "探検隊は未踏の山頂を極めるべく、厳冬期に出発した。", "label": "correct", "error_type": null, "register": "written", "note": "極めるべく conveys a grand, deliberate goal in literary prose."}

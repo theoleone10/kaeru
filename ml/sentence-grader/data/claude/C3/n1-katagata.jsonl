@@ -66,3 +66,26 @@
 {"text": "配達かたがた、近所の高齢者の安否を確かめる。", "label": "correct", "error_type": null, "register": "written", "note": "Combining deliveries with checking on elderly neighbors."}
 {"text": "初詣かたがた、境内の露店で甘酒をいただいた。", "label": "correct", "error_type": null, "register": "written", "note": "Combining a New Year shrine visit with drinking amazake."}
 {"text": "試運転かたがた、新車で湖畔のカフェへ出かけた。", "label": "correct", "error_type": null, "register": "written", "note": "Combining a test drive with visiting a lakeside cafe."}
+{"text": "断食かたがた、ホテルの夕食を満喫しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Fasting and enjoying dinner contradict each other; かたがた requires doing both."}
+{"text": "遅刻かたがた、取引先の事務所へ急ぎました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Being late is an unintended mishap, not a purpose to combine."}
+{"text": "高齢化かたがた、地域の人口が減り続けている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Misuses かたがた for a parallel trend instead of combined volitional purposes."}
+{"text": "お見舞いかたがた、病室には入らないでください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot pair a visit purpose with prohibiting someone from entering."}
+{"text": "観測かたがた、明日は全国的に大雨になるでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Main clause is a weather forecast, not a volitional action."}
+{"text": "出張かたがた、現地で高い熱を出してしまった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Catching a fever is involuntary; かたがた requires two intentional actions."}
+{"text": "お礼かたがた、相手の目を見て声を出しに伺いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 相手の目を見て声を出しに is robotic phrasing for talking."}
+{"text": "お見舞いかたがた、病室の天井の模様を写生しに伺いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but visiting a patient to sketch ceiling patterns is absurd."}
+{"text": "散策かたがた、白い色の白いシャツを店で探した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 白い色の白いシャツ is needlessly redundant phrasing."}
+{"text": "出張かたがた、会社の同僚の友人の知り合いの店に寄った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the four-step possessive chain is awkwardly unnatural."}
+{"text": "ご挨拶かたがた、来週は休むないとお伝えしました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むない is a broken negative form; かたがた is used properly."}
+{"text": "帰省かたがた、地元で有名かった神社へ参拝した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "有名かった wrongly conjugates a na-adjective like an i-adjective; かたがた is fine."}
+{"text": "見学かたがた、新しい図書館で資料を調べるたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べるたい wrongly attaches たい to dictionary form; かたがた is fine."}
+{"text": "退職のご挨拶かたがた、お引き継ぎに伺いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal visit combining retirement greetings and a work handover."}
+{"text": "調査かたがた、県庁の担当課にも立ち寄りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Combining field research with stopping by the prefectural office."}
+{"text": "集金かたがた、新しい見本をお届けに参りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Business visit combining payment collection with delivering new samples."}
+{"text": "お見送りかたがた、空港の展望台へ上がりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Combining seeing someone off with visiting the airport observation deck."}
+{"text": "ご機嫌伺いかたがた、季節の和菓子を持参しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal visit combining paying respects with bringing seasonal sweets."}
+{"text": "後任のご紹介かたがた、来期の予定を伺いに参りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Business visit combining introducing a successor with asking next term's schedule."}
+{"text": "巡回かたがた、警備員は校舎の施錠を点検した。", "label": "correct", "error_type": null, "register": "written", "note": "Combining patrol rounds with checking the school building locks."}
+{"text": "買い付けかたがた、店主は欧州の工房を回った。", "label": "correct", "error_type": null, "register": "written", "note": "Combining sourcing merchandise with touring workshops in Europe."}
+{"text": "通院かたがた、駅前の銀行で振込を済ませた。", "label": "correct", "error_type": null, "register": "written", "note": "Combining a clinic visit with completing a bank transfer."}
+{"text": "定期点検かたがた、販売店で新型車に試乗した。", "label": "correct", "error_type": null, "register": "written", "note": "Combining a routine car inspection with test-driving a new model."}

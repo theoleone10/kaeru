@@ -64,3 +64,26 @@
 {"text": "父親ともなれば、家族を守る覚悟が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "A father needs resolve."}
 {"text": "ノーベル賞学者ともなると、世界中から講演を頼まれる。", "label": "correct", "error_type": null, "register": "written", "note": "Nobel laureates are asked to speak worldwide."}
 {"text": "卒業式ともなると、毎年涙を流す先生がいる。", "label": "correct", "error_type": null, "register": "polite", "note": "At graduation, some teachers cry."}
+{"text": "課長ともなれば、ボーナスで時計を買おうと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなれば states what naturally follows, not a personal plan."}
+{"text": "春ともなれば、今度みんなで花見に行きませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow ともなれば in the main clause."}
+{"text": "パンを買うともなると、財布を持って外に出る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Buying bread is too ordinary for ともなると."}
+{"text": "昨日の昼ともなると、兄が急に訪ねてきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなると cannot describe a one-time past event."}
+{"text": "新人の初日ともなると、まだ仕事の仕方が分かりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A rookie's first day is a starting point, not a step up."}
+{"text": "五百円ともなると、小学生でもすぐ買える。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Five hundred yen is too low a level for ともなると."}
+{"text": "私の友達の兄の上司ともなると、毎日とても忙しいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives makes the generalization awkward."}
+{"text": "高級車ともなると、四つの丸いタイヤで道路の上を走る。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but describing four round tires as a luxury trait is absurd."}
+{"text": "有名な歌手ともなれば、空気を肺に入れて声を出します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but awkwardly clinical phrasing for breathing to sing."}
+{"text": "国会議員ともなれば、自分の名前を紙に書くことができる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but absurdly trivial ability to tie to a lawmaker."}
+{"text": "店長ともなると、毎日早く店に行きて準備をする。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きて is a broken て-form of 行く; target is fine."}
+{"text": "梅雨の時期ともなれば、洗濯物がなかなか乾くません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "乾くません should be 乾きません; target is fine."}
+{"text": "監督ともなれば、試合中も決して冷静さを失うない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "失うない is a broken negative of 失う; target is fine."}
+{"text": "家を買うともなると、家族全員の同意が必要になります。", "label": "correct", "error_type": null, "register": "polite", "note": "Buying a house is a major step needing family agreement."}
+{"text": "留学するともなれば、費用もかなりかかります。", "label": "correct", "error_type": null, "register": "polite", "note": "Studying abroad is a major commitment with high costs."}
+{"text": "一人で暮らすともなると、光熱費のやりくりも大事だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Living alone brings the responsibility of managing bills."}
+{"text": "深夜二時ともなると、大通りもさすがに人影が消える。", "label": "correct", "error_type": null, "register": "written", "note": "By 2 a.m., even the main avenue empties out."}
+{"text": "創業百年ともなれば、地域からの信頼も厚い。", "label": "correct", "error_type": null, "register": "written", "note": "A century in business naturally earns deep local trust."}
+{"text": "宇宙飛行士ともなると、長年の厳しい訓練が求められる。", "label": "correct", "error_type": null, "register": "written", "note": "Becoming an astronaut requires years of rigorous training."}
+{"text": "国宝級の作品ともなれば、警備も厳重に行われます。", "label": "correct", "error_type": null, "register": "polite", "note": "National-treasure works naturally receive strict security."}
+{"text": "週末の繁華街ともなると、終電まで人が絶えない。", "label": "correct", "error_type": null, "register": "casual", "note": "Weekend downtown streets stay crowded until the last train."}
+{"text": "定年ともなると、趣味に使える時間がぐっと増えるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Reaching retirement naturally brings much more time for hobbies."}
+{"text": "名門校の入試ともなれば、合格するのは簡単ではない。", "label": "correct", "error_type": null, "register": "written", "note": "A prestigious school's entrance exam is naturally hard to pass."}

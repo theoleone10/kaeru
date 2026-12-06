@@ -63,3 +63,26 @@
 {"text": "遠慮せず泊まっていけばいいものを、帰ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Disappointment that a guest insisted on leaving instead of staying."}
 {"text": "割引券を出せば得をしたものを、使い忘れました。", "label": "correct", "error_type": null, "register": "polite", "note": "Regret over forgetting to use an available discount coupon."}
 {"text": "冷蔵庫に入れれば傷まなかったものを、腐らせてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Regret that failing to refrigerate food let it spoil."}
+{"text": "来週から新しい仕事が始まるものを、頑張ります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ものを expresses regret, not a neutral reason for future motivation."}
+{"text": "丁寧に掃除したものを、部屋がとてもきれいになった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものを requires regret or contrast, not an expected result of cleaning."}
+{"text": "この店は料理がおいしいものを、またぜひ来たいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ものを conveys regret or reproach, not a positive reason to return."}
+{"text": "交通が便利なものを、通勤にはまったく困っていない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものを implies regret or contrast, clashing with trouble-free commuting."}
+{"text": "春が訪れたものを、庭の花が一斉に咲き始めた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ものを cannot link a season's arrival to expected blooming flowers."}
+{"text": "雨が降りそうなものを、窓を閉めておいてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ものを expresses regret, not a reason for making a request."}
+{"text": "食後に歯の清掃作業を実施すればよかったものを。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stiff wording 歯の清掃作業を実施する is unnatural for brushing teeth."}
+{"text": "靴の中に自分の両足を入れればよかったものを、足が冷えた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 靴を履く rather than 靴の中に両足を入れる."}
+{"text": "笑顔の顔を作って笑えばよかったものを、黙りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological 笑顔の顔を作って笑う sounds robotic instead of simply 笑う."}
+{"text": "電気の光が発生するボタンを押せば明るかったものを。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Wordy 電気の光が発生するボタンを押す is unnatural for turning on a light."}
+{"text": "もっと早いく着けば飛行機に乗れたものを。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "早いく is an invalid adverb form of 早い; ものを is fine."}
+{"text": "上着を羽織ればよかったものを、冷房で風邪にひきました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "風邪にひく uses the wrong particle に instead of を; ものを is fine."}
+{"text": "早期に対策を取れば防げたものを、被害は深刻かった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "深刻かった misconjugates the な-adjective 深刻; ものを is fine."}
+{"text": "火加減を見ておけば焦げなかったものを。", "label": "correct", "error_type": null, "register": "casual", "note": "Sentence-final ものを regrets letting food burn by not watching heat."}
+{"text": "鍵をかけておけば盗まれなかったものを、油断しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Counterfactual regret that locking up would have prevented theft."}
+{"text": "書式を統一すれば簡単なものを、部署ごとに異なっている。", "label": "correct", "error_type": null, "register": "written", "note": "な-adjective plus な before ものを critiques unnecessary administrative complexity."}
+{"text": "ネットで申し込めばすぐ終わるものを、窓口で並んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Non-past verb plus ものを regrets lining up instead of applying online."}
+{"text": "木陰に座れば涼しかったものを、日向にいて日焼けしました。", "label": "correct", "error_type": null, "register": "polite", "note": "Past い-adjective plus ものを regrets getting sunburned instead of finding shade."}
+{"text": "残していれば地域の誇りとなったものを、解体された。", "label": "correct", "error_type": null, "register": "written", "note": "Laments the demolition of something that could have been local pride."}
+{"text": "気に病むこともないものを、彼はいつまでも落ち込んでいる。", "label": "correct", "error_type": null, "register": "casual", "note": "Negative form before ものを expresses concern over needless prolonged worry."}
+{"text": "試着してから買えばよかったものを、サイズが合いません。", "label": "correct", "error_type": null, "register": "polite", "note": "Regret over buying clothes without trying them on for size."}
+{"text": "会議で発言していれば案が通ったものを。", "label": "correct", "error_type": null, "register": "casual", "note": "Sentence-final ものを regrets staying silent when a proposal could pass."}
+{"text": "研究を続けていれば大きな発見につながったものを。", "label": "correct", "error_type": null, "register": "written", "note": "Regrets abandoning research that could have led to a major discovery."}

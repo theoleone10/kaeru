@@ -66,3 +66,26 @@
 {"text": "時間が足りないならいざ知らず、二週間もあって未完成とは。", "label": "correct", "error_type": null, "register": "written", "note": "Criticizes unfinished work despite having two full weeks."}
 {"text": "謝罪するならいざしらず、開き直る態度には呆れました。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts apologizing with a defiant attitude."}
 {"text": "証拠があるならいざ知らず、憶測だけで批判すべきではない。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts evidence-based criticism with pure speculation."}
+{"text": "読書ならいざ知らず、音楽鑑賞も心が落ち着きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Both hobbies are equally relaxing; lacks an excusable-versus-inexcusable contrast."}
+{"text": "雨が降るならいざしらず、傘を持って出かけましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Misused as a normal conditional for an expected action."}
+{"text": "春はいざしらず、桜が咲く季節は気持ちが明るくなる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Spring and cherry-blossom season are the same; no contrast exists."}
+{"text": "現金ならいざ知らず、カードでも問題なく支払えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cash and card are both acceptable; lacks a critical contrast."}
+{"text": "道が凍っているならいざしらず、転びやすいので危険です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Slipping is the expected result of icy roads, not a contrast."}
+{"text": "駅に近いならいざ知らず、家賃も手頃で住みやすい物件だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Stacks two positive features instead of contrasting an inexcusable case."}
+{"text": "金魚ならいざ知らず、課長が水槽の中で眠るのは不適切だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical contrast, but sleeping in a fish tank is absurd."}
+{"text": "私の叔父の同僚の帽子ならいざしらず、靴を頭に乗せるとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain and an absurd scenario nobody would say."}
+{"text": "舞台の上はいざ知らず、会議室で歌を歌う行為を行うとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 歌を歌う行為を行う is stiff and redundant."}
+{"text": "忍者ならいざしらず、店員が天井から接客するのですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical contrast, but serving customers from a ceiling is absurd."}
+{"text": "メモならいざ知らず、契約書に誤字を書きたのは問題です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書きた is a broken past form of 書く; target is fine."}
+{"text": "懇親会はいざしらず、重要会議を出席しないのは無責任だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "出席 takes に, not を; the target grammar itself is fine."}
+{"text": "部下ならいざ知らず、上司の対応がこれほど遅いだったとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "遅いだった is an ungrammatical い-adjective past form; target is fine."}
+{"text": "空き地ならいざ知らず、交差点の近くに駐車してはいけません。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts parking in an empty lot with parking near an intersection."}
+{"text": "原曲はいざしらず、この編曲は曲の良さを損なっている。", "label": "correct", "error_type": null, "register": "written", "note": "Sets the original piece aside to criticize the poor arrangement."}
+{"text": "事前に相談したならいざしらず、独断で決めるのは困ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts consulting beforehand with making a unilateral decision."}
+{"text": "辛いならいざ知らず、ただ塩辛いだけの料理は食べられない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain い-adjective before ならいざ知らず; criticizes overly salty food."}
+{"text": "温暖な土地はいざ知らず、寒冷地でこの作物は育ちません。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts warm regions with a cold climate unsuitable for the crop."}
+{"text": "勝算がないならいざ知らず、戦わずして降伏するとは情けない。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts having no chance of victory with surrendering without fighting."}
+{"text": "公開情報ならいざしらず、個人情報を漏らすのは論外です。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts sharing public information with the inexcusable leak of personal data."}
+{"text": "短期の滞在はいざしらず、永住するなら耐震性が不可欠だ。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts a short stay with permanent residence requiring earthquake resistance."}
+{"text": "たまに飲むならいざ知らず、毎晩深酒をしては体を壊します。", "label": "correct", "error_type": null, "register": "polite", "note": "Contrasts occasional drinking with heavy nightly drinking harming one's health."}
+{"text": "数日の旅行ならいざしらず、長期留学にこの鞄は小さすぎる。", "label": "correct", "error_type": null, "register": "written", "note": "Contrasts a short trip with long-term study abroad needing larger luggage."}

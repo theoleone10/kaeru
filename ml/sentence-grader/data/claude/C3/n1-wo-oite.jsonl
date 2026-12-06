@@ -59,3 +59,26 @@
 {"text": "この研究を継げるのは、松本教授をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Professor Matsumoto as the sole successor for this research."}
 {"text": "被災地支援の調整役は、藤本氏をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus をおいてほかにいない praises Fujimoto as the only fit choice."}
 {"text": "日本史の入門書なら、この一冊をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus をおいてほかにありません singles out this book as unmatched."}
+{"text": "この役に適した俳優は、田中氏をおいて大勢います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Positive ending clashes with をおいて, which requires a negative for one choice."}
+{"text": "議長にふさわしい人は、岡田氏をおいてもう一人いる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Uses a positive ending; をおいて must end negatively to name one person."}
+{"text": "誰でもできる作業なので、加藤さんをおいてほかにいません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts をおいて: a task anyone can do has no unique person."}
+{"text": "評判が最悪のホテルなので、宿泊はそこをおいてほかにない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts をおいて, which expresses strong praise, not a poorly rated hotel."}
+{"text": "英語をおいて、フランス語も話せるようになりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Misuses をおいて to mean in addition to with a positive ending."}
+{"text": "実力も意欲もないので、代表は大野氏をおいてほかにいない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts をおいて: lacking ability and drive disqualifies him from strong praise."}
+{"text": "水を喉から胃へ送るなら、このコップをおいてほかにない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 水を飲む rather than 水を喉から胃へ送る."}
+{"text": "文字を紙の上に黒く書くなら、この鉛筆をおいてほかにない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 文字を紙の上に黒く書く is an unnaturally literal way to say write."}
+{"text": "自分の両足で前へ進むなら、この道をおいてほかにありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 自分の両足で前へ進む is an unnaturally literal phrase for walking."}
+{"text": "私の頭の髪の毛を切るなら、あの理髪店をおいてほかにない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 私の頭の髪の毛 is overly redundant; natives just say 髪."}
+{"text": "美しいく花を生けられるのは、師匠をおいてほかにいない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "美しいく is a broken adverb form; をおいて is used properly."}
+{"text": "この機械を直すれる技術者は、井上氏をおいてほかにいない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "直すれる is a broken potential verb form; をおいて is fine."}
+{"text": "焼きたてのパンに買うなら、あの店をおいてほかにありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "パンに買う uses wrong particle に instead of を; target is fine."}
+{"text": "この難局を乗り切れる社長は、青木氏をおいてほかにいない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises Mr. Aoki as the sole president able to handle this crisis."}
+{"text": "本場のうどんを味わうなら、香川をおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names Kagawa as the unrivaled place to enjoy authentic udon."}
+{"text": "新曲の作詞を頼むなら、黒田さんをおいて考えられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses をおいて考えられません to praise Kuroda as the only lyricist."}
+{"text": "西村氏をおいて、このオーケストラを率いる指揮者はいない。", "label": "correct", "error_type": null, "register": "written", "note": "Fronted をおいて praising Nishimura as the sole conductor for this orchestra."}
+{"text": "野生動物の楽園を見るなら、ガラパゴスをおいてほかにない。", "label": "correct", "error_type": null, "register": "written", "note": "Praises the Galapagos as the unmatched destination for seeing wildlife."}
+{"text": "この仏像を修復できる人は、長谷川さんをおいていません。", "label": "correct", "error_type": null, "register": "polite", "note": "Uses をおいていません to praise Hasegawa as uniquely able to restore statues."}
+{"text": "古代遺跡を巡る旅なら、イタリアをおいてほかにありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Names Italy as the sole top choice for touring ancient ruins."}
+{"text": "決勝戦の審判を任せられるのは、池田氏をおいて見当たらない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses をおいて見当たらない to praise Ikeda as the only finals referee."}
+{"text": "着物の着付けを習うなら、伯母をおいてほかに思いつきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Praises one's aunt as the sole person to teach kimono dressing."}
+{"text": "坂本君をおいて、学園祭の実行委員長に適した生徒はいない。", "label": "correct", "error_type": null, "register": "written", "note": "Fronted をおいて praising Sakamoto as the only worthy festival chair."}

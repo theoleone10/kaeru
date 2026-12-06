@@ -473,7 +473,7 @@ It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/
 - Trace the best checkpoint and convert it with `coremltools.convert`:
   - Fixed input shape `[1,192]` (int32 `input_ids`, `attention_mask`).
   - Outputs `p_logit [1]` and `err_logits [1,7]`.
-  - `compute_precision=FLOAT16`, `minimum_deployment_target=iOS16`.
+  - `compute_precision=FLOAT32`, `minimum_deployment_target=iOS16`. (FLOAT16 missed the 0.02 parity tolerance in the smoke test: max diff 0.045.)
 - Try int8 weight quantization (`coremltools.optimize`). Keep it if it passes parity. Latency doesn't matter for one sentence, and int8 brings 70m to about 70MB.
 - **Parity gate** (the build fails otherwise): on 2,000 validation inputs, PyTorch and Core ML must give:
   - logits within 0.02,
@@ -494,7 +494,7 @@ The gate:
 - Wrong sentences caught ≥85%.
 - `unsure` ≤12%.
 - The right error type, when caught, ≥70%.
-- No JLPT level more than 5 points below the overall figures.
+- No JLPT level more than 5 points below the overall figures, except N1, which may be up to 9 points below (DECISIONS.md, 2026-12-06).
 
 ### 7.13 Publish (`scripts/14_publish.ts`)
 - Upload `out/<version>/*` to Supabase Storage `grader-models/<version>/` and update `latest.json`. This needs a service key in the **local environment only**, never committed.

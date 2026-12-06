@@ -11,3 +11,26 @@
 {"text": "鍵をなくしたきり、家の中を探しても見つかるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見つかるません is a broken polite negative; なくしたきり is fine."}
 {"text": "手紙を出したが、それっきり一度も返事が来るない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "来るない is a broken negative of 来る; それっきり is fine."}
 {"text": "あの作家は受賞したきり、新作を一冊も書きていない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "書きていない uses a broken て-form; 受賞したきり is fine."}
+{"text": "寝たきりの祖父は毎朝公園を走っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "寝たきり means bedridden; contradicts running in the park every morning."}
+{"text": "今日は一人きりなので、みんなで賑やかに遊んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "一人きり means all alone; contradicts playing lively with everyone."}
+{"text": "選手は負傷して退場したきり、何度も得点した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "た-form + きり means never returning; contradicts scoring repeatedly afterward."}
+{"text": "新企画にかかりっきりなので、毎日とても暇です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かかりっきり means totally occupied with a task; contradicts being very free."}
+{"text": "ケンカしてそれっきり、毎日仲良く電話している。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "それっきり means no contact afterward; contradicts calling happily every day."}
+{"text": "彼は留学したきり、語学力が飛躍的に伸びた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "た-form + きり cannot mean ever since with positive progress; needs て以来."}
+{"text": "妻と二人きりで口から音を出して話します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 口から音を出して話す is absurdly robotic for simply talking."}
+{"text": "彼は朝目を閉じたきり、睡眠状態を解除しない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 睡眠状態を解除しない is robotic; natives say 起きない."}
+{"text": "友達とは夏に別れたきり、友情の通信を行っていません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 友情の通信を行う is stiff and unnatural; natives say 連絡を取る."}
+{"text": "一回っきりの一度だけの人生を大切に生きたい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but stacking 一回っきり and 一度だけ is awkwardly redundant."}
+{"text": "休日は一人きりで、静かい喫茶店で本を読みます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かい is ungrammatical for な-adjective 静かな; 一人きりで is fine."}
+{"text": "お金を貸すのはこれっきりなのに、感謝もしないかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しないかった is a broken past negative of する; これっきり is fine."}
+{"text": "患者は昨夜寝込んだきり、医師が呼びたのに起きない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "呼びた is a broken た-form of 呼ぶ; 寝込んだきり is fine."}
+{"text": "友達に小説を貸したきり、一年も返ってきません。", "label": "correct", "error_type": null, "register": "polite", "note": "Verb た-form + きり for an action with no return since."}
+{"text": "その店は改装のために閉めたきり、再開していない。", "label": "correct", "error_type": null, "register": "written", "note": "た-form + きり shows the shop closed and has not reopened."}
+{"text": "冷蔵庫にしまったきり、食べるのを忘れていた。", "label": "correct", "error_type": null, "register": "casual", "note": "た-form + きり for leaving something put away and untouched."}
+{"text": "あいつは部屋にこもったっきり、出てこないんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual っきり after た-form: shut himself in and has not emerged."}
+{"text": "週末は夫と二人きりで温泉へ行くつもりです。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun + きり meaning just the two of us."}
+{"text": "深夜にラーメンを食べるのは、これっきりにするよ。", "label": "correct", "error_type": null, "register": "casual", "note": "これっきり marks this as the very last time."}
+{"text": "二人は空港で挨拶を交わし、それきり再会しなかった。", "label": "correct", "error_type": null, "register": "written", "note": "それきり indicates no further meeting occurred afterward."}
+{"text": "人生で一度きりの舞台なので、全力を尽くします。", "label": "correct", "error_type": null, "register": "polite", "note": "Number + きり emphasizes a once-in-a-lifetime opportunity."}
+{"text": "先輩が新人に付きっきりで業務を指導している。", "label": "correct", "error_type": null, "register": "written", "note": "ます-stem + っきり expresses constant devotion to mentoring."}
+{"text": "今週はずっと引っ越しの準備にかかりっきりだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "ます-stem + っきり shows being completely occupied with moving prep."}

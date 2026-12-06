@@ -52,3 +52,26 @@
 {"text": "このアプリは不具合が多く、実用に堪えない。", "label": "correct", "error_type": null, "register": "written", "note": "実用に堪えない means too buggy for practical use."}
 {"text": "その主張は矛盾しており、批判に堪えない。", "label": "correct", "error_type": null, "register": "written", "note": "批判に堪えない means the claim cannot withstand criticism."}
 {"text": "老朽化した設備は、もはや使用に堪えません。", "label": "correct", "error_type": null, "register": "polite", "note": "使用に堪えません means the aging equipment is unusable."}
+{"text": "不親切な対応ばかり受けて、誠に感謝に堪えません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "感謝に堪えない means deeply grateful, contradicting unkind treatment."}
+{"text": "電源すら入らない故障品なので、実用に堪えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "実用に堪える means fit for practical use, contradicting a broken device."}
+{"text": "根拠が確実で隙のない主張ゆえ、批判に堪えない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "批判に堪えない means unable to withstand criticism, clashing with a solid claim."}
+{"text": "新品で頑丈な机なので、使用に堪えません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "使用に堪えない means unfit for use, contradicting a new sturdy desk."}
+{"text": "音程が外れてひどい演奏は、十分に聞くに堪える。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "聞くに堪える means worth listening to, contradicting an off-key performance."}
+{"text": "文章が洗練された名著であり、とても読むに堪えない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "読むに堪えない means too awful to read, clashing with a refined classic."}
+{"text": "朝の信号が青だったことには、誠に喜びに堪えません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly solemn phrasing for a green traffic light."}
+{"text": "紙という素材でできたこの本は、読むに堪える。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 紙という素材でできた is bizarrely robotic wording."}
+{"text": "地球上に存在するこの古い建物は、使用に堪えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 地球上に存在する is absurdly unnecessary for a building."}
+{"text": "私の友人であるところの田中氏の絵は、鑑賞に堪える。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 友人であるところの田中氏 is awkwardly convoluted."}
+{"text": "何の反省もするない彼の態度は、見るに堪えない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "するない is a broken negative form; target is fine."}
+{"text": "新しいな素材で作られた道具は、実用に堪える。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "新しいな incorrectly adds な to an い-adjective; target is fine."}
+{"text": "事実をまったく調べるずに書いた記事は、読むに堪えません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べるずに is a broken negative form; target is fine."}
+{"text": "空襲で焼け野原となった街の写真は見るに堪えない。", "label": "correct", "error_type": null, "register": "written", "note": "見るに堪えない describes heartbreaking photos of a bombed city."}
+{"text": "責任を部下に押しつける言い訳は聞くに堪えません。", "label": "correct", "error_type": null, "register": "polite", "note": "聞くに堪えません expresses disgust at excuses blaming subordinates."}
+{"text": "根拠のない悪意に満ちた投稿は、読むにたえない。", "label": "correct", "error_type": null, "register": "written", "note": "読むにたえない describes malicious, baseless online posts."}
+{"text": "開店に際し温かい祝辞を頂戴し、感謝に堪えません。", "label": "correct", "error_type": null, "register": "polite", "note": "感謝に堪えません formally expresses deep gratitude for opening congratulations."}
+{"text": "廃校となる母校の校舎を前にし、感慨に堪えません。", "label": "correct", "error_type": null, "register": "polite", "note": "感慨に堪えません expresses deep emotion before a closing alma mater."}
+{"text": "少子化が一段と進む現状は、誠に憂慮に堪えない。", "label": "correct", "error_type": null, "register": "written", "note": "憂慮に堪えない expresses deep concern over accelerating demographic decline."}
+{"text": "少し補修すれば、この古民家は居住に堪えます。", "label": "correct", "error_type": null, "register": "polite", "note": "居住に堪えます means the old house is fit to live in."}
+{"text": "豊富な経験を持つ彼なら、この重責に堪えるはずだ。", "label": "correct", "error_type": null, "register": "written", "note": "重責に堪える means capable of bearing a heavy responsibility."}
+{"text": "録音状態が悪いものの、内容自体は聞くにたえる。", "label": "correct", "error_type": null, "register": "written", "note": "聞くにたえる means the content itself is worth listening to."}
+{"text": "未整理の草稿なので、まだ公開に堪えません。", "label": "correct", "error_type": null, "register": "polite", "note": "公開に堪えません means the rough draft is not ready for publication."}

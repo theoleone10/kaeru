@@ -64,3 +64,26 @@
 {"text": "リーダーときたら、問題が起きるとすぐ人に押し付ける。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural frustration about an irresponsible team leader."}
 {"text": "近所のスーパーときたら、夕方はレジの列が長すぎる。", "label": "correct", "error_type": null, "register": "casual", "note": "Everyday annoyance about a local grocery store."}
 {"text": "甥っ子ときたら、遊びに来るたびにおもちゃを散らかす。", "label": "correct", "error_type": null, "register": "casual", "note": "Exasperated family complaint about a young nephew."}
+{"text": "駅前のパン屋ときたら、焼きたてで最高に美味しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら requires a complaint; praising delicious bread contradicts it."}
+{"text": "新しい掃除機ときたら、軽くて音が静かで大満足だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら signals exasperation, not satisfaction with a great vacuum."}
+{"text": "いとこの優太ときたら、礼儀正しくて本当に立派です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら introduces complaints, not sincere praise for a polite cousin."}
+{"text": "今年の秋ときたら、毎日晴れて過ごしやすくて最高だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら expresses frustration, clashing with praise for pleasant autumn weather."}
+{"text": "この旅館ときたら、温泉も料理も素晴らしくて感動した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ときたら cannot introduce glowing praise for a wonderful inn."}
+{"text": "新しい管理人さんときたら、掃除が丁寧で感謝しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ときたら conveys exasperation, never gratitude for a thorough building manager."}
+{"text": "隣の赤ちゃんときたら、毎晩目から液体を出して叫ぶ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 泣く instead of 目から液体を出す."}
+{"text": "同居人ときたら、私のお菓子を勝手に胃の中へ入れます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "胃の中へ入れます is unnatural; natives say 食べてしまいます."}
+{"text": "この自転車ときたら、足で踏む部品がすぐ外れます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "足で踏む部品 is awkward circumlocution; natives simply say ペダル."}
+{"text": "近所の美容院ときたら、頭の毛を短くする作業が雑すぎる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "頭の毛を短くする作業 sounds unnatural; natives say カット."}
+{"text": "あの課長ときたら、メールを読みたのに全然返事をくれない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "読みた is an invalid past form of 読む; ときたら is fine."}
+{"text": "この電子レンジときたら、お弁当が全然温まるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "温まるません is a broken polite negative; ときたら is used correctly."}
+{"text": "うちのベランダときたら、雨が降るばすぐ水たまりができる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "降るば is a broken conditional form; ときたら is fine."}
+{"text": "祖母ときたら、古い空き箱を捨てずに溜め込んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about a grandmother's habit using Noun plus ときたら."}
+{"text": "義母ときたら、連絡もなしに突然うちへ押しかけてくる。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual exasperation about a mother-in-law showing up unannounced."}
+{"text": "うちの冷蔵庫ときたら、野菜室まで凍って困ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about a malfunctioning home fridge using ときたら."}
+{"text": "会社の自販機ときたら、人気のお茶がいつも売り切れだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual complaint about an office vending machine always selling out."}
+{"text": "今年の冬ときたら、雪ばかり降って雪かきが大変です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite exasperation about heavy winter snow using Noun plus ときたら."}
+{"text": "この革靴ときたら、履くたびに靴擦れして痛いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about painful leather shoes with ときたら."}
+{"text": "ゼミの仲間ときたら、発表の準備を全部私に丸投げする。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual frustration about seminar peers dumping presentation prep."}
+{"text": "向かいの工事ときたら、朝早くから騒音がひどすぎます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite complaint about noisy nearby construction using ときたら."}
+{"text": "庭の雑草ときたら、抜いてもすぐ生えてきてきりがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual exasperation about garden weeds endlessly growing back."}
+{"text": "毎朝の満員電車ときたら、身動きも取れず本当に疲れる。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual complaint about the exhausting crowded morning train."}

@@ -54,3 +54,26 @@
 {"text": "相次ぐ遅延が乗客に予定変更を余儀なくさせた。", "label": "correct", "error_type": null, "register": "written", "note": "Active form showing delays forcing passengers to replan."}
 {"text": "異常気象が産地に品種の転換を余儀なくさせています。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite active form for weather forcing crop changes."}
 {"text": "急速な人口減少が地域社会の再編を余儀なくさせる。", "label": "correct", "error_type": null, "register": "written", "note": "Active form in formal prose on depopulation."}
+{"text": "努力が実り、彼女は全国大会での優勝を余儀なくされた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Winning through hard work is desired, not an unwanted forced outcome."}
+{"text": "趣味を楽しむため、彼は週末の登山を余儀なくされている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Hiking for enjoyment contradicts being forced against one's will."}
+{"text": "功績が認められ、教授は名誉ある受賞を余儀なくされた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Receiving an honor for achievements is welcome, not unwilling compulsion."}
+{"text": "念願の休暇が取れ、家族は温泉旅行を余儀なくされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A longed-for hot spring trip does not fit unwilling compulsion."}
+{"text": "温かい歓迎が、来賓に楽しい滞在を余儀なくさせました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A pleasant stay from warm hospitality contradicts forcing unwillingly."}
+{"text": "親切心から、彼は被災地への寄付を余儀なくされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Donating voluntarily out of kindness contradicts having no choice."}
+{"text": "箸を落とし、私は素手での麺類の摂取を余儀なくされた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly stiff news phrasing for eating noodles without chopsticks."}
+{"text": "隣の家の客の親戚の旅館は、休業を余儀なくされました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Long possessive chain makes the subject awkward and unnatural."}
+{"text": "靴下が破れ、足の指先の外部露出を余儀なくされた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly stiff wording for toes showing through a torn sock."}
+{"text": "蚊の襲来により、私は腕の表面の打撃を余儀なくされました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Comically stiff formal wording for simply swatting a mosquito."}
+{"text": "大雨が降るたため、屋外イベントは中断を余儀なくされた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "降るた is a broken past tense form; target is fine."}
+{"text": "設備を故障したため、施設は営業停止を余儀なくされました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Intransitive 故障する takes が, not を; target is fine."}
+{"text": "支援が途絶えるば、団体は活動休止を余儀なくされる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "途絶えるば is a broken conditional form; target is fine."}
+{"text": "機体の不具合により、旅客機は緊急着陸を余儀なくされた。", "label": "correct", "error_type": null, "register": "written", "note": "Aircraft trouble forces an airliner into an emergency landing."}
+{"text": "不正アクセスを受け、銀行は取引停止を余儀なくされました。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite report of unauthorized access forcing transaction suspension."}
+{"text": "深刻な渇水のため、市は給水制限を余儀なくされている。", "label": "correct", "error_type": null, "register": "written", "note": "Severe drought forces a city into ongoing water rationing."}
+{"text": "多重事故の影響で、後続車は足止めを余儀なくされた。", "label": "correct", "error_type": null, "register": "written", "note": "A pileup forces following vehicles to stop and wait."}
+{"text": "声帯を痛め、彼女は主役の降板を余儀なくされました。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite report of vocal injury forcing withdrawal from a lead role."}
+{"text": "発電所の停止で、地域一帯は節電を余儀なくされています。", "label": "correct", "error_type": null, "register": "polite", "note": "Power plant shutdown forces a whole region to conserve electricity."}
+{"text": "遺跡の発見に伴い、道路は設計変更を余儀なくされた。", "label": "correct", "error_type": null, "register": "written", "note": "Discovering ruins forces a road project to change its design."}
+{"text": "赤潮の広がりで、漁業者は休漁を余儀なくされました。", "label": "correct", "error_type": null, "register": "polite", "note": "Spreading red tide forces fishers to suspend fishing operations."}
+{"text": "治安の悪化を受け、大使館は職員の退避を余儀なくされた。", "label": "correct", "error_type": null, "register": "written", "note": "Worsening security forces an embassy to evacuate its staff."}
+{"text": "進む砂漠化が、遊牧民に居住地の移動を余儀なくさせた。", "label": "correct", "error_type": null, "register": "written", "note": "Active 余儀なくさせる with desertification forcing nomads to relocate."}
