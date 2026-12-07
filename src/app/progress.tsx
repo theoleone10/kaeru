@@ -26,6 +26,7 @@ import { useToday } from "@/daily/useToday";
 import { getReviewTimes } from "@/db/repo";
 import { sentenceCountsByLevel } from "@/sentence/beta";
 import { sentencePracticeOn } from "@/sentence/grader";
+import { useModelState } from "@/sentence/model";
 import { sentenceDoneIds } from "@/sentence/repo";
 import { addForecasts, applyDailyLimit, forecast } from "@/srs/forecast";
 import { levelProgress } from "@/stats/levelProgress";
@@ -596,7 +597,8 @@ function GrammarTab({
   const { colors, lines, cards, settings } = useApp();
   const counts = countInBuckets(reviews, chart.buckets);
   const levels = levelProgress(curriculum, cards);
-  const sentencesOn = sentencePracticeOn(settings);
+  const model = useModelState();
+  const sentencesOn = sentencePracticeOn(settings, model.paused);
   const [sentenceDone, setSentenceDone] = useState<Set<string>>(new Set());
   // Re-read when the tab comes into focus: sentences are written on other screens.
   useFocusEffect(

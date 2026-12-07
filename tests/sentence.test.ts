@@ -153,11 +153,11 @@ describe('grading', () => {
   });
 
   it('calibrate: bands and top error type', () => {
-    const t = { accept: 0.8, reject: 0.3 };
+    const t = { global: { accept: 0.8, reject: 0.3 } };
     const types = ['connection', 'meaning', 'register'];
-    expect(calibrate(0.9, [0, 0, 0], types, t)).toEqual({ verdict: 'correct', errorType: null });
-    expect(calibrate(0.5, [0, 0, 0], types, t)).toEqual({ verdict: 'unsure', errorType: null });
-    expect(calibrate(0.1, [0.1, 2, -1], types, t)).toEqual({ verdict: 'incorrect', errorType: 'meaning' });
+    expect(calibrate(3, [0, 0, 0], types, 1, t)).toMatchObject({ verdict: 'correct', errorType: null });
+    expect(calibrate(0, [0, 0, 0], types, 1, t)).toMatchObject({ verdict: 'unsure', errorType: null });
+    expect(calibrate(-3, [0.1, 2, -1], types, 1, t)).toMatchObject({ verdict: 'incorrect', errorType: 'meaning' });
   });
 });
 

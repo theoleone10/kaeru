@@ -6,6 +6,7 @@ import {
   timeAgo,
   type GraderReport,
 } from "@/sentence/beta";
+import { sentencePracticeOn } from "@/sentence/grader";
 
 const at = (d: number, h = 12, m = 0) => +new Date(2026, 10, d, h, m);
 
@@ -71,5 +72,13 @@ describe("timeAgo", () => {
     expect(timeAgo(at(19, 23, 0), at(20, 8, 0))).toBe("yesterday");
     expect(timeAgo(at(19, 8, 0), now)).toBe("yesterday");
     expect(timeAgo(at(16, 20, 0), now)).toBe("4 days ago");
+  });
+});
+
+describe("sentencePracticeOn", () => {
+  it("is off when disabled or remotely paused", () => {
+    expect(sentencePracticeOn({ sentencePracticeEnabled: true }, false)).toBe(true);
+    expect(sentencePracticeOn({ sentencePracticeEnabled: false }, false)).toBe(false);
+    expect(sentencePracticeOn({ sentencePracticeEnabled: true }, true)).toBe(false);
   });
 });

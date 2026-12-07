@@ -13,6 +13,7 @@ import { stationCode, unitsFor, type Station } from '@/content/units';
 import { markKnown } from '@/db/repo';
 import { katakanaToHiragana } from '@/review/normalize';
 import { sentencePracticeOn } from '@/sentence/grader';
+import { useModelState } from '@/sentence/model';
 import { sentenceDoneIds } from '@/sentence/repo';
 import { isMastered } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
@@ -96,7 +97,8 @@ export default function GrammarMap() {
   const insets = useSafeAreaInsets();
   const db = useSQLiteContext();
   const { colors, lines, cardsById, refresh, settings } = useApp();
-  const sentencesOn = sentencePracticeOn(settings);
+  const model = useModelState();
+  const sentencesOn = sentencePracticeOn(settings, model.paused);
   // Points with a correct practice sentence get a small pencil badge (beta).
   const [sentenceDone, setSentenceDone] = useState<Set<string>>(new Set());
   useFocusEffect(

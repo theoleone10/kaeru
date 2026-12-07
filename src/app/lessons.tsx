@@ -16,7 +16,8 @@ import { useToday } from '@/daily/useToday';
 import { saveQuizResults } from '@/db/repo';
 import { lessonsLearnedToday, nextLessonBatch } from '@/srs/lessons';
 import { buildQuiz, cardsFromQuiz, QUIZ_PER_POINT, type QuizAnswer, type QuizItem } from '@/srs/quiz';
-import { sentencePracticeOn } from '@/sentence/grader';
+import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
+import { useModelState } from '@/sentence/model';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 
@@ -31,6 +32,7 @@ export default function Lessons() {
   const insets = useSafeAreaInsets();
   const { id, extra } = useLocalSearchParams<{ id?: string; extra?: string }>();
   const { colors, cards, settings, refresh } = useApp();
+  const model = useModelState();
   const { streak } = useToday();
 
   // Freeze the batch when the screen opens so it doesn't shift as cards are created.
@@ -69,7 +71,8 @@ export default function Lessons() {
   };
 
   const startQuiz = () => {
-    setQuizItems(buildQuiz(batch, Math.random, QUIZ_PER_POINT, sentencePracticeOn(settings)));
+    const includeSentences = sentencePracticeOn(settings, model.paused) && !(nativeGraderAvailable() && model.status === 'failed');
+    setQuizItems(buildQuiz(batch, Math.random, QUIZ_PER_POINT, includeSentences));
     setStep('quiz');
   };
 

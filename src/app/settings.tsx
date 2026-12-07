@@ -15,7 +15,8 @@ import { getKv, setKv } from '@/db/repo';
 import { supportEmail } from '@/legal/text';
 import { formatMinuteOfDay } from '@/notifications/plan';
 import { requestNotificationPermission } from '@/notifications/schedule';
-import { graderAvailable } from '@/sentence/grader';
+import { graderAvailable, nativeGraderAvailable } from '@/sentence/grader';
+import { cancelDownload, checkForModelUpdate, deleteModel, downloadModel, formatSizeMb, modelSizeDisplayMb, useModelState } from '@/sentence/model';
 import { useApp } from '@/state/AppProvider';
 import { LIMITS, sanitizeSettings, type ThemePreference } from '@/state/settings';
 import { ANKI_MEDIA_NOTE, uploadProgress } from '@/sync/cloud';
@@ -217,6 +218,35 @@ export default function SettingsScreen() {
   const { settings, updateSettings, colors, refresh } = useApp();
   const { refresh: refreshTime } = useTime();
   const [busy, setBusy] = useState<'export' | 'import' | null>(null);
+  const model = useModelState();
+  const hasNativeGrader = nativeGraderAvailable();
+  const modelSizeMb = modelSizeDisplayMb(model);
+
+  const { sentencePracticeEnabled, graderAutoDownload } = settings;
+  useEffect(() => {
+    if (hasNativeGrader && sentencePracticeEnabled) {
+      checkForModelUpdate(db, { sentencePracticeEnabled, graderAutoDownload }).catch(() => undefined);
+    }
+  }, [db, hasNativeGrader, sentencePracticeEnabled, graderAutoDownload]);
+
+  const toggleSentencePractice = async (on: boolean) => {
+    await updateSettings({ sentencePracticeEnabled: on });
+    if (on && hasNativeGrader) {
+      checkForModelUpdate(db, { sentencePracticeEnabled: true, graderAutoDownload: settings.graderAutoDownload }, { force: !model.installedVersion }).catch(() => undefined);
+    }
+  };
+
+  const confirmDeleteModel = () =>
+    Alert.alert('Delete sentence checker?', 'Frees up space on your phone. Your saved sentences and checkmarks stay.', [
+      { text: 'Cancel', style: 'cancel' },
+      {
+        text: 'Delete',
+        style: 'destructive',
+        onPress: () => {
+          deleteModel(db).catch(() => undefined);
+        },
+      },
+    ]);
 
   const toggleNotifications = async (on: boolean) => {
     if (on && !(await requestNotificationPermission())) {
@@ -289,13 +319,55 @@ export default function SettingsScreen() {
 
       {graderAvailable() && (
         <Group label="Sentence practice (beta)">
-          <Row label="Sentence practice" detail="Write your own sentence at the end of a lesson quiz. Checked on your phone.">
-            <Toggle value={settings.sentencePracticeEnabled} onValueChange={(v) => updateSettings({ sentencePracticeEnabled: v })} label="Sentence practice" />
+          <Row
+            label="Sentence practice"
+            detail={`Write your own sentence after each lesson. Checked on your phone. Needs a one-time ${modelSizeMb} MB download.`}
+          >
+            <Toggle value={settings.sentencePracticeEnabled} onValueChange={toggleSentencePractice} label="Sentence practice" />
           </Row>
+          {model.paused && (
+            <View style={[styles.row, { borderTopColor: colors.border }]}>
+              <T variant="small" color={colors.notice} style={{ flex: 1 }} jp={false}>
+                {model.pausedMessage ?? 'Sentence practice is temporarily paused.'}
+              </T>
+            </View>
+          )}
           {settings.sentencePracticeEnabled && (
-            <Row label="Download checker on Wi-Fi">
-              <Toggle value={settings.graderAutoDownload} onValueChange={(v) => updateSettings({ graderAutoDownload: v })} label="Download checker on Wi-Fi" />
-            </Row>
+            <>
+              <Row label="Download automatically on Wi-Fi">
+                <Toggle value={settings.graderAutoDownload} onValueChange={(v) => updateSettings({ graderAutoDownload: v })} label="Download automatically on Wi-Fi" />
+              </Row>
+              {hasNativeGrader && (
+                model.status === 'downloading' ? (
+                  <Row label="Sentence checker" detail={`Downloading… ${Math.round(model.progress * 100)}%`}>
+                    <Pressable onPress={() => cancelDownload()} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
+                      <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }} jp={false}>
+                        Cancel
+                      </T>
+                    </Pressable>
+                  </Row>
+                ) : model.installedVersion ? (
+                  <Row label={`Sentence checker (${model.installedBytes ? formatSizeMb(model.installedBytes) : modelSizeMb} MB)`}>
+                    <Pressable onPress={confirmDeleteModel} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
+                      <T variant="body" color={colors.wrongText} style={{ fontWeight: '700' }} jp={false}>
+                        Delete
+                      </T>
+                    </Pressable>
+                  </Row>
+                ) : (
+                  <Row
+                    label={`Sentence checker (${modelSizeMb} MB)`}
+                    detail={model.downloadError ?? 'Not downloaded yet'}
+                  >
+                    <Pressable onPress={() => downloadModel(db)} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
+                      <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }} jp={false}>
+                        Download
+                      </T>
+                    </Pressable>
+                  </Row>
+                )
+              )}
+            </>
           )}
         </Group>
       )}

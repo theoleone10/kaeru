@@ -1,13 +1,14 @@
 import { useSQLiteContext } from 'expo-sqlite';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
-import { Button, Pill, T } from '@/components/ui';
+import { Button, Pill, ProgressBar, T } from '@/components/ui';
 import type { GrammarPoint } from '@/content/types';
 import { getKv, setKv } from '@/db/repo';
 import { addReport } from '@/sentence/beta';
 import { convertRomajiInput, finalizeInput } from '@/review/kanaInput';
-import { getGrader, type GradeResult } from '@/sentence/grader';
+import { getGrader, nativeGraderAvailable, type GradeResult } from '@/sentence/grader';
 import { hintFor } from '@/sentence/hints';
+import { checkForModelUpdate, downloadModel, ensureModelLoaded, modelSizeDisplayMb, useModelState } from '@/sentence/model';
 import { pointConfig } from '@/sentence/precheck';
 import { saveAttempt, type AttemptSource } from '@/sentence/repo';
 import { useApp } from '@/state/AppProvider';
@@ -24,22 +25,65 @@ export function SentenceWriter({ point, source, onDone, embedded = false }: { po
   const [text, setText] = useState('');
   const [result, setResult] = useState<GradeResult | null>(null);
   const [checking, setChecking] = useState(false);
+  const [checkError, setCheckError] = useState(false);
   const [showIdea, setShowIdea] = useState(false);
   const [reported, setReported] = useState(false);
+  const model = useModelState();
+  const hasNative = nativeGraderAvailable();
+  const skippedOnFail = useRef(false);
+  const { sentencePracticeEnabled, graderAutoDownload } = settings;
+
+  useEffect(() => {
+    if (!hasNative) return;
+    ensureModelLoaded(db).catch(() => undefined);
+    checkForModelUpdate(db, { sentencePracticeEnabled, graderAutoDownload }).catch(() => undefined);
+  }, [db, hasNative, sentencePracticeEnabled, graderAutoDownload]);
+
+  useEffect(() => {
+    if (hasNative && source === 'lesson' && model.status === 'failed' && !skippedOnFail.current) {
+      skippedOnFail.current = true;
+      onDone(null);
+    }
+  }, [hasNative, source, model.status, onDone]);
+
   // One of the point's prompts, picked once per mount.
   const [idea] = useState(() => {
     const prompts = pointConfig(point.id)?.sentence_prompts ?? [];
     return prompts[Math.floor(Math.random() * prompts.length)];
   });
 
+  if (hasNative && model.status === 'failed') {
+    if (source === 'lesson') return null;
+    return (
+      <View style={{ gap: spacing.md }}>
+        <T variant="body" jp={false}>
+          Sentence checking isn&apos;t available on this device right now.
+        </T>
+        <Button label="Done" kind="ghost" onPress={() => onDone(null)} />
+      </View>
+    );
+  }
+
+  const needsDownload = hasNative && (model.status === 'not_downloaded' || (model.status === 'idle' && !model.installedVersion));
+  const isDownloading = hasNative && model.status === 'downloading';
+  const isLoadingModel = hasNative && (model.status === 'loading' || (model.status === 'idle' && Boolean(model.installedVersion)));
+  const modelReady = !hasNative || model.status === 'ready';
+
   const check = async () => {
     setChecking(true);
-    const r = await getGrader().grade(point.id, finalizeInput(text));
-    await saveAttempt(db, { grammar_id: point.id, sentence: r.sentence, verdict: r.verdict, error_type: r.errorType, source, model_version: r.modelVersion, created_at: Date.now() });
-    setResult(r);
-    setReported(false);
-    setChecking(false);
-    await refresh();
+    setCheckError(false);
+    try {
+      const r = await getGrader().grade(point.id, finalizeInput(text));
+      await saveAttempt(db, { grammar_id: point.id, sentence: r.sentence, verdict: r.verdict, error_type: r.errorType, source, model_version: r.modelVersion, created_at: Date.now() });
+      setResult(r);
+      setReported(false);
+      await refresh();
+    } catch (e) {
+      if (__DEV__) console.warn('Sentence check failed:', e);
+      setCheckError(true);
+    } finally {
+      setChecking(false);
+    }
   };
 
   // Kept on the phone only (meta.grader_reports); it doesn't award the ✓.
@@ -77,6 +121,7 @@ export function SentenceWriter({ point, source, onDone, embedded = false }: { po
         onChangeText={(t) => {
           setText(settings.romajiInput ? convertRomajiInput(t) : t);
           if (result) setResult(null);
+          if (checkError) setCheckError(false);
         }}
         multiline
         autoCorrect={false}
@@ -86,7 +131,22 @@ export function SentenceWriter({ point, source, onDone, embedded = false }: { po
         accessibilityLabel="Your sentence"
         style={[styles.input, { borderColor: colors.border, color: colors.text, backgroundColor: colors.surface }]}
       />
-      {result ? (
+      {needsDownload ? (
+        <View style={[styles.card, { borderColor: colors.border, backgroundColor: colors.surface }]}>
+          <T variant="body" jp={false}>
+            {`Checking sentences needs a one-time ${modelSizeDisplayMb(model)} MB download.`}
+          </T>
+          {model.downloadError ? (
+            <T variant="small" color={colors.wrongText} jp={false}>
+              {model.downloadError}
+            </T>
+          ) : null}
+          <View style={{ flexDirection: 'row', gap: 10 }}>
+            <Button label="Skip for now" kind="ghost" onPress={() => onDone(null)} style={{ flex: 1 }} />
+            <Button label="Download" onPress={() => downloadModel(db)} style={{ flex: 2 }} />
+          </View>
+        </View>
+      ) : result ? (
         <View style={[styles.card, { borderColor: result.verdict === 'correct' ? colors.correctText : result.verdict === 'incorrect' ? colors.wrongText : colors.border }]}>
           <T variant="heading" color={result.verdict === 'correct' ? colors.correctText : result.verdict === 'incorrect' ? colors.wrongText : undefined} jp={false}>
             {result.verdict === 'correct' ? 'Correct ✓' : result.verdict === 'incorrect' ? 'Not quite' : 'Not sure'}
@@ -121,9 +181,28 @@ export function SentenceWriter({ point, source, onDone, embedded = false }: { po
           )}
         </View>
       ) : (
-        <View style={{ flexDirection: 'row', gap: 10 }}>
-          <Button label="Skip for now" kind="ghost" onPress={() => onDone(null)} style={{ flex: 1 }} />
-          <Button label="Check" onPress={check} disabled={checking || text.trim().length === 0} style={{ flex: 2 }} />
+        <View style={{ gap: spacing.sm }}>
+          {isDownloading ? <ProgressBar value={model.progress} height={8} color={colors.accent} /> : null}
+          {checkError ? (
+            <T variant="small" color={colors.wrongText} jp={false}>
+              Sentence checking isn&apos;t available on this device right now.
+            </T>
+          ) : null}
+          <View style={{ flexDirection: 'row', gap: 10 }}>
+            <Button label="Skip for now" kind="ghost" onPress={() => onDone(null)} style={{ flex: 1 }} />
+            <Button
+              label={
+                isDownloading
+                  ? `Getting ready… ${Math.round(model.progress * 100)}%`
+                  : isLoadingModel
+                    ? 'Getting ready…'
+                    : 'Check'
+              }
+              onPress={check}
+              disabled={!modelReady || checking || text.trim().length === 0}
+              style={{ flex: 2 }}
+            />
+          </View>
         </View>
       )}
     </View>

@@ -9,7 +9,8 @@ import { Button, Section, T } from '@/components/ui';
 import { getPoint } from '@/content/loader';
 import { getPointStats, resetPoint, setSuspended, type PointStats } from '@/db/repo';
 import { timeAgo } from '@/sentence/beta';
-import { sentencePracticeOn } from '@/sentence/grader';
+import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
+import { useModelState } from '@/sentence/model';
 import { getSentenceStatus, type SentenceStatus } from '@/sentence/repo';
 import { isMastered, retrievability, State } from '@/srs/scheduler';
 import { useApp, useNow } from '@/state/AppProvider';
@@ -47,6 +48,7 @@ export default function GrammarDetail() {
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { cardsById, refresh, colors, settings } = useApp();
+  const model = useModelState();
   const [sentence, setSentence] = useState<SentenceStatus | null>(null);
   useFocusEffect(
     useCallback(() => {
@@ -116,7 +118,7 @@ export default function GrammarDetail() {
                     <Stat label="Stability" value={card.stability ? `${card.stability.toFixed(1)} days` : '—'} />
                   </View>
                   {card.suspended ? <Button label="Add to reviews" kind="secondary" onPress={addToReviews} /> : null}
-                  {sentencePracticeOn(settings) && (
+                  {sentencePracticeOn(settings, model.paused) && (
                     <View style={{ gap: spacing.sm }}>
                       <T variant="heading" style={{ fontSize: 18 }} jp={false}>
                         {sentence?.done ? 'Use it in a sentence ✓' : 'Use it in a sentence'}
@@ -133,11 +135,17 @@ export default function GrammarDetail() {
                           {`Last try: not quite · ${timeAgo(sentence.lastAttempt.created_at, now)}`}
                         </T>
                       ) : null}
-                      <Button
-                        label={sentence?.done ? 'Write another' : 'Try a sentence'}
-                        kind={sentence?.done ? 'ghost' : 'secondary'}
-                        onPress={() => router.push(`/sentence/${point.id}`)}
-                      />
+                      {nativeGraderAvailable() && model.status === 'failed' ? (
+                        <T variant="small" color={colors.textFaint} jp={false}>
+                          Sentence checking isn&apos;t available on this device right now.
+                        </T>
+                      ) : (
+                        <Button
+                          label={sentence?.done ? 'Write another' : 'Try a sentence'}
+                          kind={sentence?.done ? 'ghost' : 'secondary'}
+                          onPress={() => router.push(`/sentence/${point.id}`)}
+                        />
+                      )}
                     </View>
                   )}
                   <Pressable onPress={reset} accessibilityRole="button" hitSlop={8} style={{ alignSelf: 'flex-start', minHeight: 44, justifyContent: 'center' }}>

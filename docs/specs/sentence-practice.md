@@ -510,7 +510,7 @@ For `r2-130m`, the model is published as a GitHub release instead (DECISIONS.md,
 ---
 
 ## 8. Model delivery
-- **Hosting:** Supabase Storage, public bucket `grader-models/<version>/…`, plus `latest.json`. Supabase is already a dependency, and the files contain no user data. For `r2-130m`, the files come from `https://github.com/theoleone10/kaeru/releases/download/grader-r2-130m/<file>` (DECISIONS.md, 2026-12-07).
+- **Hosting:** Supabase Storage, public bucket `grader-models/<version>/…`, plus `latest.json`. Supabase is already a dependency, and the files contain no user data. For `r2-130m`, `latest.json` is served from the GitHub release `grader-latest` and model files come from `https://github.com/theoleone10/kaeru/releases/download/grader-r2-130m/<file>`, with `.mlpackage` members as separate release assets named `mlpackage.<basename>` (the app can't unzip) (DECISIONS.md, 2026-12-07).
 - **When it downloads:**
   - **Only while sentence practice is switched on** (§3.6). Never while it's off.
   - On Wi-Fi, automatically when the switch is turned on or at the next app open, if "Download automatically on Wi-Fi" is on (the default).
@@ -642,7 +642,7 @@ CLAUDE.md
 | **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns | Done (2026-12-05; rules decided from C4) |
 | **P3: Data** | D1–D6, C3–C4 for all points, and AI-reviewed rows (§7.7) | Dataset report written | Done (2026-12-06): data built, AI-reviewed rows added, dataset report written (`ml/sentence-grader/reports/dataset-2026-12-06.md`) |
 | **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model | Done (2026-12-07): r2-130m, Core ML fp32, gate passed on the macOS runner; shipped as GitHub release `grader-r2-130m` (DECISIONS.md) |
-| **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline | Not started |
+| **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline | Built (2026-12-07): tokenizer (golden match 2000/2000), `modules/kaeru-grader`, download flow; not yet run on a device |
 | **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects | Not started |
 | **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met, reports under 3% of checks, no `paused` needed | Not started |
 
