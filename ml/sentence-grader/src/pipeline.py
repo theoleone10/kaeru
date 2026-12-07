@@ -1,18 +1,19 @@
 """Paths, seed and jsonl helpers shared by the Python data steps."""
 import json
 import random
-import re
 from pathlib import Path
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = ROOT.parent.parent
-# shortcut: reads only the top-level seed by regex, add pyyaml when a Python step needs more of pipeline.yaml
-SEED = int(re.search(r"^seed:\s*(\d+)", (ROOT / "config/pipeline.yaml").read_text(encoding="utf-8"), re.M).group(1))
+CONFIG = yaml.safe_load((ROOT / "config/pipeline.yaml").read_text(encoding="utf-8"))
+SEED = int(CONFIG["seed"])
 
 
-def rng(key):
-    """Generator that depends only on the seed and the row, so row order doesn't matter."""
-    return random.Random(f"{SEED}:{key}")
+def rng(key, seed=None):
+    """Generator that depends only on the seed and the key, so row order doesn't matter."""
+    return random.Random(f"{SEED if seed is None else seed}:{key}")
 
 
 def read_json(path):

@@ -16,7 +16,7 @@
     "hints": {
       "type": "object",
       "propertyNames": {
-        "enum": ["missing_target", "copied", "too_short", "too_long", "not_japanese", "multiple", "connection", "meaning", "register", "particle", "lookalike", "ungrammatical", "unnatural"]
+        "enum": ["missing_target", "copied", "too_short", "only_target", "too_long", "not_japanese", "multiple", "connection", "meaning", "register", "particle", "lookalike", "ungrammatical", "unnatural"]
       },
       "additionalProperties": { "type": "string", "minLength": 1 }
     }

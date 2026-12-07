@@ -18,6 +18,7 @@ export interface Config {
   c4: { batch_size: number; pilot_batches: number; full_sample_rate: number };
   assemble: { correct_share: number; max_error_type_share: number; jaccard: number; ngram: number; disabled_rules: string[] };
   split: { val_fraction: number };
+  junk?: { sample_rate: number; eval_size: number; eval_seed: number };
 }
 
 export const config: Config = YAML.parse(fs.readFileSync(path.join(ROOT, 'config', 'pipeline.yaml'), 'utf8'));

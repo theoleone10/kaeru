@@ -44,3 +44,8 @@ assemble:
 
 split:
   val_fraction: 0.1
+
+junk:
+  sample_rate: 0.045       # at most one junk row per positive; targets ~10-15% of wrong rows after assemble
+  eval_size: 1500
+  eval_seed: 20261207      # distinct seed from 04b (which uses top-level seed)

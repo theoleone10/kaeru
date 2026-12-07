@@ -96,3 +96,10 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Model is delivered from a public GitHub release instead of Supabase Storage (whose free plan caps files at 50 MB, egress at ~5 GB/month, and storage at 1 GB); `14_publish.ts` (Supabase `grader-models`) is not used for this model.
 - Release `grader-r2-130m` (pre-release) on `github.com/theoleone10/kaeru` holds `KaeruGrader.mlpackage.zip`, `tokenizer.json`, `manifest.json`, `eval-r2-130m.md`, and `parity.json`, at `https://github.com/theoleone10/kaeru/releases/download/grader-r2-130m/<file>`. Weights are public; the owner accepted that.
 - A smaller model (int8 with heads kept in fp32, fp16, or iOS 18 per-block int8) can replace it later.
+
+## 2026-12-07 — Add synthetic junk negatives and a 95% junk rejection gate
+
+- Measured on `r2-130m`: despite 97% validation accuracy, the model accepts trivial junk containing the target span with `p > 0.94` (e.g., `です`, `あいうえおです。` for `n5-desu`; `さえあれば`, `さえば`, `あいうえおさえあれば。` for `n3-sae-ba`). Every negative in training had been a real sentence with a single corruption, so "target present and locally fluent" was enough to pass.
+- Added `scripts/04b_junk.py` (D4b) to generate deterministic synthetic junk negatives (`bare`, `kana_pad`, `shuffle`, `salad`, `truncate`; labelled `incorrect` / `ungrammatical`, `source: "junk"`) sampled at `junk.sample_rate` in `config/pipeline.yaml` (~10–15% of wrong rows after `05_assemble.ts`), keeping `source_id` tied to the parent positive so `06_split.ts` keeps them in the same split.
+- Added `scripts/04c_junk_eval.py` to build a ~1,500-row held-out junk eval set (`data/junk_eval.jsonl`, never trained on) strictly from validation parents with a separate seed and two unseen junk types (`repeat`, `lesson_kana`) to check generalization beyond the training junk templates.
+- Added a release gate check in `scripts/13_evaluate.py`: `junk rejected >= 95%` (`JUNK_GATE = 0.95`, verdict not `accept` under the model's per-level thresholds), reported overall, per `junk_type`, and per level on both PyTorch and Core ML evaluation paths.

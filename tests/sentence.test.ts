@@ -27,11 +27,13 @@ describe('sentence content', () => {
   });
 
   it('has generic hints for every error type', () => {
-    for (const k of ['missing_target', 'copied', 'too_short', 'too_long', 'not_japanese', 'multiple', 'connection', 'meaning', 'register', 'particle', 'lookalike', 'ungrammatical', 'unnatural']) {
+    for (const k of ['missing_target', 'copied', 'too_short', 'only_target', 'too_long', 'not_japanese', 'multiple', 'connection', 'meaning', 'register', 'particle', 'lookalike', 'ungrammatical', 'unnatural']) {
       expect((feedback._generic as Record<string, string>)[k]).toBeTruthy();
     }
     expect(hintFor('n5-mo', 'missing_target')).toContain('Use ');
     expect(hintFor('n5-mo', 'missing_target')).not.toContain('{title}');
+    expect(hintFor('n3-sae-ba', 'only_target')).toContain('〜さえ〜ば');
+    expect(hintFor('n3-sae-ba', 'only_target')).not.toContain('{title}');
   });
 
   const ERROR_TYPES = Object.keys(feedback._generic);
@@ -130,6 +132,38 @@ describe('precheck', () => {
     expect(precheck(point.id, 'this is not japanese tte')).toBe('not_japanese');
     expect(precheck(point.id, '明日は雨が降ります。')).toBe('missing_target');
     expect(precheck(point.id, '彼、来ないって。明日は雨だって。')).toBe('multiple');
+  });
+
+  it('rejects bare target forms and keyboard-mash filler, while passing short valid sentences', () => {
+    expect(precheck('n3-sae-ba', 'さえあれば')).toBe('only_target');
+    expect(precheck('n3-sae-ba', 'さえあれば。')).toBe('only_target');
+    expect(precheck('n5-ja-arimasen', 'じゃありません')).toBe('only_target');
+    expect(precheck('n5-ja-arimasen', 'じゃありません。')).toBe('only_target');
+    expect(precheck('n5-desu', 'あいうえおです。')).toBe('only_target');
+    expect(precheck('n3-sae-ba', 'あいうえおさえあれば')).toBe('only_target');
+    expect(precheck('n5-desu', 'かきくけこです')).toBe('only_target');
+    expect(precheck('n5-desu', 'アイウエオです。')).toBe('only_target');
+    expect(precheck('n5-desu', 'ああああです。')).toBe('only_target');
+    expect(precheck('n5-desu', '猫です。')).toBeNull();
+    expect(precheck('n5-desu', 'きれいです。')).toBeNull();
+    expect(precheck('n3-sae-ba', '時間さえあれば行きます。')).toBeNull();
+  });
+
+  it('never flags any lesson example as only_target', () => {
+    const rejected: [string, string, string][] = [];
+    let checked = 0;
+    for (const f of allLevelFiles) {
+      for (const p of f.points) {
+        for (const e of p.examples) {
+          checked++;
+          if (precheck(p.id, e.japanese) === 'only_target') {
+            rejected.push([p.id, e.id, e.japanese]);
+          }
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(0);
+    expect(rejected).toEqual([]);
   });
 
   it('allows closing quotes and brackets after the last full stop', () => {

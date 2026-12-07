@@ -1,10 +1,11 @@
-// D5: merge positives, kana copies, corruptions and C3 outputs; dedupe; balance -> data/dataset.jsonl + reports/dataset-<date>.md
+// D5: merge positives, kana copies, corruptions, junk negatives and C3 outputs; dedupe; balance -> data/dataset.jsonl + reports/dataset-<date>.md
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { config, p, readJsonl, readOptional, writeJsonl, warn, dedupe, fairSample, hashKey, levelOf } from '../src/lib';
 
 interface Row { id: string; text: string; point_id: string; level: string; label: 'correct' | 'incorrect'; error_type: string | null; source: string; source_id: string }
+interface JunkInput { id: string; text: string; point_id: string; error_type?: string; source?: string; source_id: string; junk_type?: string }
 const row = (r: { id: string; text: string; point_id: string; source: string; source_id: string }, label: Row['label'], error_type: string | null): Row =>
   ({ id: r.id, text: r.text, point_id: r.point_id, level: levelOf(r.point_id), label, error_type, source: r.source, source_id: r.source_id });
 
@@ -12,6 +13,7 @@ const dataDir = p(config.paths.data);
 const positives = readJsonl(path.join(dataDir, 'positives.jsonl'));
 const kana = readOptional(path.join(dataDir, 'kana.jsonl'), 'kana copies (03_kana.py output)');
 const corr = readOptional(path.join(dataDir, 'corruptions.jsonl'), 'corruptions (04_corrupt.py output)');
+const junk = readOptional<JunkInput>(path.join(dataDir, 'junk.jsonl'), 'junk negatives (04b_junk.py output)');
 const srcOf = new Map(positives.map((x) => [x.id, x.source]));
 
 const c3: Row[] = [];
@@ -29,11 +31,15 @@ for (const f of c3Files) {
 const off = new Set(config.assemble.disabled_rules);
 const orphan = corr.filter((c) => !srcOf.has(c.source_id)).length;
 if (orphan) warn(`${orphan} corruptions point at a source_id that is not in positives.jsonl`);
+const orphanJunk = junk.filter((j) => !srcOf.has(j.source_id)).length;
+if (orphanJunk) warn(`${orphanJunk} junk rows point at a source_id that is not in positives.jsonl`);
 const all = [
   ...positives.map((x) => row({ ...x, source_id: x.id }, 'correct', null)),
   ...kana.map((x) => row(x, 'correct', null)),
   ...c3,
   ...corr.filter((c) => !off.has(c.rule_id)).map((c) => row({ ...c, source: srcOf.get(c.source_id) ?? 'unknown' }, 'incorrect', c.error_type)),
+  // row() drops junk_type just as it drops op/rule_id from corruptions, keeping the dataset Row schema uniform.
+  ...junk.map((j) => row({ id: j.id, text: j.text, point_id: j.point_id, source: 'junk', source_id: j.source_id }, 'incorrect', j.error_type ?? 'ungrammatical')),
 ];
 
 // Reviewed rows (data/claude/reviewed.jsonl, an AI grader's second look at 1,500 rows): their grade replaces the
@@ -90,21 +96,33 @@ const tally = (key: (r: Row) => string) => {
 };
 const head = (h: string) => `| ${h} | correct | wrong | total |\n|---|---|---|---|`;
 const date = new Date().toISOString().slice(0, 10);
+const junkTypeOf = new Map<string, string>(junk.map((j): [string, string] => [j.id, j.junk_type ?? 'unknown']));
+const junkKept = dataset.filter((r) => r.source === 'junk');
+const junkShare = keepWrong.length ? `${((junkKept.length / keepWrong.length) * 100).toFixed(1)}%` : '0.0%';
+const junkTypeCounts = new Map<string, number>();
+for (const r of junkKept) {
+  const jt = junkTypeOf.get(r.id) ?? 'unknown';
+  junkTypeCounts.set(jt, (junkTypeCounts.get(jt) ?? 0) + 1);
+}
+const junkTypeSection = junkKept.length
+  ? `\n| junk type | count |\n|---|---|\n${[...junkTypeCounts].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => `| ${k} | ${v} |`).join('\n')}\n`
+  : '';
 const report = `# Dataset ${date}
 
 Rows ${dataset.length} (correct ${keepCorrect.length}, wrong ${keepWrong.length}).
 Reviewed rows: ${reviewed.size}; relabelled ${relabelled}; dropped ${all.length - kept.length} for not using their point (with their kana copies and corruptions).
 Dropped as duplicates: correct ${correct.dropped}, wrong ${wrong.dropped}. Label conflicts (wrong text equals a correct one): ${conflicts.length}.
 Downsampled for the mix: correct ${correct.kept.length - keepCorrect.length}, wrong ${wrong.kept.length - keepWrong.length}.
+Junk rows: ${junkKept.length} kept of ${junk.length} input (${junkShare} of wrong).
 
 ${head('level')}\n${tally((r) => r.level)}
 
 ${head('source')}\n${tally((r) => r.source)}
 
 ${head('error type')}\n${tally((r) => r.error_type ?? '-')}
-
+${junkTypeSection}
 ${head('point')}\n${tally((r) => r.point_id)}
 `;
 fs.mkdirSync(p(config.paths.reports), { recursive: true });
 fs.writeFileSync(p(`${config.paths.reports}/dataset-${date}.md`), report);
-console.error(`dataset: ${dataset.length} rows, correct ${keepCorrect.length}, wrong ${keepWrong.length}; report reports/dataset-${date}.md`);
+console.error(`dataset: ${dataset.length} rows, correct ${keepCorrect.length}, wrong ${keepWrong.length}, junk ${junkKept.length}; report reports/dataset-${date}.md`);

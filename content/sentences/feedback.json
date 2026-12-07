@@ -4,6 +4,7 @@
     "missing_target": "Use {title} somewhere in your sentence.",
     "copied": "That's one of the lesson's examples. Try writing your own sentence.",
     "too_short": "Write a whole sentence, a few words at least.",
+    "only_target": "Write a whole sentence of your own around {title}, not just the pattern.",
     "too_long": "Keep it to one shorter sentence.",
     "not_japanese": "Write the sentence in Japanese. Romaji turns into kana as you type.",
     "multiple": "One sentence at a time.",

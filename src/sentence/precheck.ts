@@ -1,7 +1,14 @@
 import pointsFile from '../../content/sentences/points.json';
 import { getPoint } from '../content/loader';
 
-export type PrecheckError = 'too_short' | 'too_long' | 'not_japanese' | 'missing_target' | 'copied' | 'multiple';
+export type PrecheckError =
+  | 'too_short'
+  | 'too_long'
+  | 'not_japanese'
+  | 'missing_target'
+  | 'only_target'
+  | 'copied'
+  | 'multiple';
 
 interface PointConfig {
   target_forms: string[];
@@ -25,6 +32,47 @@ function patterns(id: string): RegExp[] {
   return p;
 }
 
+const stripPatternCache = new Map<string, RegExp[]>();
+function stripPatterns(id: string): RegExp[] {
+  let p = stripPatternCache.get(id);
+  if (!p) {
+    // Convert positive lookaheads into consuming groups so split patterns like さえ(?=…ば) strip completely.
+    p = (CONFIG[id]?.target_forms ?? []).map((src) => new RegExp(src.replace(/\(\?=/g, '(?:'), 'gu'));
+    stripPatternCache.set(id, p);
+  }
+  return p;
+}
+
+function stripMatches(s: string, re: RegExp): string {
+  re.lastIndex = 0;
+  let out = '';
+  let pos = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(s)) !== null) {
+    if (m[0].length === 0) {
+      re.lastIndex++;
+      continue;
+    }
+    let start = m.index;
+    let end = start + m[0].length;
+    // Prefer the innermost match so wildcard patterns like お…する don't swallow an earlier お-noun.
+    while (start + 1 < end) {
+      re.lastIndex = start + 1;
+      const inner = re.exec(s);
+      if (inner && inner.index + inner[0].length <= end) {
+        start = inner.index;
+        end = inner.index + inner[0].length;
+      } else {
+        break;
+      }
+    }
+    out += s.slice(pos, start);
+    pos = end;
+    re.lastIndex = end;
+  }
+  return out + s.slice(pos);
+}
+
 /** Full-width ASCII → half-width, half-width katakana kept, zero-width removed, spaces trimmed. */
 export function normalizeSentence(text: string): string {
   return text
@@ -39,7 +87,35 @@ export function normalizeSentence(text: string): string {
 }
 
 const JAPANESE = /[぀-ヿ㐀-䶿一-鿿　-〿！-／：-？ー]/u;
+const KANJI = /[㐀-䶿一-鿿]/u;
 const ENDERS = /[。！？!?]/u;
+const STRIP_PUNCT = /[\s。、！？!?「」『』（）()]/gu;
+const REPEATED_KANA = /^([ぁ-んァ-ヶー])\1+$/u;
+const GOJUON = [
+  'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん',
+  'アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン',
+];
+
+// Reject repeated-kana or sequential gojūon keyboard-mash filler (e.g. ああああ, あいうえお).
+function isKeyboardMash(text: string, remainder: string): boolean {
+  if (REPEATED_KANA.test(remainder)) return true;
+  for (const table of GOJUON) {
+    let prev = -2;
+    let run = 0;
+    for (const ch of text) {
+      const idx = table.indexOf(ch);
+      if (idx >= 0) {
+        run = idx === prev + 1 ? run + 1 : 1;
+        if (run >= 5) return true;
+        prev = idx;
+      } else {
+        prev = -2;
+        run = 0;
+      }
+    }
+  }
+  return false;
+}
 
 export function usesTarget(id: string, text: string): boolean {
   return patterns(id).some((re) => re.test(text));
@@ -74,6 +150,12 @@ export function precheck(id: string, raw: string): PrecheckError | null {
   const firstEnd = text.search(ENDERS);
   if (firstEnd >= 0 && text.slice(firstEnd + 1).replace(/[。！？!?」』）)\s]/g, '').length > 0) return 'multiple';
   if (!usesTarget(id, text)) return 'missing_target';
+  let rest = text;
+  for (const re of stripPatterns(id)) rest = stripMatches(rest, re);
+  rest = rest.replace(STRIP_PUNCT, '');
+  if (([...rest].length < 3 && !KANJI.test(rest)) || isKeyboardMash(text.replace(STRIP_PUNCT, ''), rest)) {
+    return 'only_target';
+  }
   const point = getPoint(id);
   if (point?.examples.some((e) => overlap(e.japanese, text) >= 0.9)) return 'copied';
   return null;
