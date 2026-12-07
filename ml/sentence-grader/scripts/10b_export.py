@@ -1,5 +1,5 @@
-"""Export handoff bundle for macOS Core ML conversion and optionally upload to Supabase (spec 7.8). Usage: python scripts/10b_export.py --run r1 [--upload] [--batch 64]"""
-import argparse, hashlib, json, os, shutil, sys, urllib.error, urllib.parse, urllib.request
+"""Export handoff bundle for macOS Core ML conversion and optionally upload to GitHub pre-release grader-handoff-<run> (spec 7.8). Usage: python scripts/10b_export.py --run r1 [--upload] [--batch 64]"""
+import argparse, json, shutil, subprocess, sys
 from pathlib import Path
 import numpy as np
 from safetensors.torch import save_file
@@ -11,57 +11,34 @@ sys.path.insert(0, str(ROOT))
 from src.grader import Grader, MAX_LEN, TYPES, input_text, read_jsonl  # noqa: E402
 
 PARITY_ROWS = 2000
-BUCKET = "grader-handoff"
-CHUNK_BYTES = 45 * 1024 * 1024  # Supabase free plan caps uploads at 50 MB per file
-
-
-def supabase_config():
-    url = os.environ.get("SUPABASE_URL", "").strip().rstrip("/")
-    key = os.environ.get("SUPABASE_SERVICE_KEY", "").strip()
-    missing = [name for name, val in [("SUPABASE_URL", url), ("SUPABASE_SERVICE_KEY", key)] if not val]
-    if missing:
-        raise SystemExit(f"Missing required environment variable(s) for --upload: {', '.join(missing)}")
-    return url, key
-
-
-def upload_file(base_url, key, object_name, data, ctype):
-    obj = f"{BUCKET}/" + "/".join(urllib.parse.quote(part, safe="") for part in object_name.split("/"))
-    req = urllib.request.Request(
-        f"{base_url}/storage/v1/object/{obj}",
-        data=data,
-        method="POST",
-        headers={
-            "Authorization": f"Bearer {key}",
-            "x-upsert": "true",
-            "Content-Type": ctype,
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=600) as resp:
-            resp.read()
-    except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors="replace")
-        raise SystemExit(f"Upload failed for {object_name} (HTTP {e.code}): {body}") from None
-    print(f"uploaded {BUCKET}/{object_name} ({len(data) / 1e6:.2f} MB)")
 
 
 def upload_handoff(handoff_dir, run):
-    base_url, key = supabase_config()
-    chunks = {}
-    for path in sorted(p for p in Path(handoff_dir).iterdir() if p.is_file()):
-        ctype = "application/json" if path.suffix == ".json" else "application/octet-stream"
-        if path.stat().st_size <= CHUNK_BYTES:
-            upload_file(base_url, key, f"{run}/{path.name}", path.read_bytes(), ctype)
-            continue
-        sha, total, n = hashlib.sha256(), 0, 0
-        with open(path, "rb") as f:
-            while data := f.read(CHUNK_BYTES):
-                sha.update(data)
-                total += len(data)
-                upload_file(base_url, key, f"{run}/{path.name}.part{n:03d}", data, ctype)
-                n += 1
-        chunks[path.name] = {"parts": n, "bytes": total, "sha256": sha.hexdigest()}
-    upload_file(base_url, key, f"{run}/chunks.json", json.dumps(chunks, indent=2).encode(), "application/json")
+    files = sorted(p for p in Path(handoff_dir).iterdir() if p.is_file())
+    if not files:
+        raise SystemExit(f"No files found in {handoff_dir}")
+    tag = f"grader-handoff-{run}"
+    view = subprocess.run(
+        ["gh", "release", "view", tag],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    if view.returncode != 0:
+        subprocess.run(
+            [
+                "gh", "release", "create", tag,
+                "--prerelease",
+                "--title", f"Grader handoff {run}",
+                "--notes", "Training handoff for the Core ML conversion workflow; not an app model.",
+            ],
+            check=True,
+        )
+    subprocess.run(
+        ["gh", "release", "upload", tag, *(str(p) for p in files), "--clobber"],
+        check=True,
+    )
+    total_mb = sum(p.stat().st_size for p in files) / 1e6
+    print(f"uploaded {len(files)} files ({total_mb:.2f} MB) to GitHub release {tag}")
 
 
 def main():
@@ -71,8 +48,8 @@ def main():
     a.add_argument("--batch", type=int, default=64)
     a = a.parse_args()
 
-    if a.upload:
-        supabase_config()
+    if a.upload and shutil.which("gh") is None:
+        raise SystemExit("Missing 'gh' CLI on PATH (required for --upload)")
 
     out = ROOT / "out" / a.run
     best = out / "best"

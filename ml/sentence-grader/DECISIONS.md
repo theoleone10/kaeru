@@ -103,3 +103,7 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Added `scripts/04b_junk.py` (D4b) to generate deterministic synthetic junk negatives (`bare`, `kana_pad`, `shuffle`, `salad`, `truncate`; labelled `incorrect` / `ungrammatical`, `source: "junk"`) sampled at `junk.sample_rate` in `config/pipeline.yaml` (~10–15% of wrong rows after `05_assemble.ts`), keeping `source_id` tied to the parent positive so `06_split.ts` keeps them in the same split.
 - Added `scripts/04c_junk_eval.py` to build a ~1,500-row held-out junk eval set (`data/junk_eval.jsonl`, never trained on) strictly from validation parents with a separate seed and two unseen junk types (`repeat`, `lesson_kana`) to check generalization beyond the training junk templates.
 - Added a release gate check in `scripts/13_evaluate.py`: `junk rejected >= 95%` (`JUNK_GATE = 0.95`, verdict not `accept` under the model's per-level thresholds), reported overall, per `junk_type`, and per level on both PyTorch and Core ML evaluation paths.
+
+## 2026-12-07 — Handoff via GitHub pre-release grader-handoff-<run> instead of Supabase
+
+- The training-to-macOS handoff now uploads directly to a GitHub pre-release tagged `grader-handoff-<run>` via `gh` instead of Supabase Storage: one less service, and no 50 MB chunking.

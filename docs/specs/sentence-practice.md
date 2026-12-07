@@ -426,7 +426,7 @@ The code can't make these two kinds of data:
 - `parity_inputs.npz`: 2,000 tokenized validation inputs with their PyTorch logits;
 - `val_inputs.npz`: the tokenized validation split and its labels.
 
-It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/`, using a service key kept in the laptop's environment only. Files over 45 MB upload in parts with a sha256-checked `chunks.json`, because the free plan caps files at 50 MB; the workflow joins them.
+With `--upload`, it uploads them as assets on a GitHub pre-release tagged `grader-handoff-<run>` via the `gh` CLI (no chunking needed; GitHub release assets allow up to 2 GB each).
 
 ### 7.9 Model and training settings (`scripts/09_train.py`)
 - **Input:** `"[{level}] {title}：{meaning}" [SEP] "{sentence}"`, max **192** tokens, built with the tokenizer from the model repo.
@@ -463,7 +463,7 @@ It uploads them to a **private** Supabase Storage bucket, `grader-handoff/<run>/
 ### 7.11 Conversion and parity (`scripts/11_convert.py`, `12_parity.py`; GitHub Actions macOS runner)
 - **Runner:** `.github/workflows/grader-convert.yml`, `workflow_dispatch` with the inputs `run` (handoff id) and `publish` (false by default), on `runs-on: macos-latest`. The steps are:
   1. Set up Python 3.11 and install `requirements.txt` with CPU-only torch.
-  2. Download `grader-handoff/<run>/` using the GitHub secrets `SUPABASE_URL` and `SUPABASE_SERVICE_KEY`.
+  2. Download the `grader-handoff-<run>` GitHub pre-release assets into `ml/sentence-grader/out/<run>/handoff` via `gh release download` using `github.token`.
   3. Run 11 → 12 → 13.
   4. Upload `out/<version>/` and the eval report as workflow artifacts.
   5. Run 14 (§7.13) only when `publish` is true **and** the gate passed.
