@@ -95,6 +95,36 @@ def build_draft_manifest(version, run, thresholds):
     }
 
 
+def find_keep_fp32_ops(mlmodel):
+    keep = set()
+    main_fn = mlmodel._mil_program.functions["main"]
+    for op in main_fn.operations:
+        op_name = op.name or ""
+        out_names = [v.name for v in op.outputs if getattr(v, "name", None)]
+        matched_name = any(
+            tok in n.lower()
+            for n in (op_name, *out_names)
+            for tok in ("embed", "ok", "err")
+        )
+        if op.op_type == "gather" or matched_name:
+            if op_name:
+                keep.add(op_name)
+            keep.update(out_names)
+            if op.op_type == "const":
+                for out in op.outputs:
+                    for child in getattr(out, "child_ops", ()):
+                        if child.name:
+                            keep.add(child.name)
+            elif op.op_type in ("gather", "linear"):
+                for inp in op.inputs.values():
+                    inp_op = getattr(inp, "op", None)
+                    if inp_op is not None and inp_op.op_type == "const":
+                        if inp_op.name:
+                            keep.add(inp_op.name)
+                        keep.update(v.name for v in inp_op.outputs if getattr(v, "name", None))
+    return sorted(keep)
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--handoff", required=True)
@@ -149,16 +179,47 @@ def main():
     print(f"saved {fp32_path}", flush=True)
 
     if not a.no_int8:
-        int8_path = cand_dir / "int8.mlpackage"
-        try:
-            op_cfg = cto_coreml.OpLinearQuantizerConfig(mode="linear_symmetric", dtype="int8")
-            int8_model = cto_coreml.linear_quantize_weights(mlmodel, config=cto_coreml.OptimizationConfig(global_config=op_cfg))
-            int8_model.save(str(int8_path))
-            print(f"saved {int8_path}", flush=True)
-        except Exception as exc:
-            if int8_path.exists():
-                shutil.rmtree(int8_path)
-            print(f"warning: int8 weight quantization failed ({exc}); keeping fp32 only", file=sys.stderr, flush=True)
+        # per_block may need iOS18
+        def make_block32_cfg():
+            return cto_coreml.OptimizationConfig(
+                global_config=cto_coreml.OpLinearQuantizerConfig(
+                    mode="linear_symmetric", dtype="int8", granularity="per_block", block_size=32
+                )
+            )
+
+        def make_channel_cfg():
+            return cto_coreml.OptimizationConfig(
+                global_config=cto_coreml.OpLinearQuantizerConfig(
+                    mode="linear_symmetric", dtype="int8", granularity="per_channel"
+                )
+            )
+
+        def make_block32_keep_cfg():
+            keep_ops = find_keep_fp32_ops(mlmodel)
+            print(f"int8-block32-keep: keeping full precision for ops: {keep_ops}", flush=True)
+            return cto_coreml.OptimizationConfig(
+                global_config=cto_coreml.OpLinearQuantizerConfig(
+                    mode="linear_symmetric", dtype="int8", granularity="per_block", block_size=32
+                ),
+                op_type_configs={"gather": None},
+                op_name_configs={name: None for name in keep_ops},
+            )
+
+        int8_candidates = [
+            ("int8-block32", make_block32_cfg),
+            ("int8-channel", make_channel_cfg),
+            ("int8-block32-keep", make_block32_keep_cfg),
+        ]
+        for name, build_cfg in int8_candidates:
+            out_path = cand_dir / f"{name}.mlpackage"
+            try:
+                q_model = cto_coreml.linear_quantize_weights(mlmodel, config=build_cfg())
+                q_model.save(str(out_path))
+                print(f"saved {out_path}", flush=True)
+            except Exception as exc:
+                if out_path.exists():
+                    shutil.rmtree(out_path)
+                print(f"warning: {name} weight quantization failed ({exc}); skipping", file=sys.stderr, flush=True)
 
     shutil.copy2(tok_src, out_dir / "tokenizer.json")
     manifest = build_draft_manifest(version, run, thresholds)
