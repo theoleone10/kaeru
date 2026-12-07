@@ -497,6 +497,8 @@ The gate:
 - No JLPT level more than 5 points below the overall figures, except N1, which may be up to 6 points below (DECISIONS.md, 2026-12-06).
 
 ### 7.13 Publish (`scripts/14_publish.ts`)
+For `r2-130m`, the model is published as a GitHub release instead (DECISIONS.md, 2026-12-07); this script stays for a later Supabase path.
+
 - Upload `out/<version>/*` to Supabase Storage `grader-models/<version>/` and update `latest.json`. This needs a service key in the **local environment only**, never committed.
 - Tag the commit `grader-<version>`, so the data config, thresholds and report can always be traced.
 
@@ -508,7 +510,7 @@ The gate:
 ---
 
 ## 8. Model delivery
-- **Hosting:** Supabase Storage, public bucket `grader-models/<version>/…`, plus `latest.json`. Supabase is already a dependency, and the files contain no user data.
+- **Hosting:** Supabase Storage, public bucket `grader-models/<version>/…`, plus `latest.json`. Supabase is already a dependency, and the files contain no user data. For `r2-130m`, the files come from `https://github.com/theoleone10/kaeru/releases/download/grader-r2-130m/<file>` (DECISIONS.md, 2026-12-07).
 - **When it downloads:**
   - **Only while sentence practice is switched on** (§3.6). Never while it's off.
   - On Wi-Fi, automatically when the switch is turned on or at the next app open, if "Download automatically on Wi-Fi" is on (the default).
@@ -639,7 +641,7 @@ CLAUDE.md
 | **P1: Terms and content** | Terms check (§7.1); C1–C2 for all levels, reviewed | Decision recorded; content tests pass (target_forms match every example) | Done (content reviewed 2026-12-03) |
 | **P2: Pilot** | §7.6 on 40 points | Corruption rules kept or cut; subscription vs API decided; pilot model learns | Done (2026-12-05; rules decided from C4) |
 | **P3: Data** | D1–D6, C3–C4 for all points, and AI-reviewed rows (§7.7) | Dataset report written | Done (2026-12-06): data built, AI-reviewed rows added, dataset report written (`ml/sentence-grader/reports/dataset-2026-12-06.md`) |
-| **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model | Not started |
+| **P4: Model** | §7.8–7.10 on the Windows laptop, §7.11–7.12 on the macOS runner: 70m (and 130m) trained, calibrated, converted, parity-gated | Release gate §7.12 met on the converted model | Done (2026-12-07): r2-130m, Core ML fp32, gate passed on the macOS runner; shipped as GitHub release `grader-r2-130m` (DECISIONS.md) |
 | **P5: Native and delivery** | `modules/kaeru-grader`, tokenizer golden test, download flow | On-device targets met; works offline | Not started |
 | **P6: Beta release** | App Store release with the switch on by default where the grader is available, plus TestFlight testers | Real learners write 200+ sentences; review the reports and false-rejects | Not started |
 | **P7: Out of beta** | No BETA chip, available in release builds | Over 4+ weeks of beta: release gate still met, reports under 3% of checks, no `paused` needed | Not started |

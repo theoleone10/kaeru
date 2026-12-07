@@ -85,3 +85,14 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - The spec's rule (§7.9) ships 130m only at +3 points of balanced accuracy; the gain is +1.0. The owner chose 130m anyway, because the gain is in the level that was failing and in false rejects (risk 1).
 - With 130m, N1 sits 5.03 points below overall on wrong caught (92.17% vs 97.20%), so the N1 exception is tightened from 9 to 6 points instead of removed.
 - 130m still has to meet the spec's size limit: its int8 Core ML file must be 150MB or less, checked on the macOS runner.
+
+## 2026-12-07 — Ship fp32 from a GitHub release
+
+- Ship the `r2-130m` model in Core ML fp32 (529 MB; 429 MB zipped).
+- Every int8 attempt failed the parity gate: per-tensor and per-channel int8 (134 MB) had max logit diff 1.21 and 99.8% verdict agreement (needs 99.9%), and per-block int8 needs iOS 18 in `coremltools` while the app targets iOS 16.
+- Because fp32 is used, the 150MB int8 size target in §7.9 is not met, and learners download ~429 MB before sentence practice works.
+- Core ML release gate passed on the macOS runner (run `47862825652`): correct accepted 97.40%, wrong caught 97.20%, unsure 0.00%, right error type 97.44%, and N1 97.39% / 92.17% (within the 6-point exception).
+- fp32 parity passed with max logit diff 0.0028 and 100% agreement on verdicts and error types.
+- Model is delivered from a public GitHub release instead of Supabase Storage (whose free plan caps files at 50 MB, egress at ~5 GB/month, and storage at 1 GB); `14_publish.ts` (Supabase `grader-models`) is not used for this model.
+- Release `grader-r2-130m` (pre-release) on `github.com/theoleone10/kaeru` holds `KaeruGrader.mlpackage.zip`, `tokenizer.json`, `manifest.json`, `eval-r2-130m.md`, and `parity.json`, at `https://github.com/theoleone10/kaeru/releases/download/grader-r2-130m/<file>`. Weights are public; the owner accepted that.
+- A smaller model (int8 with heads kept in fp32, fp16, or iOS 18 per-block int8) can replace it later.
