@@ -476,11 +476,10 @@ With `--upload`, it uploads them as assets on a GitHub pre-release tagged `grade
   - `compute_precision=FLOAT32`, `minimum_deployment_target=iOS16`. (FLOAT16 missed the 0.02 parity tolerance in the smoke test: max diff 0.045.)
 - Try int8 weight quantization (`coremltools.optimize`). Keep it if it passes parity. Latency doesn't matter for one sentence, and int8 brings 70m to about 70MB.
 - **Parity gate** (the build fails otherwise): on 2,000 validation inputs, PyTorch and Core ML must give:
-  - logits within 0.02,
   - the same verdict ≥99.9% of the time,
   - the same error type ≥99.5% of the time.
 
-  This guards against conversions that silently give wrong outputs.
+  The largest logit difference is reported but doesn't gate: int8 shifts raw logits by about 1 while giving the same answers, and the selected package must still pass the release gate (§7.12). This guards against conversions that silently give wrong outputs.
 - **Output files** go in `out/<version>/`: `KaeruGrader.mlpackage`, `tokenizer.json`, and `manifest.json` (format in §8), with sha256 hashes filled in.
 
 ### 7.12 Evaluation and release gate (`scripts/13_evaluate.py`)

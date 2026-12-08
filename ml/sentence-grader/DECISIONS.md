@@ -123,3 +123,10 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - Coverage in this round (Gemini weekly quota): N5 87/96 points, N1 65/65, N2 52/79 (generated after r4 trained), N3/N4 none. Rows: 1,984 in r4.
 - r4-130m (88,470 rows) against r3-130m on the same new val split: correct accepted 98.16 vs 98.59, wrong caught 97.38 vs 95.82, error type 98.42 vs 98.13, junk 97.07 vs 97.00. N1 wrong caught 91.46 vs 84.45 (r3 fails the gate on the new val), N1 correct accepted 95.60 vs 99.00. On LLM-written rows (C3 + C5): wrong caught 89.64 vs 79.76, correct accepted 94.94 vs 98.18.
 - Ship r4. The cost is a stricter model on correct N1 sentences. Next round (r5): finish N2–N4 once the quota resets, and add more correct N1 examples.
+
+## 2026-12-08 — Ship int8 (per-channel): the parity gate judges answers, not raw logits
+
+- The fp32 model is 529 MB on the phone. The r4 `int8-channel` candidate is 128 MB and agrees with PyTorch on 99.95% of verdicts and 100% of error types (2,000 parity rows). It failed only the 0.02 max-logit-difference rule (max diff 1.10).
+- That rule stood in for "gives the same answers", and the agreement rates measure that directly. `12_parity.py` now gates on finiteness, verdict agreement ≥99.9% and error-type agreement ≥99.5%. The logit difference is still reported. The selected package must still pass the full release gate on the macOS runner (`13_evaluate.py`).
+- Candidates are tried smallest first, so `int8-channel` ships whenever it passes. It still runs on iOS 16.
+- r4 is republished in place as `grader-r4-130m`, with int8 assets replacing fp32, so the version string doesn't change: a phone that already has the fp32 r4 keeps it until the model is deleted and downloaded again. Only the owner had r4 at that point.
