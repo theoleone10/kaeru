@@ -308,8 +308,14 @@ export async function downloadModel(
           }
         }
 
+        // Notify subscribers only when the whole percent changes; per-chunk updates re-render the app.
+        let lastPercent = -1;
         const dl = FileSystem.createDownloadResumable(file.url, file.localUri, {}, (p) => {
-          setState({ progress: overallProgress(completedBytes, p.totalBytesWritten, totalBytes) });
+          const progress = overallProgress(completedBytes, p.totalBytesWritten, totalBytes);
+          const percent = Math.floor(progress * 100);
+          if (percent === lastPercent) return;
+          lastPercent = percent;
+          setState({ progress });
         });
         activeDownload = dl;
         const res = await dl.downloadAsync();

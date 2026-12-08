@@ -25,7 +25,8 @@ function shortMeaning(meaning: string): string {
 
 /**
  * "Write it in a sentence": the learner writes a sentence with `point`, it's checked on the
- * phone and saved. `onDone` gets the verdict when they move on (Continue or Skip).
+ * phone and saved. `onDone` gets the verdict when they move on (Continue after a correct
+ * sentence, "Try again later" after a wrong or unsure one, or Skip); Retry stays on the page.
  * The input stays fixed in the scrollable page content directly under the prompt, while
  * `QuizDock` sits above the keyboard with the Check button and the verdict after checking.
  */
@@ -311,19 +312,7 @@ export function SentenceWriter({
 
       <QuizDock tone={dockTone} keyboardShown={keyboardShown} bottomInset={bottomInset}>
         {result && verdictKind && (
-          <QuizVerdict
-            key={resultKey}
-            kind={verdictKind}
-            action={
-              result.verdict !== 'correct'
-                ? {
-                    label: 'Try again',
-                    accessibilityHint: 'Edit your sentence and check again',
-                    onPress: retry,
-                  }
-                : undefined
-            }
-          >
+          <QuizVerdict key={resultKey} kind={verdictKind}>
             <T variant="body" color={verdictInk} style={styles.feedbackText} jp={false}>
               {feedbackText}
             </T>
@@ -348,13 +337,19 @@ export function SentenceWriter({
           </QuizVerdict>
         )}
 
-        <Button
-          label={result ? 'Continue' : 'Check'}
-          kind={result ? (result.verdict === 'correct' ? 'success' : result.verdict === 'incorrect' ? 'danger' : 'primary') : 'success'}
-          loading={checking}
-          onPress={submit}
-          disabled={!result && (!modelReady || text.trim().length === 0)}
-        />
+        {result && result.verdict !== 'correct' ? (
+          <View style={{ flexDirection: 'row', gap: spacing.sm }}>
+            <Button label="Retry" kind={result.verdict === 'incorrect' ? 'danger' : 'primary'} onPress={retry} style={{ flex: 1 }} />
+            <Button label="Try again later" kind="ghost" onPress={() => onDone(result)} style={{ flex: 1 }} />
+          </View>
+        ) : (
+          <Button
+            label={result ? 'Continue' : 'Check'}
+            kind="success"
+            onPress={submit}
+            disabled={!result && (checking || !modelReady || text.trim().length === 0)}
+          />
+        )}
       </QuizDock>
     </View>
   );
