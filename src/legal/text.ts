@@ -34,7 +34,7 @@ export const privacyPolicy: LegalDoc = {
     },
     {
       heading: 'Deleting your data',
-      body: 'Settings → Account & backup → Delete account permanently deletes your account and the progress stored with it. If you signed in with Apple, it also revokes Kaeru’s access to your Apple ID. Progress stored only on your phone is removed when you delete the app.',
+      body: 'You → Account and backup → Delete account permanently deletes your account and the progress stored with it. If you signed in with Apple, it also revokes Kaeru’s access to your Apple ID. Progress stored only on your phone is removed when you delete the app.',
     },
     {
       heading: 'Children',
