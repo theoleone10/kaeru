@@ -1,0 +1,13 @@
+{"text": "法律上は問題ありませんが、法律に違反しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Says legally fine, then says it breaks the law."}
+{"text": "教育上、子どもにはテレビを一日中見せています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "教育上 implies concern for education; sentence goes against it."}
+{"text": "立場上、私は自由に何でも話せます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "立場上 implies a restriction, not freedom."}
+{"text": "仕事上の理由で、今日は一日中遊んでいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "仕事上 gives a work reason; playing all day does not fit."}
+{"text": "経験上、私は一度もやったことがありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "経験上 draws on experience; none exists."}
+{"text": "健康上、毎日夜遅くまで起きています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "健康上 implies a health reason; staying up late contradicts it."}
+{"text": "宿題上、私は昨日お風呂に入りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsense collocation; 上 does not attach here."}
+{"text": "犬上の理由で、散歩に行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "犬上 is not a real word; unnatural."}
+{"text": "味上、このラーメンはラーメンです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and unnatural use of 上."}
+{"text": "天気上、今日は朝ご飯を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody ties breakfast to the weather with 上."}
+{"text": "経験上、この方法が一番いいと思うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "思うます is a broken polite form."}
+{"text": "立場上、私は意見を言えるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "言えるない is a broken negative."}
+{"text": "法律上の問題で、会社を辞めるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "辞めるました is a broken polite form."}

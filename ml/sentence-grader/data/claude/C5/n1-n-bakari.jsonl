@@ -1,0 +1,10 @@
+{"text":"彼は頭を下げんばかりに、廊下に何度も頼み込んだ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for the location of the action.","source_text":"彼は頭を下げんばかりに、何度も頼み込んだ。"}
+{"text":"彼は私を食べんばかりの勢いに睨みつけた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で to mark the manner of glaring.","source_text":"彼は私を食べんばかりの勢いで睨みつけた。"}
+{"text":"彼は私を食べんばかりの勢いで、怒った目を使ってこちらを見た。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 怒った目を使ってこちらを見た is an unnatural literal translation.","source_text":"彼は私を食べんばかりの勢いで睨みつけた。"}
+{"text":"彼女は声を上げて泣きながら、泣かんばかりに深く頭を下げた。","label":"incorrect","error_type":"meaning","register":"written","note":"んばかり cannot be used when the action (crying) is already happening.","source_text":"彼女は泣かんばかりに、深く頭を下げた。"}
+{"text":"静かな会場は、割れんばかりの小さな拍手に包まれた。","label":"incorrect","error_type":"meaning","register":"written","note":"割れんばかりの denotes thunderous volume and contradicts 静かな and 小さな拍手.","source_text":"会場は割れんばかりの拍手に包まれた。"}
+{"text":"会場の拍手はどんどん大きくならんばかりだった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses んばかり where ばかりだ is needed for continuing change with どんどん.","source_text":"会場は揺れんばかりの大きな拍手に包まれた。"}
+{"text":"会場は揺れんばかりの大きいサイズの拍手に包まれた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 大きいサイズの拍手 is an unnatural collocation; natives say 大きな拍手.","source_text":"会場は揺れんばかりの大きな拍手に包まれた。"}
+{"text":"彼は何度も頼み込まんばかりに、かえって相手に断られてしまった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses んばかりに instead of cause-marking ばかりに (頼み込んだばかりに).","source_text":"彼は頭を下げんばかりに、何度も頼み込んだ。"}
+{"text":"彼女は泣かんばかりに、深く頭を下げましたが、すぐに部屋を出たよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 下げました with casual 出たよ in one sentence.","source_text":"彼女は泣かんばかりに、深く頭を下げた。"}
+{"text":"かれのひごうのしをきいたとき、かれのつまはかなしいできもくるわんばかりだった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Cannot attach で directly to i-adjective かなしい; needs noun かなしみで.","source_text":"かれのひごうのしをきいたとき、かれのつまはかなしみできもくるわんばかりだった。"}

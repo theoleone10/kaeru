@@ -1,0 +1,13 @@
+{"text":"友だちと二人で、一人で映画を見に行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Two together versus alone: contradiction."}
+{"text":"私は一人で、みんなでテニスをしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Alone versus everyone together: contradiction."}
+{"text":"母は一人で、父と二人で買い物に行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"One person alone, yet two together: contradiction."}
+{"text":"先生は一人で、学生三人とお昼を食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Alone contradicts eating with three students."}
+{"text":"全部で百円のりんごを、一つ千円で買いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A total of 100 yen cannot be less than one at 1000."}
+{"text":"このケーキは二つで三百円ですから、一つで九百円です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Two for 300 yen cannot make one cost 900."}
+{"text":"私は一人で百人の友だちと食事をしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Alone, yet with a hundred friends: nobody says this."}
+{"text":"全部で全部の本を読みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant 全部で全部; nobody says this."}
+{"text":"私の家は全部で一つの家です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd statement of a house totalling one house."}
+{"text":"私は毎朝、一人で一人で歩きます。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Repeating 一人で twice is odd."}
+{"text":"全部でいくらですますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ですます is not a valid form."}
+{"text":"週末は一人で映画を見に行ったます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行ったます is a broken polite past."}
+{"text":"このバナナは五本で二百円ですます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ですます is not a valid ending."}

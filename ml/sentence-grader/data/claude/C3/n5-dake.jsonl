@@ -1,0 +1,13 @@
+{"text": "一つだけたくさんください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Just one contradicts a lot."}
+{"text": "日曜日だけ毎日休みです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only Sunday contradicts every day."}
+{"text": "昨日はコーヒーだけ、パンとサラダも食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only coffee contradicts bread and salad."}
+{"text": "友だちだけみんなが来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only friends contradicts everyone came."}
+{"text": "この部屋には一人だけ十人います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only one contradicts ten."}
+{"text": "私は今日、息だけしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd thing to say you only did."}
+{"text": "先生の車の色だけの話だけを私だけが聞きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of だけ."}
+{"text": "私は朝ごはんにごはん一粒だけ食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd absurd situation."}
+{"text": "私の家には、トイレだけ四つあります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd use of only with four toilets."}
+{"text": "今朝はパンだけ食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken polite past."}
+{"text": "日曜日だけ友だちと映画をみるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "みるます is a broken polite form."}
+{"text": "学校には私だけ行きて、友だちは休みでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is not a て form."}
+{"text": "私は日本語だけ話せますが、英語も上手に話せます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only Japanese contradicts speaking English too."}

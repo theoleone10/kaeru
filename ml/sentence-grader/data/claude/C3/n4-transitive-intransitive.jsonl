@@ -1,0 +1,13 @@
+{"text":"雨が窓を開けました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Transitive 開ける needs an agent; rain cannot do it."}
+{"text":"風が電気をつけて、部屋が明るくなった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Wind cannot switch on a light on purpose."}
+{"text":"わざとお皿が割れたので、兄はしかられた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Intransitive 割れる means by itself; わざと needs a doer."}
+{"text":"私は自分で電気が消えて、部屋を出た。","label":"incorrect","error_type":"meaning","register":"casual","note":"Intransitive says it happened by itself; speaker did it."}
+{"text":"だれもさわらなかったのに、弟がドアを開けました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Nobody touched it yet brother opened it: contradiction."}
+{"text":"私は今朝、自分の口を開けて、朝ごはんが入りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd phrasing for simply eating breakfast."}
+{"text":"母は、ドアが閉まる前に、ドアを閉めました。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Closing the door before it closes is pointless."}
+{"text":"私は電気がつくために、電気をつけました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Circular purpose; nobody says this."}
+{"text":"風でドアが開くました、へやに入った。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"開くました is a broken polite form; が is fine."}
+{"text":"私は電気をつけるて、本を読みました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"つけるて is not a て form; を is fine."}
+{"text":"部屋が寒いから、窓を閉めるください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"閉めるください is broken; should be 閉めてください."}
+{"text":"私が手で押したので、ドアは勝手に開いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Intransitive says by itself, but I pushed it."}
+{"text":"目覚まし時計が止まるまで待って、時計を止めます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Waiting for it to stop, then stopping it, is absurd."}

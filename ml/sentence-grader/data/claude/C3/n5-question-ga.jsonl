@@ -1,0 +1,13 @@
+{"text":"何が天気ですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"A weather question word cannot be subject of 天気です this way."}
+{"text":"どこが朝ごはんを食べましたか。","label":"incorrect","error_type":"meaning","register":"polite","note":"A place cannot be the one eating breakfast."}
+{"text":"何が友だちに電話しましたか。","label":"incorrect","error_type":"meaning","register":"polite","note":"A thing cannot make a phone call."}
+{"text":"だれがおいしいですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"People are not described as tasty; wrong kind of subject."}
+{"text":"どれが学校へ行きましたか。","label":"incorrect","error_type":"meaning","register":"casual","note":"A thing does not go to school."}
+{"text":"私が行きますから、だれが行きますか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking who goes after saying I will go: contradiction."}
+{"text":"だれが私の母の友だちの兄の犬の名前ですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain; nobody asks this."}
+{"text":"だれが毎日息をしていますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd question; everyone breathes."}
+{"text":"だれが、いったい、教室に存在しておられるのでございますか。","label":"incorrect","error_type":"unnatural","register":"written","note":"Over-stiff register for a simple question."}
+{"text":"どれが私の体の中の血ですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody asks this; absurd."}
+{"text":"だれが来るますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"来るます is a broken verb form; だれが is fine."}
+{"text":"私が払うます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"払うます is a broken verb form; が is fine."}
+{"text":"教室のうしろに何がいますました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いますました is a doubled broken ending."}

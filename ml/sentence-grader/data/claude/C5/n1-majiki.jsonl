@@ -1,0 +1,11 @@
+{"text":"客の荷物を丁寧に扱うのは宅配員にあるまじき態度だ。","label":"incorrect","error_type":"meaning","register":"written","note":"あるまじき means unacceptable, contradicting careful handling by a delivery worker.","source_text":"客の荷物を乱暴に扱うのは宅配員にあるまじき態度だ。"}
+{"text":"客の荷物に乱暴に扱うのは宅配員にあるまじき態度だ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を to mark the object of 扱う.","source_text":"客の荷物を乱暴に扱うのは宅配員にあるまじき態度だ。"}
+{"text":"安全管理の現場で必ず守るまじき重要な規則でした。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses まじき instead of べき for rules that must be followed.","source_text":"安全管理の現場で決して犯すまじき重大な過失でした。"}
+{"text":"政治家としてあるまじき発言を作った。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal translation; natives say 発言をする, not 発言を作る.","source_text":"せいじかとしてあるまじきはつげんだ。"}
+{"text":"これは法治国家においてあるまじき暴挙だと言えろう。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"言えろう is an invalid volitional conjugation of 言える; should be 言えよう.","source_text":"これは法治国家においてあるまじき暴挙だと言えよう。"}
+{"text":"これは法治国家においてあるまじき公正な判決だと言えよう。","label":"incorrect","error_type":"meaning","register":"written","note":"あるまじき means unacceptable, contradicting a fair ruling in a rule-of-law state.","source_text":"これは法治国家においてあるまじき暴挙だと言えよう。"}
+{"text":"発言を勝手に変えてのは通訳としてあるまじき背信です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses て-form 変えて before のは instead of dictionary form 変える.","source_text":"発言を勝手に変えるのは通訳としてあるまじき背信です。"}
+{"text":"人権に侵害する許すまじき蛮行に非難が集中した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with transitive 侵害する.","source_text":"人権を侵害する許すまじき蛮行に非難が集中した。"}
+{"text":"人権を守る誇るまじき活動に賞賛が集中した。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses まじき instead of べき in 誇るべき活動.","source_text":"人権を侵害する許すまじき蛮行に非難が集中した。"}
+{"text":"安全管理の現場で決して犯すまじき重大な過失でしたが、本当に許されないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite でした with rough casual だろ in one sentence.","source_text":"安全管理の現場で決して犯すまじき重大な過失でした。"}
+{"text":"発言を勝手に変えるのは通訳としてあるまじき背信ですが、マジでひどいね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 背信ですが with casual slang マジでひどいね.","source_text":"発言を勝手に変えるのは通訳としてあるまじき背信です。"}

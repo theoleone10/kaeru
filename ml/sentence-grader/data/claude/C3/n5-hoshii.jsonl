@@ -1,0 +1,13 @@
+{"text": "お腹がいっぱいですから、ご飯がもっとほしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Full contradicts wanting more food."}
+{"text": "私は猫が大きらいなので、猫がほしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hating cats contradicts wanting one."}
+{"text": "お金がなくて困っているので、お金がほしくないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Needing money contradicts not wanting it."}
+{"text": "寒くて凍えそうなので、冷たいかき氷がほしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Freezing contradicts wanting shaved ice."}
+{"text": "夏は暑いので、厚いコートがほしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hot summer contradicts wanting a thick coat."}
+{"text": "のどがかわいたので、水がほしくないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Thirsty contradicts not wanting water."}
+{"text": "私は空気がほしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody says they want air."}
+{"text": "私は妹の友だちの犬の毛がほしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd possessive chain and wish."}
+{"text": "私は今、右の耳だけがほしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd wish."}
+{"text": "私は昨日、三秒だけの時間がほしかったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, unnatural wish."}
+{"text": "私はお金がほしいですが、お金がありいません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ありいません is a broken negative."}
+{"text": "誕生日に何がほしいですか、友だちに聞きるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "聞きるました is a broken verb form."}
+{"text": "子どものとき、大きい犬がほしかったです、毎日さんぽするます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するます is a broken polite form."}

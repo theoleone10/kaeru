@@ -1,0 +1,36 @@
+{"text":"どんな理由があるにせよ、人を傷つけてはいけない。","label":"correct","error_type":null,"register":"written","note":"Whatever the reason, concession."}
+{"text":"昨日行ったにしろ、勉強しました。","label":"incorrect","error_type":"meaning","register":"casual","note":"にしろ concedes a possibility; it is not for a real fact."}
+{"text":"今日は日曜日にしろ、会社は休みです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fixed fact does not take a concessive にしろ."}
+{"text":"疲れたにしろ、眠くなったから寝た。","label":"incorrect","error_type":"meaning","register":"casual","note":"Real situation, not a conceded possibility."}
+{"text":"冬にせよ、とても寒いです。","label":"incorrect","error_type":"meaning","register":"written","note":"A real, fixed condition does not take にせよ."}
+{"text":"試験に合格したにせよ、とても喜んでいる。","label":"incorrect","error_type":"meaning","register":"casual","note":"Real fact, not a concession."}
+{"text":"ここは図書館にしろ、静かにしましょうね。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fixed fact; にしろ concedes a possibility."}
+{"text":"パンにしろ、ごはんにしろ、パンにしろ、毎朝食べている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd repetition of the pattern."}
+{"text":"いずれにせよ、いずれにせよ、いずれにせよ、明日行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repetition."}
+{"text":"朝ごはんにしろ、昼ごはんにしろ、夕ごはんにしろ、全部食べた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd use for a plain list of meals."}
+{"text":"冗談にせよ、そんなことを言うはいけない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"言うはいけない is broken; should be 言ってはいけない."}
+{"text":"先生にせよ、犬にせよ、猫にせよ、みな朝ごはんを食べる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd list with にせよ."}
+{"text":"来るにしろ来ないにしろ、返事をしくてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しくて is a broken te-form."}
+{"text":"どちらにせよ、今週中に終わらせなければならなかい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ならなかい is a broken negative."}
+{"text": "買うにしろ借りるにしろ、よく調べてから決めます。", "label": "correct", "error_type": null, "register": "polite", "note": "Paired にしろ shows research is needed either way."}
+{"text": "忙しいにせよ、一言くらい返信すべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Concedes busyness while stressing a brief reply is needed."}
+{"text": "勝つにせよ負けるにせよ、全力を尽くすつもりだ。", "label": "correct", "error_type": null, "register": "written", "note": "Paired にせよ expresses giving full effort regardless of outcome."}
+{"text": "小さなミスにしろ、すぐ報告しなければなりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus にしろ concedes a small mistake still requires reporting."}
+{"text": "いずれにせよ、計画の見直しは避けられない。", "label": "correct", "error_type": null, "register": "written", "note": "いずれにせよ states that revising the plan is unavoidable regardless."}
+{"text": "電車にしろバスにしろ、朝はいつも混んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Paired noun にしろ states both transit options are crowded."}
+{"text": "賛成にせよ反対にせよ、まず意見を聞くべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Paired にせよ covers both stances before stating a duty."}
+{"text": "辞めるにしろ、引き継ぎはきちんとしてください。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus にしろ concedes quitting while requesting proper handover."}
+{"text": "事実だったにせよ、公表するのは早すぎた。", "label": "correct", "error_type": null, "register": "written", "note": "Past plain form plus にせよ concedes truth yet criticizes timing."}
+{"text": "続けるにせよやめるにせよ、後悔のないようにしたいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Paired にせよ contrasts continuing or quitting with avoiding regret."}
+{"text": "急用だったにしろ、無断で休むのは良くない。", "label": "correct", "error_type": null, "register": "written", "note": "Concedes an urgent errand while criticizing unannounced absence."}
+{"text": "どちらにしろ、新しいパソコンを買う必要があります。", "label": "correct", "error_type": null, "register": "polite", "note": "どちらにしろ indicates buying a new computer is necessary either way."}
+{"text": "仮の予定にせよ、関係者には共有しておくべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus にせよ concedes a tentative plan still needs sharing."}
+{"text": "うまくいかないにしろ、挑戦してみる価値はあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative plain verb plus にしろ concedes failure yet values trying."}
+{"text": "子どもにしろ大人にしろ、十分な睡眠が大切だ。", "label": "correct", "error_type": null, "register": "written", "note": "Paired noun にしろ states sufficient sleep matters for all ages."}
+{"text": "何にせよ、健康を第一に考えてください。", "label": "correct", "error_type": null, "register": "polite", "note": "何にせよ puts health first regardless of the situation."}
+{"text": "新制度を導入するにせよ、事前の説明が欠かせない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus にせよ notes prior explanation is essential."}
+{"text": "雨にしろ晴れにしろ、明日のイベントは開催します。", "label": "correct", "error_type": null, "register": "polite", "note": "Paired にしろ states the event runs regardless of weather."}
+{"text": "国内にせよ海外にせよ、旅行には保険があると安心だ。", "label": "correct", "error_type": null, "register": "written", "note": "Paired にせよ states travel insurance brings peace of mind anywhere."}
+{"text": "多少高いにしろ、丈夫な靴を買ったほうが長く使えます。", "label": "correct", "error_type": null, "register": "polite", "note": "I-adjective plus にしろ concedes higher price for durable shoes."}
+{"text": "誰が担当するにしろ、締め切りだけは守る必要がある。", "label": "correct", "error_type": null, "register": "written", "note": "誰が plus にしろ stresses the deadline holds whoever leads."}
+{"text": "和食にせよ洋食にせよ、野菜を多くとるようにしています。", "label": "correct", "error_type": null, "register": "polite", "note": "Paired にせよ shows eating plenty of vegetables regardless of cuisine."}

@@ -1,0 +1,21 @@
+{"text":"声が出ないので、歌うわけにはいきません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Physical inability, not social or moral reason."}
+{"text":"足が短いから、そんなに速く走るわけにはいかない。","label":"incorrect","error_type":"meaning","register":"casual","note":"わけにはいかない is not about ability."}
+{"text":"今日は天気がいいから、散歩に行くわけにはいかない。","label":"incorrect","error_type":"meaning","register":"casual","note":"A good reason to go cannot block it."}
+{"text":"暇で何もすることがないので、今すぐ帰るわけにはいきません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Having nothing to do is no obligation to stay."}
+{"text":"明日は休みだから、早く起きないわけにはいかない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Day off contradicts having to get up early."}
+{"text":"宝くじに当たったから、家を買うわけにはいかない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Winning money gives no reason for can't very well."}
+{"text":"私の母の姉の夫の友達の誕生日に、行かないわけにはいきません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"毎朝ごはんの前に、地球を一周するわけにはいかない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd situation."}
+{"text":"私は人間なので、毎日人間をやめるわけにはいきません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd template sentence."}
+{"text":"机の上のえんぴつを、えんぴつのままで使うわけにはいかない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd, nobody would say this."}
+{"text":"明日は試験だから、友達と遊ぶに行くわけにはいかない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"遊ぶに行く should be 遊びに行く."}
+{"text":"上司がまだ働いているで、先に帰るわけにはいかない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"働いているで is a broken form."}
+{"text":"約束をしたから、パーティーを行かないわけにはいきません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"パーティーを行く: wrong particle."}
+{"text":"上司が残っているので、先に帰るわけにはいきません。","label":"correct","error_type":null,"register":"polite","note":"Social obligation: can't leave before the boss."}
+{"text":"友達の悪口を聞いて、笑うわけにはいかない。","label":"correct","error_type":null,"register":"casual","note":"Propriety: can't laugh along."}
+{"text":"子どもが熱を出したから、会社に行くわけにはいかない。","label":"correct","error_type":null,"register":"casual","note":"Moral duty to stay with the child."}
+{"text":"借りたお金は、返さないわけにはいかないよ。","label":"correct","error_type":null,"register":"casual","note":"ない form: have to repay."}
+{"text":"社長の話の途中で、席を立つわけにはいきません。","label":"correct","error_type":null,"register":"polite","note":"Etiquette forbids leaving mid-speech."}
+{"text":"約束したのだから、今さらやめるわけにはいかない。","label":"correct","error_type":null,"register":"casual","note":"Promise makes quitting improper."}
+{"text":"私が代表なので、あいさつをしないわけにはいきません。","label":"correct","error_type":null,"register":"polite","note":"ない form: obliged to give a greeting."}
+{"text":"病気の母を置いて、旅行に行くわけにはいかない。","label":"correct","error_type":null,"register":"casual","note":"Moral reason not to travel."}

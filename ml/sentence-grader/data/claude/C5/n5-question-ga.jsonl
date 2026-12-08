@@ -1,0 +1,18 @@
+{"text":"火事が起こった時、彼はぐっすり眠りていました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"眠りて is an invalid て-form of 眠る; should be 眠って.","source_text":"火事が起こった時、彼はぐっすり眠っていました。"}
+{"text":"火事が起こった時で、彼はぐっすり眠っていました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses particle で after 時; time expressions do not take で.","source_text":"火事が起こった時、彼はぐっすり眠っていました。"}
+{"text":"姉はやせているが、私は少し太っているです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to plain verb 太っている; should be 太っています.","source_text":"姉はやせているが、私は少し太っている。"}
+{"text":"姉はやせているが、私は少し体の重さが大きい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing 体の重さが大きい; natives say 太っている.","source_text":"姉はやせているが、私は少し太っている。"}
+{"text":"だれは運転が上手ですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Question word だれ cannot take topic particle は; must use が.","source_text":"彼女の兄は運転が上手だ。"}
+{"text":"彼女の兄は運転が上手なです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Includes な before です on na-adjective 上手; should be 上手です.","source_text":"彼女の兄は運転が上手だ。"}
+{"text":"僕の母さんは料理が上手ですが、父は全然だめなんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with casual なんだよ in one sentence.","source_text":"僕の母さんね、料理が上手なんだよ。"}
+{"text":"二月で雪が多い。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に or には for the month 二月.","source_text":"二月には雪が多い。"}
+{"text":"二月にはたくさんの雪が多い。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Redundantly combines たくさんの with 多い; natives omit たくさんの.","source_text":"二月には雪が多い。"}
+{"text":"喉がカラカラですが、水をもらえるか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with blunt casual もらえるか in one sentence.","source_text":"喉がカラカラだよ。"}
+{"text":"喉がカラカラなだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Inserts な before だよ; should be カラカラだよ.","source_text":"喉がカラカラだよ。"}
+{"text":"川崎へは工場が多い。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses directional particle へ instead of locative に with 多い.","source_text":"川崎には工場が多い。"}
+{"text":"川崎には工場が多いだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だ to i-adjective 多い; i-adjectives never take だ.","source_text":"川崎には工場が多い。"}
+{"text":"彼女は一人旅が恐ろしいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Forms past tense of 恐ろしい with だった; should be 恐ろしかった.","source_text":"彼女は一人旅が恐ろしかった。"}
+{"text":"トムと二人だけで話をするたいのですが。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches たい to dictionary form する; should be したい.","source_text":"トムと二人だけで話をしたいのですが。"}
+{"text":"トムと二人だけで話をしたいのですが、今ちょっと時間あるか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite のですが with rough casual あるか in one sentence.","source_text":"トムと二人だけで話をしたいのですが。"}
+{"text":"なくした鍵がソファーの下であった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for location of existence with あった.","source_text":"なくした鍵がソファーの下にあった。"}
+{"text":"なくした鍵がソファーの下にいた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses animate いた instead of inanimate あった for a key.","source_text":"なくした鍵がソファーの下にあった。"}

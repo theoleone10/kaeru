@@ -1,0 +1,13 @@
+{"text": "料理をするのが嫌いだから、毎日するのが好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Disliking contradicts liking it daily."}
+{"text": "泳ぐのが上手なので、水が怖くて入れません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Skilled swimmer afraid of water contradicts."}
+{"text": "歌うのが下手だから、カラオケで一等賞です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bad at singing contradicts winning."}
+{"text": "朝早く起きるのは簡単ですから、いつも遅刻します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Easy to wake early contradicts being late."}
+{"text": "走るのが好きなので、毎日走りたくありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Liking running contradicts not wanting to."}
+{"text": "日本語を話すのが上手なので、日本人に全然通じません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Skilled speaker not understood contradicts."}
+{"text": "私は水を飲むのが上手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd skill to claim; nobody says this."}
+{"text": "私は目を開けるのが好きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd thing to say you like."}
+{"text": "私は立つのが下手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd claim for a healthy person."}
+{"text": "自分の名前を言うのが上手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd skill to claim."}
+{"text": "歌うのが上手くです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "上手くです is a broken form."}
+{"text": "日本語を話すのが好きですだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですだ is a broken ending."}
+{"text": "絵をかくのが好きですでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですでした is a broken ending."}

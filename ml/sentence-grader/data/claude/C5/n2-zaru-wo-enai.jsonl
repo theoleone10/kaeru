@@ -1,0 +1,11 @@
+{"text":"彼は宝くじに当たったので、喜んで旅行に行かざるをえなかった。","label":"incorrect","error_type":"meaning","register":"written","note":"ざるを得ない implies reluctant compulsion, clashing with gladly going on a trip.","source_text":"彼は金がないために旅行をあきらめざるをえなかった。"}
+{"text":"彼は金がないために旅行があきらめざるをえなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of あきらめる.","source_text":"彼は金がないために旅行をあきらめざるをえなかった。"}
+{"text":"彼は言われたようにせざるをえませんでしたから、とても大変だったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite せざるをえませんでした in the first clause with casual だったよ.","source_text":"彼は言われたようにせざるをえなかった。"}
+{"text":"彼は言わられたようにせざるをえなかった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"言わられた is an invalid passive form of 言う; should be 言われた.","source_text":"彼は言われたようにせざるをえなかった。"}
+{"text":"私たちは、悲しい知らせを聞いて、目から涙を出さざるをえなかった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 目から涙を出す is unnatural; natives say 涙を流す.","source_text":"私たちは、悲しい知らせを聞いて涙を流さざるをえなかった。"}
+{"text":"私たちは、悲しい知らせに聞いて涙を流さざるをえなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を; 知らせを聞く means hearing news, not asking it.","source_text":"私たちは、悲しい知らせを聞いて涙を流さざるをえなかった。"}
+{"text":"彼女は健康が大切なと思わざるをえませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses attributive 大切な before と思う; requires copula 大切だと.","source_text":"彼女は健康が大切だと思わざるをえませんでした。"}
+{"text":"私は彼を同情せざるをえなかった。","label":"incorrect","error_type":"particle","register":"written","note":"同情する takes the particle に for the person, not を.","source_text":"私は彼に同情せざるをえなかった。"}
+{"text":"私は彼に同情の気持ちを与えざるをえなかった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 同情の気持ちを与える is unnatural; natives say 同情する.","source_text":"私は彼に同情せざるをえなかった。"}
+{"text":"車が故障したのに、バスに乗らざるをえなかった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses のに (despite) instead of ので (because) for a logical consequence.","source_text":"車が故障したので、バスに乗らざるをえなかった。"}
+{"text":"車が故障したからさ、バスに乗らざるをえませんでした。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual spoken からさ with formal polite 乗らざるをえませんでした.","source_text":"車が故障したので、バスに乗らざるをえなかった。"}

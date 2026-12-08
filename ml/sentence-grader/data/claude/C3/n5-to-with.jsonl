@@ -1,0 +1,13 @@
+{"text":"私は友だちと二人で、一人で映画を見ました。","label":"incorrect","error_type":"meaning","register":"casual","note":"と says with a friend, but 一人で says alone: contradiction."}
+{"text":"私は一人で、先生と一緒にお昼を食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Alone versus with a teacher: contradiction."}
+{"text":"妹と一人で旅行しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"と means together; 一人で means alone."}
+{"text":"毎日、犬と一人で散歩します。","label":"incorrect","error_type":"meaning","register":"polite","note":"Walking with the dog contradicts being alone."}
+{"text":"みんなと一人で歌いました。","label":"incorrect","error_type":"meaning","register":"casual","note":"With everyone contradicts alone."}
+{"text":"昨日は母と電話で話しましたが、母と一度も話しませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Spoke with mother, then never spoke with her: contradiction."}
+{"text":"私は財布と散歩に行きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A wallet is not a walking companion."}
+{"text":"私は自分と一緒に昼ごはんを食べました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but nobody says they ate with themselves."}
+{"text":"私は毎日、友だちの友だちの友だちの友だちと学校へ行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of friends; nobody would say this."}
+{"text":"冷蔵庫と一緒に映画を見ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A fridge is not a person to watch a movie with."}
+{"text":"先生と日本語を勉強しましたでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しましたでした is a doubled, broken ending."}
+{"text":"昨日、父と買い物に行くました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くました is not a valid past form."}
+{"text":"夏休みに、兄と山へ登るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"登るました is not a valid past form."}

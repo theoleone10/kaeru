@@ -1,0 +1,34 @@
+{"text":"彼女は一度も遅れることなく、毎日通学した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"その店は百年以上、閉まることなく営業している。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"選手は最後まで足を緩めることなくゴールした。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は誰にも頼ることなく、一人で会社を作った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"母は文句を言うことなく、家族を支え続けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"川は絶えることなく、静かに流れている。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼らは眠ることなく、朝まで議論を続けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"私は迷うことなく、右の道を選んだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"教授は原稿を見ることなく、一時間話した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"医師たちは休むことなく、患者の手当てをした。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"村人は争うことなく、水を分け合った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼女は表情を変えることなく、報告を聞いた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"雨は止むことなく、三日間降り続いた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"私たちは諦めることなく、新しい方法を探した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は一度も嘘をつくことなく、商売を続けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"列車は止まることなく、トンネルを抜けた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は振り返ることなく、部屋を出て行った。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"市民は恐れることなく、街の復興に取り組んだ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は他人の力を借りることなく、試験に合格した。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"長い会議は、結論が出ることなく終わった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼女は決して弱音をはくことなく、最後まで戦いました。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point."}
+{"text":"彼はまだ手紙を読むことなく、机に置いている。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく means never doing, not \"not yet\"."}
+{"text":"赤ちゃんはまだ歩くことなく、はいはいをしている。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく is not \"not yet\"."}
+{"text":"私は今日、買い物に行くことなく、あした行きます。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく is not \"not today\"."}
+{"text":"彼はまだ薬を飲むことなく、医者を待っている。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく is not \"not yet\"."}
+{"text":"妹はまだ結婚することなく、仕事を続けている。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく does not mean \"not yet\"."}
+{"text":"その本はまだ売れることなく、倉庫にある。","label":"incorrect","error_type":"meaning","register":"written","note":"ことなく does not mean \"not yet\"."}
+{"text":"彼は靴下をはくことなく、玄関のドアを開けた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd stiff phrasing for a trivial action."}
+{"text":"妹は瞬きをすることなく、冷蔵庫を二回開けた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd situation built from the pattern."}
+{"text":"彼は呼びかけることなく、猫に昼ご飯をあげた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Stiff and odd for an everyday act."}
+{"text":"私は箸を持つことなく、みそ汁を飲み干した。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd, overly stiff for a small thing."}
+{"text":"彼は休むことなく、夜まで働くました。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"働くました is a broken form."}
+{"text":"彼女は決して泣くことなく、笑いて話した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"笑いて is not a て form."}
+{"text":"選手は止まることなく、ゴールへ走ったます。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"走ったます is a broken form."}

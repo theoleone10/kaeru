@@ -1,0 +1,52 @@
+{"text": "計算にかけては、弟はクラスで一番下手だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "にかけては needs praise, not a weakness."}
+{"text": "歌にかけては、私は全く自信がありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Needs a strength; no confidence is a weakness."}
+{"text": "片づけにかけては、私は本当にだめだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Needs praise; this is a weakness."}
+{"text": "水泳にかけては、妹は五メートルも泳げない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Needs a strength, not inability."}
+{"text": "運転にかけては、彼は事故ばかり起こす。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Needs praise; causing accidents is negative."}
+{"text": "この問題にかけては、来週の会議で話し合います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Topic only; needs については."}
+{"text": "息をすることにかけては、私は誰にも負けません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd skill to boast about."}
+{"text": "友達の父の会社の部長の家の犬は走りにかけては一番だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "机は、四本の足で立つことにかけては天才だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: a desk has no talent."}
+{"text": "石は、動かないことにかけては名人だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: a stone can't be an expert."}
+{"text": "釣りにかけては、祖父が一番上手だと思うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "思うます should be 思います."}
+{"text": "彼は将棋にかけては、誰にも負けるない自信がある。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "負けるない should be 負けない."}
+{"text": "暗記にかけては、彼女より早いな人はいない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "早いな人 should be 早い人."}
+{"text": "ゲームにかけては、弟にかなう者はいない。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "接客にかけては、彼女が店で一番です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "品質の高さにかけては、この会社は世界一だ。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "魚釣りにかけては、おじいちゃんはプロ並みだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "記憶力にかけては、少し自信があります。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "絵をかくことにかけては、妹は天才的だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "時計作りにかけては、彼の右に出る職人はいない。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "漢字の知識にかけては、彼は先生以上です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "早食いにかけては、誰にも負けないぞ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "パン作りにかけては、母はこの町で一番の腕です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "安全性にかけては、この車が最も優れている。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "ダンスにかけては、彼女はクラスの誰よりもうまい。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "機械の修理にかけては、田中さんが一番頼りになります。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "人を笑わせることにかけては、彼は名人だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "歴史の研究にかけては、彼女は国内で第一人者だ。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "掃除の速さにかけては、私が家族で一番です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "サッカーにかけては、兄は学校一の選手だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "コーヒーの味にかけては、この店が最高だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "外国語にかけては、林さんほどできる人はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "景色の美しさにかけては、この島に勝る所はない。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "木登りにかけては、猿にも負けないと言われた。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "電車の知識にかけては、息子は専門家のようです。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "交渉にかけては、部長は本当に見事な腕前だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "手術の技術にかけては、彼は高く評価されている。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "花を育てることにかけては、祖母は達人です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "字の美しさにかけては、姉が家族で一番だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "忍耐強さにかけては、僕にも自信がある。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "料理の盛りつけにかけては、夫の方がずっと上手です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "味と香りにかけては、この町の茶は日本一である。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "暗算にかけては、彼は機械より速いくらいだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "書類の整理にかけては、彼に並ぶ社員はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "方言の物まねにかけては、彼が断然うまい。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "雪道の運転にかけては、北国の人は実に巧みだ。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "写真にかけては、彼は賞を取るほどの腕です。", "label": "correct", "error_type": null, "register": "polite", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "歌のうまさにかけては、彼女は歌手以上だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "販売の実績にかけては、彼が社内で群を抜いている。", "label": "correct", "error_type": null, "register": "written", "note": "Skill noun + にかけては, then strong praise or confidence."}
+{"text": "書道にかけては、祖父は町で知らない人がいない。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point."}
+{"text": "計算の速さにかけては、あの子は天才的だ。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point."}
+{"text": "節約にかけては、妻に勝てる人はいません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus にかけては praises a standout skill in saving money."}

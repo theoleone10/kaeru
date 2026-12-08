@@ -1,0 +1,36 @@
+{"text": "新しい仕事を始めるにあたって、もうやめました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にあたって looks ahead to an occasion; quitting already contradicts it."}
+{"text": "手術を行うに際して、終わったあとに説明します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に際して marks the occasion itself; explaining afterwards contradicts."}
+{"text": "結婚するにあたって、離婚の準備をした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Preparing for marriage contradicts preparing for divorce."}
+{"text": "留学するにあたって、帰国してから手続きをした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Preparation for study abroad can't happen after returning."}
+{"text": "入社に際して、すでに入社して十年たちました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に際して marks the moment of joining; ten years later contradicts."}
+{"text": "契約するにあたって、契約を取り消しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cancelling the contract contradicts the occasion of signing."}
+{"text": "朝ご飯を食べるにあたって、手を洗った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but absurdly formal for an everyday meal."}
+{"text": "トイレに行くに際して、友達に声をかけた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but に際して is far too stiff here."}
+{"text": "犬の散歩に際して、くつをはきました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but に際して suits important occasions only."}
+{"text": "お茶を飲むにあたって、コップを用意しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but にあたって is odd for a casual drink."}
+{"text": "新しい事業を始めるにあたって、市場を調べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べるました is a broken past polite."}
+{"text": "入学に際して、書類が提出してください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書類が提出する is wrong; need 書類を提出."}
+{"text": "留学に際して、ビザを申請しいました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "申請しいました is a broken polite past."}
+{"text": "入社に際して、身分証明書をご持参ください。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus に際して for a formal onboarding notice."}
+{"text": "新店舗の開店にあたり、一言ごあいさつ申し上げます。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus にあたり opening a formal launch speech."}
+{"text": "ご宿泊に際して、館内の規則をお読みください。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite notice using に際して at hotel check-in."}
+{"text": "大会の開催にあたり、多くのボランティアが集まった。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus にあたり for preparing a major event."}
+{"text": "退職に際し、皆さまには大変お世話になりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal に際し expressing gratitude upon retirement."}
+{"text": "独立するにあたって、十分な資金を用意した。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary verb plus にあたって for advance preparation."}
+{"text": "応募に際しての注意点をよくご確認ください。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun modifier に際しての in a formal notice."}
+{"text": "本社を移転するにあたり、新住所をご案内します。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus にあたり for a relocation notice."}
+{"text": "この施設を利用するに際して、予約が必要です。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus に際して stating a formal requirement."}
+{"text": "新製品の発売に当たって、安全検査を徹底した。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus に当たって for thorough pre-launch preparation."}
+{"text": "卒業に際して、先生方へ感謝の言葉を述べました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus に際して on the occasion of graduation."}
+{"text": "受験に当たって、持ち物をもう一度確認しましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus に当たって for preparing ahead of exams."}
+{"text": "契約の更新に際し、新しい条件が提示された。", "label": "correct", "error_type": null, "register": "written", "note": "Formal に際し marking the moment of contract renewal."}
+{"text": "研修に参加するに際し、事前登録をお願いします。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus に際し in a training notice."}
+{"text": "論文を書くに当たって、さまざまな資料を調べた。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary verb plus に当たって for research before writing."}
+{"text": "避難に際しては、係員の指示に従ってください。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus に際しては in an official safety announcement."}
+{"text": "新年度の開始に当たり、目標を新たに定めた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus に当たり marking a new fiscal year."}
+{"text": "帰国に際して、これまでの思い出を文章にまとめた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus に際して on the occasion of returning home."}
+{"text": "新しい病院を建てるにあたって、住民と話し合った。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary verb plus にあたって for pre-construction consultation."}
+{"text": "家を購入するにあたって、家族でよく相談しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus にあたって before a major purchase."}
+{"text": "調査にあたっての費用は、すべて大学が負担する。", "label": "correct", "error_type": null, "register": "written", "note": "Noun modifier にあたっての in a formal report."}
+{"text": "制度の変更に当たり、説明会が各地で開かれた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus に当たり ahead of a policy change."}
+{"text": "退会するに際して、手数料は一切かかりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Dictionary verb plus に際して in a formal policy."}

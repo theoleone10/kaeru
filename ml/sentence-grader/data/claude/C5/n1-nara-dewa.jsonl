@@ -1,0 +1,12 @@
+{"text":"保存が利かないという欠点は、家庭料理ならではだ。","label":"incorrect","error_type":"meaning","register":"written","note":"ならでは requires a positive quality, not a negative drawback like 欠点.","source_text":"手作りの温かさは、家庭料理ならではだ。"}
+{"text":"冬の沖縄ならではの穏やかな海に楽しんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を as the object of 楽しむ.","source_text":"冬の沖縄ならではの穏やかな海を楽しんだ。"}
+{"text":"冬の沖縄ならではの穏やかな海を目の中に入れて楽しんだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 海を目の中に入れる is an unnatural literal phrase.","source_text":"冬の沖縄ならではの穏やかな海を楽しんだ。"}
+{"text":"田舎は何かと不便ですが、田舎ならではの良さもたくさんあるぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual あるぜ in one sentence.","source_text":"田舎は何かと不便ですが、田舎ならではの良さもたくさんあります。"}
+{"text":"現場で働く人ならではの不注意なミスで、作業が大きく遅れた。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses ならではの for worker-caused mistakes where による is needed.","source_text":"現場で働く人ならではの意見は、とても貴重だ。"}
+{"text":"現場で働く人ならではの意見は、とても貴重くて参考になった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"貴重くて is an invalid て-form of na-adjective 貴重; use 貴重で.","source_text":"現場で働く人ならではの意見は、とても貴重だ。"}
+{"text":"早朝ならではの澄んだ空気を吸いて、深呼吸した。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"吸いて is an invalid て-form of 吸う; should be 吸って.","source_text":"早朝ならではの澄んだ空気を吸って、深呼吸した。"}
+{"text":"早朝ならではの澄んだ空気を吸って、深呼吸がした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を or no particle before した.","source_text":"早朝ならではの澄んだ空気を吸って、深呼吸した。"}
+{"text":"ここは、山に囲まれた村ならではのひどい交通の不便さだ。","label":"incorrect","error_type":"meaning","register":"written","note":"ならでは requires a positive quality, not severe inconvenience.","source_text":"ここは、山に囲まれた村ならではの静けさだ。"}
+{"text":"ここは、山に囲まれた村ならではの静けさを強く所有している。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 静けさを強く所有している is an unnatural collocation.","source_text":"ここは、山に囲まれた村ならではの静けさだ。"}
+{"text":"手作りの温かさは家庭料理ならではですが、毎日作るのはまじで大変だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with slangy casual まじで and だぜ.","source_text":"手作りの温かさは、家庭料理ならではだ。"}
+{"text":"田舎は何かと不便ですが、田舎ならではの深刻な過疎化の問題もあります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ならではの for a negative issue where 特有の is needed.","source_text":"田舎は何かと不便ですが、田舎ならではの良さもたくさんあります。"}

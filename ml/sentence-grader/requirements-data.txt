@@ -1,0 +1,4 @@
+# Data steps D3/D4 (03_kana.py, 04_corrupt.py) and their tests. Training deps come later in requirements.txt.
+fugashi==1.5.2
+unidic-lite==1.0.8
+pytest==9.2.0

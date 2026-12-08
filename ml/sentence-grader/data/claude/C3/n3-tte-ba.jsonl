@@ -1,0 +1,13 @@
+{"text": "初めて言うけど、私は猫が好きだってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ってば implies repeating; this is the first time."}
+{"text": "今日初めて聞かれたけど、大丈夫だってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ってば needs earlier repetition; asked only once."}
+{"text": "一度も頼んでないけど、手伝ってってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ってば insists after repeating; nothing was asked before."}
+{"text": "初めてお願いするけど、静かにしてってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "First request, yet ってば implies repeated insistence."}
+{"text": "今日はじめて説明するけど、ここは右だってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ってば is for repeated statements, not a first explanation."}
+{"text": "初めて見たけど、これ君の傘だってば。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ってば implies you already said it."}
+{"text": "私の母の姉の友達のお父さんったら、また忘れたよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives before ったら."}
+{"text": "机ったら、四本の脚で立っているよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "ったら exasperation about a desk standing is absurd."}
+{"text": "三角ってば、辺が三つある形だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "ってば for a plain definition; nobody says this."}
+{"text": "水ったら、酸素と水素でできているのだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Exasperated ったら for a science fact is odd."}
+{"text": "早く行きて、もうわかったってば。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きて is not a valid て form; ってば is fine."}
+{"text": "ねえってば、電話を出る！", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "電話を出る should be 電話に出る; ってば is fine."}
+{"text": "お母さんったら、また財布を忘れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "忘れるました is a broken verb; ったら is fine."}

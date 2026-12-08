@@ -1,0 +1,13 @@
+{"text": "来週の旅行は楽しかったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past form for next week's trip."}
+{"text": "明日のテストは難しかったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past form for tomorrow."}
+{"text": "昨日は雨で寒かったので、とても暑かったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cold and very hot contradict."}
+{"text": "あの店のラーメンは安かったので、一杯二万円でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cheap contradicts 20000 yen."}
+{"text": "天気がよくありませんでしたので、きれいな青空でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bad weather contradicts clear blue sky."}
+{"text": "宿題は少なかったので、夜までずっと終わりませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Little homework contradicts never finishing."}
+{"text": "昨日の私の友達の兄の犬の散歩は長かったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "昨日の夜、私の体は人間で、とても大きかったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd statement nobody would say."}
+{"text": "昨日の昨日は、とても暑かったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Day before yesterday said oddly."}
+{"text": "朝ごはんは、ご飯とご飯とご飯で、おいしかったです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd repetition of ご飯."}
+{"text": "昨日の映画は面白かったです、私は友達と見るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るました is a broken verb."}
+{"text": "テストは難しくありませんでしたが、時間が足りないでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "足りないでした is broken."}
+{"text": "今朝は忙しかったです、朝ごはんを食べるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べるない is a broken negative."}

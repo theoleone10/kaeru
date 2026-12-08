@@ -1,0 +1,91 @@
+{"text": "今日はよく晴れて暖かく、天気の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "天気 is an ordinary noun; の至り expresses an utmost feeling."}
+{"text": "ご推薦いただき、少しだけ光栄の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "の至り means utmost degree, contradicting 少しだけ."}
+{"text": "本日の式典にお招きいただき、迷惑の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "の至り is not used for negative feelings like 迷惑 in speeches."}
+{"text": "この店の料理はどれもおいしく、食事の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "食事 is an ordinary noun, not a feeling taking の至り."}
+{"text": "七十歳の父は昨日、若気の至りで車を買った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "若気の至り means youthful folly, impossible for a seventy-year-old yesterday."}
+{"text": "地道に努力して合格したのは、若気の至りだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "若気の至り means youthful folly, not diligent achievement."}
+{"text": "近所のコンビニで箸をもらい、光栄の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Getting convenience store chopsticks is absurdly trivial for 光栄の至り."}
+{"text": "先ほど信号が青になりまして、感激の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "A traffic light turning green is absurdly trivial for 感激の至り."}
+{"text": "私の姉の友達の妹が若気の至りで髪を染めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives makes the sentence unnatural."}
+{"text": "あなたの猫に靴下を見られ、恐縮の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly formal apology for a cat seeing your socks."}
+{"text": "何も考えるずに仕事を辞めたのは、若気の至りです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "考えるずに is a broken verb form; 若気の至り is fine."}
+{"text": "こんな大役を任されるて、本当に光栄の至りです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "任されるて is a broken て-form; 光栄の至り is fine."}
+{"text": "東京を住んでいた頃の無茶は、若気の至りだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "住む takes に, not を; 若気の至り is fine."}
+{"text": "本日、ここにお招きいただき、光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal speech expressing utmost honor at being invited."}
+{"text": "大役をお任せいただき、誠に光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal expression of utmost honor for a major role."}
+{"text": "母校で講演する機会を賜り、光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression of honor for lecturing at alma mater."}
+{"text": "敬愛する先生と共演でき、光栄の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal honor at performing with a respected mentor."}
+{"text": "名誉ある称号を授かり、光栄の至りに存じます。", "label": "correct", "error_type": null, "register": "polite", "note": "Humble formal phrasing for receiving a prestigious title."}
+{"text": "式典の司会を務めさせていただき、光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal honor at serving as ceremony host."}
+{"text": "審査員としてお声がけいただき、光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression of honor for being asked to judge."}
+{"text": "国際会議の議長に選ばれ、光栄の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written expression of honor at being elected chair."}
+{"text": "歴史ある舞台に立てることは、光栄の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written style expressing utmost honor on a historic stage."}
+{"text": "顧問としてお迎えいただき、光栄の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal honor at being welcomed as an advisor."}
+{"text": "多大なるご迷惑をおかけし、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal apology expressing deep regret for causing trouble."}
+{"text": "ご多忙の中ご足労いただき、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite humility thanking someone for coming while busy."}
+{"text": "過分なお褒めの言葉を頂戴し、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal modesty when receiving generous praise."}
+{"text": "私どもの不手際でお待たせし、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal business apology for keeping someone waiting."}
+{"text": "遠方よりお越しいただき、恐縮の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal appreciation for guests traveling from afar."}
+{"text": "立派なお祝いを頂戴し、誠に恐縮の至りに存じます。", "label": "correct", "error_type": null, "register": "polite", "note": "Humble gratitude for receiving a generous celebratory gift."}
+{"text": "急なお願いをご快諾いただき、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite gratitude for accepting an urgent request."}
+{"text": "お時間を頂戴してしまい、誠に恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal apology for taking up someone's time."}
+{"text": "先日はご馳走になり、恐縮の至りでございました。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal thanks after being treated to a meal."}
+{"text": "多忙な先輩に送迎まで頼み、恐縮の至りであった。", "label": "correct", "error_type": null, "register": "written", "note": "Written narrative expressing deep obligation to a senior."}
+{"text": "温かいご声援を賜り、誠に感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal expression of being deeply moved by support."}
+{"text": "卒業生から花束を贈られ、感激の至りでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past expression of deep emotion over a bouquet."}
+{"text": "長年の夢が叶い、ただただ感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal speech expressing deep emotion at achieving a dream."}
+{"text": "心のこもった祝電をいただき、感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal appreciation for a heartfelt congratulatory telegram."}
+{"text": "恩師に再会でき、感激の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal emotion upon reuniting with a former teacher."}
+{"text": "盛大な送別会を開いていただき、感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite speech expressing gratitude for a grand farewell party."}
+{"text": "満場の拍手に包まれ、まさに感激の至りであった。", "label": "correct", "error_type": null, "register": "written", "note": "Written account describing being deeply moved by applause."}
+{"text": "地元の方々に温かく迎えられ、感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal gratitude for a warm welcome from locals."}
+{"text": "髪を緑色に染めたのは、若気の至りだった。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual reflection on dyeing hair green in youthful folly."}
+{"text": "二十歳の頃、若気の至りで全財産を使い果たした。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual admission of reckless spending in youth."}
+{"text": "昔、若気の至りで上司に噛みついたことがある。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual recollection of confronting a boss recklessly."}
+{"text": "あんな無茶な旅をしたのも、今思えば若気の至りだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual reflection on a reckless trip when young."}
+{"text": "学生時代、若気の至りで授業をサボり続けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual admission of skipping college classes in youth."}
+{"text": "若気の至りで背中に派手な刺青を入れてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual regret over getting a flashy tattoo when young."}
+{"text": "当時は若気の至りで、親の忠告を聞かなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual recollection of ignoring parents' advice in youth."}
+{"text": "若い頃の失敗は、すべて若気の至りと笑える。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual reflection laughing off youthful mistakes now."}
+{"text": "大学を中退したのは、今思えば若気の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite reflection on dropping out of university in youth."}
+{"text": "借金して高級車を買ったのは、若気の至りでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite admission of foolishly borrowing for a luxury car."}
+{"text": "若気のいたりとは言え、あの発言は反省している。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual reflection using hiragana のいたり for youthful folly."}
+{"text": "彼が当時起こした騒動は、若気の至りと言えよう。", "label": "correct", "error_type": null, "register": "written", "note": "Written commentary attributing a past incident to youthful folly."}
+{"text": "日頃のご支援に対し、感謝の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal expression of deepest gratitude for ongoing support."}
+{"text": "無事に退院でき、先生方には感謝の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression of deep gratitude to doctors upon discharge."}
+{"text": "多くの方のご協力により成功し、感謝の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written statement expressing deepest gratitude for wide cooperation."}
+{"text": "ご高覧いただければ、幸甚の至りに存じます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal closing expressing great honor if reviewed."}
+{"text": "お力添えを賜れれば、幸甚の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal closing expressing deep appreciation for assistance."}
+{"text": "両社の提携が実現し、誠に慶賀の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal congratulations on realizing a corporate partnership."}
+{"text": "優勝の知らせを受け、歓喜の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal expression of utmost joy at championship news."}
+{"text": "初歩的な誤字に気づかず、赤面の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite idiom expressing utter embarrassment over a basic typo."}
+{"text": "会議で相手の名前を間違え、赤面の至りでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite idiom expressing deep embarrassment over a name mix-up."}
+{"text": "不勉強を露呈してしまい、汗顔の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal idiom expressing deep shame over lack of preparation."}
+{"text": "約束の時刻に遅刻するとは、汗顔の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written self-reproach expressing utter shame over arriving late."}
+{"text": "決勝で惜敗したことは、まさに痛恨の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written statement expressing deepest regret over a narrow defeat."}
+{"text": "貴重な資料を焼失させたことは、痛恨の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal expression of deepest regret over losing valuable records."}
+{"text": "信頼を裏切る結果となり、慚愧の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal idiom expressing deep remorse for betraying trust."}
+{"text": "計画が頓挫したことは、誠に遺憾の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written expression of utmost regret over stalled plans."}
+{"text": "この公園は緑が多く静かで、散歩の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "散歩 is an ordinary noun; の至り requires an utmost feeling."}
+{"text": "表彰式で壇上に立ち、退屈の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "の至り is not used with negative feelings like 退屈 in speeches."}
+{"text": "自分の不注意で事故を起こし、光栄の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "光栄の至り means utmost honor, contradicting causing a careless accident."}
+{"text": "会社が倒産して職を失い、感激の至りである。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "感激の至り expresses joyful emotion, contradicting losing one's job."}
+{"text": "特に嬉しくはありませんが、光栄の至りです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "の至り denotes an utmost feeling, contradicting not feeling particularly glad."}
+{"text": "三歳の息子がおもちゃを壊したのは、若気の至りだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "若気の至り refers to youthful recklessness, not a toddler's behavior."}
+{"text": "道端の犬が尻尾を振ってくれ、光栄の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "A roadside dog wagging its tail is absurdly trivial for 光栄の至り."}
+{"text": "今朝、歯磨き粉を適量出せて、感激の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Squeezing the right amount of toothpaste is absurdly trivial for 感激の至り."}
+{"text": "夜間に音を大きく放出する車両に乗ったのは、若気の至りだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but painfully robotic phrasing for riding a loud vehicle."}
+{"text": "妹の消しゴムを二秒ほど見てしまい、恐縮の至りです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly formal apology for glancing at a sister's eraser."}
+{"text": "会場が狭いくてご不便をおかけし、恐縮の至りです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "狭いくて is a broken て-form of 狭い; 恐縮の至り is fine."}
+{"text": "地図を見るないで雪山に登ったのは、若気の至りだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "見るないで is a broken negative form; 若気の至り is fine."}
+{"text": "憧れの監督の映画から出演できたのは、光栄の至りである。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "出演する takes に, not から; 光栄の至り is fine."}
+{"text": "伝統ある美術館で個展を開けるとは、光栄の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal expression of utmost honor at holding a museum solo exhibition."}
+{"text": "名著の序文を執筆する機会を得て、光栄の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written expression of utmost honor at writing a classic's preface."}
+{"text": "わざわざお見舞いに駆けつけてくださり、恐縮の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal humility thanking someone for hurrying over to visit while ill."}
+{"text": "返信が大変遅くなってしまい、誠に恐縮の至りでございます。", "label": "correct", "error_type": null, "register": "polite", "note": "Very formal business apology for a significantly delayed reply."}
+{"text": "読者の皆様から直筆のお手紙をいただき、感激の至りです。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal gratitude expressing deep emotion over handwritten letters from readers."}
+{"text": "二十年ぶりに故郷の祭りが復活し、感激の至りであった。", "label": "correct", "error_type": null, "register": "written", "note": "Written account expressing deep emotion at a hometown festival's revival."}
+{"text": "高校時代、若気の至りで校長室に押しかけたことがある。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual recollection of barging into the principal's office in youth."}
+{"text": "貯金もなしに起業してしまったのは、若気のいたりです。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite reflection using hiragana のいたり for recklessly starting a business."}
+{"text": "率直なご意見を賜れれば、幸甚の至りに存じます。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal closing expressing utmost appreciation for candid feedback."}
+{"text": "好機を目前にして逃したことは、痛恨の至りである。", "label": "correct", "error_type": null, "register": "written", "note": "Written statement expressing deepest regret over missing a golden chance."}

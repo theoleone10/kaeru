@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sentence grader: per-point corruption rules (task C2, spec §7.3 and §7.4 D4)",
+  "description": "Which code-made errors scripts/04_corrupt.py may apply to a correct sentence for each grammar point. Leaving an operation out means it never applies to that point. Every rule must make the sentence really wrong; a rule whose C4 spot-check error rate is above 10% is turned off.",
+  "type": "object",
+  "required": ["points"],
+  "$defs": {
+    "form": {
+      "enum": [
+        "V-dict", "V-masu", "V-masu-stem", "V-nai", "V-nai-stem", "V-ta", "V-te", "V-teiru",
+        "V-vol", "V-pot", "V-ba", "V-tara", "V-pass", "V-caus",
+        "I-adj", "I-adj-ku", "I-adj-stem", "Na-adj", "Na-adj-na", "Na-adj-da",
+        "N", "N-no", "N-da"
+      ],
+      "description": "A conjugated form, as produced by src/conjugate.py (§7.4.1). V = verb, I-adj / Na-adj = adjectives, N = noun. I-adj-stem is 高 from 高い; Na-adj is the bare stem 静か."
+    },
+    "kana": { "type": "string", "minLength": 1 }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "points": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "connection": {
+            "type": "array", "minItems": 1,
+            "description": "Re-conjugate the word right before (or after) the target from a right form to a wrong one.",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["slot", "from", "to"],
+              "properties": {
+                "slot": { "enum": ["before", "after"] },
+                "from": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/form" }, "description": "Forms that are correct here (what correct sentences contain)." },
+                "to": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/form" }, "description": "Forms that are wrong here. Must not overlap with from." }
+              }
+            }
+          },
+          "particle": {
+            "type": "array", "minItems": 1,
+            "description": "Swap a particle that the target's structure requires.",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["from", "to"],
+              "properties": {
+                "from": { "$ref": "#/$defs/kana", "description": "The required particle." },
+                "to": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/kana" }, "description": "Particles that are wrong in its place." }
+              }
+            }
+          },
+          "register": {
+            "enum": ["casual", "polite", "formal"],
+            "description": "Set only when the point's register is strict: the corruption puts it in a sentence of a clashing style. Leave out when the point works in any style."
+          },
+          "lookalike": {
+            "type": "array", "minItems": 1,
+            "description": "Replace the target with a confusable form that makes the sentence wrong.",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["swap", "with", "error"],
+              "properties": {
+                "swap": { "$ref": "#/$defs/kana", "description": "Text of the target as it appears in correct sentences; must match one of the point's target_forms." },
+                "with": { "$ref": "#/$defs/kana", "description": "Replacement text." },
+                "error": { "enum": ["lookalike", "meaning", "connection", "register"], "description": "lookalike: a real, different grammar point used by mistake. meaning: the replacement doesn't fit the situation. connection: a malformed version of the target (飲んじゃった → 飲んちゃった). register: an honorific/humble or style swap (召し上がる → いただく)." }
+              }
+            }
+          },
+          "drop": {
+            "type": "array", "minItems": 1,
+            "description": "Remove a required piece of the target (error type connection).",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["from", "to"],
+              "properties": {
+                "from": { "$ref": "#/$defs/kana", "description": "The full piece; must match one of the point's target_forms." },
+                "to": { "type": "string", "description": "What's left after the drop (may be empty)." }
+              }
+            }
+          },
+          "note": { "type": "string", "description": "Optional: why an operation is left out, or what to watch in the spot check." }
+        }
+      }
+    }
+  }
+}

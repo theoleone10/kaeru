@@ -1,0 +1,13 @@
+{"text": "私は毎日、ゲームをしたがっています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たがる is for others, not oneself."}
+{"text": "私は新しい車をほしがっています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ほしがる is for others; use ほしい."}
+{"text": "私は今とても寒がっています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "寒がる describes others, not the speaker."}
+{"text": "もっと野菜を食べたがってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Wants cannot be requested."}
+{"text": "いつも私は日本に行きたがっています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Speaker's own wish needs たい."}
+{"text": "私は犬を飼いたがっているので、買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Speaker's own wish with たがる."}
+{"text": "テーブルは水をほしがっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Table has no wants; absurd."}
+{"text": "石は海へ行きたがっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd subject."}
+{"text": "私の兄の友達の妹の猫は魚を食べたがっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "うちの冷蔵庫は電気をほしがっています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd personification."}
+{"text": "弟は昨日、友達と遊ぶて、ゲームをしたがっていました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊ぶて is a broken て form."}
+{"text": "娘は犬をほしがっていますが、お母さんが反対するない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "反対するない is a broken negative."}
+{"text": "娘は犬をほしがっていて、お母さんが反対するない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "反対するない is a broken negative."}

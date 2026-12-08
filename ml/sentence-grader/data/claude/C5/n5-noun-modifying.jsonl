@@ -1,0 +1,12 @@
+{"text":"あなたは彼に雇うことができる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を; transitive 雇う takes を for the person hired.","source_text":"あなたは彼を雇うことができる。"}
+{"text":"あなたは彼を雇うことができるでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches でした directly to plain verb できる; should be できました.","source_text":"あなたは彼を雇うことができる。"}
+{"text":"彼は昼食後まだ読書を始めた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses まだ ('still') with また ('again'); まだ clashes with past 始めた.","source_text":"彼は昼食後また読書を始めた。"}
+{"text":"彼は昼食後また読書が始めた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を; transitive 始める requires を for the object.","source_text":"彼は昼食後また読書を始めた。"}
+{"text":"なんて美しい町なんだろうですか！","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid polite form だろうですか; should be なんでしょう.","source_text":"なんて美しい町なんだろう！"}
+{"text":"なに美しい町なんだろう！","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses なに with なんて; なに cannot modify 美しい to mean 'what a'.","source_text":"なんて美しい町なんだろう！"}
+{"text":"末の娘にはいつもリンゴの3分の1が与える。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses active 与える instead of passive 与えられる, leaving no direct object.","source_text":"末の娘にはいつもリンゴの3分の1が与えられる。"}
+{"text":"彼女は母親をとてもよく似ている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に; 似ている takes に for the person resembled.","source_text":"彼女は母親にとてもよく似ている。"}
+{"text":"彼女は母親にとてもよく似っている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"似っている is an invalid て-form of ichidan 似る; should be 似ている.","source_text":"彼女は母親にとてもよく似ている。"}
+{"text":"いい知らせをあるんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が; existence verb ある requires が, not を.","source_text":"いい知らせがあるんだ。"}
+{"text":"いい知らせがありますが、今すぐ教えるぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual ぜ in one sentence.","source_text":"いい知らせがあるんだ。"}
+{"text":"末の娘にはいつもリンゴの3分の1が与えられますが、ちょっと少ないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 与えられます with rough casual だろ in one sentence.","source_text":"末の娘にはいつもリンゴの3分の1が与えられる。"}

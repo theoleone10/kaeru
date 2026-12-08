@@ -1,0 +1,13 @@
+{"text": "彼は本当に医者であるかのように、白衣で働いている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "He really is a doctor; かのように implies untrue."}
+{"text": "私は実際に先生に叱られたかのように、暗い顔をしている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "It really happened; かのように needs an untrue situation."}
+{"text": "彼女は本当に外国人であるかのように、英語で自己紹介した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "She truly is foreign; as-if does not fit a fact."}
+{"text": "彼は実際に二十歳であるかのように、お酒を頼んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "He is actually twenty; as-if is for non-facts."}
+{"text": "私は本当に歌手であるかのように、毎週コンサートで歌っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker really is a singer; as-if misused."}
+{"text": "父は実際に怒っているかのように、大声で私を叱った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Father really was angry; as-if implies pretence."}
+{"text": "犬はまるで犬であるかのように、庭で走っている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Tautology: dog as if it were a dog."}
+{"text": "私は朝ご飯を食べるかのように、朝ご飯を食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Pointless as-if comparing an act to itself."}
+{"text": "彼は歩くかのように、歩いて駅へ行った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd comparison of walking to walking."}
+{"text": "机は机であるかのように、部屋に置かれている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless as-if; nobody says this."}
+{"text": "彼女はまるで夢を見ているかのように、笑うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "笑うました is a broken verb form; target fine."}
+{"text": "彼は何も知らないかのように、窓を外見ていた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "窓を外見ていた is garbled word order and particles."}
+{"text": "彼女は何も知らないかのように、笑顔で挨拶しった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "挨拶しった is a broken past form; target fine."}

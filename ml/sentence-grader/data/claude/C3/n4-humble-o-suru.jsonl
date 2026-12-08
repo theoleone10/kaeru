@@ -1,0 +1,13 @@
+{"text": "先生は毎日、この本をお読みします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form used for someone else's action."}
+{"text": "お客様が明日、資料をお持ちします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form for a customer's action is wrong."}
+{"text": "私は毎朝、一人で公園をお走りします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Purely personal action, no one to humble toward."}
+{"text": "私は毎朝、シャワーをお浴びいたします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Private action; humble お〜する needs another person."}
+{"text": "社長は私に、新しい仕事をお教えします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form for the president's action."}
+{"text": "お客様はこちらでお待ちいたします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form cannot describe the guest's action."}
+{"text": "私は自分の鞄を自分でお持ちします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Humble form with no one involved is odd."}
+{"text": "私は鏡の中の自分にお話しします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Humbling oneself before one's reflection is absurd."}
+{"text": "私は自分の影にご挨拶いたします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd humble greeting to a shadow."}
+{"text": "私は猫にご連絡いたします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Formal humble contact toward a cat is odd."}
+{"text": "先に飲み物を買うて、お持ちしましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うて is a broken て form."}
+{"text": "資料を作るた、後でお送りします。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "作るた is a broken form."}
+{"text": "明日までに調べるて、ご連絡します。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "調べるて is a broken て form."}

@@ -1,0 +1,13 @@
+{"text":"とても静かに、大きな声で歌いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Quietly contradicts loud voice."}
+{"text":"彼は早く起きたので、学校に遅刻しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Getting up early does not cause being late."}
+{"text":"急いでいるので、駅までゆっくり歩きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Being in a hurry contradicts walking slowly."}
+{"text":"寒いので、窓を大きく開けて、暖かくなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Opening a window does not make a room warmer."}
+{"text":"ご飯がまずかったので、とてもおいしく食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Bad food contradicts eating deliciously."}
+{"text":"電車が遅れたので、会議に早く着きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A delayed train contradicts arriving early."}
+{"text":"私は毎朝、元気に水を体に入れます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Natives say 水を飲む, not put water in the body."}
+{"text":"犬は上手に四つの足を使って歩いています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd to praise a dog for using its legs."}
+{"text":"先生は毎日、丁寧に学校の門の前に立っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"丁寧に does not fit standing; odd."}
+{"text":"彼女は静かに、ご飯を食べるために口を動かしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needlessly stiff phrasing for eating quietly."}
+{"text":"彼は静かに本を読むました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"読むました is a broken verb form; 静かに is fine."}
+{"text":"宿題を早く終わりて、遊びに行きました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"終わりて is not a て form; 早く is fine."}
+{"text":"友だちは毎晩遅く寝るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"寝るました is a broken verb form; 遅く is fine."}

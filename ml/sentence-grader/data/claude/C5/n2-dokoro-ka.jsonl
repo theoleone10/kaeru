@@ -1,0 +1,12 @@
+{"text":"私は怒ってなどおりませんが、それどころじゃないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal おりません with casual じゃないよ in one sentence.","source_text":"私は怒ってなどいない、それどころではない。"}
+{"text":"私は怒りてなどいない、それどころではない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"怒りて is an invalid て-form of 怒る; should be 怒って.","source_text":"私は怒ってなどいない、それどころではない。"}
+{"text":"その祭りは楽しいどころか、食べ物もおいしかったです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses どころか for simple addition where だけでなく is needed.","source_text":"その祭りはつまらないどころではありませんでした。"}
+{"text":"その祭りはつまらないどころか、少し退屈でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"どころか requires an opposite or stronger contrast, not weaker 少し退屈.","source_text":"その祭りはつまらないどころではありませんでした。"}
+{"text":"トムは非を打ちどころがない息子だ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of の in the fixed phrase 非の打ちどころがない.","source_text":"トムは非の打ちどころがない息子だ。"}
+{"text":"トムは非の打ちどころがありません息子だ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses polite ありません directly before noun 息子; plain ない is required.","source_text":"トムは非の打ちどころがない息子だ。"}
+{"text":"ツッコミどころが多いすぎてとまどう。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid すぎる form; drop い from 多い to make 多すぎて.","source_text":"ツッコミどころ多すぎてとまどう。"}
+{"text":"ツッコミどころが多すぎますから、マジでとまどうよ。","label":"incorrect","error_type":"register","register":"casual","note":"Mixes polite ますから with casual slang マジで and plain とまどうよ.","source_text":"ツッコミどころ多すぎてとまどう。"}
+{"text":"集中できて調子がいいので、仕事どころではない。","label":"incorrect","error_type":"meaning","register":"casual","note":"どころではない means unable to work, contradicting 集中できて調子がいい.","source_text":"暑くて仕事どころではない。"}
+{"text":"熱い空気が私の体の周りにたくさんあって、仕事どころではない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal wording; natives simply say 暑くて仕事どころではない.","source_text":"暑くて仕事どころではない。"}
+{"text":"物価は高くなるどころか、税金も高くなった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses どころか for addition with も; だけでなく or ばかりか is needed.","source_text":"物価は安くなるどころか、高くなるばかりだった。"}
+{"text":"物価を安くなるどころか、高くなるばかりだった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が with intransitive 安くなる.","source_text":"物価は安くなるどころか、高くなるばかりだった。"}

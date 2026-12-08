@@ -1,0 +1,13 @@
+{"text": "冷めたうちに、スープを飲んでください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "うちに is before change; it needs 冷めない."}
+{"text": "暗くなったうちに、家へ帰りましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Already dark; うちに needs 暗くならない."}
+{"text": "雨が降り出したうちに、洗濯物を取り込もう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rain already started; うちに wants before it does."}
+{"text": "店が閉まったうちに、買い物に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shop already closed; うちに means before it closes."}
+{"text": "全部忘れたうちに、もう一度勉強しよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Already forgotten; うちに needs 忘れない."}
+{"text": "もう遅くなったうちに、急いで帰りましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Already late; うちに is before it changes."}
+{"text": "地球が回っているうちに、トイレに行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd condition for うちに."}
+{"text": "私の髪が黒いうちに、猫に名前をつけました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Hair colour has no link to naming a cat."}
+{"text": "靴下がきれいなうちに、月へ旅行したいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, unrelated condition."}
+{"text": "歯が全部あるうちに、百回ジャンプしたい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strange pairing of teeth and jumping."}
+{"text": "学生のうちに、たくさん本を読むます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むます is a broken form."}
+{"text": "忘れないうちに、メモを書いで。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "書いで is wrong; should be 書いて."}
+{"text": "雨が降らないうちに、買い物に行くます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くます is a broken form."}

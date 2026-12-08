@@ -1,0 +1,13 @@
+{"text":"十五歳の弟は二十歳の私より年上です。","label":"incorrect","error_type":"meaning","register":"polite","note":"15-year-old cannot be older than a 20-year-old."}
+{"text":"象はねずみより小さいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Elephants are bigger than mice; roles reversed."}
+{"text":"富士山は丘より低いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Mt. Fuji is higher than a hill."}
+{"text":"飛行機は自転車よりずっと遅い。","label":"incorrect","error_type":"meaning","register":"casual","note":"Planes are faster than bicycles; roles reversed."}
+{"text":"日本では、夏は冬より寒い。","label":"incorrect","error_type":"meaning","register":"written","note":"Summer is hotter than winter in Japan."}
+{"text":"砂糖は塩より辛いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Sugar is not spicy or salty; comparison makes no sense."}
+{"text":"私は私より背が高いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Comparing a person with themselves is absurd."}
+{"text":"母の姉の犬は父の兄の猫より大きいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"空は、私の部屋の天井より青いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd comparison nobody would make."}
+{"text":"彼の時計は、私の妹の学校の先生の時計より高いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"この本はあの本より面白いでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"面白いでした is wrong; should be 面白かったです."}
+{"text":"バスは電車より遅いません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"遅いません is not a valid negative."}
+{"text":"弟は私より早く起きるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"起きるました is a broken verb form."}

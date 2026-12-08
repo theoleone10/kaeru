@@ -1,0 +1,13 @@
+{"text": "犬って、昨日雨が降ったよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Topic って needs a comment about the topic; this is unrelated."}
+{"text": "納豆って、私は今朝六時に起きた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Comment has nothing to do with natto."}
+{"text": "山田さんって、駅の電車が止まった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Topic って and comment do not connect."}
+{"text": "カフェって、昨日友達と宿題をした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Topic って raises a theme but the comment ignores it."}
+{"text": "日本語って、明日は雪が降るよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Comment unrelated to the topic."}
+{"text": "京都って、父は先週風邪をひいた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Topic って with an unrelated comment."}
+{"text": "納豆って、納豆って、納豆って何？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless repetition of topic って."}
+{"text": "水って、水って水のことでしょ？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular, repetitive; nobody says this."}
+{"text": "先生が来ないって言ったって聞いたって話だって。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd stack of quotative って."}
+{"text": "彼って、彼って彼のことって聞いたよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsensical chain of って."}
+{"text": "田中さん、明日来られないってです。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ってです is not valid; って is otherwise fine."}
+{"text": "彼は来るないって言ってたよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "来るない is a broken negative; って is fine."}
+{"text": "あの店のラーメン、おいしいくないって言ってたよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "おいしいくない is a broken negative; って is fine."}

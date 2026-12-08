@@ -1,0 +1,13 @@
+{"text": "私は昨日、友達と映画を見たらしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "らしい is not for what you did yourself."}
+{"text": "私は今朝、六時に起きたらしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "らしい can't report your own action."}
+{"text": "このラーメンを食べたら、とてもおいしいらしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You tasted it yourself; らしい is for hearsay."}
+{"text": "窓から見ると、外は雪らしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You see the snow directly; らしい doesn't fit."}
+{"text": "私は毎日、七時にご飯を食べるらしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Your own habit isn't something you merely heard."}
+{"text": "今、私の目の前で猫が寝ているらしいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Seen directly in front of you; らしい doesn't fit."}
+{"text": "ニュースによると、猫は動物らしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious fact reported as hearsay; odd."}
+{"text": "テレビで見たけど、太陽は熱いらしいよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Everyone knows the sun is hot; absurd as news."}
+{"text": "人間は水を飲むらしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious fact presented as a rumour; odd."}
+{"text": "友達の友達の犬の先生は、元気らしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives; nobody says this."}
+{"text": "田中さんは会社を辞めたらしいですが、理由はわかるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "わかるません is broken; should be わかりません."}
+{"text": "あの店は安いらしいから、行ってみるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "みるました is broken; should be みました."}
+{"text": "明日は雪らしいので、早く起きるなければなりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "起きるなければ is broken; should be 起きなければ."}

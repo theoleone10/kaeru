@@ -1,0 +1,13 @@
+{"text": "私は大好きなケーキを、喜んで食べさせられました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Causative-passive means against will, not joy."}
+{"text": "私は自分で行きたくて、旅行に行かされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Chosen action; causative-passive fits only forced ones."}
+{"text": "私は大好きなカレーを毎日食べさせられて、うれしかったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Happy choice contradicts forced meaning."}
+{"text": "私は自分で決めて、先に帰らされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Self-decided action is not forced."}
+{"text": "楽しい歌を、みんなで喜んで歌わされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Joyful willing action is not forced."}
+{"text": "私は大好きなピアノを、自分から進んで弾かされました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Voluntary action cannot be forced."}
+{"text": "私は部長に、息をさせられました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd thing to be forced to do."}
+{"text": "私は母の姉の友達の弟に、駅まで歩かされました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "私は毎日、太陽に歩かされています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd doer."}
+{"text": "私は昨日、先生に、自分の鼻を見させられました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd command."}
+{"text": "子どものとき、嫌いな野菜を食べさせられた、でも泣きた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泣きた is a broken past."}
+{"text": "昨日、駅で一時間も待たされて、とても疲れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "疲れるました is a broken form."}
+{"text": "先生に、毎日、作文を書かされて、宿題をしりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しりました is a broken form."}

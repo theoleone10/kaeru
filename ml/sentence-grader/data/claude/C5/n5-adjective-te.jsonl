@@ -1,0 +1,10 @@
+{"text":"そのホールはとても広くて、100人も収容できませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses くて to link contradictory ideas where が or のに is needed.","source_text":"そのホールはとても広く、1000人以上も収容できるほどだった。"}
+{"text":"そのホールはとても広くて、1000人以上も収容できるです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to dictionary-form verb できる; should be 収容できます.","source_text":"そのホールはとても広く、1000人以上も収容できるほどだった。"}
+{"text":"彼女はお金持ちで、織田家と関係をあるんです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が before ある in 関係がある.","source_text":"彼女は織田家と関係があるんです。"}
+{"text":"彼女はきれいで優しいですし、織田家と関係があるんだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですし with rough casual んだろ in one sentence.","source_text":"彼女は織田家と関係があるんです。"}
+{"text":"バナナは黄色で、長い形を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation 長い形を持っています is unnatural; natives say 長い形をしています.","source_text":"バナナは黄色です。"}
+{"text":"バナナは黄色くておいしくて、私は嫌いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Links positive おいしくて with negative 嫌いです using くて instead of が.","source_text":"バナナは黄色です。"}
+{"text":"私は利口で綺麗な人になりたいですが、あまり頭がいくないです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いくない is an invalid negative of いい; should be よくない.","source_text":"私は利口であるよりも綺麗な方がいいわ。"}
+{"text":"私は利口であるよりも綺麗でなりたいわ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses adjective て-form 綺麗で before なる where adverbial 綺麗に is required.","source_text":"私は利口であるよりも綺麗な方がいいわ。"}
+{"text":"彼女ははっきりとした口調で、わかりやすくて話します。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses adjective て-form わかりやすくて before 話す where adverbial わかりやすく is needed.","source_text":"彼女ははっきりとした口調で話すのがわかりやすい。"}
+{"text":"彼女ははっきりとした口調に話して、説明もわかりやすくて、とても親切です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the manner of speaking in 口調で話す.","source_text":"彼女ははっきりとした口調で話すのがわかりやすい。"}

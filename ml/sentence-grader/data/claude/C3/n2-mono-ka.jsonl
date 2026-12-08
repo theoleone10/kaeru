@@ -1,0 +1,13 @@
+{"text": "はい、明日の会議には必ず出るもんか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんか denies; it cannot confirm or agree."}
+{"text": "うん、いいよ、一緒に行くもんか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんか is a refusal, not agreement."}
+{"text": "もちろん、君の頼みなら喜んで引き受けるものか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものか cannot express willing acceptance."}
+{"text": "そうだね、その案には賛成するものか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものか denies, so it cannot state agreement."}
+{"text": "ありがとう、プレゼントは大切にするもんか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reads as refusal; cannot promise something kindly."}
+{"text": "あなたは明日、学校へ行くもんか？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんか is not a real question."}
+{"text": "私の母の姉の友達の話なんか、聞くもんか。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "朝ご飯にパンを食べるもんか。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strong denial over a trivial matter."}
+{"text": "息なんか、するもんか。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd vow."}
+{"text": "歯を磨くもんか、と毎朝静かに考えた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd emotional denial in a calm routine."}
+{"text": "あんな店で、二度と食べるものか、と私は言ったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "言ったです is a wrong verb ending."}
+{"text": "こんな試合で、負けるもんか、がんばるします。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "がんばるします is a broken verb phrase."}
+{"text": "あいつの話なんか、聞くもんか、と彼は怒るていた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "怒るていた is a broken form."}

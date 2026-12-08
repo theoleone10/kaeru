@@ -1,0 +1,13 @@
+{"text":"私はそれをたくさんあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with intransitive verb あります.","source_text":"それを使います。"}
+{"text":"図書館に面白い本がいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses います for a non-living object (本); must use あります.","source_text":"面白いように思います。"}
+{"text":"図書館には面白いの本があります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Adds invalid の after i-adjective 面白い; should be 面白い本.","source_text":"面白いように思います。"}
+{"text":"弟はボストンにあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses あります for a living person (弟); must use います.","source_text":"弟はボストンに住んでいます。"}
+{"text":"ボストンで弟がいます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for the location of existence.","source_text":"弟はボストンに住んでいます。"}
+{"text":"宿題をするために時間がいます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses います (exist) with いります (need) for non-living 時間.","source_text":"宿題はどれくらいはかどっていますか。"}
+{"text":"今日は宿題がたくさんありますが、明日までに終わらないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual だろ in one sentence.","source_text":"宿題はどれくらいはかどっていますか。"}
+{"text":"今、病院に医者がありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses ありません for a living person (医者); must use いません.","source_text":"私は自分の医者をほとんど信頼していません。"}
+{"text":"この病院には親切の医者がいません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses の instead of な for na-adjective 親切; should be 親切な医者.","source_text":"私は自分の医者をほとんど信頼していません。"}
+{"text":"玄関に人間が一人います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but calling a visitor 人間 sounds unnatural; use 人.","source_text":"あなたに是非お会いしたいという人が玄関に来ています。"}
+{"text":"玄関へ人がいます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses direction particle へ instead of location particle に.","source_text":"あなたに是非お会いしたいという人が玄関に来ています。"}
+{"text":"ステーキを作るために肉がいます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses います (exist) with いります (need) for non-living 肉.","source_text":"ステーキの焼き具合はどうなさいますか。"}
+{"text":"冷蔵庫にステーキがありますが、まだ食べてないぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual ぜ in one sentence.","source_text":"ステーキの焼き具合はどうなさいますか。"}

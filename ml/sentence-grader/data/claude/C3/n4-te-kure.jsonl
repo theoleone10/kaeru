@@ -1,0 +1,13 @@
+{"text":"社長、これにサインしてくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Blunt くれ to a company president is rude."}
+{"text":"先生、もう少し待ってくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Blunt くれ to a teacher is wrong."}
+{"text":"部長、資料を見てくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Subordinate cannot order a boss with くれ."}
+{"text":"昨日、窓を開けてくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"A request cannot refer to yesterday."}
+{"text":"俺が君の荷物を持ってくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker is the doer; cannot request."}
+{"text":"去年、ここに来てくれ。","label":"incorrect","error_type":"meaning","register":"casual","note":"A request cannot refer to last year."}
+{"text":"私の兄の友だちのお父さん、車で送ってくれ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"空を飛んでくれ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd request."}
+{"text":"地球、止まってくれ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd request."}
+{"text":"机、宿題をしてくれ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Asking a desk to do homework."}
+{"text":"重いいから、ちょっと持ってくれ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"重いい is a broken adjective."}
+{"text":"俺は忙しいくて、これを片付けてくれ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"忙しいくて is a broken form."}
+{"text":"頼むから、静かにしてくれ、頭が痛いだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"痛いだ is ungrammatical."}

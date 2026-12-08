@@ -1,0 +1,6 @@
+{"text":"突然の地震の発生にあたり、多くの建物が倒れた。","label":"incorrect","error_type":"meaning","register":"written","note":"にあたり is for planned occasions, not sudden disasters causing unintended results.","source_text":"大会の開催にあたり、多くのボランティアが集まった。"}
+{"text":"大会の開催にあたり、多くのボランティアを集まった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with intransitive verb 集まった.","source_text":"大会の開催にあたり、多くのボランティアが集まった。"}
+{"text":"契約の更新に際し、新しい条件が提示されましたが、それは納得できないんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal に際し and polite 提示されました with casual 納得できないんだよ.","source_text":"契約の更新に際し、新しい条件が提示された。"}
+{"text":"提示された新しい条件に際し、多くの社員が反対した。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に際し instead of に対し; opposing terms requires に対して, not an occasion marker.","source_text":"契約の更新に際し、新しい条件が提示された。"}
+{"text":"我々は決定にあたって偏見に左右されべきではない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Missing る before べき; ichidan 左右される requires dictionary form 左右されるべき.","source_text":"我々は決定にあたって偏見に左右されるべきではない。"}
+{"text":"我々は決定にあたって、偏見を使って結論を作るべきではない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 偏見を使う and 結論を作る are unnatural collocations; natives say 結論を出す.","source_text":"我々は決定にあたって偏見に左右されるべきではない。"}

@@ -1,0 +1,13 @@
+{"text":"このりんごは食べやすいので、一つ五十円です。","label":"incorrect","error_type":"meaning","register":"polite","note":"やすい is easy, not cheap."}
+{"text":"この店の本は買いやすいので、一冊三百円です。","label":"incorrect","error_type":"meaning","register":"polite","note":"やすい does not mean cheap here."}
+{"text":"この歌は歌いにくいので、子どもでもすぐ歌えます。","label":"incorrect","error_type":"meaning","register":"polite","note":"にくい means hard; the result contradicts."}
+{"text":"このペンは書きにくいので、毎日使いたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"にくい is hard, but the reason is positive."}
+{"text":"この説明書は読みやすいので、だれもわかりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"やすい is easy; result contradicts."}
+{"text":"この石はとても食べやすいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"天井はとても歩きやすい場所です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"月はとても行きやすい場所です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"太陽は近づきやすい星です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"この靴は歩きにくいですが、きれいくて好きです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいくて is a broken form."}
+{"text":"先生の説明はわかりやすいので、みんな問題をとくました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"とくました is not a valid form."}
+{"text":"このペンは書きやすくて、ノートに字を書くます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"書くます is a broken form."}
+{"text":"地図が読みやすいので、道にまよってしまいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"やすい is easy; result contradicts."}

@@ -1,0 +1,13 @@
+{"text":"よく考えたうえで、思わずその申し出を断った。","label":"incorrect","error_type":"meaning","register":"written","note":"思わず means unintentionally; clashes with careful thought."}
+{"text":"彼は去年と違って、相変わらず無口になった。","label":"incorrect","error_type":"meaning","register":"written","note":"相変わらず means unchanged; 'became' contradicts."}
+{"text":"計画を立てて、知らず知らず毎日勉強を続けた。","label":"incorrect","error_type":"meaning","register":"written","note":"知らず知らず means unconsciously, not planned."}
+{"text":"彼女は一言も言わず、ありがとうと笑って帰った。","label":"incorrect","error_type":"meaning","register":"written","note":"ず says nothing was said, but she spoke."}
+{"text":"何も食べず、昼ご飯をたくさん食べて仕事に戻った。","label":"incorrect","error_type":"meaning","register":"written","note":"ず says no eating, then says ate a lot."}
+{"text":"一度も会わず、昨日も彼女と三時間話した。","label":"incorrect","error_type":"meaning","register":"written","note":"ず negates meeting, but they spoke."}
+{"text":"ねえ、今日は宿題をせず、ゲームしようよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Written ず is too stiff for a chat with friends."}
+{"text":"ママ、今日はお腹がすかず、ご飯いらないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"A child would say すいてなくて, not ず."}
+{"text":"私の姉の友達の兄の犬の名前を知らず、何も言えなかった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd chain of possessives."}
+{"text":"魚は水の中で泳がず、毎日走って学校へ行く。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd situation."}
+{"text":"誰にも知らせず、一人で旅行に行ったでした。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"行ったでした is wrong; ず is fine."}
+{"text":"彼女は挨拶もせず、が部屋に入ってきた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Stray が after the comma; ず is fine."}
+{"text":"何も言わず、部屋を出るた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"出るた is a broken form; ず is fine."}

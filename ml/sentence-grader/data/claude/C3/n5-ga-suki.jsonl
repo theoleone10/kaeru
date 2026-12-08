@@ -1,0 +1,13 @@
+{"text":"私は納豆がきらいですから、毎日たくさん食べます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Disliking natto contradicts eating a lot every day."}
+{"text":"兄は泳ぎが下手ですから、水泳大会で一番でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Bad at swimming contradicts winning the race."}
+{"text":"私は日本語がわかりませんから、先生の話がよくわかりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Not understanding Japanese contradicts understanding the talk."}
+{"text":"私は猫が大好きですから、猫に近づきたくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Loving cats contradicts not wanting to approach them."}
+{"text":"田中さんは料理が上手なので、いつも料理を失敗します。","label":"incorrect","error_type":"meaning","register":"polite","note":"Good at cooking contradicts always failing."}
+{"text":"私は雨が大好きですから、雨の日はいつも悲しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Loving rain contradicts being sad on rainy days."}
+{"text":"私は母の友だちの犬のおもちゃが好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"私は雨の日の朝の公園のベンチの上が大好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurdly long chain of nouns before が."}
+{"text":"彼は呼吸が上手です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody praises someone as good at breathing."}
+{"text":"妹は空気がとても好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Liking air as a thing is odd for a native."}
+{"text":"私は猫が好きですから、毎日ごはんをあげるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あげるます is a broken verb form; が is fine."}
+{"text":"兄はサッカーが上手で、毎日練習しますた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"しますた is a broken past polite."}
+{"text":"母は英語がわかりますが、フランス語は話せるません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話せるません is a broken negative."}

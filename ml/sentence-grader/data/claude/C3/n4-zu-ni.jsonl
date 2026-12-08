@@ -1,0 +1,13 @@
+{"text": "何も食べずに、ご飯を三杯食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without eating contradicts eating three bowls."}
+{"text": "一度も寝ずに、ぐっすり眠りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without sleeping contradicts sleeping soundly."}
+{"text": "辞書を使わずに、辞書で調べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without a dictionary contradicts using one."}
+{"text": "彼は練習せずに、毎日練習して上手になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Without practising contradicts practising daily."}
+{"text": "水を飲まずに、冷たい水をごくごく飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Without drinking water contradicts gulping water."}
+{"text": "切符を買わずに、駅で切符を買って乗った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Without buying a ticket contradicts buying one."}
+{"text": "私は息をせずに、毎日仕事をしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Working daily without breathing is absurd."}
+{"text": "社長は服を着ずに、会議で発表をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation for a template sentence."}
+{"text": "彼女は目を使わずに、毎朝ニュースを見ている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Watching news without using eyes is odd."}
+{"text": "母は歩かずに、ゆっくり足で駅まで行った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Going 'by foot' without walking is odd."}
+{"text": "傘を持たずに出かけたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出かけたでした is broken; ずに is fine."}
+{"text": "友達に連絡せずに、旅行へ行たいました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行たいました is broken; ずに is fine."}
+{"text": "さよならも言わずに、友達は帰るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "帰るました is broken; ずに is fine."}

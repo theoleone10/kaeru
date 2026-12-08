@@ -1,0 +1,13 @@
+{"text":"危うく試験に合格するところだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うく宝くじで百万円当たるところだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うく先生に褒められるところでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うく旅行に行けるところだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うく友達ができるところでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うく試合に勝つところだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"危うく expects a bad near-miss; a good event does not fit."}
+{"text":"危うくトイレの水を飲むところだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"もう少しで私は私の妹の友達の犬の名前を忘れるところだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"危うく自分の影を踏むところでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd or needlessly chained."}
+{"text":"危うく空気を食べるところだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"もう少しで電車を乗り遅れるところだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken particle or verb form elsewhere; target is fine."}
+{"text":"危うく雨に濡れるれるところでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken particle or verb form elsewhere; target is fine."}
+{"text":"もう少しで飲み物をこぼしるところだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken particle or verb form elsewhere; target is fine."}

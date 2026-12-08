@@ -1,0 +1,13 @@
+{"text":"今、雨が降っていました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past ていました clashes with 今."}
+{"text":"昨日の夜、私はずっとテレビを見ています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present progressive with yesterday."}
+{"text":"先週、田中さんは公園で走っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present progressive with last week."}
+{"text":"先月、母は毎日料理をしています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present ています clashes with last month."}
+{"text":"昨日の朝、兄は今シャワーを浴びています。","label":"incorrect","error_type":"meaning","register":"polite","note":"昨日 and 今 contradict each other."}
+{"text":"去年の夏、私たちは海で泳いでいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present progressive with last summer."}
+{"text":"今、私の足は自分で朝ご飯を食べています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd: feet eating breakfast."}
+{"text":"今、私の友達の姉の夫の犬の飼い主の弟が走っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"私は今、日本語の教科書の中の本の言葉を読んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd redundant chain."}
+{"text":"今、私は椅子に座って、座っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant repetition nobody says."}
+{"text":"今、子どもたちは公園で早くで走っています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"早くで is a broken adverb; ています fine."}
+{"text":"弟は今、部屋に宿題をしています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: 部屋で, not 部屋に."}
+{"text":"今、私は友達に会いて、話しています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いて is not a て form."}

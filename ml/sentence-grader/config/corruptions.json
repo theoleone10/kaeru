@@ -1,0 +1,6967 @@
+{
+  "$schema": "./corruptions.schema.json",
+  "points": {
+    "n5-desu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku"
+          ]
+        }
+      ],
+      "register": "polite"
+    },
+    "n5-wa-topic": {
+      "note": "No safe op. は→が is usually still grammatical, は→を is fine with object topics (肉は食べません → 肉を食べません), and the target は is a single kana that also sits inside では/には."
+    },
+    "n5-ka-question": {
+      "note": "No safe op. Stem + か is often a real sentence (休みか。 'a day off, huh'), dropping か leaves a valid statement, and most questions end in です + か, where there is no verb form to change."
+    },
+    "n5-kore-sore-are": {
+      "lookalike": [
+        {
+          "swap": "これ",
+          "with": "この",
+          "error": "lookalike"
+        },
+        {
+          "swap": "それ",
+          "with": "その",
+          "error": "lookalike"
+        },
+        {
+          "swap": "あれ",
+          "with": "あの",
+          "error": "lookalike"
+        }
+      ],
+      "note": "どれ→どの left out: どれくらい → どのくらい is correct. Watch compounds (これから, それから become このから, そのから: wrong, but for a different reason)."
+    },
+    "n5-no-possessive": {
+      "note": "No safe op. Dropping の often leaves a valid compound (日本語の先生 → 日本語先生), and the target の also matches every nominalizer and sentence-final の."
+    },
+    "n5-kono-sono-ano": {
+      "lookalike": [
+        {
+          "swap": "この",
+          "with": "これ",
+          "error": "lookalike"
+        },
+        {
+          "swap": "その",
+          "with": "それ",
+          "error": "lookalike"
+        }
+      ],
+      "note": "あの left out (the filler あの、 → あれ、 is a valid exclamation); どの left out (どのくらい → どれくらい is correct)."
+    },
+    "n5-name-suffixes": {
+      "note": "No safe op. Which suffix fits depends on who the person is, which the sentence rarely shows, and さん sits inside ordinary words (たくさん, お母さん)."
+    },
+    "n5-koko-soko-asoko": {
+      "note": "No safe op. ここ→これ and どこ→どれ usually stay grammatical (これは図書館です). The real errors (あこ, a missing particle) need an insertion or a misspelling, which no op does."
+    },
+    "n5-mo": {
+      "note": "No safe op. The real errors (私はも, も at the end) need an insertion. も→は stays grammatical."
+    },
+    "n5-ja-arimasen": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "register": "polite",
+      "note": "N-no left out of 'to': 先生のじゃありません ('not the teacher's') is correct."
+    },
+    "n5-deshita": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "register": "polite",
+      "lookalike": [],
+      "note": "高かったです → 高いでした is on n5-i-adj-past (the swap text has to match that point's target)."
+    },
+    "n5-i-adjectives": {
+      "lookalike": [
+        {
+          "swap": "よくない",
+          "with": "いくない",
+          "error": "connection"
+        },
+        {
+          "swap": "くありません",
+          "with": "いじゃありません",
+          "error": "connection"
+        }
+      ],
+      "note": "くない → いじゃない left out: 高いじゃない(ですか) is a valid rhetorical question. Watch くありません → いじゃありません before か (高いじゃありませんか, old-fashioned but grammatical)."
+    },
+    "n5-na-adjectives": {
+      "drop": [
+        {
+          "from": "静かな",
+          "to": "静か"
+        },
+        {
+          "from": "有名な",
+          "to": "有名"
+        },
+        {
+          "from": "きれいな",
+          "to": "きれい"
+        },
+        {
+          "from": "便利な",
+          "to": "便利"
+        },
+        {
+          "from": "元気な",
+          "to": "元気"
+        }
+      ],
+      "note": "Literal words only: a generic drop of な would mostly hit ない, みんな or など, because the target な matches them too."
+    },
+    "n5-i-adj-past": {
+      "lookalike": [
+        {
+          "swap": "かったです",
+          "with": "いでした",
+          "error": "connection"
+        },
+        {
+          "swap": "かったです",
+          "with": "かったでした",
+          "error": "connection"
+        }
+      ],
+      "note": "Watch わかったです (→ わいでした): wrong, but not an adjective error."
+    },
+    "n5-no-one": {
+      "drop": [
+        {
+          "from": "なの",
+          "to": "の"
+        }
+      ],
+      "note": "Watch: なの also appears in なので/なのに after nouns (雨なので → 雨ので, still wrong) and in みんなの (→ みんの, wrong for another reason)."
+    },
+    "n5-ne": {
+      "note": "No safe op. ね→よ stays grammatical. A stem + ね can read as dialect, and most sentences end in です + ね, where there is no verb form to change."
+    },
+    "n5-yo": {
+      "note": "No safe op. よ→ね stays grammatical, and an ichidan stem + よ is the literary imperative (見よ), so a connection rule is unsafe."
+    },
+    "n5-masu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "帰ります",
+          "to": "帰ます"
+        },
+        {
+          "from": "入ります",
+          "to": "入ます"
+        }
+      ],
+      "register": "polite",
+      "note": "V-te left out of 'to': 行ってます is the spoken form of 行っています."
+    },
+    "n5-masen": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "帰りません",
+          "to": "帰ません"
+        },
+        {
+          "from": "入りません",
+          "to": "入ません"
+        }
+      ],
+      "register": "polite",
+      "note": "Watch すみません: the connection rule makes すむません, which is wrong, but it isn't a learner error."
+    },
+    "n5-wo": {
+      "particle": [
+        {
+          "from": "を",
+          "to": [
+            "へ"
+          ]
+        }
+      ],
+      "note": "を→が/に/で left out: 彼を待つ → 彼が待つ, 水を飲みたい → 水が飲みたい, 手紙を書く → 手紙に書く are all correct. Watch path を (外を出る → 外へ出る is borderline)."
+    },
+    "n5-o-kudasai": {
+      "particle": [
+        {
+          "from": "を",
+          "to": [
+            "が"
+          ]
+        }
+      ],
+      "note": "を→で left out (現金でください is correct); dropping を is normal casual speech (水ください)."
+    },
+    "n5-ni-time": {
+      "note": "No safe op. に→で is the real error, but the target matches every に, and 七時で終わる, ここで書いて, ここで座って are correct. Too close to 10% to risk."
+    },
+    "n5-e-ni-destination": {
+      "particle": [
+        {
+          "from": "へ",
+          "to": [
+            "を",
+            "で"
+          ]
+        }
+      ],
+      "note": "Only へ is swapped; に is shared with too many other uses. Watch 前へ進む → 前を進む (grammatical)."
+    },
+    "n5-wo-motion": {
+      "note": "No safe op. Positives match every を, so を→に hits object を (手紙を書く → 手紙に書く is correct). The n5-wo rule already covers を→へ."
+    },
+    "n5-de-place": {
+      "particle": [
+        {
+          "from": "で",
+          "to": [
+            "に"
+          ]
+        }
+      ],
+      "note": "Spot check: this stays grammatical with placement or existence verbs (ここで座る → ここに座る, 東京で生まれた → 東京に生まれた) and with end times (五時で終わる → 五時に終わる)."
+    },
+    "n5-mashita": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "帰りました",
+          "to": "帰ました"
+        }
+      ],
+      "register": "polite",
+      "lookalike": [
+        {
+          "swap": "ませんでした",
+          "with": "ませんました",
+          "error": "connection"
+        }
+      ]
+    },
+    "n5-to-and": {
+      "note": "No safe op. と→や stays grammatical, and N + だと is a valid conditional. The real errors (joining verbs or adjectives with と) need an insertion."
+    },
+    "n5-ya-nado": {
+      "note": "No safe op. や→と stays grammatical (it only loses the 'for example' sense)."
+    },
+    "n5-to-with": {
+      "particle": [
+        {
+          "from": "と",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "と→で left out (家族で, みんなで are correct). Watch ありがとうと言う → ありがとうを言う (borderline)."
+    },
+    "n5-de-means": {
+      "particle": [
+        {
+          "from": "で",
+          "to": [
+            "と"
+          ]
+        }
+      ],
+      "note": "Spot check: group で stays grammatical with と (一人で, 二人で, みんなで, 家族で → 一人と, みんなと ...). If over 10%, turn this off."
+    },
+    "n5-de-total": {
+      "note": "No safe op. Positives match every で; で→に is already on n5-de-place, and で→と is fine after a group (みんなと)."
+    },
+    "n5-ni-target": {
+      "particle": [
+        {
+          "from": "に",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "Spot check: some verbs take either (子どもに教える / 子どもを教える, 友だちに紹介する / 友だちを紹介する)."
+    },
+    "n5-kara-made": {
+      "note": "No safe op. から→に gives 日本に来ました (correct), まで→に gives 五時に働きました (correct), and N + だから is a valid 'because'."
+    },
+    "n5-ga-arimasu-imasu": {
+      "particle": [
+        {
+          "from": "が",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "がいます",
+          "with": "があります",
+          "error": "meaning"
+        },
+        {
+          "swap": "があります",
+          "with": "がいます",
+          "error": "meaning"
+        }
+      ],
+      "note": "に→で left out: に right before あります turns into the formal copula であります. います→あります left out (ています → てあります is a real pattern). Watch 子どもがあります (old-fashioned but heard)."
+    },
+    "n5-ga-suki": {
+      "particle": [
+        {
+          "from": "が",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "Spot check: positives match every が, and が→を stays grammatical with potential verbs and たい (日本語が話せる → 日本語を話せる, 水が飲みたい → 水を飲みたい). 〜を好き is also heard. The highest-risk particle rule."
+    },
+    "n5-question-ga": {
+      "note": "No safe op. が→は is only wrong after a question word, and the particle op can't be limited to that. Wanted: だれが → だれは as a literal swap with error type particle."
+    },
+    "n5-ga-subject": {
+      "note": "No safe op. が→は usually stays grammatical; whether が is required depends on context (a question, something just noticed)."
+    },
+    "n5-ka-or": {
+      "note": "No safe op. か→と stays grammatical, and N + だか is valid (コーヒーだか紅茶だか)."
+    },
+    "n5-question-word-ka": {
+      "lookalike": [
+        {
+          "swap": "何か",
+          "with": "何も",
+          "error": "lookalike"
+        },
+        {
+          "swap": "なにか",
+          "with": "なにも",
+          "error": "lookalike"
+        },
+        {
+          "swap": "だれか",
+          "with": "だれも",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch: with a negative verb the swap stays grammatical (何か食べない？ → 何も食べない？). どこか/いつか left out (どこも, いつも are fine with positives)."
+    },
+    "n5-question-word-mo": {
+      "connection": [
+        {
+          "slot": "after",
+          "from": [
+            "V-nai"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        }
+      ],
+      "note": "Polite negatives (ません) aren't a form in the enum, so only plain ない sentences are corrupted."
+    },
+    "n5-amari-zenzen": {
+      "connection": [
+        {
+          "slot": "after",
+          "from": [
+            "V-nai"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        }
+      ],
+      "note": "Watch: casual 全然 + positive is heard (全然わかる), and あまり + dictionary form + と/ば means 'too much' (あまり食べると…)."
+    },
+    "n5-goro-gurai": {
+      "note": "No safe op. ぐらい after a clock time is common in speech, so ぐらい→ごろ can stay correct, and ごろ→ぐらい is always fine. くらい is also 暗い."
+    },
+    "n5-counters": {
+      "note": "No safe op. The right counter depends on the noun, and a bare-number drop would need the exact counter text."
+    },
+    "n5-chuu": {
+      "note": "No safe op. The errors are about reading (ちゅう/じゅう) and meaning, not form."
+    },
+    "n5-dake": {
+      "lookalike": [
+        {
+          "swap": "だけ",
+          "with": "しか",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch: with a negative verb the swap stays grammatical (肉だけ食べない → 肉しか食べない)."
+    },
+    "n5-tai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "note": "V-te left out: 寝てたい is the spoken form of 寝ていたい."
+    },
+    "n5-hoshii": {
+      "lookalike": [
+        {
+          "swap": "がほしい",
+          "with": "がたい",
+          "error": "lookalike"
+        },
+        {
+          "swap": "が欲しい",
+          "with": "がたい",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Swap includes が so てほしい (見てほしい → 見てたい, colloquially fine) is never touched. が→を left out (これをほしい is heard)."
+    },
+    "n5-masenka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "register": "polite",
+      "note": "ませんか↔ましょう(か) left out: both are grammatical; only the situation decides."
+    },
+    "n5-mashou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "register": "polite"
+    },
+    "n5-mashouka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "register": "polite",
+      "note": "ましょうか→ませんか left out: it changes an offer into an invitation but stays grammatical."
+    },
+    "n5-ni-iku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-ta"
+          ]
+        }
+      ],
+      "note": "に→で left out: positives match every に."
+    },
+    "n5-mou-mada": {
+      "note": "No safe op. もう↔まだ swaps stay grammatical (まだ雨です / もう雨です), and もう + dictionary form is valid ('now')."
+    },
+    "n5-adverbs-ku-ni": {
+      "lookalike": [
+        {
+          "swap": "早く",
+          "with": "早い",
+          "error": "connection"
+        },
+        {
+          "swap": "静かに",
+          "with": "静かな",
+          "error": "connection"
+        },
+        {
+          "swap": "きれいに",
+          "with": "きれいな",
+          "error": "connection"
+        },
+        {
+          "swap": "上手に",
+          "with": "上手な",
+          "error": "connection"
+        }
+      ],
+      "note": "Literal words only: the target forms く/に are too loose for generic rules. Watch 早く at the end of a sentence (もっと早く。 → もっと早い。 is correct)."
+    },
+    "n5-naru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "になり",
+          "to": "なり"
+        },
+        {
+          "from": "になっ",
+          "to": "なっ"
+        },
+        {
+          "from": "になる",
+          "to": "なる"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "くなり",
+          "with": "いになり",
+          "error": "connection"
+        },
+        {
+          "swap": "くなっ",
+          "with": "いになっ",
+          "error": "connection"
+        },
+        {
+          "swap": "くなる",
+          "with": "いになる",
+          "error": "connection"
+        }
+      ],
+      "note": "Watch ことになる → ことなる (異なる is a word)."
+    },
+    "n5-yori": {
+      "note": "No safe op. より→のほうが and より→から don't give clean errors, and the real errors (comparative endings, swapped roles) can't be made by these ops."
+    },
+    "n5-dochira": {
+      "lookalike": [
+        {
+          "swap": "とどちらが",
+          "with": "とどれが",
+          "error": "meaning"
+        }
+      ],
+      "particle": [
+        {
+          "from": "が",
+          "to": [
+            "は"
+          ]
+        }
+      ],
+      "note": "The lookalike needs と before it, so both options are named. どちらが alone → どれが is fine when the options aren't in the sentence. The particle rule is meant for the が right after どちら/どっち."
+    },
+    "n5-no-hou-ga": {
+      "drop": [
+        {
+          "from": "のほうが",
+          "to": "ほうが"
+        },
+        {
+          "from": "の方が",
+          "to": "方が"
+        }
+      ]
+    },
+    "n5-ichiban": {
+      "particle": [
+        {
+          "from": "で",
+          "to": [
+            "に"
+          ]
+        }
+      ],
+      "note": "Same rule and risk as n5-de-place: positives match every で, and ここで座る → ここに座る stays grammatical."
+    },
+    "n5-te-form": {
+      "lookalike": [
+        {
+          "swap": "食べて",
+          "with": "食べって",
+          "error": "connection"
+        },
+        {
+          "swap": "見て",
+          "with": "見って",
+          "error": "connection"
+        },
+        {
+          "swap": "起きて",
+          "with": "起きって",
+          "error": "connection"
+        },
+        {
+          "swap": "寝て",
+          "with": "寝って",
+          "error": "connection"
+        },
+        {
+          "swap": "開けて",
+          "with": "開けって",
+          "error": "connection"
+        }
+      ]
+    },
+    "n5-te-form-u-tsu-ru": {
+      "drop": [
+        {
+          "from": "帰って",
+          "to": "帰て"
+        },
+        {
+          "from": "買って",
+          "to": "買て"
+        },
+        {
+          "from": "言って",
+          "to": "言て"
+        },
+        {
+          "from": "入って",
+          "to": "入て"
+        },
+        {
+          "from": "作って",
+          "to": "作て"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "買って",
+          "with": "買いて",
+          "error": "connection"
+        },
+        {
+          "swap": "待って",
+          "with": "待ちて",
+          "error": "connection"
+        }
+      ],
+      "note": "待って, 持って, 立って left out of the drops: 待て, 持て, 立て are real imperatives."
+    },
+    "n5-te-form-nu-bu-mu": {
+      "lookalike": [
+        {
+          "swap": "飲んで",
+          "with": "飲んて",
+          "error": "connection"
+        },
+        {
+          "swap": "読んで",
+          "with": "読みて",
+          "error": "connection"
+        },
+        {
+          "swap": "遊んで",
+          "with": "遊びて",
+          "error": "connection"
+        }
+      ]
+    },
+    "n5-te-form-ku-gu": {
+      "lookalike": [
+        {
+          "swap": "書いて",
+          "with": "書きて",
+          "error": "connection"
+        },
+        {
+          "swap": "聞いて",
+          "with": "聞きて",
+          "error": "connection"
+        },
+        {
+          "swap": "泳いで",
+          "with": "泳いて",
+          "error": "connection"
+        },
+        {
+          "swap": "急いで",
+          "with": "急いて",
+          "error": "connection"
+        }
+      ]
+    },
+    "n5-te-form-su": {
+      "lookalike": [
+        {
+          "swap": "話して",
+          "with": "話って",
+          "error": "connection"
+        },
+        {
+          "swap": "貸して",
+          "with": "貸って",
+          "error": "connection"
+        }
+      ],
+      "note": "出して left out: 出て is the real て-form of 出る."
+    },
+    "n5-te-form-irregular": {
+      "lookalike": [
+        {
+          "swap": "行って",
+          "with": "行いて",
+          "error": "connection"
+        },
+        {
+          "swap": "来て",
+          "with": "来って",
+          "error": "connection"
+        }
+      ],
+      "note": "Watch 行って read おこなって (行う): 行いて is still wrong."
+    },
+    "n5-ni-suru": {
+      "note": "No safe op. に→を is the real error, but 何にしますか → 何をしますか and 電話にする → 電話をする are correct, and positives match every に."
+    },
+    "n5-te-kudasai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-nai"
+          ]
+        }
+      ],
+      "note": "The target [てで]ください includes the verb's て, so re-conjugating the verb may remove the target and the D4 guard will discard the row. Check how the pipeline handles this."
+    },
+    "n5-te-imasu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "The target includes the verb's て (see n5-te-kudasai). Dropping います left out: 食べて alone is a valid request."
+    },
+    "n5-te-imasu-state": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "The target includes the verb's て (see n5-te-kudasai). 結婚しています → 結婚します left out: it is grammatical, just a different meaning."
+    },
+    "n5-te-mo-ii": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "The target includes the verb's て (see n5-te-kudasai). Dropping も left out: 座っていい is correct."
+    },
+    "n5-te-wa-ikemasen": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "The target includes the verb's て (see n5-te-kudasai). Dropping は left out: ていけません can be the potential of ていく (生きていけません)."
+    },
+    "n5-te-kara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "Only the stem: 食べますから / 食べたから / 食べるから are correct 'because' sentences. The target includes the verb's て (see n5-te-kudasai)."
+    },
+    "n5-adjective-te": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "よくて",
+          "with": "いくて",
+          "error": "connection"
+        }
+      ],
+      "note": "Nouns left out: N + ので can be correct (私のでいい). 静かで → 静かくて left out: the swap would also hit 静かです."
+    },
+    "n5-kara-because": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N-da"
+          ],
+          "to": [
+            "N"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-da"
+          ],
+          "to": [
+            "Na-adj"
+          ]
+        }
+      ],
+      "note": "雨だから → 雨から: the 'from' reading doesn't fit a reason clause. Verbs left out: 疲れたから → 疲れから is a valid noun ('from fatigue')."
+    },
+    "n5-ga-but": {
+      "note": "No safe op. N + だが and the plain form + が are both correct, and a ます-stem + が often reads as a noun + subject が (休みが)."
+    },
+    "n5-conjunctions": {
+      "note": "No safe op. The real errors (でも inside a sentence, と between sentences) need moving words. A sentence-initial が, though rare, is used in writing."
+    },
+    "n5-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "register": "casual",
+      "note": "The target だ also matches ただ, まだ, だれ, 読んだ; the rule only fires when a な-adjective comes right before."
+    },
+    "n5-dictionary-form": {
+      "register": "casual",
+      "note": "The register corruption should give e.g. 飲むです (wrong). Mixing styles across two sentences is weaker; watch that."
+    },
+    "n5-nai-form": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-masu-stem",
+            "V-dict"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "買わない",
+          "with": "買あない",
+          "error": "connection"
+        },
+        {
+          "swap": "言わない",
+          "with": "言あない",
+          "error": "connection"
+        },
+        {
+          "swap": "会わない",
+          "with": "会あない",
+          "error": "connection"
+        }
+      ],
+      "note": "No register: 飲まないです is accepted polite speech."
+    },
+    "n5-ta-form": {
+      "drop": [
+        {
+          "from": "帰った",
+          "to": "帰た"
+        },
+        {
+          "from": "買った",
+          "to": "買た"
+        },
+        {
+          "from": "言った",
+          "to": "言た"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "行った",
+          "with": "行いた",
+          "error": "connection"
+        },
+        {
+          "swap": "食べた",
+          "with": "食べった",
+          "error": "connection"
+        },
+        {
+          "swap": "見た",
+          "with": "見った",
+          "error": "connection"
+        }
+      ],
+      "note": "No register: 行ったです is nonstandard but heard."
+    },
+    "n5-naide-kudasai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-masu-stem",
+            "V-dict"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "ないでください",
+          "with": "なくてください",
+          "error": "connection"
+        }
+      ]
+    },
+    "n5-noun-modifying": {
+      "note": "No safe op. 買った → 買いました is only wrong before a noun; at the end of a sentence it is correct. Inside the clause, が→は can't be told apart from a main-clause が."
+    },
+    "n5-mae-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "る前に",
+          "with": "る後で",
+          "error": "lookalike"
+        },
+        {
+          "swap": "く前に",
+          "with": "く後で",
+          "error": "lookalike"
+        },
+        {
+          "swap": "う前に",
+          "with": "う後で",
+          "error": "lookalike"
+        },
+        {
+          "swap": "む前に",
+          "with": "む後で",
+          "error": "lookalike"
+        },
+        {
+          "swap": "す前に",
+          "with": "す後で",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Lookalikes need a dictionary-form ending before 前に, so 食事の前に → 食事の後で (correct) is never touched. Dropping の left out (食事前に is a set phrase)."
+    },
+    "n5-ato-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-te left out: 食べて、後で… is correct with a comma."
+    },
+    "n5-toki": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N-no"
+          ],
+          "to": [
+            "N"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu-stem",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "The target 時 also matches 七時 and 時間; the rules only fire when one of the 'from' forms comes right before."
+    },
+    "n5-nagara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-ta"
+          ]
+        }
+      ]
+    },
+    "n5-tari": {
+      "note": "No safe op. The real error (a missing final する) needs an insertion, and たりします → たり can pass as a casual list."
+    },
+    "n5-ta-koto-ga-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "particle": [
+        {
+          "from": "が",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "V-dict left out: 行くことがある ('sometimes go') is correct. が→は left out (ことはある is correct)."
+    },
+    "n5-no-nominalizer": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Dropping の left out: the target matches every の, and 私のが → 私が is correct."
+    },
+    "n5-koto-ga-dekiru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "が→を left out (テニスをできます is heard)."
+    },
+    "n5-tsumori": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-ta left out: 行ったつもり is correct (with a different meaning)."
+    },
+    "n5-deshou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "V-masu left out: 来ますでしょう is stiff but used. No register: でしょ(う) is common in casual speech."
+    },
+    "n5-shika-nai": {
+      "connection": [
+        {
+          "slot": "after",
+          "from": [
+            "V-nai"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        }
+      ],
+      "note": "The target しか also matches しかし and たしか; check that the pipeline only fires on the particle."
+    },
+    "n5-n-desu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "なんです",
+          "to": "んです"
+        }
+      ],
+      "note": "Watch kana copies: なんですか ('what is it') → んですか is wrong, but for a different reason."
+    },
+    "n5-ta-hou-ga-ii": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "ほうがいい",
+          "to": "ほういい"
+        }
+      ],
+      "note": "V-dict left out: 寝るほうがいい is also correct. Watch the drop: very casual speech sometimes drops が."
+    },
+    "n5-nakereba": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ]
+    },
+    "n5-nakute-mo-ii": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "なくても → ないでも left out: 行かないでもいい is used and many grammars accept it (the lesson calls it less common, not wrong). Dropping も left out (なくていい is correct)."
+    },
+    "n4-kosoado-konna": {
+      "note": "No safe op. どの/この for どんな/こんな are still grammatical (different meaning), and そんな高くない is normal casual speech."
+    },
+    "n4-potential": {
+      "note": "No safe op. The target is the verb itself; swapping to the plain or passive form usually stays grammatical, and を for が is accepted by many speakers."
+    },
+    "n4-mieru-kikoeru": {
+      "particle": [
+        {
+          "from": "が",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "を見える／を聞こえる is always wrong. Spot check: the swapped が must be the one marking what is seen or heard."
+    },
+    "n4-volitional": {
+      "note": "No safe op. Register left out because quoted volitionals (「行こう」と言った) are fine in polite sentences; drop of う gives casual 行こ, which is fine."
+    },
+    "n4-you-to-omou": {
+      "lookalike": [
+        {
+          "swap": "ようと思",
+          "with": "ましょうと思",
+          "error": "lookalike"
+        },
+        {
+          "swap": "こうと思",
+          "with": "きましょうと思",
+          "error": "lookalike"
+        },
+        {
+          "swap": "おうと思",
+          "with": "いましょうと思",
+          "error": "lookalike"
+        },
+        {
+          "swap": "もうと思",
+          "with": "みましょうと思",
+          "error": "lookalike"
+        }
+      ],
+      "note": "ましょう + と思う is ungrammatical; the feedback hint files it under connection. ろうと思 left out because it also hits だろうと思う. Connection to the dictionary form left out: 行くと思う is grammatical (a guess)."
+    },
+    "n4-to-omou": {
+      "note": "No safe op. target_forms \"と\" is very loose, so Tatoeba positives and the target position are unreliable. ます + と is a valid polite conditional (押しますと、…), and と→を mostly removes the target."
+    },
+    "n4-to-iu": {
+      "note": "No safe op. Unbracketed direct quotes allow ます before と (行きますと言った), and 何を言いますか is grammatical."
+    },
+    "n4-ka-na": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-da",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "本当だかな is wrong. Watch: かな also matches inside 静かな／なかなか／さかな; どうだかな and なんだかな are real set phrases. Register left out: ますかな/ですかな exist in older speech."
+    },
+    "n4-na-naa": {
+      "note": "No safe op. target_forms \"な\" is very loose, so Tatoeba positives and the target position are unreliable. Register left out: いいですなあ exists."
+    },
+    "n4-zo-ze": {
+      "register": "casual",
+      "note": "Watch quoted ぞ／ぜ inside polite sentences. Connection to ます left out: 参りますぞ exists as old-fashioned speech."
+    },
+    "n4-sa-particle": {
+      "register": "casual",
+      "note": "target_forms \"さ\" is very loose, so Tatoeba positives and the target position are unreliable. (it matches さん, さっき, 高さ). Spot-check that corrupted rows really carry the sentence-ending さ."
+    },
+    "n4-wa-kashira": {
+      "note": "No safe op. わ and かしら after です／ます are real feminine polite speech (いいですわ, 来ますかしら). target_forms \"わ\" is very loose, so Tatoeba positives and the target position are unreliable."
+    },
+    "n4-te-miru": {
+      "drop": [
+        {
+          "from": "てみる",
+          "to": "みる"
+        },
+        {
+          "from": "てみた",
+          "to": "みた"
+        },
+        {
+          "from": "てみて",
+          "to": "みて"
+        },
+        {
+          "from": "てみま",
+          "to": "みま"
+        },
+        {
+          "from": "んでみる",
+          "to": "んみる"
+        },
+        {
+          "from": "んでみた",
+          "to": "んみた"
+        },
+        {
+          "from": "んでみて",
+          "to": "んみて"
+        },
+        {
+          "from": "んでみま",
+          "to": "んみま"
+        }
+      ]
+    },
+    "n4-te-shimau": {
+      "drop": [
+        {
+          "from": "てしまう",
+          "to": "しまう"
+        },
+        {
+          "from": "てしまい",
+          "to": "しまい"
+        },
+        {
+          "from": "てしまっ",
+          "to": "しまっ"
+        },
+        {
+          "from": "でしまう",
+          "to": "しまう"
+        },
+        {
+          "from": "でしまい",
+          "to": "しまい"
+        },
+        {
+          "from": "でしまっ",
+          "to": "しまっ"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "んじゃった",
+          "with": "んちゃった",
+          "error": "connection"
+        },
+        {
+          "swap": "んじゃう",
+          "with": "んちゃう",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃった",
+          "with": "っじゃった",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃう",
+          "with": "っじゃう",
+          "error": "connection"
+        },
+        {
+          "swap": "べちゃった",
+          "with": "べじゃった",
+          "error": "connection"
+        }
+      ],
+      "note": "Lookalike to から／ておく left out: 忘れておきました and similar are grammatical."
+    },
+    "n4-chau": {
+      "lookalike": [
+        {
+          "swap": "んじゃった",
+          "with": "んちゃった",
+          "error": "connection"
+        },
+        {
+          "swap": "んじゃう",
+          "with": "んちゃう",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃった",
+          "with": "っじゃった",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃう",
+          "with": "っじゃう",
+          "error": "connection"
+        },
+        {
+          "swap": "べちゃった",
+          "with": "べじゃった",
+          "error": "connection"
+        }
+      ],
+      "note": "ちゃ/じゃ mismatch: ん-verbs take じゃ (飲んじゃった), っ- and ichidan verbs take ちゃ. 飲んちゃった, 行っじゃう, 食べじゃった are always wrong."
+    },
+    "n4-te-oku": {
+      "drop": [
+        {
+          "from": "ておく",
+          "to": "おく"
+        },
+        {
+          "from": "ておき",
+          "to": "おき"
+        },
+        {
+          "from": "ておいて",
+          "to": "おいて"
+        },
+        {
+          "from": "ておいた",
+          "to": "おいた"
+        },
+        {
+          "from": "んでおく",
+          "to": "んおく"
+        },
+        {
+          "from": "んでおき",
+          "to": "んおき"
+        },
+        {
+          "from": "んでおいて",
+          "to": "んおいて"
+        },
+        {
+          "from": "んでおいた",
+          "to": "んおいた"
+        }
+      ]
+    },
+    "n4-toku": {
+      "lookalike": [
+        {
+          "swap": "んどいて",
+          "with": "んといて",
+          "error": "connection"
+        },
+        {
+          "swap": "んどいた",
+          "with": "んといた",
+          "error": "connection"
+        },
+        {
+          "swap": "っといて",
+          "with": "っどいて",
+          "error": "connection"
+        },
+        {
+          "swap": "っといた",
+          "with": "っどいた",
+          "error": "connection"
+        }
+      ],
+      "note": "とく/どく mismatch: 読んといて, 買っどいた. Plain とく/どく forms left out because target_forms needs punctuation after them. Register left out: ときます is fine."
+    },
+    "n4-teru": {
+      "note": "No safe op. target_forms \"[てで](る|た|…)\" is very loose, so Tatoeba positives and the target position are unreliable. (it matches 捨てる, 育てた). Register left out: てます is fine."
+    },
+    "n4-transitive-intransitive": {
+      "lookalike": [
+        {
+          "swap": "閉めて",
+          "with": "閉まって",
+          "error": "meaning"
+        },
+        {
+          "swap": "閉めた",
+          "with": "閉まった",
+          "error": "meaning"
+        },
+        {
+          "swap": "閉めま",
+          "with": "閉まりま",
+          "error": "meaning"
+        },
+        {
+          "swap": "消して",
+          "with": "消えて",
+          "error": "meaning"
+        },
+        {
+          "swap": "消した",
+          "with": "消えた",
+          "error": "meaning"
+        },
+        {
+          "swap": "消しま",
+          "with": "消えま",
+          "error": "meaning"
+        },
+        {
+          "swap": "壊して",
+          "with": "壊れて",
+          "error": "meaning"
+        },
+        {
+          "swap": "壊した",
+          "with": "壊れた",
+          "error": "meaning"
+        },
+        {
+          "swap": "壊しま",
+          "with": "壊れま",
+          "error": "meaning"
+        },
+        {
+          "swap": "落として",
+          "with": "落ちて",
+          "error": "meaning"
+        },
+        {
+          "swap": "落とした",
+          "with": "落ちた",
+          "error": "meaning"
+        },
+        {
+          "swap": "落としま",
+          "with": "落ちま",
+          "error": "meaning"
+        }
+      ],
+      "note": "Only transitive → intransitive (the object with を stays, so it breaks). Left out: 開ける (ドアを開く is valid), 止める (止まって！ is valid), 入れる (お風呂に入って is valid), and every intransitive → transitive swap (店は閉めました is valid). Particle swaps left out: が↔を is fine with potentials and たい."
+    },
+    "n4-te-aru": {
+      "drop": [
+        {
+          "from": "てある",
+          "to": "ある"
+        },
+        {
+          "from": "てありま",
+          "to": "ありま"
+        },
+        {
+          "from": "てあった",
+          "to": "あった"
+        },
+        {
+          "from": "てあって",
+          "to": "あって"
+        }
+      ],
+      "note": "で-forms left out because であり is also the written copula. が→を left out: を is heard with てある."
+    },
+    "n4-te-iku-kuru": {
+      "drop": [
+        {
+          "from": "ていく",
+          "to": "いく"
+        },
+        {
+          "from": "ていき",
+          "to": "いき"
+        },
+        {
+          "from": "ていっ",
+          "to": "いっ"
+        },
+        {
+          "from": "てくる",
+          "to": "くる"
+        },
+        {
+          "from": "てきた",
+          "to": "きた"
+        },
+        {
+          "from": "てきて",
+          "to": "きて"
+        },
+        {
+          "from": "てきま",
+          "to": "きま"
+        },
+        {
+          "from": "んできた",
+          "to": "んきた"
+        },
+        {
+          "from": "んできて",
+          "to": "んきて"
+        },
+        {
+          "from": "んできま",
+          "to": "んきま"
+        }
+      ]
+    },
+    "n4-dasu": {
+      "note": "No safe op. Connection corruptions (降って出す) remove the stem kana the target pattern needs, and swapping to 始める is still correct."
+    },
+    "n4-hajimeru-owaru": {
+      "note": "No safe op. Connection corruptions (読む始める) remove the stem kana the target pattern needs, so the guard drops them."
+    },
+    "n4-ageru": {
+      "note": "No safe op. あげる→くれる is grammatical when the receiver is in-group (妹にくれた), and に→が just changes who gives."
+    },
+    "n4-kureru": {
+      "note": "No safe op. が→に is grammatical when the receiver is in-group (父に時計をくれた = someone gave my father a watch), and くれる→あげる is grammatical without 私に."
+    },
+    "n4-morau": {
+      "note": "No safe op. に→が makes a grammatical sentence with a different receiver, and もらう→くれる is grammatical with an in-group receiver."
+    },
+    "n4-te-ageru": {
+      "drop": [
+        {
+          "from": "てあげ",
+          "to": "あげ"
+        },
+        {
+          "from": "んであげ",
+          "to": "んあげ"
+        }
+      ]
+    },
+    "n4-te-kureru": {
+      "drop": [
+        {
+          "from": "てくれ",
+          "to": "くれ"
+        },
+        {
+          "from": "んでくれ",
+          "to": "んくれ"
+        }
+      ],
+      "note": "が→に left out: it is grammatical with an in-group receiver."
+    },
+    "n4-te-morau": {
+      "drop": [
+        {
+          "from": "てもら",
+          "to": "もら"
+        },
+        {
+          "from": "ていただ",
+          "to": "いただ"
+        },
+        {
+          "from": "んでもら",
+          "to": "んもら"
+        }
+      ],
+      "note": "に→が left out: it is grammatical (the helper becomes the one helped). Plain でもら left out: で is often the place particle (会社でもらった)."
+    },
+    "n4-te-kudasaimasenka": {
+      "drop": [
+        {
+          "from": "てくださいませんか",
+          "to": "くださいませんか"
+        },
+        {
+          "from": "ていただけませんか",
+          "to": "いただけませんか"
+        },
+        {
+          "from": "てくれない",
+          "to": "くれない"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "ていただけませんか",
+          "with": "ていただきませんか",
+          "error": "connection"
+        }
+      ],
+      "note": "確認していただきませんか is wrong (must be the potential いただける). Only after て: 水をいただきませんか alone can be an invitation. Register left out: the casual くれない？ is part of this point."
+    },
+    "n4-te-choudai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Register left out: ちょうだいします (humble \"receive\") is polite and correct."
+    },
+    "n4-te-kure": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Register left out: quoted てくれ (〜てくれと言われました) is fine in polite sentences. \"くれ\" also matches plain くれる sentences; the from form keeps the rule off those."
+    },
+    "n4-te-hoshii": {
+      "drop": [
+        {
+          "from": "てほし",
+          "to": "ほし"
+        },
+        {
+          "from": "んでほし",
+          "to": "んほし"
+        },
+        {
+          "from": "ないでほし",
+          "to": "ないほし"
+        }
+      ],
+      "note": "に→が left out: 雨がやんでほしい is natural."
+    },
+    "n4-te-yokatta": {
+      "drop": [
+        {
+          "from": "てよかった",
+          "to": "よかった"
+        },
+        {
+          "from": "てすみません",
+          "to": "すみません"
+        },
+        {
+          "from": "てくれてありがとう",
+          "to": "てくれありがとう"
+        }
+      ]
+    },
+    "n4-tara": {
+      "drop": [
+        {
+          "from": "だったら",
+          "to": "だら"
+        }
+      ],
+      "note": "Only the noun/な-adjective form (雨だら). Other connection errors would remove the た the pattern needs."
+    },
+    "n4-ba": {
+      "drop": [
+        {
+          "from": "れば",
+          "to": "ば"
+        }
+      ],
+      "note": "食べれば → 食べば, すれば → すば. Also hits なければ (from n5-nakereba sentences) → なけば, which is still a connection error."
+    },
+    "n4-to-conditional": {
+      "note": "No safe op. target_forms \"と\" is very loose, so Tatoeba positives and the target position are unreliable. Changing the verb before と to the past turns と思う sentences into correct ones (降ったと思う)."
+    },
+    "n4-nara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-da",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "寿司だなら is wrong. ます + なら left out: it exists in very polite speech."
+    },
+    "n4-to-ii": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Past + といい left out: 着いたといいけど is natural for a past event."
+    },
+    "n4-nai-to-ikenai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "帰るないといけない, 帰りなきゃ. Also hits conditional ないと sentences; still a connection error."
+    },
+    "n4-cha-dame": {
+      "lookalike": [
+        {
+          "swap": "んじゃだめ",
+          "with": "んちゃだめ",
+          "error": "connection"
+        },
+        {
+          "swap": "んじゃいけ",
+          "with": "んちゃいけ",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃだめ",
+          "with": "っじゃだめ",
+          "error": "connection"
+        },
+        {
+          "swap": "っちゃいけ",
+          "with": "っじゃいけ",
+          "error": "connection"
+        },
+        {
+          "swap": "べちゃだめ",
+          "with": "べじゃだめ",
+          "error": "connection"
+        },
+        {
+          "swap": "べちゃいけ",
+          "with": "べじゃいけ",
+          "error": "connection"
+        }
+      ],
+      "note": "ちゃ/じゃ mismatch: 飲んちゃだめ, 行っじゃいけない, 食べじゃだめ. Watch: そんなんじゃだめ (の + じゃ) also gets hit; the result is still wrong. Register left out: ちゃいけません is fine."
+    },
+    "n4-temo": {
+      "note": "No safe op. target_forms \"でも\" is very loose, so Tatoeba positives and the target position are unreliable. Swaps to のに/けど remove the target."
+    },
+    "n4-demo-suggestion": {
+      "note": "No safe op. target_forms \"でも\" is very loose, so Tatoeba positives and the target position are unreliable. でも replaces が/を, so there is no required particle to swap."
+    },
+    "n4-question-word-demo": {
+      "lookalike": [
+        {
+          "swap": "誰でも",
+          "with": "誰も",
+          "error": "lookalike"
+        }
+      ],
+      "note": "誰も + positive is wrong (誰も参加できます). It only fires on 誰でも, so the loose target_forms \"でも\" does not matter here. 何でも→何も left out: 何でもない → 何もない is correct; いつでも→いつも is correct too."
+    },
+    "n4-number-mo": {
+      "note": "No safe op. target_forms \"も\" is very loose, so Tatoeba positives and the target position are unreliable."
+    },
+    "n4-node": {
+      "drop": [
+        {
+          "from": "なので",
+          "to": "ので"
+        }
+      ],
+      "note": "休みので, 静かので. ます + ので left out: it is correct polite speech."
+    },
+    "n4-noni": {
+      "drop": [
+        {
+          "from": "なのに",
+          "to": "のに"
+        }
+      ],
+      "note": "日曜日のに, 静かのに. Watch rare hits on そんなのに／みんなのに."
+    },
+    "n4-kedo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N-da",
+            "Na-adj-da"
+          ],
+          "to": [
+            "N",
+            "Na-adj"
+          ]
+        }
+      ],
+      "note": "学生けど, 好きけど. Register left out: けど with です is normal."
+    },
+    "n4-shi": {
+      "note": "No safe op. target_forms \"し\" is very loose, so Tatoeba positives and the target position are unreliable. (it matches every し of する)."
+    },
+    "n4-tame-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のために",
+          "to": "ために"
+        }
+      ],
+      "note": "Past + ために left out (it is the \"because\" ために). Lookalike ように left out: 家族のように is correct."
+    },
+    "n4-you-ni-purpose": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-pot",
+            "V-nai"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "ます and past left out: 〜ますように／〜ませんように (wish) and 言ったように are correct."
+    },
+    "n4-no-ni-purpose": {
+      "note": "No safe op. target_forms \"のに\" also catches every \"even though\" のに, where ます + のに is correct polite speech."
+    },
+    "n4-you-ni-naru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-pot"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "ない + ようになる left out: it is accepted."
+    },
+    "n4-you-ni-suru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Past left out: 知らなかったようにする is valid."
+    },
+    "n4-koto-ni-suru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Past left out: したことにする (treat as done) is valid. Lookalike ことになる left out: still correct."
+    },
+    "n4-koto-ni-naru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Past left out: したことになる (counts as done) is valid."
+    },
+    "n4-yotei": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Dropping の in 出張の予定 left out: 出張予定 is correct."
+    },
+    "n4-koto-ga-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Past left out: it makes the valid n5 \"have done\" point."
+    },
+    "n4-sugiru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem",
+            "I-adj-stem",
+            "Na-adj"
+          ],
+          "to": [
+            "V-dict",
+            "I-adj",
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "note": "食べるすぎる, 高いすぎる, 静かなすぎる. The script must pick a to-form of the same word class."
+    },
+    "n4-yasui-nikui": {
+      "note": "No safe op. Connection corruptions (書くやすい) remove the stem kana the target pattern needs, so the guard drops them."
+    },
+    "n4-kata": {
+      "particle": [
+        {
+          "from": "の",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "漢字を書き方 is wrong. Dictionary form + 方 left out: 書く方 is valid (\"the person who writes\")."
+    },
+    "n4-sa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj-stem",
+            "Na-adj"
+          ],
+          "to": [
+            "I-adj",
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "note": "高いさ, 便利なさ."
+    },
+    "n4-hodo-nai": {
+      "note": "No safe op. The error (ほど + positive) needs a negative → positive change after ほど, which no form name covers; より is grammatical."
+    },
+    "n4-zutsu": {
+      "note": "No safe op. The common error (りんごずつ) adds a noun; no op does that."
+    },
+    "n4-me-ordinal": {
+      "drop": [
+        {
+          "from": "回目",
+          "to": "目"
+        },
+        {
+          "from": "番目",
+          "to": "目"
+        },
+        {
+          "from": "つ目",
+          "to": "目"
+        },
+        {
+          "from": "日目",
+          "to": "目"
+        }
+      ],
+      "note": "二回目 → 二目. 人目 left out: 人目 (public eye) is its own word."
+    },
+    "n4-ga-suru": {
+      "note": "No safe op. が→を is not always wrong (いい匂いをしている is natural), and がします→があります is correct in 気があります."
+    },
+    "n4-sou-appearance": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj-stem",
+            "Na-adj",
+            "V-masu-stem"
+          ],
+          "to": [
+            "I-adj-ku",
+            "Na-adj-na",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "おいしくそう, 元気なそう, 降りますそう. The real learner error (おいしいそう, 降るそう) is left out: out of context it is a grammatical hearsay sentence."
+    },
+    "n4-sou-hearsay": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N-da"
+          ],
+          "to": [
+            "N"
+          ]
+        }
+      ],
+      "note": "降りますそうです, 医者そうです. な-adjectives left out: 元気だそう → 元気そう is the correct \"looks\" そう."
+    },
+    "n4-you-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のよう",
+          "to": "よう"
+        }
+      ],
+      "note": "夢ようです, 花ように, いませんようです."
+    },
+    "n4-mitai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-no",
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "note": "夢のみたい, 静かなみたい. Register left out: みたいです is fine. \"みたい\" also matches てみたい; the from form keeps the rule off those."
+    },
+    "n4-rashii": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-da",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "雪だらしい, 辞めましたらしい. Watch: らしい also matches inside すばらしい／あたらしい."
+    },
+    "n4-kamo-shirenai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-da",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "風邪だかもしれない, 降りますかもしれません."
+    },
+    "n4-darou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N",
+            "Na-adj"
+          ],
+          "to": [
+            "N-da",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Register left out: だろうと思います is correct polite speech."
+    },
+    "n4-no-question": {
+      "note": "No safe op. target_forms \"の\" is very loose, so Tatoeba positives and the target position are unreliable. Register left out: のですか is correct polite speech."
+    },
+    "n4-hazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のはず",
+          "to": "はず"
+        }
+      ],
+      "note": "来ますはずです, 休みはず."
+    },
+    "n4-kadouka": {
+      "note": "No safe op. 本当だかどうか is borderline (heard in speech), and ます + かどうか is used in business keigo."
+    },
+    "n4-embedded-question": {
+      "note": "No safe op. target_forms \"か\" is very loose, so Tatoeba positives and the target position are unreliable."
+    },
+    "n4-no-wa-cleft": {
+      "drop": [
+        {
+          "from": "なのは",
+          "to": "のは"
+        }
+      ],
+      "note": "好きのは, 大切のは. のは→のが left out: のが is grammatical and removes the target."
+    },
+    "n4-tagaru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "行くたがる. Adjective がる left out: ほしいがる fails the target pattern. Watch: たがっ also matches したがって (therefore)."
+    },
+    "n4-passive": {
+      "note": "No safe op. に→が makes a grammatical sentence (先生がほめられた, or a potential reading)."
+    },
+    "n4-causative": {
+      "note": "No safe op. に↔を is only wrong when there is another を object, which the config cannot express."
+    },
+    "n4-causative-passive": {
+      "note": "No safe op. に→が makes a grammatical sentence with a different subject."
+    },
+    "n4-imperative": {
+      "note": "No safe op. Quoted imperatives are fine in polite sentences, so register is unsafe. target_forms \"[えけ…]。\" is very loose, so Tatoeba positives and the target position are unreliable. (it matches いらっしゃいませ。)"
+    },
+    "n4-na-prohibitive": {
+      "note": "No safe op. Every other form + な is a real pattern: 触らないな (observation), 触りな (casual command), 待っててな (request)."
+    },
+    "n4-nasai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "寝るなさい. て-form left out: 寝てなさい (= 寝ていなさい) is correct."
+    },
+    "n4-honorific-o-ni-naru": {
+      "lookalike": [
+        {
+          "swap": "お待ちください",
+          "with": "お待ちしてください",
+          "error": "lookalike"
+        },
+        {
+          "swap": "お使いください",
+          "with": "お使いしてください",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Humble する inside a request to the listener is a classic keigo error. Only whole words work: a suffix like になります does not match target_forms on its own."
+    },
+    "n4-humble-o-suru": {
+      "lookalike": [
+        {
+          "swap": "ご連絡しま",
+          "with": "お連絡しま",
+          "error": "connection"
+        },
+        {
+          "swap": "ご連絡いたし",
+          "with": "お連絡いたし",
+          "error": "connection"
+        },
+        {
+          "swap": "ご案内しま",
+          "with": "お案内しま",
+          "error": "connection"
+        },
+        {
+          "swap": "ご案内いたし",
+          "with": "お案内いたし",
+          "error": "connection"
+        }
+      ],
+      "note": "Kango する-nouns take ご. Humble → honorific swaps left out: お持ちになります is grammatical about someone else."
+    },
+    "n4-special-keigo": {
+      "lookalike": [
+        {
+          "swap": "召し上がって",
+          "with": "いただいて",
+          "error": "lookalike"
+        },
+        {
+          "swap": "召し上がり",
+          "with": "いただき",
+          "error": "lookalike"
+        },
+        {
+          "swap": "召し上がる",
+          "with": "いただく",
+          "error": "lookalike"
+        },
+        {
+          "swap": "いらっしゃいますか",
+          "with": "参りますか",
+          "error": "lookalike"
+        },
+        {
+          "swap": "ご覧になりましたか",
+          "with": "拝見しましたか",
+          "error": "lookalike"
+        },
+        {
+          "swap": "ご覧ください",
+          "with": "拝見してください",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Only honorific → humble, where the subject is the listener or a superior. Humble → honorific left out: 参ります → いらっしゃいます and 申します → おっしゃいます stay grammatical about a third person; おっしゃいました → 申しました is valid about your own boss to an outsider. Watch: 電車が参りますか (polite, not humble) could make いらっしゃいますか → 参りますか correct."
+    },
+    "n4-gozaimasu": {
+      "note": "No safe op. It is unclear what a register corruption of a polite point produces, and ございます in a plain frame is hard to make clearly wrong."
+    },
+    "n4-tokoro": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-teiru"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "出かけますところ. Watch: 〜ましたところ (= when I did) is valid formal speech, so V-masu must be the non-past ます."
+    },
+    "n4-bakari": {
+      "note": "No safe op. Connection corruptions remove the た the target pattern needs, and てばかり is a valid pattern."
+    },
+    "n4-aida": {
+      "note": "No safe op. target_forms \"間\" is very loose, so Tatoeba positives and the target position are unreliable. (it matches 時間, 人間). Dropping の is valid in 友達間, 日米間."
+    },
+    "n4-uchi-ni": {
+      "drop": [
+        {
+          "from": "のうちに",
+          "to": "うちに"
+        }
+      ],
+      "note": "学生うちに, そうちに. Also hits うち = home (私のうちに来て) → still a connection error."
+    },
+    "n4-made-ni": {
+      "lookalike": [
+        {
+          "swap": "までに",
+          "with": "まで",
+          "error": "lookalike"
+        }
+      ],
+      "note": "まで (until) for a deadline is wrong with one-time actions (金曜日までレポートを出して). Watch: with ongoing actions (朝までに読む → 朝まで読む) it can be correct."
+    },
+    "n4-mama": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のまま",
+          "to": "まま"
+        }
+      ],
+      "note": "つけてまま, 昔まま. Dictionary form left out: 言われるまま is valid."
+    },
+    "n4-nakute": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "来るなくて, わかりなくて. ないで left out: it is sometimes accepted for a cause."
+    },
+    "n4-naide": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "食べるないで, 持ちないで. なくて left out: it is borderline. ませんで is valid formal speech."
+    },
+    "n4-zu-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "せずに",
+          "with": "しずに",
+          "error": "connection"
+        }
+      ],
+      "note": "言うずに, 言いずに, 勉強しずに."
+    },
+    "n3-you-ni-iu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-masu",
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "V-ta left out: 見たように言う ('talks as if he saw it') is grammatical. The person-told に is not swapped: 先生が…ように言われた can stay grammatical."
+    },
+    "n3-to-iu-noun": {
+      "note": "No safe op. Before という a て-form or ます-form can read as a quoted request (「来て」という連絡), a ます-stem can be a noun (休みというニュース), and dropping という leaves a grammatical sentence (結婚する話)."
+    },
+    "n3-to-iu-no-wa": {
+      "note": "No safe op: というのは mostly follows nouns or quotes, and a て-/ます-form before it can be read as a quote."
+    },
+    "n3-to-iu-koto": {
+      "note": "No safe op: と is quotative, so 来てということです ('it means: come') and polite quotes are grammatical. Target 'ということ' also matches ordinary noun-clause uses."
+    },
+    "n3-to-iu-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "note": "Only 静かなというか ✗. Na-adj-da left out: 静かだというか is fine. N → N-no left out: 私のというか (mine, or rather…) is grammatical."
+    },
+    "n3-tte": {
+      "note": "No safe op. Target 'って' also matches every っ+て て-form (待って, 言って), so a slot rule would hit verbs. Register left out: って is common in polite-casual speech (〜って何ですか, 〜って聞きました)."
+    },
+    "n3-tte-ba": {
+      "note": "No safe op. 'ったら' also matches tara-conditionals (行ったら). Register left out: わかりましたってば and うちの主人ったら…んですよ are natural. A ます-stem before ってば can be a noun (休みってば)."
+    },
+    "n3-kke": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "V-dict left out: casual あるっけ is heard. Register left out: でしたっけ / ましたっけ are polite."
+    },
+    "n3-kai-dai": {
+      "register": "casual",
+      "lookalike": [
+        {
+          "swap": "かい",
+          "with": "だい",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Only かい→だい (元気だい ✗, 来るだい ✗). だい→かい left out: 行くんかい is natural Kansai. Watch: target 'かい'/'だい' also matches 誰かいる and ください in Tatoeba positives; those rows get garbled, not mislabeled-correct."
+    },
+    "n3-yagaru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-nai"
+          ]
+        }
+      ],
+      "register": "casual",
+      "note": "V-te left out: て-form + やがる (覚えてやがれ) is valid."
+    },
+    "n3-janai-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Only the extra だ (便利だじゃないか ✗). Register left out: じゃないですか is polite. Target 'じゃない' also matches plain negatives; だじゃない is wrong there too. V-masu left out: 言いましたじゃないですか is heard."
+    },
+    "n3-jan": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "register": "casual",
+      "note": "Watch: 'じゃん' also matches じゃんけん; a register corruption there (じゃんけんしましょう) stays correct."
+    },
+    "n3-toka": {
+      "note": "No safe op: a ます-stem before とか can be a noun (行きとか帰りとか), te-forms can be quoted requests, and polite 〜しますとか is said. Register left out: とか is common in polite speech."
+    },
+    "n3-nante": {
+      "note": "No safe op: ます-stems can be nouns (休みなんて), and て-forms can be quoted requests (手伝ってなんて言えない). Register left out: なんて works with です/ます."
+    },
+    "n3-kurai-degree": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-masu-stem left out: it can be a noun (休みくらい 'at least a break')."
+    },
+    "n3-sae": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "Watch: 私のさえ / 彼のさえ (even mine/his) would be grammatical; rare in practice."
+    },
+    "n3-sae-ba": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict"
+          ]
+        },
+        {
+          "slot": "after",
+          "from": [
+            "V-ba"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-te before さえ left out (てさえいれば is valid); V-tara after left out (さえ〜たら is fine)."
+    },
+    "n3-koso": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "Fires only before からこそ (plain こそ follows nouns). V-te left out: してからこそ is possible. Particle insertion (今年をこそ) can't be made by a swap."
+    },
+    "n3-dake-de-naku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Bare Na-adj left out (きれいだけじゃなく is widely heard). V-te left out (見てだけ 'just by looking'); V-masu-stem left out (話しだけ as a noun)."
+    },
+    "n3-bakari": {
+      "note": "No safe op. て→ます-stem can make a noun (遊んでばかりだ → 遊びばかりだ is valid), て→dict makes N2 ばかりだ (泣くばかりだ). Target also matches たばかり (just did)."
+    },
+    "n3-shika-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-masu-stem left out: it can be a noun (帰りしかない 'only the return trip')."
+    },
+    "n3-hodo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-ta left out: 思ったほど is valid. V-masu-stem left out (noun risk)."
+    },
+    "n3-ba-hodo": {
+      "note": "No op: target_forms mixes whole-word strings (考えるほど, すればする) with bare ほど, so where the 'word before' falls is unpredictable. The real error (two different words, たら instead of ば) can't be made by a single re-conjugation. Revisit if target_forms is simplified."
+    },
+    "n3-you-to-suru": {
+      "drop": [
+        {
+          "from": "ようとし",
+          "to": "ようし"
+        },
+        {
+          "from": "ようとす",
+          "to": "ようす"
+        },
+        {
+          "from": "ろうとし",
+          "to": "ろうし"
+        },
+        {
+          "from": "こうとし",
+          "to": "こうし"
+        },
+        {
+          "from": "とうとし",
+          "to": "とうし"
+        },
+        {
+          "from": "おうとし",
+          "to": "おうし"
+        },
+        {
+          "from": "もうとし",
+          "to": "もうし"
+        },
+        {
+          "from": "ごうとし",
+          "to": "ごうし"
+        },
+        {
+          "from": "ぼうとし",
+          "to": "ぼうし"
+        },
+        {
+          "from": "のうとし",
+          "to": "のうし"
+        }
+      ],
+      "note": "Drops the と (起きようしました ✗). そうとし left out on purpose: そうとしか思えない matches the target and そうしか思えない is grammatical. Connection left out: the target regex starts inside the verb."
+    },
+    "n3-sasete-morau": {
+      "note": "No safe op. The real error (dropping the causative) needs re-conjugating the verb inside the target. させて→して can leave a valid sentence (説明してください). Register left out: させてもらう is neutral."
+    },
+    "n3-rareru-honorific": {
+      "note": "No safe op: the form is identical to the passive, and the target regex matches every passive/potential. Using it for yourself is a meaning error no string rule can make reliably."
+    },
+    "n3-ni-tsuite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "についての",
+          "to": "について"
+        }
+      ],
+      "note": "Watch the drop: 歴史について本 ✗ is the target error, but check that no row ends up as について + verb-like noun that reads fine."
+    },
+    "n3-ni-totte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "Lookalike のために / に対して left out: some swaps stay acceptable (水は人間のためになくてはならない)."
+    },
+    "n3-ni-taishite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のに対して",
+          "to": "に対して"
+        }
+      ],
+      "note": "Drop makes 好きなに対して ✗ (CM). に対する→に対して left out: 質問に対して答えを書く is valid."
+    },
+    "n3-ni-kanshite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "に関する→に関して left out: 環境に関して法律が変わった reads as 'regarding the environment, the law changed'. Register left out: formal words in casual speech are stiff, not wrong. について lookalike left out: both are correct."
+    },
+    "n3-ni-yotte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "によって",
+          "with": "によると",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch the lookalike on 人によって違う: 人によると is odd but borderline."
+    },
+    "n3-ni-yoru-to": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "によると",
+          "with": "によって",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch the lookalike after survey/research nouns: 調査によって…分かった (by means of) can stay correct."
+    },
+    "n3-to-shite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "としての→として left out: 教師として責任を感じる is valid."
+    },
+    "n3-ni-kurabete": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "particle": [
+        {
+          "from": "に",
+          "to": [
+            "を"
+          ]
+        }
+      ],
+      "note": "The particle rule must only touch the に inside に比べ (去年を比べて ✗); any other に in the sentence is not the frame. The swap breaks the target regex, so the precheck guard may drop these rows."
+    },
+    "n3-no-kawari-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Dropping の left out: N+代わりに compounds are valid (お礼代わりに, 母代わり, 名刺代わりに)."
+    },
+    "n3-tame-reason": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のため",
+          "to": "ため"
+        }
+      ],
+      "note": "V-masu left out: formal notices use 〜ましたため. Na-adj-da left out: 〜だため appears in writing. Register left out: formal in casual speech isn't wrong. Target also matches purpose ために; the rules are wrong there too."
+    },
+    "n3-okage-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のおかげ",
+          "to": "おかげ"
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "おかげで",
+          "with": "せいで",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch the lookalike: positives that use おかげで sarcastically for a bad result become correct with せいで. V-masu left out: polite 〜ましたおかげで exists."
+    },
+    "n3-sei-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のせい",
+          "to": "せい"
+        }
+      ],
+      "note": "Lookalike せいで→おかげで left out: sarcastic おかげで with a bad result is real Japanese."
+    },
+    "n3-wake": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-masu-stem left out: 言い+わけ is the noun 言い訳."
+    },
+    "n3-wake-ga-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "わけではない lookalike left out: the swap stays grammatical with a different meaning."
+    },
+    "n3-wake-de-wa-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-wake-ni-wa-ikanai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-hazu-ga-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のはずがない",
+          "to": "はずがない"
+        },
+        {
+          "from": "のはずがありません",
+          "to": "はずがありません"
+        },
+        {
+          "from": "のはずはない",
+          "to": "はずはない"
+        }
+      ]
+    },
+    "n3-ni-chigainai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da",
+            "Na-adj-na"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-to-wa-kagiranai": {
+      "drop": [
+        {
+          "from": "とは限ら",
+          "to": "と限ら"
+        },
+        {
+          "from": "とは限り",
+          "to": "と限り"
+        },
+        {
+          "from": "とはかぎら",
+          "to": "とかぎら"
+        },
+        {
+          "from": "とはかぎり",
+          "to": "とかぎり"
+        }
+      ],
+      "note": "Connection left out: と is quotative, so a て-/ます-form before it can read as a quote. Watch the drop: と限らない is non-standard but occasionally written."
+    },
+    "n3-mono-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-masu left out: target also matches ものですから, and 〜ますものですから is valid. V-masu-stem left out: 読み物, 見もの are nouns. ことだ lookalike left out: 聞くことです is valid advice."
+    },
+    "n3-koto-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-ta left out: 練習したことだ is grammatical ('it's what I practised'). Target matches many plain noun-clause ことだ sentences; the rule is wrong there too."
+    },
+    "n3-beki": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-rashii-typical": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "N → N-no left out: target also matches hearsay らしい, where 彼のらしい (seems to be his) is valid. 春だらしい is wrong in both readings."
+    },
+    "n3-ppoi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "V-dict / V-ta left out: casual 来るっぽい / 来たっぽい ('seems like') is common. Register left out: 熱っぽいです is fine."
+    },
+    "n3-gachi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "気味 lookalike left out: 不規則になり気味 is acceptable."
+    },
+    "n3-gimi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "N → N-no left out: 風邪の気味がある is valid. Watch: 気味が悪い (creepy) matches the target."
+    },
+    "n3-zurai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ]
+    },
+    "n3-darake": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ]
+    },
+    "n3-muki-muke": {
+      "note": "No safe op: 向き↔向け swaps are often both acceptable, 子ども向け番組 without の is natural, and the target also matches 向き as 'direction' (体の向き), where N+の is valid."
+    },
+    "n3-kakeru": {
+      "note": "No op: the target regex starts inside the verb (読みかけ matches みかけ), so the 'word before' is a fragment and re-conjugation is unreliable."
+    },
+    "n3-kiru": {
+      "note": "No op: same as n3-kakeru, the target regex starts inside the verb stem."
+    },
+    "n3-ppanashi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-te",
+            "V-dict"
+          ]
+        }
+      ]
+    },
+    "n3-tsutsu-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Register left out: formal style in casual speech is stiff, not wrong."
+    },
+    "n3-ippou-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-ta left out: target also matches contrastive 一方 (上がった一方、…), which is valid."
+    },
+    "n3-tabi-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のたびに",
+          "to": "たびに"
+        },
+        {
+          "from": "の度に",
+          "to": "度に"
+        }
+      ]
+    },
+    "n3-totan": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-toori": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のとおり",
+          "to": "とおり"
+        }
+      ],
+      "note": "Kanji の通り not dropped: target also matches 通り (street), and 駅前通り is valid. とおり↔どおり swap left out (no fitting error type)."
+    },
+    "n3-to-tomo-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "V-masu left out: speeches use 〜ますとともに. Register left out."
+    },
+    "n3-ni-tsurete": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ]
+    },
+    "n3-saichuu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-teiru"
+          ],
+          "to": [
+            "V-ta",
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "の最中",
+          "to": "最中"
+        },
+        {
+          "from": "のさいちゅう",
+          "to": "さいちゅう"
+        }
+      ],
+      "note": "V-dict left out: する最中 is heard."
+    },
+    "n3-te-kara-de-nai-to": {
+      "note": "No safe op. Dict/past before からでないと can read as reason から (決めたからでないと納得できない), and a ます-stem can be a noun (Nからでないと 'not unless from N')."
+    },
+    "n3-tokoro-datta": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-ta (the textbook error 遅れたところだった) left out: たところだった is grammatical ('had just done') when no もう少しで is present. Consider adding it if the spot check shows positives nearly always have もう少しで/危なく."
+    },
+    "n3-ba-yokatta": {
+      "note": "No safe op: the target starts at ば, inside the verb, and the confusable forms (たらよかった, ばいい, なくてよかった) are all grammatical."
+    },
+    "n3-tara-dou": {
+      "note": "No safe op: the target starts inside the verb (た/だ), and てはどう / たらいかが are valid alternatives."
+    },
+    "n3-temo-kamawanai": {
+      "particle": [
+        {
+          "from": "も",
+          "to": [
+            "は"
+          ]
+        }
+      ],
+      "note": "Only the も right before 構 (撮っては構いません ✗, 明日では構いません ✗). Any other も in the sentence must not be touched. Dropping も left out: 撮って構いません is accepted."
+    },
+    "n3-nakucha": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "Register left out: 起きなきゃいけません is common in semi-polite speech."
+    },
+    "n3-te-shou-ga-nai": {
+      "drop": [
+        {
+          "from": "くてしょうがな",
+          "to": "いしょうがな"
+        },
+        {
+          "from": "くてたまら",
+          "to": "いたまら"
+        },
+        {
+          "from": "くてたまり",
+          "to": "いたまり"
+        },
+        {
+          "from": "くて仕方がな",
+          "to": "い仕方がな"
+        },
+        {
+          "from": "くて仕方な",
+          "to": "い仕方な"
+        },
+        {
+          "from": "くてしかたがな",
+          "to": "いしかたがな"
+        }
+      ],
+      "note": "Turns the adjective/たい て-form back into the plain form (暑いしょうがない ✗, 会いたいたまらない ✗). Verb て-forms (気になって) are not touched."
+    },
+    "n3-ni-shite-wa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "わりに / にしても lookalikes left out: some swaps stay acceptable. Target also matches 〜にしてはいけない; the rules are wrong there too."
+    },
+    "n3-ni-shite-mo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n3-to-shitemo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "としたら lookalike left out: several swaps stay grammatical (急いだとしたら、間に合わないでしょう)."
+    },
+    "n3-to-shitara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "としても lookalike left out: not reliably wrong."
+    },
+    "n3-kuse-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のくせに",
+          "to": "くせに"
+        },
+        {
+          "from": "のくせして",
+          "to": "くせして"
+        }
+      ],
+      "note": "のに lookalike left out: 知っているのに、教えてくれない is correct. Register left out: rudeness isn't a style clash."
+    },
+    "n3-wari-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のわりに",
+          "to": "わりに"
+        },
+        {
+          "from": "の割に",
+          "to": "割に"
+        }
+      ],
+      "note": "Watch: target 'わりに' also matches かわりに / 代わりに positives; the slot rules shouldn't find a matching form there, but check."
+    },
+    "n3-kara-ni-wa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "V-masu left out: formal speech uses 参りましたからには. Watch V-te: 来てからには should be wrong (てからは is the correct form), but confirm."
+    },
+    "n3-ba-ii-noni": {
+      "note": "No safe op: the target starts inside the verb (ば), and たらいいのに / ならいいのに are valid alternatives."
+    },
+    "n3-zu": {
+      "note": "No op: the target regex includes the last kana of the stem, so the 'word before' is a fragment. The real errors (しず, 言うず) need re-conjugating inside the target."
+    },
+    "n3-de-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "N → N-no left out: これは私のである is valid. Register left out: であります exists in speeches. Target also matches plain ではない; だではない is wrong there too."
+    },
+    "n2-nomi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-nai-stem"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "No V-ta or V-te in `to`: 述べたのみ and 協力してのみ are fine in formal writing. のみ→だけ is a valid alternative, so no lookalike."
+    },
+    "n2-makuru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No register: 撮りまくりました is normal in polite everyday speech, so a です/ます frame doesn't make it wrong."
+    },
+    "n2-eru-uru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Watch the spot check: target_forms える/うる also sit inside ordinary verbs (考える, 得る 'obtain'), so the corruptor must anchor on the real 得る, not on a verb ending."
+    },
+    "n2-tsutsu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-ta"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "つつ",
+          "with": "つつある",
+          "error": "lookalike"
+        }
+      ],
+      "note": "つつ→ながら is a valid alternative, so not used. Positives that already contain つつある (N3) should be skipped by the lookalike rule."
+    },
+    "n2-kaneru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "かねます",
+          "with": "かねません",
+          "error": "lookalike"
+        },
+        {
+          "swap": "かねる",
+          "with": "かねない",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Lookalike outputs no longer match this point's target_forms, so the §7.4 precheck guard would drop them unless lookalike is exempt like drop."
+    },
+    "n2-kanenai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-nai"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "かねない",
+          "with": "かねる",
+          "error": "lookalike"
+        }
+      ],
+      "note": "かねない→かもしれない is grammatical (just neutral), so not used. The lookalike output fails target_forms (precheck guard)."
+    },
+    "n2-mai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Watch: target_forms まい also matches しまい, 住まい, うまい, てしまいます. Positives from those are mislabelled; the rule must only fire where まい is its own token."
+    },
+    "n2-de-arou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "register": "formal"
+    },
+    "n2-ageku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N-no"
+          ],
+          "to": [
+            "N"
+          ]
+        }
+      ],
+      "note": "あげく→末 is often fine (末 fits any result), so no lookalike."
+    },
+    "n2-sue-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Watch: target_forms 末 also matches 週末, 年末, 月末. 過ごした週末 → 過ごす週末 would be a false corruption if the rule anchors inside 週末. No N-no rule for the same reason."
+    },
+    "n2-nu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No V-masu-stem in `to`: 知りぬ is classical perfective ぬ. Watch: target_forms ぬ matches 死ぬ, 犬 etc.; the rule must only fire on a separate negative ぬ/ん."
+    },
+    "n2-zaru-wo-enai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-te"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "ざるを得",
+          "to": "ざる得"
+        },
+        {
+          "from": "ざるをえ",
+          "to": "ざるえ"
+        }
+      ],
+      "note": "Particle を→が is wrong but the output fails target_forms (precheck guard), so dropping を is used instead. Ichidan verbs: nai-stem = masu-stem, so V-masu-stem gives no change there (guard drops it). せざる (する) may not be recognised as V-nai-stem."
+    },
+    "n2-gatai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "がたい→にくい is sometimes acceptable, so no lookalike. ありがたい matches too; あるがたい is still wrong, so the rule stays safe."
+    },
+    "n2-nagara-although": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "Connection rules only; they are wrong whether ながら means 'while' or 'although'. No lookalike: the two readings share one form."
+    },
+    "n2-ni-mo-kakawarazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "にもかかわらず",
+          "with": "にかかわらず",
+          "error": "lookalike"
+        }
+      ],
+      "note": "No V-masu in `to`: keigo 〜ましたにもかかわらず exists. Lookalike output fails target_forms (precheck guard)."
+    },
+    "n2-ni-kakawarazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No lookalike to にもかかわらず: 年齢にもかかわらず ('despite his age') is often fine. Particle を問わず→に問わず is wrong but fails target_forms (precheck guard)."
+    },
+    "n2-ni-kagirazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "に限らず",
+          "with": "に限り",
+          "error": "lookalike"
+        },
+        {
+          "swap": "にかぎらず",
+          "with": "にかぎり",
+          "error": "lookalike"
+        }
+      ]
+    },
+    "n2-dokoro-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "どころか→だけでなく often stays grammatical, so no lookalike."
+    },
+    "n2-mono-no": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "Watch: ものの also matches 食べものの, 本ものの (noun もの + の); the rule must not fire inside those."
+    },
+    "n2-kara-koso": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-da"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "からこそ",
+          "with": "のでこそ",
+          "error": "lookalike"
+        }
+      ],
+      "note": "No V-ta→V-te: してからこそ ('only after doing') is valid. No N rule: 学生からこそ ('from students') is valid. Lookalike output fails target_forms (precheck guard)."
+    },
+    "n2-kara-to-itte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-da"
+          ],
+          "to": [
+            "Na-adj-na"
+          ]
+        }
+      ],
+      "note": "からといって→から is grammatical, just odd logic; left out."
+    },
+    "n2-ue-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku"
+          ]
+        }
+      ],
+      "note": "No N rule: target_forms 上で/上に also match literal 机の上で, and 机上で is a real word. Watch: 以上は matches 上は."
+    },
+    "n2-ijou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "No N→N-da rule even though 学生だ以上 is the classic mistake: 以上 also means 'more than' (三人以上), so N positives are mostly the wrong point."
+    },
+    "n2-shidai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No V-ta in `to`: 〜た次第です ('that is how it came about') is valid sentence-finally. Watch: しだい also matches 次第に ('gradually')."
+    },
+    "n2-ni-sai-shite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Watch: にあたって also matches literal 当たって ('hit'), e.g. ボールに当たって."
+    },
+    "n2-wo-megutte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "を→に/が is wrong but the output fails target_forms (precheck guard). について is a valid alternative, so no lookalike."
+    },
+    "n2-ni-motozuite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "に基づいて",
+          "with": "にとって",
+          "error": "lookalike"
+        },
+        {
+          "swap": "に沿って",
+          "with": "にとって",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Lookalike outputs fail target_forms (precheck guard). No particle rule: 川を沿って is heard in speech."
+    },
+    "n2-wo-hajime": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Watch: をはじめ also matches 勉強をはじめた ('started'); N→N-da is wrong there too, but those positives are the wrong point."
+    },
+    "n2-ni-oujite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "に応じて→に対して can stay acceptable (要望に対して), so no lookalike."
+    },
+    "n2-ni-kuwaete": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No particle or drop on はもちろん: 味がもちろんいい and casual particle drop are both acceptable."
+    },
+    "n2-nai-koto-ni-wa": {
+      "drop": [
+        {
+          "from": "ないことには",
+          "to": "ないには"
+        }
+      ],
+      "note": "No connection rule: target_forms starts with ない, so the word before is a bare stem and re-conjugating it is unreliable."
+    },
+    "n2-ka-no-you-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta",
+            "V-nai",
+            "V-teiru"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No drop of か: 夢かのように → 夢のように is still correct."
+    },
+    "n2-ni-suginai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "に過ぎない→にほかならない is grammatical (only the nuance flips), so no lookalike."
+    },
+    "n2-bakari-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "ばかりか",
+          "to": "ばかり"
+        }
+      ],
+      "note": "No V-te in `to`: 遅刻してばかりか could read as 'always late?'. Drop output fails target_forms (precheck guard). Watch: ばかりか also matches ばかりかもしれない."
+    },
+    "n2-koto-wa-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No V-nai or V-ta in `to`: 心配しないことはない ('it's not that I don't worry') and 心配したことはない ('never worried') are grammatical, just different meanings."
+    },
+    "n2-osore-ga-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N-no"
+          ],
+          "to": [
+            "N"
+          ]
+        }
+      ],
+      "note": "Particle が→を is wrong but fails target_forms (precheck guard)."
+    },
+    "n2-you-ga-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        }
+      ]
+    },
+    "n2-zu-ni-wa-irarenai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "No lookalike to ざるを得ない: 泣かざるを得ない is grammatical and some speakers accept it."
+    },
+    "n2-te-naranai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "てならない",
+          "with": "てはならない",
+          "error": "lookalike"
+        },
+        {
+          "swap": "でならない",
+          "with": "ではならない",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Watch: target_forms ならない also matches なければならない and てはならない; the V-te rule only fires right after a て-form, so those stay safe."
+    },
+    "n2-kko-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No register: できっこないです is common in friendly polite speech."
+    },
+    "n2-ni-kimatte-iru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da",
+            "Na-adj-na"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ]
+    },
+    "n2-mono-ga-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ]
+    },
+    "n2-to-iu-mono-da": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No N rule: 友達だというものだ is grammatical. Watch: quoted speech (「行きます」というもの) could make V-masu valid."
+    },
+    "n2-nuku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta"
+          ]
+        }
+      ],
+      "note": "No V-te in `to`: 走って抜いた ('ran and overtook') is valid with literal 抜く."
+    },
+    "n2-te-koso": {
+      "drop": [
+        {
+          "from": "てこそ",
+          "to": "こそ"
+        }
+      ],
+      "note": "No connection rule: target_forms includes the て, so re-conjugating breaks the match. Drop only てこそ, not でこそ: 日本でこそ → 日本こそ is still correct."
+    },
+    "n2-koto-dakara": {
+      "particle": [
+        {
+          "from": "の",
+          "to": [
+            "が",
+            "は"
+          ]
+        }
+      ],
+      "note": "Must swap only the の directly before ことだから. 彼の言ったことだから → 彼が言ったことだから is correct."
+    },
+    "n2-ni-hoka-naranai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "にほかならない→に過ぎない is grammatical, so no lookalike."
+    },
+    "n2-mono-nara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-pot",
+            "V-vol"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-vol"
+          ],
+          "to": [
+            "V-pot"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-pot"
+          ],
+          "to": [
+            "V-vol"
+          ]
+        }
+      ],
+      "note": "No V-dict in `to`: dictionary form + ものなら is occasionally used. The pot↔vol swap flips 'if only I could' and 'if you dare'; check it in the spot check."
+    },
+    "n2-koto-kara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No V-masu in `to`: 〜ますことから appears in formal speeches."
+    },
+    "n2-hanmen": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "Watch: 一方 also matches 一方だ (N3) and 一方通行."
+    },
+    "n2-ni-hanshite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "期待に対して can read as 'in contrast with', so no lookalike to に対して."
+    },
+    "n2-ni-shiro": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "Watch: にしろ also matches the command 静かにしろ."
+    },
+    "n2-tsuide-ni": {
+      "particle": [
+        {
+          "from": "の",
+          "to": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "note": "No connection rule: 行って、ついでに (adverb) and 散歩ついでに are both accepted, so verb or noun re-conjugation is unsafe."
+    },
+    "n2-mono-dakara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te"
+          ]
+        }
+      ],
+      "note": "No Na-adj/N→だ rule: だもんで is dialect (Chubu) and 〜だものだから is heard. Watch: もので also matches 'with a thing' (日本製のもので)."
+    },
+    "n2-koto-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "Watch: ことに also matches ことにする/ことになる; many positives may be the wrong point, though the corruption stays wrong."
+    },
+    "n2-te-hajimete": {
+      "drop": [
+        {
+          "from": "ってはじめて",
+          "to": "っはじめて"
+        },
+        {
+          "from": "って初めて",
+          "to": "っ初めて"
+        },
+        {
+          "from": "んではじめて",
+          "to": "んはじめて"
+        },
+        {
+          "from": "んで初めて",
+          "to": "ん初めて"
+        }
+      ],
+      "note": "Drops only after godan っ/ん: dropping て after an ichidan stem gives 食べはじめて ('start eating'), which is valid. No connection rule: target_forms includes the て."
+    },
+    "n2-ta-tokoro-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "No V-dict in `to`: 出かけるところで ('just as I was leaving') is valid. Watch: ところで also matches 'by the way'."
+    },
+    "n2-mono-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "No register: ものですか is the polite version. V-ta is left out of `from`: どうしたものか is valid."
+    },
+    "n2-wo-kikkake-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No を→が swap: がきっかけに is common usage."
+    },
+    "n2-wo-chuushin-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n2-ni-watatte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "にわたって→を通じて is often fine for periods, so no lookalike."
+    },
+    "n2-wo-tsuujite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "を通じて",
+          "with": "を通って",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Not applied to を通して: 窓を通して光が入る → 窓を通って光が入る is still correct. Lookalike output fails target_forms (precheck guard)."
+    },
+    "n2-to-iu-yori": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        }
+      ],
+      "note": "No N/Na-adj→だ rule: 友達だというより ('rather than saying he's a friend') is valid. というか is acceptable too, so no lookalike."
+    },
+    "n2-ni-tomonatte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ]
+    },
+    "n2-amari": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N-no"
+          ],
+          "to": [
+            "N",
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No V-te in `to`: 心配して、あまり眠れなかった (adverb あまり) is valid. Watch: positives with adverb あまり (私のあまり好きじゃない…)."
+    },
+    "n2-ni-sakidatte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te"
+          ]
+        }
+      ]
+    },
+    "n2-wo-komete": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "を→で is wrong but fails target_forms (precheck guard)."
+    },
+    "n2-wa-tomokaku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "は→が is wrong but fails target_forms (precheck guard)."
+    },
+    "n2-nuki-de": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n2-you-de-wa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj-na"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N-no"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ]
+    },
+    "n2-koto-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "Dropping こと gives a valid question (何度注意したか), so no drop. い-adjectives (うれしかったことか) get no rule."
+    },
+    "n2-ni-shite-mireba": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Watch: にすれば/にしたら also match 静かにすれば ('if you make it quiet')."
+    },
+    "n2-ni-kakete-wa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Dropping は (にかけて) is not reliably wrong, so no drop."
+    },
+    "n2-kara-suru-to": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Check the spot check for だからして, an old-fashioned 'therefore' that might make Nだからして pass."
+    },
+    "n2-jou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "note": "Watch: target_forms 上/じょう are very loose (上手, じょうぶ in kana copies). Only fire where 上 is a separate suffix token after a noun."
+    },
+    "n2-ge": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj-stem"
+          ],
+          "to": [
+            "I-adj",
+            "I-adj-ku"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "Watch: target_forms げ matches 上げる, 逃げる, おかげ. Only fire where げ is a separate suffix token."
+    },
+    "n2-koto-naku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No V-ta in `to`: 行ったことなく (が dropped in writing) is sometimes seen."
+    },
+    "n2-ni-soui-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu",
+            "V-te"
+          ]
+        }
+      ],
+      "register": "formal"
+    },
+    "n2-to-ieba": {
+      "note": "No safe operation. Nだといえば and Nのといえば can be valid (quotation / pronoun の), V-masu + といえば is a valid quote, and というより/というか don't reliably break the sentence."
+    },
+    "n1-beku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "In すべく the word before is classical す (= する); the conjugator must map it to する (しないべく, したべく). No べき swap: すべき努力を… can stay grammatical."
+    },
+    "n1-bekarazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No register rule: proverbs like 働かざる者食うべからず and 初心忘るべからず are normal in casual speech. 忘る is a classical dictionary form; skip it if the conjugator can't read it. No べきではない swap: it stays grammatical."
+    },
+    "n1-sura": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No particle rule: the particle before すら (にすら, とすら) varies, and a swap is often still fine. No も/さえ swap: both stay correct."
+    },
+    "n1-meku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n1-kirai-ga-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-teiru is left out of to: 依存しているきらいがある is real usage. No 嫌い swap: 〜のが嫌いだ makes a correct sentence."
+    },
+    "n1-karou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "I-adj-stem"
+          ],
+          "to": [
+            "I-adj"
+          ]
+        }
+      ],
+      "note": "UniDic keeps かろ inside the adjective token (寂しかろ+う), so 'the word before' must be the adjective stem. No register rule: よかろう is used in casual (old-fashioned) speech. No drop: それでよ is valid casual speech."
+    },
+    "n1-mamire": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "まみれ",
+          "with": "ずくめ",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Not swapped with だらけ: 泥だらけ is correct. Watch 借金ずくめ in the spot check."
+    },
+    "n1-zukume": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No lookalike: いいことだらけ is correct, and 黒まみれ can read as 'covered in black grime'."
+    },
+    "n1-ga-hayai-ka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu",
+            "V-nai"
+          ]
+        }
+      ],
+      "note": "No や否や/とたん swap: they are near-synonyms and stay correct."
+    },
+    "n1-ya-inaya": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "発売されるや否や: the word before is the passive auxiliary; only touch it if the conjugator handles passives."
+    },
+    "n1-sobakara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu",
+            "V-nai"
+          ]
+        }
+      ],
+      "note": "Tatoeba matches like 彼のそばから (from beside him) aren't this point; they have a noun or の before, so no rule fires on them."
+    },
+    "n1-omoikiya": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        }
+      ],
+      "note": "V-masu left out of to: a polite quote before と思いきや can be acceptable."
+    },
+    "n1-gatera": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-ta"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No ながら swap: 送りながら、郵便局に寄った is correct."
+    },
+    "n1-n-bakari": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-ta"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "んばかり",
+          "to": "ばかり"
+        }
+      ],
+      "note": "For ichidan verbs V-masu-stem equals V-nai-stem; the 'must differ' guard drops those."
+    },
+    "n1-wa-oroka": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "particle": [
+        {
+          "from": "も",
+          "to": [
+            "が",
+            "を"
+          ]
+        }
+      ],
+      "note": "Particle rule: only the も in the second half, after はおろか (ひらがなも → ひらがなが). Never a も before はおろか."
+    },
+    "n1-wo-motte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No particle rule: を is inside the target, and でもって is a valid colloquial form. No を持って swap (a spelling issue, often seen). No register rule: 身をもって is everyday speech."
+    },
+    "n1-nara-dewa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "ならではの",
+          "to": "ならでは"
+        }
+      ],
+      "note": "Drop only where ならではの is followed by a noun (京都ならでは景色 ✗). Skip it when ならではの is followed by だ or です (rare)."
+    },
+    "n1-ni-itatte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No particle rule for the から in から…に至るまで: it isn't next to the target."
+    },
+    "n1-wo-kawakiri-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n1-wo-yoso-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No をものともせず swap: 周囲の反対をものともせず is correct."
+    },
+    "n1-tomo-naru-to": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ]
+    },
+    "n1-taru-mono": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n1-to-atte": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "N-da left out: 〜だとあって is uncertain. No とあれば swap: generic statements stay acceptable."
+    },
+    "n1-zu-ni-wa-okanai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "ずにはおかない",
+          "with": "ずにはいられない",
+          "error": "lookalike"
+        }
+      ],
+      "note": "V-masu-stem gives しずには for する (a listed mistake). Watch the lookalike: with a causative and a thing as subject (映画は…感動させずにはいられない) it is wrong. With a person as subject it may only sound odd."
+    },
+    "n1-zu-ni-wa-sumanai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "ずには済まない",
+          "with": "ずに済む",
+          "error": "lookalike"
+        }
+      ],
+      "note": "The では済まない regex also matches 〜だけでは済まない, which isn't this point; the rules only fire on ずには済まない or a ない-stem. Watch the lookalike: it flips the meaning ('can avoid'), which clashes with the のだから reason clause. Check that it doesn't read as plausible."
+    },
+    "n1-wo-kinjienai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "No particle rule: を is inside the target."
+    },
+    "n1-te-yamanai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "V-masu-stem left out: V-stem + やまない is a real compound (降りやまない). The token before やまない is the te-particle て/で; re-conjugate the verb before it."
+    },
+    "n1-kiwamarinai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-na",
+            "Na-adj-da"
+          ]
+        }
+      ],
+      "note": "UniDic tags 失礼, 危険, 迷惑 as nouns that can be na-adjectives; treat them as Na-adj."
+    },
+    "n1-n-ga-tame": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-masu-stem",
+            "V-ta"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "んがため",
+          "to": "がため"
+        }
+      ]
+    },
+    "n1-nari": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "The target regex includes the verb's last kana, so the match overlaps the verb. Only V-masu (帰りますなり) keeps the regex matching; V-ta etc. fail the precheck guard. 〜たなり is also real (archaic 'and never since'). No lookalike: the regex makes a clean なり/なりに swap impossible."
+    },
+    "n1-nari-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "それなりに: それ is a pronoun, so it may not count as N."
+    },
+    "n1-made-mo-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "V-te left out: 〜てまでも is a real pattern."
+    },
+    "n1-ni-taru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No 足りる swap: 信頼に足りる is also in use."
+    },
+    "n1-de-wa-arumaishi": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No ではないし swap: it stays correct. No register rule: じゃあるまいし is casual, ではあるまいし is neutral."
+    },
+    "n1-to-bakari-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-nai"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "とばかりに",
+          "with": "んばかりに",
+          "error": "lookalike"
+        }
+      ],
+      "note": "Most examples have an imperative or a quote before とばかりに; the connection rule only fires on dictionary and ない forms."
+    },
+    "n1-mono-wo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta",
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        }
+      ],
+      "note": "No のに swap: it stays correct. No drop: 〜もの。 is valid casual speech."
+    },
+    "n1-wo-yogi-naku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "register": "formal"
+    },
+    "n1-to-iedomo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "といえども",
+          "with": "というと",
+          "error": "lookalike"
+        }
+      ],
+      "note": "N-da left out: 春だとはいえ is correct. The lookalike only swaps といえども, not とはいえ."
+    },
+    "n1-de-are": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No register rule: 何であれ is used in conversation."
+    },
+    "n1-zujimai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-nai-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "For する, V-masu-stem gives しずじまい (a listed mistake). Ichidan stems that don't change are dropped by the 'must differ' guard."
+    },
+    "n1-beku-mo-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "No べきではない swap: 望むべきではない stays grammatical."
+    },
+    "n1-ni-koshita-koto-wa-nai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "Na-adj"
+          ],
+          "to": [
+            "Na-adj-da",
+            "Na-adj-na"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "I-adj"
+          ],
+          "to": [
+            "I-adj-ku",
+            "I-adj-stem"
+          ]
+        }
+      ]
+    },
+    "n1-wo-mono-tomo-sezu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No をよそに swap: 怪我をよそに can pass as 'ignoring his injury'."
+    },
+    "n1-ga-saigo": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "note": "For たら最後 the match ら最後 starts inside the たら token; re-conjugate the verb before たら (始めるら最後 ✗ is also wrong)."
+    },
+    "n1-kiri": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-ta"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        }
+      ],
+      "note": "The きり regex also matches はっきり, すっきり, 思いきり, きりがない. The rule only fires after a verb's た-form, so those are safe, but the positives are noisy."
+    },
+    "n1-ikan": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "N-no left out: 理由のいかん is correct. No いかんで/いかんによらず swap: both readings can stay plausible."
+    },
+    "n1-ni-kakotsukete": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No ついでに swap: 出張のついでに is correct."
+    },
+    "n1-ni-taenai": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "The kana regex にたえ also matches 〜にたえず (絶えず) in Tatoeba; corruptions there are still wrong, but the positive is mislabelled. No 絶えない swap: it's a spelling issue."
+    },
+    "n1-ni-soku-shite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No に即した→に即して swap: 現状に即して対策が必要だ is still acceptable."
+    },
+    "n1-katagata": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "register": "formal",
+      "note": "Kana かたがた also means 方々 (people) in Tatoeba, usually after の, so the rule doesn't fire there."
+    },
+    "n1-nagara-ni": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-masu-stem"
+          ],
+          "to": [
+            "V-dict",
+            "V-te"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No ながら swap: 生まれながらの and 涙ながら are borderline acceptable."
+    },
+    "n1-to-mo-naku": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "ともなく",
+          "with": "ともなると",
+          "error": "lookalike"
+        }
+      ]
+    },
+    "n1-to-areba": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "N-da left out: 〜だとあれば is uncertain. No とあって swap: 君の頼みとあって、断れない can pass."
+    },
+    "n1-nara-iza-shirazu": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ]
+    },
+    "n1-wo-oite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No を置いて swap: it's a common spelling of the same phrase."
+    },
+    "n1-ni-hikikae": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "のにひきかえ",
+          "to": "にひきかえ"
+        }
+      ],
+      "note": "Drop: the nominalising の after a verb or adjective (真面目なのにひきかえ → 真面目なにひきかえ ✗). Connection N-no only fires straight after a noun (去年のにひきかえ ✗)."
+    },
+    "n1-majiki": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-nai",
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        }
+      ],
+      "particle": [
+        {
+          "from": "に",
+          "to": [
+            "を",
+            "が"
+          ]
+        }
+      ],
+      "note": "Particle rule: only the に right before あるまじき (教師にあるまじき). で is left out of to: 教師であるまじき is unclear. ある's ない-form is just ない (教師にないまじき ✗ is still wrong)."
+    },
+    "n1-te-kara-to-iu-mono": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-te"
+          ],
+          "to": [
+            "V-dict",
+            "V-ta",
+            "V-nai"
+          ]
+        }
+      ],
+      "note": "The token right before から is the te-particle て/で; re-conjugate the verb before it."
+    },
+    "n1-tomo-arou": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No particle rule for the が after 者/人: it isn't next to the target, and the sentence may have other が."
+    },
+    "n1-kara-aru": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "lookalike": [
+        {
+          "swap": "からある",
+          "with": "からする",
+          "error": "meaning"
+        },
+        {
+          "swap": "からする",
+          "with": "からある",
+          "error": "meaning"
+        }
+      ],
+      "note": "The からの regex matches ordinary 東京からの手紙 in Tatoeba (noisy positives). からする→からある should only hit prices (百万円からある時計 ✗); からある→からする only size or weight."
+    },
+    "n1-to-wa": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict",
+            "V-ta"
+          ],
+          "to": [
+            "V-te",
+            "V-masu-stem"
+          ]
+        }
+      ],
+      "note": "The とは regex matches the topic とは, 〜とは限らない and 〜とは思わない; positives are noisy. The connection rule is still wrong in all of them. No にしては/は swap."
+    },
+    "n1-dani": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "V-dict"
+          ],
+          "to": [
+            "V-ta",
+            "V-te",
+            "V-masu"
+          ]
+        },
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "The だに regex matches いまだに (still) in Tatoeba; skip it if UniDic splits いまだに. No register rule: 微動だにしない is common in speech."
+    },
+    "n1-to-kitara": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no"
+          ]
+        }
+      ],
+      "note": "No register rule: ときたら is colloquial but works in です/ます speech. N-da left out: 〜だときたら is uncertain."
+    },
+    "n1-no-itari": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-da"
+          ]
+        }
+      ],
+      "drop": [
+        {
+          "from": "の至り",
+          "to": "至り"
+        }
+      ],
+      "note": "No register rule: 若気の至り is everyday speech."
+    },
+    "n1-ni-shite": {
+      "connection": [
+        {
+          "slot": "before",
+          "from": [
+            "N"
+          ],
+          "to": [
+            "N-no",
+            "N-da"
+          ]
+        }
+      ],
+      "note": "No にしては swap: 名人にしてはこの失敗 reads fine. The にして regex also matches 大切にして and にしては (noisy positives); N-no/N-da corruptions are still wrong there."
+    }
+  }
+}

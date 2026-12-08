@@ -1,0 +1,68 @@
+{"text": "もしかしたら、犯人は彼に相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "もしかしたら doubts; に相違ない is certain."}
+{"text": "部屋が真っ暗だから、皆が本を読んでいるに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A dark room is no evidence of reading."}
+{"text": "一度も勉強しなかったから、彼は満点を取るに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No study gives no certainty of full marks."}
+{"text": "足跡が一つもないから、大勢が通ったに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "No footprints contradicts many people passing."}
+{"text": "私は今、冷たい水が飲みたいに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker doesn't infer their own desire."}
+{"text": "火は完全に消えたから、今も燃えているに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A dead fire contradicts still burning."}
+{"text": "ママ、今日のおやつはプリンに相違ないね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff written form is odd from a child."}
+{"text": "この人の首の上には、頭があるに相違ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd inference of the obvious."}
+{"text": "これは父の友人の会社の部長の妻の車の鍵に相違ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives."}
+{"text": "水を飲んだ者の口には、水が入ったに相違ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Circular inference nobody would make."}
+{"text": "彼は何か大事なことを隠すているに相違ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "隠すている should be 隠している."}
+{"text": "これは有名な画家が描いたの作品に相違ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "描いたの作品 should be 描いた作品."}
+{"text": "窓が壊すられているから、泥棒が入ったに相違ない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "壊すられている should be 壊されている."}
+{"text": "この足跡は熊のものに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "彼女は真実を知っているに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "火は台所から出たに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あの様子では、試験に失敗したに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この手紙を書いたのは同じ人物に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "千年前、ここに大きな町があったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "彼の話は作り話に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "新しい駅ができれば、町は便利になるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あの老人は昔、船乗りだったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この絵は本物に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "彼らは道に迷ったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "空の様子から見て、明日は雨に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "母親は息子の帰りを待っているに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この薬の開発には長い時間がかかったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "こちらは、社長の署名に相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal confirmation that something is correct."}
+{"text": "上記の内容は事実に相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal confirmation that something is correct."}
+{"text": "盗まれたのは、この時計に相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "届けられた財布は、私のものに相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "彼は約束を忘れたに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あれほど練習したのだ、次は勝つに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この事故は運転手の不注意によるものに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "その知らせを聞いて、両親は喜んだに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "彼が黙っているのは、何か理由があるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この古い家には、昔の宝が眠っているに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "物価はこれからも上がるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あの二人は兄弟に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "山の上は、ここよりずっと寒いに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "一人で国を出た彼は、寂しかったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この本は多くの読者に愛されるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "彼女こそ次の社長になるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "泥棒は裏口から逃げたに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "手が震えているのは、緊張しているからに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この石は遠い国から運ばれたに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "彼の沈黙は反対の印に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "これだけ売れれば、会社の利益は増えたに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あの店の人気の秘密は、味に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "誰かが窓を開けたに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "戦争の時代、人々の生活は苦しかったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この方法なら、費用は安いに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "子どもたちは今ごろ、海で泳いでいるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "あの笑顔を見ると、合格したに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この計算はどこかが間違っているに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "彼の成功の裏には、家族の支えがあったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "電話に出ないところを見ると、留守に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "この骨は、大きな動物のものに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "新しい法律は、国民に歓迎されるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "その噂を流したのは、彼に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "この橋は近いうちに壊れるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "これは提出した書類の写しに相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal confirmation that something is correct."}
+{"text": "この荷物は母が送ったものに相違ありません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "彼ほどの人物なら、信頼できるに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "時計が止まったのは、夜中の二時に相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}
+{"text": "医者の言葉に、彼は安心したに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "道路が濡れているから、夜に雨が降ったに相違ない。", "label": "correct", "error_type": null, "register": "written", "note": "Plain form + に相違ない: strong, formal certainty."}
+{"text": "この味は、祖母が作ったものにそういない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun straight before に相違ない: strong, formal certainty."}

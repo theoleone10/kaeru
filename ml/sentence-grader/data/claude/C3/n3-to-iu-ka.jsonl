@@ -1,0 +1,58 @@
+{"text": "風邪をひいたというか、今日は学校を休みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "というか refines a word; it is not 'so' or a reason."}
+{"text": "電車が遅れたというか、会議に間に合いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "というか can't link cause and result."}
+{"text": "母は料理が上手というか、私は掃除が下手です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Second part doesn't refine the first."}
+{"text": "私は犬が好きというか、昨日は雨でした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Unrelated clauses; no correction or refinement."}
+{"text": "彼は医者というか、田中さんは歌手だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "B must restate A about the same thing."}
+{"text": "今日は寒いというか、りんごを三つ買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a refinement of 'cold'."}
+{"text": "彼は友達というか、友達です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "No refinement: repeats the same word."}
+{"text": "水というか、水を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless self-correction repeating the same word."}
+{"text": "これは本というか、本です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "というか with identical A and B is meaningless."}
+{"text": "犬というか、犬が好きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "No natural refinement; odd repetition."}
+{"text": "静かというか、寂しい町ですでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですでした is broken; というか is fine."}
+{"text": "彼女は友達というか、家族みたいな存在だある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "だある is broken; というか is fine."}
+{"text": "大胆というか無謀というか、彼は本当にはしるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "はしるました is broken; というか is fine."}
+{"text": "この映画は退屈というか、難しかったです。", "label": "correct", "error_type": null, "register": "polite", "note": "というか refines 'boring' to 'hard to follow'."}
+{"text": "彼は上司というか、先生のような人です。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun というか refines the label."}
+{"text": "疲れたというか、眠いというか、動けません。", "label": "correct", "error_type": null, "register": "polite", "note": "AというかBというか lists ways to put it."}
+{"text": "その店は安いというか、ほとんど無料です。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'cheap' to 'almost free'."}
+{"text": "部屋は狭いというか、物が多すぎるんです。", "label": "correct", "error_type": null, "register": "polite", "note": "Corrects the cause: too many things."}
+{"text": "彼女は優しいというか、少し甘いと思います。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'kind' to 'soft'."}
+{"text": "この料理は辛いというか、痛いくらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "'Spicy, or rather painful' is a refinement."}
+{"text": "田中さんは真面目というか、頑固な人です。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective というか with no だ."}
+{"text": "あの人は友達というか、ライバルですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'friend' to 'rival'."}
+{"text": "今日は暑いというか、むし暑いですね。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'hot' to 'muggy'."}
+{"text": "それは失敗というか、いい勉強になりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Reframes 'failure' as a lesson."}
+{"text": "彼の説明は丁寧というか、少し長いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Politely refines 'careful' to 'long'."}
+{"text": "新しい先生は厳しいというか、熱心です。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'strict' to 'enthusiastic'."}
+{"text": "試験は難しいというか、時間が足りませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "Corrects the real problem: not enough time."}
+{"text": "この町は静かというか、人が少ないです。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'quiet' to 'few people'."}
+{"text": "兄は忙しいというか、いつも出張中です。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'busy' to 'always away'."}
+{"text": "あの歌は有名というか、誰でも知っています。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'famous' to 'everyone knows'."}
+{"text": "母は心配性というか、少し大げさです。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'worrier' to 'exaggerates'."}
+{"text": "この服は派手というか、目立ちすぎます。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'flashy' to 'too conspicuous'."}
+{"text": "弟は元気というか、うるさいくらいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Refines 'energetic' to 'noisy'."}
+{"text": "彼は大胆というか、無謀というか、すごい人だ。", "label": "correct", "error_type": null, "register": "casual", "note": "AというかBというか: 'bold or reckless'."}
+{"text": "この漫画、面白いというか、泣けるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'funny' to 'moving'."}
+{"text": "いい人というか、お人よしだよね。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'nice person' to 'pushover'."}
+{"text": "眠いというか、頭が全然働かない。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'sleepy' to 'brain not working'."}
+{"text": "っていうか、お腹すいたんだけど。", "label": "correct", "error_type": null, "register": "casual", "note": "Sentence-initial casual 'I mean...' to change topic."}
+{"text": "っていうか、その服どこで買ったの？", "label": "correct", "error_type": null, "register": "casual", "note": "Casual topic switch with っていうか."}
+{"text": "っていうか、もう帰っていい？", "label": "correct", "error_type": null, "register": "casual", "note": "Casual opener 'I mean, can I go home?'."}
+{"text": "っていうか、宿題やった？", "label": "correct", "error_type": null, "register": "casual", "note": "Casual topic change to homework."}
+{"text": "あれは冗談というか、本気だったと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "Corrects 'joke' to 'serious'."}
+{"text": "彼女、美人っていうか、かっこいいよね。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual っていうか refines 'beautiful' to 'cool'."}
+{"text": "この店、高いっていうか、量が少ない。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines the complaint: small portions."}
+{"text": "疲れたっていうか、もう何もしたくない。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'tired' to 'want to do nothing'."}
+{"text": "っていうか、今何時？", "label": "correct", "error_type": null, "register": "casual", "note": "Casual opener, 'I mean, what time is it?'."}
+{"text": "あいつは友達っていうか、兄弟みたいだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'friend' to 'like a brother'."}
+{"text": "うれしいっていうか、ほっとしたよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Refines 'happy' to 'relieved'."}
+{"text": "っていうか、それ私のかさなんだけど。", "label": "correct", "error_type": null, "register": "casual", "note": "Casual 'I mean, that's my umbrella'."}
+{"text": "この政策は大胆というか、危うい面もある。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'bold' to 'risky'."}
+{"text": "その発言は率直というか、配慮に欠けていた。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'frank' to 'thoughtless'."}
+{"text": "彼の態度は自信というか、傲慢に見えた。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'confidence' to 'arrogance'."}
+{"text": "この町は古いというか、時間が止まっている。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'old' to 'time has stopped'."}
+{"text": "彼女の絵は個性的というか、独特な世界だ。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'individual' to 'unique world'."}
+{"text": "結果は残念というか、予想どおりであった。", "label": "correct", "error_type": null, "register": "written", "note": "Corrects 'regrettable' to 'as expected'."}
+{"text": "それは努力というか、執念に近いものだった。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'effort' to 'obsession'."}
+{"text": "彼の人生は波乱というか、物語のようだ。", "label": "correct", "error_type": null, "register": "written", "note": "Refines 'turbulent' to 'like a story'."}
+{"text": "この制度は便利というか、問題が多い。", "label": "correct", "error_type": null, "register": "written", "note": "Corrects 'convenient' to 'problematic'."}

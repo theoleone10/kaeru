@@ -1,0 +1,36 @@
+{"text": "この規則は、考えるだに全員が守るべきだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "考えるだに expresses an intense reaction, not a reason for a rule or obligation."}
+{"text": "新製品の発売は、聞くだに来週の月曜だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "聞くだに conveys strong emotion at hearing something, not a neutral hearsay report."}
+{"text": "昨日の昼食の内容は、想像するだに普通だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "想像するだに requires an intense emotional reaction, not an ordinary neutral evaluation."}
+{"text": "驚いた男は、微動だにせず部屋を飛び出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "微動だにせず means not moving at all, contradicting dashing out of the room."}
+{"text": "優勝を確信しながら、勝利など夢にだに思わなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "夢にだに思わない means never imagining something, contradicting being convinced of victory."}
+{"text": "彼女は試合の結果を聞くだに帰宅した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "聞くだに expresses strong emotion, not an immediate next action like 聞くや否や."}
+{"text": "私の友達の兄の家の猫は、そこで微動だにしなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the long possessive chain 私の友達の兄の家の猫 is very unnatural."}
+{"text": "私が明日会社という場所へ行くことは、考えるだに嫌だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 会社という場所へ行く is awkwardly wordy; natives say 出社する."}
+{"text": "人が口から言葉を出して語る悪口は、聞くだに不快です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 口から言葉を出して語る is bizarrely over-literal and unnatural."}
+{"text": "自分の口に辛い物が入るのは、想像するだに恐ろしい。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 自分の口に入る is unnatural phrasing for eating spicy food."}
+{"text": "強い風が吹きても、古い石像は微動だにしなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "吹きても is a broken conjugation of 吹く; target だに is fine."}
+{"text": "静かい村が急に有名になるとは、夢にだに思いませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かい is wrong because 静か is a な-adjective (静かな); だに is fine."}
+{"text": "戦争で多くの人が死ぬた話は、聞くだに悲しい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "死ぬた is a broken past form of 死ぬ; target だに is fine."}
+{"text": "恐怖で激しく震えながら、彼は微動だにしなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "微動だにしない means not moving at all, contradicting trembling violently."}
+{"text": "その事件については、考えるだに何も思い浮かばない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "考えるだに conveys strong emotion at the thought, not failing to recall."}
+{"text": "事故については、想像するだに十分に注意してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "想像するだに expresses an emotional reaction and cannot take a request."}
+{"text": "予想どおりの結果が出たとは、夢にだに思わなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "夢にだに思わない implies total surprise, contradicting an expected outcome."}
+{"text": "駅の場所は、通行人に聞くだにすぐ分かった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "聞くだに expresses emotion on hearing, not learning something by asking."}
+{"text": "この難問は、一時間考えるだに解決できた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "考えるだに expresses instant emotion, not solving something after long thought."}
+{"text": "空から降る冷たい水滴に濡れるのは、想像するだに嫌だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 空から降る冷たい水滴 is bizarrely over-literal for cold rain."}
+{"text": "彼は自分の体を全く動かさずに、微動だにしなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 自分の体を全く動かさずに redundantly repeats 微動だにしない."}
+{"text": "外国の地面の上に住むとは、夢にだに思いませんでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 外国の地面の上に住む is unnatural phrasing for living abroad."}
+{"text": "人間の体から赤い血が出る事故は、聞くだに恐ろしい。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 人間の体から赤い血が出る is awkwardly over-literal and redundant."}
+{"text": "故郷へ二度と帰るないことは、想像するだに辛い。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "帰るない is a broken negative of 帰る; 想像するだに is fine."}
+{"text": "雪山で激しいかった吹雪の体験談は、聞くだに恐ろしい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "激しいかった is a broken past form of 激しい; 聞くだに is fine."}
+{"text": "長いく続いた不況が終わるとは、夢にだに思いませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "長いく is a broken adverbial form of 長い; 夢にだに is fine."}
+{"text": "突然職を失うことなど、考えるだに恐ろしい。", "label": "correct", "error_type": null, "register": "written", "note": "考えるだに conveys dread at even the thought of losing work."}
+{"text": "信じた人に裏切られるのは、考えるだに胸が痛みます。", "label": "correct", "error_type": null, "register": "polite", "note": "考えるだに expresses deep pain at merely thinking of betrayal."}
+{"text": "大病を患った家族の苦労は、想像するだに胸が詰まる。", "label": "correct", "error_type": null, "register": "written", "note": "想像するだに shows strong emotion at merely imagining hardship."}
+{"text": "個人情報が流出する事態は、想像するだに恐ろしいです。", "label": "correct", "error_type": null, "register": "polite", "note": "想像するだに conveys fear at merely picturing a data breach."}
+{"text": "その悲惨な事故の経緯は、聞くだに痛ましい。", "label": "correct", "error_type": null, "register": "written", "note": "聞くだに expresses sorrow at even hearing of the tragedy."}
+{"text": "弱者を欺く手口は、聞くだに腹立たしい。", "label": "correct", "error_type": null, "register": "written", "note": "聞くだに conveys indignation at merely hearing of the scheme."}
+{"text": "相手の猛攻を受けても、横綱は微動だにしなかった。", "label": "correct", "error_type": null, "register": "written", "note": "微動だにしなかった shows the wrestler did not budge at all."}
+{"text": "警備員は炎天下で一時間、微動だにせず立ち続けた。", "label": "correct", "error_type": null, "register": "written", "note": "微動だにせず means standing without moving even a muscle."}
+{"text": "幼なじみと異国で再会するとは、夢にだに思わなかった。", "label": "correct", "error_type": null, "register": "written", "note": "夢にだに思わなかった expresses never expecting this reunion."}
+{"text": "この賞をいただけるとは、夢にだに思いませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "夢にだに思いませんでした politely expresses complete surprise at winning."}

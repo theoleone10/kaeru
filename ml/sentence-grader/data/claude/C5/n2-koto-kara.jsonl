@@ -1,0 +1,11 @@
+{"text":"店の前に長い列があることから、別の店に行ってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"ことから cannot introduce a request; use ので or から instead.","source_text":"店の前に長い列があることから、人気があるとわかります。"}
+{"text":"店の前に長い列があることから、今日は別の店で食べたいです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ことから for a personal reason where ので or から is needed.","source_text":"店の前に長い列があることから、人気があるとわかります。"}
+{"text":"説明が英語であることから、海外の製品に判断した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of と before 判断した.","source_text":"説明が英語であることから、海外の製品だと判断した。"}
+{"text":"説明が英語であることから、海外の製品なと判断した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses な instead of だ before quotation particle と after a noun.","source_text":"説明が英語であることから、海外の製品だと判断した。"}
+{"text":"彼はたっぷりと朝食を食べることから、会社に出かけた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ことから instead of てから to say he left after eating.","source_text":"彼はまずたっぷりと朝食を食べることから始めた。"}
+{"text":"彼はまずたくさんの量の朝の食べ物を食べることから始めた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but たくさんの量の朝の食べ物を食べる is awkward; natives say たっぷりと朝食を食べる.","source_text":"彼はまずたっぷりと朝食を食べることから始めた。"}
+{"text":"かれはつまをうしなったことからけっしてたちなおれないだろうとおもいますが、かわいそうだね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite おもいますが with casual かわいそうだね in one sentence.","source_text":"かれはつまをうしなったことからけっしてたちなおれないだろうとおもう。"}
+{"text":"このことから、会社に事故の責任について確認してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"ことから introduces a conclusion, not a request; use そのため instead.","source_text":"このことから、会社には事故の責任が無いことになる。"}
+{"text":"このことから、会社には事故の責任が無いことになりますが、それはおかしいよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ことになりますが with casual おかしいよ in one sentence.","source_text":"このことから、会社には事故の責任が無いことになる。"}
+{"text":"彼は妻を失ったことから決して立ち直れるだろうと思う。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"決して requires a negative verb, not affirmative 立ち直れる.","source_text":"彼は妻を失ったことから決して立ち直れないだろうと思う。"}
+{"text":"彼は妻を失ったことから決して立ち直れないだろうを思う。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of quotation particle と before 思う.","source_text":"彼は妻を失ったことから決して立ち直れないだろうと思う。"}

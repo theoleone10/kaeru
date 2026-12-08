@@ -44,5 +44,17 @@ yarn-error.*
 # secrets
 .env
 
+# Sentence-grader pipeline outputs (spec §7.2)
+ml/sentence-grader/data/*
+!ml/sentence-grader/data/claude/
+!ml/sentence-grader/data/c4_batches/
+ml/sentence-grader/out/
+ml/sentence-grader/.venv/
+ml/sentence-grader/**/__pycache__/
+ml/sentence-grader/**/.pytest_cache/
+
 # Supabase CLI local state
 supabase/.temp/
+
+# Gold test set backups: never committed, never shown to AI sessions (spec 7.7)
+private/

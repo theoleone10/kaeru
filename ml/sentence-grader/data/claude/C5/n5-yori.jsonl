@@ -1,0 +1,10 @@
+{"text":"中国語に話すことでは彼女は私より優れている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を for the object of 話す.","source_text":"中国語を話すことでは彼女は私より優れている。"}
+{"text":"中国語の言葉を口から出すことでは彼女は私より優れている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but natives say 中国語を話す, not 言葉を口から出す.","source_text":"中国語を話すことでは彼女は私より優れている。"}
+{"text":"こういう場合には、妥協するよりほか仕方をない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が before ない in 仕方がない.","source_text":"こういう場合には、妥協するよりほか仕方がない。"}
+{"text":"ボーナスがいつもより同じだったのでがっかりした。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses より instead of と with 同じ to express sameness.","source_text":"ボーナスがいつもより少なかったのでがっかりした。"}
+{"text":"ボーナスがいつもより少なかったので、とても悲しいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だった to い-adjective 悲しい instead of conjugating to 悲しかった.","source_text":"ボーナスがいつもより少なかったのでがっかりした。"}
+{"text":"一人っきりより、二人の方が一番楽しいよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Combines two-way comparison より and の方が with superlative 一番.","source_text":"一人っきりより、二人の方が楽しいよ。"}
+{"text":"一人っきりより、二人の方が楽しいだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だ directly to い-adjective 楽しい; should be 楽しいよ.","source_text":"一人っきりより、二人の方が楽しいよ。"}
+{"text":"バスは予定の時間より10分遅れで駅で着いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the arrival point of 着く.","source_text":"バスは予定の時間より10分遅れで着いた。"}
+{"text":"バスは予定の時間よりちょうど時間通りに着いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Comparative より clashes with 時間通りに, which expresses exact arrival.","source_text":"バスは予定の時間より10分遅れで着いた。"}
+{"text":"こういう場合には、妥協するよりほか仕方がありませんが、本当に嫌だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありません with rough casual だぜ in one sentence.","source_text":"こういう場合には、妥協するよりほか仕方がない。"}

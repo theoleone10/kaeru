@@ -1,0 +1,12 @@
+{"text":"この自動販売機に500円硬貨は使えらない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"使えらない is an invalid negative of ichidan verb 使える; should be 使えない.","source_text":"この自動販売機に500円硬貨は使えない。"}
+{"text":"患者の体内で再び脈打つ始める。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Attaches 始める to dictionary form 脈打つ instead of stem 脈打ち.","source_text":"患者の体内で再び脈打ち始める。"}
+{"text":"患者の体内へ再び脈打ち始める。","label":"incorrect","error_type":"particle","register":"written","note":"Uses directional へ instead of location marker で.","source_text":"患者の体内で再び脈打ち始める。"}
+{"text":"君が彼に侮辱したので、彼は君に腹を立てている。","label":"incorrect","error_type":"particle","register":"casual","note":"Transitive 侮辱する takes を, not に, for the person insulted.","source_text":"君が彼を侮辱したので、彼は君に腹を立てている。"}
+{"text":"君が彼を侮辱したのに、彼は君に腹を立てている。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses のに (even though) instead of ので (because) for an expected reaction.","source_text":"君が彼を侮辱したので、彼は君に腹を立てている。"}
+{"text":"もう過去のことは水を流したいんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に, breaking the idiom 水に流す.","source_text":"もう過去のことは水に流したいんだ。"}
+{"text":"もう過去のことは水の中に流したいんだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"水の中に流す is an awkward literal wording; natives say 水に流す.","source_text":"もう過去のことは水に流したいんだ。"}
+{"text":"なぜ京都で行ったのですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of へ/に for the destination of 行く.","source_text":"なぜ京都へ行ったのですか。"}
+{"text":"何の理由のために京都へ行ったのですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"何の理由のために is redundant and unnatural; natives say なぜ or どんな理由で.","source_text":"なぜ京都へ行ったのですか。"}
+{"text":"この机は上等くないです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Conjugates na-adjective 上等 like an i-adjective; should be 上等じゃないです.","source_text":"この机は上等です。"}
+{"text":"この机は上等ですが、高すぎるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"この机は上等です。"}
+{"text":"この自動販売機に500円硬貨は使えませんが、100円玉なら使えるぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ません with rough casual ぜ in one sentence.","source_text":"この自動販売機に500円硬貨は使えない。"}

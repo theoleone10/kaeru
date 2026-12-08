@@ -1,0 +1,13 @@
+{"text":"ドアを開けて、ドアを開けませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: opened and did not open."}
+{"text":"家を出て、ずっと家にいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Left home yet stayed home all along."}
+{"text":"テレビを見て、一度も見ませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Watched and never watched: contradiction."}
+{"text":"朝起きて、まだ寝ています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Woke up yet still asleep: contradiction."}
+{"text":"ご飯を食べて、何も食べませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ate and ate nothing: contradiction."}
+{"text":"先生に教えて、だれにも教えませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Taught the teacher yet taught nobody."}
+{"text":"ご飯を食べて、ご飯を食べて、ご飯を食べました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless repetition of the same action."}
+{"text":"私は毎日、起きて、寝て、起きて、寝て、また起きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of waking and sleeping."}
+{"text":"電気をつけて、つけて、つけて、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless repetition; nobody says this."}
+{"text":"毎朝、服を着て、服を着て、服を着て、出かけます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd repeated dressing."}
+{"text":"朝ご飯を食べて、学校へ行きますました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行きますました is a broken verb ending."}
+{"text":"七時に起きて、顔を洗うます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"洗うます is a broken verb form."}
+{"text":"夜にテレビを見て、すぐ寝ますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"寝ますた is a broken ending; 見て is fine."}

@@ -1,0 +1,15 @@
+{"text":"この石を動かすを手伝ってください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Missing nominalizer の after verb 動かす before particle を.","source_text":"この石を動かすのを手伝ってください。"}
+{"text":"この石を動かすのを私に手伝ってください。","label":"incorrect","error_type":"particle","register":"polite","note":"手伝う cannot mark the person helped with particle に.","source_text":"この石を動かすのを手伝ってください。"}
+{"text":"レポートは今月の末日まで提出してください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses まで instead of deadline までに with punctual verb 提出する.","source_text":"レポートは今月の末日までに提出してください。"}
+{"text":"私の方が向いてください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses subject particle が instead of を for direction with 向く.","source_text":"私の方を向いてください。"}
+{"text":"お姉さんを駅まで迎えで行かせてください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of purpose particle に in 迎えに行く.","source_text":"お姉さんを駅まで迎えに行かせてください。"}
+{"text":"お姉さんを駅まで迎えるに行かせてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses dictionary form 迎える instead of stem 迎え before に行く.","source_text":"お姉さんを駅まで迎えに行かせてください。"}
+{"text":"普通車を貸すことをしてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but wordy 貸すことをしてください is unnatural; natives say 貸してください.","source_text":"普通車を貸してください。"}
+{"text":"おい、お前の本を貸してください。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rude casual おい and お前 with polite 〜てください.","source_text":"あなたの本を貸してください。"}
+{"text":"あなたの本を私にあげてください。","label":"incorrect","error_type":"meaning","register":"polite","note":"あげる cannot take speaker 私 as recipient; use 貸してください or ください.","source_text":"あなたの本を貸してください。"}
+{"text":"ろうそくに火を置いてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 火を置く is an unnatural collocation; natives say 火をつける.","source_text":"ろうそくに火をつけてください。"}
+{"text":"火事になりますから、ろうそくに火をつけてください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses affirmative 〜てください instead of negative 〜ないでください despite fire warning.","source_text":"ろうそくに火をつけてください。"}
+{"text":"私が払ってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses first-person subject 私が with listener-directed request 〜てください.","source_text":"払わせてください。"}
+{"text":"楽しいなゲイのクラブを推薦してください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches な to i-adjective 楽しい before noun ゲイのクラブ.","source_text":"ゲイのクラブを推薦してください。"}
+{"text":"昨日、皆さん、私の決断に同意してください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses request 〜てください with past 昨日 where honorific 〜てくださいました is needed.","source_text":"皆さん、私の決断に同意してくださいました。"}
+{"text":"お前ら、私の決断に同意してくださいました。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual お前ら with polite honorific 〜てくださいました.","source_text":"皆さん、私の決断に同意してくださいました。"}

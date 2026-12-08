@@ -1,0 +1,26 @@
+{"text": "熱があるばかりか、体調はとても良い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Feeling great contradicts the fever; nothing is being added."}
+{"text": "肉ばかりか、野菜も食べなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ばかりか can't be followed by a command."}
+{"text": "部屋を掃除したばかりか、少しも片づけなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Second half contradicts the first instead of adding to it."}
+{"text": "この店は値段が高いばかりか、とても安いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Expensive and cheap contradict; not an added fact."}
+{"text": "宿題ばかりか、部屋の掃除もしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ばかりか can't be followed by a request."}
+{"text": "彼は友達が一人もいないばかりか、親友が大勢いる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No friends and many close friends contradict."}
+{"text": "私の父の友達の犬の名前ばかりか、年も知っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "彼は息を吸うばかりか、息を吐くこともできる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd: breathing out is not surprising."}
+{"text": "冷蔵庫は冷たいばかりか、中に空気まである。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: air in a fridge is not worth adding."}
+{"text": "朝ご飯を口の中に入れたばかりか、昼ご飯まで入れた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody says 口の中に入れる for eating meals."}
+{"text": "彼は仕事が速いばかりか、字もきれいくて読みやすい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "きれいくて should be きれいで."}
+{"text": "彼女は歌がうまいばかりか、ピアノも弾くできる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "弾くできる is broken; should be 弾ける."}
+{"text": "雨が降ったばかりか、風も強くなるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "なるました is a broken polite past."}
+{"text": "道に迷ったばかりか、財布まで落としてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Not only X but also a more surprising Y."}
+{"text": "その台風で屋根ばかりか、窓ガラスまで壊れた。", "label": "correct", "error_type": null, "register": "written", "note": "Not only X but also a more surprising Y."}
+{"text": "隣の人は荷物を運ぶばかりか、昼食まで作ってくれました。", "label": "correct", "error_type": null, "register": "polite", "note": "Not only X but also a more surprising Y."}
+{"text": "新しい上司は怒らないばかりか、いつもほめてくれる。", "label": "correct", "error_type": null, "register": "casual", "note": "Not only X but also a more surprising Y."}
+{"text": "この島は景色が美しいばかりか、食べ物もおいしい。", "label": "correct", "error_type": null, "register": "written", "note": "Not only X but also a more surprising Y."}
+{"text": "夫は料理ばかりか、洗濯までしてくれます。", "label": "correct", "error_type": null, "register": "polite", "note": "Not only X but also a more surprising Y."}
+{"text": "運動は体ばかりでなく、心の健康にも良い。", "label": "correct", "error_type": null, "register": "written", "note": "ばかりでなく adds a second, parallel fact."}
+{"text": "この店は味が良いばかりでなく、店員も親切です。", "label": "correct", "error_type": null, "register": "polite", "note": "ばかりでなく adds a second, parallel fact."}
+{"text": "あの映画は退屈なばかりか、三時間もあった。", "label": "correct", "error_type": null, "register": "casual", "note": "Not only X but also a more surprising Y."}
+{"text": "工場の煙は空気ばかりか、川の水まで汚した。", "label": "correct", "error_type": null, "register": "written", "note": "Not only X but also a more surprising Y."}
+{"text": "電車に乗り遅れたばかりか、雨まで降ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Not only X but also a more surprising Y."}
+{"text": "彼は選手であるばかりでなく、医者でもある。", "label": "correct", "error_type": null, "register": "written", "note": "ばかりでなく adds a second, parallel fact."}
+{"text": "彼は歌が上手なばかりか、作曲もする。", "label": "correct", "error_type": null, "register": "casual", "note": "ばかりか with な-adjective; second item も."}

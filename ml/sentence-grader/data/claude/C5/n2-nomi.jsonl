@@ -1,0 +1,8 @@
+{"text":"私たちはこの料理には最優良品のワインのみ使っており、安いワインも同時に混ぜている。","label":"incorrect","error_type":"meaning","register":"written","note":"のみ means only, contradicting also mixing in cheap wine at the same time.","source_text":"わたしたちはわいんはさいゆうりょうひんのみつかっている。"}
+{"text":"私たちは、ワインについては最優良品のみを使うことを実行しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 使うことを実行する is unnatural; natives simply say 使っている.","source_text":"わたしたちはわいんはさいゆうりょうひんのみつかっている。"}
+{"text":"薬を医者の指示によってのみ使用されるべきです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は or が for the subject of passive 使用される.","source_text":"くすりはいしゃのしじによってのみしようされるべきです。"}
+{"text":"薬は医者の指示によってのみ使用されるべきですが、勝手に飲んじゃダメだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite べきですが with rough casual 飲んじゃダメだろ in one sentence.","source_text":"くすりはいしゃのしじによってのみしようされるべきです。"}
+{"text":"この軟膏は外用のみならず、絶対に口に入れないでください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses のみならず (not only) where のみなので (because only) is required.","source_text":"外用のみ。"}
+{"text":"この薬は外用のみですので、絶対に飲まなくてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲まなくてください is ungrammatical; negative requests require 飲まないでください.","source_text":"外用のみ。"}
+{"text":"木を果実のみの重さでたわんだ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を with intransitive verb たわむ; the subject requires は or が.","source_text":"木は果実のみの重さでたわんだ。"}
+{"text":"木は果実のみの重さでたわみた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"たわみた is an invalid past tense of たわむ; should be たわんだ.","source_text":"木は果実のみの重さでたわんだ。"}

@@ -1,0 +1,20 @@
+{"text":"トムはさっきから盗み聞きします。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses plain ます instead of ています for an ongoing action since さっきから.","source_text":"トムは盗み聞きしています。"}
+{"text":"トムは盗み聞きしていますが、それはだめだ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite しています with plain final copula だ in one sentence.","source_text":"トムは盗み聞きしています。"}
+{"text":"私は成田空港に彼と会える日を待ちこがれています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location where meeting happens.","source_text":"私は成田空港で彼と会える日を待ちこがれています。"}
+{"text":"私は成田空港で彼と会えるの日を待ちこがれています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Inserts の between the modifying verb 会える and the noun 日.","source_text":"私は成田空港で彼と会える日を待ちこがれています。"}
+{"text":"昨日の夕方には戻ります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses non-past 戻ります with past time 昨日 instead of past 戻りました.","source_text":"明後日の夕方には戻ります。"}
+{"text":"明後日の夕方には戻ることをします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 戻ることをします is awkwardly wordy instead of 戻ります.","source_text":"明後日の夕方には戻ります。"}
+{"text":"あなたの左目を充血していますよ。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を with intransitive 充血しています where は or が is required.","source_text":"あなたの左目は充血していますよ。"}
+{"text":"あなたの左目は充血を持っていますよ。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literally translates 'have' as 持っています instead of using 充血しています.","source_text":"あなたの左目は充血していますよ。"}
+{"text":"あのビルの一階へあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses directional へ instead of static location に with あります.","source_text":"あのビルの一階にあります。"}
+{"text":"田中さんはあのビルの一階にあります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses inanimate あります for a person where animate います is needed.","source_text":"あのビルの一階にあります。"}
+{"text":"今晩の席をまだありますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を with ありますか instead of は or が.","source_text":"今晩の席はまだありますか。"}
+{"text":"今晩な席はまだありますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses な instead of の to connect noun 今晩 to 席.","source_text":"今晩の席はまだありますか。"}
+{"text":"彼はまだ音楽に興味が持ちつづけています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of 持ちつづけています.","source_text":"彼はまだ音楽に興味を持ちつづけています。"}
+{"text":"彼はまだ音楽の中に興味を持ちつづけています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkwardly translates 'in music' as 音楽の中に instead of 音楽に.","source_text":"彼はまだ音楽に興味を持ちつづけています。"}
+{"text":"雨でもサイクリングを行きます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に to mark the purpose activity サイクリング.","source_text":"雨でもサイクリングに行きます。"}
+{"text":"雨だでもサイクリングに行きます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Inserts invalid copula だ before でも after the noun 雨.","source_text":"雨でもサイクリングに行きます。"}
+{"text":"私たちの犬をポチに呼んでいます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of quotation particle と with 呼んでいます.","source_text":"私たちの犬をポチと呼んでいます。"}
+{"text":"私たちの大きいな犬をポチと呼んでいます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches な to い-adjective 大きい; should be 大きい犬 or 大きな犬.","source_text":"私たちの犬をポチと呼んでいます。"}
+{"text":"先週、激しい雷雨が予想されます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Pairs past time 先週 with non-past 予想されます instead of 予想されました.","source_text":"激しい雷雨が予想されます。"}
+{"text":"激しい雷雨が予想されますが、外に出るなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 予想されます with rough plain negative imperative 出るなよ.","source_text":"激しい雷雨が予想されます。"}

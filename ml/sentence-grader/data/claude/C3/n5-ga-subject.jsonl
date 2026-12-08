@@ -1,0 +1,13 @@
+{"text":"雨が食べています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain cannot eat; wrong kind of subject."}
+{"text":"本が学校へ走って行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A book cannot run to school."}
+{"text":"机が友だちに電話をかけました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A desk cannot make phone calls."}
+{"text":"明日、雨が降りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with tomorrow is a time contradiction."}
+{"text":"私が払いますが、私は一円も払いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"I will pay, but I pay nothing: contradiction."}
+{"text":"さっき田中さんが来ましたが、田中さんは来ませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Tanaka came, then did not come: contradiction."}
+{"text":"今、雨が雨のように降っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Rain falls like rain; redundant and odd."}
+{"text":"あの人が人間です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stating a person is a human is odd."}
+{"text":"彼が口を使って、口から話しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant description of speaking; nobody says this."}
+{"text":"空が空の色で、青く見えます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Sky in the sky colour is an odd phrase."}
+{"text":"雨が降っているます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"降っているます is a broken verb form; が is fine."}
+{"text":"田中さんが来ますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"来ますた is a broken past polite."}
+{"text":"私が作るたケーキを食べました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"作るた is not a valid past form."}

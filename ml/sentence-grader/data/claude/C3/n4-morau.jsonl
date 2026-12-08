@@ -1,0 +1,13 @@
+{"text":"明日、友だちにケーキをもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past もらう with tomorrow is contradictory."}
+{"text":"来週、母に時計をもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with a future time word."}
+{"text":"去年、先生から本をもらいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present tense with last year contradicts."}
+{"text":"誰からも何ももらいませんでしたが、友だちに本をもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: received nothing, then received a book."}
+{"text":"母に時計をもらったが、母は何もあげなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradiction: she gave nothing."}
+{"text":"昨日、誰にも何ももらわなかったが、父に財布をもらった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts itself about receiving."}
+{"text":"私の友だちの兄の奥さんの母に花をもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"私は自分から自分に誕生日プレゼントをもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Receiving from oneself is absurd."}
+{"text":"私は友だちから空気をもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd thing to receive."}
+{"text":"私は魚から手紙をもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A fish writing a letter is absurd."}
+{"text":"昨日、駅で友だちに会うて、本をもらいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会うて is not a valid て form."}
+{"text":"きれいい花を先生からもらいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいい is a broken adjective."}
+{"text":"先生から手紙をもらいました、うれしいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"うれしいでした should be うれしかったです."}

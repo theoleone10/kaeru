@@ -1,0 +1,11 @@
+{"text":"図書館では静かにしていなければいけませんから、黙れよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite いけませんから with rough casual imperative 黙れよ.","source_text":"静かにしていなければいけません。"}
+{"text":"静かにしていなければいけなかったでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いけなかったでした is ungrammatical; use いけませんでした or いけなかったです.","source_text":"静かにしていなければいけません。"}
+{"text":"いい子にしていればおいしいケーキがあげるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of あげる.","source_text":"いい子にしていればおいしいケーキをあげるよ。"}
+{"text":"あなたはどういう風にしてここへ来ることをしましたか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnaturally wordy; natives say ここへ来ましたか instead of ここへ来ることをしましたか.","source_text":"あなたはどういう風にしてここへ来ましたか。"}
+{"text":"あんたはどういう風にしてここへいらっしゃいましたか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual あんた with honorific polite いらっしゃいましたか.","source_text":"あなたはどういう風にしてここへ来ましたか。"}
+{"text":"社長は窓を背にして椅子で座っていた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に to mark the chair being sat on.","source_text":"社長は窓を背にして椅子に座っていた。"}
+{"text":"社長の椅子にして、少し小さすぎる。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses にして instead of にしては for an unexpected comparison.","source_text":"社長は窓を背にして椅子に座っていた。"}
+{"text":"彼の普段のおしゃべりな性格にして、今日はずいぶん静かだ。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses にして where にしては is needed for contrast with expectations.","source_text":"おしゃべりだということは別にして、私は彼が好きだ。"}
+{"text":"おしゃべりなということは別にして、私は彼が好きだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses attributive な instead of だ before という (おしゃべりだということ).","source_text":"おしゃべりだということは別にして、私は彼が好きだ。"}
+{"text":"毎朝にして人生はまだ半分残っていることを心に留めよ。","label":"incorrect","error_type":"meaning","register":"written","note":"にして marks a milestone or special stage, not routine times like 毎朝.","source_text":"40にして人生はまだ半分残っていることを心に留めよ。"}
+{"text":"40にして人生はまだ半分残っていますので、心に留めよ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes polite ますので with literary imperative 心に留めよ.","source_text":"40にして人生はまだ半分残っていることを心に留めよ。"}

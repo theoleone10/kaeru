@@ -1,0 +1,12 @@
+{"text":"彼女の息子の戦死の知らせに彼女は気を狂った。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with the intransitive idiom 気が狂う.","source_text":"彼女の息子の戦死の知らせに彼女は気が狂った。"}
+{"text":"彼女の息子の戦死の知らせに彼女は気が狂いた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"狂いた is an invalid た-form of 狂う; should be 狂った.","source_text":"彼女の息子の戦死の知らせに彼女は気が狂った。"}
+{"text":"女の子の指をドアにはさまった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb はさまる.","source_text":"女の子の指がドアにはさまった。"}
+{"text":"女の子の指がドアにはさまったです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to past verb はさまった; should be はさまりました.","source_text":"女の子の指がドアにはさまった。"}
+{"text":"彼はきのう奈良に出発する。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses non-past 出発する with past time word きのう; needs 出発した.","source_text":"彼はあす奈良に出発する。"}
+{"text":"彼はあす奈良に出発しますが、すぐ帰ってくるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 出発します with rough casual だろ in one sentence.","source_text":"彼はあす奈良に出発する。"}
+{"text":"恐らく、弁護士を必要です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the な-adjective 必要です.","source_text":"恐らく、弁護士が必要です。"}
+{"text":"恐らく、弁護士が必要ですが、今は金がないぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal 恐らく and polite です with rough casual ぜ.","source_text":"恐らく、弁護士が必要です。"}
+{"text":"私は彼と同じようにあなたに愛する。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 愛する.","source_text":"私は彼と同じようにあなたを愛する。"}
+{"text":"私は彼と同じようにあなたを愛することを行います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stiff, unnatural collocation 愛することを行う instead of simply 愛する.","source_text":"私は彼と同じようにあなたを愛する。"}
+{"text":"私は料理酒を入れて、料理をおいしくなります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses intransitive 〜くなる instead of transitive 〜くする for making food delicious.","source_text":"料理酒を入れるとコクが出ておいしくなる。"}
+{"text":"料理酒を料理の中に入れることをすると、コクが出ておいしくなる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Overly wordy, unnatural phrasing 料理の中に入れることをする instead of 入れる.","source_text":"料理酒を入れるとコクが出ておいしくなる。"}

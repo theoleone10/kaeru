@@ -1,0 +1,18 @@
+{"text":"あまりに早く駅で着いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the destination of 着く.","source_text":"あまりに早く着いた。"}
+{"text":"あまりに早く着くた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"着くた is an invalid past form; should be 着いた.","source_text":"あまりに早く着いた。"}
+{"text":"僕のおじいちゃんね、耳をあまりよく聞こえないんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 聞こえる.","source_text":"僕のおじいちゃんね、耳があまりよく聞こえないんだ。"}
+{"text":"彼女は何事をあまり関心がないような印象を与える。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of にも before 関心がない.","source_text":"彼女は何事にもあまり関心がないような印象を与える。"}
+{"text":"彼女は何事にもあまり強い関心があるような印象を与える。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses あまり instead of 非常に with a positive predicate.","source_text":"彼女は何事にもあまり関心がないような印象を与える。"}
+{"text":"全然、写真に違うじゃないですかあ。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of と for comparison with 違う.","source_text":"全然、写真と違うじゃないですかあ。"}
+{"text":"トムはあまりひどく怒っていたよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses あまり instead of とても with a positive verb.","source_text":"トムはあまり怒ってなかったよ。"}
+{"text":"トムはあまり怒っていませんでしたが、よかったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite いませんでした with rough casual ぜ in one sentence.","source_text":"トムはあまり怒ってなかったよ。"}
+{"text":"写真はあまりたくさん撮ったんだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses あまり with a positive verb where たくさん撮りすぎた is needed.","source_text":"写真はあまり撮らなかったんだ。"}
+{"text":"写真はカメラであまり作らなかったんだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 写真を撮る, not カメラで写真を作る.","source_text":"写真はあまり撮らなかったんだ。"}
+{"text":"その仕事は全然うまくいかないかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いかないかった is an invalid past negative; should be いかなかった.","source_text":"その仕事は全然うまくいかなかった。"}
+{"text":"その仕事は全然うまくいきませんでしたが、まあいいだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ませんでした with rough casual だろ in one sentence.","source_text":"その仕事は全然うまくいかなかった。"}
+{"text":"あまり期待されてもうれしいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"あまり〜ても requires an undesirable consequence like 困る, not うれしい.","source_text":"あまり期待されても困ります。"}
+{"text":"あまり期待されるても困ります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid ても-form 期待されるても; should be 期待されても.","source_text":"あまり期待されても困ります。"}
+{"text":"彼はあまりに忙しすぎてそれを気づくことができなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive verb 気づく.","source_text":"彼はあまりに忙しすぎてそれに気づくことができなかった。"}
+{"text":"彼はあまりに忙しすぎてそれに気づくことができた。","label":"incorrect","error_type":"meaning","register":"written","note":"あまりに忙しすぎて implies a negative outcome, contradicting 気づくことができた.","source_text":"彼はあまりに忙しすぎてそれに気づくことができなかった。"}
+{"text":"その意味が全然私の理解に入らない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal translation; natives say 意味が全然わからない, not 理解に入らない.","source_text":"その意味が全然わからない。"}
+{"text":"その意味が全然わかりませんが、教えてくれよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite わかりません with rough casual 教えてくれよ in one sentence.","source_text":"その意味が全然わからない。"}

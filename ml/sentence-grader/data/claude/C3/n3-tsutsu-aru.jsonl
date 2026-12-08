@@ -1,0 +1,13 @@
+{"text": "彼は今、昼ご飯を食べつつあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "つつある needs a change verb, not 食べる."}
+{"text": "私は毎日、バスで学校へ行きつつある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Habitual action, not a gradual change."}
+{"text": "子どもたちが公園で遊びつつあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "遊ぶ is an action, not a change."}
+{"text": "田中さんは今、手紙を書きつつあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "書く is an action, not a change."}
+{"text": "昨日、私は財布を落としつつありました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "One-off event is not a gradual change."}
+{"text": "私は医者に電話をかけつつあると思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "電話をかける is not a gradual change."}
+{"text": "ママ、ご飯が冷めつつあるよ、早く食べて。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "つつある is formal; casual chat uses てきてる."}
+{"text": "ねえ、プリンが少しずつ減りつつあるよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff つつある in casual talk."}
+{"text": "うちの猫は最近、丸くなりつつあるよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Formal つつある sounds odd in chat."}
+{"text": "おい、お前の宿題の山が増えつつあるぞ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Formal つつある clashes with rough speech."}
+{"text": "経済は回復しつつあり、会社は人を雇うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "雇うます is a broken verb form."}
+{"text": "町の人口が減りつつあるを、市長は心配している。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "The particle を after ある is wrong."}
+{"text": "古い習慣が消えつつある、だれもが悲しいでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "悲しいでした is a broken past."}

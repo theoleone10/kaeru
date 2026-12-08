@@ -1,0 +1,13 @@
+{"text": "私の意見によると、この映画は面白いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "によると is for a reported source, not your opinion."}
+{"text": "私によると、この料理はおいしいと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "によると cannot give your own opinion."}
+{"text": "ニュースによると、ここで写真を撮ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request cannot follow によると."}
+{"text": "新聞によると、早く寝なさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A command cannot follow によると."}
+{"text": "友達の話によると、一緒に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow によると."}
+{"text": "調査によると、私は絶対に勝ちたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own wish cannot follow によると."}
+{"text": "田中さんの妹の友達の母の話によると、雨だそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "私の靴によると、明日は雨が降るそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd source: shoes."}
+{"text": "昨日の夕ご飯によると、友達は元気だそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd source: dinner."}
+{"text": "隣の犬の話によると、この町は静かだそうだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd source: a dog's talk."}
+{"text": "新聞によると、来月値上がるするそうです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "値上がるする is a broken verb."}
+{"text": "調査によると、学生の六割が朝ごはんを食べるないそうです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるない is a broken negative."}
+{"text": "先生によると、試験は来週あっそうだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "あっそうだ is a broken verb form."}

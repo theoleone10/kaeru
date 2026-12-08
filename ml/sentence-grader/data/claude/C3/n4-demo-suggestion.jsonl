@@ -1,0 +1,13 @@
+{"text": "私は今日、大事な試験でも受けます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "でも is for loose suggestions, not a fixed plan."}
+{"text": "間違えないで、三番の電車でも乗ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Exact instruction does not fit 'or something'."}
+{"text": "必ず明日までに、レポートでも出してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Firm deadline clashes with vague でも."}
+{"text": "お茶でも、私の家に来ませんか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "でも is attached to the wrong item; odd."}
+{"text": "一緒に空気でも吸いませんか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody invites someone to breathe air this way."}
+{"text": "一緒に水道の水でも飲みませんか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd thing to offer as a soft invitation."}
+{"text": "ちょっと息でもしませんか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd invitation."}
+{"text": "今日はあついくて、アイスクリームでも食べませんか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あついくて is a broken form of あつくて."}
+{"text": "天気がいいですで、公園でも行きましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いいですで is broken; should be いいので."}
+{"text": "ひまだったで、ゲームでもしましょうか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ひまだったで is a broken connection."}
+{"text": "今日の試験でも、必ず名前を書いてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Here でも reads as 'even', not a soft suggestion."}
+{"text": "旅行に行くなら、パスポートでも持ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Required item does not fit vague 'or something'."}
+{"text": "大事な会議に遅刻でもしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Soft でも suggestion of a bad act is wrong."}

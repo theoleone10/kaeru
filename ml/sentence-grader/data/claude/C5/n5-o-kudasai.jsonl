@@ -1,0 +1,14 @@
+{"text":"今すぐ新しい行動をください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses をください for an action (行動), not a receivable item.","source_text":"情勢は我々が行動を取ることを必要としている。"}
+{"text":"電車の中に読みますから、おもしろい本をください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of reading.","source_text":"読書をする暇がないほど多忙な人はいない。"}
+{"text":"私の目で見るための新しい本をください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 目で見るための本 is awkward; natives just say 新しい本をください.","source_text":"読書をする暇がないほど多忙な人はいない。"}
+{"text":"先生、コンピューターの使い方をください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses Noun をください where 〜てください (教えてください) is needed.","source_text":"先生は私たちにコンピューターの使い方を教えてくれた。"}
+{"text":"もしもし、トムさんをください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses をください for a person on the phone; お願いします is required.","source_text":"ボストンを去って以来トムと話したことはない。"}
+{"text":"ボストンへ行くことができる紙をください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal circumlocution; natives say ボストン行きの切符をください.","source_text":"ボストンを去って以来トムと話したことはない。"}
+{"text":"これはあなたのための薬ですから、どうぞこの薬をください。","label":"incorrect","error_type":"meaning","register":"polite","note":"をください asks to receive something, contradicting どうぞ when offering medicine.","source_text":"医者は患者に薬を処方した。"}
+{"text":"頭を痛いですから、薬をください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the adjective 痛い.","source_text":"医者は患者に薬を処方した。"}
+{"text":"彼女は今、元気なありませんから、温かいお茶をください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"元気なありません is an invalid negative form; should be 元気じゃありません.","source_text":"彼女は意識を回復した。"}
+{"text":"あんた、彼女が病気だから、さっさと冷たい水をください。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rude casual あんた and さっさと with polite をください.","source_text":"彼女は意識を回復した。"}
+{"text":"私は車を好きですから、車の雑誌をください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with 好き.","source_text":"友人はマイカーを欲しがっている。"}
+{"text":"私はいつか新しい車をください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses をください with いつか for a wish; が欲しいです is required.","source_text":"友人はマイカーを欲しがっている。"}
+{"text":"おい、お前の負けだから、約束のコーヒーをください。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual おい and お前 with polite をください.","source_text":"先に負けを認めてくれ。"}
+{"text":"古いコンピューターが壊れりましたから、新しいコンピューターをください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"壊れりました is an invalid ます-form of 壊れる; should be 壊れました.","source_text":"先生は私たちにコンピューターの使い方を教えてくれた。"}

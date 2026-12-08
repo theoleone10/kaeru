@@ -1,0 +1,13 @@
+{"text": "彼は誰にでも親切で、本当に紳士っぽい人です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Praising a model gentleman needs らしい; っぽい is vague."}
+{"text": "このお湯は熱っぽくて、入れません。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "熱っぽい means feverish, not hot water."}
+{"text": "この空は真っ青っぽいですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "っぽい is vague; 真っ青 is absolute."}
+{"text": "この箱には、ちょうど十個っぽい消しゴムが入っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っぽい is approximate; it clashes with ちょうど十個."}
+{"text": "私の誕生日は三月三日っぽいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You know your own birthday; vague っぽい does not fit."}
+{"text": "私の名前は田中っぽいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You know your own name; vague っぽい does not fit."}
+{"text": "友達の弟の先生の犬っぽい猫を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "彼は毎日、服っぽい服を着ている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Calling clothes clothes-like is meaningless."}
+{"text": "この水は水っぽい水で、少し水みたいだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd repetition."}
+{"text": "私は三日っぽい週末に、二時間っぽい映画を見た。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd durations with っぽい; nobody says this."}
+{"text": "最近、私は飽きっぽくなっで、何も続かない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なっで is a broken て form (なって)."}
+{"text": "兄は怒りっぽいけど、友達を大切にしるんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しる is a broken verb form (する)."}
+{"text": "あの子はまだ子どもっぽいから、大人の話がわかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "わかない should be わからない."}

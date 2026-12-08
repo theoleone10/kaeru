@@ -1,0 +1,13 @@
+{"text":"私は子どものころから、二十五メートルも泳ぎ得る。","label":"incorrect","error_type":"meaning","register":"written","note":"得る is possibility, not personal ability."}
+{"text":"彼は足が速いので、百メートルを十秒で走り得る。","label":"incorrect","error_type":"meaning","register":"written","note":"Skill needs the potential 走れる."}
+{"text":"私の妹は、四か国語を話し得る。","label":"incorrect","error_type":"meaning","register":"written","note":"Ability needs 話せる, not 得る."}
+{"text":"私は今日から、毎日運動し得るつもりだ。","label":"incorrect","error_type":"meaning","register":"written","note":"得る can't express intention."}
+{"text":"来週、必ず本を全部読み得ると約束します。","label":"incorrect","error_type":"meaning","register":"polite","note":"得る is possibility, not a promise."}
+{"text":"私は料理が得意なので、どんな料理も作り得る。","label":"incorrect","error_type":"meaning","register":"written","note":"Skill needs 作れる, not 得る."}
+{"text":"私の姉の友達の兄の犬の名前を、忘れ得る。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd chain of possessives."}
+{"text":"水が突然お湯になって、そのまま空を飛び得る。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd claim of possibility."}
+{"text":"朝ご飯にコップを食べ得る人は、世界に一人もいない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd situation."}
+{"text":"夜中に、冷蔵庫が歌い得る。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd subject."}
+{"text":"その事故は、どの町でも起こり得るが、ほとんど誰も知るません。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"知るません is a broken negative; 得る is fine."}
+{"text":"事故はいつでも起こり得るので、備えておくなければならない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"おくなければ is broken; 得る is fine."}
+{"text":"同じ問題が起こり得ると、新聞は書いてあったでした。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"あったでした is wrong; 得る is fine."}

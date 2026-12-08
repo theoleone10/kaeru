@@ -1,0 +1,12 @@
+{"text":"その少女は怪物の姿を見るやいなや逃げ出すつもりだ。","label":"incorrect","error_type":"meaning","register":"written","note":"やいなや describes past instantaneous events, not future intentions or plans.","source_text":"その少女は怪物の姿を見るやいなや逃げ出した。"}
+{"text":"その少女は怪物の姿が見るやいなや逃げ出した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses particle が instead of を for the direct object of 見る.","source_text":"その少女は怪物の姿を見るやいなや逃げ出した。"}
+{"text":"その女の子は母親を見るやいなやわっと泣く出した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"泣く出した is ungrammatical; compound verb 出す requires the stem 泣き出した.","source_text":"その女の子は母親を見るやいなやわっと泣き出した。"}
+{"text":"その部屋で入るやいなや彼らは話をやめた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for the destination of 入る.","source_text":"その部屋に入るやいなや彼らは話をやめた。"}
+{"text":"その部屋に入るやいなや話をやめてください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses やいなや for a request where たら is needed instead.","source_text":"その部屋に入るやいなや彼らは話をやめた。"}
+{"text":"家を出るや否や重い雨が空から落ち始めた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal translation of heavy rain; natives say 激しい雨が降り出した.","source_text":"家を出るや否や激しく雨が降り出した。"}
+{"text":"家を出るや否や激しいに雨が降り出した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"激しいに is ungrammatical; the adverbial form of 激しい is 激しく.","source_text":"家を出るや否や激しく雨が降り出した。"}
+{"text":"私が飛行場で到着するやいなや飛行機は離陸した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for the destination of 到着する.","source_text":"私が飛行場に到着するやいなや飛行機は離陸した。"}
+{"text":"私が飛行場に到着するやいなや、すぐにご連絡します。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses やいなや for a future action where 次第 is required.","source_text":"私が飛行場に到着するやいなや飛行機は離陸した。"}
+{"text":"到着するやいなや彼は三日後に病気になった。","label":"incorrect","error_type":"meaning","register":"written","note":"やいなや means immediately, contradicting 三日後に (three days later).","source_text":"到着するやいなや彼は病気になった。"}
+{"text":"到着するやいなや彼は病気になりましたが、すぐ治ったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ました and formal やいなや with rough casual ぜ.","source_text":"到着するやいなや彼は病気になった。"}
+{"text":"ねぇ、その女の子は母親を見るやいなやわっと泣き出しちゃったじゃん。","label":"incorrect","error_type":"register","register":"casual","note":"Formal written やいなや clashes with casual spoken ねぇ and じゃん.","source_text":"その女の子は母親を見るやいなやわっと泣き出した。"}

@@ -1,0 +1,36 @@
+{"text": "俺は天才なりに、誰にも負けない才能を持っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なりに acknowledges limits and cannot be used to boast of unbeatable talent."}
+{"text": "部下は新人なりに、全く努力せず仕事を投げ出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なりに credits modest effort, which contradicts making zero effort and quitting."}
+{"text": "彼は自分なりに、上司の指示を一字一句そのまま写した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "自分なりに means in one's own way, contradicting verbatim copying."}
+{"text": "この料理はそれなりに世界一美味しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "それなりに means fairly good, clashing with claiming it is the world's best."}
+{"text": "妹なりに、私は一人で自分の宿題を終わらせました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "妹なりに must describe the sister's effort, not the speaker working alone."}
+{"text": "一流ホテルなりの完璧な設備を自慢しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なりの implies modest limits and clashes with boasting of flawless facilities."}
+{"text": "祖父は老人なりに左右の足を交互に前へ動かします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 歩きます instead of describing alternating leg movements."}
+{"text": "友達の兄の妻の弟の店にはそれなりの客が来る。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives makes an otherwise grammatical sentence unnatural."}
+{"text": "若者なりの脳の中の意見を口から外へ出しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 意見を言いました instead of letting brain opinions out."}
+{"text": "姉は素人なりに、台所にて昼食の食材を加熱処理した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly stiff technical wording for a sister simply cooking lunch at home."}
+{"text": "後輩は後輩なりに努力して、最後まで絶対に諦めるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "諦めるない is a broken negative form; なりに is fine."}
+{"text": "狭い部屋も狭いなりの工夫で、とても快適かったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "快適かった is a broken na-adjective past form; なりの is fine."}
+{"text": "学生なりに社会問題を調べ、論文を書くて提出した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "書くて is not a valid て form of 書く; なりに is fine."}
+{"text": "今月の売り上げはそれなりにゼロだったよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "それなりに means to a fair extent, contradicting zero sales."}
+{"text": "彼は彼なりに、たまたま運だけで宝くじに当たったんだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なりに implies personal effort, clashing with winning purely by luck."}
+{"text": "初心者なりに、プロ以上の成果を今すぐ出してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "初心者なりに acknowledges beginner limits, clashing with demanding pro-level results."}
+{"text": "天気予報なりに、午後から激しい雨が降った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なりに means in one's own way, not according to the forecast."}
+{"text": "渋滞なりに、予定より一時間ほど遅れてしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なりに means in one's own way, not because of traffic."}
+{"text": "世界王者なりの圧倒的な強さで、決勝も大差で勝った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なりの implies modest limits and clashes with overwhelming champion dominance."}
+{"text": "彼は彼なりに紙の束の文字を目で追って記憶します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 本を読んで覚えます instead of tracking paper bundles."}
+{"text": "三日前の二日後の夜に、私なりに深く反省したよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 三日前の二日後 is an absurdly roundabout way to say yesterday."}
+{"text": "安い傘にも安いなりの、雨滴を頭上から遮断する性能がある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 雨滴を頭上から遮断する性能 is absurdly technical for an umbrella."}
+{"text": "友達と喧嘩したけど、僕なりに謝罪の音声を発したよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives say 謝ったよ instead of emitting apology audio."}
+{"text": "母は母なりに心配して、ずっと玄関で待ちたんだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "待ちた is a broken past form of 待つ; なりに is fine."}
+{"text": "新人は新人なりに努力しており、来週の会議を出席します。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出席する requires に, not を; なりに is used correctly."}
+{"text": "小さな町にも小さな町なりの魅力があり、生活も不便くない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "不便くない is a broken na-adjective negative; なりの is fine."}
+{"text": "結果は残念でしたが、自分なりに全力を尽くしました。", "label": "correct", "error_type": null, "register": "polite", "note": "自分なりに expresses giving one's best effort despite a poor outcome."}
+{"text": "高校生には高校生なりの悩みやプレッシャーがあるんだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "なりの before a noun shows worries specific to high schoolers."}
+{"text": "新しい職場にも慣れて、それなりに楽しく働いています。", "label": "correct", "error_type": null, "register": "polite", "note": "それなりに naturally expresses working with a fair degree of enjoyment."}
+{"text": "古い旅館には古いなりの落ち着いた風情が漂っている。", "label": "correct", "error_type": null, "register": "written", "note": "古いなりの after an i-adjective credits charm characteristic of an old inn."}
+{"text": "不器用だけど、僕なりに心を込めてプレゼントを選んだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "僕なりに acknowledges clumsiness while expressing sincere personal effort."}
+{"text": "業務が立て込んでいるが、忙しいなりに息抜きも大切だ。", "label": "correct", "error_type": null, "register": "written", "note": "忙しいなりに after an i-adjective means making do despite being busy."}
+{"text": "大きな成果を得るには、それなりの覚悟と準備が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "それなりの before a noun denotes a corresponding level of readiness."}
+{"text": "一人暮らしには一人暮らしなりの自由と気楽さがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "なりの credits the freedom and ease unique to living alone."}
+{"text": "引退した父も、父なりに地域のボランティアを支えています。", "label": "correct", "error_type": null, "register": "polite", "note": "父なりに shows the retired father contributing within his own capacity."}
+{"text": "評判ほどじゃないけど、この映画もそれなりに面白かったよ。", "label": "correct", "error_type": null, "register": "casual", "note": "それなりに grants modest praise to a movie below its hype."}

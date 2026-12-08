@@ -24,6 +24,10 @@ import { Button, Rule, Section, Stat, T } from "@/components/ui";
 import { curriculum } from "@/content/loader";
 import { useToday } from "@/daily/useToday";
 import { getReviewTimes } from "@/db/repo";
+import { sentenceCountsByLevel } from "@/sentence/beta";
+import { sentencePracticeOn } from "@/sentence/grader";
+import { useModelState } from "@/sentence/model";
+import { sentenceDoneIds } from "@/sentence/repo";
 import { addForecasts, applyDailyLimit, forecast } from "@/srs/forecast";
 import { levelProgress } from "@/stats/levelProgress";
 import {
@@ -589,9 +593,26 @@ function GrammarTab({
   now: number;
   dueToday: number;
 }) {
+  const db = useSQLiteContext();
   const { colors, lines, cards, settings } = useApp();
   const counts = countInBuckets(reviews, chart.buckets);
   const levels = levelProgress(curriculum, cards);
+  const model = useModelState();
+  const sentencesOn = sentencePracticeOn(settings, model.paused);
+  const [sentenceDone, setSentenceDone] = useState<Set<string>>(new Set());
+  // Re-read when the tab comes into focus: sentences are written on other screens.
+  useFocusEffect(
+    useCallback(() => {
+      if (sentencesOn) sentenceDoneIds(db).then(setSentenceDone);
+    }, [db, sentencesOn]),
+  );
+  const sentenceCounts = sentencesOn
+    ? sentenceCountsByLevel(
+        curriculum,
+        new Set(cards.map((c) => c.grammar_id)),
+        sentenceDone,
+      )
+    : [];
   const buckets = applyDailyLimit(
     forecast(
       cards.filter((c) => !c.suspended).map((c) => c.due),
@@ -624,52 +645,73 @@ function GrammarTab({
       <Section label="Train lines" style={{ gap: spacing.xs }}>
         {levels
           .filter((l) => l.total > 0)
-          .map((l) => (
-            <Pressable
-              key={l.level}
-              onPress={() =>
-                router.navigate({
-                  pathname: "/grammar",
-                  params: { level: l.level },
-                })
-              }
-              accessibilityRole="button"
-              accessibilityLabel={`${l.level}: ${l.learned} of ${l.total} learned, ${l.mastered} mastered`}
-              style={({ pressed }) => [
-                styles.lineRow,
-                { opacity: pressed ? 0.6 : 1 },
-              ]}
-            >
-              <View
-                style={[styles.lineBadge, { borderColor: lines[l.level].line }]}
-              >
-                <T
-                  variant="small"
-                  color={lines[l.level].ink}
-                  style={{ fontSize: 11, lineHeight: 14, fontWeight: "800" }}
+          .map((l) => {
+            const sc = sentenceCounts.find((x) => x.level === l.level);
+            return (
+              <View key={l.level}>
+                <Pressable
+                  onPress={() =>
+                    router.navigate({
+                      pathname: "/grammar",
+                      params: { level: l.level },
+                    })
+                  }
+                  accessibilityRole="button"
+                  accessibilityLabel={`${l.level}: ${l.learned} of ${l.total} learned, ${l.mastered} mastered`}
+                  style={({ pressed }) => [
+                    styles.lineRow,
+                    { opacity: pressed ? 0.6 : 1 },
+                  ]}
                 >
-                  {l.level}
-                </T>
+                  <View
+                    style={[
+                      styles.lineBadge,
+                      { borderColor: lines[l.level].line },
+                    ]}
+                  >
+                    <T
+                      variant="small"
+                      color={lines[l.level].ink}
+                      style={{
+                        fontSize: 11,
+                        lineHeight: 14,
+                        fontWeight: "800",
+                      }}
+                    >
+                      {l.level}
+                    </T>
+                  </View>
+                  <View style={{ flex: 1 }}>
+                    <LineBar
+                      learned={l.learned / l.total}
+                      mastered={l.mastered / l.total}
+                      color={lines[l.level].line}
+                    />
+                  </View>
+                  <T
+                    variant="small"
+                    style={{
+                      width: 60,
+                      textAlign: "right",
+                      fontVariant: ["tabular-nums"],
+                    }}
+                  >
+                    {l.learned}/{l.total}
+                  </T>
+                </Pressable>
+                {sc && sc.learned > 0 ? (
+                  <T
+                    variant="small"
+                    color={colors.textFaint}
+                    jp={false}
+                    style={{ paddingLeft: spacing.xs }}
+                  >
+                    {`Sentences written: ${sc.done} / ${sc.learned}`}
+                  </T>
+                ) : null}
               </View>
-              <View style={{ flex: 1 }}>
-                <LineBar
-                  learned={l.learned / l.total}
-                  mastered={l.mastered / l.total}
-                  color={lines[l.level].line}
-                />
-              </View>
-              <T
-                variant="small"
-                style={{
-                  width: 60,
-                  textAlign: "right",
-                  fontVariant: ["tabular-nums"],
-                }}
-              >
-                {l.learned}/{l.total}
-              </T>
-            </Pressable>
-          ))}
+            );
+          })}
         <View style={[styles.legend, { paddingTop: 6 }]}>
           <Key color={colors.correct} label="Learned" />
           <Key color={colors.gold} label="Mastered" />

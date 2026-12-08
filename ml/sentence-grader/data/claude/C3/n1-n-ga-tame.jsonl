@@ -1,0 +1,91 @@
+{"text": "遅刻せんがため、毎朝一時間早く家を出ている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "んがため means 'in order to', not 'not to'; leaving early prevents lateness."}
+{"text": "事故を起こさんがため、制限速度を厳守しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "んがため expresses positive purpose, so it wrongly means 'to cause an accident'."}
+{"text": "優勝せんがために、大会の前日に足を骨折した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Breaking a leg is an accident, not a deliberate effort to win."}
+{"text": "健康を守らんがため、毎日タバコを二箱吸っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Smoking two packs daily directly contradicts the stated goal of protecting health."}
+{"text": "試験に合格せんがため、一度も勉強せずに遊んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Playing without studying contradicts the all-out determination required by んがため."}
+{"text": "手を洗わんがため、食卓から台所へ歩いていった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Washing hands is a mundane everyday act; んがため requires intense determination."}
+{"text": "知識を得んがため、彼は紙の上の黒い字を目で見続けた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 本を読み続けた, not watching black letters on paper."}
+{"text": "難病を治さんがため、白い薬の粒を口の中に入れました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 薬を飲んだ instead of putting white pills in mouth."}
+{"text": "記録を破らんがために、彼は毎朝二つの足を速く前に出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say 毎朝走った instead of putting two legs forward."}
+{"text": "自由を掴まんがため、彼は自分の口の声の音を大きく出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 自分の口の声の音 is a needless possessive chain; natives say 叫んだ."}
+{"text": "祖国を守らんがため、兵士たちは最後まで戦いて倒れた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "戦いて is a broken て-form of 戦う; target んがため is fine."}
+{"text": "新薬を開発せんがために、博士は昼夜を問わず研究するた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "研究するた is a broken past tense of 研究する; target is fine."}
+{"text": "権利を勝ち取らんがため、労働者たちは一歩も引くなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "引くなかった is a broken negative past of 引く; target is fine."}
+{"text": "金メダルを獲らんがため、選手は血のにじむ特訓に耐えた。", "label": "correct", "error_type": null, "register": "written", "note": "Godan ない-stem plus んがため for fierce athletic determination."}
+{"text": "自説を証明せんがため、科学者は全財産を研究に投じた。", "label": "correct", "error_type": null, "register": "written", "note": "する becomes せんがため; expresses all-out sacrifice for a goal."}
+{"text": "家族を養わんがために、父は三つの仕事を掛け持ちした。", "label": "correct", "error_type": null, "register": "written", "note": "Godan ない-stem plus んがために for determined devotion to family."}
+{"text": "被災地を復興せんがため、住民は力を合わせて立ち上がった。", "label": "correct", "error_type": null, "register": "written", "note": "せんがため properly expresses resolute collective purpose."}
+{"text": "絶滅危惧種を保護せんがため、調査団は奥地へ入った。", "label": "correct", "error_type": null, "register": "written", "note": "せんがため fits a serious conservation mission."}
+{"text": "伝統の技を次代へ伝えんがため、職人は弟子を厳しく育てた。", "label": "correct", "error_type": null, "register": "written", "note": "Ichidan ない-stem plus んがため for a solemn commitment."}
+{"text": "王座を奪還せんがために、前王者は過酷な減量に挑んだ。", "label": "correct", "error_type": null, "register": "written", "note": "せんがために stresses extreme effort to reclaim a title."}
+{"text": "会社を再建せんがため、新社長は不採算部門を整理しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite style with せんがため for decisive restructuring."}
+{"text": "冤罪を晴らさんがため、弁護士は十年以上も法廷で争った。", "label": "correct", "error_type": null, "register": "written", "note": "Godan ない-stem plus んがため for a long legal fight."}
+{"text": "患者の命を救わんがため、医師は徹夜で手術をやり抜いた。", "label": "correct", "error_type": null, "register": "written", "note": "救わんがため expresses life-or-death determination."}
+{"text": "前人未到の頂を極めんがため、登山隊は吹雪の中を進んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Ichidan 極めんがため suits a perilous summit attempt."}
+{"text": "貧困から抜け出さんがため、青年は異国の地で必死に働いた。", "label": "correct", "error_type": null, "register": "written", "note": "抜け出さんがため expresses desperate effort to escape poverty."}
+{"text": "地域の安全を守らんがため、消防団員は毎晩巡回しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal statement using 守らんがため for civic duty."}
+{"text": "事件の黒幕を暴かんがために、刑事は危険な潜入捜査に出た。", "label": "correct", "error_type": null, "register": "written", "note": "暴かんがために fits risking danger to expose a mastermind."}
+{"text": "平和な世界を築かんがため、彼女は国際機関で活動している。", "label": "correct", "error_type": null, "register": "written", "note": "築かんがため expresses a noble, enduring mission."}
+{"text": "信頼を取り戻さんがため、経営陣は改革に踏み切った。", "label": "correct", "error_type": null, "register": "written", "note": "取り戻さんがため expresses resolute corporate reform."}
+{"text": "独立を果たさんがために、民衆は長い間抵抗を続けた。", "label": "correct", "error_type": null, "register": "written", "note": "果たさんがために matches historical struggle for independence."}
+{"text": "己の信念を貫かんがため、彼は栄転の誘いを断った。", "label": "correct", "error_type": null, "register": "written", "note": "貫かんがため expresses vow-like devotion to personal principles."}
+{"text": "新市場を切り開かんがため、部長は海外を飛び回った。", "label": "correct", "error_type": null, "register": "written", "note": "切り開かんがため fits tireless effort to pioneer a market."}
+{"text": "老舗の味を受け継がんがため、息子は十年修行に励みました。", "label": "correct", "error_type": null, "register": "polite", "note": "受け継がんがため in formal polite style for long apprenticeship."}
+{"text": "戦禍を逃れんがために、多くの人々が海を渡った。", "label": "correct", "error_type": null, "register": "written", "note": "Ichidan 逃れんがために suits fleeing war at great risk."}
+{"text": "古文書を解読せんがため、歴史学者は古典語を学び直した。", "label": "correct", "error_type": null, "register": "written", "note": "解読せんがため fits dedicated scholarly effort."}
+{"text": "感染症の拡大を防がんがため、政府は緊急対策を講じました。", "label": "correct", "error_type": null, "register": "polite", "note": "防がんがため in formal polite register for urgent policy action."}
+{"text": "最高峰の舞台に立たんがため、彼女は単身留学を決意した。", "label": "correct", "error_type": null, "register": "written", "note": "立たんがため stresses firm resolve to reach the top."}
+{"text": "過疎の村を活性化せんがため、若者たちが新事業を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "活性化せんがため fits committed regional revitalization."}
+{"text": "事故の原因を突き止めんがため、委員会は残骸を回収した。", "label": "correct", "error_type": null, "register": "written", "note": "突き止めんがため suits thorough investigation of a serious accident."}
+{"text": "難関資格を取得せんがために、毎朝四時に起きて勉強した。", "label": "correct", "error_type": null, "register": "written", "note": "取得せんがために reflects intense discipline for a hard exam."}
+{"text": "師の恩に報いんがため、弟子は生涯を教育に捧げた。", "label": "correct", "error_type": null, "register": "written", "note": "Ichidan 報いんがため expresses lifelong devotion to repaying a mentor."}
+{"text": "不況を乗り越えんがため、社員一同で知恵を絞りました。", "label": "correct", "error_type": null, "register": "polite", "note": "乗り越えんがため in formal polite style for overcoming crisis."}
+{"text": "国の財政を立て直さんがため、大臣は歳出削減を断行した。", "label": "correct", "error_type": null, "register": "written", "note": "立て直さんがため suits decisive national fiscal reform."}
+{"text": "環境破壊を阻止せんがために、市民団体は署名を集めた。", "label": "correct", "error_type": null, "register": "written", "note": "阻止せんがために expresses earnest activism against destruction."}
+{"text": "名作を世に送り出さんがため、作家は山荘にこもり執筆した。", "label": "correct", "error_type": null, "register": "written", "note": "送り出さんがため fits isolating oneself to create a masterpiece."}
+{"text": "未知の海域を探らんがため、探検家は嵐の海へ船を出した。", "label": "correct", "error_type": null, "register": "written", "note": "探らんがため matches braving storms for exploration."}
+{"text": "劣勢を覆さんがため、監督は思い切った選手交代を行った。", "label": "correct", "error_type": null, "register": "written", "note": "覆さんがため fits bold action to reverse a losing match."}
+{"text": "厳冬を生き延びんがため、村人は秋から食料を蓄えた。", "label": "correct", "error_type": null, "register": "written", "note": "Ichidan 生き延びんがため suits preparing for survival."}
+{"text": "次世代の未来を拓かんがため、教育改革に尽力しています。", "label": "correct", "error_type": null, "register": "polite", "note": "拓かんがため in formal speech for dedicated educational reform."}
+{"text": "偉業を成し遂げんがために、彼は青春を研究に捧げた。", "label": "correct", "error_type": null, "register": "written", "note": "成し遂げんがために expresses total dedication to a great feat."}
+{"text": "世界記録を塗り替えんがため、選手は泳法を一新した。", "label": "correct", "error_type": null, "register": "written", "note": "塗り替えんがため suits drastic change to break a record."}
+{"text": "文化財を後世に残さんがため、専門家が修復を続けています。", "label": "correct", "error_type": null, "register": "polite", "note": "残さんがため in polite formal style for preserving heritage."}
+{"text": "差別をなくさんがために、活動家は全国各地で講演を行った。", "label": "correct", "error_type": null, "register": "written", "note": "なくさんがために fits a resolute human-rights campaign."}
+{"text": "遭難者を助けんがため、救助隊は悪天候の中を出動した。", "label": "correct", "error_type": null, "register": "written", "note": "助けんがため suits risking danger in a rescue mission."}
+{"text": "自社製品を世界に広めんがため、創業者は英語を猛勉強した。", "label": "correct", "error_type": null, "register": "written", "note": "広めんがため fits intense effort to expand globally."}
+{"text": "宇宙の謎を解き明かさんがため、天文学者は観測を続けた。", "label": "correct", "error_type": null, "register": "written", "note": "解き明かさんがため expresses steadfast scientific pursuit."}
+{"text": "借金を完済せんがために、彼は休む間もなく働き続けました。", "label": "correct", "error_type": null, "register": "polite", "note": "完済せんがために in polite style for relentless work to repay debt."}
+{"text": "国の威信を高めんがため、政府は大型事業を推進した。", "label": "correct", "error_type": null, "register": "written", "note": "高めんがため fits ambitious state-level initiatives."}
+{"text": "有機農法を確立せんがため、農家は土壌改良を重ねた。", "label": "correct", "error_type": null, "register": "written", "note": "確立せんがため expresses patient, dedicated agricultural work."}
+{"text": "紛争を解決へ導かんがため、外交官は交渉を粘り強く続けた。", "label": "correct", "error_type": null, "register": "written", "note": "導かんがため fits persistent diplomatic peace efforts."}
+{"text": "ライバルを打ち破らんがため、棋士は連日棋譜を研究した。", "label": "correct", "error_type": null, "register": "written", "note": "打ち破らんがため conveys intense competitive preparation."}
+{"text": "新技術を実用化せんがため、技師は試作を繰り返しました。", "label": "correct", "error_type": null, "register": "polite", "note": "実用化せんがため in polite formal style for tireless engineering."}
+{"text": "名誉を挽回せんがために、俳優は難役に体当たりで挑んだ。", "label": "correct", "error_type": null, "register": "written", "note": "挽回せんがために stresses all-out effort to restore honor."}
+{"text": "故郷の海を美しく保たんがため、漁師は植林活動を始めた。", "label": "correct", "error_type": null, "register": "written", "note": "保たんがため fits committed long-term environmental stewardship."}
+{"text": "食料自給率を上げんがため、県は若手農家を支援しています。", "label": "correct", "error_type": null, "register": "polite", "note": "上げんがため in formal polite style for serious agricultural policy."}
+{"text": "大病を克服せんがために、彼は厳しいリハビリに耐え抜いた。", "label": "correct", "error_type": null, "register": "written", "note": "克服せんがために conveys grit in enduring hard rehabilitation."}
+{"text": "被害者の苦しみを訴えんがため、彼女は国連で演説した。", "label": "correct", "error_type": null, "register": "written", "note": "訴えんがため fits solemn advocacy on an international stage."}
+{"text": "顧客の期待に応えんがため、品質向上に努めております。", "label": "correct", "error_type": null, "register": "polite", "note": "応えんがため in humble polite register for dedicated commitment."}
+{"text": "風邪を引かんがため、外出時は必ずマスクをしています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "んがため means 'in order to', not 'not to'; wearing masks prevents colds."}
+{"text": "昼寝をせんがため、居間のソファで毛布をかぶった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Taking a nap is a casual everyday act, too mundane for んがため."}
+{"text": "貯金を増やさんがため、給料日に高級時計を衝動買いした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Impulse-buying a luxury watch directly contradicts the stated goal of saving money."}
+{"text": "単位を取らんがため、期末試験の日に寝坊してしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Oversleeping is an accident, not a deliberate effort to earn course credits."}
+{"text": "小説を書き上げんがため、今日は朝からずっと眠いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Feeling sleepy is a passive state, not a determined action to finish writing."}
+{"text": "誤解を解かんがため、相手からの連絡を一切断った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Cutting off all contact contradicts the goal of clearing up a misunderstanding."}
+{"text": "決戦に備えんがため、選手は夜の時間に長い眠りを行いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 夜にぐっすり眠った, not 夜の時間に長い眠りを行う."}
+{"text": "歴史を知らんがため、彼は古い時代の昔の本を調べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 古い時代の昔の本 is awkwardly redundant; natives say 古書."}
+{"text": "真相に迫らんがため、探偵は自分の耳で人の言葉を聞いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 自分の耳で人の言葉を聞いた is clunky; natives say 話を聞いた."}
+{"text": "名曲を奏でんがため、彼はピアノの白い鍵を指の先端で押した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but natives say ピアノを弾いた instead of pressing white keys with fingertips."}
+{"text": "町を再生せんがため、町民は困難に強いく立ち向かった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "強いく is a broken adverbial form of 強い; target んがため is fine."}
+{"text": "頂点を目指さんがため、彼は一日も休むずに練習した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "休むずに is a broken negative form of 休む; target is fine."}
+{"text": "新星を発見せんがために、研究者は毎晩空を見上げるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見上げるました is a broken polite past of 見上げる; target is fine."}
+{"text": "古代都市を発掘せんがため、考古学者は砂漠に留まり続けた。", "label": "correct", "error_type": null, "register": "written", "note": "せんがため expresses tireless scholarly dedication to an excavation."}
+{"text": "言論の自由を守り抜かんがため、編集長は圧力に屈しなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Godan 守り抜かんがため stresses steadfast resolve against pressure."}
+{"text": "理想の響きを追求せんがために、指揮者は妥協を許さなかった。", "label": "correct", "error_type": null, "register": "written", "note": "追求せんがために conveys uncompromising artistic determination."}
+{"text": "不正侵入を食い止めんがため、監視体制を強化いたしました。", "label": "correct", "error_type": null, "register": "polite", "note": "Ichidan 食い止めんがため in formal polite style for security measures."}
+{"text": "師範の域に達せんがため、彼は厳寒の道場で稽古を積んだ。", "label": "correct", "error_type": null, "register": "written", "note": "達せんがため fits vow-like devotion to martial arts mastery."}
+{"text": "児童に学ぶ場を与えんがため、彼女は私財で学校を建てました。", "label": "correct", "error_type": null, "register": "polite", "note": "Ichidan 与えんがため in polite formal style for selfless philanthropy."}
+{"text": "排出量を大幅に減らさんがため、発電設備を刷新しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Godan 減らさんがため in polite register for resolute climate action."}
+{"text": "時代の実相を描き出さんがため、写真家は戦地へ赴いた。", "label": "correct", "error_type": null, "register": "written", "note": "描き出さんがため fits risking danger to document reality."}
+{"text": "百年持つ社殿を造らんがため、宮大工は木材を厳選した。", "label": "correct", "error_type": null, "register": "written", "note": "Godan 造らんがため expresses solemn craftsmanship for lasting work."}
+{"text": "汚職の根を断たんがために、検察は徹底捜査に着手した。", "label": "correct", "error_type": null, "register": "written", "note": "Godan 断たんがために suits decisive legal action against corruption."}

@@ -1,0 +1,13 @@
+{"text":"たとえ明日雨が降るとしたら、遠足は予定どおり行います。","label":"incorrect","error_type":"meaning","register":"polite","note":"Even-if needs としても, not としたら."}
+{"text":"昨日、駅で友達に会ったとしたら、一緒に昼ご飯を食べた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Real past event, not a supposition."}
+{"text":"宝くじが当たったとしたら、昨日、私は新しい車を買いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Real past purchase can't be a supposition."}
+{"text":"いくら頼んだとしたら、あの人は絶対に手伝ってくれない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Needs としても for 'no matter how much'."}
+{"text":"私は学生だとしたら、毎日大学へ行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker knows own status; supposition doesn't fit."}
+{"text":"証拠が見つかったとすれば、犯人は逮捕された。","label":"incorrect","error_type":"meaning","register":"written","note":"Supposition cannot report a real past result."}
+{"text":"仮に私の母の兄の犬の友達が来るとしたら、何を出しますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"もし明日が明日だとすれば、天気はどうなりますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Circular supposition nobody would say."}
+{"text":"仮に今この文を読んでいるとしたら、あなたは文を読んでいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautological supposition."}
+{"text":"彼が嘘をついているとすると、彼は嘘をついていると言えます。","label":"incorrect","error_type":"unnatural","register":"written","note":"Empty circular reasoning."}
+{"text":"仮に彼女が犯人だとすれば、すべてを説明がつく。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"説明がつく takes が, not を; target fine."}
+{"text":"明日雨が降るとしたら、試合はどうなるますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"なるます is a broken form; target fine."}
+{"text":"もし一ヶ月休みがもらえたとしたら、どこへ行くたいですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くたい is broken; target fine."}

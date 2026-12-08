@@ -1,0 +1,13 @@
+{"text":"明日、先生に作文を直してもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with tomorrow is contradictory."}
+{"text":"来週、兄に車で送ってもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with a future time word."}
+{"text":"去年、友だちに引っ越しを手伝ってもらいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present tense with last year contradicts."}
+{"text":"全部自分でやって、友だちに手伝ってもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: all done alone yet helped."}
+{"text":"母に部屋を掃除してもらったが、母は何もしなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradiction: she did nothing."}
+{"text":"私の友だちの兄の奥さんの母に荷物を持ってもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"私は友だちに息をしてもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Having someone breathe for you is absurd."}
+{"text":"私は兄に私の手で字を書いてもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless and absurd phrasing."}
+{"text":"私は先生に自分の歯を磨いてもらいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"An adult having a teacher brush their teeth."}
+{"text":"美容院で髪を切ってもらいましたが、とても気に入るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"気に入るました is a broken polite form."}
+{"text":"先生に作文を直してもらって、とても勉強になっだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"なっだ is a broken past."}
+{"text":"母に服を洗ってもらいました、きれいいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいい is a broken adjective."}
+{"text":"来月、先生に本を借りてもらいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with a future time word."}

@@ -1,0 +1,17 @@
+{"text":"私も学校を行ってもいい？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に or へ for the destination of 行く.","source_text":"私も行ってもいい？"}
+{"text":"私も昨日行ってもいい？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Past time adverb 昨日 clashes with non-past permission request 行ってもいい.","source_text":"私も行ってもいい？"}
+{"text":"ここでいてもいい？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for location with the existence verb いる.","source_text":"ここにいてもいい？"}
+{"text":"今ちょっとひまですが、ここにいてもいい？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with casual いてもいい in one sentence.","source_text":"ここにいてもいい？"}
+{"text":"これ、ちょっと私に貸してもいい？","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses permission てもいい to request a favor instead of 貸してくれる.","source_text":"これ使ってもいい？"}
+{"text":"これ、買いてから使ってもいい？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いて is an invalid て-form of 買う; should be 買って.","source_text":"これ使ってもいい？"}
+{"text":"ここは撮影禁止ですから、ここでストロボ撮影をしてもいいです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses てもいい (permission) where 撮影禁止 requires てはいけません (prohibition).","source_text":"ここでストロボ撮影をしてもいいですか。"}
+{"text":"ここにストロボ撮影をしてもいいですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of taking photos.","source_text":"ここでストロボ撮影をしてもいいですか。"}
+{"text":"ちょっと田中くんを変なこと聞いてもいい？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the person being asked.","source_text":"変なこと聞いてもいい？"}
+{"text":"ちょっと変なことを聞きたいですが、聞いてもいい？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 聞きたいですが with casual 聞いてもいい in one sentence.","source_text":"変なこと聞いてもいい？"}
+{"text":"テレビの電気をつけてもいい？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say テレビをつける, not テレビの電気をつける.","source_text":"テレビつけてもいい？"}
+{"text":"もう本を読みたから、テレビつけてもいい？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"読みた is an invalid past form of 読む; should be 読んだ.","source_text":"テレビつけてもいい？"}
+{"text":"今夜、映画見で行ってもいい？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for purpose of motion in 見に行く.","source_text":"今夜、映画見に行ってもいい？"}
+{"text":"今夜、映画を見るに行ってもいい？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses dictionary form 見る instead of stem 見 before に行く.","source_text":"今夜、映画見に行ってもいい？"}
+{"text":"彼は今日は大事なテストがあるから、学校へ行かなくてもいい。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくてもいい means no obligation, contradicting 大事なテストがあるから.","source_text":"彼は今日は学校へ行かなくてもいい。"}
+{"text":"彼に今日は学校へ行かなくてもいい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は or が for the subject 彼.","source_text":"彼は今日は学校へ行かなくてもいい。"}
+{"text":"これは本当ですので、賭けてもいいよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですので with casual 賭けてもいいよ in one sentence.","source_text":"賭けてもいいよ。"}

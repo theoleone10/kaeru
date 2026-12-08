@@ -1,0 +1,13 @@
+{"text": "社長は会議中ですが、今は何もしていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "In a meeting contradicts doing nothing."}
+{"text": "昨日は一日中ねていましたが、朝だけです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "All day contradicts only the morning."}
+{"text": "このお店は今、準備中ですので、どうぞお入りください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "準備中 means closed, so inviting in clashes."}
+{"text": "世界中で、この町の人しか知りません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "All over the world contradicts only locals."}
+{"text": "今、食事中ですから、食べ終わりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "In progress contradicts finished."}
+{"text": "一年中、夏だけ雪が降ります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "All year contradicts only in summer."}
+{"text": "私の父は今、呼吸中です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd use of 中 for breathing."}
+{"text": "世界中の人が今、私の部屋に入っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "妹は今、くしゃみ中です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody says sneezing is in progress."}
+{"text": "日本中のすべての犬が私の名前を知っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd claim."}
+{"text": "昨日は一日中、家に映画を見るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るました is broken; 家に should be 家で."}
+{"text": "世界中の人がこの歌を聞くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "聞くました is a broken polite past."}
+{"text": "今日は朝から一日中、雨が降りいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "降りいます is a broken verb form."}

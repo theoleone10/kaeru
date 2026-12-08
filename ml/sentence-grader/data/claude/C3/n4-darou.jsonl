@@ -1,0 +1,13 @@
+{"text": "昨日、私は友達と映画を見ただろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だろう is a guess; you know what you did."}
+{"text": "今朝、私は七時に起きただろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Guessing about your own action doesn't fit だろう."}
+{"text": "私の名前は田中だろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "You know your own name; だろう marks a guess."}
+{"text": "私は今、水を飲んでいるだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "You know your own action; no guess needed."}
+{"text": "私は犬が大好きだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Your own feeling isn't a guess; だろう doesn't fit."}
+{"text": "私の誕生日は五月五日だろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "You know your own birthday; だろう is a guess."}
+{"text": "私の顔は私の顔だろうか。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Wondering if your face is your face; absurd."}
+{"text": "きっと一足す一は二だろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Guessing a certain fact with きっと; absurd."}
+{"text": "たぶん、猫は猫だろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless guess about a tautology."}
+{"text": "今日は今日だろうか、と思う。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Wondering if today is today; absurd."}
+{"text": "たぶん雨だろうから、傘を持てくる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "持てくる is broken; should be 持ってくる."}
+{"text": "彼はもう駅に着いただろうから、迎えにいくます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いくます is broken; should be いきます."}
+{"text": "彼は忙しいだろうけど、手伝うほしい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "手伝うほしい is broken; should be 手伝ってほしい."}

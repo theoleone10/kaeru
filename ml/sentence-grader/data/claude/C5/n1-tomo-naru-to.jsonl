@@ -1,0 +1,10 @@
+{"text":"弟は大学生ともなると、まだ自分のことも自分でできない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses ともなると with にもなって to criticize someone failing age expectations.","source_text":"大学生ともなると、自分のことは自分でしなければならない。"}
+{"text":"社長ともなると、自分の責任のサイズがとても大きくなる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 責任のサイズが大きくなる is unnatural; natives say 責任が重くなる.","source_text":"社長ともなると、責任も重くなる。"}
+{"text":"結婚式ともなれば、服の値段をたくさん払わなければならない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation 値段をたくさん払う; natives say お金がかかる or 代金を払う.","source_text":"結婚式ともなれば、服にもお金がかかる。"}
+{"text":"結婚式ともなれば、服にもお金がかかりますが、準備も大変だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite かかります with rough casual だろ in one sentence.","source_text":"結婚式ともなれば、服にもお金がかかる。"}
+{"text":"受験の前日ともなると、さすがに誰も眠れることができない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Double potential 眠れることができない is ungrammatical; should be 眠ることができない.","source_text":"受験の前日ともなると、さすがに誰も眠れない。"}
+{"text":"受験の前日ともなると、さすがに誰にも眠れない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses 誰にも instead of 誰も as the subject of 眠れない.","source_text":"受験の前日ともなると、さすがに誰も眠れない。"}
+{"text":"初心者ともなれば、失敗しても許される。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses ともなれば for a low-level beginner status instead of a high level.","source_text":"プロともなれば、失敗は許されない。"}
+{"text":"彼はプロともなれば、試合でのミスが多すぎる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ともなれば where にしては is needed for a result below expectations.","source_text":"プロともなれば、失敗は許されない。"}
+{"text":"大学生ともなると、来月から一人暮らしを始めようと思っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses ともなると with a personal plan instead of a general consequence.","source_text":"大学生ともなると、自分のことは自分でしなければならない。"}
+{"text":"週末ともなると、この公園は家族連れでいっぱいですが、平日はとても静かである。","label":"incorrect","error_type":"register","register":"written","note":"Clashes polite です with formal written である in one sentence.","source_text":"週末ともなると、この公園は家族連れでいっぱいだ。"}

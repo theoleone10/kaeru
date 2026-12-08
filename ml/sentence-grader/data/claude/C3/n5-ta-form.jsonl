@@ -1,0 +1,13 @@
+{"text":"明日、友だちと映画を見た。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past た with 明日."}
+{"text":"来週、京都へ行った。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past た with 来週."}
+{"text":"来年、大学に入った。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past た with 来年."}
+{"text":"あさって、何も食べなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past negative with あさって."}
+{"text":"来月、新しい本を読んだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past た with 来月."}
+{"text":"明日の朝、六時に起きた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Past た with 明日."}
+{"text":"私は昨日、息をした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd to report breathing."}
+{"text":"犬は昨日、新聞を読んだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd for a dog."}
+{"text":"私は昨日、足で水を飲んだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd; nobody drinks with feet."}
+{"text":"昨日、私は口で歩いた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd; nobody walks with a mouth."}
+{"text":"昨日、映画を見た、とても楽しいくて。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"楽しいくて is broken; 見た fine."}
+{"text":"昨日は雨だった、私は家にいるました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いるました is broken; だった fine."}
+{"text":"先週、京都へ行った、おいしいを食べた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"おいしいを is ungrammatical."}

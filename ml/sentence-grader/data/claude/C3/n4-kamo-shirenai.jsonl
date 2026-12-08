@@ -1,0 +1,13 @@
+{"text": "私の名前は田中かもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You know your own name; かもしれない is for uncertainty."}
+{"text": "一足す一は二かもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A certain fact can't be 'might be'."}
+{"text": "太陽は東から昇るかもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The sun always rises in the east; no uncertainty."}
+{"text": "犬は動物かもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Dogs are certainly animals; かもしれない doesn't fit."}
+{"text": "絶対に明日は雨が降るかもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "絶対に (certainly) clashes with a mere possibility."}
+{"text": "東京は日本の首都かもしれません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A known fact; かもしれない expresses doubt."}
+{"text": "今、私は息をしているかもしれません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Doubting your own breathing is absurd."}
+{"text": "私のお母さんは、私のお母さんかもしれません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd doubt about a tautology."}
+{"text": "もしかしたら、猫は猫かも。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless possibility; nobody says this."}
+{"text": "ひょっとして、私は今ここにいるかもしれない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Doubting that you are where you are; absurd."}
+{"text": "少し遅れるかもしれませんが、先に始めるください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "始めるください is wrong; should be 始めてください."}
+{"text": "熱があるから、風邪かもしれませんで、病院へ行きます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ませんで is a broken connection; ので/から needed."}
+{"text": "あの店は閉まっているかもしれないが、行ってみるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "みるました is broken; should be みました."}

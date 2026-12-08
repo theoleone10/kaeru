@@ -1,0 +1,12 @@
+{"text":"めっちゃ忙しいのにわざわざ来てくれて、恐縮の至りです。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual slang めっちゃ and 来てくれて with ultra-formal 恐縮の至りです.","source_text":"ご多忙の中ご足労いただき、恐縮の至りです。"}
+{"text":"ご多忙の中ご足労いただいてくれて、恐縮の至りです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stacking いただく and くれる in いただいてくれて is ungrammatical.","source_text":"ご多忙の中ご足労いただき、恐縮の至りです。"}
+{"text":"学生時代、若気の至りで毎日真面目に授業に出席し続けた。","label":"incorrect","error_type":"meaning","register":"casual","note":"若気の至り describes foolish youthful mistakes, not diligently attending class.","source_text":"学生時代、若気の至りで授業をサボり続けた。"}
+{"text":"学生時代、若気の至りで授業にサボり続けた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を with the transitive verb サボる.","source_text":"学生時代、若気の至りで授業をサボり続けた。"}
+{"text":"会場は満員の観客で、まさに混雑の至りであった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses の至り for physical crowding where の極み is required.","source_text":"満場の拍手に包まれ、まさに感激の至りであった。"}
+{"text":"満場の拍手を包まれ、まさに感激の至りであった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に to mark the agent of passive 包まれる.","source_text":"満場の拍手に包まれ、まさに感激の至りであった。"}
+{"text":"若気のいたりとは言え、あの発言は反省しざるを得ない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"する conjugates as せざるを得ない, not the invalid form しざるを得ない.","source_text":"若気のいたりとは言え、あの発言は反省している。"}
+{"text":"好機を目前にして見事につかんだことは、痛恨の至りである。","label":"incorrect","error_type":"meaning","register":"written","note":"痛恨の至り expresses bitter regret over a failure, not seizing an opportunity.","source_text":"好機を目前にして逃したことは、痛恨の至りである。"}
+{"text":"好機が目前にして逃したことは、痛恨の至りである。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を in the fixed expression 〜を目前にして.","source_text":"好機を目前にして逃したことは、痛恨の至りである。"}
+{"text":"基本的な間違った文字を自分の目で発見できず、赤面の至りです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 間違った文字を自分の目で発見できず is awkward; natives say 誤字に気づかず.","source_text":"初歩的な誤字に気づかず、赤面の至りです。"}
+{"text":"初歩的な誤字を一つも出さずに完璧に書き上げ、赤面の至りです。","label":"incorrect","error_type":"meaning","register":"polite","note":"赤面の至り expresses deep embarrassment over a mistake, not flawless work.","source_text":"初歩的な誤字に気づかず、赤面の至りです。"}
+{"text":"若気のいたりとは言え、あの発言は深く反省していますが、許してくれよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 反省していますが with rough casual 許してくれよ in one sentence.","source_text":"若気のいたりとは言え、あの発言は反省している。"}

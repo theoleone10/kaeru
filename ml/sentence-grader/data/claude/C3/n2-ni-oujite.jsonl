@@ -1,0 +1,13 @@
+{"text": "値段は大きさに応じて、いつも同じです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に応じて needs something that varies with the factor."}
+{"text": "天気に応じて、私は毎日同じ服を着ます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Always the same clothes contradicts adapting to weather."}
+{"text": "生徒のレベルに応じて、全員に同じ宿題を出す。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Same homework for all contradicts matching each level."}
+{"text": "年齢に応じて、料金は誰でも変わらない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に応じて implies change; this says no change."}
+{"text": "お客様に対して要望に応じて、メニューを変えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Muddled: に対して (toward) mixed with に応じて (in response)."}
+{"text": "季節に応じて、毎日の服は同じにする。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Adapting to season contradicts keeping clothes the same."}
+{"text": "私の父の兄の子の年齢に応じて、お小遣いを決めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but a needless chain of possessives."}
+{"text": "水の温度に応じて、水の色を青と呼びます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but a pointless, odd link."}
+{"text": "靴の大きさに応じて、足を大きくして歩く。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but absurd; nobody would say it."}
+{"text": "朝ご飯の量に応じて、昼ご飯の時間を毎日きっちり計算した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but oddly stiff and over-engineered."}
+{"text": "レベルに応じた練習すること大切だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Missing を and が/は; 練習すること大切だ is broken."}
+{"text": "季節に応じて、服を変えるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "変えるました is a broken polite past."}
+{"text": "体の大きさに応じて、料金が違うますよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "違うます is a broken polite form."}

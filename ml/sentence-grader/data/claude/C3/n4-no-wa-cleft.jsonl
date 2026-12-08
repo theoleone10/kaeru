@@ -1,0 +1,13 @@
+{"text": "私が一番好きなのは速いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Focus does not answer 'what I like'."}
+{"text": "昨日来たのは重いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Focus must be a person; 重い does not fit."}
+{"text": "田中さんが買ったのは眠かったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Focus does not name the thing bought."}
+{"text": "大切なのは高いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Focus does not state what matters."}
+{"text": "私が毎朝飲むのは走ることです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Drinking cannot be 'running'."}
+{"text": "あなたが探しているのは昨日です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Searched thing cannot be 'yesterday'."}
+{"text": "私が今ここにいるのは私です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless, absurd cleft."}
+{"text": "私の母の姉の犬が飲んだのは水です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "太陽が出ているのは昼間です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Cleft states the trivially obvious."}
+{"text": "今、私が息をしているのは私だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd highlight."}
+{"text": "昨日、会社へ行きて話したのは田中さんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is a broken て form."}
+{"text": "私が先週買ったのは新しい靴がです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Stray が after the focus."}
+{"text": "駅で見たのは大きいな犬でした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大きいな is a broken adjective."}

@@ -1,0 +1,13 @@
+{"text": "医者に熱が下がるように言われました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You cannot be told to do an involuntary event."}
+{"text": "駅員さんに電車が早く来るように言われました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ように言う reports an action to do, not a train arriving."}
+{"text": "先生にテストが簡単になるように言われた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Nobody is instructed to make a test easy by itself."}
+{"text": "母に雨がやむように言われました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain stopping is not an instruction to the listener."}
+{"text": "社長に明日は晴れるように言われました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Weather is not something one is told to do."}
+{"text": "友達に私の誕生日が早く来るように言われた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A birthday arriving is not an instruction to do."}
+{"text": "天気予報に傘を持つように言われました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "A forecast doesn't tell people things; natives say 言っていた."}
+{"text": "生徒が校長先生に早く寝るように言った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "A pupil instructing the principal is odd."}
+{"text": "私は冷蔵庫に冷たくするように言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Telling a fridge to be cold is absurd."}
+{"text": "猫に毎朝新聞を読むように頼みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Asking a cat to read the newspaper is absurd."}
+{"text": "医者はお酒を飲まないように言いたいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言いたいます is broken; ように is fine."}
+{"text": "母に部屋を掃除するように言われたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言われたでした is broken; ように is fine."}
+{"text": "父に早くねるように言われるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言われるました is broken; ように is fine."}

@@ -1,0 +1,13 @@
+{"text": "昔のままで、町はすっかり変わりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "のまま means unchanged; contradicts 'completely changed'."}
+{"text": "電気をつけたまま、部屋は真っ暗だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Light left on cannot mean a pitch-dark room."}
+{"text": "窓を閉めたまま、風が部屋に入ってきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Window left closed contradicts wind coming in."}
+{"text": "彼は十年前のまま、すっかり別人になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Unchanged state contradicts becoming a different person."}
+{"text": "冷凍庫に入れたまま、アイスがとけました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Left in the freezer, ice cream would not melt."}
+{"text": "立ったまま、椅子に座って待ちました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Standing state left unchanged contradicts sitting."}
+{"text": "私は人間のまま、毎朝七時に起きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stating you stay human is absurd; まま needs a notable state."}
+{"text": "先生は教室にいたまま、教室で授業をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant: of course a teacher in class teaches there."}
+{"text": "彼は靴を履いたまま、靴を履いて外を歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Repeats wearing shoes pointlessly."}
+{"text": "私は生きたまま、毎晩ご飯を食べています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Staying alive while eating is an absurd use of まま."}
+{"text": "テレビをつけたまま、宿題をするませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するませんでした is a broken negative; まま is fine."}
+{"text": "帽子をかぶったまま、先生と話しいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話しいます is a broken verb form; まま is fine."}
+{"text": "ドアを開けたまま、犬が外に出ていきてしまった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出ていきて is not a valid て form; まま is fine."}

@@ -1,0 +1,20 @@
+{"text":"日本は他の国をたいして親切であるべきだ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に in the expression に対して.","source_text":"日本は他の国にたいして親切であるべきだ。"}
+{"text":"日本は他の国にたいして親切なべきだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"べきだ cannot follow a な-adjective directly; needs であるべきだ.","source_text":"日本は他の国にたいして親切であるべきだ。"}
+{"text":"彼は部屋で押し入った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the destination of entering.","source_text":"彼は部屋に押し入った。"}
+{"text":"彼は部屋に押し入りた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"入る is a godan verb; past tense is 入った, not 入りた.","source_text":"彼は部屋に押し入った。"}
+{"text":"外へ出ると、私は深深と安堵のため息がついた。","label":"incorrect","error_type":"particle","register":"written","note":"ため息をつく requires object marker を, not が.","source_text":"外へ出ると、私は深深と安堵のため息をついた。"}
+{"text":"外へ出ると、私は深深と安堵のため息をついたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot attach です to a plain past verb; use つきました.","source_text":"外へ出ると、私は深深と安堵のため息をついた。"}
+{"text":"私たちは、トムさんからかなり若いのよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses から instead of より for making a comparison.","source_text":"私たちは、トムさんよりかなり若いのよ。"}
+{"text":"私たちは、トムさんよりかなり若いだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"だ cannot follow an い-adjective directly; drop だ.","source_text":"私たちは、トムさんよりかなり若いのよ。"}
+{"text":"彼は私に塩をあげた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses あげる instead of くれる when the speaker receives.","source_text":"彼は私に塩をくれた。"}
+{"text":"私は彼に塩をくれた。","label":"incorrect","error_type":"meaning","register":"casual","note":"私 cannot be the giver with くれる; use あげた.","source_text":"彼は私に塩をくれた。"}
+{"text":"息子は八歳ですが、娘は五歳だよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite です with casual だよ in one sentence.","source_text":"息子は八歳です。"}
+{"text":"息子は八歳を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation; natives say 八歳です, not 八歳を持っている.","source_text":"息子は八歳です。"}
+{"text":"あなたは家に帰りてもよろしい。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"帰る is a godan verb; its て-form is 帰って, not 帰りて.","source_text":"あなたは家に帰ってもよろしい。"}
+{"text":"あなたは家に帰ってもよろしいですが、明日はちゃんと来いよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite よろしいです with rough casual imperative 来いよ.","source_text":"あなたは家に帰ってもよろしい。"}
+{"text":"このライターは火をつかない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb つく.","source_text":"このライターは火がつかない。"}
+{"text":"どのライターは火がつかないの？","label":"incorrect","error_type":"lookalike","register":"casual","note":"Interrogative phrase どのライター requires が, not topic は.","source_text":"このライターは火がつかない。"}
+{"text":"誰は部屋をのぞきこんだの？","label":"incorrect","error_type":"lookalike","register":"casual","note":"Interrogative 誰 cannot take topic は; must use が.","source_text":"少年は部屋をのぞきこんだ。"}
+{"text":"少年は部屋をのぞきこむことをした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Wordy template phrasing; natives simply say 部屋をのぞきこんだ.","source_text":"少年は部屋をのぞきこんだ。"}
+{"text":"唐突な質問に彼は落ち着いて泡を食った。","label":"incorrect","error_type":"meaning","register":"written","note":"落ち着いて contradicts 泡を食う, which means becoming flustered.","source_text":"唐突な質問に彼は泡を食った。"}
+{"text":"唐突な質問を彼は泡を食った。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に for the cause of panicking.","source_text":"唐突な質問に彼は泡を食った。"}

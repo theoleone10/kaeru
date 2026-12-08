@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sentence practice: hints per error type",
+  "description": "Keys are grammar point ids, or _generic for the fallback hints. {title} is replaced with the point's title.",
+  "type": "object",
+  "required": ["_generic"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "_generic": { "$ref": "#/$defs/hints" }
+  },
+  "patternProperties": {
+    "^n[1-5]-": { "$ref": "#/$defs/hints" }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "hints": {
+      "type": "object",
+      "propertyNames": {
+        "enum": ["missing_target", "copied", "too_short", "only_target", "too_long", "not_japanese", "multiple", "connection", "meaning", "register", "particle", "lookalike", "ungrammatical", "unnatural"]
+      },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  }
+}

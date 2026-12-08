@@ -1,0 +1,13 @@
+{"text":"昨日、一緒に映画を見ませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Invitation cannot refer to yesterday."}
+{"text":"先週、いっしょにお茶を飲みませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Invitation cannot refer to last week."}
+{"text":"去年、一緒に京都へ行きませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Invitation cannot refer to last year."}
+{"text":"先生、いっしょに宿題を忘れませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Inviting someone to forget homework is absurd."}
+{"text":"先月、一緒にプールで泳ぎませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Invitation cannot refer to last month."}
+{"text":"三日前、友だちと遊びませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Invitation cannot refer to the past."}
+{"text":"一緒に息をしませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody invites someone to breathe."}
+{"text":"一緒に、まばたきをしませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody invites someone to blink."}
+{"text":"一緒に私の母の姉の夫の家へ行きませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"一緒にあなたの鼻を見ませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd invitation nobody makes."}
+{"text":"一緒に、とても大きいくて公園へ行きませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいくて is broken."}
+{"text":"週末、一緒に海へ泳ぐて行きませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"泳ぐて is a broken て-form."}
+{"text":"一緒に晩ご飯を食べませんか、私が作るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"作るました is a broken verb form."}

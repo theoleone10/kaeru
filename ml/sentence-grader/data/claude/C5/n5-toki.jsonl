@@ -1,0 +1,11 @@
+{"text":"昨日その子は公園へ行くとき、そこの砂場にトンネルを掘った。","label":"incorrect","error_type":"meaning","register":"casual","note":"行くとき means before arriving, contradicting digging in the park's sandbox; needs 行ったとき.","source_text":"その子は砂場にトンネルを掘った。"}
+{"text":"その子は砂場で遊ぶとき、大きいトンネルを掘りた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"掘りた is an invalid past form of 掘る; should be 掘った.","source_text":"その子は砂場にトンネルを掘った。"}
+{"text":"アウトドアの活動をするときはいつも楽しいですが、虫は嫌いだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 楽しいですが with casual plain 嫌いだ in one sentence.","source_text":"アウトドアの活動が好きだけど虫は嫌い。"}
+{"text":"夜に歩くとき、この場所は安全な状態を持っていますか？","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say この場所は安全ですか, not 安全な状態を持つ.","source_text":"この場所は大丈夫なんですか？"}
+{"text":"夜に歩きて帰るとき、この場所は大丈夫なんですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"歩きて is an invalid て-form of 歩く; should be 歩いて.","source_text":"この場所は大丈夫なんですか？"}
+{"text":"彼女が起きるとき、彼は部屋の外でずっと待っていた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses とき with ずっと待っていた where まで is required for until.","source_text":"彼女が熟睡しているのを確かめて、彼はこっそり部屋を抜け出して行った。"}
+{"text":"彼女が熟睡しているとき、彼はこっそり部屋で抜け出して行った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of を for the place exited with 抜け出す.","source_text":"彼女が熟睡しているのを確かめて、彼はこっそり部屋を抜け出して行った。"}
+{"text":"駅に私と会ったとき、私のこと、ブスだと思った？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the meeting location with 会う.","source_text":"私のこと、ブスだと思う？"}
+{"text":"困ったとき、どうして誰にも電話で言葉を伝えなかったんだ？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 電話で言葉を伝える is unnatural; natives say 電話する.","source_text":"どうして誰にも電話しなかったんだ？"}
+{"text":"アウトドアの活動をするとき、外に料理をするのは好きだけど虫は嫌い。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of cooking.","source_text":"アウトドアの活動が好きだけど虫は嫌い。"}
+{"text":"先月日本へ行くとき、東京のホテルからどうして誰にも電話しなかったんだ？","label":"incorrect","error_type":"meaning","register":"casual","note":"行くとき means before arriving in Japan, contradicting calling from Tokyo; needs 行ったとき.","source_text":"どうして誰にも電話しなかったんだ？"}

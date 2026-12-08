@@ -1,0 +1,45 @@
+{"text": "先生への感謝をこめて、花束を贈った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "平和への祈りをこめて、鐘が鳴らされた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "毎日、願いをこめて星を見上げた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "祖母は孫への愛をこめて、セーターを編んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "心をこめて、母の誕生日にケーキを焼いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "卒業生たちは、思いをこめて校歌を歌った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "友達に、ありがとうの気持ちをこめて手紙を書いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼は祈りをこめて、静かに手を合わせた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "子どもの幸せを願う思いをこめた歌だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "感謝をこめた拍手が、会場に長く響いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "職人は一つ一つ、心をこめて器を作る。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "恩師に、尊敬の念をこめて年賀状を出した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "私は愛をこめて、彼女にこの詩を送ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "彼女は怒りをこめて、机を強くたたいた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "平和への願いをこめた絵が、壁に飾られている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "お客様への思いをこめて、メニューを作りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point."}
+{"text": "父は思いをこめて、新しい家の庭に木を植えた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "応援の気持ちをこめた旗が、風に揺れていた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "合格を祈る気持ちをこめて、お守りを渡した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼女は感謝をこめて、深くお辞儀をした。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "母は心をこめて、毎朝お弁当を作ってくれる。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "優勝への願いをこめて、チーム全員で円陣を組んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "恋人への愛をこめた手紙が、机の上にあった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "地震の被害者に、祈りをこめて黙とうをささげた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "愛情をこめて育てた花が、ようやく咲いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "先輩への敬意をこめて、全員で大きな声で挨拶した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "早く治るようにと、願いをこめて折り鶴を送った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "結婚する姉に、幸せを祈る気持ちをこめて乾杯した。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "心をこめた演奏に、観客は大きな拍手を送った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "彼は別れの悲しみをこめて、最後の曲を弾いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "感謝の気持ちをこめて、店員にお礼を言った。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "子どもたちは願いをこめて、空に風船を飛ばした。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point."}
+{"text": "私はこの椅子を、木をこめて作りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Physical material takes で, not をこめて."}
+{"text": "コップに水をこめて、テーブルに置いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "をこめて is for feelings, not physical contents."}
+{"text": "ナイフをこめて、パンを切った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A tool takes で; をこめて needs a feeling."}
+{"text": "愛をこめて、財布を落としてしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Putting love into an accident makes no sense."}
+{"text": "感謝をこめて、客に文句を言った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Gratitude does not fit complaining."}
+{"text": "米をこめて、おにぎりを作った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "米 is material, so で; をこめて needs a feeling."}
+{"text": "私は心をこめて、毎日歯をみがいています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but oddly solemn for tooth brushing."}
+{"text": "彼は感謝をこめて、コンビニで牛乳を買った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurdly heavy feeling for buying milk."}
+{"text": "愛をこめて、ごみを出しに行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody puts love into taking out trash."}
+{"text": "願いをこめて、トイレの電気を消した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd: a wish while turning off a light."}
+{"text": "心をこめて、母に手紙を書くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くました is a broken polite form."}
+{"text": "愛をこめて、料理を作ているんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "作ている is a broken te-iru form."}
+{"text": "祈りをこめて、静かに手を合わせるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "合わせるた is a broken past."}

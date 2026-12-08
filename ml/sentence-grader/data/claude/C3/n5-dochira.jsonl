@@ -1,0 +1,13 @@
+{"text":"りんごとみかんとバナナとどちらが好きですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Three choices need どれ, not どちら."}
+{"text":"犬と猫と鳥とどっちがかわいい？","label":"incorrect","error_type":"meaning","register":"casual","note":"Three choices need どれ, not どっち."}
+{"text":"春と夏と秋と冬とどちらが好きですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Four choices need どれ, not どちら."}
+{"text":"東京と京都と大阪とどちらが大きいですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Three choices need どれ."}
+{"text":"車と自転車と飛行機とどちらが速いですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Three choices need どれ."}
+{"text":"田中さんと山田さんと鈴木さんとどちらが先生ですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Three choices need どなた, not どちら."}
+{"text":"私の母と私の母とどちらが私の母ですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd self-comparison."}
+{"text":"水と水とどっちが水？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd self-comparison."}
+{"text":"山とりんごとどちらが重いですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd comparison nobody asks."}
+{"text":"紅茶とコーヒーとどちらが飲むたいですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むたい is a broken form."}
+{"text":"夏と冬とどちらがさむいくですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"さむいく is a broken form."}
+{"text":"海と海とどちらが青いですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Compares a thing with itself."}
+{"text":"電車とバスとどちらが早いいですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"早いい is a broken adjective."}

@@ -1,0 +1,13 @@
+{"text":"試験中ですから、話してもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction: talking is not allowed in exams."}
+{"text":"明日は仕事がありますから、早く起きなくてもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Work tomorrow does not mean early rising is optional."}
+{"text":"図書館で大きい声で歌ってもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Singing loudly in a library is not allowed."}
+{"text":"私の鼻でこの本を読んでもいいですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request nobody makes."}
+{"text":"王様に「あなたの靴の中で寝てもいいですか」と聞いた。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd permission request."}
+{"text":"先生、息をしてもいいですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody asks permission to breathe."}
+{"text":"友達に「あなたの名前を知ってもいいですか」と聞く。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd way to ask permission."}
+{"text":"ここでを座ってもいいですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stray を after で is wrong."}
+{"text":"明日は日曜日ので、遅く起きてもいいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"日曜日ので is broken; てもいい fine."}
+{"text":"この部屋は暑ですから、窓を開けてもいいですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"暑ですから is a broken adjective."}
+{"text":"禁煙の部屋で、たばこを吸ってもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradicts the no-smoking room."}
+{"text":"いいえ、ここで食べてもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"いいえ contradicts giving permission."}
+{"text":"今日は試験ですから、教科書を見てもいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Looking at the textbook during an exam is not allowed."}

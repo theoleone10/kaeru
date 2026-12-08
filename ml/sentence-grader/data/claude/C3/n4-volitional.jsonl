@@ -1,0 +1,13 @@
+{"text": "昨日の夜、友達と一緒に映画を見に行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Volitional cannot refer to past time."}
+{"text": "遅刻したくないから、家を遅く出よう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradiction: avoids lateness by leaving late."}
+{"text": "お金がぜんぜんないから、高いレストランへ行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No money contradicts expensive restaurant."}
+{"text": "明日は大事な試験だから、今夜は朝まで遊ぼう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Important exam contradicts playing all night."}
+{"text": "外は寒いから、もっと薄い服を着よう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Cold contradicts thinner clothes."}
+{"text": "熱があって病気だから、今日はたくさん走ろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Sick with fever, yet proposes running."}
+{"text": "私は今から、息をしよう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody decides to breathe."}
+{"text": "みんなで同時に瞬きをしよう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, pointless proposal."}
+{"text": "今から、私の右足を左足の上に乗せよう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, pointless decision."}
+{"text": "私の兄の友達の犬の名前を、みんなで呼ぼう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain."}
+{"text": "明日、友達と山へ行こう、そして大きいな犬を連れていこう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "大きいな is wrong; should be 大きい."}
+{"text": "もう遅いから寝よう、あしたの朝は早く起きるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "起きるます is broken."}
+{"text": "今日は暑いから、冷たいジュースを飲み行こう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "飲み行く needs に: 飲みに行く."}

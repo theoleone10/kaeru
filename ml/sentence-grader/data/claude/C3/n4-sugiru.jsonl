@@ -1,0 +1,13 @@
+{"text":"先生は私に、もっと勉強しすぎてくださいと言いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"すぎる means excess; cannot be requested."}
+{"text":"今日はまだ何も食べすぎていません。","label":"incorrect","error_type":"meaning","register":"polite","note":"すぎる does not fit with nothing eaten."}
+{"text":"健康のために、毎日野菜を食べすぎたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Wanting excess for health is wrong use."}
+{"text":"子どもに、お菓子を食べすぎるように言いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Telling someone to overdo is wrong."}
+{"text":"元気になるために、毎晩寝すぎましょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"Suggesting excess as a goal."}
+{"text":"五分だけ歩きすぎます。","label":"incorrect","error_type":"meaning","register":"polite","note":"A tiny amount cannot be excess."}
+{"text":"昨日は、空気を吸いすぎて、お腹がいっぱいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"弟は靴下を食べすぎて、夕ご飯が入りません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"私は毎日、自分の影を見すぎて、疲れました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"この電話は、重すぎて、空を飛んでしまいました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"昨日は、友達にお酒を飲みすぎて、頭が痛いでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"痛いでした is a broken form."}
+{"text":"この問題は難しすぎて、全部わかるません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"わかるません is a broken negative."}
+{"text":"ゲームをしすぎて、宿題をわすれるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"わすれるました is a broken form."}

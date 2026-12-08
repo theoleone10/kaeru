@@ -15,7 +15,9 @@ import type { GrammarPoint } from '@/content/types';
 import { useToday } from '@/daily/useToday';
 import { saveQuizResults } from '@/db/repo';
 import { lessonsLearnedToday, nextLessonBatch } from '@/srs/lessons';
-import { buildQuiz, cardsFromQuiz, type QuizAnswer, type QuizItem } from '@/srs/quiz';
+import { buildQuiz, cardsFromQuiz, QUIZ_PER_POINT, type QuizAnswer, type QuizItem } from '@/srs/quiz';
+import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
+import { useModelState } from '@/sentence/model';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 
@@ -30,6 +32,7 @@ export default function Lessons() {
   const insets = useSafeAreaInsets();
   const { id, extra } = useLocalSearchParams<{ id?: string; extra?: string }>();
   const { colors, cards, settings, refresh } = useApp();
+  const model = useModelState();
   const { streak } = useToday();
 
   // Freeze the batch when the screen opens so it doesn't shift as cards are created.
@@ -68,10 +71,16 @@ export default function Lessons() {
   };
 
   const startQuiz = () => {
-    setQuizItems(buildQuiz(batch));
+    const includeSentences = sentencePracticeOn(settings, model.paused) && !(nativeGraderAvailable() && model.status === 'failed');
+    setQuizItems(buildQuiz(batch, Math.random, QUIZ_PER_POINT, includeSentences));
     setStep('quiz');
   };
 
+  /**
+   * Called once, when the last cloze item is done and before any sentence item, so the
+   * points are in reviews even if the learner quits while writing sentences. Sentence
+   * items never reach here: they don't affect scheduling.
+   */
   const finishQuiz = async (answers: QuizAnswer[]) => {
     setMetBefore(streak.goalMetToday);
     const seeds = cardsFromQuiz(batch, answers, Date.now());
@@ -121,6 +130,7 @@ export default function Lessons() {
   }
 
   if (step === 'quiz') {
+    const sentenceTotal = quizItems.filter((q) => q.kind === 'sentence').length;
     return (
       <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: colors.background }}>
         <ReviewSession
@@ -143,6 +153,7 @@ export default function Lessons() {
                 stats={[
                   { label: 'Learned', value: String(batch.length), tone: 'accent' },
                   { label: 'Quiz', value: summary.reviewed ? `${summary.correct}/${summary.reviewed}` : '—', tone: 'green' },
+                  ...(sentenceTotal > 0 ? [{ label: 'Sentences', value: `${summary.sentencesCorrect}/${sentenceTotal}`, tone: 'accent' as const }] : []),
                 ]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}

@@ -1,0 +1,13 @@
+{"text":"来年の四月から、日本語を勉強し出す予定です。","label":"incorrect","error_type":"meaning","register":"polite","note":"出す is sudden; a planned start needs 始める."}
+{"text":"先生、明日の朝九時に、試験を書き出してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Request to start is deliberate; 出す is sudden."}
+{"text":"会議の冒頭で、社長は計画どおりに話し出しました。","label":"incorrect","error_type":"meaning","register":"written","note":"A planned start does not fit sudden 出す."}
+{"text":"毎日七時に、きちんと食べ出しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Habit is not a sudden start."}
+{"text":"今から一緒に走り出そうと、友達を誘った。","label":"incorrect","error_type":"meaning","register":"casual","note":"Invitations cannot use 出す."}
+{"text":"ずっと前から、毎日日本語を勉強し出しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Long-standing habit contradicts a sudden start."}
+{"text":"窓のそとで、急に石が笑い出しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A laughing stone is absurd."}
+{"text":"急に、私の机が走り出して、止まらなかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"A running desk is absurd."}
+{"text":"急に、お箸が歌い出しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Singing chopsticks is absurd."}
+{"text":"急に、私の右手と左手がけんかし出した。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd made-up scenario."}
+{"text":"急に犬が走り出して、私は犬を追いかけるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"追いかけるました is broken; target fine."}
+{"text":"急に雪が降り出して、みちがしろいなった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"しろいなった is broken; target fine."}
+{"text":"みんなが急に笑い出した、私もおかしいくて笑った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"おかしいくて is broken; target fine."}

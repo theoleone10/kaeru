@@ -1,0 +1,13 @@
+{"text":"明日は雨が降ることにします。","label":"incorrect","error_type":"meaning","register":"polite","note":"You cannot decide the weather; ことにする needs your own choice."}
+{"text":"私は来年、背が高くなることにしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Height is not something one can decide."}
+{"text":"昨日の地震で、電車が止まることにしました。","label":"incorrect","error_type":"meaning","register":"casual","note":"Circumstances, not a decision; needs ことになる."}
+{"text":"駅で財布を落とすことにしてしまいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Accidents are not decisions."}
+{"text":"雪が降るので、スキー場が閉まることにした。","label":"incorrect","error_type":"meaning","register":"casual","note":"Natural events cannot be decided with ことにする."}
+{"text":"先月、赤ちゃんが生まれることにしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Birth is not one's own decision."}
+{"text":"彼は朝ご飯に、石を食べることにしました。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd decision; nobody would say it."}
+{"text":"私は今から、息をすることにしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Deciding to breathe is absurd."}
+{"text":"今日は、昼ご飯の前に三回まばたきをすることにした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd decision."}
+{"text":"私は毎日、自分の影に手を振ることにしています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd personal rule nobody states."}
+{"text":"来年、日本を留学することにしました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"日本を留学 is wrong; should be 日本へ."}
+{"text":"毎朝、走りて、会社へ行くことにしています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"走りて is not a て form."}
+{"text":"今日はどこへも行かないことにして、テレビを見るた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見るた is a broken verb."}

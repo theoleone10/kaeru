@@ -1,0 +1,13 @@
+{"text": "明日は大切な試験だから、今夜は早く寝ることはないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ことはない says no need; contradicts the reason."}
+{"text": "火事だから、急いで逃げることはない！", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ことはない calms; wrong in an emergency."}
+{"text": "薬を飲まないと治らないので、飲むことはありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No-need meaning contradicts the necessity."}
+{"text": "毎日みがかないと虫歯になるので、歯をみがくことはない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No-need meaning contradicts the reason."}
+{"text": "子どもが道に飛び出したので、止めることはない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No-need to stop a child is wrong here."}
+{"text": "宿題は必ず出す決まりだから、出すことはありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ことはない clashes with a firm rule."}
+{"text": "食事のとき、口を開けて食べ物を入れることはないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurdly obvious; nobody says this."}
+{"text": "友達の家に入るとき、ドアを開けることはないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd claim, unnatural reassurance."}
+{"text": "夜は電気を消して目を閉じて寝ることはありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly literal, unnatural."}
+{"text": "電話をかけるために、電話を持つことはないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strange, tautological advice."}
+{"text": "そんなに謝ることはないよ、私は怒てないから。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "怒てない is a broken negative; target fine."}
+{"text": "急ぐことはないから、ゆっくり歩くしてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歩くして is a broken form; target fine."}
+{"text": "気にすることはないよ、誰も怒ってないます。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "怒ってないます mixes endings; target fine."}

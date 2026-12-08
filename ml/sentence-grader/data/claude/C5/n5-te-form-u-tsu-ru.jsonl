@@ -1,0 +1,19 @@
+{"text":"アメリカ英語を使っているあいだは、このかたちは使いない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid negative form 使いない; 使う conjugates to 使わない.","source_text":"アメリカ英語を使っているあいだは、このかたちは使わない。"}
+{"text":"アメリカ英語を使っているあいだに、このかたちは使わない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses あいだに (single point) instead of あいだは (entire duration) for a rule.","source_text":"アメリカ英語を使っているあいだは、このかたちは使わない。"}
+{"text":"私はこの本を買うのに十分なお金が持っている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of 持っている.","source_text":"私はこの本を買うのに十分なお金を持っている。"}
+{"text":"私はこの本を買うのに十分な数のお金を持っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 数のお金; natives say 十分なお金 or 十分な額のお金.","source_text":"私はこの本を買うのに十分なお金を持っている。"}
+{"text":"ほとほと困っているんですでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid past form んですでした; should be 困っていたんです.","source_text":"ほとほと困っているんです。"}
+{"text":"トムって、詩が書くのが本当に好きなんだよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 書く.","source_text":"トムって、詩を書くのが本当に好きなんだよ。"}
+{"text":"トムって、詩を書くのが本当に好きんだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Missing な between な-adjective 好き and んだよ; should be 好きなんだよ.","source_text":"トムって、詩を書くのが本当に好きなんだよ。"}
+{"text":"彼等にからかってはいけません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を; transitive からかう takes を for its object.","source_text":"彼等をからかってはいけません。"}
+{"text":"彼等をからかってはいけませんから、やめろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite いけません with rough casual imperative やめろよ in one sentence.","source_text":"彼等をからかってはいけません。"}
+{"text":"それについて知ってること全部教えるて。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid て-form 教えるて; ichidan verb 教える conjugates to 教えて.","source_text":"それについて知ってること全部教えて。"}
+{"text":"それにつきまして、知ってること全部教えてくれよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes formal business phrasing につきまして with casual 教えてくれよ.","source_text":"それについて知ってること全部教えて。"}
+{"text":"背中に違和感を感じて鏡に見たら、シャツのタグが裏返っていた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the object of 見る; should be 鏡を見たら.","source_text":"背中に違和感を感じて鏡を見たら、シャツのタグが裏返っていた。"}
+{"text":"彼は走って学校で行き間に合った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に or へ for the destination of 行く.","source_text":"彼は走って学校に行き間に合った。"}
+{"text":"彼は走って学校に行き間に合いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past form 間に合いた; う-verb 間に合う conjugates to 間に合った.","source_text":"彼は走って学校に行き間に合った。"}
+{"text":"友達を20年も会ってない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に; 会う takes に for the person met.","source_text":"友達に20年も会ってない。"}
+{"text":"友達に20年ごろ会ってない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ごろ (point in time) instead of くらい for an approximate duration.","source_text":"友達に20年も会ってない。"}
+{"text":"人間に、動物の持っていない言葉という才能をもっている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of は for the subject of もっている.","source_text":"人間は、動物の持っていない言葉という才能をもっている。"}
+{"text":"人間は、動物の持っていない言葉という才能を所有している。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation 才能を所有している; 所有する is for property, not talents.","source_text":"人間は、動物の持っていない言葉という才能をもっている。"}
+{"text":"背中に違和感を感じて鏡を見るなら、シャツのタグが裏返っていた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses なら instead of たら; なら cannot express a past discovery.","source_text":"背中に違和感を感じて鏡を見たら、シャツのタグが裏返っていた。"}

@@ -1,0 +1,13 @@
+{"text": "家に帰ったとたん、宿題をしようと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "とたん cannot lead to your own volition."}
+{"text": "電車を降りたとたん、買い物に行きなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とたん cannot be followed by a command."}
+{"text": "会議が始まったとたん、私は計画どおり発言した。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Planned action does not suit とたん."}
+{"text": "家を出たとたん、私は駅へ歩いて行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own deliberate action; use てすぐ instead."}
+{"text": "部屋に入ったとたん、友達と話すつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Intention after とたん is wrong."}
+{"text": "授業が終わったとたん、私は教室を掃除しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Planned own action, not a sudden event."}
+{"text": "私は座ったとたん、椅子に座っていました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological and odd."}
+{"text": "ご飯を食べたとたん、ご飯が口に入りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd, nothing unexpected."}
+{"text": "立ったとたん、足で立ちました。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsensical use for an obvious fact."}
+{"text": "ドアを開けたとたん、ドアが開きました。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Tautology."}
+{"text": "電気を消したとたん、部屋が暗いくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "暗いくなった is a broken form."}
+{"text": "友達に会ったとたん、泣き出すました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "泣き出すました is a broken form."}
+{"text": "ベルが鳴ったとたん、子どもたちは教室を出るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出るた is a broken past."}

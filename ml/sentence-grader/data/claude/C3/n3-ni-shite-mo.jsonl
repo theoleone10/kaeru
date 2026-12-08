@@ -1,0 +1,13 @@
+{"text":"忙しいにしても、時間がないので行けません。","label":"incorrect","error_type":"meaning","register":"polite","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"風邪をひいたにしても、熱があるので休みます。","label":"incorrect","error_type":"meaning","register":"polite","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"彼は優しいにしても、みんなに好かれています。","label":"incorrect","error_type":"meaning","register":"polite","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"よく勉強したにしても、試験に合格しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"毎日練習したにしても、とても上手になった。","label":"incorrect","error_type":"meaning","register":"casual","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"早く寝たにしても、元気に起きられた。","label":"incorrect","error_type":"meaning","register":"casual","note":"No concession: the result just follows, so にしても does not fit."}
+{"text":"母の姉の友達の犬にしても、散歩は必要だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"太陽にしても月にしても、私の宿題は手伝わない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"一にしても二にしても、数字は私の友達です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd or needlessly chained."}
+{"text":"左の靴下にしても右の靴下にしても、私は毎朝よく見ます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd or needlessly chained."}
+{"text":"忙しいにしても、連絡ぐらいするほしい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken verb or adjective form elsewhere; target is fine."}
+{"text":"冗談にしても、ひどすぎるです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb or adjective form elsewhere; target is fine."}
+{"text":"遅れたにしても、先生に連絡しなかたのは悪い。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken verb or adjective form elsewhere; target is fine."}

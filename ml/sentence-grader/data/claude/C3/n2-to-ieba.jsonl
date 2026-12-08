@@ -1,0 +1,13 @@
+{"text":"夏といえば、来週は火曜日に会議があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Topic marker needs an association with the noun."}
+{"text":"駅といえば、私の母は料理が得意です。","label":"incorrect","error_type":"meaning","register":"casual","note":"No link between 駅 and the comment."}
+{"text":"この映画の面白さといったら、普通だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"といったら needs strong feeling, not plain."}
+{"text":"雨といえば、試合は中止になります。","label":"incorrect","error_type":"meaning","register":"polite","note":"といえば is not a conditional; なら fits."}
+{"text":"もし明日が雨といえば、遠足は中止です。","label":"incorrect","error_type":"meaning","register":"polite","note":"といえば cannot make a condition."}
+{"text":"東京といえば、私は先月大阪へ行った。","label":"incorrect","error_type":"meaning","register":"casual","note":"Comment unrelated to the topic noun."}
+{"text":"日本といえば、日本の国のことです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautology; nobody says this."}
+{"text":"りんごといえば、りんごの味がする。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular, nobody would say it."}
+{"text":"学校といえば、学校に行く場所です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Defines the word with itself; odd."}
+{"text":"犬といえば、犬の話をします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Circular use; unnatural."}
+{"text":"夏といえば、海へ行くました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行くました is a broken form."}
+{"text":"京都というと、お寺が有名あります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"有名あります is broken."}
+{"text":"冬といえば、鍋を食べるたいですね。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるたい is broken."}

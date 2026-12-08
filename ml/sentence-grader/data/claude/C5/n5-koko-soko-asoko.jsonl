@@ -1,0 +1,18 @@
+{"text":"弟はどうしてもそこへ一人に行くと言い張った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses particle に instead of で with 一人 for going alone.","source_text":"弟はどうしてもそこへ一人で行くと言い張った。"}
+{"text":"弟はどうしてもそこへ一人で行くと言い張りた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言い張りた is an invalid past form; 言い張る conjugates as 言い張った.","source_text":"弟はどうしてもそこへ一人で行くと言い張った。"}
+{"text":"明日どこに来るって約束するよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses question word どこ in a declarative promise instead of ここ.","source_text":"明日ここに来るって約束するよ。"}
+{"text":"明日ここに来ると約束しますが、絶対忘れるなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 約束しますが with rough casual 忘れるなよ in one sentence.","source_text":"明日ここに来るって約束するよ。"}
+{"text":"ここから町までは、ずいぶんあるようだったです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot attach です to past だった; should be ようでした.","source_text":"ここから町までは、ずいぶんあるようだ。"}
+{"text":"ここから東京までどこぐらいありますか？","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses どこ with どれ in どれぐらい to ask about distance.","source_text":"ここから東京までどれぐらいありますか？"}
+{"text":"ここから東京をどれぐらいありますか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses particle を instead of まで for the destination Tokyo.","source_text":"ここから東京までどれぐらいありますか？"}
+{"text":"今私が座っているあそこに7時までいるよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"あそこ means far away, contradicting 今私が座っている where speaker sits.","source_text":"そこに7時までいるよ。"}
+{"text":"私はそこに7時まであるよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses inanimate ある instead of animate いる for a person.","source_text":"そこに7時までいるよ。"}
+{"text":"トムはここに30年住むことをしていたんだよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Stiff template-like 住むことをしていた; natives simply say 住んでいた.","source_text":"トムはここに30年住んでたんだよ。"}
+{"text":"トムはここに30年で住んでたんだよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Wrongly adds particle で to duration 30年 with 住む.","source_text":"トムはここに30年住んでたんだよ。"}
+{"text":"ここら辺は道がガタガタしているので運転するのが大変だんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses invalid だんです after na-adjective 大変; should be 大変なんです.","source_text":"ここら辺は道がガタガタしているので運転するのが大変なんです。"}
+{"text":"あの頃の初々しさをどこにいっちまったんだよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses object particle を instead of は for intransitive 行く.","source_text":"あの頃の初々しさはどこにいっちまったんだよ。"}
+{"text":"どこに自分の名前を置けばいいの？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal translation of put my name; natives say サインをする.","source_text":"どこにサインをすればいいの？"}
+{"text":"どこにサインをしればいいの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"しれば is an invalid conditional of する; should be すれば.","source_text":"どこにサインをすればいいの？"}
+{"text":"ここから町までは、ずいぶんあるようですが、歩いていくのは無理だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ようですが with rough casual だぜ in one sentence.","source_text":"ここから町までは、ずいぶんあるようだ。"}
+{"text":"ここら辺は道がガタガタしていますので、運転するのが大変なんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite していますので with rough casual なんだぜ in one sentence.","source_text":"ここら辺は道がガタガタしているので運転するのが大変なんです。"}
+{"text":"あの頃の初々しさはどこにいっちまったんですが、本当に残念でございます。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes slangy casual いっちまった with hyper-polite でございます in one sentence.","source_text":"あの頃の初々しさはどこにいっちまったんだよ。"}

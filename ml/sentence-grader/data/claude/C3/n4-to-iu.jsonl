@@ -1,0 +1,13 @@
+{"text": "彼は静かにすると言ったので、一晩中大きい声で歌いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ので gives a reason that contradicts the action."}
+{"text": "先生は明日は休みだと言ったので、私は明日学校へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Saying holiday does not explain going to school."}
+{"text": "母は雨が降ると言ったので、傘を置いて出かけました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Warning of rain does not explain leaving umbrella."}
+{"text": "駅は遠くないと言われたので、タクシーで二時間行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not far contradicts a two hour ride."}
+{"text": "友達は元気だと言ったので、私は病院へ連れて行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Said healthy, so hospital is illogical."}
+{"text": "さくらという犬は、犬ではありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A dog called Sakura that is not a dog."}
+{"text": "私は田中という名前の田中です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant; nobody says it this way."}
+{"text": "机という物は、机です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless tautology."}
+{"text": "昨日、私は「私」と十回言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "友達は「はい」と「はい」と「はい」と言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd chain of quotes."}
+{"text": "田中さんは明日来ると言いますたが、来ませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "言いますた is a broken past."}
+{"text": "さくらという店で、おいしいラーメンを食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken past."}
+{"text": "母は早く寝なさいと言いましたが、私はまだ起きるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "起きるます is a broken polite form."}

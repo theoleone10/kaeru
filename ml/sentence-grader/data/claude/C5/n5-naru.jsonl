@@ -1,0 +1,12 @@
+{"text":"やがてこの世から戦争をなくなる日がくるだろう。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が as the subject marker for intransitive なくなる.","source_text":"やがてこの世から戦争がなくなる日がくるだろう。"}
+{"text":"やがてこの世から戦争がなくなる日がくるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"くるます is an invalid ます-form of 来る; should be きます.","source_text":"やがてこの世から戦争がなくなる日がくるだろう。"}
+{"text":"その流行は今は人気がありますが、やがて人気がなくなるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual だろ in the same sentence.","source_text":"その流行はやがて人気がなくなるだろう。"}
+{"text":"生物学に好きになれません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は or が to mark the object of 好きになれません.","source_text":"生物学は好きになれません。"}
+{"text":"生物学は難しいくて、好きになれません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"難しいくて is an invalid て-form; drop い to form 難しくて.","source_text":"生物学は好きになれません。"}
+{"text":"私は三年前から先生になります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses change-of-state なります for an ongoing state from three years ago; needs です.","source_text":"先生になるのが夢です。"}
+{"text":"先生になるのが夢ですが、今はまだ大学生だ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite です in the first clause with plain だ at the end.","source_text":"先生になるのが夢です。"}
+{"text":"彼は息子を医者になることを決心した。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses intransitive になる with 息子を where transitive にする is required.","source_text":"彼は医者になることを決心した。"}
+{"text":"彼は医者になることが決心した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of transitive 決心した.","source_text":"彼は医者になることを決心した。"}
+{"text":"この前会ってから、時間の長さはどのくらいになるかな。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 時間の長さはどのくらいになる is unnatural; omit 時間の長さは.","source_text":"この前会ってからどのくらいになるかな。"}
+{"text":"この前会いてからどのくらいになるかな。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"会いて is an invalid て-form of 会う; should be 会って.","source_text":"この前会ってからどのくらいになるかな。"}
+{"text":"その流行はやがて人気がなくなるから、これからもっと売れるだろう。","label":"incorrect","error_type":"meaning","register":"casual","note":"人気がなくなる means losing popularity, contradicting もっと売れる via から.","source_text":"その流行はやがて人気がなくなるだろう。"}

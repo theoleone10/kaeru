@@ -1,0 +1,13 @@
+{"text":"友だちに映画を見ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Watching does not go to a person."}
+{"text":"先生にお茶を飲みました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Drinking does not go to a person."}
+{"text":"母にパンを食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Eating does not go to a person."}
+{"text":"先生に学校へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Going to a place does not take a person with に."}
+{"text":"友だちに駅で走りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Running has no person as target."}
+{"text":"弟に公園で泳ぎました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Swimming has no person as target."}
+{"text":"机に手紙を書きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody writes a letter to a desk."}
+{"text":"私は昨日、冷蔵庫に宿題を貸しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd person to lend to."}
+{"text":"友だちの母の姉の夫に会いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"私は毎日、自分に電話する。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd; nobody phones themselves daily."}
+{"text":"駅で友だちに会いて、一緒に行きました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いて is not a て form."}
+{"text":"母に電話をするます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"するます is a broken form."}
+{"text":"友だちに手紙をを書きました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Doubled を is ungrammatical."}

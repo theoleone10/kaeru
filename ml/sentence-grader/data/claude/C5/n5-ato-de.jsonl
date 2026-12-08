@@ -1,0 +1,12 @@
+{"text":"私は昨日に大きな魚を捕まえました。","label":"incorrect","error_type":"particle","register":"polite","note":"Relative time word 昨日 cannot take the particle に.","source_text":"私は昨日大きな魚を捕まえました。"}
+{"text":"私は昨日大きな魚を食べた後で、その魚を捕まえました。","label":"incorrect","error_type":"meaning","register":"polite","note":"後で reverses chronology; you cannot catch a fish after eating it.","source_text":"私は昨日大きな魚を捕まえました。"}
+{"text":"戦争が終わった後で、もう一ヶ月になります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses た後で for elapsed time since an event; てから is required.","source_text":"軍隊に入って一ヶ月してから戦争が終わった。"}
+{"text":"軍隊を入って一ヶ月してから戦争が終わった。","label":"incorrect","error_type":"particle","register":"casual","note":"Intransitive 入る requires に, not direct-object を.","source_text":"軍隊に入って一ヶ月してから戦争が終わった。"}
+{"text":"我々は計画が実行できませんでしたので、失望した。","label":"incorrect","error_type":"register","register":"written","note":"Clashes polite できませんでした with plain written 失望した.","source_text":"我々は計画が実行できず、失望した。"}
+{"text":"我々は計画に実行できず、失望した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of が or を for the object of 実行できず.","source_text":"我々は計画が実行できず、失望した。"}
+{"text":"ケンが木の後であなたを探していましたよ。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses temporal 後で instead of spatial 後ろで for behind a tree.","source_text":"ケンがあなたを探していましたよ。"}
+{"text":"ケンがあなたを探していることをしていましたよ。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkwardly wordy 〜ことをしていました; natives simply say 探していましたよ.","source_text":"ケンがあなたを探していましたよ。"}
+{"text":"冬中暖房無いで通した。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"無いで cannot follow a noun; should be 無しで.","source_text":"冬中暖房無しで通した。"}
+{"text":"冬中暖房無しで通したんですが、とても寒かったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 通したんです with rough casual 寒かったぜ.","source_text":"冬中暖房無しで通した。"}
+{"text":"彼は自動車事故にけがをした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of cause particle で for the accident.","source_text":"彼は自動車事故でけがをした。"}
+{"text":"彼は自動車事故でけがをしたので、会社を休みていました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"休みて is an invalid て-form of 休む; should be 休んで.","source_text":"彼は自動車事故でけがをした。"}

@@ -1,0 +1,9 @@
+{"text":"答えは分かりているんだけど、ここじゃぁ、答え難いな。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"分かりている is an invalid て-form of 分かる; should be 分かっている.","source_text":"答えは分かってるんだけど、ここじゃぁ、答え難いな。"}
+{"text":"答えは分かっているのですが、喉が痛くて答えがたいです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses がたい for physical difficulty (sore throat) where にくい is required.","source_text":"答えは分かってるんだけど、ここじゃぁ、答え難いな。"}
+{"text":"ありがたいことに、隣は一番嫌いな人だったので最悪だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ありがたいことに introduces a fortunate outcome, contradicting an unpleasant situation.","source_text":"ありがたいことに、隣は友人だった。"}
+{"text":"ありがたいことに、隣に友人だった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は with the copula だった.","source_text":"ありがたいことに、隣は友人だった。"}
+{"text":"この魚は骨が多くて食べがたいです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses がたい for physical difficulty of eating bony fish; にくい is needed.","source_text":"この魚は骨が多くてとるのがたいへんだ。"}
+{"text":"先生がそう言っていただいてとてもありがたいです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of に for the giver with いただく.","source_text":"そう言っていただいてとてもありがたいです。"}
+{"text":"そう言っていただいて、ありがたい気持ちがたくさんあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives do not quantify ありがたい気持ち with たくさんあります.","source_text":"そう言っていただいてとてもありがたいです。"}
+{"text":"大阪の方言は聞き取り難いですが、慣れると面白いだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"大阪の方言は聞き取り難い。"}
+{"text":"大阪の方言は聞き取り難いから、なかなか慣れらない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"慣れらない is an invalid negative form of 慣れる; should be 慣れない.","source_text":"大阪の方言は聞き取り難い。"}

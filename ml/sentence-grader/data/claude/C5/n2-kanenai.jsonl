@@ -1,0 +1,12 @@
+{"text":"公平なレフェリーは試合を最高のものにしかねない。","label":"incorrect","error_type":"meaning","register":"written","note":"かねない is only for undesirable outcomes, not making a match great.","source_text":"規則にうるさいレフェリーは試合を台無しにしかねない。"}
+{"text":"規則にうるさいレフェリーは試合が台無しにしかねない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を before transitive 台無しにする.","source_text":"規則にうるさいレフェリーは試合を台無しにしかねない。"}
+{"text":"この政策には多くの問題があるため、私は賛成しかねない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Confuses かねない with かねる; means cannot agree, not might agree.","source_text":"この政策は国民の反発を招きかねない。"}
+{"text":"この政策は国民の反発を招きかねないと思いますけど、政府は全然聞いてないじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite と思いますけど with casual slang 聞いてないじゃん.","source_text":"この政策は国民の反発を招きかねない。"}
+{"text":"この契約書のままでは、後で大きいな問題になりかねないと思います。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいな is ungrammatical; use 大きい or 大きな before a noun.","source_text":"この契約書のままでは、後で問題になりかねないと思います。"}
+{"text":"この契約書の内容に確認しないと、後で問題になりかねないと思います。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を with transitive 確認する.","source_text":"この契約書のままでは、後で問題になりかねないと思います。"}
+{"text":"一瞬躊躇すればパイロットは命を紛失しかねない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation; 紛失する is for objects, use 命を落とす.","source_text":"一瞬躊躇すればパイロットは命も落としかねない。"}
+{"text":"一瞬躊躇しればパイロットは命も落としかねない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"躊躇しれば is an invalid ば-conditional; should be 躊躇すれば.","source_text":"一瞬躊躇すればパイロットは命も落としかねない。"}
+{"text":"小さな傷でも、きちんと消毒すればすぐに治りかねない。","label":"incorrect","error_type":"meaning","register":"written","note":"かねない is only for negative outcomes, not a wound healing quickly.","source_text":"小さな傷でも、放っておけば命に関わりかねない。"}
+{"text":"小さな傷でも、放っておけば命を関わりかねない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive 関わる.","source_text":"小さな傷でも、放っておけば命に関わりかねない。"}
+{"text":"スマホを見ながら運転しますと、人をけがさせかねないから絶対やめろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 運転しますと with rough casual imperative やめろ.","source_text":"すまほをみながらうんてんすると、ひとをけがさせかねない。"}
+{"text":"スマホを見ながら運転すると、人にけがを持たせかねない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural literal wording; natives say 人をけがさせかねない, not けがを持たせる.","source_text":"すまほをみながらうんてんすると、ひとをけがさせかねない。"}

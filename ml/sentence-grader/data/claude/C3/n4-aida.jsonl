@@ -1,0 +1,13 @@
+{"text": "子どもが寝ている間に、ずっとテレビを見ていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ずっと (whole time) clashes with 間に."}
+{"text": "電車に乗っている間に、ずっと本を読んでいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Whole-time action needs 間, not 間に."}
+{"text": "兄が出かけている間に、私はずっと家にいた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Continuous state across the period needs 間."}
+{"text": "冬休みの間に、毎日ずっとアルバイトをしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Every-day continuous action needs 間."}
+{"text": "母が料理をしている間に、私はずっと宿題をしていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ずっと continuous; 間に fits only one-off events."}
+{"text": "地球が回っている間に、私は宿題をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd frame for ordinary homework."}
+{"text": "私の影が歩いている間に、お茶を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd period: a walking shadow."}
+{"text": "まばたきをしている間、友達と三時間話しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: blinking lasting three hours."}
+{"text": "目を開けている間に、パンを三つ食べた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd period; nobody frames it this way."}
+{"text": "子どもが寝ている間に、掃除をするました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するました is a broken form."}
+{"text": "休みの間、毎日、友達に会うて遊びました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会うて is a broken て form."}
+{"text": "母が出かけている間に、部屋がそうじをしました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Object particle が is wrong; should be を."}
+{"text": "冬休みの間に、ずっと毎日家で勉強しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ずっと whole-period action needs 間, not 間に."}

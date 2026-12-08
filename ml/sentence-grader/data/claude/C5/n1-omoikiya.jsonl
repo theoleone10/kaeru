@@ -1,0 +1,11 @@
+{"text":"仕事の連絡かと思いきや、やはり仕事の連絡だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"と思いきや requires an unexpected outcome, contradicting やはり and the matching result.","source_text":"仕事の連絡かと思いきや、昔からの友人だった。"}
+{"text":"仕事の連絡かと思いきや、昔で知り合った友人だった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に or no particle with the time noun 昔.","source_text":"仕事の連絡かと思いきや、昔からの友人だった。"}
+{"text":"楽器は弾けないと思いきや、見事な演奏が披露した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of transitive 披露する.","source_text":"楽器は弾けないと思いきや、見事な演奏を披露した。"}
+{"text":"楽器は弾けないと思いきや、見事な演奏を生産した。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 演奏を生産する; natives say 演奏を披露する or 演奏する.","source_text":"楽器は弾けないと思いきや、見事な演奏を披露した。"}
+{"text":"この映画は退屈だと思いきや、最後に泣きてしまった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"泣きて is an invalid て-form of 泣く; should be 泣いて.","source_text":"この映画は退屈だと思いきや、最後に泣いてしまった。"}
+{"text":"熱があると思いきや、すぐ病院に行って薬をもらった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses と思いきや where と思って is needed for acting on an assumption.","source_text":"熱があると思いきや、ただの寝不足だった。"}
+{"text":"熱があると思いきや、体温計で測ったら本当に三十九度もあった。","label":"incorrect","error_type":"meaning","register":"casual","note":"と思いきや requires a contrary result, not a reading that confirms the fever.","source_text":"熱があると思いきや、ただの寝不足だった。"}
+{"text":"息子は寝ていると思いきや、布団の中に本を読んでいた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of reading.","source_text":"息子は寝ていると思いきや、布団の中で本を読んでいた。"}
+{"text":"息子は寝ていると思いきや、布団の中で本を読んでいるだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だった directly to the verb 読んでいる; should be 読んでいた.","source_text":"息子は寝ていると思いきや、布団の中で本を読んでいた。"}
+{"text":"あの人は新入社員かと思いきや、たぶん新しい部長だろう。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses と思いきや before a guess たぶん〜だろう where かと思ったが is needed.","source_text":"あの人は新入社員かと思いきや、新しい部長だった。"}
+{"text":"この映画は退屈だと思いきや、とても感動しましたので、最後に泣いちまった。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 感動しました with rough casual 泣いちまった in one sentence.","source_text":"この映画は退屈だと思いきや、最後に泣いてしまった。"}

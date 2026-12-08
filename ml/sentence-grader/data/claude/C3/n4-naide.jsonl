@@ -1,0 +1,13 @@
+{"text": "泳がないで、プールで一時間泳ぎました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without swimming contradicts swimming for an hour."}
+{"text": "寝ないで、ぐっすり眠りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without sleeping contradicts sleeping soundly."}
+{"text": "何も飲まないで、ジュースを三杯飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Without drinking anything contradicts drinking juice."}
+{"text": "歩かないで、駅まで歩いていきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Without walking contradicts walking to the station."}
+{"text": "宿題をしないで、宿題が終わりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Finishing homework without doing it is a contradiction."}
+{"text": "食べないで、おなかがいっぱいになった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ないで needs the main action done instead; contradiction here."}
+{"text": "私は息をしないで、毎日学校に通っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Commuting daily without breathing is absurd."}
+{"text": "先生は服を着ないで、教室で授業をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation for a template sentence."}
+{"text": "兄は寝ないで、目を閉じてベッドで横になっていた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd description; natives would say 眠れないで."}
+{"text": "彼女は傘をささないで、傘を持って雨の中を歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Holding an umbrella but not using it is oddly worded."}
+{"text": "朝ご飯を食べないで、学校へ行きましたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きましたです is broken; ないで is fine."}
+{"text": "辞書を使わないで、読むを練習しました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "読むを is wrong; need 読む練習 or 読むこと."}
+{"text": "かぎをかけないで、家を出るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出るました is broken; ないで is fine."}

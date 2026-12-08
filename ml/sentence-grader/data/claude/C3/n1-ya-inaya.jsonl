@@ -1,0 +1,36 @@
+{"text": "駅に着くや否や、私に電話してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "や否や cannot lead into a request."}
+{"text": "明日、会社に着くや否や、会議に出るつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "や否や narrates past events, not plans."}
+{"text": "家に帰るや否や、宿題をしろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "や否や cannot be followed by a command."}
+{"text": "試験が終わるや否や、遊びたいと思っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A wish is not an instant following action."}
+{"text": "彼は大学を卒業するや否や、二十年後に社長になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Twenty years later is not 'the instant'."}
+{"text": "雨が降るや否や、傘を持っていきなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Command; や否や needs a real past event."}
+{"text": "彼は水を飲むや否や、水を飲んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Repeats the same action; nobody says this."}
+{"text": "朝になるや否や、夜になった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd sequence for や否や."}
+{"text": "ねえ、ご飯を食べるや否や、歯を磨くよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff や否や in chatty speech about a routine."}
+{"text": "授業が始まるや否や、授業が始まった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Same event twice; unnatural."}
+{"text": "新製品は発売されるや否や、売り切れるだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Verb plus だ is ungrammatical here."}
+{"text": "電車が止まるや否や、客が降りるいった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "試合が終わるや否や、観客は帰りた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "春が来るや否や、みんなで花見に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "や否や narrates past events, not invitations."}
+{"text": "ベルが鳴るや否や、教室から出てはいけない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "や否や describes a real event, not a prohibition."}
+{"text": "来週台風が上陸するや否や、交通が乱れるだろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "や否や narrates past events, not future predictions."}
+{"text": "彼は種をまくやいなや、半年かけて花を育てた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Spending six months contradicts the instant meaning of やいなや."}
+{"text": "火事が発生するや否や、すぐに避難すべきだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "や否や narrates past events, not advice or obligation."}
+{"text": "手続きが済むや否や、入室しても構いません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "や否や cannot be used to grant permission."}
+{"text": "弟は靴を履くや否や、自分の二本の足で歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but walking on his own two feet sounds unnatural."}
+{"text": "私の母の妹の夫の車が見えるや否や、私は手を振った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Excessive possessive chain makes the sentence awkward."}
+{"text": "友人は窓を閉めるやいなや、靴下を冷蔵庫に入れた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but the situation is absurd."}
+{"text": "幕が上がるや否や、すぐに直ちに拍手が起こった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stacking すぐに直ちに after や否や is awkwardly redundant."}
+{"text": "部長が会議室に入るや否や、社員たちは静かくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "静か is a na-adjective, so 静かくなった is ungrammatical; target is fine."}
+{"text": "名前を呼ばれるや否や、彼は顔が赤いになった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "赤いになった is ungrammatical; should be 赤くなった. や否や is fine."}
+{"text": "停電が起きるやいなや、機械が動くなくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "動くなくなった is a broken negative form; やいなや is fine."}
+{"text": "父は横になるや否や、いびきをかいて眠り込んだ。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary form plus や否や for an instant past event."}
+{"text": "声明が発表されるや否や、株価が急落しました。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal past report of an instant market reaction."}
+{"text": "稲妻が光るや否や、激しい雷鳴が響き渡った。", "label": "correct", "error_type": null, "register": "written", "note": "Written narrative describing thunder right after lightning."}
+{"text": "出発の合図が出るやいなや、選手が一斉に駆け出した。", "label": "correct", "error_type": null, "register": "written", "note": "やいなや narrates runners sprinting the instant the signal sounded."}
+{"text": "犬は飼い主の姿を見るや否や、嬉しそうに吠え始めた。", "label": "correct", "error_type": null, "register": "written", "note": "Past narrative of an immediate reaction using や否や."}
+{"text": "電話を取るや否や、相手から怒鳴り声が聞こえた。", "label": "correct", "error_type": null, "register": "written", "note": "や否や links picking up the phone to an immediate shout."}
+{"text": "結果が掲示されるや否や、会場に歓声が沸き起こりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite past narration of cheers erupting immediately upon posting."}
+{"text": "料理が運ばれるやいなや、子供たちは夢中で食べ始めた。", "label": "correct", "error_type": null, "register": "written", "note": "やいなや captures an immediate past action after serving food."}
+{"text": "犯人は警官に気づくや否や、路地裏へ走り去った。", "label": "correct", "error_type": null, "register": "written", "note": "Narrative past showing the suspect fleeing the instant he noticed."}
+{"text": "彼女は手紙を読むや否や、その場に泣き崩れた。", "label": "correct", "error_type": null, "register": "written", "note": "Dictionary form plus や否や narrates an instant emotional reaction."}

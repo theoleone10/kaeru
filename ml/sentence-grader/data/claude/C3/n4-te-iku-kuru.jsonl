@@ -1,0 +1,13 @@
+{"text":"これからは、毎日野菜を食べてきたいと思います。","label":"incorrect","error_type":"meaning","register":"polite","note":"Change from now on needs ていく, not てくる."}
+{"text":"お母さん、そのかばん、こっちへ持っていって。","label":"incorrect","error_type":"meaning","register":"casual","note":"Bringing here needs 持ってきて."}
+{"text":"そのドアから、こっちへ入っていってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Moving toward the speaker needs 入ってきて."}
+{"text":"十年後、この町はもっと大きくなってきたでしょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"Future change needs ていく, not past てきた."}
+{"text":"これからも、あなたのことをずっと大切にしてきます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Continuing from now on needs ていく."}
+{"text":"今日は空気を買ってきます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Buying air is absurd."}
+{"text":"今日は太陽を持っていくよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Taking the sun along is absurd."}
+{"text":"ちょっと来月の天気を見てきます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Going to look at next month's weather is odd."}
+{"text":"ちょっと自分の体を持っていくね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Taking your own body along is absurd."}
+{"text":"ちょっとジュースを買うに、コンビニへ行ってきます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買うに is broken; should be 買いに."}
+{"text":"あした、友だちに会うて、本を持っていくね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"会うて is not a て form; target fine."}
+{"text":"かさを持つで、学校に行ってきます。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"持つで is broken; should be 持って."}
+{"text":"ただいま、友達と一緒に今帰っていったよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Arriving home needs 帰ってきた."}

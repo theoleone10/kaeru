@@ -1,0 +1,12 @@
+{"text":"ご説明かたがた、契約書を紛失いたしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"かたがた requires a purposeful action, not accidentally losing the contract.","source_text":"ご説明かたがた、契約書を持参いたしました。"}
+{"text":"ご説明かたがた、契約書を持ってきたんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes very formal ご説明かたがた with casual 持ってきたんだよね.","source_text":"ご説明かたがた、契約書を持参いたしました。"}
+{"text":"慰労かたがた、来期の方針を詳しくに話し合った。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"詳しくに is ungrammatical; adverbial 詳しく does not take に.","source_text":"慰労かたがた、来期の方針を話し合った。"}
+{"text":"慰労かたがた、来期の方針についてを話し合った。","label":"incorrect","error_type":"particle","register":"written","note":"Adds redundant を after について; use either について or を.","source_text":"慰労かたがた、来期の方針を話し合った。"}
+{"text":"紅葉狩りかたがた、古都の茶室で立ち寄った。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for the destination of 立ち寄る.","source_text":"紅葉狩りかたがた、古都の茶室に立ち寄った。"}
+{"text":"紅葉狩りかたがた、古都の茶室で財布を落とした。","label":"incorrect","error_type":"meaning","register":"written","note":"かたがた combines two intended purposes, not accidentally dropping a wallet.","source_text":"紅葉狩りかたがた、古都の茶室に立ち寄った。"}
+{"text":"買い付けかたがた、店主は欧州の工房を見ることをしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 見ることをしました is unnatural; natives say 見学した or 回った.","source_text":"買い付けかたがた、店主は欧州の工房を回った。"}
+{"text":"気分転換かたがた、公園のベンチに読書します。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of reading.","source_text":"気分転換かたがた、公園のベンチで読書します。"}
+{"text":"気分転換かたがた、公園のベンチでマンガ読んでるんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Uses formal かたがた in casual speech ending with 読んでるんだよね.","source_text":"気分転換かたがた、公園のベンチで読書します。"}
+{"text":"散策かたがた、海辺の町で絵を描くことの楽しみを持ちました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 絵を描くことの楽しみを持つ is unnatural; natives say スケッチを楽しむ.","source_text":"散策かたがた、海辺の町でスケッチを楽しんだ。"}
+{"text":"散策かたがた、海辺の町でスケッチをするのが楽しんだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Mixes 〜のが with verb 楽しんだ; use 〜のが楽しかった or 〜を楽しんだ.","source_text":"散策かたがた、海辺の町でスケッチを楽しんだ。"}
+{"text":"店舗経営かたがた、店主は長年、欧州の工房について本を書き続けている。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses かたがた for an ongoing side activity where かたわら is required.","source_text":"買い付けかたがた、店主は欧州の工房を回った。"}

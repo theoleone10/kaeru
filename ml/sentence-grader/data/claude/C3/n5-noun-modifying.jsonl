@@ -1,0 +1,13 @@
+{"text": "昨日行った店は、まだ行ったことがありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: went yesterday yet never been."}
+{"text": "私が食べた料理は、まだ食べていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: ate it but haven't eaten it."}
+{"text": "来年買った車はとても速いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past 買った with 来年 (next year)."}
+{"text": "毎朝走っている友だちは、運動が大嫌いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Daily runner contradicts hating exercise."}
+{"text": "日本に住んでいる友だちは、日本へ行ったことがありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Lives in Japan yet never been there."}
+{"text": "私が持っている私のかばんの中の私の本は重いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of 私の; unnatural."}
+{"text": "私が生まれた私の町は、私の町です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant and pointless."}
+{"text": "私が使うペンを使う人は、私です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular, absurd description."}
+{"text": "ごはんを食べている私の口が、ごはんを食べています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd redundancy."}
+{"text": "昨日買った本は、とてもおもしろいかったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おもしろいかった is a broken adjective past."}
+{"text": "日本に住んでいる友だちが、私に手紙を書くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書くました is a broken verb form."}
+{"text": "あしたの朝買った服は、とても高いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past 買った with tomorrow morning."}
+{"text": "父が焼いた魚は、おいしいくなかったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おいしいくなかった is a broken adjective."}

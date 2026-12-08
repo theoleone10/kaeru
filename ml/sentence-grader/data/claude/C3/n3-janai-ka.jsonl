@@ -1,0 +1,13 @@
+{"text": "初めてお会いしますが、私は医者じゃないですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "じゃないか points out shared knowledge; a stranger can't know."}
+{"text": "初めて話すけど、私は昔ドイツに住んでいたじゃないか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃないか presumes the listener knows; new info."}
+{"text": "実はまだ誰にも言ってないけど、犬を飼っているじゃないか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃないか cannot announce a secret."}
+{"text": "私は学生じゃないか、先生です。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃないか is not a plain negative."}
+{"text": "彼は日本人じゃないか、アメリカ人です。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Used as 'not Japanese'; it means 'see, he is'."}
+{"text": "私は来月結婚するんじゃないですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Soft guess about your own certain plan is odd."}
+{"text": "私の祖母の姉の孫の犬は、かわいいじゃないか。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives."}
+{"text": "一たす一は二じゃないですか、ねえ、赤ちゃん。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Polite pointing-out to a baby is absurd."}
+{"text": "犬ってワンと鳴くじゃないですか、すごいですよね。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointing out something trivial as if remarkable."}
+{"text": "宇宙はとても広いじゃない、すごいじゃない、大きいじゃない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stacked じゃない with nothing to point out."}
+{"text": "ほら、さっきの電車、行くてしまったじゃないか。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くて is a broken form."}
+{"text": "あの映画、すごく面白いじゃない、みんなが見るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "見るました is a broken verb."}
+{"text": "傘を持って行くを言ったじゃないか。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Quote needs と, not を; じゃないか is fine."}

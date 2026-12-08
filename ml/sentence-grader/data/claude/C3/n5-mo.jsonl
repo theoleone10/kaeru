@@ -1,0 +1,13 @@
+{"text": "私は一人っ子で、兄も二人います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only child contradicts having brothers."}
+{"text": "私の母も私の父です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Mother cannot also be father."}
+{"text": "毎日も一回だけ勉強します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Daily contradicts only once."}
+{"text": "今日は何も友だちに会いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "何も needs a negative verb."}
+{"text": "だれもここにいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "だれも needs a negative verb."}
+{"text": "どこも行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "どこも needs a negative verb."}
+{"text": "私も私です。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty tautology."}
+{"text": "私も朝も昼も夜も毎日も食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "も on every word; nobody says it."}
+{"text": "水も水も水もおいしいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless repetition of も."}
+{"text": "田中さんも田中さんです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty tautology."}
+{"text": "私も学生いです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学生い is invalid; も is fine."}
+{"text": "明日も休みですです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですです doubles the copula."}
+{"text": "友だちも毎日来るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "来るました is a broken verb form."}

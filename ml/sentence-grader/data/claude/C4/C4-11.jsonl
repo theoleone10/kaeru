@@ -1,0 +1,34 @@
+{"id":"t11005149#n3-totan~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜たとたん(に); connection fits."}
+{"id":"k-n1-wo-yogi-naku-3~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜を余儀なくされる; connection fits."}
+{"id":"t9119695#n4-kedo~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜けど／けれども; connection fits."}
+{"id":"t209346#n3-you-to-suru~drop:8","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ようとする; connection fits."}
+{"id":"k-n5-ato-de-1~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜た後で; connection fits."}
+{"id":"t87249#n4-te-iku-kuru~drop:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ていく／〜てくる; connection fits."}
+{"id":"t200613#n4-tagaru~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜たがる／〜がる; connection fits."}
+{"id":"t184219#n4-te-oku~drop:7","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ておく; connection fits."}
+{"id":"t3579353#n5-toki~connection:3","really_wrong":true,"error_type_ok":true,"note":"Broken 〜とき; connection fits."}
+{"id":"t9852157#n2-mono-no~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ものの; connection fits."}
+{"id":"k-n3-tokoro-datta-2~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ところだった; connection fits."}
+{"id":"t91611#n5-de-means~particle:0","really_wrong":true,"error_type_ok":false,"note":"Scope で (で一番), not means で; loose."}
+{"id":"t7562250#n3-gachi~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜がち; connection fits."}
+{"id":"t152231#n2-wo-komete~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜をこめて; connection fits."}
+{"id":"t83846#n4-mama~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜まま; connection fits."}
+{"id":"t203623#n2-nomi~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜のみ; connection fits."}
+{"id":"t230030#n4-ba~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ば; connection fits."}
+{"id":"t9101479#n2-mono-nara~connection:2","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ものなら; connection fits."}
+{"id":"k-n4-te-iku-kuru-3~drop:6","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ていく／〜てくる; connection fits."}
+{"id":"t138593#n3-beki~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜べきだ／〜べきではない; connection fits."}
+{"id":"k-n2-tsuide-ni-3~particle:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ついでに; particle fits."}
+{"id":"t10062447#n3-wake-ga-nai~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜わけがない; connection fits."}
+{"id":"k-n2-tsuide-ni-2~particle:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ついでに; particle fits."}
+{"id":"t149110#n4-te-iku-kuru~drop:2","really_wrong":true,"error_type_ok":true,"note":"Broken 〜ていく／〜てくる; connection fits."}
+{"id":"t186827#n3-to-tomo-ni~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜とともに; connection fits."}
+{"id":"t93970#n3-sae-ba~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜さえ〜ば; connection fits."}
+{"id":"t11169562#n1-ni-koshita-koto-wa-nai~connection:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に越したことはない; connection fits."}
+{"id":"t1577075#n3-tabi-ni~drop:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜たびに; connection fits."}
+{"id":"t205219#n1-ni-shite~connection:0","really_wrong":true,"error_type_ok":false,"note":"後にする, not にして point; loose match."}
+{"id":"t115411#n2-ka-no-you-ni~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜かのように; connection fits."}
+{"id":"t192246#n4-te-miru~drop:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てみる; connection fits."}
+{"id":"k-n1-ni-itatte-5~connection:0","really_wrong":true,"error_type_ok":true,"note":"Broken 〜に至って／〜に至るまで; connection fits."}
+{"id":"t9451648#n5-ja-arimasen~register:0","really_wrong":true,"error_type_ok":true,"note":"Broken じゃありません / ではありません; register fits."}
+{"id":"t3459057#n2-te-naranai~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Broken 〜てならない; lookalike fits."}

@@ -1,0 +1,40 @@
+{"text": "昨日の午後三時にわたって、駅で友達に会った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "にわたって needs a range, not a point in time."}
+{"text": "先週の月曜日にわたって、病院へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A single day is not a range."}
+{"text": "今朝にわたり、コーヒーを一杯飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "One short act is not spread over a range."}
+{"text": "午前九時にわたって、電車が駅に着いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A point in time cannot take にわたって."}
+{"text": "彼女は一度にわたって、私に電話をくれた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A single occurrence is not a range."}
+{"text": "その日にわたって、私は誕生日のケーキを食べた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A single point, not a span."}
+{"text": "二秒間にわたって、私は鼻をかんだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Formal point for a tiny span; absurd."}
+{"text": "五分間にわたって、私はお茶を飲んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Too stiff and too short a span."}
+{"text": "教室の机の上にわたって、鉛筆が一本ある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "One pencil cannot cover the whole desk."}
+{"text": "ケーキを一口食べるのに、三秒間にわたって悩んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stiff phrase for an everyday moment."}
+{"text": "工事は五年間にわたって、続いたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "続いたでした is a wrong past form."}
+{"text": "会議は三日間にわたって行われるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行われるました is a broken form."}
+{"text": "雨が二日間にわたり降り続きた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "降り続きた is a broken past form."}
+{"text": "この祭りは、一週間にわたって行われます。", "label": "correct", "error_type": null, "register": "polite", "note": "A festival spans a week."}
+{"text": "台風の影響は、全国にわたって出ている。", "label": "correct", "error_type": null, "register": "written", "note": "Effects across a whole country."}
+{"text": "祖父は四十年にわたり、同じ店で働いた。", "label": "correct", "error_type": null, "register": "written", "note": "Formal にわたり for a long span."}
+{"text": "大雨は、二日間にわたって続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Rain lasted two days."}
+{"text": "調査は、三か月にわたって行われた。", "label": "correct", "error_type": null, "register": "written", "note": "A survey spanned three months."}
+{"text": "彼は、長年にわたって研究を続けている。", "label": "correct", "error_type": null, "register": "written", "note": "Research over many years."}
+{"text": "この道路は、五キロにわたって渋滞している。", "label": "correct", "error_type": null, "register": "written", "note": "Spatial range with a number."}
+{"text": "社長は、数時間にわたり記者の質問に答えた。", "label": "correct", "error_type": null, "register": "written", "note": "An extended span of hours."}
+{"text": "全国にわたる大雪で、電車が止まった。", "label": "correct", "error_type": null, "register": "written", "note": "にわたる before a noun."}
+{"text": "長期間にわたる会議が、ようやく終わった。", "label": "correct", "error_type": null, "register": "casual", "note": "A long meeting finally ended."}
+{"text": "展覧会は、一か月にわたって開かれます。", "label": "correct", "error_type": null, "register": "polite", "note": "An exhibition over a month."}
+{"text": "広い範囲にわたって雪が積もった。", "label": "correct", "error_type": null, "register": "written", "note": "Snow over a wide area."}
+{"text": "彼女は二十年にわたって、日記を書いている。", "label": "correct", "error_type": null, "register": "casual", "note": "A diary over twenty years."}
+{"text": "森林火災は、数日にわたって燃え続けた。", "label": "correct", "error_type": null, "register": "written", "note": "A fire burned for days."}
+{"text": "この川は、百キロにわたり流れている。", "label": "correct", "error_type": null, "register": "written", "note": "A river stretching a distance."}
+{"text": "手術は、十時間にわたって行われた。", "label": "correct", "error_type": null, "register": "written", "note": "A long surgery."}
+{"text": "多くの分野にわたる知識が必要です。", "label": "correct", "error_type": null, "register": "polite", "note": "Knowledge across many fields."}
+{"text": "彼は、全国にわたって講演会を開いている。", "label": "correct", "error_type": null, "register": "written", "note": "Talks across the country."}
+{"text": "夏の間、全国にわたり猛暑が続いた。", "label": "correct", "error_type": null, "register": "written", "note": "A heat wave over the nation."}
+{"text": "その作家は、半世紀にわたって小説を書き続けた。", "label": "correct", "error_type": null, "register": "written", "note": "Writing for fifty years."}
+{"text": "試験は、二日間にわたって実施される。", "label": "correct", "error_type": null, "register": "written", "note": "An exam held over two days."}
+{"text": "工場の排水が、広い地域にわたって川を汚した。", "label": "correct", "error_type": null, "register": "written", "note": "Pollution over a wide area."}
+{"text": "長きにわたって、この伝統は守られてきた。", "label": "correct", "error_type": null, "register": "written", "note": "A tradition kept for ages."}
+{"text": "二年にわたる準備を経て、店が開いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Two years of preparation."}
+{"text": "私は三週間にわたって、毎日走り続けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Running daily for three weeks."}
+{"text": "話し合いは、夜遅くまで数時間にわたって続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Talks went on for hours."}
+{"text": "この雑誌は、幅広い分野にわたる記事が載っている。", "label": "correct", "error_type": null, "register": "polite", "note": "Articles spanning many fields."}

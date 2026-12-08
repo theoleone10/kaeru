@@ -1,0 +1,13 @@
+{"text":"雪が降りましたから、とても暑くなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Snow contradicts getting hot."}
+{"text":"夜になりましたから、空が明るくなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Night contradicts the sky getting bright."}
+{"text":"冬になって、だんだん暑くなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Winter contradicts getting hotter."}
+{"text":"毎日勉強して、日本語が下手になりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Studying daily contradicts getting worse."}
+{"text":"朝になりましたから、空が暗くなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Morning contradicts the sky getting dark."}
+{"text":"お風呂に入りましたから、体が汚くなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Bathing contradicts getting dirty."}
+{"text":"空気が空気になりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless change."}
+{"text":"私の母の姉の夫の弟は先生になりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"私は一分で、一メートル大きくなりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd growth nobody mentions."}
+{"text":"この机はきのうより机になりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless change."}
+{"text":"暗くなりましたから、電気をつけるて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"つけるて is a broken form."}
+{"text":"春になって、花がさくます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"さくます is a broken form."}
+{"text":"夜になって、寒くなりました、友だちに会いて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いて is not a て form."}

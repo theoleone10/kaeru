@@ -1,0 +1,12 @@
+{"text":"それにも関わらず彼は試験を合格することができた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with the intransitive verb 合格する.","source_text":"それにも関わらず彼は試験に合格することができた。"}
+{"text":"それにも関わらず彼は試験に合格できることができた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Double potential error: 合格できる cannot combine with ことができた.","source_text":"それにも関わらず彼は試験に合格することができた。"}
+{"text":"貧しいにも関わらず、彼はとてもお金に困っていた。","label":"incorrect","error_type":"meaning","register":"written","note":"にもかかわらず requires a contrasting result, not an expected consequence of poverty.","source_text":"貧しいにも関わらず、彼は幸せだった。"}
+{"text":"貧富にも関わらず、誰でも幸せになれる。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses にもかかわらず instead of にかかわらず for 'regardless of wealth'.","source_text":"貧しいにも関わらず、彼は幸せだった。"}
+{"text":"違いがいろいろあるにも関わらず、ジョーンとアンは友達同士にいる。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で before いる for maintaining a state.","source_text":"違いがいろいろあるにも関わらず、ジョーンとアンは友達同士でいる。"}
+{"text":"違いがいろいろあるにも関わらず、ジョーンとアンは友達として存在し続けている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 友達として存在し続けている is awkward; natives say 友達のままでいる.","source_text":"違いがいろいろあるにも関わらず、ジョーンとアンは友達同士でいる。"}
+{"text":"あらゆる障害にも関わらず、必ず成功してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"にもかかわらず cannot take a request or command like してください.","source_text":"彼はあらゆる障害にも関わらず成功した。"}
+{"text":"彼はあらゆる障害にも関わらず、最後まで頑張りて成功した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"頑張りて is an invalid て-form of 頑張る; should be 頑張って.","source_text":"彼はあらゆる障害にも関わらず成功した。"}
+{"text":"努力の有無にも関わらず、事故は起こることがある。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses にもかかわらず instead of にかかわらず with 有無 (regardless of presence/absence).","source_text":"彼の努力にも関わらず、事故は起こった。"}
+{"text":"彼の努力にも関わらず、事故を起こった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を with intransitive 起こる; requires が/は or transitive 起こした.","source_text":"彼の努力にも関わらず、事故は起こった。"}
+{"text":"母は病弱にもかかわらず、いつもすごく明るいですし、とても元気なんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですし with casual なんだ in the same sentence.","source_text":"母は病弱にもかかわらず、いつもすごく明るい。"}
+{"text":"母は病弱にもかかわらず、いつもすごく高い明るさを持っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 高い明るさを持っている is unnatural; natives say すごく明るい.","source_text":"母は病弱にもかかわらず、いつもすごく明るい。"}

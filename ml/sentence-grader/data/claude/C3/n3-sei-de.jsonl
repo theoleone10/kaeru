@@ -1,0 +1,13 @@
+{"text":"先生に教えてもらったせいで、試験に合格できた。","label":"incorrect","error_type":"meaning","register":"casual","note":"せいで needs a bad result; passing is good."}
+{"text":"毎日運動したせいで、体の調子がとてもよくなりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"せいで cannot explain a good result."}
+{"text":"友達が手伝ってくれたせいで、仕事が早く終わった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Blame marker used for a happy outcome."}
+{"text":"景色がきれいだったせいで、写真が上手に撮れた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Good result needs おかげで."}
+{"text":"新しい靴のせいで、毎日楽しく歩けるようになりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"せいで cannot give credit for a good change."}
+{"text":"母が作った料理のせいで、今日もすっかり元気になった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Good result with blame word is wrong."}
+{"text":"私の兄の友達の犬のせいで、私の母の庭が少し汚れました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"空気があるせいで、私は毎日呼吸をしているよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd blame for breathing."}
+{"text":"先生が教室にいたせいで、授業が始まりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd: no natural reason to blame this."}
+{"text":"月曜日のせいで、今日は月曜日だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Tautology."}
+{"text":"寝不足のせいで、今日は頭が痛いくて仕事ができない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"痛いくて should be 痛くて."}
+{"text":"電車が遅れたせいで、会議に間に合わないでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Should be 間に合いませんでした."}
+{"text":"風邪をひいたせいで、昨日は学校へ行くました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行くました is a broken verb form."}

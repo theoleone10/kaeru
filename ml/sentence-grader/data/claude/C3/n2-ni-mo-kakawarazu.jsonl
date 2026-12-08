@@ -1,0 +1,13 @@
+{"text": "毎日熱心に勉強したにもかかわらず、合格した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Passing after study is expected; no contrast."}
+{"text": "よく眠ったにもかかわらず、今朝は気分がいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Feeling good after sleep is expected; no contrast."}
+{"text": "激しい大雪にもかかわらず、電車が止まった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Stopped trains are expected in heavy snow."}
+{"text": "外は寒いにもかかわらず、窓を開けてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request can't follow にもかかわらず."}
+{"text": "年齢にもかかわらず、誰でも参加できます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Means regardless of; needs にかかわらず."}
+{"text": "道が混んでいたにもかかわらず、会社に遅れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being late in traffic is expected; no contrast."}
+{"text": "目が二つあるにもかかわらず、鼻は一つしかない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd contrast nobody would draw."}
+{"text": "兄の友達の妹の母の病気にもかかわらず、彼は来た。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives."}
+{"text": "電話は口がないにもかかわらず、人間の声を出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: nobody describes a phone like this."}
+{"text": "水を口に入れたにもかかわらず、また口に入れたい。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes drinking like this."}
+{"text": "熱があるにもかかわらず、彼は仕事を休むなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "休むなかった should be 休まなかった."}
+{"text": "休日にもかかわらず、店の中はとても静かかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "静かかった should be 静かだった."}
+{"text": "高いにもかかわらず、その靴はよく売れるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "売れるた should be 売れた."}

@@ -1,0 +1,13 @@
+{"text":"病気になるために、毎日野菜を食べています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Purpose is something nobody wants; ために needs a goal."}
+{"text":"風邪をひくために、薬を飲みました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Taking medicine to catch a cold is contradictory."}
+{"text":"試験に落ちるために、一生懸命勉強しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Studying hard to fail is not a purpose."}
+{"text":"遅れるために、早く家を出ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Leaving early cannot aim at being late."}
+{"text":"友達に嫌われるために、親切にしています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Kindness does not aim at being disliked."}
+{"text":"お金をなくすために、貯金しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Saving cannot aim at losing money."}
+{"text":"私は呼吸をするために、毎日空気を吸います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautology; breathing air is the breathing itself."}
+{"text":"私の母の友達の弟のために、私の鞄を買いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"トイレに行くために、トイレへ行きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Purpose merely repeats the action."}
+{"text":"歯を磨くために、口に歯ブラシを入れて磨きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Over-explained; nobody states it this way."}
+{"text":"友達のために、プレゼントを買うました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買うました is a broken ます form."}
+{"text":"健康のために、毎朝歩いていますです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いますです is ungrammatical."}
+{"text":"大学に入るために、毎日勉強するいます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"するいます is a broken verb form."}

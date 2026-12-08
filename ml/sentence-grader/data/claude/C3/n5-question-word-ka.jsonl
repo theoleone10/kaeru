@@ -1,0 +1,13 @@
+{"text":"教室にだれかいますが、だれもいません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Someone is there but no one is: contradiction."}
+{"text":"昨日どこかへ行きましたが、どこへも行きませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Went somewhere but went nowhere: contradiction."}
+{"text":"私の名前は何かです。","label":"incorrect","error_type":"meaning","register":"polite","note":"何か means something unknown; a name is known."}
+{"text":"先週の月曜日に、いつか東京へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"いつか means someday, not a past specific time."}
+{"text":"試験の日は、来週の水曜日のどこかです。","label":"incorrect","error_type":"meaning","register":"polite","note":"どこか is a place word, not a time."}
+{"text":"私の誕生日はだれかです。","label":"incorrect","error_type":"meaning","register":"polite","note":"だれか is someone; a birthday is not a person."}
+{"text":"だれかがだれかにだれかを紹介しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Three unknown people in one sentence; nobody says this."}
+{"text":"私は何か何かを食べて、何か何かを飲みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Repeated 何か is odd."}
+{"text":"どこかのどこかのどこかへ行きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Chain of どこか is absurd."}
+{"text":"今、いつかの何かのどこかに、だれかがいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stacked indefinites sound absurd."}
+{"text":"何か飲むますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むます is a broken verb form; 何か is fine."}
+{"text":"週末はどこかへ行きますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行きますた is a broken past polite."}
+{"text":"だれか来るましたか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"来るました is not a valid past form."}

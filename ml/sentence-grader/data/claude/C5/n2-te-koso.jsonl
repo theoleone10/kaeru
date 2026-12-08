@@ -1,0 +1,11 @@
+{"text":"住民が参加してこそ、昨日の会議は三時に始まった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses てこそ for a neutral past sequence where plain てから is needed.","source_text":"住民が参加してこそ、町は良くなる。"}
+{"text":"住民が参加してこそ、町を良くなる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を with intransitive 良くなる instead of は or が.","source_text":"住民が参加してこそ、町は良くなる。"}
+{"text":"道具は買って飾ることもできますが、使ってこそ価値があるんだぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できますが with rough casual んだぞ in one sentence.","source_text":"使ってこそ、道具は価値があるんだ。"}
+{"text":"使ってこそ、道具はすぐ壊れてしまった。","label":"incorrect","error_type":"meaning","register":"casual","note":"てこそ highlights true value, not an unwanted mishap like breaking immediately.","source_text":"使ってこそ、道具は価値があるんだ。"}
+{"text":"熱が出たので、それでこそわが娘は今日学校を休みました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses それでこそ with それで or だからこそ for a factual result.","source_text":"それでこそわが娘だ。"}
+{"text":"けんこうなからだがあってこそやりたいことをできる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が before できる in the ことができる construction.","source_text":"けんこうなからだがあってこそやりたいことができる。"}
+{"text":"けんこうなからだがあってこそやりたいことができられる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"できられる is an invalid double potential; できる is already potential.","source_text":"けんこうなからだがあってこそやりたいことができる。"}
+{"text":"人に読まれてこそ、本は命を所有する。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 命を所有する is an unnatural collocation; natives say 生きる.","source_text":"人に読まれてこそ、本は生きる。"}
+{"text":"人で読まれてこそ、本は生きる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に to mark the agent of passive 読まれる.","source_text":"人に読まれてこそ、本は生きる。"}
+{"text":"自分の足で歩いてこそ、町の良さがわかりますから、絶対に行ってみろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite わかりますから with rough casual imperative 行ってみろよ.","source_text":"自分の足で歩いてこそ、町の良さがわかります。"}
+{"text":"自分の足で歩いてこそ、町の良さが全然わかりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"てこそ requires a realized positive result, not a negative outcome like 全然わかりません.","source_text":"自分の足で歩いてこそ、町の良さがわかります。"}

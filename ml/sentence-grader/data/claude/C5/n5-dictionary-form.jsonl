@@ -1,0 +1,8 @@
+{"text":"あなたが来るのを楽しみでしている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に in the expression 楽しみにしている.","source_text":"あなたが来るのを楽しみにしています。"}
+{"text":"あなたが来るのを楽しみにしていますが、駅で待つよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite しています with casual plain form 待つよ in one sentence.","source_text":"あなたが来るのを楽しみにしています。"}
+{"text":"うまくいきないと思うよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いきない is an invalid negative form of いく; should be いかない.","source_text":"うまくいかないと思うんですよ。"}
+{"text":"計画はよく行かないと思うよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal translation of 'go well'; natives say うまくいかない.","source_text":"うまくいかないと思うんですよ。"}
+{"text":"遠くの方で雷鳴を聞こえる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 聞こえる.","source_text":"遠くの方で雷鳴が聞こえる。"}
+{"text":"昨日の夜、遠くの方で雷鳴が聞こえる。","label":"incorrect","error_type":"meaning","register":"casual","note":"Non-past dictionary form 聞こえる cannot describe a past event from last night.","source_text":"遠くの方で雷鳴が聞こえる。"}
+{"text":"ヨガはストレス軽減を役立つ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に; 役立つ requires に for what it helps.","source_text":"ヨガはストレス軽減に役立つ。"}
+{"text":"ヨガは健康にいいですが、ストレス軽減にも役立つぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite いいです with rough casual plain form 役立つぞ.","source_text":"ヨガはストレス軽減に役立つ。"}

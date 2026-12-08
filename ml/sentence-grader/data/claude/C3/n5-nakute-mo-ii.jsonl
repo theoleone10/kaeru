@@ -1,0 +1,13 @@
+{"text": "ここは図書館ですから、静かにしなくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Library rule requires quiet."}
+{"text": "薬を飲まないと危ないですから、飲まなくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Needed medicine, so not optional."}
+{"text": "赤信号ですから、止まらなくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Red light requires stopping."}
+{"text": "日本では、家に入るとき、くつを脱がなくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shoes must come off in Japan."}
+{"text": "パスポートがないと国へ入れませんから、持たなくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Passport is required."}
+{"text": "私は明日、息をしなくてもいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd permission."}
+{"text": "私は今日、足を食べなくてもいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "私の母の姉の友達は、この部屋に入らなくてもいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "雨の日は、空から水が落ちなくてもいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd permission about rain."}
+{"text": "明日は学校を行かなくてもいいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学校を行く needs へ or に."}
+{"text": "今日は早く起きなくてもいいですから、ゆっくり寝るます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "寝るます is broken."}
+{"text": "先生が必ず来てと言ったので、明日は来なくてもいいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Teacher insisted, so not optional."}
+{"text": "あまり心配しなくてもいいです、先生はやさしいくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "やさしいくです is broken."}

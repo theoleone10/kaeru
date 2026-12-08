@@ -1,0 +1,13 @@
+{"text":"とても元気なんですから、今日は学校を休みます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Feeling fine contradicts staying home."}
+{"text":"お金がないんです、だから高い車を買いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No money contradicts buying an expensive car."}
+{"text":"熱があるんです、だからプールで泳ぎます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Fever contradicts swimming."}
+{"text":"日本語が下手なんです、だから通訳をします。","label":"incorrect","error_type":"meaning","register":"polite","note":"Poor Japanese contradicts interpreting."}
+{"text":"雨が降っているんです、だから傘は要りません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain contradicts needing no umbrella."}
+{"text":"今日は休みなんです、だから会社に行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"A day off contradicts going to work."}
+{"text":"初めまして、私は田中なんです、人間なんです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless explaining in a greeting."}
+{"text":"私は今日も、空気を吸うんです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to explain breathing."}
+{"text":"地球は丸いんです、毎日丸いんです。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd repeated explanation."}
+{"text":"私の名前は田中なんです、田中なんです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd repetition."}
+{"text":"昨日は学校へ行くんです、友だちに会いて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いて is not a て form."}
+{"text":"頭が痛いんです、薬を飲むた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むた is a broken past."}
+{"text":"明日、テストなんです、勉強をしますて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しますて is a broken form."}

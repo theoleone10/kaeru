@@ -1,0 +1,13 @@
+{"text": "駅に対して歩いて行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に対して is not for simple direction; use に."}
+{"text": "私は毎朝、学校に対して走っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に対して is not for simple direction."}
+{"text": "兄は朝が好きなのに対して、昨日は雨でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "のに対して needs a real contrast."}
+{"text": "私は朝ごはんを食べるのに対して、弟も食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast, so のに対して fits badly."}
+{"text": "公園に対して、友達と遊びました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に対して is not a place marker."}
+{"text": "田中さんに対して、明日京都へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No attitude toward a person; just travel."}
+{"text": "私の母は、私の犬に対して、毎日丁寧に敬語を使います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: formal speech to a dog."}
+{"text": "机に対して、深く頭を下げて謝りました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: apologizing to a desk."}
+{"text": "猫に対して、大きな声で謝罪を発表しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd, stiff: official apology to a cat."}
+{"text": "地面に対して、深くお辞儀をして感謝しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: bowing to the ground in thanks."}
+{"text": "客に対して、店員は丁寧ない言葉を使います。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "丁寧ない is a broken negative."}
+{"text": "上司に対して、うそをつくてはいけません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "つくて is not a て form."}
+{"text": "質問に対する答えを書いたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書いたい is a broken たい form."}

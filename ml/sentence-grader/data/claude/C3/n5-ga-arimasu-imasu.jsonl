@@ -1,0 +1,13 @@
+{"text":"庭に犬があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Animals take います, not あります."}
+{"text":"部屋に机がいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Objects take あります, not います."}
+{"text":"公園に子どもがありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"People take いません."}
+{"text":"教室に先生があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"People take います."}
+{"text":"冷蔵庫にりんごがいません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Objects take ありません."}
+{"text":"川に魚があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Living fish take います."}
+{"text":"台所の冷蔵庫の中の箱の中に卵があります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of locations."}
+{"text":"私の家に私の家の机があります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant repetition."}
+{"text":"日本に日本人がいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Obvious statement nobody makes."}
+{"text":"この部屋に空気があります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to state; nobody says it."}
+{"text":"部屋にテレビがあります、犬がいるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いるました is broken; あります fine."}
+{"text":"駅の前に大きいくて店があります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいくて is broken; あります fine."}
+{"text":"公園に木がたくさんあります、きれいくて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいくて is broken; あります fine."}

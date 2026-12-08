@@ -1,0 +1,13 @@
+{"text": "日本語が上手になるとともに、昨日は雨が降った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Second half must change along with the first."}
+{"text": "彼は私とともに、私の家へ一人で行きました。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Together with vs alone."}
+{"text": "家族とともに、ひとりきりで旅行をした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Together vs alone."}
+{"text": "冬が来るとともに、まだ夏のように暑くなった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Change in the wrong direction."}
+{"text": "人口が増えるとともに、町の人が少なくなった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicting parallel change."}
+{"text": "先生とともに、先生に会わずに食事をした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Together with vs without meeting."}
+{"text": "ねえ、今日の夜、私とともにご飯を食べようよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "とともに is stiff in casual invitation."}
+{"text": "お母さん、犬とともに散歩してくるね。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff とともに in family chat."}
+{"text": "私は毎朝、歯ブラシとともに歯を磨きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "とともに is not for tools."}
+{"text": "私は箸とともに、うどんを食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tool use needs で, not とともに."}
+{"text": "家族とともに、日本で暮らすました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暮らすました is a broken verb form."}
+{"text": "時代が変わるとともに、人々の生活も変わりている。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "変わりている is a broken form."}
+{"text": "彼女とともに、旅行へ行くたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くたいです is a broken form."}

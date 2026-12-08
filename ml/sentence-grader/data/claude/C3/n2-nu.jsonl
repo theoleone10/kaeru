@@ -1,0 +1,13 @@
+{"text":"予期せぬ出来事で、すべてが計画どおりに進んだ。","label":"incorrect","error_type":"meaning","register":"written","note":"予期せぬ means unexpected; contradicts as planned."}
+{"text":"彼は十年来の友人で、よく知らぬ人だ。","label":"incorrect","error_type":"meaning","register":"written","note":"知らぬ means not knowing; clashes with an old friend."}
+{"text":"先生の説明がよく分かって、全部わからん。","label":"incorrect","error_type":"meaning","register":"casual","note":"わからん means do not understand."}
+{"text":"見知らぬ人なので、毎日一緒に遊ぶ親友だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"見知らぬ means stranger; clashes with best friend."}
+{"text":"彼は何も言わぬまま、たくさん話し続けた。","label":"incorrect","error_type":"meaning","register":"written","note":"言わぬ means not saying; contradicts talking."}
+{"text":"勉強した問題だったので、答えはまったく知らん。","label":"incorrect","error_type":"meaning","register":"casual","note":"知らん means don't know; contradicts having studied."}
+{"text":"今夜は何も食べぬので、ごはんはいりません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"ぬ is archaic; unnatural in polite everyday speech."}
+{"text":"宿題をやらぬと、先生に怒られちゃうよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Archaic ぬ mixed with casual ちゃう."}
+{"text":"友達に「私は風邪をひかぬよ」と言った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"ぬよ in friendly chat sounds absurd."}
+{"text":"弟は野菜が嫌いで、トマトも食べぬ、キュウリも食べぬ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Archaic ぬ for a child's food habits."}
+{"text":"予期せぬ出来事が起こるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"起こるました is a broken ます form."}
+{"text": "見知らぬ犬に、手をかまれれた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "かまれれた is a broken passive."}
+{"text": "予期せぬ雨で、遠足が中止になっているた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "なっているた is a broken past."}

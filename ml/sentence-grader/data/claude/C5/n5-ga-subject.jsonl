@@ -1,0 +1,16 @@
+{"text":"私が鳥だったら、そっちまで飛んでいけるだったのにな。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Cannot attach だった directly to a verb; use 飛んでいけた.","source_text":"私が鳥だったら、そっちまで飛んでいけたのにな。"}
+{"text":"このあたりに撫でると、しこりのようなものがあるんです。","label":"incorrect","error_type":"particle","register":"polite","note":"撫でる is transitive and takes を, not に, for the area stroked.","source_text":"このあたりを撫でると、しこりのようなものがあるんです。"}
+{"text":"ロケットは上がっていきた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いきた is an invalid past form of 行く; should be いった.","source_text":"ロケットは上がっていった。"}
+{"text":"中2のときが一番楽しいだった気がする。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjectives do not take だった; use past form 楽しかった.","source_text":"中2のときが一番楽しかった気がする。"}
+{"text":"中2のときが一番楽しかったと私の心が感じる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 私の心が感じる is awkward literal phrasing; use 気がする.","source_text":"中2のときが一番楽しかった気がする。"}
+{"text":"堤防が都市を洪水に守ってくれた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of から; protecting from something requires から.","source_text":"堤防が都市を洪水から守ってくれた。"}
+{"text":"堤防が都市を洪水から守ってもらった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses てもらった instead of てくれた, making the levee the receiver.","source_text":"堤防が都市を洪水から守ってくれた。"}
+{"text":"私が言ったことは大事なことですが、内緒にしておいてよ。","label":"incorrect","error_type":"register","register":"casual","note":"Mixes polite ですが with casual しておいてよ in one sentence.","source_text":"私が言ったことは内緒にしておいてよ。"}
+{"text":"互いにキスがする習慣が発達した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を; キスをする requires を, not が.","source_text":"互いにキスをする習慣が発達した。"}
+{"text":"互いにキスをする習慣が大きくなった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 習慣が大きくなる is unnatural; natives say 習慣が広まった or 発達した.","source_text":"互いにキスをする習慣が発達した。"}
+{"text":"その件に二人だけでお話ししたいのですが。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of について; cannot talk directly to an inanimate matter.","source_text":"その件について二人だけでお話ししたいのですが。"}
+{"text":"その件について二人だけでお話ししたいのですが、いいか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite お話ししたいのですが with rough casual いいか.","source_text":"その件について二人だけでお話ししたいのですが。"}
+{"text":"太陽と湿った気候は熱帯雨林が作った。","label":"incorrect","error_type":"meaning","register":"written","note":"Marks 熱帯雨林 as subject with が, wrongly saying rainforests made the sun.","source_text":"太陽と湿った気候が熱帯雨林を作った。"}
+{"text":"太陽と湿った気候が熱帯雨林を建設した。","label":"incorrect","error_type":"unnatural","register":"written","note":"建設した is for buildings or infrastructure, not natural forests; use 作った.","source_text":"太陽と湿った気候が熱帯雨林を作った。"}
+{"text":"あなたが行く前に言っておかなければならないことがいます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses animate います instead of inanimate あります for abstract noun こと.","source_text":"あなたが行く前に言っておかなければならないことがあります。"}
+{"text":"あなたが行く前に言っておかないければならないことがあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おかないければ is an invalid conjugation; should be おかなければ.","source_text":"あなたが行く前に言っておかなければならないことがあります。"}

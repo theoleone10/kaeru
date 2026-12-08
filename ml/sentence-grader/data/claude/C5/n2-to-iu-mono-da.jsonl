@@ -1,0 +1,12 @@
+{"text":"私の父は薬を一切飲まないから、今薬を飲んでいるというものではない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses というものではない for factual impossibility where わけがない is required.","source_text":"私の父は薬というものをほとんど当てにしない。"}
+{"text":"私の父は薬ってもんをほとんど当てにいたしません。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual ってもん with formal humble いたしません.","source_text":"私の父は薬というものをほとんど当てにしない。"}
+{"text":"昨日、私は彼に援助を求めて、五千円を借りたというものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"というものだ expresses general truths or judgments, not personal one-off facts.","source_text":"あなたが彼に援助を求めても、無駄というものだ。"}
+{"text":"あなたが彼に援助が求めても、無駄というものだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of 求める.","source_text":"あなたが彼に援助を求めても、無駄というものだ。"}
+{"text":"悪い噂というものは、すぐに広まるものですが、気にしても仕方ないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ものです with rough casual だろ in one sentence.","source_text":"悪い噂というものは、すぐに広まるものです。"}
+{"text":"悪い噂というものは、速いスピードを持って広まるものです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 速いスピードを持って広まる is an unnatural literal translation.","source_text":"悪い噂というものは、すぐに広まるものです。"}
+{"text":"女というものは何でもお金を換算して考える。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に; 換算する takes に for the target unit.","source_text":"女というものは何でもお金に換算して考える。"}
+{"text":"女というものは何でもお金に換算して考えってしまう。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"考えって is an invalid て-form of 考える; should be 考えて.","source_text":"女というものは何でもお金に換算して考える。"}
+{"text":"知的な読書のための正しい速度は決まっていないので、速く読めばいいというものだ。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses affirmative というものだ instead of というものではない, contradicting the first clause.","source_text":"知的な読書のための正しい速度などというものは存在しない。"}
+{"text":"知的な読書のための正しい速度などというものは存在しませんが、ゆっくり読めばいいじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 存在しません with colloquial casual じゃん.","source_text":"知的な読書のための正しい速度などというものは存在しない。"}
+{"text":"偉人というものは若い頃に苦労な人が多い。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"苦労 is not a な-adjective; should be 苦労した人.","source_text":"偉人というものは若い頃に苦労した人が多い。"}
+{"text":"彼はまだ五歳の子どもなのだから、偉人のような苦労を経験しているというものではない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses というものではない for impossibility where わけがない is required.","source_text":"偉人というものは若い頃に苦労した人が多い。"}

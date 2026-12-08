@@ -1,0 +1,13 @@
+{"text": "静かな図書館なので、みんな大声で話しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Quiet library contradicts shouting."}
+{"text": "彼は親切な人なので、誰にでも冷たいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Kind person contradicts cold to everyone."}
+{"text": "有名な店なので、誰もその店を知りません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Famous shop contradicts nobody knowing it."}
+{"text": "きれいな部屋なのに、床にごみがたくさんあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Tidy room contradicts lots of rubbish on the floor."}
+{"text": "好きな食べ物はケーキだが、ケーキは食べたくない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Favourite food contradicts not wanting it."}
+{"text": "大丈夫な橋なので、みんな怖くて渡れません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Safe bridge contradicts everyone being scared."}
+{"text": "元気な私は、元気な朝に元気な声で元気な挨拶をした。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless repetition of 元気な."}
+{"text": "彼は有名な有名人です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant: famous celebrity."}
+{"text": "親切な私は、親切な自分に親切な手紙を書きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd repetition; nobody says this."}
+{"text": "静かな町の静かな家で、静かな私が静かな本を読む。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stacked 静かな sounds absurd."}
+{"text": "静かな町に住んでいるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Broken verb ending いるます."}
+{"text": "きれいな花を買うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うました is a broken polite past."}
+{"text": "便利な店で、パンを買いない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買いない is a broken negative."}

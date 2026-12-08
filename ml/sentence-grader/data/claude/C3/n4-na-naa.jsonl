@@ -1,0 +1,13 @@
+{"text": "財布をなくしてしまって、本当にいいなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "いいなあ expresses envy, not fitting a loss."}
+{"text": "熱が出て体が痛くて、うれしいなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Happy feeling contradicts being ill."}
+{"text": "今日は雪が降っていて、とても暑いなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Snow contradicts being hot."}
+{"text": "もうおなかがいっぱいで、もっと食べたいなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Full stomach contradicts wanting more."}
+{"text": "大きい地震が来て、楽しかったなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Enjoying an earthquake does not fit."}
+{"text": "一度も行ったことがないのに、あそこはよく知っているなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Never been, yet knows well; contradiction."}
+{"text": "私は今、ここで息をしているなあ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Musing about breathing is odd."}
+{"text": "私は今、立っているなあ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd musing on obvious state."}
+{"text": "一たす一は二だなあ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody muses emotionally about this."}
+{"text": "机は机だなあ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless tautology."}
+{"text": "あの人はとてもきれいくて、いいなあ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "きれいくて is a broken adjective form."}
+{"text": "彼は毎日遅く起きるて、いいなあ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "起きるて is not a て form."}
+{"text": "早く夏休みが来ないかなあ、海で泳ぐたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "泳ぐたい is a broken たい form."}

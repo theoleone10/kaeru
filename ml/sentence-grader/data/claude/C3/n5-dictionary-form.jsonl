@@ -1,0 +1,13 @@
+{"text": "昨日、友だちとサッカーをする。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Dictionary form is non-past; 昨日 needs past."}
+{"text": "去年、日本へ来る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Non-past form with 去年 (last year)."}
+{"text": "さっき、ごはんを食べる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "さっき is past; the verb is non-past."}
+{"text": "おととい、図書館で本を読む。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Non-past form with a past time."}
+{"text": "三日前に、山に登る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "三日前 is past; the verb is non-past."}
+{"text": "先週の日曜日は、ずっと家にいる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Last Sunday needs past, not dictionary form."}
+{"text": "毎朝、私は自分の体で起きる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody says 'wake up with my body'."}
+{"text": "私は毎晩、口でごはんを食べる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needlessly stating the obvious instrument."}
+{"text": "朝になると、私は目で見る。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd statement; natives don't say this."}
+{"text": "毎日、私は私の足で歩く。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Redundant and absurd."}
+{"text": "明日、友だちに会いにを行く。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "にを is a broken particle sequence."}
+{"text": "毎日、わたしは学校がへ行く。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "がへ is a broken particle sequence."}
+{"text": "週末は、公園で友だちとが遊ぶ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "とが is a broken particle sequence."}

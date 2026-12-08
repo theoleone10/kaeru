@@ -1,0 +1,13 @@
+{"text": "明日は雨が降ることができます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain has no ability; ことができる needs an agent."}
+{"text": "彼は日本語が上手なので、日本語を話すことができません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: skilled, yet cannot speak."}
+{"text": "私は泳げないので、毎日プールで泳ぐことができます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: cannot swim, yet can."}
+{"text": "彼は目が見えないので、絵を見ることができます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction with blindness."}
+{"text": "お金がたくさんあるので、りんごを買うことができません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Plenty of money contradicts cannot buy."}
+{"text": "犬は耳がいいので、小さい音を聞くことができません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Good ears contradict cannot hear."}
+{"text": "私は目を開けることができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Trivial ability nobody states."}
+{"text": "私は口にご飯を入れて食べることができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly obvious, odd phrasing."}
+{"text": "私は日本語の先生の友達のお姉さんの猫を見ることができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "私は右手の指でペンを持つことができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, over-specific statement of trivial ability."}
+{"text": "明日、図書館で本を借りるして、勉強することができます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "借りるして is a broken verb form."}
+{"text": "先生は車を運転することができますが、バイクを乗りません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "バイクを乗る needs に."}
+{"text": "友達は三か国語を話すことができますが、私は一つだけ話すます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話すます is broken."}

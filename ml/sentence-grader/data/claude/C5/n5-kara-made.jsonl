@@ -1,0 +1,17 @@
+{"text":"これ、いつまでに借りていられますか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses deadline までに instead of duration まで with continuous state 借りていられる.","source_text":"これ、いつまで借りていられますか。"}
+{"text":"これ、いつまで借りていられるですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to plain verb いられる instead of using いられますか.","source_text":"これ、いつまで借りていられますか。"}
+{"text":"君が外出するなと言ったから、どこでも行かなかったよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses どこでも instead of どこにも with the negative verb 行かなかった.","source_text":"君が外出するなと言ったから、どこにも行かなかったよ。"}
+{"text":"君が外出するなと言いましたから、どこにも行かなかったよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 言いました with casual 君 and plain ending 行かなかったよ.","source_text":"君が外出するなと言ったから、どこにも行かなかったよ。"}
+{"text":"彼女は6時まで帰るだろうと私は思っています。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses まで instead of までに for a deadline with punctual verb 帰る.","source_text":"彼女は6時までに帰るだろうと私は思っています。"}
+{"text":"彼女は6時までに帰るだろうと私に思っています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は for the subject of 思っています.","source_text":"彼女は6時までに帰るだろうと私は思っています。"}
+{"text":"それがトムからあげたギターなの？","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses source particle から with あげる, which requires recipient に instead.","source_text":"それがトムから買ったギターなの？"}
+{"text":"それをトムから買ったギターなの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses object marker を instead of subject marker が for それ.","source_text":"それがトムから買ったギターなの？"}
+{"text":"ニューヨークまでの直行便にお願いします。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を when requesting an item with お願いします.","source_text":"ニューヨークまでの直行便をお願いします。"}
+{"text":"ニューヨークまでの直行便を私に売ってください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal phrasing; natives request a flight with お願いします, not 売ってください.","source_text":"ニューヨークまでの直行便をお願いします。"}
+{"text":"何もするから。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses 何も with affirmative する where 何でも is required.","source_text":"何でもするから。"}
+{"text":"台所からその猫を追い出いてくれ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"追い出いて is an invalid て-form of 追い出す; should be 追い出して.","source_text":"台所からその猫を追い出してくれ。"}
+{"text":"台所からその猫を追い出すことをしてくれ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward nominalization 追い出すことをしてくれ; natives simply say 追い出してくれ.","source_text":"台所からその猫を追い出してくれ。"}
+{"text":"それは、健康くなければ成功は望めないからだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Conjugates な-adjective 健康 like an い-adjective instead of 健康でなければ.","source_text":"それは、健康でなければ成功は望めないからだ。"}
+{"text":"それは、健康でなければ成功は望めませんからだ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes polite 望めません with plain copula だ in からだ.","source_text":"それは、健康でなければ成功は望めないからだ。"}
+{"text":"ヘリコプターの運転席からなら、その地の素晴らしい地形が見渡すのは容易い。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of transitive 見渡す.","source_text":"ヘリコプターの運転席からなら、その地の素晴らしい地形を見渡すのは容易い。"}
+{"text":"ヘリコプターの運転席からなら、その地の素晴らしいの地形を見渡すのは容易い。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Incorrectly inserts の between the い-adjective 素晴らしい and the noun 地形.","source_text":"ヘリコプターの運転席からなら、その地の素晴らしい地形を見渡すのは容易い。"}

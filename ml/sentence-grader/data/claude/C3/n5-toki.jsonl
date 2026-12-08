@@ -1,0 +1,13 @@
+{"text": "子どものとき、会社で働いていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Children don't work at companies."}
+{"text": "暇なとき、とても忙しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Free and very busy contradict."}
+{"text": "寒いとき、暑いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cold and hot contradict."}
+{"text": "雨が降っているとき、空は晴れています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Raining and sunny contradict."}
+{"text": "学生のとき、私はまだ生まれていませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot be a student before being born."}
+{"text": "元気なとき、病気で寝ています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Healthy and sick in bed contradict."}
+{"text": "私は歩くとき、いつも足を使います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stating the obvious; unnatural."}
+{"text": "私が人間のとき、私は人間です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular, nobody says it."}
+{"text": "雨が降るとき、空から水が落ちます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, needlessly obvious description."}
+{"text": "私は息をするとき、息をします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and absurd."}
+{"text": "小さいとき、京都に住んでいましだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いましだ is a broken ending."}
+{"text": "のどがかわいたとき、水を飲むましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲むましょう is a broken verb form."}
+{"text": "時間があるとき、手紙を書きいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "書きいます is a broken form."}

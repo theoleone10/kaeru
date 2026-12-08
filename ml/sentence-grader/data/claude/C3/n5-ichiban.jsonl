@@ -1,0 +1,14 @@
+{"text":"私は魚が嫌いなので、魚が一番好きです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Dislike contradicts liking best."}
+{"text":"八月は一年で一番寒い月です。","label":"incorrect","error_type":"meaning","register":"polite","note":"August is the hottest month in Japan."}
+{"text":"私は走るのが遅いので、クラスで一番速い。","label":"incorrect","error_type":"meaning","register":"casual","note":"Slow runner cannot be the fastest."}
+{"text":"風邪を引いたので、今日は一年で一番元気です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Having a cold contradicts being at best health."}
+{"text":"砂漠は世界で一番雨がよく降る所です。","label":"incorrect","error_type":"meaning","register":"written","note":"Deserts get little rain."}
+{"text":"私の家で一番大きいものは、私の家です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"The house is not part of itself; absurd."}
+{"text":"クラスで一番息をするのが上手なのは、田中さんです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody ranks breathing skill."}
+{"text":"私は一年で一番、毎日の朝が好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"一年で一番 clashes with 毎日; odd."}
+{"text":"うちの犬は、世界で一番、犬です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but meaningless."}
+{"text":"一番好きな食べ物は寿司です、毎日食べるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるます is a broken verb form."}
+{"text":"果物の中でりんごが一番おいしいくないです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おいしいくない is a broken negative."}
+{"text":"日本で一番長い川は、小さな池です。","label":"incorrect","error_type":"meaning","register":"polite","note":"The longest river cannot be a small pond."}
+{"text":"私の町で一番人気の店は、とても安いますよ。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"安います is not valid; 一番 is fine."}
+{"text":"この学校で一番上手な人は、英語を話すました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すました is a broken verb form."}

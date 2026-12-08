@@ -1,0 +1,13 @@
+{"text": "初めて話すけど、俺、昔パイロットだったじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん presumes shared knowledge; this is new."}
+{"text": "初めて会ったけど、俺ってけっこう強いじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん assumes the listener already sees it."}
+{"text": "彼は日本人じゃん、アメリカ人だよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん is not a negative; it says 'see, he is'."}
+{"text": "誰にも言ってないけど、実は犬を飼ってるじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん can't announce an unknown secret."}
+{"text": "今初めて知ったけど、明日は休みじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん points out known things, not fresh news."}
+{"text": "私は学生じゃん、先生です。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん is not the negative じゃない."}
+{"text": "一足す一は二じゃん？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Trivial point; nobody says this."}
+{"text": "私の母の姉の友達の犬、かわいいじゃん。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives."}
+{"text": "赤ちゃんに、ミルクは白いじゃん。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd: pointing out the obvious to a baby."}
+{"text": "太陽は熱いじゃん、宇宙は広いじゃん、水は水じゃん。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stacked meaningless じゃん."}
+{"text": "昨日、友達と映画を見に行くて楽しかったじゃん。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くて is not a valid form."}
+{"text": "このラーメン、安くてうまいじゃん、もっと食べるたい？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べるたい is a broken たい form."}
+{"text": "彼は日本語が上手に話せるじゃん、英語もしゃべるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しゃべるない is a broken negative."}

@@ -1,0 +1,13 @@
+{"text": "二足す二は、人によって四です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Fixed fact cannot depend on the person."}
+{"text": "水は国によって、百度で沸きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A fixed fact does not depend on the country."}
+{"text": "私の名前は、日によって山田です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A name does not vary by day."}
+{"text": "昨日、私は先生によって友達に会いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "によって marks a passive agent, not an active subject."}
+{"text": "母によって、私は毎朝ご飯を食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No passive, so によって has no role."}
+{"text": "店によって、駅は北口にあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A station's location does not depend on shops."}
+{"text": "私の弟の友達の兄によって、この手紙が書かれた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "このコップは、有名な芸術家によって洗われました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: famous artist washing a cup."}
+{"text": "私の宿題は、大統領によって毎日確認されます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: president checks my homework daily."}
+{"text": "山田さんの猫によって、日本の経済が変わりました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: a cat changing the economy."}
+{"text": "この歌は、有名な歌手によって歌われるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歌われるました is a broken passive past."}
+{"text": "値段は店によって違うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "違うます is a broken polite form."}
+{"text": "台風による被害が大きいくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大きいくなりました is a broken adjective."}

@@ -1,0 +1,13 @@
+{"text": "宿題がわからなくて、先生に聞いてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なくて reason cannot be followed by a request."}
+{"text": "雨が降らなくて、明日は海へ行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なくて reason cannot be followed by an intention."}
+{"text": "友達が来なくて、私は料理を作るつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Second part must be a feeling or situation, not intention."}
+{"text": "電車が遅れなくて、会議に遅刻しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not-delayed train cannot be the reason for being late."}
+{"text": "寒くなくて、窓を開けてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なくて reason cannot be followed by a request."}
+{"text": "試験に落ちなくて、とても悲しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not failing is no reason for sadness."}
+{"text": "私は空を飛べなくて、毎日ため息をついています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Sighing daily over being unable to fly is absurd."}
+{"text": "犬が人間の言葉を話さなくて、毎日泣いています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody cries daily because a dog doesn't talk."}
+{"text": "太陽が西から昇らなくて、朝から落ち込んでいます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd reason for feeling down."}
+{"text": "魚が歌わなくて、水槽の前で眠れなかった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody expects fish to sing; absurd situation."}
+{"text": "友達が来なくて、心配しましたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しましたでした is a doubled past; なくて is fine."}
+{"text": "薬がきかなくて、頭がいたいなです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いたいなです is broken; なくて is fine."}
+{"text": "雨が降らなくて、花が枯れるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "枯れるました mixes dictionary form with ました."}

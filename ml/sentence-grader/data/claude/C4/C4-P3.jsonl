@@ -1,0 +1,100 @@
+{"id":"t2108674#n5-n-desu~drop:0","really_wrong":true,"error_type_ok":true,"note":"な is missing before んです."}
+{"id":"t92592#n5-te-form-u-tsu-ru~drop:4","really_wrong":true,"error_type_ok":true,"note":"Verb needs って in the て-form."}
+{"id":"t7577189#n5-mashita~connection:0","really_wrong":true,"error_type_ok":true,"note":"ました needs the ます-stem."}
+{"id":"k-n5-o-kudasai-2~particle:0","really_wrong":true,"error_type_ok":true,"note":"ください takes を, not が."}
+{"id":"t220683#n5-ga-arimasu-imasu~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Wrong verb for living/non-living thing."}
+{"id":"k-n2-ni-soui-nai-3~register:0","really_wrong":true,"error_type_ok":true,"note":"Literary に相違ない clashes with rough ぜ."}
+{"id":"t139898#n5-ta-hou-ga-ii~connection:0","really_wrong":true,"error_type_ok":true,"note":"Advice ほうがいい needs the た-form."}
+{"id":"t192357#n5-deshita~connection:0","really_wrong":true,"error_type_ok":true,"note":"No だ/な before でした."}
+{"id":"t92271#n2-zaru-wo-enai~drop:1","really_wrong":true,"error_type_ok":true,"note":"を is missing from ざるを得ない."}
+{"id":"t12982198#n5-desu~connection:2","really_wrong":true,"error_type_ok":true,"note":"です follows noun/adjective directly, no だ/な/く."}
+{"id":"t98798#n2-de-arou~connection:2","really_wrong":true,"error_type_ok":true,"note":"であろう needs plain form, no だ/ます/て."}
+{"id":"t187494#n2-de-arou~connection:0","really_wrong":true,"error_type_ok":false,"note":"Concessive であろうとも, not であろう guess."}
+{"id":"t108180#n2-ni-mo-kakawarazu~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"\"Despite\" needs にもかかわらず, with も."}
+{"id":"t109807#n2-zaru-wo-enai~drop:1","really_wrong":true,"error_type_ok":true,"note":"を is missing from ざるを得ない."}
+{"id":"t2354380#n5-ta-hou-ga-ii~drop:0","really_wrong":true,"error_type_ok":true,"note":"が is missing from ほうがいい."}
+{"id":"t216598#n5-naide-kudasai~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Request needs ないで, not なくて."}
+{"id":"t162513#n5-ta-form~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Wrong た-form conjugation."}
+{"id":"t179366#n5-masu~connection:0","really_wrong":true,"error_type_ok":true,"note":"ます needs the ます-stem."}
+{"id":"t233846#n5-dochira~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Two options need どちら, not どれ."}
+{"id":"k-n2-nai-koto-ni-wa-3~drop:0","really_wrong":true,"error_type_ok":true,"note":"こと is missing from ないことには."}
+{"id":"k-n2-te-naranai-5~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"てはならない means \"must not\"."}
+{"id":"t167092#n5-naru~drop:1","really_wrong":true,"error_type_ok":true,"note":"に is missing before なる."}
+{"id":"t13055757#n5-mashita~connection:0","really_wrong":true,"error_type_ok":true,"note":"ました needs the ます-stem."}
+{"id":"t94149#n2-kaneru~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"かねない reverses the intended \"cannot\"."}
+{"id":"t175488#n2-te-hajimete~drop:0","really_wrong":true,"error_type_ok":true,"note":"て-form is missing て before はじめて."}
+{"id":"t13146833#n2-wo-tsuujite~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"通って (pass) used for 通して (through)."}
+{"id":"t10680312#n5-ga-arimasu-imasu~lookalike:0","really_wrong":false,"error_type_ok":false,"note":"子供がある (have a child) is acceptable; old-fashioned."}
+{"id":"t93718#n2-bakari-ka~connection:1","really_wrong":true,"error_type_ok":true,"note":"ばかりでなく needs plain form without だ."}
+{"id":"t9086360#n5-masu~drop:1","really_wrong":true,"error_type_ok":true,"note":"帰る/入る is a う-verb: り is missing."}
+{"id":"t102390#n2-bakari-ka~connection:2","really_wrong":true,"error_type_ok":true,"note":"ばかりでなく needs plain form without だ."}
+{"id":"t234311#n5-de-place~particle:0","really_wrong":false,"error_type_ok":false,"note":"あとに is fine; also time, not place of action."}
+{"id":"t11029815#n2-nomi~connection:1","really_wrong":true,"error_type_ok":true,"note":"のみ needs noun or dictionary form, no だ."}
+{"id":"k-n5-naru-5~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"い-adjective takes く, not いに."}
+{"id":"t74485#n2-nomi~connection:0","really_wrong":true,"error_type_ok":true,"note":"のみ needs noun or dictionary form, no だ."}
+{"id":"t87093#n2-bakari-ka~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"ばかり alone cannot mean \"not only\"."}
+{"id":"t13795157#n2-te-koso~drop:0","really_wrong":true,"error_type_ok":true,"note":"て is missing before こそ."}
+{"id":"t11518042#n5-naru~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"い-adjective takes く, not いに."}
+{"id":"t2962061#n5-deshita~connection:0","really_wrong":true,"error_type_ok":true,"note":"No だ/な before でした."}
+{"id":"t188156#n5-n-desu~connection:0","really_wrong":true,"error_type_ok":true,"note":"のです follows plain form, not ます."}
+{"id":"k-n5-ta-form-2~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"Wrong た-form conjugation."}
+{"id":"t185758#n5-naru~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: adverbial に, not になる."}
+{"id":"t170610#n5-masen~connection:0","really_wrong":true,"error_type_ok":true,"note":"ません needs the ます-stem; adjectives use くありません."}
+{"id":"t11014989#n2-ni-kagirazu~lookalike:0","really_wrong":false,"error_type_ok":false,"note":"に限り \"only in summer break\" reads naturally."}
+{"id":"t190552#n2-kanenai~connection:0","really_wrong":true,"error_type_ok":true,"note":"かねない needs the ます-stem, not ない-form."}
+{"id":"k-n5-naru-1~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"い-adjective takes く, not いに."}
+{"id":"t144166#n2-ni-motozuite~connection:0","really_wrong":true,"error_type_ok":true,"note":"No だ before に基づく/に沿って."}
+{"id":"t8847686#n5-desu~connection:2","really_wrong":true,"error_type_ok":true,"note":"です follows noun/adjective directly, no だ/な/く."}
+{"id":"t91499#n5-naru~connection:0","really_wrong":false,"error_type_ok":false,"note":"Unbroken, fine sentence; also not the なる point."}
+{"id":"t235586#n2-te-hajimete~drop:1","really_wrong":true,"error_type_ok":true,"note":"て-form is missing て before はじめて."}
+{"id":"t11571575#n5-ga-arimasu-imasu~lookalike:1","really_wrong":false,"error_type_ok":false,"note":"A car with a driver can take います."}
+{"id":"t11211792#n5-dochira~particle:0","really_wrong":false,"error_type_ok":false,"note":"Grammatical: どっちの部屋 \"which room\"."}
+{"id":"k-n2-kara-koso-1~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"のでこそ does not exist; needs からこそ."}
+{"id":"t206607#n2-te-hajimete~drop:3","really_wrong":true,"error_type_ok":true,"note":"て-form is missing て before はじめて."}
+{"id":"t3169521#n5-te-form-u-tsu-ru~drop:3","really_wrong":true,"error_type_ok":true,"note":"Verb needs って in the て-form."}
+{"id":"t2227528#n5-da~register:0","really_wrong":true,"error_type_ok":false,"note":"です cannot follow だ: connection, not register."}
+{"id":"t114188#n2-ni-mo-kakawarazu~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"\"Despite\" needs にもかかわらず, with も."}
+{"id":"t164353#n5-masen~drop:1","really_wrong":true,"error_type_ok":true,"note":"入る is a う-verb: り is missing."}
+{"id":"t9735032#n2-nomi~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: possessive の + みたい, not のみ."}
+{"id":"t9206199#n5-naru~drop:2","really_wrong":true,"error_type_ok":true,"note":"に is missing before なる."}
+{"id":"k-n5-ga-arimasu-imasu-5~particle:0","really_wrong":true,"error_type_ok":true,"note":"Existence takes が, not を."}
+{"id":"t235187#n5-masenka~connection:0","really_wrong":true,"error_type_ok":true,"note":"ませんか needs the ます-stem."}
+{"id":"t184753#n2-te-hajimete~drop:3","really_wrong":true,"error_type_ok":true,"note":"て-form is missing て before はじめて."}
+{"id":"t9159324#n5-ga-arimasu-imasu~lookalike:0","really_wrong":false,"error_type_ok":false,"note":"子供がある (have children) is acceptable; old-fashioned."}
+{"id":"t235267#n2-te-hajimete~drop:0","really_wrong":true,"error_type_ok":true,"note":"て-form is missing て before はじめて."}
+{"id":"t173821#n2-de-arou~connection:1","really_wrong":true,"error_type_ok":false,"note":"Concessive であろうと pattern, not であろう guess."}
+{"id":"t1779325#n5-ga-arimasu-imasu~lookalike:1","really_wrong":true,"error_type_ok":false,"note":"Loose match: experience たことがある, not existence."}
+{"id":"t993878#n2-ni-kagirazu~connection:0","really_wrong":true,"error_type_ok":true,"note":"No だ before に限る."}
+{"id":"t11001481#n2-de-arou~connection:0","really_wrong":true,"error_type_ok":false,"note":"Volitional であろうとする, not であろう guess."}
+{"id":"k-n5-ta-form-3~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Wrong た-form conjugation."}
+{"id":"k-n2-kara-koso-3~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"のでこそ does not exist; needs からこそ."}
+{"id":"t7903928#n5-dochira~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Two options need どちら, not どれ."}
+{"id":"t223500#n5-da~register:0","really_wrong":true,"error_type_ok":false,"note":"です cannot follow だ: connection, not register."}
+{"id":"t118960#n5-ta-koto-ga-aru~particle:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: 変わったことがある is not experience."}
+{"id":"k-n2-bakari-ka-3~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"ばかり alone cannot mean \"not only\"."}
+{"id":"t214892#n5-ta-hou-ga-ii~connection:0","really_wrong":true,"error_type_ok":true,"note":"Advice ほうがいい needs the た-form."}
+{"id":"t92383#n5-ta-koto-ga-aru~connection:0","really_wrong":true,"error_type_ok":true,"note":"Experience ことがある needs the た-form."}
+{"id":"t108856#n2-bakari-ka~connection:0","really_wrong":true,"error_type_ok":true,"note":"ばかりでなく needs plain form without だ."}
+{"id":"k-n2-kara-koso-4~connection:1","really_wrong":true,"error_type_ok":true,"note":"からこそ needs a full plain form."}
+{"id":"t6151626#n5-naru~lookalike:2","really_wrong":true,"error_type_ok":true,"note":"い-adjective takes く, not いに."}
+{"id":"t2213874#n5-naide-kudasai~connection:0","really_wrong":true,"error_type_ok":true,"note":"ないで needs the ない-stem."}
+{"id":"t125644#n2-ni-motozuite~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"にとって (for) used instead of に沿って/基づいて."}
+{"id":"t122977#n2-nomi~connection:0","really_wrong":true,"error_type_ok":true,"note":"のみ needs noun or dictionary form, no だ."}
+{"id":"t146204#n5-desu~connection:2","really_wrong":true,"error_type_ok":true,"note":"です follows noun/adjective directly, no だ/な/く."}
+{"id":"t1165082#n5-masen~register:0","really_wrong":true,"error_type_ok":false,"note":"だ cannot follow です/ます: connection, not register."}
+{"id":"k-n5-o-kudasai-5~particle:0","really_wrong":true,"error_type_ok":true,"note":"ください takes を, not が."}
+{"id":"t11865345#n5-ta-form~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"Wrong た-form conjugation."}
+{"id":"t190229#n2-kaneru~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"かねない reverses the intended \"cannot\"."}
+{"id":"k-n2-te-naranai-4~lookalike:0","really_wrong":true,"error_type_ok":true,"note":"てはならない means \"must not\"."}
+{"id":"t107978#n2-ni-kakete-wa~connection:0","really_wrong":true,"error_type_ok":true,"note":"No だ before にかけては."}
+{"id":"t138623#n5-naru~connection:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: adverbial 完全に, not になる."}
+{"id":"t178124#n2-kaneru~connection:0","really_wrong":true,"error_type_ok":true,"note":"かねる needs the ます-stem."}
+{"id":"t167722#n2-ni-mo-kakawarazu~connection:1","really_wrong":true,"error_type_ok":true,"note":"にもかかわらず needs plain form, no だ or て."}
+{"id":"t91611#n5-de-means~particle:0","really_wrong":true,"error_type_ok":false,"note":"Loose match: で marks scope, not means."}
+{"id":"t1041350#n5-masen~connection:0","really_wrong":true,"error_type_ok":true,"note":"ません needs the ます-stem; adjectives use くありません."}
+{"id":"t203623#n2-nomi~connection:1","really_wrong":true,"error_type_ok":true,"note":"のみ needs noun or dictionary form, no だ."}
+{"id":"t161982#n5-masen~register:0","really_wrong":true,"error_type_ok":false,"note":"だ cannot follow です/ます: connection, not register."}
+{"id":"k-n2-tsuide-ni-3~particle:0","really_wrong":true,"error_type_ok":true,"note":"Noun needs の before ついでに."}
+{"id":"k-n2-tsuide-ni-2~particle:0","really_wrong":true,"error_type_ok":true,"note":"Noun needs の before ついでに."}
+{"id":"t173818#n2-de-arou~register:0","really_wrong":true,"error_type_ok":false,"note":"Concessive であろうと, not guess; register clash is elsewhere."}
+{"id":"t3459057#n2-te-naranai~lookalike:1","really_wrong":true,"error_type_ok":true,"note":"てはならない means \"must not\"."}

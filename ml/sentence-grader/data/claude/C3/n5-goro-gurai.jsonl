@@ -1,0 +1,13 @@
+{"text": "毎朝六時ごろちょうどに起きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Around conflicts with exactly."}
+{"text": "駅から家まで正確に二十分ぐらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "About conflicts with exactly."}
+{"text": "私の誕生日は五月十日ごろです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own birthday is exact, not approximate."}
+{"text": "電車は八時ぴったりぐらいに来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Approximate ぐらい conflicts with ぴったり."}
+{"text": "試験は絶対に九時ごろから始まります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Absolutely conflicts with approximate time."}
+{"text": "社長のスピーチは二十分きっかりくらい続きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Exactly conflicts with about."}
+{"text": "私は一日に息を一万回ぐらいします。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody counts breaths like this."}
+{"text": "兄の友だちの先生の車は千円ぐらいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd price for a car."}
+{"text": "東京から大阪まで、歩いて十分くらいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd walking time."}
+{"text": "私は赤ちゃんの時、日本語を三千語ぐらい話しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd for a baby."}
+{"text": "毎日七時ごろ起きいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "起きいます is a broken verb form."}
+{"text": "毎晩十一時ごろ、ねるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ねるます is a broken polite form."}
+{"text": "駅まで十五分ぐらい歩くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歩くました is a broken polite past."}

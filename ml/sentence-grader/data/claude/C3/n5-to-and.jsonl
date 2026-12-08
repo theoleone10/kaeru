@@ -1,0 +1,13 @@
+{"text": "兄と姉がいますが、私は一人っ子です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Lists siblings yet only child."}
+{"text": "パンと卵を買いましたが、何も買いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bought things contradicts bought nothing."}
+{"text": "私は犬と猫が好きですが、猫は好きじゃありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Likes both contradicts not liking cats."}
+{"text": "日本語と英語を話せますが、英語は話せません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Speaks both contradicts cannot speak English."}
+{"text": "月曜日と水曜日に授業がありますが、水曜日は休みです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Class on Wednesday contradicts off day."}
+{"text": "友達と私は、今日は一人でレストランへ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Two people contradict going alone."}
+{"text": "私はりんごとりんごとりんごを買いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Listing the same item thrice."}
+{"text": "昨日、私は山と海と空と雲を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd list of things eaten."}
+{"text": "テーブルの上に、お皿と机と電気とテーブルがあります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd list including the table itself."}
+{"text": "田中さんと田中さんは、昨日、公園へ行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Same person listed twice."}
+{"text": "兄と姉がいるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いるません is broken."}
+{"text": "かばんの中に、ノートと辞書が入ているです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "入ているです is broken."}
+{"text": "机の上に、ノートと辞書が入ているます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "入ているます is broken."}

@@ -1,0 +1,19 @@
+{"text":"その箱がどうやって開けたの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses subject particle が instead of object marker を with 開けた.","source_text":"その箱、どうやって開けたの？"}
+{"text":"その箱、どうやって開けったの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past form 開けった for ichidan verb 開ける; should be 開けた.","source_text":"その箱、どうやって開けたの？"}
+{"text":"いい顔をなってきたね。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に before intransitive verb なる.","source_text":"いい顔になってきたね。"}
+{"text":"いい顔になってきたですね。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot attach です directly to past verb きた; use きましたね.","source_text":"いい顔になってきたね。"}
+{"text":"月収っていくらでございますか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes colloquial topic marker って with hyper-formal でございますか.","source_text":"月収っていくら？"}
+{"text":"月収っていくつ？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Uses いくつ (how many or age) instead of いくら for income.","source_text":"月収っていくら？"}
+{"text":"団地も昔を変わっていなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of と with intransitive verb 変わる.","source_text":"団地も昔と変わっていなかった。"}
+{"text":"団地も昔と変わっていないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past form いないだった; negative い-stem must become いなかった.","source_text":"団地も昔と変わっていなかった。"}
+{"text":"貧しい身なりをしているからといって人を軽蔑するべきだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"からといって requires a negative or prohibitive conclusion, not affirmative べきだ.","source_text":"貧しい身なりをしているからといって人を軽蔑するな。"}
+{"text":"貧しい身なりをしていますからといって人を軽蔑するな。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite しています with blunt negative imperative 軽蔑するな.","source_text":"貧しい身なりをしているからといって人を軽蔑するな。"}
+{"text":"トムはキャンプを行ってるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the destination of 行く.","source_text":"トムはキャンプに行ってるよ。"}
+{"text":"トムはキャンプに行くことをしてるよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 行くことをしてる is unnatural; natives say 行ってる.","source_text":"トムはキャンプに行ってるよ。"}
+{"text":"トムを謝ってみたの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the person apologized to.","source_text":"トムには謝ってみたの？"}
+{"text":"たとえ雨が降っても、午後は晴れるつもりだよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses intention つもり with weather verb 晴れる where はず is needed.","source_text":"たとえ雨が降っても、ハイキングに行くつもりだよ。"}
+{"text":"たとえ雨が降っても、ハイキングに行きますつもりだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches つもり to polite 行きます instead of plain verb 行く.","source_text":"たとえ雨が降っても、ハイキングに行くつもりだよ。"}
+{"text":"この手紙を書いたのってどなたでございますか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual のって with ultra-formal honorific どなたでございますか.","source_text":"この手紙を書いたのって誰なの？"}
+{"text":"この手紙を書いたのって誰だの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses だの instead of なの after noun 誰 before explanatory の.","source_text":"この手紙を書いたのって誰なの？"}
+{"text":"彼はひどい困っている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses adjective ひどい instead of adverb ひどく before verb 困っている.","source_text":"彼はひどく困っている。"}
+{"text":"彼は大きい程度で困っている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal phrasing 大きい程度で is unnatural; natives say ひどく or とても.","source_text":"彼はひどく困っている。"}

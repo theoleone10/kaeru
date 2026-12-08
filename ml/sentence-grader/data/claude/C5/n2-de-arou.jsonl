@@ -1,0 +1,10 @@
+{"text":"彼女は決してヨーロッパを訪ねるまたの機会を所有しないであろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"機会を所有する is an unnatural collocation; natives say 機会がない.","source_text":"彼女には決してヨーロッパを訪ねるまたの機会はないであろう。"}
+{"text":"私は来年、ぜひヨーロッパを訪ねるであろう。","label":"incorrect","error_type":"meaning","register":"written","note":"Conjectural であろう clashes with first-person volition and ぜひ.","source_text":"彼女には決してヨーロッパを訪ねるまたの機会はないであろう。"}
+{"text":"申し訳ありませんが、会期はまた延長されるであろう。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 申し訳ありませんが with formal plain であろう.","source_text":"会期は又延長されるであろう。"}
+{"text":"この告訴が彼の国外退去をつながることはおそらくないであろう。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive verb つながる.","source_text":"この告訴を彼の国外退去につながることはおそらくないであろう。"}
+{"text":"あなたの助けをなかったら、我々は仕事を間に合わせられなかったであろう。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が before negative existential なかったら.","source_text":"あなたの助けがなかったら、我々は仕事を間に合わせられなかったであろう。"}
+{"text":"君の助けがなかったら、僕たちマジで仕事を間に合わせられなかったであろう。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes casual speech and マジで with formal written であろう.","source_text":"あなたの助けがなかったら、我々は仕事を間に合わせられなかったであろう。"}
+{"text":"今度はそれを持ち上げる度胸はとうていあるであろう。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Adverb とうてい requires a negative predicate, not affirmative ある.","source_text":"今度はそれを持ち上げる度胸はとうていないであろう。"}
+{"text":"私は今、それを持ち上げたいであろう。","label":"incorrect","error_type":"meaning","register":"written","note":"Conjectural であろう cannot be used with first-person present desire 私は今〜たい.","source_text":"今度はそれを持ち上げる度胸はとうていないであろう。"}
+{"text":"私の兄が私を助けってくれなかったら、私は溺れ死んでいたであろう。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"助けって is an invalid て-form of 助ける; should be 助けて.","source_text":"私の兄の助けがなかったら、私は溺れ死んでいたであろう。"}
+{"text":"私の兄の助けを持たなかったら、私は溺れ死んでいたであろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal translation 助けを持たなかったら is unnatural; natives say 助けがなかったら.","source_text":"私の兄の助けがなかったら、私は溺れ死んでいたであろう。"}

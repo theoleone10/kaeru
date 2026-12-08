@@ -1,0 +1,16 @@
+{"text":"冬になると手袋やマフラーの二つだけが欠かせない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses non-exhaustive や with an exact count of two where と is required.","source_text":"冬になると手袋やマフラーが欠かせない。"}
+{"text":"冬でなると手袋やマフラーが欠かせない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に with the change-of-state verb なる.","source_text":"冬になると手袋やマフラーが欠かせない。"}
+{"text":"いや、数学や英語など、この二科目だけ頑張ればできるよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"や〜など implies an open list, contradicting この二科目だけ.","source_text":"いや、頑張ればできるよ。"}
+{"text":"掃除や片付けなどは、言わられたとおりにやりなさい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言わられた is an invalid passive form of 言う; should be 言われた.","source_text":"言われたとおりにやりなさい。"}
+{"text":"ニワトリやアヒルに餌がやりに行かなければいけません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object 餌.","source_text":"ニワトリに餌をやりに行かなければいけません。"}
+{"text":"ニワトリやアヒルに餌をやりに行かないければいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行かないければ is an invalid conjugation; should be 行かなければ.","source_text":"ニワトリに餌をやりに行かなければいけません。"}
+{"text":"料理やお菓子作りなどを、同じ道でもう一度やってみるよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 同じ道で literally translates 'same way' instead of 同じやり方で.","source_text":"もう一度やってみるよ。"}
+{"text":"やり方はこの方法やあの方法など、二つしかないと思ってた。","label":"incorrect","error_type":"meaning","register":"casual","note":"や〜など indicates a partial list, contradicting 二つしかない.","source_text":"このやり方で良いと思ってた。"}
+{"text":"料理や掃除などのやり方は、正しさを持っていると思ってた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 正しい or 良い instead of 正しさを持っている.","source_text":"このやり方で良いと思ってた。"}
+{"text":"この部屋に宿題や勉強などを今すぐやってもいいですか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the action location この部屋.","source_text":"今すぐやってもいいですか？"}
+{"text":"宿題や勉強などを今すぐ始めってもいいですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"始めっても is an invalid て-form of 始める; should be 始めても.","source_text":"今すぐやってもいいですか？"}
+{"text":"お酒やたばこなど、医者に止められていることがたびたびやってしまう。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of やってしまう.","source_text":"医者に止められていることをたびたびやってしまう。"}
+{"text":"お酒やたばこなど、医者に止められていることをたびたびやってしまいた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"やってしまいた is an invalid past form; should be やってしまった.","source_text":"医者に止められていることをたびたびやってしまう。"}
+{"text":"掃除や片付けなどは、言われたとおりにやりますから、お前も早くやりなさい。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite やります with rude お前 and commanding やりなさい.","source_text":"言われたとおりにやりなさい。"}
+{"text":"私や他の女の子の二人だけで話してたら、彼女、やきもち焼くだろうね。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses non-exhaustive や for an exact pair where と is required.","source_text":"彼女、やきもち焼くだろうね。"}
+{"text":"他の女の子と映画や食事に行きましたら、彼女、やきもち焼くだろうね。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 行きましたら with casual 彼女、やきもち焼くだろうね.","source_text":"彼女、やきもち焼くだろうね。"}

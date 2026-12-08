@@ -1,0 +1,13 @@
+{"text":"先生、この本を貸してちょうだい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Casual ちょうだい to a teacher is wrong."}
+{"text":"社長、書類に名前を書いてちょうだい。","label":"incorrect","error_type":"meaning","register":"casual","note":"ちょうだい to a company president is inappropriate."}
+{"text":"お客様、少し待ってちょうだい。","label":"incorrect","error_type":"meaning","register":"casual","note":"A clerk cannot say ちょうだい to a customer."}
+{"text":"昨日、窓を開けてちょうだい。","label":"incorrect","error_type":"meaning","register":"casual","note":"A request cannot refer to yesterday."}
+{"text":"先週、荷物を運んでちょうだいね。","label":"incorrect","error_type":"meaning","register":"casual","note":"A request cannot refer to last week."}
+{"text":"私があなたの宿題を手伝ってちょうだい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker would be requesting from themself."}
+{"text":"私の兄の友だちの妹の先生の奥さん、塩をちょうだい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"空を飛んでちょうだい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd request."}
+{"text":"地球を止めてちょうだい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd request."}
+{"text":"机、宿題をしてちょうだい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Asking a desk to do homework."}
+{"text":"お母さん、この荷物を持ってちょうだい、重いいから。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"重いい is a broken adjective."}
+{"text":"早く食べてちょうだい、学校に遅れるます。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"遅れるます is a broken form."}
+{"text":"あなた、窓を開けてちょうだい、寒いだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"寒いだ is ungrammatical."}

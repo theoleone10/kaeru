@@ -1,0 +1,13 @@
+{"text": "この部屋は冷蔵庫のように、とても暑いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A fridge is cold; the comparison contradicts 暑い."}
+{"text": "彼は雪のように、真っ黒な髪です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Snow is white; のように compares the wrong quality."}
+{"text": "あの犬は石のように、速く走ります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stones don't run fast; the simile makes no sense."}
+{"text": "このスープは氷のように、とても熱いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Ice is cold; the like-comparison is backwards."}
+{"text": "彼女は天使のように、いつも私に意地悪をします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An angel simile can't describe being mean."}
+{"text": "私は今、水を飲んでいるようです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ようだ is a judgement from evidence, not your own action."}
+{"text": "私の顔は私の顔のようです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Comparing something to itself; nobody says this."}
+{"text": "その猫は猫のように鳴きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautological simile; nobody says this."}
+{"text": "あなたは私の母のような母です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant simile; unnatural."}
+{"text": "この水は水のようです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Water like water; a pointless comparison."}
+{"text": "部屋が少し寒いようですが、窓を閉めるください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "閉めるください is wrong; should be 閉めてください."}
+{"text": "子どものように、大きな声で笑うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "笑うます is broken; should be 笑います."}
+{"text": "まるで夢のようで、びっくりするました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するました is broken; should be しました."}

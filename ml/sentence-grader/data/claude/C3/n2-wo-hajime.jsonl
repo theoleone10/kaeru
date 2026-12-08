@@ -1,0 +1,65 @@
+{"text": "私は田中さんをはじめ、ほかの人には誰にも会っていない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "をはじめ implies others in the group; this denies any."}
+{"text": "校長先生をはじめ、生徒が一人だけ式に出た。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "をはじめ needs a wider group beyond the lead example."}
+{"text": "社長をはじめ、会議には誰も出席しなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "をはじめ names the lead of those attending, yet nobody came."}
+{"text": "この店は寿司をはじめ、寿司だけを売っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "をはじめ widens to other items; 'only sushi' contradicts it."}
+{"text": "英語をはじめ、私は日本語しか話せません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "をはじめ implies several languages; 'only Japanese' contradicts."}
+{"text": "富士山をはじめ、日本には山が一つしかない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "をはじめ needs more items; 'only one mountain' contradicts."}
+{"text": "私の弟の友達の犬をはじめ、近所の動物が散歩している。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but a needless chain of possessives."}
+{"text": "空気をはじめ、地球上の全部の物が大好きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but an odd, absurd lead example."}
+{"text": "田中さんをはじめ、田中さんという名前の人が集まった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but circular and odd."}
+{"text": "ご飯をはじめ、毎日の食事で口を使って食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but states something absurdly obvious."}
+{"text": "社長をはじめ、社員全員会議が出席した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "会議が出席 is wrong; need 会議に出席."}
+{"text": "大阪をはじめ、関西の町で食べ物が安いだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "安いだった mixes い-adjective with だった."}
+{"text": "ピアノをはじめ、楽器を全部弾けるできます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "弾けるできます is a doubled potential, broken."}
+{"text": "京都をはじめ、奈良や大阪にも観光客が多い。", "label": "correct", "error_type": null, "register": "written", "note": "Kyoto as lead example of tourist cities."}
+{"text": "校長先生をはじめ、先生方が卒業式に出席した。", "label": "correct", "error_type": null, "register": "written", "note": "Principal leads the teachers attending."}
+{"text": "ラーメンをはじめ、日本の食べ物は海外でも人気です。", "label": "correct", "error_type": null, "register": "polite", "note": "Ramen as the main example."}
+{"text": "母をはじめ、家族みんながこのドラマを見ています。", "label": "correct", "error_type": null, "register": "polite", "note": "Mother first, then the whole family."}
+{"text": "英語をはじめ、フランス語やドイツ語も勉強しています。", "label": "correct", "error_type": null, "register": "polite", "note": "English leads a list of languages."}
+{"text": "首相をはじめ、多くの政治家が式典に参加した。", "label": "correct", "error_type": null, "register": "written", "note": "Prime minister leads many politicians."}
+{"text": "サッカーをはじめ、野球やテニスなど、スポーツは何でも好きだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Soccer leads a list of sports."}
+{"text": "田中さんをはじめ、クラスの友達が助けてくれた。", "label": "correct", "error_type": null, "register": "casual", "note": "Tanaka and other classmates helped."}
+{"text": "富士山をはじめ、日本には美しい山がたくさんある。", "label": "correct", "error_type": null, "register": "written", "note": "Fuji as the best-known of many mountains."}
+{"text": "北海道をはじめ、東北の各地で大雪になった。", "label": "correct", "error_type": null, "register": "written", "note": "Hokkaido leads regions with heavy snow."}
+{"text": "社長をはじめとする役員が、新工場を見学した。", "label": "correct", "error_type": null, "register": "written", "note": "をはじめとする before a noun."}
+{"text": "ハリウッド映画をはじめ、海外の作品をよく見ます。", "label": "correct", "error_type": null, "register": "polite", "note": "Hollywood leads foreign works watched."}
+{"text": "犬をはじめ、猫や鳥などのペットを飼う家が増えている。", "label": "correct", "error_type": null, "register": "written", "note": "Dogs lead a list of pets."}
+{"text": "手洗いをはじめとして、基本的な予防が大切です。", "label": "correct", "error_type": null, "register": "polite", "note": "Handwashing as the main basic measure."}
+{"text": "東京大学をはじめ、全国の大学が研究に協力した。", "label": "correct", "error_type": null, "register": "written", "note": "Top university leads the cooperating ones."}
+{"text": "ピアノをはじめ、楽器なら何でも演奏できる。", "label": "correct", "error_type": null, "register": "casual", "note": "Piano as lead among many instruments."}
+{"text": "彼をはじめ、チームの全員が最後まで走った。", "label": "correct", "error_type": null, "register": "written", "note": "He and the whole team ran to the end."}
+{"text": "中国をはじめ、アジアの国々との貿易が増えている。", "label": "correct", "error_type": null, "register": "written", "note": "China leads Asian trade partners."}
+{"text": "トマトをはじめ、夏の野菜を育てています。", "label": "correct", "error_type": null, "register": "polite", "note": "Tomatoes lead summer vegetables."}
+{"text": "先生をはじめ、学校の人たちに心から感謝しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Teacher first, then everyone at school."}
+{"text": "鈴木選手をはじめ、日本の選手が大活躍した。", "label": "correct", "error_type": null, "register": "written", "note": "Suzuki leads Japanese athletes."}
+{"text": "駅前の店をはじめ、町じゅうの店が休みになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Station shops lead all shops closing."}
+{"text": "ビールをはじめ、お酒は一切飲みません。", "label": "correct", "error_type": null, "register": "polite", "note": "Beer as lead example of alcohol avoided."}
+{"text": "地震に備えて、水をはじめ、食料や電池を用意した。", "label": "correct", "error_type": null, "register": "casual", "note": "Water first among emergency supplies."}
+{"text": "兄をはじめ、親戚の多くが医者をしている。", "label": "correct", "error_type": null, "register": "casual", "note": "Brother leads relatives who are doctors."}
+{"text": "桜をはじめ、春の花が公園いっぱいに咲いている。", "label": "correct", "error_type": null, "register": "written", "note": "Cherry blossoms lead spring flowers."}
+{"text": "アニメをはじめとして、日本の文化は世界に広がっている。", "label": "correct", "error_type": null, "register": "written", "note": "Anime as the leading example of culture."}
+{"text": "国語をはじめ、すべての教科で成績が上がった。", "label": "correct", "error_type": null, "register": "casual", "note": "Japanese leads all improved subjects."}
+{"text": "会長をはじめとして、委員全員が決定に賛成した。", "label": "correct", "error_type": null, "register": "written", "note": "Chairman leads all committee members."}
+{"text": "寿司をはじめ、和食は健康にいいと言われる。", "label": "correct", "error_type": null, "register": "written", "note": "Sushi leads Japanese food as healthy."}
+{"text": "肉をはじめ、野菜や魚の値段も上がっている。", "label": "correct", "error_type": null, "register": "casual", "note": "Meat leads rising food prices."}
+{"text": "米をはじめ、日本では多くの農産物が作られている。", "label": "correct", "error_type": null, "register": "written", "note": "Rice leads Japan's farm products."}
+{"text": "ゴッホをはじめ、多くの画家がこの町で絵を描いた。", "label": "correct", "error_type": null, "register": "written", "note": "Van Gogh leads painters who worked here."}
+{"text": "エアコンをはじめ、省エネ家電がよく売れている。", "label": "correct", "error_type": null, "register": "written", "note": "エアコン is the leading example of energy-saving appliances."}
+{"text": "新幹線をはじめ、多くの電車が台風で止まった。", "label": "correct", "error_type": null, "register": "written", "note": "新幹線 leads the group of trains halted by the typhoon."}
+{"text": "医師をはじめとして、多くの職員が患者を支えている。", "label": "correct", "error_type": null, "register": "written", "note": "をはじめとして highlights doctors as the main group of staff."}
+{"text": "りんごをはじめ、秋の果物が店に並んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "りんご serves as the prime example of autumn fruits."}
+{"text": "パリをはじめ、ヨーロッパの都市を旅行したいです。", "label": "correct", "error_type": null, "register": "polite", "note": "パリ is the top example among European cities to visit."}
+{"text": "監督をはじめ、スタッフ全員で映画を完成させた。", "label": "correct", "error_type": null, "register": "written", "note": "監督 leads the entire crew who completed the film."}
+{"text": "温暖化をはじめ、環境問題の解決が急がれている。", "label": "correct", "error_type": null, "register": "written", "note": "温暖化 is cited first among urgent environmental problems."}
+{"text": "地元住民をはじめ、多くの人が祭りを盛り上げた。", "label": "correct", "error_type": null, "register": "written", "note": "地元住民 represents the main group enlivening the festival."}
+{"text": "小説をはじめ、歴史や科学の本もよく読みます。", "label": "correct", "error_type": null, "register": "polite", "note": "小説 leads the list of book genres the speaker reads."}
+{"text": "コートをはじめ、冬服のセールが始まりました。", "label": "correct", "error_type": null, "register": "polite", "note": "コート is the flagship example of winter clothes on sale."}
+{"text": "クラシックをはじめ、様々な音楽を楽しんでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "クラシック stands as the chief example among music genres."}
+{"text": "茶道をはじめとして、伝統文化に興味があります。", "label": "correct", "error_type": null, "register": "polite", "note": "をはじめとして introduces tea ceremony as a key traditional art."}
+{"text": "パソコンをはじめ、仕事に必要な道具をそろえた。", "label": "correct", "error_type": null, "register": "casual", "note": "パソコン is the main item among necessary work tools."}
+{"text": "パンダをはじめとして、珍しい動物が見られます。", "label": "correct", "error_type": null, "register": "polite", "note": "パンダ is the headline example among rare animals."}
+{"text": "図書館をはじめ、市内の公共施設が新しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "図書館 leads the group of newly renovated public facilities."}
+{"text": "ケーキをはじめ、手作りのお菓子が評判です。", "label": "correct", "error_type": null, "register": "polite", "note": "ケーキ is the signature example among handmade sweets."}
+{"text": "大手企業をはじめとして、多くの会社が支援した。", "label": "correct", "error_type": null, "register": "written", "note": "をはじめとして names major firms first among supporting companies."}
+{"text": "名古屋をはじめとする中部地方で雨が強まった。", "label": "correct", "error_type": null, "register": "written", "note": "をはじめとする modifies 中部地方 with 名古屋 as lead city."}
+{"text": "部長をはじめ、部署の仲間と週末に食事へ行った。", "label": "correct", "error_type": null, "register": "casual", "note": "部長 heads the group of colleagues who dined together."}

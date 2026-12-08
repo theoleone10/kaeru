@@ -1,0 +1,18 @@
+{"text":"彼は今日の午後サッカーをしたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot state a third person's wish directly with たい; needs と思っている or たがっている.","source_text":"彼は今日の午後サッカーをしたいと思っている。"}
+{"text":"彼は今日の午後、公園にサッカーをしたいと思っている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of playing soccer.","source_text":"彼は今日の午後サッカーをしたいと思っている。"}
+{"text":"プールで行きたくない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に or へ for the destination of 行く.","source_text":"プール行きたくない。"}
+{"text":"私は弟に一人でプールに行きたくない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses たくない for wanting someone else not to go where てほしくない is needed.","source_text":"プール行きたくない。"}
+{"text":"よい友達を得たいと思いない者はいません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"思いない is an invalid negative form of 思う; should be 思わない.","source_text":"よい友達を得たいと思わない者はいません。"}
+{"text":"よい友達を得たいと思わない者をいません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of は or が with いません.","source_text":"よい友達を得たいと思わない者はいません。"}
+{"text":"パーティーを行きたくないのですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に or へ for the destination of 行く.","source_text":"パーティーに行きたくないのですか。"}
+{"text":"本日はとても疲れましたから、速攻で寝たい。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal 本日 and polite 疲れました with casual slang 速攻で寝たい.","source_text":"速攻で寝たい。"}
+{"text":"すごく眠いになったから、速攻で寝たい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"眠いになった is ungrammatical; い-adjectives take く before なる (眠くなった).","source_text":"速攻で寝たい。"}
+{"text":"スキーブーツを買うことをしたい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but awkwardly wordy; natives simply say スキーブーツを買いたい.","source_text":"スキーブーツを買いたい。"}
+{"text":"安いなスキーブーツを買いたい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"安いな is ungrammatical; い-adjectives modify nouns directly without な.","source_text":"スキーブーツを買いたい。"}
+{"text":"ヨーロッパの言語が全部できたいんだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses たい with non-volitional できる where できるようになりたい is required.","source_text":"ヨーロッパの言語を全部覚えたいんだ。"}
+{"text":"ヨーロッパの言語を全部覚えたいんだが、時間がないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ないだった is an invalid past form; should be なかった.","source_text":"ヨーロッパの言語を全部覚えたいんだ。"}
+{"text":"またいつか先生をお会いしたいものです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for the person met with お会いする.","source_text":"またいつかお会いしたいものです。"}
+{"text":"またいつかお会いしたいものですが、今めっちゃ忙しいんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes humble polite お会いしたいものです with casual slang めっちゃ忙しいんだ.","source_text":"またいつかお会いしたいものです。"}
+{"text":"私は彼がとても嫌いくて、絶対に会いたくありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"嫌いくて is ungrammatical; 嫌い is a な-adjective and takes で.","source_text":"私は彼に絶対に会いたくありません。"}
+{"text":"彼女は彼に絶対に会いたくありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot state a third person's wish directly with たくない; needs たがっていない.","source_text":"私は彼に絶対に会いたくありません。"}
+{"text":"私はパーティーに行きたくないのですが、友達が来るから行くんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite のですが with casual 行くんだ in one sentence.","source_text":"パーティーに行きたくないのですか。"}

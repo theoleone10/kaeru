@@ -1,0 +1,4 @@
+{"text":"部長がいらっしゃいましたので、そろそろ始めた方がよかろう。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite honorific いらっしゃいましたので with archaic, authoritative よかろう.","source_text":"君が来たのだから、始めた方がよかろう。"}
+{"text":"君が来たのだから、準備に始めた方がよかろう。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を with the transitive verb 始める.","source_text":"君が来たのだから、始めた方がよかろう。"}
+{"text":"彼なしで始めた結果、うまくいって本当によかろう。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses non-past conjectural よかろう for a known past outcome instead of よかった.","source_text":"彼なしで始めてもよかろう。"}
+{"text":"彼を待ちずに始めてもよかろう。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"待ちずに is an invalid ずに-form; should be 待たずに.","source_text":"彼なしで始めてもよかろう。"}

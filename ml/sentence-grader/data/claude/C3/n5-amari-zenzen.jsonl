@@ -1,0 +1,13 @@
+{"text": "ピアノが全然上手じゃありませんが、プロの先生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not good at all contradicts being a pro."}
+{"text": "毎日食べているのに、すしは全然食べません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Eats daily contradicts not eating at all."}
+{"text": "宿題は全然終わりませんでしたから、全部できました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not finished at all contradicts all done."}
+{"text": "この本は全部読んだので、あまり読みませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Read it all contradicts not reading much."}
+{"text": "毎朝ジョギングをするので、運動は全然しません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Daily jogging contradicts no exercise at all."}
+{"text": "私は犬が大好きなので、犬があまり好きじゃないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Loves dogs contradicts not liking them much."}
+{"text": "私の父は私の母の妹の友だちの店にあまり行きません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "私は全然人間ではありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd statement no one would make."}
+{"text": "私は全然自分の名前を知りません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: not knowing own name at all."}
+{"text": "私はあまり息をしません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation for あまり."}
+{"text": "わたしは友だちと日本語を話しるが、全然上手じゃないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話しる is a broken verb form."}
+{"text": "昨日、学校へ行きて、全然勉強しませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is not a て form."}
+{"text": "このカレーは全然辛くないから、食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken polite form."}

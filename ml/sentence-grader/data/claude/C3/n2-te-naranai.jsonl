@@ -1,0 +1,13 @@
+{"text": "健康のために、毎朝公園を走ってならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Running is deliberate, not an uncontrollable feeling."}
+{"text": "昨日から図書館で本を読んでならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reading is deliberate, not a feeling."}
+{"text": "全く興味がないので、結果が気になってならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No interest contradicts being terribly curious."}
+{"text": "第一希望の大学に受かって、悔しくてなりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Passing doesn't cause bitter regret."}
+{"text": "宝くじで一億円当たって、残念でならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Winning doesn't cause disappointment."}
+{"text": "昨夜はぐっすり眠れたので、眠くてならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Sleeping well is no reason for sleepiness."}
+{"text": "母の友達の姉の息子の犬の病気が心配でならない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "目の前の椅子に背中があることが不思議でならない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd thing to wonder about."}
+{"text": "私の心の中の気持ちが、悲しい気持ちで悲しくてならない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Heavily redundant; nobody talks like this."}
+{"text": "パンの耳に耳がないことが悔しくてならない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd reason for frustration."}
+{"text": "息子が夜遅く帰るなので、心配でならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "帰るなので should be 帰るので."}
+{"text": "大好きな祖父が亡くなるて、悲しくてならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "亡くなるて should be 亡くなって."}
+{"text": "友達が遠くへ引っ越しるので、寂しくてならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "引っ越しる should be 引っ越す."}

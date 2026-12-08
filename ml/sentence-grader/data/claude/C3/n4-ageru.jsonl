@@ -1,0 +1,13 @@
+{"text":"兄は私に自転車をあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"あげる cannot give to me; くれる is needed."}
+{"text":"母は私にお小遣いをあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Giving to the speaker needs くれる."}
+{"text":"田中さんは私に傘をあげた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Receiver is me, so あげる is wrong."}
+{"text":"友だちが私に新しいペンをあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Receiver is the speaker; くれる needed."}
+{"text":"私に宿題を教えてあげてください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Requesting a favor for me needs くれる."}
+{"text":"私は毎日、自分の足に靴をあげます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Giving shoes to your own feet is odd; natives say 履く."}
+{"text":"私は毎朝、窓に朝ごはんをあげます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Giving breakfast to a window is absurd."}
+{"text":"私は雨に傘をあげた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Giving an umbrella to the rain is absurd."}
+{"text":"私は電車に切符をあげました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Giving a ticket to a train is absurd."}
+{"text":"私は妹にお菓子をあげましたが、妹はたべるない。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"たべるない is a broken negative; target fine."}
+{"text":"私は友だちに花をあげました、友だちはとてもうれしいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"うれしいでした is broken; target fine."}
+{"text":"私は犬に毎日ごはんをあげて、さんぽにいくる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いくる is broken; target fine."}
+{"text":"祖母は私に着物をあげました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Receiver is the speaker; くれる needed."}

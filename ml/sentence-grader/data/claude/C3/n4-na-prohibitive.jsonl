@@ -1,0 +1,13 @@
+{"text": "昨日、ここに入るな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Prohibition cannot refer to yesterday."}
+{"text": "先週、薬を飲むな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Prohibition cannot refer to the past."}
+{"text": "去年、嘘をつくな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a prohibition."}
+{"text": "おととい、ここで泣くな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a prohibition."}
+{"text": "先月、友達に会うな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a prohibition."}
+{"text": "昨夜、そんなに食べるな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with a prohibition."}
+{"text": "石、歩くな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Telling a stone not to walk is absurd."}
+{"text": "魚、水に入るな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd command."}
+{"text": "雲、空を飛ぶな！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd command."}
+{"text": "宿題の前に、息をするな。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd command."}
+{"text": "ここで走るて、遊ぶな！", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "走るて is a broken て form."}
+{"text": "そんなに食べるな、おなかが痛いくなる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "痛いくなる is a broken form."}
+{"text": "先生にもんくを言うな、あした学校へ行きた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きた is a broken past."}

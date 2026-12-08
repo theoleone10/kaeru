@@ -1,0 +1,11 @@
+{"text":"この賞ってさ、マジでみんなのおかげにほかならないよな。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes formal にほかならない with casual slang like ってさ and マジで.","source_text":"この賞は、皆様のご支援の賜物にほかなりません。"}
+{"text":"この賞の賞金は、たった一万円にほかなりません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses にほかならない to downplay an amount where に過ぎない is required.","source_text":"この賞は、皆様のご支援の賜物にほかなりません。"}
+{"text":"彼が来なかったのは、もしかすると病気だったからにほかならない。","label":"incorrect","error_type":"meaning","register":"written","note":"にほかならない asserts certainty and contradicts the uncertainty of もしかすると.","source_text":"彼が来なかったのは、病気だったからにほかならない。"}
+{"text":"彼が式を参加しなかったのは、病気だったからにほかならない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive verb 参加する.","source_text":"彼が来なかったのは、病気だったからにほかならない。"}
+{"text":"高い評価を得ったのは、誠実な対応にほかなりません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"得った is an invalid past form of 得る; should be 得た.","source_text":"高い評価を得たのは、誠実な対応にほかなりません。"}
+{"text":"高い評価を得たのは、誠実な対応にほかなりませんが、運もよかったんだよね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite にほかなりません with casual んだよね in one sentence.","source_text":"高い評価を得たのは、誠実な対応にほかなりません。"}
+{"text":"この絵は、画家の心臓の中の気持ちそのものにほかならない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkwardly translates 'heart' as anatomical 心臓 instead of 心.","source_text":"この絵は、画家の人生そのものにほかならない。"}
+{"text":"店が人気なのは、味を良いからにほかならない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が as the subject marker for 良い.","source_text":"店が人気なのは、味が良いからにほかならない。"}
+{"text":"店が人気なのは、料理が美味しいくて安いからにほかならない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"美味しいくて is an invalid て-form; should be 美味しくて.","source_text":"店が人気なのは、味が良いからにほかならない。"}
+{"text":"注意をあげないのは、責任を放棄することにほかならない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkwardly uses 注意をあげる for 'give a warning' instead of 注意をする.","source_text":"注意をしないのは、責任を放棄することにほかならない。"}
+{"text":"彼に注意をした回数は、まだたった一回にほかならない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses にほかならない to downplay a small count where に過ぎない is needed.","source_text":"注意をしないのは、責任を放棄することにほかならない。"}

@@ -1,0 +1,13 @@
+{"text": "部長は今日、早く帰らせていただきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble させていただく is for your own action, not a superior's."}
+{"text": "社長は昨日、新しい工場を見させていただきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form cannot describe the president's action."}
+{"text": "お客様は料理を食べさせていただきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form wrongly used for the guest's action."}
+{"text": "犬は庭で元気に走らせていただきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A dog is not humbly given permission; wrong subject."}
+{"text": "母は毎朝、駅まで歩かせていただきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble form is wrong for your own family member's action."}
+{"text": "先生は明日、会議で発表させていただきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble 'I humbly will' cannot be for the teacher."}
+{"text": "私は毎朝、歯を磨かせていただきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Brushing teeth needs no permission; stiff and odd."}
+{"text": "家族に、お風呂に入らせていただきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Overly humble for a family setting."}
+{"text": "私は毎日、息をさせていただいています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: breathing needs no permission."}
+{"text": "私は夜、目を閉じて寝させていただきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly humble for an obvious private act."}
+{"text": "明日は早く帰らせてもらますが、よろしいですか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "もらます is a broken polite form."}
+{"text": "この写真を使わせていただきす。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いただきす is a broken polite form."}
+{"text": "資料を見ささせていただきます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見ささせる is a broken causative of 見る."}

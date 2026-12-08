@@ -1,0 +1,20 @@
+{"text":"私は全然何かを見ませんでした。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 何か with 全然 and negative where 何も is required.","source_text":"私は何かを見たと思いました。"}
+{"text":"私は何かを見たと思うました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ました to dictionary form 思う; should be 思いました.","source_text":"私は何かを見たと思いました。"}
+{"text":"何かしらの代替案をありますか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を with あります instead of は or が.","source_text":"何かしらの代替案はありますか？"}
+{"text":"何かしらの代替案はあるですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to verb ある; should be ありますか.","source_text":"何かしらの代替案はありますか？"}
+{"text":"いつかはわかりませんが、そのうち起こるよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite わかりませんが with casual plain form 起こるよ.","source_text":"いつかはわからないけど、そのうち起こるよ。"}
+{"text":"いつかはわかりないけど、そのうち起こるよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid negative わかりない; godan verb わかる conjugates to わからない.","source_text":"いつかはわからないけど、そのうち起こるよ。"}
+{"text":"いつか僕の文章も明日の朝九時に人工知能が読んでくれるのかな？","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts indefinite いつか with a specific time 明日の朝九時に.","source_text":"いつか僕の文章も人工知能が読んでくれるのかな？"}
+{"text":"いつか僕の文章が人工知能が読んでくれるのかな？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を or も for the object of 読む.","source_text":"いつか僕の文章も人工知能が読んでくれるのかな？"}
+{"text":"これを何か分かんないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が for the subject これ of 分かる.","source_text":"これが何か分かんないよ。"}
+{"text":"これが何か分かるないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid negative 分かるない; should be 分からない or casual 分かんない.","source_text":"これが何か分かんないよ。"}
+{"text":"トムの誕生日ってどこか知ってる？","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses どこか (where) for a birthday instead of いつか (when).","source_text":"トムのお家ってどこか知ってる？"}
+{"text":"トムのお家はどこか知ってるですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to plain verb 知ってる; needs 知っていますか.","source_text":"トムのお家ってどこか知ってる？"}
+{"text":"今日はまだ何か食べていません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 何か with negative まだ〜ていません where 何も is needed.","source_text":"何か食べに行きましょう。"}
+{"text":"何か食べ物を体に入れに行きましょう。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but unnatural wording; natives say 何か食べに行きましょう.","source_text":"何か食べに行きましょう。"}
+{"text":"彼を以前どこかで会った記憶がある。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with 会う; should be 彼に会った.","source_text":"彼に以前どこかで会った記憶がある。"}
+{"text":"彼に以前どこかで会いました記憶がある。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses polite 会いました inside a noun-modifying clause; needs plain 会った.","source_text":"彼に以前どこかで会った記憶がある。"}
+{"text":"あなたは顔色が悪いですが、体の具合がどこか悪いだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual だろ in one sentence.","source_text":"あなたは体の具合がどこか悪いのですか。"}
+{"text":"あなたは体の具合がどこか悪いですのですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses polite 悪いです before のですか; needs plain 悪いのですか.","source_text":"あなたは体の具合がどこか悪いのですか。"}
+{"text":"この紙には何か書かないでください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 何か with negative prohibition where 何も is needed.","source_text":"何か書きなさい。"}
+{"text":"何か紙に書くなさい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches なさい to dictionary form 書く; should be 書きなさい.","source_text":"何か書きなさい。"}

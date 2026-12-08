@@ -1,0 +1,36 @@
+{"text": "部長は明日戻るなり、新しい計画を発表する予定です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be used for future plans or schedules."}
+{"text": "会社に着くなり、すぐ私に連絡してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be followed by a request or command."}
+{"text": "私は食堂へ入るなり、カレーを注文したい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり cannot express the speaker's own desire or intention."}
+{"text": "歌手が舞台に立つなり、観客から大きな拍手が起きた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なり requires the same person as subject of both clauses."}
+{"text": "父は手紙を読むなり、三日後にやっと返事を書いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり means immediately; a three-day delay contradicts it."}
+{"text": "もし姉が財布を拾うなり、交番へ届けるはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot be used for hypothetical conditions with もし."}
+{"text": "上司は封筒を開けるなり、口から大きな音声を出した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 口から音声を出す is unnatural for shouting."}
+{"text": "彼は自分の頭の上の自分の帽子を脱ぐなり、床に投げた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain 自分の頭の上の自分の帽子 is unnatural."}
+{"text": "妹は椅子に座るなり、直ちに昼食の摂取を実行しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff phrasing 昼食の摂取を実行 is unnatural for eating lunch."}
+{"text": "兄はスープを飲むなり、舌の上で熱さを経験した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 舌の上で熱さを経験する is unnatural wording."}
+{"text": "選手はバトンを受けるなり、全速力で前へ走るて行った。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "走るて is a broken て form; なり is used correctly."}
+{"text": "子供はリンゴを噛むなり、とても甘いくて驚きました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "甘いくて is a broken adjective form; なり is fine."}
+{"text": "祖父は荷物を下ろすなり、すぐ隣のソファを座った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "座る takes に, not を; なり is used correctly."}
+{"text": "私は切符を買うなり、ホームへ走りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり cannot describe the speaker's own actions."}
+{"text": "ホテルに着くなり、すぐに海へ泳ぎに行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり cannot be used for future invitations or volition."}
+{"text": "同僚は入社するなり、英語がとても上手だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり requires a sudden action, not a static state."}
+{"text": "学生は授業を終えるなり、すぐ復習するべきだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なり describes a realized event, not general advice with べきだ."}
+{"text": "あなたはいつも目覚ましを消すなり、二度寝しますか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なり describes one past event, not a habitual routine."}
+{"text": "息子は眼鏡をかけるなり、小さな字が読める。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なり cannot express general ability or condition; use と instead."}
+{"text": "叔母は電車に乗るなり、両方のまぶたを閉鎖しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but まぶたを閉鎖する is unnatural for closing one's eyes."}
+{"text": "先輩は試合に負けるなり、二本の足で外へ移動した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 二本の足で移動する is robotic for walking out."}
+{"text": "幼児は人形を落とすなり、大音量の号泣を開始した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 大音量の号泣を開始する is absurdly stiff for crying."}
+{"text": "彼女は花の匂いを嗅ぐなり、自分の鼻でくしゃみを起こした。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 自分の鼻でくしゃみを起こす is unnatural for sneezing."}
+{"text": "猫は犬に気づくなり、高い塀の上へ飛ぶた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "飛ぶた is a broken past form; なり is used correctly."}
+{"text": "母親は合格通知を受け取るなり、大きいな声で叫びました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大きいな is ungrammatical (use 大きな or 大きい); なり is fine."}
+{"text": "警察官は犯人を見つけるなり、全力で追う始めた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "追う始めた is broken (should be 追い始めた); なり is fine."}
+{"text": "弟は学校から戻るなり、冷蔵庫を開けた。", "label": "correct", "error_type": null, "register": "casual", "note": "Dictionary form plus なり for an immediate third-person action."}
+{"text": "その客は店に入るなり、大声で怒鳴り始めました。", "label": "correct", "error_type": null, "register": "polite", "note": "なり shows the customer unexpectedly shouted right upon entering."}
+{"text": "親友は私の写真を開くなり、お腹を抱えて笑い出した。", "label": "correct", "error_type": null, "register": "casual", "note": "Immediate, surprising reaction by a third person using なり."}
+{"text": "彼女は手紙を渡すなり、振り返らずに立ち去った。", "label": "correct", "error_type": null, "register": "written", "note": "渡すなり marks an abrupt departure right after handing the letter."}
+{"text": "社長は報告書を読むなり、すぐ緊急会議を招集した。", "label": "correct", "error_type": null, "register": "written", "note": "読むなり shows an immediate formal reaction upon reading the report."}
+{"text": "祖母は孫に会うなり、嬉しそうに抱きしめました。", "label": "correct", "error_type": null, "register": "polite", "note": "会うなり expresses an immediate action right when meeting her grandchild."}
+{"text": "店員はお茶を注ぐなり、慌てて奥へ引っ込んだ。", "label": "correct", "error_type": null, "register": "casual", "note": "注ぐなり shows the clerk hurried away right after pouring tea."}
+{"text": "選手は決勝戦に勝つなり、その場に泣き崩れた。", "label": "correct", "error_type": null, "register": "written", "note": "勝つなり describes an immediate emotional collapse right after winning."}
+{"text": "ランナーは靴紐を結ぶなり、勢いよく駆け出しました。", "label": "correct", "error_type": null, "register": "polite", "note": "結ぶなり captures dashing off the instant the shoelaces were tied."}
+{"text": "弁護士は証拠を目にするなり、表情を一変させた。", "label": "correct", "error_type": null, "register": "written", "note": "目にするなり conveys an instant reaction upon seeing the evidence."}

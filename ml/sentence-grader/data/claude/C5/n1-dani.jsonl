@@ -1,0 +1,11 @@
+{"text":"あんたのことなんて、考えるだにマジでムカつくんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Uses literary 考えるだに in highly colloquial spoken slang.","source_text":"未だにあなたのことを憎んでいます。"}
+{"text":"あなたの裏切りを考えるだに、腹に立って仕方がない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of が in the idiom 腹が立つ.","source_text":"未だにあなたのことを憎んでいます。"}
+{"text":"小学生だにその意味は知っている。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses だに instead of さえ; だに only works in set phrases.","source_text":"私にはその意味がいまだに曖昧だ。"}
+{"text":"その言葉の意味は、考えるだに曖昧だ。","label":"incorrect","error_type":"meaning","register":"written","note":"考えるだに requires a strong emotional reaction, not a neutral state like 曖昧だ.","source_text":"私にはその意味がいまだに曖昧だ。"}
+{"text":"少しの時間だに作れば、人生をもっと楽しめる。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses だに instead of さえ in the conditional pattern さえ〜ば.","source_text":"できるあいだに人生を楽しみなさい。"}
+{"text":"私は戦争が早く終わることを、夢にだに毎日願っている。","label":"incorrect","error_type":"meaning","register":"written","note":"夢にだに requires a negative predicate like 思わない, not affirmative 願っている.","source_text":"戦争は未だに続いている。"}
+{"text":"戦争の悲惨な話を聞くだに、気持ちが暗いになる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"暗いになる is ungrammatical; the i-adjective 暗い must conjugate as 暗くなる.","source_text":"戦争は未だに続いている。"}
+{"text":"あなたと二度と会えないことなど、想像するだに目から水が出てくる。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 目から水が出てくる is unnatural; natives say 涙が出る.","source_text":"未だにあなたのことが大好きです。"}
+{"text":"労使紛争は深刻かったにもかかわらず、経営側は労働者の訴えを一顧だにしなかった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"深刻かった is an invalid na-adjective conjugation; should be 深刻だった.","source_text":"労使紛争はいまだに困った問題だ。"}
+{"text":"労使紛争について会議室に話し合ったが、会社側の方針は微動だにしなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for the location of 話し合った.","source_text":"労使紛争はいまだに困った問題だ。"}
+{"text":"後悔しながら人生を終えるなんて、想像するだにめっちゃ悲しいよね。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes literary 想像するだに with casual spoken slang めっちゃ and よね.","source_text":"できるあいだに人生を楽しみなさい。"}

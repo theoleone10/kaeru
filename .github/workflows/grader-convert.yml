@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       run:
-        description: Handoff run id under grader-handoff/<run>/
+        description: Handoff run id (GitHub release grader-handoff-<run>)
         required: true
         type: string
       publish:
-        description: Publish to grader-models/<run>/ if parity and eval gates pass
+        description: Publish to Supabase grader-models/<run>/ if parity and eval gates pass (unused for GitHub-released models; see DECISIONS.md 2026-12-07)
         required: false
         default: false
         type: boolean
@@ -35,92 +35,11 @@ jobs:
           pip install torch==2.7.0
           pip install -r ml/sentence-grader/requirements.txt
 
-      - name: Download handoff from Supabase Storage
+      - name: Download handoff from GitHub release
         env:
+          GH_TOKEN: ${{ github.token }}
           RUN_ID: ${{ inputs.run }}
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-        run: |
-          python - <<'PY'
-          import hashlib, json, os, re, shutil, urllib.parse, urllib.request
-          from pathlib import Path
-
-          run = os.environ["RUN_ID"]
-          assert re.fullmatch(r"[A-Za-z0-9._-]+", run), f"invalid run id: {run!r}"
-          base = os.environ["SUPABASE_URL"].rstrip("/")
-          key = os.environ["SUPABASE_SERVICE_KEY"]
-          assert base and key, "SUPABASE_URL and SUPABASE_SERVICE_KEY secrets are required"
-          headers = {"Authorization": f"Bearer {key}", "apikey": key}
-          dest = Path("ml/sentence-grader/out") / run / "handoff"
-          dest.mkdir(parents=True, exist_ok=True)
-
-          def list_prefix(prefix):
-              files, offset, limit = [], 0, 1000
-              while True:
-                  body = json.dumps({"prefix": prefix, "limit": limit, "offset": offset}).encode()
-                  req = urllib.request.Request(
-                      f"{base}/storage/v1/object/list/grader-handoff",
-                      data=body,
-                      headers={**headers, "Content-Type": "application/json"},
-                      method="POST",
-                  )
-                  with urllib.request.urlopen(req) as resp:
-                      items = json.loads(resp.read().decode("utf-8"))
-                  for item in items:
-                      name = item["name"]
-                      if name == ".emptyFolderPlaceholder":
-                          continue
-                      if not name or name.startswith("/") or ".." in Path(name).parts:
-                          raise ValueError(f"unsafe object name: {name!r}")
-                      if item.get("id") is None:
-                          files.extend(list_prefix(f"{prefix}{name}/"))
-                      else:
-                          files.append(f"{prefix}{name}")
-                  if len(items) < limit:
-                      break
-                  offset += limit
-              return files
-
-          root_prefix = f"{run}/"
-          objects = list_prefix(root_prefix)
-          if not objects:
-              raise SystemExit(f"No files found under grader-handoff/{root_prefix}")
-
-          for obj in objects:
-              rel = obj[len(root_prefix):]
-              out_path = dest / rel
-              out_path.parent.mkdir(parents=True, exist_ok=True)
-              quoted = "/".join(urllib.parse.quote(part, safe="") for part in obj.split("/"))
-              req = urllib.request.Request(
-                  f"{base}/storage/v1/object/authenticated/grader-handoff/{quoted}",
-                  headers=headers,
-              )
-              with urllib.request.urlopen(req) as resp, open(out_path, "wb") as f:
-                  shutil.copyfileobj(resp, f)
-              print(f"downloaded {rel} ({out_path.stat().st_size} bytes)")
-
-          chunks_path = dest / "chunks.json"
-          if chunks_path.exists():
-              for name, info in json.loads(chunks_path.read_text()).items():
-                  parts = [dest / f"{name}.part{i:03d}" for i in range(info["parts"])]
-                  missing = [p.name for p in parts if not p.exists()]
-                  if missing:
-                      raise SystemExit(f"missing parts for {name}: {missing}")
-                  sha, total = hashlib.sha256(), 0
-                  with open(dest / name, "wb") as out:
-                      for p in parts:
-                          with open(p, "rb") as f:
-                              while block := f.read(1 << 20):
-                                  sha.update(block)
-                                  total += len(block)
-                                  out.write(block)
-                  if total != info["bytes"] or sha.hexdigest() != info["sha256"]:
-                      raise SystemExit(f"joined {name} does not match chunks.json (bytes {total} vs {info['bytes']}, sha256 {sha.hexdigest()} vs {info['sha256']})")
-                  for p in parts:
-                      p.unlink()
-                  print(f"joined {name} from {len(parts)} parts ({total} bytes)")
-              chunks_path.unlink()
-          PY
+        run: gh release download "grader-handoff-$RUN_ID" -D "ml/sentence-grader/out/$RUN_ID/handoff"
 
       - name: Convert to Core ML
         working-directory: ml/sentence-grader

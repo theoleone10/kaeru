@@ -1,0 +1,13 @@
+{"text": "今日は、春らしくない暖かい日ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A warm spring day is 春らしい; らしくない contradicts the meaning."}
+{"text": "夏らしい寒い日が続いています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cold days are not typical of summer."}
+{"text": "彼のけちらしいところが嫌いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "らしい praises a proper ideal; for a bad trait use っぽい."}
+{"text": "いつもと同じで、本当に君らしくないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Acting as usual is exactly 君らしい."}
+{"text": "兄らしくない行動で、弟を優しく助けた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Helping gently is typical of a big brother."}
+{"text": "子どもらしくなく、元気に外で走り回っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Running around energetically is childlike, so らしくなく clashes."}
+{"text": "私は毎朝、電車らしい電車に乗って行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 電車らしい電車 makes no sense here."}
+{"text": "田中さんの妹の友達の犬らしい犬を見ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives with an empty らしい."}
+{"text": "彼は鉛筆らしい鉛筆で、ノートを書いている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd; nobody calls a pencil typically pencil-like."}
+{"text": "トイレらしい匂いの、トイレらしい部屋で食事した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Repetitive and absurd for a meal setting."}
+{"text": "今日は秋らしくて、朝から涼しいくなりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "涼しいくなる is wrong; it must be 涼しくなる."}
+{"text": "あの子は子どもらしく、公園で遊んいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊んいます is a broken form; it should be 遊んでいます."}
+{"text": "自分らしく生きるたいと思っています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "生きるたい is wrong; it should be 生きたい."}

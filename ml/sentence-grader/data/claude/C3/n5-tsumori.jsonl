@@ -1,0 +1,13 @@
+{"text": "明日は雨が降るつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain has no intention."}
+{"text": "明日は風邪をひくつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Unintended event cannot be a plan."}
+{"text": "来年は日本に行くつもりですが、行きたくないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradicts the stated plan."}
+{"text": "夏休みは何もしないつもりなので、毎日仕事をします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: plans nothing, works daily."}
+{"text": "私は肉を食べるつもりはありませんから、ステーキを注文します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: no intention, yet orders steak."}
+{"text": "去年、私は日本に行くつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past time clashes with present plan."}
+{"text": "私は明日、息をするつもりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody plans to breathe."}
+{"text": "私は来年、自分の足で歩くつもりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd plan."}
+{"text": "私は来週、父の弟の奥さんの友達の犬を見るつもりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "明日、私は一日中靴下をはいて靴下を脱ぐつもりです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd, pointless plan."}
+{"text": "来年は日本を行くつもりです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "日本を行く needs へ or に."}
+{"text": "今年は大学に入るつもりですから、毎日勉強しますでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "勉強しますでした is broken."}
+{"text": "今夜は早く寝るつもりで、あしたは六時に起きるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "起きるます is broken."}

@@ -1,0 +1,17 @@
+{"text":"ホテルの前で私に車で拾ってください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the person being picked up.","source_text":"ホテルの前で私を車で拾ってください。"}
+{"text":"ホテルの前で私を車で拾いてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"拾いて is an invalid て-form of 拾う; should be 拾って.","source_text":"ホテルの前で私を車で拾ってください。"}
+{"text":"長いの散歩の後で空腹を感じる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Incorrectly inserts の between the い-adjective 長い and noun 散歩.","source_text":"長い散歩の後で空腹を感じる。"}
+{"text":"長い散歩の後で空腹が感じる。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of 感じる.","source_text":"長い散歩の後で空腹を感じる。"}
+{"text":"私は東京から出身です。","label":"incorrect","error_type":"particle","register":"polite","note":"Adds から before 出身, translating 'from' literally; should be 東京出身です.","source_text":"私は東京出身です。"}
+{"text":"どこにそれを見つけたの、学校、それとも家で？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses どこに instead of どこで for the location of finding something.","source_text":"どこでそれを見つけたの、学校、それとも家で？"}
+{"text":"どこでそれを見つけったの、学校、それとも家で？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見つけった misconjugates ichidan verb 見つける as godan; should be 見つけた.","source_text":"どこでそれを見つけたの、学校、それとも家で？"}
+{"text":"私のおじは人生経験を豊富です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the な-adjective 豊富です.","source_text":"私のおじは人生経験が豊富です。"}
+{"text":"私と友達はたいてい一人でフランス語で会話をしている。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses 一人で (alone) for two people conversing instead of 二人で.","source_text":"私たちはたいていフランス語で会話をしている。"}
+{"text":"君があまり速く歩きますので、いっしょに並んで歩けない。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 歩きます in the subordinate clause with casual 君 and 歩けない.","source_text":"君があまり速く歩くので、いっしょに並んで歩けない。"}
+{"text":"君があまり速い歩くので、いっしょに並んで歩けない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses adjective form 速い instead of adverb 速く before 歩く.","source_text":"君があまり速く歩くので、いっしょに並んで歩けない。"}
+{"text":"私はこれらの箱を全部でつくりました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 全部で (in total) without a quantity where 全部 (all) is needed.","source_text":"私はこれらの箱を自分でつくりました。"}
+{"text":"一人で手を繋ぎたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"一人で (alone) contradicts 手を繋ぐ, which requires two or more people.","source_text":"手を繋ぎたいです。"}
+{"text":"あなたの手を私の手で持ちたいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 手を繋ぎたい instead of 手を私の手で持ちたい.","source_text":"手を繋ぎたいです。"}
+{"text":"少佐って大尉の上官である。","label":"incorrect","error_type":"register","register":"written","note":"Clashes colloquial topic marker って with formal written copula である.","source_text":"少佐は大尉の上官である。"}
+{"text":"少佐は大尉に上官である。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of の to link nouns 大尉 and 上官.","source_text":"少佐は大尉の上官である。"}
+{"text":"私たちはたいていフランス語で会話をしていますが、たまに英語も使うぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite しています with rough casual 使うぜ in one sentence.","source_text":"私たちはたいていフランス語で会話をしている。"}

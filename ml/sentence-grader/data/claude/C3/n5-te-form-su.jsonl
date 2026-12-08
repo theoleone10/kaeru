@@ -1,0 +1,13 @@
+{"text":"電気を消して、部屋は明るいままでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Lights off yet the room stayed bright."}
+{"text":"友だちと話して、だれとも話しませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Talked with a friend yet talked with nobody."}
+{"text":"薬を出して、何も出しませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Took out medicine yet took out nothing."}
+{"text":"ゲームを消して、ずっとゲームをしていました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Turned off the game yet kept playing."}
+{"text":"昼ご飯を残して、全部食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Left some lunch yet ate it all."}
+{"text":"財布を落として、何も落としていません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Dropped a wallet yet dropped nothing."}
+{"text":"電気を消して、電気を消して、電気を消して、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless repetition of turning off the light."}
+{"text":"私は毎日、消して、出して、話して、貸して、寝ます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Meaningless chain of verbs without objects."}
+{"text":"犬を貸して、猫を返して、友だちに話しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd actions with no sense of situation."}
+{"text":"私は窓を話して、ドアを消して、帰りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Verbs do not fit objects; absurd."}
+{"text":"友だちに本を貸して、帰りますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"帰りますた is a broken ending."}
+{"text":"図書館に本を返して、家へ帰りませんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"帰りませんです is a broken ending."}
+{"text":"うちでお茶を出して、母と話しますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話しますた is a broken ending; 出して is fine."}

@@ -1,0 +1,20 @@
+{"text":"何に考えているのか私に話してみませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 考える.","source_text":"何を考えているのか私に話してみませんか。"}
+{"text":"何を考えているなのか私に話してみませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Incorrectly inserts な after the verb 考えている before のか.","source_text":"何を考えているのか私に話してみませんか。"}
+{"text":"公園にお弁当を食べませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of eating.","source_text":"公園でお弁当を食べませんか。"}
+{"text":"公園でお弁当を食べることをしませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but awkwardly wordy; natives simply say お弁当を食べませんか.","source_text":"公園でお弁当を食べませんか。"}
+{"text":"もう一度に繰り返していただけませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Incorrectly adds に after the adverbial phrase もう一度.","source_text":"もう一度繰り返していただけませんか。"}
+{"text":"マジでわからないので、もう一度繰り返していただけませんか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual slang マジで with formal humble いただけませんか.","source_text":"もう一度繰り返していただけませんか。"}
+{"text":"ちょっとお茶でも飲みて休憩しませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲みて is an invalid て-form of 飲む; should be 飲んで.","source_text":"ちょっとお茶でも飲んで休憩しませんか。"}
+{"text":"ちょっとお茶が飲んで休憩しませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を or でも for the object of 飲む.","source_text":"ちょっとお茶でも飲んで休憩しませんか。"}
+{"text":"私の車をあなたに貸しませんか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ませんか instead of ましょうか to offer lending your own car.","source_text":"車を貸してくれませんか。"}
+{"text":"車に貸してくれませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the item being lent.","source_text":"車を貸してくれませんか。"}
+{"text":"ひょっとしてこの近くに安いなホテルを知っていませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"安いな is ungrammatical; い-adjectives modify nouns directly without な.","source_text":"ひょっとしてこの近くに安いホテルを知っていませんか。"}
+{"text":"ひょっとしてこの近くへ安いホテルを知っていませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses へ instead of に for a static location.","source_text":"ひょっとしてこの近くに安いホテルを知っていませんか。"}
+{"text":"私は今から一人でドライブに行きませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"ませんか invites the listener, clashing with the speaker going alone.","source_text":"今からドライブに行きませんか。"}
+{"text":"お前、今からドライブに行きませんか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual pronoun お前 with polite 行きませんか.","source_text":"今からドライブに行きませんか。"}
+{"text":"熱気球を乗って飛んでみたいと思いませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the verb 乗る.","source_text":"熱気球に乗って飛んでみたいと思いませんか。"}
+{"text":"熱気球に乗って飛んでみたいだと思いませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Incorrectly inserts だ after い-adjective みたい before と思う.","source_text":"熱気球に乗って飛んでみたいと思いませんか。"}
+{"text":"コーヒーをもう一杯口に入れませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but awkward; natives say コーヒーを飲む, not 口に入れる.","source_text":"コーヒーをもう一杯飲みませんか。"}
+{"text":"私がコーヒーをもう一杯入れませんか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ませんか instead of ましょうか when offering to make coffee yourself.","source_text":"コーヒーをもう一杯飲みませんか。"}
+{"text":"うるせえから、音楽のボリューム下げてもらえませんか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough slang うるせえ with the polite request もらえませんか.","source_text":"音楽のボリューム下げてもらえませんか？"}
+{"text":"音楽のボリューム下げってもらえませんか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"下げって is an invalid て-form of 下げる; should be 下げて.","source_text":"音楽のボリューム下げてもらえませんか？"}

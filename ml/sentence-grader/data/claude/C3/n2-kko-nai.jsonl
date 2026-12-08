@@ -1,0 +1,56 @@
+{"text": "一生懸命がんばれば、きっと合格できっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない denies; it cannot express a hopeful outlook."}
+{"text": "毎日練習したから、今度はきっとうまくなりっこない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Strong denial clashes with the positive claim."}
+{"text": "あの人は親切だから、きっと助けてくれっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない denies chance; clashes with the positive reason."}
+{"text": "私の姉の夫の弟が、あの会社に入れっこないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "私の母の友達の子どもが、毎日この店に来っこないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd, pointless possessive chain."}
+{"text": "隣の家の犬の飼い主の弟が、泳げっこないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain no one would say."}
+{"text": "ここで寝て、三秒で夢を見っこないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strange scenario, unnatural."}
+{"text": "あんな高いところ、登れっこないだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ないだよ is wrong; use ないよ."}
+{"text": "今から行っても間にあいっこない、電車が行っちゃうた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行っちゃうた is a broken past form."}
+{"text": "そんな高い車、買えっこないよ、お金はぜんぜんもつない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "もつない is a broken negative; target fine."}
+{"text": "そんな難しい問題、解けっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの人が謝りっこないでしょ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "今からじゃ、始発に間に合いっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "一日で百個も覚えられっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "宝くじなんて、当たりっこないって。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんな高い車、買えっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼女が私を好きになりっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "この雨じゃ、運動会はできっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あいつに一人で全部運べっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんな暗い所で、本なんか読めっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "寝不足で、試験に受かりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あんな小さい声じゃ、聞こえっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "この傷は、すぐには治りっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼が約束を守りっこないって。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんな細い道、バスは通れっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "英語なんて、三日で話せっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "社長が私の意見を聞きっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの子が一人で留守番できっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんなに散らかった部屋、片付けっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あんなに高い山、登れっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "犯人なんて、見つかりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "今夜はうるさくて、眠れっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "上司が休みをくれっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "今さら謝っても、許してくれっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "そんな嘘、誰も信じっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "明日までに、全部読めっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんなに寒くちゃ、泳げっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの店、予約なしで入れっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "十分で着きっこないよ、まだ遠いもん。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "私一人で、引っ越しの準備なんてできっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "先生にばれずに、カンニングできっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "いくら探しても、鍵なんて見つかりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "あの子に、そんな重い物が持てっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "兄がお金なんて貸してくれっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "毎日ゲームしてて、成績が上がりっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "半分も終わってないから、今日中に終わりっこない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "この問題は、先生にだって分かりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼に秘密なんて言えっこないよ、すぐ話すもん。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "こんなに混んでると、座れっこないね。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "彼女が一人で海外旅行なんて、行けっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "初めてで、いきなりうまくいきっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "一週間で十キロやせっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "風邪の時に走って、よくなりっこないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural use of the point as the card describes."}
+{"text": "毎日走っているから、マラソンも完走できっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない denies chance; clashes with the positive reason."}
+{"text": "あの子は頭がいいから、この問題もすぐ分かりっこない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Strong denial clashes with the positive reason."}
+{"text": "準備は完璧だから、きっと成功しっこないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っこない cannot express confident success."}

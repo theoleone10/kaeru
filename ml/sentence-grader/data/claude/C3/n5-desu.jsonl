@@ -1,0 +1,13 @@
+{"text":"去年の冬は、とても寒いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with 去年."}
+{"text":"三年前、私は高校生です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with a past time."}
+{"text":"昨日は日曜日です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with 昨日."}
+{"text":"昨日の天気は雨です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with 昨日."}
+{"text":"十年前、この町は静かです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with a past time."}
+{"text":"先週、田中さんは東京です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Present です with 先週."}
+{"text":"私の父の兄の妻の姉は先生です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"この石は石です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Empty tautology."}
+{"text":"田中さんは田中さんです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless tautology."}
+{"text":"あなたは私の目の前のあなたです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurdly wordy self-reference."}
+{"text":"毎日、私は学校に行くます、学生です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くます is a broken verb form."}
+{"text":"あの人は先生ですが、とてもやさしいくて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"やさしいくて is broken; です fine."}
+{"text":"部屋はきれいくて、広いです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいくて is broken; です fine."}

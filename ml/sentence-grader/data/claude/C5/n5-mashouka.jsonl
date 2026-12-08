@@ -1,0 +1,16 @@
+{"text":"地図を描きてさし上げましょうか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"描きて is an invalid て-form of 描く; should be 描いて.","source_text":"地図を描いてさし上げましょうか？"}
+{"text":"お前に地図を描いてさし上げましょうか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual お前 with formal humble さし上げましょうか.","source_text":"地図を描いてさし上げましょうか？"}
+{"text":"ほんの代金が払いましょうか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of 払う.","source_text":"ほんの代金を払いましょうか。"}
+{"text":"昨日、ほんの代金を払いましょうか。","label":"incorrect","error_type":"meaning","register":"polite","note":"ましょうか is for future offers, so it cannot be used with 昨日.","source_text":"ほんの代金を払いましょうか。"}
+{"text":"あなたが運転しましょうか？","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ましょうか with あなたが where ませんか is needed to invite the listener.","source_text":"私が運転しましょうか？"}
+{"text":"私に運転しましょうか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of が for the subject of 運転する.","source_text":"私が運転しましょうか？"}
+{"text":"この冷凍アスパラガスに何分ゆでましょうか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は or を for the object of ゆでる.","source_text":"この冷凍アスパラガスは何分ゆでましょうか。"}
+{"text":"この冷凍アスパラガスは熱い水で何分ゆでましょうか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural literal translation; natives say お湯で, not 熱い水で.","source_text":"この冷凍アスパラガスは何分ゆでましょうか。"}
+{"text":"田中さんが何か手伝いましょうか。","label":"incorrect","error_type":"meaning","register":"polite","note":"ましょうか requires the speaker as subject, not a third person like 田中さん.","source_text":"何か手伝いましょうか。"}
+{"text":"私を手伝いましょうか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ましょうか to ask for help where 〜てくれませんか is needed.","source_text":"何か手伝いましょうか。"}
+{"text":"それが決めましょうか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of に; それ cannot be the subject of 決める.","source_text":"それに決めましょうか。"}
+{"text":"安いくていいから、それに決めましょうか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"安いくて is an invalid て-form of 安い; should be 安くて.","source_text":"それに決めましょうか。"}
+{"text":"おい、体をふいてあげましょうか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual おい with polite offering form あげましょうか.","source_text":"体をふいてあげましょうか。"}
+{"text":"体の皮膚をふいてあげましょうか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 体をふく, not 体の皮膚をふく.","source_text":"体をふいてあげましょうか。"}
+{"text":"鍵を探したのを手伝いましょうか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid past tense 探した in the object clause; must be non-past 探す.","source_text":"鍵を探すの、手伝いましょうか？"}
+{"text":"鍵に探すの、手伝いましょうか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 探す.","source_text":"鍵を探すの、手伝いましょうか？"}

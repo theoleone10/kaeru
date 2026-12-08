@@ -1,0 +1,12 @@
+{"text":"世界遺産の登録をめぐって、昨日の授業で勉強しました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses をめぐって for a simple study topic where について is required.","source_text":"世界遺産の登録をめぐって、各国が競っている。"}
+{"text":"世界遺産の登録をめぐって、各国が競いている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"競いている is an invalid ている-form of 競う; should be 競っている.","source_text":"世界遺産の登録をめぐって、各国が競っている。"}
+{"text":"彼の死をめぐって、私は心から悲しんでいる。","label":"incorrect","error_type":"meaning","register":"written","note":"をめぐって implies multi-party debate or speculation, not one person's grief.","source_text":"彼の死をめぐってあるうわさが広まっている。"}
+{"text":"彼の死をめぐってあるうわさが広まっていますが、誰も信じないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite ます form with rough casual だろ in one sentence.","source_text":"彼の死をめぐってあるうわさが広まっている。"}
+{"text":"最後のケーキをめぐって、姉と私は仲良く分けて食べた。","label":"incorrect","error_type":"meaning","register":"casual","note":"をめぐって implies conflict or competition, contradicting 仲良く分けて食べた.","source_text":"最後のケーキをめぐって、姉と私は争った。"}
+{"text":"最後のケーキをめぐって、姉と私は口を使って争った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 口を使って争った is unnatural; natives say 言い争った.","source_text":"最後のケーキをめぐって、姉と私は争った。"}
+{"text":"遺産をめぐる問題で、兄弟の仲が悪いになってしまった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective 悪い cannot take になる; should be 悪くなってしまった.","source_text":"遺産をめぐって、兄弟が争っている。"}
+{"text":"遺産をめぐって、兄弟が争っていますが、早く仲直りしろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ます form with blunt casual imperative しろよ.","source_text":"遺産をめぐって、兄弟が争っている。"}
+{"text":"新しい空港をめぐって、市民の間で議論を起きた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with the intransitive verb 起きた.","source_text":"新しい空港をめぐって、市民の間で議論が起きた。"}
+{"text":"新しい空港をめぐって、昨日インターネットで場所を調べた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses をめぐって for a simple factual lookup where について is needed.","source_text":"新しい空港をめぐって、市民の間で議論が起きた。"}
+{"text":"議長の座をめぐって、一人の候補が毎日努力している。","label":"incorrect","error_type":"meaning","register":"written","note":"をめぐって requires multi-party conflict or debate, not one person's effort.","source_text":"議長の座をめぐって、二人の候補が戦っている。"}
+{"text":"議長の座をめぐって、二人の候補が選挙に戦っている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で with 戦う for the event location.","source_text":"議長の座をめぐって、二人の候補が戦っている。"}

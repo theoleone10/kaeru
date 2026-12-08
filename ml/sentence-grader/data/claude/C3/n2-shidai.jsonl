@@ -1,0 +1,13 @@
+{"text": "昨日駅に着き次第、友達に連絡しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "As-soon-as 次第 can't describe a past event."}
+{"text": "先週荷物が届き次第、すぐに開けた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "次第 cannot describe an already completed past event."}
+{"text": "結果は努力次第なので、努力しても変わらない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Depends on effort, yet effort changes nothing: contradiction."}
+{"text": "値段次第で、買うかどうか決まらない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "次第で means depends on, contradicting 'not decided by it'."}
+{"text": "金額次第で、料金はいつも同じです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Depends on amount contradicts always the same."}
+{"text": "彼の機嫌次第で、いつも同じ答えをする。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Depends on mood contradicts always the same."}
+{"text": "息を吸い次第、息を吐いてください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but absurdly formal for a trivial action."}
+{"text": "私の名前は山田次第です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but 次第 as 'depends on' makes no sense here."}
+{"text": "今日は月曜日次第で、月曜日です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but circular and absurd."}
+{"text": "一歩歩き次第、もう一歩歩いてください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but an absurd use of formal 次第."}
+{"text": "成功するかは、あなたの努力次第だです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "だです is a doubled copula."}
+{"text": "荷物が着き次第、すぐに電話しるつもりです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しる is a broken verb form for する."}
+{"text": "結果が出次第、お知らせるします。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "お知らせるします is a broken humble form."}

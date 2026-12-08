@@ -1,0 +1,38 @@
+{"text": "あいつ、俺のケーキを食いやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった on ます-stem, anger at another."}
+{"text": "人の傘を勝手に持っていきやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって shows contempt for the taker."}
+{"text": "雨め、急に降り出しやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "Cursing the rain with やがって."}
+{"text": "兄貴のやつ、また俺の服を着やがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった: irritation at brother's action."}
+{"text": "覚えてやがれ、いつか仕返ししてやる。", "label": "correct", "error_type": null, "register": "casual", "note": "Classic villain threat with やがれ."}
+{"text": "部長のやつ、また仕事を押しつけやがって！", "label": "correct", "error_type": null, "register": "casual", "note": "Contemptuous やがって about a boss."}
+{"text": "あの野郎、約束を忘れやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった, rude anger at someone."}
+{"text": "隣の犬、夜中に吠えやがって、眠れない。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって: annoyance at the dog."}
+{"text": "弟が勝手に部屋に入りやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった after ます-stem 入り."}
+{"text": "先に帰りやがって、ひどいやつだ。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって with angry tone."}
+{"text": "俺の金を盗みやがって、許さん。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって for a thief."}
+{"text": "あいつ、遅刻してきやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "きやがった, contempt for latecomer."}
+{"text": "人のことを笑いやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって: resentment at being laughed at."}
+{"text": "泥棒め、窓から逃げやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった, anger at the thief."}
+{"text": "見てやがれ、必ず勝ってみせる。", "label": "correct", "error_type": null, "register": "casual", "note": "やがれ as a defiant threat."}
+{"text": "隣のやつ、夜中に壁を叩きやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって about a rude neighbour."}
+{"text": "俺の弁当を食べやがったのは誰だ。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった inside a noun clause, angry."}
+{"text": "あいつ、私の悪口を言いやがったな。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった plus な, accusing."}
+{"text": "店員のやつ、釣り銭をごまかしやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった: contempt for the clerk."}
+{"text": "猫のやつ、俺の魚を取りやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった: irritation at the cat."}
+{"text": "先輩のくせに、手伝いもせず帰りやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって: contempt for senior."}
+{"text": "社長め、約束を破りやがって。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって, angry about a broken promise."}
+{"text": "俺をばかにしやがって、ただじゃおかないぞ。", "label": "correct", "error_type": null, "register": "casual", "note": "やがって with threat."}
+{"text": "電車め、こんな時に止まりやがった。", "label": "correct", "error_type": null, "register": "casual", "note": "やがった cursing a train."}
+{"text": "勝手にしやがれ、もう知らない。", "label": "correct", "error_type": null, "register": "casual", "note": "しやがれ: rough, angry command."}
+{"text": "私は昨日、宿題を忘れやがった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる is for others, never about yourself."}
+{"text": "尊敬する先生が、丁寧に教えやがって、感動した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる is contemptuous; wrong for a respected teacher."}
+{"text": "友達が誕生日にプレゼントをくれやがって、嬉しかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる expresses contempt, not joy."}
+{"text": "私は毎朝ジョギングをしやがって、健康になった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる about oneself is wrong."}
+{"text": "彼女が優勝しやがった、本当に尊敬する。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contempt やがる clashes with respect."}
+{"text": "うちの子が試験に合格しやがって、うれしくて泣いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる is contempt, not pride in one's child."}
+{"text": "弊社の担当者が資料を送付しやがって。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Rude やがる in stiff business wording."}
+{"text": "一足す一が二になりやがった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Contempt for arithmetic; absurd."}
+{"text": "私の祖母の弟の妻の犬が吠えやがった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives."}
+{"text": "四角い机が部屋の真ん中に立ちやがった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Contempt at a desk standing is absurd."}
+{"text": "あいつ、俺のケーキに食いやがった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ケーキに should be を; やがった is fine."}
+{"text": "隣のやつ、夜中にうるさく騒ぐして歌いやがって。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "騒ぐして is a broken form."}
+{"text": "兄貴が俺の自転車を勝手に乗りて壊しやがった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "乗りて is not a valid て form."}

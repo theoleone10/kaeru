@@ -1,0 +1,13 @@
+{"text": "私にとって、友達に本を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Action for someone's benefit needs のために."}
+{"text": "母にとって昨日ケーキを作りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Doing something for someone needs のために."}
+{"text": "先生にとって、昨日私は花を送った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Not an evaluation; benefit needs のために."}
+{"text": "私にとって昨日は雨が降りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Plain event, not an evaluation from a viewpoint."}
+{"text": "友達にとって、傘を持って行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Action done for someone, not an evaluation."}
+{"text": "妹にとって、プレゼントを買ってあげた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Benefit for someone needs のために."}
+{"text": "私にとって、私の名前は私の名前です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Empty tautology, nobody says this."}
+{"text": "私にとって、私の母の友達の犬は大切です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "地球にとって、この机はとても大切です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd viewpoint for a desk."}
+{"text": "魚にとって、スマホの充電は必要です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: charging phones for fish."}
+{"text": "子どもにとって、この問題は難しいすぎます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "難しいすぎます is a broken すぎる form."}
+{"text": "留学生にとって、日本語の勉強は大変あります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大変あります is not Japanese; need です."}
+{"text": "この仕事は新人にとって大変だです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "大変だです is a broken copula."}

@@ -1,0 +1,13 @@
+{"text": "来年卒業してはじめて、旅行に行くつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "てはじめて can't lead to a plan."}
+{"text": "手を洗ってはじめて、ご飯を食べてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request can't follow; needs てから."}
+{"text": "駅に着いてはじめて、友達に電話しよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Volition can't follow; needs てから."}
+{"text": "眼鏡をかけてはじめて、字が全く読めなくなった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Glasses bring sight, not its loss."}
+{"text": "一人で暮らしてはじめて、親のありがたさを忘れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "The experience should bring realisation, not forgetting."}
+{"text": "宿題を終えてはじめて、テレビを見たいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A wish can't follow; needs てから."}
+{"text": "口を開けてはじめて、口が開いたことに気づいた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular, absurd realisation."}
+{"text": "朝、目を開けてはじめて、目が二つあるとわかった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd realisation."}
+{"text": "兄の友達の妹の先生の夫に会ってはじめて知った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "水を飲んではじめて、水が水だとわかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Circular, absurd realisation."}
+{"text": "外国で暮らしてはじめて、母国の良さがわかるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "わかるた should be わかった."}
+{"text": "先生に言われてはじめて、間違いを気がついた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "気がつく needs に, not を."}
+{"text": "働いてはじめて、お金を稼ぐの大変さを知った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "稼ぐの大変さ should be 稼ぐ大変さ."}

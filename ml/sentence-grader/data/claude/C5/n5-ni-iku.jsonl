@@ -1,0 +1,12 @@
+{"text":"2、3分前に友達がトイレを借りに来ましたが、もう帰ったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 来ましたが with casual 帰ったよ in one sentence.","source_text":"2、3分前にトイレに入るのを見たよ。"}
+{"text":"2、3分前に、彼はトイレに入ることをしに行きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say トイレに行きました, not トイレに入ることをしに行きました.","source_text":"2、3分前にトイレに入るのを見たよ。"}
+{"text":"彼女はたいてい六時頃にバスに晩ご飯を食べに家に帰ってくる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for transport with バス.","source_text":"彼女はたいてい六時頃に家に帰ってくる。"}
+{"text":"僕は慌てて教科書を忘れに学校へ行った。","label":"incorrect","error_type":"meaning","register":"casual","note":"〜に行く requires an intentional purpose, not accidentally forgetting a textbook.","source_text":"僕は慌てて教科書をカバンに詰め込んだ。"}
+{"text":"僕は慌てて教科書を借りに友達に電話をした。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses purpose に with non-motion verb 電話をした where ために is needed.","source_text":"僕は慌てて教科書をカバンに詰め込んだ。"}
+{"text":"私は毎日に面白い物語を借りに図書館へ行きます。","label":"incorrect","error_type":"particle","register":"polite","note":"Adds wrong particle に after 毎日, which does not take に.","source_text":"これは私が今までに読んだ最も面白い物語だ。"}
+{"text":"私はこの物語の意味がわかりに図書館へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"〜に行く requires a volitional action, not non-volitional stative わかる.","source_text":"これは私が今までに読んだ最も面白い物語だ。"}
+{"text":"私は公園に昼ご飯を食べてから、写真を撮りに行きました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of eating lunch.","source_text":"私は決定的瞬間を写真に撮った。"}
+{"text":"私は有名な写真を見に新しい本を買いました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses purpose 見に with non-motion verb 買いました where 見るために is needed.","source_text":"私は決定的瞬間を写真に撮った。"}
+{"text":"彼女はたいてい六時頃に仕事が終わりて、晩ご飯を食べに家に帰ってくる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"終わりて is an invalid て-form of 終わる; should be 終わって.","source_text":"彼女はたいてい六時頃に家に帰ってくる。"}
+{"text":"昨日、私のクラスの友達と昼ご飯を食べに行きましたが、とても楽しいかったです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"楽しいかった is an invalid past form of 楽しい; should be 楽しかった.","source_text":"同じ事が私のクラスにもいえます。"}
+{"text":"私のクラスの友達と昼ご飯を食べに行きましたが、とても高い店だ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 行きましたが with plain copula だ in one sentence.","source_text":"同じ事が私のクラスにもいえます。"}

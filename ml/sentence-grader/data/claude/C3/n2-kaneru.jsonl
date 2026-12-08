@@ -1,0 +1,23 @@
+{"text": "水泳は苦手で、二十五メートルも泳ぎかねる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Lack of skill needs 泳げない, not かねる."}
+{"text": "酒を飲んで運転すれば、事故になりかねる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A bad possibility needs かねない."}
+{"text": "はい、喜んでそのお仕事をお引き受けしかねます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Happy acceptance contradicts a refusal."}
+{"text": "この部屋は広いので、五十人まで楽に入りかねます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かねる means cannot; the sentence means can."}
+{"text": "英語が得意なので、喜んで通訳をいたしかねます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Willing and skilled, so a refusal doesn't fit."}
+{"text": "彼はまだ小さいので、ひらがなを読みかねる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A child's lack of ability needs 読めない."}
+{"text": "ねえ、悪いけど今日のカラオケ、行きかねるわ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Formal かねる is too stiff for friends."}
+{"text": "ママ、ぼくはもうこのにんじん、食べかねるよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "A child would never use かねる to a parent."}
+{"text": "お客様の母の友人の犬の靴の返品はお受けしかねます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of possessives."}
+{"text": "私は石を朝ご飯にするご意見には賛成しかねます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation nobody would discuss formally."}
+{"text": "会議に出るた人が少ないので、今は決めかねます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出るた should be 出た."}
+{"text": "予約がないのお客様は、ご案内いたしかねます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ないのお客様 should be ないお客様."}
+{"text": "大変申し訳ないございますが、値引きはいたしかねます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "申し訳ないございます should be 申し訳ございません."}
+{"text": "お客様の個人情報はお教えいたしかねます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite refusal or inability to bring oneself to do it."}
+{"text": "どちらの案が良いか、まだ決めかねている。", "label": "correct", "error_type": null, "register": "written", "note": "Polite refusal or inability to bring oneself to do it."}
+{"text": "残念ですが、そのご提案には賛成しかねます。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite refusal or inability to bring oneself to do it."}
+{"text": "彼の身勝手な行動は理解しかねる。", "label": "correct", "error_type": null, "register": "written", "note": "Polite refusal or inability to bring oneself to do it."}
+{"text":"大変恐れ入りますが、当日のキャンセルはお受けしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"この条件では、契約を結びかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"彼女がなぜ怒ったのか、私には判断しかねる。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point as the card describes."}
+{"text":"規則ですので、特別な対応はいたしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"席が少なく、団体のご予約はお引き受けしかねます。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}
+{"text":"悩んでいて、どちらを選ぶべきか決めかねています。","label":"correct","error_type":null,"register":"polite","note":"Natural use of the point as the card describes."}

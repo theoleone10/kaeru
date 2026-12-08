@@ -1,0 +1,12 @@
+{"text":"交渉の停滞が苛立ちを禁じ得ない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of に, wrongly making the stagnation the grammatical subject.","source_text":"交渉の停滞に苛立ちを禁じ得ない。"}
+{"text":"交渉が停滞していますので、苛立ちを禁じ得ない。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 停滞していますので with plain-form 禁じ得ない in one sentence.","source_text":"交渉の停滞に苛立ちを禁じ得ない。"}
+{"text":"少子化の加速にあまり危機感を禁じ得ない。","label":"incorrect","error_type":"meaning","register":"written","note":"あまり pairs with negative meanings, contradicting を禁じ得ない's strong affirmative feeling.","source_text":"少子化の加速に強い危機感を禁じ得ない。"}
+{"text":"少子化が加速するつつあり、強い危機感を禁じ得ない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"つつある requires the verb stem 加速しつつあり, not dictionary form 加速する.","source_text":"少子化の加速に強い危機感を禁じ得ない。"}
+{"text":"その不自然な説明を疑念を禁じ得ない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of には for the target of doubt, creating a double を.","source_text":"その不自然な説明には疑念を禁じ得ない。"}
+{"text":"その不自然な説明をした以上、厳しい処罰を禁じ得ない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses を禁じ得ない for unavoidable punishment where を免れない is required.","source_text":"その不自然な説明には疑念を禁じ得ない。"}
+{"text":"戦争の写真を目撃して、悲しみを禁じ得ない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation: 目撃する is for witnessing events, not viewing photos.","source_text":"戦争の写真を見て、悲しみを禁じ得ない。"}
+{"text":"戦争の写真を見て、思わず泣こうになるほど悲しみを禁じ得ない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"泣こうになる is ungrammatical; 〜そうになる requires the stem 泣きそうになる.","source_text":"戦争の写真を見て、悲しみを禁じ得ない。"}
+{"text":"彼の主張には意識的に深い共感を禁じ得ない。","label":"incorrect","error_type":"meaning","register":"written","note":"意識的に (deliberately) contradicts を禁じ得ない, which expresses an involuntary emotion.","source_text":"彼の主張には深い共感を禁じ得ない。"}
+{"text":"期限が迫る中、計画の変更を禁じ得なかった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses を禁じ得なかった for a forced action where を余儀なくされた is needed.","source_text":"期限が迫る中、焦りを禁じ得なかった。"}
+{"text":"期限が迫る中、自分の頭の中で焦りを禁じ得なかった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 自分の頭の中で is an unnatural literal translation here.","source_text":"期限が迫る中、焦りを禁じ得なかった。"}
+{"text":"彼の言ってることにはさ、めっちゃ深い共感を禁じ得ないんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Uses formal written を禁じ得ない inside highly casual spoken Japanese.","source_text":"彼の主張には深い共感を禁じ得ない。"}

@@ -1,0 +1,13 @@
+{"text":"来週の試験のために、今から勉強すればよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ばよかった is regret about the past, not about the future."}
+{"text":"明日は傘を持っていけばよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ばよかった is regret about the past, not about the future."}
+{"text":"今度の旅行では、もっと写真を撮ればよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ばよかった is regret about the past, not about the future."}
+{"text":"来年は日本へ行けばよかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"ばよかった is regret about the past, not about the future."}
+{"text":"来月は早く寝なければよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ばよかった is regret about the past, not about the future."}
+{"text":"これから毎日野菜を食べなければよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ばよかった is regret about the past, not about the future."}
+{"text":"昨日、地球を一周して歩けばよかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd; no native would say it."}
+{"text":"さっき、自分の右手を見なければよかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd; no native would say it."}
+{"text":"私は私の母の姉の友達の猫の写真を撮ればよかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd; no native would say it."}
+{"text":"昨日、起きるために目を開ければよかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd; no native would say it."}
+{"text":"あの店でケーキが買えばよかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle or adjective form elsewhere; target is fine."}
+{"text":"昨日は寒いかったので、コートを着ればよかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle or adjective form elsewhere; target is fine."}
+{"text":"昨日、あの映画に見なければよかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle or adjective form elsewhere; target is fine."}

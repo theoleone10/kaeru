@@ -1,0 +1,16 @@
+{"text":"五月にしては、今日はずいぶん寒いですね。","label":"correct","error_type":null,"register":"polite","note":"にしては: result surprising given the premise."}
+{"text":"七歳にしては、あの子は絵がとても上手だ。","label":"correct","error_type":null,"register":"casual","note":"にしては: result surprising given the premise."}
+{"text":"金曜日にしては、このレストランは静かですね。","label":"correct","error_type":null,"register":"polite","note":"にしては: result surprising given the premise."}
+{"text":"十二月にしては、今日はとても寒いですね。","label":"incorrect","error_type":"meaning","register":"polite","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"夏にしては、今日は暑くて汗が出た。","label":"incorrect","error_type":"meaning","register":"casual","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"プロにしては、彼はサッカーがとても上手だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"初めてにしては、かなり下手でしたね。","label":"incorrect","error_type":"meaning","register":"casual","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"子どもにしては、この子は体が小さい。","label":"incorrect","error_type":"meaning","register":"casual","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"医者にしては、彼は病気に詳しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"The result is exactly what the premise predicts, so にしては does not fit."}
+{"text":"私は日本人にしては、日本語が世界で一番上手です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but boastful or absurd."}
+{"text":"私にしては、この絵は天才的にきれいに描けた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but boastful or absurd."}
+{"text":"五歳にしては、あの子は宇宙船を作るのが上手だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but boastful or absurd."}
+{"text":"小学生にしては、私の兄の友達の弟は背が高い。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but boastful or absurd."}
+{"text":"初めてにしては、とても上手に歌うました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb or adjective form elsewhere; target is fine."}
+{"text":"七歳にしては、この子は絵が上手のです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb or adjective form elsewhere; target is fine."}
+{"text":"十月にしては、今日は暑いくです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb or adjective form elsewhere; target is fine."}

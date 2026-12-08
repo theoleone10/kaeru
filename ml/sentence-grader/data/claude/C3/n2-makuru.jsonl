@@ -1,0 +1,43 @@
+{"text":"昨日、本を一冊だけ読みまくった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まくる means nonstop; 'just one' contradicts it."}
+{"text":"朝、静かに一杯のお茶を飲みまくった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まくる doesn't fit one calm action."}
+{"text":"私は一回だけ友達に電話をかけまくった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Once only can't be 'like crazy'."}
+{"text":"試験の日、私は静かに一問だけ解きまくった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Calm single action doesn't fit まくる."}
+{"text":"彼女は一度だけ、そっと窓を開けまくった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まくる needs repeated, abandoned action."}
+{"text":"毎日少しずつ、ゆっくり日記を書きまくっている。","label":"incorrect","error_type":"meaning","register":"casual","note":"Slow and little clashes with まくる."}
+{"text":"社長、本日の会議では、資料を読みまくってご報告いたします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Slangy まくる in a formal business report."}
+{"text":"私の姉の友達の兄の犬は、水を飲みまくった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"私は朝から晩まで、空気を食べまくった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Nobody eats air; absurd."}
+{"text":"犬のぬいぐるみが、昨日の夜、私の部屋で食べまくった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd subject."}
+{"text":"夏休みに海で泳ぎまくったので、ひどい日焼けするた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"日焼けするた is broken; まくる is fine."}
+{"text":"歌いまくって、のどがいたいくて、声が出ない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いたいくて is broken; まくる is fine."}
+{"text":"弟は毎晩、ゲームをしまくる、成績が落ちるている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"落ちるている is broken; まくる is fine."}
+{"text":"週末は友達と遊びまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"旅行先で、おみやげを買いまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"昨日は一日中、ゲームをしまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"温泉で、卵を食べまくっちゃった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"フェスで踊りまくって、足が痛い。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"試験前は、一晩中勉強しまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"食べ放題で、肉を食べまくったよ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"夏休みは、毎日泳ぎまくっていた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"友達と、カラオケで歌いまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"面白い漫画を、徹夜で読みまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"新しいカメラで、猫を撮りまくってる。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"暑い日に、冷たい水を飲みまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"昨日の試合で、走りまくって疲れた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"好きなアニメを、三日間見まくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"セールで、靴を買いまくっちゃった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"彼はジムで、毎日走りまくっている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"友達にメールを送りまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"一年ぶりに会って、しゃべりまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"弟は夏休み、虫を捕まえまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"雨の日は、家で寝まくってた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"台風の前に、水を買いまくる人が多い。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"友達と笑いまくった一日だった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"初めての海で、貝を拾いまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"試験が終わって、遊びまくるぞ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"夏祭りで、かき氷を食べまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"彼女は旅行中、写真を送りまくってきた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"公園で、犬が走りまくっている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"引っ越しの前、荷物を捨てまくった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"昨日、動画を見まくって寝不足だ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"ライブで叫びまくって、声がかれた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
