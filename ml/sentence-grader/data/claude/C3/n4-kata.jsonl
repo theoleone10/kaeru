@@ -1,0 +1,13 @@
+{"text":"この料理の作り方は、三十分です。","label":"incorrect","error_type":"meaning","register":"polite","note":"作り方 is method, not duration."}
+{"text":"駅への行き方は、とても近いです。","label":"incorrect","error_type":"meaning","register":"polite","note":"行き方 is way of going, not distance."}
+{"text":"この機械の使い方は、五キロです。","label":"incorrect","error_type":"meaning","register":"polite","note":"使い方 cannot have a weight."}
+{"text":"新しい料理の作り方を、おいしく食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"You cannot eat a method."}
+{"text":"彼女の話し方は、赤くて大きいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"A manner of speaking has no colour or size."}
+{"text":"この薬の飲み方を、昨日買いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"You cannot buy a method."}
+{"text":"水の飲み方を教えてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Adults do not ask how to drink water."}
+{"text":"空気の吸い方がわからないので、困っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody says this."}
+{"text":"彼は毎日、ドアの開け方を三時間も勉強しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"母は私に、目のまばたきの仕方を教えてくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"昨日、先生にならうて、漢字の書き方を覚えました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ならうて is not a て form."}
+{"text":"ねこがかわいいて、飼い方を習いました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"かわいいて is a broken form."}
+{"text":"母がくれるた、料理の作り方のメモを読みました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"くれるた is a broken form."}

@@ -1,0 +1,13 @@
+{"text": "どこへも行きませんでしたが、昨日は京都へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Went nowhere contradicts going to Kyoto."}
+{"text": "来月、友達が日本へ来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past tense for next month."}
+{"text": "家へ帰るので、ずっと会社で仕事をします。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Going home contradicts staying at work."}
+{"text": "毎日歩いて学校へ行きますが、いつも電車で行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Walking contradicts always taking the train."}
+{"text": "今、銀行の中にいますが、これから銀行に行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Already at the bank, yet going there."}
+{"text": "日曜日はずっとうちにいたので、日曜日に海へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stayed home contradicts going to sea."}
+{"text": "私は毎日、私の家から私の家へ行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Goes from home to home."}
+{"text": "昨日、私は宇宙の月へ、歩いて行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: walked to the moon."}
+{"text": "田中さんは、私の父の母の兄の家へ行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "私は部屋の中で、部屋へ行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Going to the room you are in."}
+{"text": "友達は来週、日本へ来ますです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ますです is broken."}
+{"text": "七時にうちへ帰りて、ご飯を食べました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "帰りて is not a て form."}
+{"text": "週末、海へ行きたいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きたいます is a broken form."}

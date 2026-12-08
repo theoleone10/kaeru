@@ -1,0 +1,17 @@
+{"text": "東京は日本の首都であるものがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A neutral fact; ものがある needs an impression."}
+{"text": "このバスは九時に出発するものがある。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Schedule fact, not a felt quality."}
+{"text": "水は百度で沸くものがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Scientific fact; no impression expressed."}
+{"text": "一年は十二か月あるものがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Plain fact, ものがある does not fit."}
+{"text": "この教室には机が二十個あるものがある。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Counting objects, not an impression."}
+{"text": "私の誕生日は五月十日であるものがある。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Neutral fact, not a felt quality."}
+{"text": "朝ご飯のパンには、心に響くものがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overblown for plain bread; unnatural."}
+{"text": "この消しゴムには、人を感動させるものがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd praise for an eraser."}
+{"text": "毎日の歯みがきには、深く考えさせられるものがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Strange weight for a trivial act."}
+{"text": "自動販売機の前に立つと、心に響くものがある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd, nobody says this about a vending machine."}
+{"text": "この絵には、見るた人を感動させるものがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "見るた is a broken form; target fine."}
+{"text": "彼の歌には、心に響くものがある、毎日聞きりたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "聞きりたい is a broken form; target fine."}
+{"text": "古い町のしずかさには、落ち着くものがあり、また行きてたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きてたい is a broken form; target fine."}
+{"text": "祖母の手紙には、胸を打つものがある。", "label": "correct", "error_type": null, "register": "written", "note": "Expresses a deeply moving quality felt in the grandmother's letter."}
+{"text": "冬の朝に外で働くのは、本当につらいものがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "I-adjective plain form plus ものがあります conveys a strong feeling of hardship."}
+{"text": "若い選手の活躍には、目を見張るものがある。", "label": "correct", "error_type": null, "register": "written", "note": "Marks the athletes' performance with には and expresses strong admiration."}
+{"text": "今回の決定には、少し納得できないものがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Negative plain form plus ものがあります expresses a strong impression of doubt."}

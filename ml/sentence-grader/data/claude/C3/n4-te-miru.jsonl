@@ -1,0 +1,13 @@
+{"text": "昨日、電車に傘を忘れてみました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Forgetting is accidental; cannot be tried."}
+{"text": "風邪をひいてみました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Catching a cold is not a trial."}
+{"text": "昨日、道で転んでみました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Falling by accident is not trying."}
+{"text": "大切な試合に負けてみました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Losing is not a trial."}
+{"text": "何度も食べたことがあるので、今日初めて食べてみます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Many times before contradicts first time."}
+{"text": "地震が来たので、驚いてみました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Surprise is involuntary, not a trial."}
+{"text": "毎晩、お風呂で体を洗ってみます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Routine act presented as a trial is odd."}
+{"text": "今朝、歯をみがいてみました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Ordinary routine as a trial is odd."}
+{"text": "毎日、息をしてみます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd to try breathing."}
+{"text": "今、椅子に座ってみています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd trial of sitting."}
+{"text": "新しいラーメン屋に行ってみました、とてもおいしいでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おいしいでした is a broken past."}
+{"text": "この本を読んでみてください、おもしろいくて。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おもしろいくて is a broken adjective."}
+{"text": "日本のお酒を飲んでみたい、まだのむたことがない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "のむたことがない is a broken form."}

@@ -1,0 +1,2 @@
+{"text":"猟師たるもの、昨日山で大きな鹿を見かけた。","label":"incorrect","error_type":"meaning","register":"written","note":"たるもの requires a duty or ideal, not a plain past event.","source_text":"鹿は昔猟の獲物の主たるものだった。"}
+{"text":"猟師たるもの、獲物を大切に扱うべきですが、無駄に撃っちゃダメだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal たるもの and polite ですが with casual 撃っちゃダメだよ.","source_text":"鹿は昔猟の獲物の主たるものだった。"}

@@ -1,0 +1,6 @@
+{"text":"父はテーブルの上座の自分の席に着いて、お祈りを始めった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"始めった is an invalid past conjugation of ichidan verb 始める; should be 始めた.","source_text":"父はテーブルの上座の自分の席に着いて、お祈りを始めた。"}
+{"text":"私が何度に言っても聞いてくれないんだね。","label":"incorrect","error_type":"particle","register":"casual","note":"何度 is an adverbial counter and cannot take the particle に.","source_text":"私が何度言っても聞いてくれないんだね。"}
+{"text":"私が何度言ったても聞いてくれないんだね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言ったても is invalid; ても attaches to the て-form as 言っても.","source_text":"私が何度言っても聞いてくれないんだね。"}
+{"text":"あっちであるあの車なんだけど、ドアが開いてるのよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the location of existence with ある.","source_text":"あっちにあるあの車なんだけど、ドアが開いてるのよ。"}
+{"text":"あっちにあるあの車ですが、ドアが開いてるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"あっちにあるあの車なんだけど、ドアが開いてるのよ。"}
+{"text":"父はテーブルの上座の自分の席に着いて、お祈りをする行動を始めた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say お祈りを始めた rather than お祈りをする行動を始めた.","source_text":"父はテーブルの上座の自分の席に着いて、お祈りを始めた。"}

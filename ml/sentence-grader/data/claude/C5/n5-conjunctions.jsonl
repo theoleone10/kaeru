@@ -1,0 +1,12 @@
+{"text":"いつでも好きな日で来なさい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に to mark the day of coming.","source_text":"いつでも好きな日に来なさい。"}
+{"text":"いつでも好きな日に来るなさい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches なさい to dictionary form 来る instead of stem 来.","source_text":"いつでも好きな日に来なさい。"}
+{"text":"私はいつでもあなたのお手伝いがします。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of します.","source_text":"私はいつでもあなたのお手伝いをします。"}
+{"text":"私はいつでもあなたに助けをあげます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say お手伝いをします or 助けます, not 助けをあげます.","source_text":"私はいつでもあなたのお手伝いをします。"}
+{"text":"あなたの親切はいつでも忘れません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses いつでも (anytime) instead of いつまでも (forever) with 忘れません.","source_text":"あなたの親切はいつまでも忘れません。"}
+{"text":"彼はまるでこの世の中のことを何でも知っているような口で利く。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of を in the fixed expression 口を利く.","source_text":"彼はまるでこの世の中のことを何でも知っているような口を利く。"}
+{"text":"金にあればなんでも買える。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of が for the possessed noun with ある.","source_text":"金があればなんでも買える。"}
+{"text":"金があるばなんでも買える。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"あるば is an invalid ば-form; should be あれば.","source_text":"金があればなんでも買える。"}
+{"text":"それでもそれはやはり本当ですが、誰も信じないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"それでもそれはやはり本当だ。"}
+{"text":"それでもそれはやはり本当かった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Conjugates 本当 like an い-adjective; should be 本当だった.","source_text":"それでもそれはやはり本当だ。"}
+{"text":"あなたの親切はとてもうれしかったですから、いつまでも忘れないぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite でした with rough casual ぜ in one sentence.","source_text":"あなたの親切はいつまでも忘れません。"}
+{"text":"彼はまるでこの世の中のことを何でも知っているような口を利くです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to plain verb 利く instead of 利きます.","source_text":"彼はまるでこの世の中のことを何でも知っているような口を利く。"}

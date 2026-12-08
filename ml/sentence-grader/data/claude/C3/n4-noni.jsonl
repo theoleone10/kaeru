@@ -1,0 +1,13 @@
+{"text":"薬を飲んだのに、熱が下がりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"のに needs an unexpected result; falling fever is expected."}
+{"text":"毎日練習したのに、とても上手になりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: practice leading to skill is expected."}
+{"text":"早く寝たのに、朝はすっきり起きられました。","label":"incorrect","error_type":"meaning","register":"polite","note":"のに conveys frustration; this result is expected."}
+{"text":"約束したのに、友達は時間どおりに来ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Arriving on time is not contrary to the promise."}
+{"text":"日曜日なのに、会社が休みです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Closed on Sunday is expected; no surprise for のに."}
+{"text":"彼は医者なのに、病気のことをよく知っている。","label":"incorrect","error_type":"meaning","register":"casual","note":"A doctor knowing illness is not surprising."}
+{"text":"私の母の姉の夫の弟は、医者なのに、薬が嫌いです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"ここは私の家なのに、家の中に私の家族がいます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd framing; family at home is unremarkable and wordy."}
+{"text":"朝ご飯を口で食べたのに、おいしくなかったです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody says 口で食べた."}
+{"text":"あの人は大人なのに、年を取っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd tautology; nobody would say it."}
+{"text":"雨が降っているのに、傘をさすない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"さすない is a broken negative; のに is fine."}
+{"text":"たくさん食べたのに、まだお腹すくました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"すくました is a broken verb form."}
+{"text":"高かったのに、その時計を買いてしまいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買いて is not a て form."}

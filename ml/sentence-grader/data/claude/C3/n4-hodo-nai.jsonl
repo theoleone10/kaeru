@@ -1,0 +1,13 @@
+{"text":"象は犬ほど大きくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed; false comparison standard."}
+{"text":"新幹線は自転車ほど速くないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed."}
+{"text":"氷はお湯ほど冷たくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed."}
+{"text":"富士山はこの丘ほど高くありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed."}
+{"text":"砂糖は塩ほど甘くないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed."}
+{"text":"太陽は月ほど明るくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Roles reversed."}
+{"text":"この教室は、この教室ほど広くないです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Compared with itself."}
+{"text":"私は、自分ほど背が高くありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Compared with itself."}
+{"text":"母の友達の犬の弟の足ほど、私は速くないです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain."}
+{"text":"私は毎日あるくて、母ほど元気ではありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あるくて is a broken て form."}
+{"text":"朝、おきりて、窓を開けたら、昨日ほど寒くなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"おきりて is a broken て form."}
+{"text":"弟はテレビを見るて、兄ほど勉強しません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見るて is a broken て form."}
+{"text":"昨日の朝ご飯の前の朝ご飯ほど、今日はおいしくない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain."}

@@ -1,0 +1,20 @@
+{"text":"バスはあの長いく曲がりくねった道をはしった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid adverbial form 長いく; i-adjectives drop い before く (長く).","source_text":"バスはあの長く曲がりくねった道をはしった。"}
+{"text":"バスはあの長く曲がりくねった道を通って、駅を行きました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に or へ for the destination of 行く.","source_text":"バスはあの長く曲がりくねった道をはしった。"}
+{"text":"私に友達が着くのをまっているのです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は or が for the subject 私.","source_text":"私は友達が着くのをまっているのです。"}
+{"text":"私は友達が着くのをまっているのですが、まだ来ないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite のですが with casual 来ないよ in one sentence.","source_text":"私は友達が着くのをまっているのです。"}
+{"text":"彼は花にきれいカードを添えて彼女に送った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Missing な after な-adjective きれい before noun カード.","source_text":"彼は花にきれいなカードを添えて彼女に送った。"}
+{"text":"彼は花にきれいなカードを添えて彼女で送った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the recipient 彼女.","source_text":"彼は花にきれいなカードを添えて彼女に送った。"}
+{"text":"彼は物理学をとても好きです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with 好き; should be 物理学が好きです.","source_text":"彼は物理学を専攻している。"}
+{"text":"彼は物理学を自分の専攻として持っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal wording for having a major; natives say 専攻している.","source_text":"彼は物理学を専攻している。"}
+{"text":"にんにくは芽を取り除いた方がおいしい食べられるよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses い-adjective おいしい instead of adverbial form おいしく before 食べられる.","source_text":"にんにくは芽を取り除いた方がおいしく食べられるよ。"}
+{"text":"彼は私でその知らせを教えてくれた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the recipient 私.","source_text":"彼は私にその知らせを教えてくれた。"}
+{"text":"ペンにお名前をお書きください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the writing tool ペン.","source_text":"ペンでお名前をお書きください。"}
+{"text":"ペンでお名前を書くことをしてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stiff unnatural wording; natives say お名前を書いてください, not 書くことをしてください.","source_text":"ペンでお名前をお書きください。"}
+{"text":"医者は私を煙草を止めなさいと言った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the addressee 私 of 言う.","source_text":"医者は私に煙草を止めなさいと言った。"}
+{"text":"医者は私に煙草を止めなさいと言いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言いた is an invalid past form of 言う; should be 言った.","source_text":"医者は私に煙草を止めなさいと言った。"}
+{"text":"鴨川に京都市を貫流している。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of は or が for the subject 鴨川.","source_text":"鴨川は京都市を貫流している。"}
+{"text":"鴨川は京都市を貫流していますが、夏はとても涼しいよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 貫流していますが with casual 涼しいよ in one sentence.","source_text":"鴨川は京都市を貫流している。"}
+{"text":"彼らは古新聞を売り生計にたてている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を in the expression 生計をたてる.","source_text":"彼らは古新聞を売り生計をたてている。"}
+{"text":"彼らは古新聞を売ることを行って生計をたてている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkwardly wordy 売ることを行って; natives simply say 売って or 売り.","source_text":"彼らは古新聞を売り生計をたてている。"}
+{"text":"にんにくは芽を取り除いた方がおいしく食べられますけど、そのままでもうまいよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 食べられますけど with rough casual うまいよ in one sentence.","source_text":"にんにくは芽を取り除いた方がおいしく食べられるよ。"}
+{"text":"彼は私にその知らせを教えてくれましたが、本当にうれしかったよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite くれましたが with casual うれしかったよ in one sentence.","source_text":"彼は私にその知らせを教えてくれた。"}

@@ -1,0 +1,13 @@
+{"text": "明日雨が降るという傘を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "という+Noun needs news/idea nouns, not a physical umbrella."}
+{"text": "彼が来るというケーキを食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cake is not content of a clause."}
+{"text": "駅が閉まるという靴をはいています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Shoes cannot be 'the shoes that the station closes'."}
+{"text": "地震があったという辞書を引いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Dictionary is not an information noun for a clause."}
+{"text": "山田さんが引っ越すというペンを借りた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Pen cannot take a content clause with という."}
+{"text": "日本へ行きたいという電車に乗りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Train cannot be 'the train that I want to go to Japan'."}
+{"text": "私は「ペン」というペンで名前を書きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Calling a pen 'a pen called pen' is pointless."}
+{"text": "「犬」という動物は「ワン」という声を出す。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stiff, textbook-like naming of obvious things."}
+{"text": "私は「朝」という時間に「起きる」という行動をした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of という; no one speaks like this."}
+{"text": "彼は「歩く」という方法で「家」という場所へ帰った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly wordy; natives say 歩いて家へ帰った."}
+{"text": "日本へ留学したいという気持ちがありいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ありいます is broken; という is fine."}
+{"text": "町にスーパーができるという話をききたます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ききたます is broken; という is fine."}
+{"text": "新しい駅ができるという話を聞くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "聞くました is broken; という is fine."}

@@ -1,0 +1,13 @@
+{"text":"危ないですから、気をつけないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Danger contradicts asking not to be careful."}
+{"text":"のどが痛いですから、水を飲まないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Sore throat contradicts not drinking water."}
+{"text":"時間がありませんから、急がないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"No time contradicts not hurrying."}
+{"text":"道が暗いですから、電気をつけないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Dark road contradicts no light."}
+{"text":"勉強したいですから、静かにしないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Wanting to study contradicts asking for noise."}
+{"text":"日本語が上手になりたいから、日本語を勉強しないでください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradiction in the reason."}
+{"text":"ここで息をしないでください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody asks this."}
+{"text":"私の耳の中で泳がないでください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request."}
+{"text":"部屋の天井を歩かないでください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request."}
+{"text":"私の目の中に入らないでください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request."}
+{"text":"ここで大きいく声で話さないでください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいく is broken."}
+{"text":"窓を開けないでください、さむいくなりますから。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"さむいく is a broken form."}
+{"text":"ここに車を止めないでくださいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"くださいです is ungrammatical."}

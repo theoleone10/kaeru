@@ -1,0 +1,20 @@
+{"text":"私が駅で彼女を会ったのはまったくの偶然でした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the verb 会う.","source_text":"私が駅で彼女に会ったのはまったくの偶然でした。"}
+{"text":"私が駅で彼女に会いたのはまったくの偶然でした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会いた is an invalid past form of 会う; should be 会った.","source_text":"私が駅で彼女に会ったのはまったくの偶然でした。"}
+{"text":"背の高いの男性でした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Adds an ungrammatical の after the い-adjective 高い before 男性.","source_text":"背の高い男性でした。"}
+{"text":"彼は今でも背の高い男性でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses past でした with 今でも for a continuing present state; needs です.","source_text":"背の高い男性でした。"}
+{"text":"3時間を遅刻でした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of の to link 3時間 and 遅刻.","source_text":"3時間の遅刻でした。"}
+{"text":"時間通りに着いたので、3時間の遅刻でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Affirms 3時間の遅刻でした after arriving on time; contradicts the situation.","source_text":"3時間の遅刻でした。"}
+{"text":"彼女は彫りの深くて顔立ちの女の子でした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses て-form 深くて instead of plain 深い to modify 顔立ち.","source_text":"彼女は彫りの深い顔立ちの女の子でした。"}
+{"text":"彼女に彫りの深い顔立ちの女の子でした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は to mark the topic 彼女.","source_text":"彼女は彫りの深い顔立ちの女の子でした。"}
+{"text":"彼女の考えは、いわゆる進歩的ものでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Drops required な after な-adjective 進歩的 before もの.","source_text":"彼女の考えは、いわゆる進歩的なものでした。"}
+{"text":"私がトムを出会ったのは今年の1月のことでした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the verb 出会う.","source_text":"私がトムに出会ったのは今年の1月のことでした。"}
+{"text":"私がトムに出会ったのは今年の中の1月のことでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 今年の中の1月 is an unnatural literal translation of 今年の1月.","source_text":"私がトムに出会ったのは今年の1月のことでした。"}
+{"text":"今ちょうど走っているので、汗だくでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses past でした for a current state while running now; needs です.","source_text":"汗だくでした。"}
+{"text":"体からたくさん汗を作ったので、汗だくでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation 汗を作る; natives say 汗をかく.","source_text":"汗だくでした。"}
+{"text":"たぶん、明日は平凡な日でした。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses past でした with たぶん and 明日 where conjecture でしょう is needed.","source_text":"平凡な日でした。"}
+{"text":"平凡の日でした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses の instead of な after な-adjective 平凡 before 日.","source_text":"平凡な日でした。"}
+{"text":"君がその計画を実行するのを難しいしているのはなんでしたか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses 難しいしている instead of adverbial 難しくしている.","source_text":"君がその計画を実行するのを難しくしているのはなんでしたか。"}
+{"text":"このお支払いが清算できないご事情をおありでしたら、ご連絡ください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with honorific おありでしたら.","source_text":"このお支払いが清算できないご事情がおありでしたら、ご連絡ください。"}
+{"text":"このお支払いが清算できないご事情がおありでしたら、連絡してね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal keigo おありでしたら with casual 連絡してね.","source_text":"このお支払いが清算できないご事情がおありでしたら、ご連絡ください。"}
+{"text":"彼女の考えは、いわゆる進歩的なものでしたが、俺にはさっぱりわかんねーよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ものでしたが with rough casual 俺にはさっぱりわかんねーよ.","source_text":"彼女の考えは、いわゆる進歩的なものでした。"}
+{"text":"てめえがその計画を実行するのを難しくしているのはなんでしたか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes vulgar pronoun てめえ with polite なんでしたか.","source_text":"君がその計画を実行するのを難しくしているのはなんでしたか。"}

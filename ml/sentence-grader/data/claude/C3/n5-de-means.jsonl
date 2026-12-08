@@ -1,0 +1,13 @@
+{"text":"友だちで映画を見に行きます。","label":"incorrect","error_type":"meaning","register":"polite","note":"で cannot mark a companion; needs と."}
+{"text":"先生で日本語を勉強しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"で as means does not fit a teacher."}
+{"text":"足で駅へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Going is 歩いて, not 足で."}
+{"text":"来週で映画を見ます。","label":"incorrect","error_type":"meaning","register":"polite","note":"で is not a time marker here."}
+{"text":"日本語で山に登りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Language as means for climbing makes no sense."}
+{"text":"昨日は電車で雨でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Means で does not fit weather."}
+{"text":"はしで水を飲みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody drinks water with chopsticks."}
+{"text":"フォークでコーヒーを飲みます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody drinks coffee with a fork."}
+{"text":"ペンで髪を切りました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Cutting hair with a pen is absurd."}
+{"text":"毎朝、スプーンで歯を磨きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Brushing teeth with a spoon is absurd."}
+{"text":"毎日、バスで学校へ行くません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くません is a broken negative."}
+{"text":"日本語で手紙を書います。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"書います is not a verb form."}
+{"text":"ペンで名前を書くた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"書くた is a broken past."}

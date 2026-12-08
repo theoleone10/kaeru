@@ -1,0 +1,13 @@
+{"text":"昨日、うっかり財布を落としといた。","label":"incorrect","error_type":"meaning","register":"casual","note":"とく is deliberate prep; an accident does not fit."}
+{"text":"転んで足をけがしといたから、今日は走れない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Getting injured by falling is not prepared on purpose."}
+{"text":"宿題、うっかり家に忘れといたから、怒られた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Forgetting accidentally cannot be とく."}
+{"text":"パーティーが終わったあとで、飲み物を買っとくよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"とく prepares beforehand; after the party is too late."}
+{"text":"財布を盗まれといて、すごく困ったよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Being robbed is not a deliberate advance action."}
+{"text":"明日の夜のために、今、夢を見とくね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Dreaming as advance preparation is absurd."}
+{"text":"ごはんの前に、息をしとくね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Breathing as advance preparation is odd."}
+{"text":"明日の天気を、今夜のうちに晴らしとくね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd claim of preparing tomorrow's weather."}
+{"text":"ねえ、先に自分の名前を言っとくね、自分に。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Saying your name to yourself in advance is odd."}
+{"text":"あした、早く起きるて、掃除しとくね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"起きるて is not a て form; target fine."}
+{"text":"友達が来る前に、部屋をきれいを片づけとくね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"きれいを should be きれいに; target fine."}
+{"text":"窓を開けといたから、へやがさむいなった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"さむいなった is broken; should be さむくなった."}
+{"text":"風邪をひいといたから、明日は休むね。","label":"incorrect","error_type":"meaning","register":"casual","note":"Catching a cold is not deliberate advance prep."}

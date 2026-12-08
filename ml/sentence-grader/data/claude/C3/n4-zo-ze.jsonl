@@ -1,0 +1,13 @@
+{"text": "明日は雨が降ろうぜ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ぜ invitation needs a person acting; rain cannot be invited."}
+{"text": "逃げろ、ここはとても安全だぞ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A warning to flee contradicts safety."}
+{"text": "気をつけろ、床がぬれているが、まったく滑らないぞ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Warning contradicts saying it is not slippery."}
+{"text": "桜が咲こうぜ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Let's-form cannot apply to blossoms."}
+{"text": "いっしょに映画を見ようぜ、私は一人で行くぞ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Invitation contradicts going alone."}
+{"text": "ここは静かだぞ、うるさくて何も聞こえないぞ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Quiet and noisy contradict."}
+{"text": "私は今、息をしているぞ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Asserting breathing is odd."}
+{"text": "一足す一は二だぜ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd emphatic about trivial math."}
+{"text": "今、私は呼吸をしているぜ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd friendly emphasis."}
+{"text": "私は今、ここに立っているぞ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd emphasis on obvious state."}
+{"text": "今日は寒いぞ、コートを着るて行け。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "着るて is not a て form."}
+{"text": "よし、明日から毎日走るぞ、くつを買うた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買うた is a broken past."}
+{"text": "危ないぞ、車が来るいる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "来るいる is a broken progressive."}

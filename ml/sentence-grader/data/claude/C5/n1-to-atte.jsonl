@@ -1,0 +1,2 @@
+{"text":"お金が足りないとあって、少し貸してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses とあって for an everyday personal reason and follows it with a request.","source_text":"彼は金がうんとあって使えない。"}
+{"text":"彼は大金持ちとあって、お金の使い道を困っているようだ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive 困る; should be 使い道に困っている.","source_text":"彼は金がうんとあって使えない。"}

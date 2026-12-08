@@ -1,0 +1,13 @@
+{"text": "このケーキはおいしくないので、全部食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not tasty gives no reason to eat it all."}
+{"text": "今日は寒くないので、厚いコートを着ます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not cold gives no reason for a thick coat."}
+{"text": "この部屋は広くありませんから、百人入れます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not spacious contradicts fitting 100 people."}
+{"text": "この道は長くないので、とても疲れました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Short road does not explain being tired."}
+{"text": "夏は暑くないので、毎日汗をかきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not hot contradicts sweating daily."}
+{"text": "この映画は面白くなかったので、もう一度見たいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Boring film gives no reason to rewatch."}
+{"text": "私の目は広いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Eyes are not 広い; natives say 大きい."}
+{"text": "私の足は新しいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: legs are not 新しい."}
+{"text": "今日の空は安いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: sky is not 安い."}
+{"text": "この雨は広いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: rain is not 広い."}
+{"text": "今日はとても暑いですから、水を飲むます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲むます is a broken verb form."}
+{"text": "私の部屋は小さいですですね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですです doubles the copula."}
+{"text": "大きい犬が公園で走るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "走るました is a broken verb form."}

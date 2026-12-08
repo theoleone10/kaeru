@@ -1,0 +1,13 @@
+{"text":"五分で終わる掃除を、最後までやり抜きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"抜く needs hard effort; a trivial task does not fit."}
+{"text":"コンビニまで楽に歩き抜いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Easy short walk; 抜く implies difficulty."}
+{"text":"辛い練習だったので、途中でやり抜いてやめた。","label":"incorrect","error_type":"meaning","register":"written","note":"やり抜く means finishing; quitting midway contradicts it."}
+{"text":"簡単な計算問題を考え抜いたら、一秒でわかりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"考え抜く implies long thought, not an instant answer."}
+{"text":"先生に「おはよう」と言い抜いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Everyday greeting is not a thing to do thoroughly."}
+{"text":"毎日の歯みがきを楽に磨き抜いています。","label":"incorrect","error_type":"meaning","register":"polite","note":"抜く is not for easy routine actions."}
+{"text":"夢の中で一晩中、猫をなで抜いた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd use of 抜く."}
+{"text":"信号が青になるまで、じっと待ち抜きました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"待ち抜く for waiting at a light is odd."}
+{"text":"弟は去年の夏、毎日アイスを食べ抜いた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"食べ抜く for eating ice cream is odd."}
+{"text":"社長は会議の前に、鉛筆を削り抜いた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Sharpening a pencil thoroughly is an odd use."}
+{"text":"最後まで頑張り抜いたが、結果はいいくなかったです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いいくなかった is a broken adjective form."}
+{"text":"彼は難しい問題を考え抜いて、答えが見つけた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Wrong particle: 答えを見つけた."}
+{"text":"二年かかったが、論文を書き抜いて、卒業しまいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"卒業しまいました lacks て; should be 卒業してしまいました."}

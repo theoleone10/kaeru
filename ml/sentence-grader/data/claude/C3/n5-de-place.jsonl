@@ -1,0 +1,13 @@
+{"text":"部屋で猫がいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"庭で花があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"机の上で本があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"駅で友だちがいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"教室で先生がいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"冷蔵庫で牛乳があります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Existence takes に, not で."}
+{"text":"日本の東京の駅の前の店の中で、パンを買います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of places."}
+{"text":"冷蔵庫の中でテニスをします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd place for tennis."}
+{"text":"屋根の上で晩ご飯を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd place for dinner."}
+{"text":"海の中で手紙を書きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd place for writing a letter."}
+{"text":"図書館で勉強するます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"するます is a broken verb form."}
+{"text":"海でを泳ぎます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stray を after で breaks the sentence."}
+{"text":"図書館で本を読みますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"読みますた is a broken past."}

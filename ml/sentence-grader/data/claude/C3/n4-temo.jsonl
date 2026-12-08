@@ -1,0 +1,13 @@
+{"text": "勉強しても、試験に合格しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ても needs contrast; passing after study is expected."}
+{"text": "ご飯を食べても、お腹がいっぱいになりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast: eating makes you full."}
+{"text": "雨が降っても、道がぬれました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast: rain makes roads wet."}
+{"text": "走っても、疲れました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No contrast: running tires you."}
+{"text": "薬を飲んでも、風邪が治りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ても implies an unexpected result; healing is expected."}
+{"text": "いくら食べても、お腹がいっぱいになりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "いくら〜ても needs a result that does not follow."}
+{"text": "雨が降っても、空から水が落ちてきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly literal, no concession."}
+{"text": "寝ても、目を閉じて寝ています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and odd."}
+{"text": "歩いても、足を使って歩きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "States the obvious oddly."}
+{"text": "病気でも、体の調子が悪いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant, nobody says it."}
+{"text": "雨が降っても、私は学校を行きます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行く takes へ or に, not を."}
+{"text": "いくら勉強しても、わかりくないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "わかりくない is a broken negative."}
+{"text": "寒くても、窓を開けるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "開けるました is a broken polite past."}

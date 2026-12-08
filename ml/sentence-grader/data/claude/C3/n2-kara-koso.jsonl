@@ -1,0 +1,63 @@
+{"text": "毎日練習したからこそ、少しも上手にならなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Practice is not a reason for no improvement."}
+{"text": "雨が降ったからこそ、道がすっかり乾いている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rain can't be the reason for a dry road."}
+{"text": "風が全くなかったからこそ、木の葉が激しく揺れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No wind is no reason for shaking leaves."}
+{"text": "昨夜はよく寝たからこそ、今とても眠いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sleeping well is no reason for being sleepy."}
+{"text": "背が低いからこそ、一番高い棚に手が届く。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Being short is no reason to reach a high shelf."}
+{"text": "電車がすいていたからこそ、座れませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An empty train is no reason for not sitting."}
+{"text": "トイレに行きたいからこそ、トイレに行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Heavy emphasis on a trivial, circular reason."}
+{"text": "りんごは赤いからこそ、私の目に赤く見えるのだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd, circular use of strong emphasis."}
+{"text": "信号が赤い光を出したからこそ、私の足は止まった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes stopping at a light like this."}
+{"text": "姉の夫の母の友達の家の猫だからこそ、かわいい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "君を信じているからこそ、本当のことを話すたい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "話すたい should be 話したい."}
+{"text": "若いからこそ、いろいろな国へ行くてみるべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行くてみる should be 行ってみる."}
+{"text": "大変だったからこそ、終わった時は嬉しいかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "嬉しいかった should be 嬉しかった."}
+{"text": "親友だからこそ、言いにくいことも言うんだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "平和だからこそ、人々は安心して暮らせる。", "label": "correct", "error_type": null, "register": "written", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "皆さんの応援があったからこそ、優勝できました。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "一度あきらめたからこそ、今の仕事に出会えた。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "寒い土地だからこそ、こんなに甘いりんごができます。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "小さな会社だからこそ、社員の声が社長に届く。", "label": "correct", "error_type": null, "register": "written", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "お前を信じているからこそ、この仕事を任せるんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "若いからこそ、何度でもやり直せるのです。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "便利な時代だからこそ、手で書く手紙がうれしい。", "label": "correct", "error_type": null, "register": "written", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "苦い薬だからこそ、よく効くんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "先生が厳しかったからこそ、ここまで成長できました。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "離れて暮らしているからこそ、家族のことをよく考える。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "言葉が通じないからこそ、笑顔が大切になる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "時間がないからこそ、落ち着いて準備しましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "難しいからこそ、やってみたくなるんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "情報が多いからこそ、正しく選ぶ力が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "母が働いてくれたからこそ、私は大学に行けました。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "好きだからこそ、うそは言いたくない。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "人は弱いからこそ、助け合って生きていく。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "毎日使う物だからこそ、良い物を選びたいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "貧しかったからこそ、お金の大切さがわかる。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "歴史を学んだからこそ、今の問題が見えてくる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "お客様がいるからこそ、店を続けられます。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "雨の日だからこそ、ゆっくり本が読めるんだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "命には終わりがあるからこそ、美しい。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "初めての海外だからこそ、よく調べて行きました。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "兄弟だからこそ、負けたくないんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "失うものがないからこそ、思い切って挑戦できる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "病気をしたからこそ、健康に気をつけています。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "チームで戦ったからこそ、あの試合に勝てたんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "心配しているからこそ、何度も電話するんですよ。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "自分で作ったからこそ、こんなにおいしく感じる。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "米は毎日食べるからこそ、品質が問われる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "子どもだからこそ、気づくこともあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "遠回りしたからこそ、この景色が見られたんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "農家の努力があるからこそ、野菜が店に並ぶ。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "予算が少ないからこそ、アイデアが生まれます。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "試験が大変だったからこそ、合格がうれしい。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "危険な仕事だからこそ、安全の確認が欠かせない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "冬が長いからこそ、春が待ち遠しいのです。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "本気だからこそ、けんかになることもある。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "意見が違うからこそ、話し合う意味がある。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "祖父が木を植えたからこそ、今この森があります。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "機械が発達したからこそ、人の心が求められる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "皆が忙しいからこそ、声をかけ合いましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "からこそ stresses that this very reason matters."}
+{"text": "君が隣にいたからこそ、怖くなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "古い家だからこそ、落ち着くんです。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}
+{"text": "あの時転んだからこそ、妻と知り合えたんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "からこそ stresses that this very reason matters."}
+{"text": "音楽には言葉がないからこそ、誰にでも伝わる。", "label": "correct", "error_type": null, "register": "written", "note": "からこそ stresses that this very reason matters."}
+{"text": "あなたが正直だからこそ、皆が信頼するんです。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun or な-adjective + だからこそ stresses the real reason."}

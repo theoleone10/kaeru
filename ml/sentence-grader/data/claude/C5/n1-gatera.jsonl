@@ -1,0 +1,12 @@
+{"text":"取引先へ行きがてら、財布を落としてしまった。","label":"incorrect","error_type":"meaning","register":"casual","note":"がてら requires an intentional second action, not an accidental mishap.","source_text":"取引先へ行きがてら、昼ごはんを食べた。"}
+{"text":"地元の観光がてら、昔の学校を寄ってみた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with the intransitive verb 寄る.","source_text":"地元の観光がてら、昔の学校に寄ってみた。"}
+{"text":"買い物がてら、ずっとスマホで動画を見ていた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses がてら for simultaneous actions where ながら is needed.","source_text":"買い物がてら、本屋にも寄った。"}
+{"text":"サイクリングがてら、湖のほとりに写真を撮った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location where photos were taken.","source_text":"サイクリングがてら、湖のほとりで写真を撮った。"}
+{"text":"サイクリングがてら、湖のほとりで雨が降ってきた。","label":"incorrect","error_type":"meaning","register":"casual","note":"がてら requires an intentional action by the same subject, not rain starting.","source_text":"サイクリングがてら、湖のほとりで写真を撮った。"}
+{"text":"友達を駅まで送りがてら、夕飯の材料が買った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 買った.","source_text":"友達を駅まで送りがてら、夕飯の材料を買った。"}
+{"text":"友達を駅まで送りがてら、夕飯の材料を買いて、家に帰った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いて is an invalid て-form of 買う; should be 買って.","source_text":"友達を駅まで送りがてら、夕飯の材料を買った。"}
+{"text":"お使いがてら、公園で少し時間を殺してきた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 時間を殺す; natives say 時間をつぶす to kill time.","source_text":"お使いがてら、公園で少し遊んできた。"}
+{"text":"取引先へ行きがてら、昼ごはんを食べましたが、午後は会議の予定である。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 食べましたが with stiff written である in one sentence.","source_text":"取引先へ行きがてら、昼ごはんを食べた。"}
+{"text":"地元の観光がてら、昔の学校に寄って、先生と楽しい時間を消費した。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 楽しい時間を消費する; natives say 楽しい時間を過ごす.","source_text":"地元の観光がてら、昔の学校に寄ってみた。"}
+{"text":"買い物がてら、本屋にも寄ったが、新しい店舗はとてもきれいかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"きれい is a な-adjective; past tense must be きれいだった, not きれいかった.","source_text":"買い物がてら、本屋にも寄った。"}
+{"text":"お使いがてら、公園で少し遊んできましたが、すごく楽しかったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 遊んできましたが with rough casual 楽しかったぜ.","source_text":"お使いがてら、公園で少し遊んできた。"}

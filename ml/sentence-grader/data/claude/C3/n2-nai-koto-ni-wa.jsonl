@@ -1,0 +1,63 @@
+{"text": "練習しないことには、必ず上手になる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Needs a negative result, not guaranteed improvement."}
+{"text": "薬を飲まないことには、病気がすぐに治る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Positive result doesn't fit an essential condition."}
+{"text": "雨が降らないことには、試合ができます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Result must be negative; being able doesn't fit."}
+{"text": "切符を買わないことには、電車に乗れる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Result must be negative: 乗れない."}
+{"text": "窓を閉めないことには、部屋がとても暖かいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Positive result doesn't follow \"unless\"."}
+{"text": "お金を貯めないことには、旅行に行きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation can't follow ないことには."}
+{"text": "口を開けないことには、口が開かない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Circular statement nobody would say."}
+{"text": "兄の会社の社長の友達の車が来ないことには帰れません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "二つの目を開けないことには、目でテレビの絵を見られない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody describes watching TV like this."}
+{"text": "足を前に出さないことには、足は前に出ない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Circular and absurd."}
+{"text": "実物を見ないことには、買うどうか決められません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うどうか should be 買うかどうか."}
+{"text": "彼に会わないことには、話を進むことができない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Intransitive 進む can't take 話を; needs 進める."}
+{"text": "説明を読まないことには、使い方がわかるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "わかるない should be わからない."}
+{"text": "電気が直らないことには、仕事が始められません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "鍵が見つからないことには、家に入れないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "原因を調べないことには、対策を立てられない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "食べてみないことには、おいしいかどうか言えません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "火がつかないことには、料理ができない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "国民の理解を得ないことには、改革は進まない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "全員がそろわないことには、バスは出発できない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "医者に診てもらわないことには、安心できません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "宿題を終えないことには、遊びに行けないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "水がないことには、植物は育たない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "予約をしないことには、あの店には入れません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "雪がやまないことには、山に登れない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "ちゃんと謝らないことには、許してもらえないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "証拠が出ないことには、彼を逮捕できない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "住所がわからないことには、荷物が送れません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "本を読まないことには、感想なんて書けない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "働かないことには、生活が成り立たない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "写真がないことには、申し込みができないんです。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "起きてくれないことには、布団が片づけられない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "道が開かないことには、車は一歩も進めない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "基礎を覚えないことには、応用問題は解けない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "部長の許可をもらわないことには、出張に行けません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "荷物を減らさないことには、かばんが閉まらない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "会って話さないことには、誤解は解けない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "やってみないことには、何も始まらないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "風が吹かないことには、船は動かない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "人手が増えないことには、店を続けられない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "母が帰らないことには、夕食が食べられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "電池を替えないことには、時計が動かない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "資金が集まらないことには、計画は実現しない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "外国語は話さないことには、上手になりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "薬が効かないことには、熱も下がらないだろう。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "パスワードを思い出さないことには、開けられない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "法律が変わらないことには、問題は解決しない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "検査をしないことには、病名はわかりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "泥を落とさないことには、家に上がれないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "切符がないことには、中に入れてもらえない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "歴史を知らないことには、この国を理解できない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "履いてみないことには、サイズが合うかわかりません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "相手の顔を見ないことには、本気かどうかわからない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "会議で決まらないことには、次の段階に進めない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "予定が決まらないことには、ホテルを予約できません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "霧が晴れないことには、飛行機は飛べない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "母を説得しないことには、留学なんてできない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "努力しないことには、成功は得られない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "部屋を片づけないことには、お客さんを呼べません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "種をまかないことには、花は咲かない。", "label": "correct", "error_type": null, "register": "written", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "机を運び出さないことには、掃除ができません。", "label": "correct", "error_type": null, "register": "polite", "note": "Unless the condition is met, the rest is impossible."}
+{"text": "本気を出さないことには、あのチームには勝てない。", "label": "correct", "error_type": null, "register": "casual", "note": "Unless the condition is met, the rest is impossible."}
+{"text":"材料がそろわないことには、料理は始められない。","label":"correct","error_type":null,"register":"casual","note":"Without ingredients, cooking cannot start."}

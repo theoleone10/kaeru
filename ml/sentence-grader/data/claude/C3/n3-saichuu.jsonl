@@ -1,0 +1,40 @@
+{"text": "電話で話している最中に、電池が切れた。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "授業の最中に、先生の携帯が鳴った。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "シャワーを浴びている最中に、誰かが来た。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "食事の最中に、地震が起きました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "今、掃除をしている最中です。", "label": "correct", "error_type": null, "register": "polite", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "彼は宿題の最中に寝てしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "試合の最中に、雨が降ってきました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "今ちょうど、晩ご飯を作っている最中だよ。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "スピーチの最中に、マイクが壊れました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "映画を見ている最中に、スマホが鳴った。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "運転している最中に眠くなって、危なかった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "面接の最中に、緊張して声が出なくなった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "今は会議の最中なので、後でかけ直します。", "label": "correct", "error_type": null, "register": "polite", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "洗濯物を干している最中に、雨が降り出した。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "ゲームをしている最中に、母に呼ばれた。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "仕事の最中に、友達からメールが来ました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "話の最中に、急に電気が消えた。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "引っ越しの最中に、大事な皿を割ってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "勉強している最中に、弟が部屋に入ってきた。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "工事の最中に、道が通れなくなりました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "今、ご飯を食べている最中なんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "彼女が歌っている最中に、停電になった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "料理の最中に、指を切ってしまいました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "手術の最中に、地震があったそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "メールを書いている最中に、パソコンが固まった。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "散歩の最中に、昔の友達に会いました。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "電車に乗っている最中に、財布がないと気づいた。", "label": "correct", "error_type": null, "register": "casual", "note": "最中 after ている or noun の, interrupted activity."}
+{"text": "彼は十年間、東京に住んでいる最中です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "最中 is for an activity in progress, not long-term states."}
+{"text": "私は大学生の最中です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Long-term state, not an activity in progress."}
+{"text": "彼は今、病気の最中です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A state, not an activity."}
+{"text": "明日、旅行に行く最中です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "最中 cannot refer to a future event."}
+{"text": "会議の最中に、会議はとっくに終わっていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Already finished, so not in the middle."}
+{"text": "結婚の最中に、二人は幸せに暮らしています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Long-term life, not an activity in progress."}
+{"text": "私は息をしている最中に、ご飯を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd choice of activity."}
+{"text": "瞬きをしている最中に、授業が終わった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody frames blinking as an activity."}
+{"text": "考えている最中に、頭が一つありました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsensical sentence."}
+{"text": "呼吸の最中に、友達と話した。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd noun for 最中."}
+{"text": "会議の最中に、電話がなるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "なるました is a broken verb form."}
+{"text": "シャワーをあびている最中に、友達が来るた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "来るた is a broken past."}
+{"text": "料理を作っている最中に、火が大きいなって驚いた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "大きいなって is a broken form."}

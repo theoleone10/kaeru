@@ -1,0 +1,13 @@
+{"text": "はじめまして、私は去年東京で車を買いましたね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ね assumes shared knowledge; stranger cannot know."}
+{"text": "はじめまして、私の家は駅から歩いて十分ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "New info to a stranger needs よ."}
+{"text": "はじめまして、私は大学三年生で、妹が二人いますね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stranger does not share this knowledge."}
+{"text": "はじめまして、私は毎朝六時に起きて走りますね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Presents unknown facts as shared."}
+{"text": "初めてお会いしますが、私は医者ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stranger cannot already know; ね misfit."}
+{"text": "初めてお会いしますが、私は田中さんの弟の友達ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Introducing new information, not shared."}
+{"text": "雨ですね、雨ですね、雨ですね。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeated ね sounds absurd."}
+{"text": "本研究の結果は、表のとおりですね。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Chatty ね in academic writing."}
+{"text": "首相は昨日、東京を訪問しましたね。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "ね in a news report is odd."}
+{"text": "皆さん、本日はご卒業おめでとうございますね。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Chatty ね in a formal speech."}
+{"text": "昨日は友達と映画を見るましたね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るました is a broken verb."}
+{"text": "来週のテストは、難しいです思いますね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Missing と before 思います."}
+{"text": "朝ごはんにパンを食べて、コーヒーを飲むますね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲むます is a broken verb."}

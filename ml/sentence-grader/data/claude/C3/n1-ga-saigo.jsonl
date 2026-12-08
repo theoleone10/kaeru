@@ -1,0 +1,53 @@
+{"text": "この薬を飲んだら最後、すぐに元気になりますよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たら最後 implies a bad or irreversible result, not recovering nicely."}
+{"text": "毎日運動を続けたが最後、健康な体が手に入る。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "が最後 cannot introduce a desirable outcome like getting healthy."}
+{"text": "駅に着いたら最後、私に電話してくださいね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たら最後 expresses an irreversible bad result, not a simple request."}
+{"text": "試験に合格したが最後、みんなで祝いましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "が最後 cannot be used for positive plans or invitations."}
+{"text": "一生懸命勉強したが最後、希望の大学に受かった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "が最後 requires a negative or extreme consequence, not academic success."}
+{"text": "春が来たら最後、庭にきれいな花が咲くんだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たら最後 implies a bad or inescapable result, not pleasant blossoms."}
+{"text": "私の母の妹の夫が寝たら最後、全く起きない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Excessive possessive chain 私の母の妹の夫 is unnatural; target is fine."}
+{"text": "彼は口の中にお菓子を入れたが最後、食べ続ける。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "口の中にお菓子を入れる is awkward phrasing for eating snacks."}
+{"text": "私は自分の頭を枕に置いたら最後、起きられません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "私は自分の頭を枕に置く is unnatural literal phrasing; target is fine."}
+{"text": "犬が人間の靴を歯で噛んだが最後、靴が破損する。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless 歯で and stiff 靴が破損する sound robotic and unnatural."}
+{"text": "この森に迷い込んだら最後、二度と出れるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出れるない is a broken negative form; target たら最後 is fine."}
+{"text": "父が怒り出したら最後、誰も話しかけるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話しかけるません is an invalid polite negative; target is fine."}
+{"text": "一度信頼を失ったが最後、回復は難しいである。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "難しいである is ungrammatical with an i-adjective; target is fine."}
+{"text": "こたつに入ったら最後、もう動けなくなるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 after 入った for an inescapable habit."}
+{"text": "このバスに乗り遅れたら最後、次の便は明日です。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 shows the severe consequence of missing the bus."}
+{"text": "兄は車のことを話し出したが最後、止まらない。", "label": "correct", "error_type": null, "register": "casual", "note": "が最後 describes a habit that won't stop once started."}
+{"text": "情報がネットに流れたが最後、完全に消すことはできない。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 emphasizes the irreversible consequence of leaked data."}
+{"text": "あの人にお金を貸したら最後、戻ってきませんよ。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 warns that lent money will never be returned."}
+{"text": "ポテトチップスは開けたら最後、一袋食べちゃう。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 expresses an uncontrollable eating habit."}
+{"text": "契約書に署名したが最後、後戻りは許されない。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 stresses that signing a contract is irreversible."}
+{"text": "妻は買い物に出かけたが最後、半日は帰りません。", "label": "correct", "error_type": null, "register": "polite", "note": "が最後 captures an extreme shopping habit."}
+{"text": "昼寝をしたら最後、夜に全然眠れなくなる。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 shows the unwanted effect of taking a nap."}
+{"text": "ここで一歩踏み外したが最後、命を落としかねない。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 conveys the fatal danger of a single misstep."}
+{"text": "課長に見つかったら最後、一時間は説教されます。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 highlights the inevitable scolding if caught."}
+{"text": "弟はすねたが最後、一日中口をきいてくれない。", "label": "correct", "error_type": null, "register": "casual", "note": "が最後 expresses a stubborn habit once he starts sulking."}
+{"text": "乾燥した山林で火がついたが最後、瞬く間に燃え広がる。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 describes an unstoppable wildfire once ignited."}
+{"text": "寝る前にスマホを見たら最後、寝不足になります。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 shows the bad result of checking one's phone."}
+{"text": "ギャンブルに手を出したら最後、破滅するぞ。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 warns of ruin once someone starts gambling."}
+{"text": "敵に弱みを握られたら最後、交渉は不利になる。", "label": "correct", "error_type": null, "register": "written", "note": "たら最後 stresses the irreversible setback of exposed weakness."}
+{"text": "パスワードを忘れたが最後、もうログインできません。", "label": "correct", "error_type": null, "register": "polite", "note": "が最後 warns of permanent lockout after forgetting a password."}
+{"text": "この店に行ったら最後、おいしいパンが買えますよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たら最後 implies a negative or irreversible outcome, not buying delicious bread."}
+{"text": "丁寧に謝ったが最後、相手は笑顔で許してくれた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "が最後 requires a bad or extreme result, not being warmly forgiven."}
+{"text": "新技術を導入したが最後、生産性が大きく向上する。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "が最後 cannot introduce a desirable result like improved productivity."}
+{"text": "温かいお風呂に入ったら最後、疲れがすっきり取れる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たら最後 expresses a negative consequence, not refreshing relief from fatigue."}
+{"text": "会員登録を済ませたら最後、お得な割引が受けられます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たら最後 implies an undesirable result, not receiving a great discount."}
+{"text": "条件を満たしたが最後、誰でも奨学金を受給できる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "が最後 cannot express a positive eligibility condition for a scholarship."}
+{"text": "彼女は耳に音楽を注入したら最後、返事をしない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "耳に音楽を注入する is unnatural phrasing for listening to music; target is fine."}
+{"text": "祖父は二つの目で新聞を観察したが最後、動きません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "二つの目で新聞を観察する is redundant and unnatural for reading newspapers."}
+{"text": "人がこの病気を体内で所持したが最後、回復は困難だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "病気を体内で所持する is unnatural phrasing for catching an illness; target is fine."}
+{"text": "彼は椅子の上に尻を配置したら最後、全く働きません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "椅子の上に尻を配置する is unnatural phrasing for sitting down; target is fine."}
+{"text": "妹はアニメを見始めたら最後、寝ないて朝まで見る。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寝ないて is ungrammatical (should be 寝ないで); target たら最後 is fine."}
+{"text": "規則を破ったが最後、罰金を払わないければなりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "払わないければ is a broken conditional form; target が最後 is fine."}
+{"text": "不正に手を染めたが最後、もう元へ戻ってことができない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "戻ってことができない misuses the て-form before ことができる; target is fine."}
+{"text": "姉は電話で話し始めたら最後、何時間も切らない。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 describes a sister's unstoppable habit of long phone calls."}
+{"text": "あの先輩に目をつけられたら最後、毎日呼び出されます。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 warns of relentless trouble once targeted by that senior."}
+{"text": "貴重な文化財が失われたが最後、二度と復元できない。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 stresses the irreversible loss of cultural heritage once destroyed."}
+{"text": "うちの子は泣き出したら最後、一時間は泣きやまないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 captures an extreme habit once the child starts crying."}
+{"text": "この渋滞に巻き込まれたら最後、開演には間に合いません。", "label": "correct", "error_type": null, "register": "polite", "note": "たら最後 warns that getting stuck in traffic means missing the show."}
+{"text": "安易に借金をしたが最後、返済に追われ続ける。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 highlights the inescapable debt cycle after borrowing recklessly."}
+{"text": "あの人は一度言い出したら最後、絶対に譲らないんだ。", "label": "correct", "error_type": null, "register": "casual", "note": "たら最後 expresses stubborn refusal to back down once speaking up."}
+{"text": "この限定品を手放したが最後、二度と手に入りません。", "label": "correct", "error_type": null, "register": "polite", "note": "が最後 emphasizes that letting go of the limited item is irreversible."}
+{"text": "雪山で吹雪に見舞われたが最後、救助は極めて難しい。", "label": "correct", "error_type": null, "register": "written", "note": "が最後 conveys the dire situation once caught in a mountain blizzard."}
+{"text": "締め切りを過ぎたが最後、申請は一切受理されません。", "label": "correct", "error_type": null, "register": "polite", "note": "が最後 stresses strict rejection once the application deadline passes."}

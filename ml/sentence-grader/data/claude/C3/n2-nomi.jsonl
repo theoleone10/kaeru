@@ -1,0 +1,13 @@
+{"text": "この部屋は会員のみ、誰でも自由に入れます。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Members only\" contradicts \"anyone\"."}
+{"text": "希望者のみ、全員が必ず参加しなければならない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Only volunteers\" contradicts \"everyone must\"."}
+{"text": "彼は英語のみならず、英語しか話せない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Not only English\" contradicts \"only English\"."}
+{"text": "この店は土曜のみ、一週間毎日開いている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Only Saturday\" contradicts \"every day\"."}
+{"text": "参加者は女性のみで、男性も三人いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "\"Women only\" contradicts men being there."}
+{"text": "現金のみ使える店なので、カードで払った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Cash only contradicts paying by card."}
+{"text": "ねえ、コンビニでコーラのみ買ってきてくれない？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Formal のみ is too stiff among friends."}
+{"text": "人間は口のみならず、頭の上に髪も持っている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: nobody adds these facts together."}
+{"text": "社長の秘書の母の友人の家の犬のみ入場できます。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd chain of possessives."}
+{"text": "この靴は左足のみならず、右足のための靴もある。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd: shoes obviously come in pairs."}
+{"text": "関係者のみ、建物の中に入るてもよい。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "入るても should be 入っても."}
+{"text": "準備が全部終わるたので、あとは待つのみだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "終わるた should be 終わった."}
+{"text": "彼は国内のみならず、海外でも有名の歌手だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "有名の歌手 should be 有名な歌手."}

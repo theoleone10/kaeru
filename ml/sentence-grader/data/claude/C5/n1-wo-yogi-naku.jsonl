@@ -1,0 +1,11 @@
+{"text":"じゅうみんはよろこんでひなんをよぎなくされた。","label":"incorrect","error_type":"meaning","register":"written","note":"喜んで contradicts を余儀なくされる, which requires an unwilling, unavoidable action.","source_text":"じゅうみんはひなんをよぎなくされた。"}
+{"text":"じゅうみんをひなんをよぎなくされた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of は or が for the passive subject じゅうみん.","source_text":"じゅうみんはひなんをよぎなくされた。"}
+{"text":"世論の強い反発に受け、政府は方針転換を余儀なくされた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with the transitive verb 受ける.","source_text":"世論の強い反発を受け、政府は方針転換を余儀なくされた。"}
+{"text":"世論の強い反発を受け、政府は支持率の低下を余儀なくされた。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses を余儀なくされる for an involuntary outcome where を免れない is needed.","source_text":"世論の強い反発を受け、政府は方針転換を余儀なくされた。"}
+{"text":"台風が来ちゃったからさ、大会は中止を余儀なくされたんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Uses formal news expression を余儀なくされる in highly casual speech.","source_text":"台風のため、大会は中止を余儀なくされた。"}
+{"text":"晴天に恵まれたため、大会は開催を余儀なくされた。","label":"incorrect","error_type":"meaning","register":"written","note":"を余儀なくされる expresses an undesirable obligation, not a welcome event in good weather.","source_text":"台風のため、大会は中止を余儀なくされた。"}
+{"text":"経済が下に落ちたことにより、会社は撤退を余儀なくされた。","label":"incorrect","error_type":"unnatural","register":"written","note":"経済が下に落ちる is an unnatural literal translation; natives say 景気が悪化する.","source_text":"不況により、会社は撤退を余儀なくされた。"}
+{"text":"主要取引先の倒産に、事業の見直しを余儀なくされた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で to mark the cause 倒産.","source_text":"主要取引先の倒産で、事業の見直しを余儀なくされた。"}
+{"text":"水害で自宅を失いて、多くの世帯が転居を余儀なくされた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"失いて is an invalid て-form of 失う; should be 失って.","source_text":"水害で自宅を失い、多くの世帯が転居を余儀なくされた。"}
+{"text":"水害で自宅を失い、多くの世帯が深い悲しみを余儀なくされた。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses を余儀なくされる with an emotion where を禁じ得ない is needed.","source_text":"水害で自宅を失い、多くの世帯が転居を余儀なくされた。"}
+{"text":"主要取引先の倒産で、事業の見直しを余儀なくされましたが、正直かなりきついよね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite formal されましたが with casual きついよね in one sentence.","source_text":"主要取引先の倒産で、事業の見直しを余儀なくされた。"}

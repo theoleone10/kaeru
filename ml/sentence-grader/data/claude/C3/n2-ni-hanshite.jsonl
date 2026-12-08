@@ -1,0 +1,34 @@
+{"text":"天気予報に反して、一日中雪が降った。","label":"correct","error_type":null,"register":"written","note":"Contrary to the forecast."}
+{"text":"周りの期待に反して、彼は会社を辞めた。","label":"correct","error_type":null,"register":"written","note":"Against expectations."}
+{"text":"規則に反する行動は、禁止されています。","label":"correct","error_type":null,"register":"polite","note":"に反する before a noun."}
+{"text":"予想に反して、新しい店は大変なにぎわいだった。","label":"correct","error_type":null,"register":"written","note":"Contrary to expectation."}
+{"text":"みんなの願いに反して、試合は中止になった。","label":"correct","error_type":null,"register":"written","note":"Against everyone's wish."}
+{"text":"私の意見に反して、会議では別の案が選ばれた。","label":"correct","error_type":null,"register":"written","note":"Against my opinion."}
+{"text":"社会のルールに反する人は、信用されない。","label":"correct","error_type":null,"register":"written","note":"Rule-breakers are not trusted."}
+{"text":"結果は、先生の予想に反して、とても良かった。","label":"correct","error_type":null,"register":"written","note":"Better than the teacher expected."}
+{"text":"期待に反して、その映画はあまりおもしろくなかったです。","label":"correct","error_type":null,"register":"polite","note":"Contrary to expectations."}
+{"text":"約束に反して、彼は何も連絡してこなかった。","label":"correct","error_type":null,"register":"written","note":"Against the promise."}
+{"text":"会社の方針に反する意見は、なかなか通らない。","label":"correct","error_type":null,"register":"written","note":"Opinions against policy rarely pass."}
+{"text":"常識に反して、彼は真冬に海で泳いだ。","label":"correct","error_type":null,"register":"written","note":"Against common sense."}
+{"text":"彼の言葉に反して、実際の行動は冷たかった。","label":"correct","error_type":null,"register":"written","note":"Actions contrary to his words."}
+{"text":"市民の意思に反する政策は、すぐに批判される。","label":"correct","error_type":null,"register":"written","note":"Policies against citizens' will."}
+{"text":"親の希望に反して、姉は留学を決めました。","label":"correct","error_type":null,"register":"polite","note":"Against parents' wishes."}
+{"text":"予想に反して、バスは時間どおりに着きました。","label":"correct","error_type":null,"register":"polite","note":"Contrary to expectation."}
+{"text":"契約に反する行為があれば、お金を返してもらう。","label":"correct","error_type":null,"register":"written","note":"Act against the contract."}
+{"text":"周囲の心配に反して、彼女は元気に退院した。","label":"correct","error_type":null,"register":"written","note":"Contrary to worry."}
+{"text":"私の期待に反し、彼は一度も約束を破らなかった。","label":"correct","error_type":null,"register":"written","note":"に反し in written style."}
+{"text":"良心に反することは、私にはできません。","label":"correct","error_type":null,"register":"polite","note":"Against conscience."}
+{"text":"世間のうわさに反して、その店主はとても親切だった。","label":"correct","error_type":null,"register":"written","note":"Contrary to rumour."}
+{"text":"先生に反して、生徒は礼儀正しく挨拶した。","label":"incorrect","error_type":"meaning","register":"written","note":"に反して works with expectations or rules, not people."}
+{"text":"お客様に反して、店員はていねいに説明しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Person target; に反して needs an expectation or rule."}
+{"text":"彼の名前に反して、私は彼を知らなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"A personal name is not a thing to go against."}
+{"text":"駅の前に反して、新しいパン屋ができた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Places do not take に反して."}
+{"text":"公園に反して、犬が走っている。","label":"incorrect","error_type":"meaning","register":"written","note":"に反して needs an expectation, not a place."}
+{"text":"大阪の町に反して、友達と旅行した。","label":"incorrect","error_type":"meaning","register":"written","note":"に反して does not fit a plain place."}
+{"text":"私は期待に反して、毎日歯をみがいている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Nothing is contrary to expectation; odd."}
+{"text":"規則に反する散歩を、私は毎朝しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Walking as a rule violation is absurd."}
+{"text":"母の予想に反して、今日も太陽は東からのぼった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd expectation."}
+{"text":"予想に反して、うちの猫は今朝もごはんを食べた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Ordinary event; odd use."}
+{"text":"親の期待に反して、彼は大学へ行くなかったです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くなかった is a broken negative."}
+{"text":"規則に反する行動は、禁止されているます。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"禁止されているます mixes endings."}
+{"text":"天気予報に反して、夜まで晴れていたた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Doubled past ending たた is broken."}

@@ -1,0 +1,13 @@
+{"text": "庭は美しい花だらけで、とてもすてきです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "だらけ is for unpleasant things; use いっぱい for lovely flowers."}
+{"text": "彼の部屋はお金だらけで、うらやましい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だらけ implies something unwelcome, not wealth."}
+{"text": "この町は友達だらけで、毎日楽しい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Good things need いっぱい, not だらけ."}
+{"text": "テストは百点だらけでうれしかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だらけ cannot describe good results."}
+{"text": "私の夢は、幸せだらけの人生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "だらけ is for unpleasant things, not happiness."}
+{"text": "彼女は笑顔だらけで、とても魅力的だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だらけ is negative; it does not praise."}
+{"text": "この町は犬の犬の犬だらけです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Meaningless repetition."}
+{"text": "私の財布は財布だらけで困っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsensical: a wallet full of wallets."}
+{"text": "弟の部屋は弟の弟だらけです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsense chain with だらけ."}
+{"text": "冷蔵庫の中が、冷蔵庫だらけです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd, no natural meaning."}
+{"text": "このレポートは間違いだらけで、先生に直されるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "直されるた is a broken past form."}
+{"text": "部屋がほこりだらけで、掃除をしなければならいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ならいです is broken; it should be ならないです."}
+{"text": "犬が毛だらけだから、ブラシでとかてあげた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "とかてあげた is broken; it should be とかしてあげた."}

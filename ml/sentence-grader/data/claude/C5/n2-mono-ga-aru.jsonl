@@ -1,0 +1,11 @@
+{"text":"おまえにみせたい、おもしろいものがありますので、早く来いよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ありますので with rough casual おまえ and imperative 来いよ.","source_text":"おまえにみせたい、おもしろいものがあるんだ。"}
+{"text":"彼のこの論文は、日本語で書かれているものがある。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses ものがある for a neutral objective fact instead of a subjective impression.","source_text":"彼の学問的な業績には感銘を与えるものがある。"}
+{"text":"彼の学問的な業績には感銘を作るものがある。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation 感銘を作る; natives say 感銘を与える.","source_text":"彼の学問的な業績には感銘を与えるものがある。"}
+{"text":"このあたりに撫でると、しこりのようなものがあるんです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を with transitive 撫でる, confusing it with 触る.","source_text":"このあたりを撫でると、しこりのようなものがあるんです。"}
+{"text":"このあたりを撫でってみると、しこりのようなものがあるんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"撫でって is an invalid て-form of ichidan 撫でる; should be 撫でて.","source_text":"このあたりを撫でると、しこりのようなものがあるんです。"}
+{"text":"お金に買えないものがあるんだよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で or じゃ for the means of buying.","source_text":"お金じゃ買えないものがあるんだよ。"}
+{"text":"僕はうっかり財布を忘れて、家に取りに戻るものがあるんだよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ものがある instead of ことがある for something that sometimes happens.","source_text":"お金じゃ買えないものがあるんだよ。"}
+{"text":"そんなものがあるなんて思わないかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"思わないかった is an invalid past negative form; should be 思わなかった.","source_text":"そんなものがあるなんて思わない。"}
+{"text":"そんなものがあるなんてを思わない。","label":"incorrect","error_type":"particle","register":"casual","note":"Invalid particle を after なんて; なんて cannot take を.","source_text":"そんなものがあるなんて思わない。"}
+{"text":"誰にだって、感情ってものがあるんだから、どうかお許しくださいませ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes blunt casual 誰にだって and あるんだから with formal polite お許しくださいませ.","source_text":"誰にだって、感情ってものがある。"}
+{"text":"誰でだって、感情ってものがある。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the possessor with ある.","source_text":"誰にだって、感情ってものがある。"}

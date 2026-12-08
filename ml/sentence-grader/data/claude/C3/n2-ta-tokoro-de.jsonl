@@ -1,0 +1,13 @@
+{"text": "今から勉強したところで、きっと合格できるだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たところで needs a pointless or negative result."}
+{"text": "いくら練習したところで、すぐ上手になる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A positive result clashes with たところで."}
+{"text": "彼に聞いたところで、答えがすぐ分かった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Mixes up たところ; an actual result cannot follow."}
+{"text": "タクシーに乗ったところで、会議に間に合う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Success after たところで is wrong."}
+{"text": "謝ったところで、彼は喜んで許してくれた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A real past event with a good result does not fit."}
+{"text": "医者に診てもらったところで、すっかり治った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Confuses たところで with たところ (when I did)."}
+{"text": "私の兄の友達の犬に話したところで、何も変わらない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives."}
+{"text": "息をしたところで、何も変わらないだろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd thing to say pointless."}
+{"text": "靴をはいたところで、足は二本しかない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd, no sensible link between the clauses."}
+{"text": "いくら朝になったところで、太陽は出ないでしょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd claim that no native would make."}
+{"text": "いくら謝ったところで、許してくれるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "くれるない is a broken negative."}
+{"text": "今さら後悔したところで、何も変わらくない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "変わらくない is a broken negative."}
+{"text": "彼に相談したところで、解決できるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できるません is a broken polite negative."}

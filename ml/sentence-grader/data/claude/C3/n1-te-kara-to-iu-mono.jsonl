@@ -1,0 +1,83 @@
+{"text": "手を洗ってからというもの、すぐご飯を食べた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Trivial event and one-off action; needs a lasting change."}
+{"text": "宿題を終えてからというもの、遊んでください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot precede a request; expresses a lasting past change."}
+{"text": "卒業してからというもの、その日に荷物を送った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Second clause is a one-off action, not an ongoing state."}
+{"text": "会議が終わってからというもの、一緒に昼食を取ろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Cannot be used for future plans or invitations."}
+{"text": "引っ越してからというもの、一日だけ静かでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A one-day state contradicts the lasting change meaning."}
+{"text": "毎晩お風呂に入ってからというもの、本を読みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot describe a repeated routine; needs one turning point."}
+{"text": "入院してからというもの、口から野菜を体に入れている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but natives simply say 野菜を食べている."}
+{"text": "留学してからというもの、私の父の妻の母が毎日泣く。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain instead of saying 祖母."}
+{"text": "昇進してからというもの、私の人間の体が毎日疲れています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 私の人間の体 is absurdly unnatural phrasing."}
+{"text": "転職してからというもの、毎日二本の足で歩いて出社する。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but specifying 二本の足で歩いて is bizarrely redundant."}
+{"text": "事故に遭ってからというもの、彼は車を運転するない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "運転するない is a broken negative; target is fine."}
+{"text": "子供が生まれてからというもの、家が賑やかくて楽しい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "賑やかくて is a broken な-adjective form; target is fine."}
+{"text": "犬を飼い始めてからというもの、毎朝公園を歩きています。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "歩きて is a broken て-form; target is fine."}
+{"text": "猫を飼ってからというもの、早く帰るようになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Turning point leading to a lasting habit change."}
+{"text": "田舎に移住してからというもの、ぐっすり眠れます。", "label": "correct", "error_type": null, "register": "polite", "note": "Major move resulting in ongoing better sleep."}
+{"text": "あの子は就職してからというもの、いつも忙しそうだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Starting a job caused an ongoing busy state."}
+{"text": "駅の近くに越してからというもの、通勤が楽になりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Relocation brought a lasting improvement in commuting."}
+{"text": "酒をやめてからというもの、朝の目覚めがよくなった。", "label": "correct", "error_type": null, "register": "casual", "note": "Quitting drinking led to consistently better mornings."}
+{"text": "課長になってからというもの、休む暇もない。", "label": "correct", "error_type": null, "register": "written", "note": "Promotion resulted in an ongoing lack of rest."}
+{"text": "スマホを手放してからというもの、読書量が増えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Giving up a phone brought a lasting reading increase."}
+{"text": "テレビに出てからというもの、店には客が絶えない。", "label": "correct", "error_type": null, "register": "written", "note": "TV appearance led to a steady stream of customers."}
+{"text": "賞を取ってからというもの、仕事の依頼が相次いでいる。", "label": "correct", "error_type": null, "register": "written", "note": "Winning a prize caused ongoing work requests."}
+{"text": "試験に落ちてからというもの、必死に勉強している。", "label": "correct", "error_type": null, "register": "casual", "note": "Failing an exam sparked ongoing intense studying."}
+{"text": "眼鏡を変えてからというもの、頭痛がなくなりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Changing glasses brought a lasting end to headaches."}
+{"text": "走るようになってからというもの、風邪を引かなくなった。", "label": "correct", "error_type": null, "register": "casual", "note": "Starting running led to ongoing better immunity."}
+{"text": "父は定年を迎えてからというもの、庭の手入れに夢中です。", "label": "correct", "error_type": null, "register": "polite", "note": "Retirement led to an ongoing passion for gardening."}
+{"text": "一人暮らしを始めてからというもの、自炊が楽しい。", "label": "correct", "error_type": null, "register": "casual", "note": "Living alone brought a lasting enjoyment of cooking."}
+{"text": "喧嘩をしてからというもの、彼とは一言も話していない。", "label": "correct", "error_type": null, "register": "casual", "note": "A fight caused an ongoing silence between them."}
+{"text": "病気をしてからというもの、食事に気をつけています。", "label": "correct", "error_type": null, "register": "polite", "note": "Illness triggered a lasting focus on diet."}
+{"text": "高速道路が開通してからというもの、渋滞が減った。", "label": "correct", "error_type": null, "register": "written", "note": "Highway opening brought a lasting drop in traffic."}
+{"text": "法律が改正されてからというもの、違反者が激減した。", "label": "correct", "error_type": null, "register": "written", "note": "Legal reform caused a lasting fall in violations."}
+{"text": "梅雨が明けてからというもの、毎日厳しい暑さです。", "label": "correct", "error_type": null, "register": "polite", "note": "End of rainy season brought ongoing intense heat."}
+{"text": "台風が過ぎてからというもの、一気に涼しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "Passing typhoon marked a lasting shift to cool weather."}
+{"text": "兄は海外に行ってからというもの、めったに連絡をくれない。", "label": "correct", "error_type": null, "register": "casual", "note": "Moving abroad led to ongoing rare communication."}
+{"text": "車を買ってからというもの、週末の外出が増えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Buying a car brought lasting increase in weekend outings."}
+{"text": "財布を落としてからというもの、常に鞄を確認します。", "label": "correct", "error_type": null, "register": "polite", "note": "Losing a wallet created a lasting checking habit."}
+{"text": "あの小説を読んでからというもの、作者の虜になった。", "label": "correct", "error_type": null, "register": "written", "note": "Reading a novel led to lasting admiration of the author."}
+{"text": "写真を始めてからというもの、季節の変化に敏感です。", "label": "correct", "error_type": null, "register": "polite", "note": "Taking up photography caused ongoing sensitivity to seasons."}
+{"text": "娘が上京してからというもの、家の中が寂しいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Daughter moving away left an ongoing lonely feeling."}
+{"text": "新監督が就任してからというもの、チームの士気が高い。", "label": "correct", "error_type": null, "register": "written", "note": "New coach's arrival brought lasting high team morale."}
+{"text": "工場が閉鎖されてからというもの、町は寂れる一方だ。", "label": "correct", "error_type": null, "register": "written", "note": "Factory closure triggered ongoing decline of the town."}
+{"text": "在宅勤務になってからというもの、家族との時間が増えた。", "label": "correct", "error_type": null, "register": "casual", "note": "Remote work brought a lasting increase in family time."}
+{"text": "足を折ってからというもの、スキーが怖くなってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Breaking a leg caused a lasting fear of skiing."}
+{"text": "大地震を経験してからというもの、防災意識が高まりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Earthquake experience raised lasting disaster awareness."}
+{"text": "海外で暮らしてからというもの、価値観が大きく変わった。", "label": "correct", "error_type": null, "register": "written", "note": "Living abroad resulted in a lasting shift in values."}
+{"text": "家計簿をつけてからというもの、無駄遣いが減りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Tracking expenses brought a lasting drop in overspending."}
+{"text": "自転車で通い始めてからというもの、体が引き締まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Cycling to work led to a lasting leaner physique."}
+{"text": "ヨガを始めてからというもの、肩こりが軽くなりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Starting yoga brought lasting relief from stiff shoulders."}
+{"text": "四十歳を過ぎてからというもの、疲れが取れにくい。", "label": "correct", "error_type": null, "register": "casual", "note": "Turning forty brought ongoing slower recovery from fatigue."}
+{"text": "彼の講演を聴いてからというもの、環境問題に関心がある。", "label": "correct", "error_type": null, "register": "written", "note": "Hearing a lecture sparked lasting interest in environmental issues."}
+{"text": "社長が交代してからというもの、業績が伸び続けている。", "label": "correct", "error_type": null, "register": "written", "note": "Leadership change led to continuous performance growth."}
+{"text": "生演奏を聴いてからというもの、毎日ピアノを弾いています。", "label": "correct", "error_type": null, "register": "polite", "note": "Hearing live music inspired ongoing daily piano practice."}
+{"text": "エアコンを買い替えてからというもの、部屋が快適です。", "label": "correct", "error_type": null, "register": "polite", "note": "Replacing the AC brought lasting room comfort."}
+{"text": "親友に裏切られてからというもの、誰も信じられない。", "label": "correct", "error_type": null, "register": "written", "note": "Betrayal caused a lasting inability to trust others."}
+{"text": "先生に褒められてからというもの、自信がついてきた。", "label": "correct", "error_type": null, "register": "casual", "note": "Teacher's praise sparked ongoing growth in confidence."}
+{"text": "十二月に入ってからというもの、寒い日が続いている。", "label": "correct", "error_type": null, "register": "written", "note": "Start of December brought a lasting stretch of cold."}
+{"text": "上司が変わってからというもの、残業が減りました。", "label": "correct", "error_type": null, "register": "polite", "note": "Getting a new boss brought lasting reduction in overtime."}
+{"text": "あの喫茶店を知ってからというもの、毎週通っている。", "label": "correct", "error_type": null, "register": "casual", "note": "Discovering a cafe led to ongoing weekly visits."}
+{"text": "ゲームを絶ってからというもの、成績が上がり続けている。", "label": "correct", "error_type": null, "register": "written", "note": "Quitting games led to continuously rising grades."}
+{"text": "早起きを始めてからというもの、毎日が充実しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Waking up early brought ongoing daily fulfillment."}
+{"text": "靴を脱いでからというもの、スリッパを履いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Taking off shoes is trivial and followed by a one-off action."}
+{"text": "給料をもらってからというもの、新しい靴を買うつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot describe a future plan after an event not yet occurred."}
+{"text": "野菜を切ってからというもの、鍋に入れて煮ます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot be used for routine steps in a cooking procedure."}
+{"text": "この薬を飲んでからというもの、運転してもいいですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot ask permission for a hypothetical action after taking medicine."}
+{"text": "電気を消してからというもの、すぐに眠りに落ちた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Turning off a light is trivial and falling asleep is momentary."}
+{"text": "書類を確認してからというもの、署名しなければならない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Cannot express a procedural obligation; needs a past turning point."}
+{"text": "結婚してからというもの、料理という食べ物を毎日作っている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 料理という食べ物 is oddly redundant phrasing."}
+{"text": "恋人ができてからというもの、私の心は喜びを生産している。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 喜びを生産している is an unnatural collocation."}
+{"text": "独立してからというもの、自分のための自分のお金が増えた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical, but 自分のための自分のお金 is awkwardly redundant."}
+{"text": "退院してからというもの、毎日昼寝を施行しています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 施行する is bizarrely formal for taking a nap."}
+{"text": "離婚してからというもの、彼女は前より明るいくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "明るいくなった is a broken い-adjective conjugation; target is fine."}
+{"text": "工事が始まってからというもの、夜よく寝るません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "寝るません is a broken polite negative form; target is fine."}
+{"text": "新駅が開業してからというもの、急に人通りを多くなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Wrong particle を before intransitive 多くなった; target is fine."}
+{"text": "あの映画を観てからというもの、宇宙の本ばかり読んでいます。", "label": "correct", "error_type": null, "register": "polite", "note": "Watching a movie sparked a lasting habit of reading space books."}
+{"text": "美術館が開館してからというもの、観光客が急増した。", "label": "correct", "error_type": null, "register": "written", "note": "Museum opening triggered a lasting surge in tourists."}
+{"text": "彼と別れてからというもの、ずっと元気がない。", "label": "correct", "error_type": null, "register": "casual", "note": "A breakup led to a prolonged state of low spirits."}
+{"text": "食中毒になってからというもの、生魚が食べられません。", "label": "correct", "error_type": null, "register": "polite", "note": "Food poisoning caused a lasting inability to eat raw fish."}
+{"text": "物価が上がってからというもの、節約志向が強まっている。", "label": "correct", "error_type": null, "register": "written", "note": "Rising prices triggered an ongoing trend toward frugality."}
+{"text": "山登りにはまってからというもの、休みはいつも山にいる。", "label": "correct", "error_type": null, "register": "casual", "note": "Getting hooked on hiking led to spending every day off outdoors."}
+{"text": "甘い物を断ってからというもの、体重が安定しています。", "label": "correct", "error_type": null, "register": "polite", "note": "Giving up sweets resulted in a lasting stable weight."}
+{"text": "不祥事が発覚してからというもの、同社の信用は地に落ちた。", "label": "correct", "error_type": null, "register": "written", "note": "Exposure of a scandal caused lasting collapse in company trust."}
+{"text": "妹がギターを弾き始めてからというもの、毎日賑やかだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Sister starting guitar brought an ongoing lively atmosphere."}
+{"text": "ボランティアに参加してからというもの、視野が広がりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Joining volunteer work led to a lasting broader perspective."}

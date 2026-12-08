@@ -1,0 +1,13 @@
+{"text": "昨日のニュースについて食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "について needs information verbs, not eating."}
+{"text": "弟は日本語について泳いでいる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "について with swimming makes no sense."}
+{"text": "母は天気について料理を作りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "について does not go with cooking."}
+{"text": "友達は宿題について窓を開けた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "について does not go with opening a window."}
+{"text": "彼は音楽について電車に乗った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "について does not go with riding a train."}
+{"text": "先生は漢字について走っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "について does not go with running."}
+{"text": "友達の兄の妻の母の趣味についての話をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "昼ごはんについて、国会で三日間議論しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation for this topic."}
+{"text": "朝ごはんについて、毎朝世界中に発表します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: announcing breakfast to the world daily."}
+{"text": "私の靴について、靴屋の犬に質問しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: asking a shop dog about shoes."}
+{"text": "日本の文化について話しりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "話しりました is a broken verb form."}
+{"text": "将来について、私は考えいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "考えいます is a broken te-iru form."}
+{"text": "旅行について、友達と相談するました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "相談するました is a broken polite past."}

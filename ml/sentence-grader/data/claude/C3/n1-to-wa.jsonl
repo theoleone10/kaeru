@@ -1,0 +1,36 @@
+{"text": "予想どおり、あの店が繁盛するとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "予想どおり contradicts とは, which expresses surprise at unexpected outcomes."}
+{"text": "予定どおり十時に会議が始まるとは思いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A meeting starting on schedule is expected, clashing with とは."}
+{"text": "当然の結果だが、氷が熱で溶けるとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Ice melting from heat is an obvious fact, not surprising."}
+{"text": "少しも意外ではないが、彼が優勝者とは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "少しも意外ではない directly contradicts the surprise expressed by とは."}
+{"text": "確実に合格するとわかっていた試験に受かるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Passing an exam you knew you would pass is not surprising."}
+{"text": "自分で電源を切った直後に画面が消えるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "The screen turning off after cutting power is expected, not shocking."}
+{"text": "私の友達の兄の会社の社長が宝くじに当たるとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Excessive chain of の possessives; grammatical but very unnatural."}
+{"text": "祖母が足を使って速く移動して完走するとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "足を使って速く移動して is clumsy phrasing; natives simply say 走って."}
+{"text": "真夏に空の上から白い雪が下に降るとは驚きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "空の上から白い雪が下に降る is overly redundant; natives just say 雪が降る."}
+{"text": "病院の質素な食事の味がおいしい味だとは。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "味がおいしい味だ is awkwardly redundant; natives say 食事がおいしい."}
+{"text": "一度も練習するないで、ピアノを完璧に弾くとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "練習するないで is a broken negative form; should be 練習しないで."}
+{"text": "あんなに高いかった美術品が偽物だったとは驚きです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "高いかった is a broken past tense; should be 高かった."}
+{"text": "去年壊れるた古時計が突然動き出すとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "壊れるた is a broken past conjugation; should be 壊れた."}
+{"text": "当たり前だけど、冬になると気温が下がるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "当たり前だけど contradicts とは, which expresses shock at something unexpected."}
+{"text": "傘を持たずに大雨の中を歩いて濡れるとは思いませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Getting wet in heavy rain without an umbrella is expected, not surprising."}
+{"text": "何ら不思議なことではないが、日が沈めば暗くなるとは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Explicitly calling darkness after sunset unsurprising clashes with とは."}
+{"text": "毎週火曜日の定休日に、その店が休みとは意外でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A shop closing on its regular day off is expected, not surprising."}
+{"text": "一晩中ずっと起きていて、朝に眠くなるとは。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Feeling sleepy after staying awake all night is expected, clashing with とは."}
+{"text": "当初から判明していた事実だが、予算が赤字とは。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A fact known from the outset cannot be framed as surprising with とは."}
+{"text": "少食な友人が特大の肉を口の中で咀嚼して平らげるとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "口の中で咀嚼して is absurdly clinical; natives say 食べて or omit it."}
+{"text": "彼が彼の友達に彼の秘密を彼から話すとは驚きです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Repeating 彼 four times is grammatical but very unnatural in Japanese."}
+{"text": "十年ぶりの旧友と駅で目と目が接触するとは。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "目と目が接触する is unnatural phrasing; natives naturally say 目が合う."}
+{"text": "あの無名の新人が大会で勝利を所有するとは信じがたい。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "勝利を所有する is an awkward collocation; natives say 勝利を収める."}
+{"text": "急ぐて階段を駆け下りたのに、電車が遅れていたとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "急ぐて is a broken て form; should be 急いで. Target is fine."}
+{"text": "まったく面白いない映画が大ヒットするとは思いませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "面白いない is a broken い-adjective negative; should be 面白くない."}
+{"text": "これほど静かく過ごせた山村に高速道路が通るとは。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "静かく is a broken adverb form for a な-adjective; should be 静かに."}
+{"text": "あのおとなしい同級生が有名な歌手になったとは！", "label": "correct", "error_type": null, "register": "casual", "note": "Plain past plus とは expressing shock at an unexpected career change."}
+{"text": "今回の試験がこれほど易しいとは思いませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "い-adjective plus とは思いませんでした showing surprise at an easy exam."}
+{"text": "いつも厳しい部長が実は大の猫好きとは意外だった。", "label": "correct", "error_type": null, "register": "casual", "note": "Noun plus とは expressing pleasant surprise at a strict boss's hobby."}
+{"text": "ロックの会場で恩師にばったり会うとは驚きです。", "label": "correct", "error_type": null, "register": "polite", "note": "Plain verb plus とは驚きです for an unexpected encounter at a concert."}
+{"text": "百年続いた老舗が突然廃業するとは想像もしなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Plain verb plus とは想像もしなかった conveys shock at a sudden closure."}
+{"text": "一週間も待ったのに、まだ返事が来ないとは。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain negative verb plus sentence-final とは showing dismay and surprise."}
+{"text": "あの素朴な港町が国際的な観光地とは信じがたい。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus とは信じがたい expresses formal amazement at a town's transformation."}
+{"text": "近所の古本屋がこれほど評判だとは知りませんでした。", "label": "correct", "error_type": null, "register": "polite", "note": "な-adjective plus だとは知りませんでした expressing surprise at local reputation."}
+{"text": "台風で新幹線が丸一日止まるとは思わなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Plain verb plus とは思わなかった expressing unexpected service disruption."}
+{"text": "新製品の反響がここまで大きいとは予想外であった。", "label": "correct", "error_type": null, "register": "written", "note": "い-adjective plus とは予想外であった formally expresses an unexpected response."}

@@ -1,0 +1,13 @@
+{"text":"今朝は何も食べませんでしたが、パンとたまごを食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Ate nothing, then ate bread and eggs: contradiction."}
+{"text":"教室にだれもいませんが、先生が三人います。","label":"incorrect","error_type":"meaning","register":"polite","note":"No one is there, yet three teachers: contradiction."}
+{"text":"日曜日はどこへも行きませんでしたが、海と山へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Went nowhere, then went to sea and mountains: contradiction."}
+{"text":"何も食べませんでしたから、とてもおなかがいっぱいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Eating nothing does not make one full."}
+{"text":"だれにも会いませんでしたから、友だちとたくさん話しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Met no one, yet talked with friends: contradiction."}
+{"text":"どこにも行きませんでしたから、旅行がとても楽しかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Going nowhere contradicts enjoying a trip."}
+{"text":"私は何も、まったく何も、ぜんぜん何も持っていません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Triple emphasis is absurd."}
+{"text":"だれもだれにもだれとも話しませんでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Stacked だれも forms are odd."}
+{"text":"私は今日、頭も手も足も使って、何もしませんでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd; nobody lists body parts used to do nothing."}
+{"text":"どこにも、どこにも、どこへも行きません、と百回言いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd repetition."}
+{"text":"日曜日はどこへも行かないませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行かないません is a doubled broken negative."}
+{"text":"昨日の夜は、だれにも電話しませんたでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ませんたでした is a broken past negative."}
+{"text":"今日はどこにも行かなくませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行かなくません is a broken negative."}

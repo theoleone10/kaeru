@@ -1,0 +1,4 @@
+{"text":"公園にフットボールをやったりする？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location where football is played.","source_text":"フットボールって、やったりする？"}
+{"text":"休みの日にフットボールをやったりしますが、お前もやる？","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite ます with rough casual お前 and plain やる in one sentence.","source_text":"フットボールって、やったりする？"}
+{"text":"カフェでコーヒーを飲みて、ファッション雑誌を読んだりします。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲みて is an invalid て-form; should be 飲んで.","source_text":"ファッション雑誌って、読んだりする？"}
+{"text":"まずファッション雑誌を買ったり、それから家で読んだりしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"たり lists representative actions, not a strict sequence with まず and それから.","source_text":"ファッション雑誌って、読んだりする？"}

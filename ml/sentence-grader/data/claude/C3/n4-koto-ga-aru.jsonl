@@ -1,0 +1,13 @@
+{"text":"私は毎朝、必ず六時に起きることがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Daily habit; ことがある is for occasional events."}
+{"text":"毎日、私は朝ご飯を食べることがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Every day is not occasional."}
+{"text":"太陽は東から昇ることがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Always true; not an occasional thing."}
+{"text":"水は百度でわくことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"A fixed fact is not sometimes."}
+{"text":"私は毎晩、寝る前に歯をみがくことがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Nightly routine is not occasional."}
+{"text":"春の次は、いつも夏が来ることがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Always happens; not sometimes."}
+{"text":"私は時々、朝ご飯にとなりの犬を食べることがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"時々、耳でご飯を食べることがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"時々、天井を歩いて学校へ行くことがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd."}
+{"text":"私は時々、自分の背中で自分の背中を見ることがある。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd."}
+{"text":"時々、電車が遅れることがありますが、会社を行きます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"会社を行く wrong; should be 会社へ."}
+{"text":"時々、友達と映画に見ることがあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"映画に見る is wrong; should be 映画を見る."}
+{"text":"疲れたとき、早くねるて、休むことがあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ねるて is not a valid form."}

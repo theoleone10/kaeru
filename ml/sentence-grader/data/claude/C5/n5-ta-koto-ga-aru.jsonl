@@ -1,0 +1,11 @@
+{"text":"あなたは昨日の午後、京都を訪れたことがありますか。","label":"incorrect","error_type":"meaning","register":"polite","note":"たことがある denotes life experience, not a specific recent event like yesterday afternoon.","source_text":"あなたは今までに京都を訪れたことがありますか。"}
+{"text":"トムはメアリーのようにきれいな女の子に今まで見たことがない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 見る.","source_text":"トムはメアリーのようにきれいな女の子を今まで見たことがない。"}
+{"text":"ハラスメントをもらったことがありますか？","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but ハラスメントをもらう is unnatural; natives say ハラスメントを受ける.","source_text":"ハラスメントを受けたことがありますか？"}
+{"text":"ハラスメントが受けたことがありますか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses subject particle が instead of object particle を with 受ける.","source_text":"ハラスメントを受けたことがありますか？"}
+{"text":"今まで京都で行ったことがありますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に or へ for the destination of 行く.","source_text":"今まで京都に行ったことがありますか。"}
+{"text":"休みの日は、ときどき京都に行ったことがあります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses experience たことがある where dictionary-form 行くことがある for 'sometimes' is needed.","source_text":"今まで京都に行ったことがありますか。"}
+{"text":"ジェーンはさっき「雪国」を読んだことがある。","label":"incorrect","error_type":"meaning","register":"casual","note":"たことがある cannot be used for a just-completed event like さっき.","source_text":"ジェーンは以前「雪国」を読んだことがある。"}
+{"text":"書道は少しかじったことがあるが、とても難しいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"難しいだった is ungrammatical; the past form of 難しい is 難しかった.","source_text":"書道は少しかじったことがある。"}
+{"text":"私は今までに京都を訪れたことがありますが、すごくきれいだったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with casual きれいだったよ in one sentence.","source_text":"あなたは今までに京都を訪れたことがありますか。"}
+{"text":"トムはメアリーのようにきれいくて優しい女の子を今まで見たことがない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"きれいくて is invalid; きれい is a na-adjective and should be きれいで.","source_text":"トムはメアリーのようにきれいな女の子を今まで見たことがない。"}
+{"text":"ジェーンは以前「雪国」を読んだことがありますから、内容を知っているよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ありますから with casual 知っているよ in one sentence.","source_text":"ジェーンは以前「雪国」を読んだことがある。"}

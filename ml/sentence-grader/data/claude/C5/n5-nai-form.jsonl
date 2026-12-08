@@ -1,0 +1,11 @@
+{"text":"足に踏むつもりはなかったのです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 踏む.","source_text":"足を踏むつもりはなかったのです。"}
+{"text":"足を踏みますつもりはなかったのです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Polite ます-form cannot modify the noun つもり; use plain 踏む.","source_text":"足を踏むつもりはなかったのです。"}
+{"text":"彼の住所がはっきりしらない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を with 知る, confused with 分かる.","source_text":"彼の住所をはっきりしらない。"}
+{"text":"私をどなり散らす人を気にならないわ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が; 気になる cannot take を.","source_text":"私をどなり散らす人は気にならないわ。"}
+{"text":"手書きでしたので、その手紙はあまり読みやすくなかった。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite subordinate clause でしたので with plain ending なかった.","source_text":"手書きだったので、その手紙はあまり読みやすくなかった。"}
+{"text":"手書きだので、その手紙はあまり読みやすくなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses ungrammatical だので instead of なので or だったので before ので.","source_text":"手書きだったので、その手紙はあまり読みやすくなかった。"}
+{"text":"どこに会うかを今決める必要はないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of meeting.","source_text":"どこで会うかを今決める必要はないよ。"}
+{"text":"今どこで会うかを決める必要を持っていないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 必要を持っていない is unnatural; natives say 必要はない.","source_text":"どこで会うかを今決める必要はないよ。"}
+{"text":"私をどなり散らす人はうるさくてたまらないから、気にならないわ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts 気にならない; feeling うるさくてたまらない cannot explain not being bothered.","source_text":"私をどなり散らす人は気にならないわ。"}
+{"text":"何度も成功したけれども、彼は決してその計画をあきらめなかった。","label":"incorrect","error_type":"meaning","register":"written","note":"Contradicts けれども and あきらめなかった; repeated success does not oppose continuing.","source_text":"何度も失敗したけれども、彼は決してその計画をあきらめなかった。"}
+{"text":"何度も失敗したけれども、彼は決してその計画にあきらめなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を; あきらめる takes a direct object with を.","source_text":"何度も失敗したけれども、彼は決してその計画をあきらめなかった。"}

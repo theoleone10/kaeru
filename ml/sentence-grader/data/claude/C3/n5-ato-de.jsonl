@@ -1,0 +1,13 @@
+{"text": "ごはんを食べた後で、ごはんを作りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cooking the meal after eating it."}
+{"text": "日本へ来た後で、日本へ来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Circular; coming before coming."}
+{"text": "授業が終わった後で、授業が始まりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Class cannot start after it ended."}
+{"text": "映画を見た後で、映画館に入りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Entering must come before watching."}
+{"text": "寝た後で、まだ起きています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: slept yet still awake."}
+{"text": "手を洗った後で、手を洗います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Washing hands after washing them."}
+{"text": "息をした後で、水を飲みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd to mention breathing as an event."}
+{"text": "私は毎日、まばたきをした後で、日本語を勉強します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd choice of reference action."}
+{"text": "歩いた後で、私は足を使いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious and odd statement."}
+{"text": "朝起きた後で、毎日自分の名前を忘れます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd, nobody says this."}
+{"text": "宿題をした後で、遊ぶました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊ぶました is a broken verb form."}
+{"text": "ごはんを食べた後で、散歩しませんでしたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Double polite ending is broken."}
+{"text": "昼ごはんの後で、公園へ行きいました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きいました is a broken form."}

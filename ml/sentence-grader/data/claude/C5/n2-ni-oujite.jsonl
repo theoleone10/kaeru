@@ -1,0 +1,11 @@
+{"text":"私はあなたの要請に応じる気がありませんが、あなたにも理由があるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありません with rough casual だろ in one sentence.","source_text":"私はあなたの要請に応じる気がない。"}
+{"text":"私はあなたの要請に応じる気がないでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ないでした is ungrammatical; use なかったです or ありませんでした.","source_text":"私はあなたの要請に応じる気がない。"}
+{"text":"人は自然に応じて敬意を払うべきだ。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に応じて instead of に対して as the target of 敬意を払う.","source_text":"人は必要に応じて自然が生み出すものを変えてゆく。"}
+{"text":"人は必要に応じて自然が生み出すものが変えてゆく。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of transitive 変えてゆく.","source_text":"人は必要に応じて自然が生み出すものを変えてゆく。"}
+{"text":"彼女は僕の要求に応じたので、僕は彼女を感謝した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the person thanked with 感謝する.","source_text":"彼女は僕の要求に応じた。"}
+{"text":"彼女は僕の要求に応じて、僕に彼女の電話番号を与えた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation; natives say 電話番号を教えてくれた, not 彼女の電話番号を与えた.","source_text":"彼女は僕の要求に応じた。"}
+{"text":"私は十分考慮する結果、申し出に応じることにした。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"〜結果 requires past た-form (考慮した結果), not non-past 考慮する結果.","source_text":"私は十分考慮した結果、申し出に応じることにした。"}
+{"text":"私はめっちゃ考慮した結果、申し出に応じることにいたしました。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual slang めっちゃ with formal 考慮した結果 and keigo いたしました.","source_text":"私は十分考慮した結果、申し出に応じることにした。"}
+{"text":"わたしはもうしこみにおうじるきがなっている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of に before なっている; should be きになっている.","source_text":"わたしはもうしこみにおうじるきになっている。"}
+{"text":"課税は全員一律の金額に応じて行われます。","label":"incorrect","error_type":"meaning","register":"polite","note":"に応じて requires a varying factor, not a fixed flat amount like 全員一律の金額.","source_text":"課税は所得に応じて行われます。"}
+{"text":"国民は重い課税に応じて強く反対しています。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses に応じて instead of に対して as the target of 反対しています.","source_text":"課税は所得に応じて行われます。"}

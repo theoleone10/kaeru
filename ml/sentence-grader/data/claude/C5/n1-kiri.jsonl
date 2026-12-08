@@ -1,0 +1,6 @@
+{"text":"この前二人で会ったっきり、それから毎日楽しく話しているね。","label":"incorrect","error_type":"meaning","register":"casual","note":"た-form + っきり implies no further contact, contradicting talking happily every day.","source_text":"やっと二人っきりになれたね。"}
+{"text":"やっと二人っきりになれましたから、今夜はゆっくり話そうぜ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite なれましたから with rough casual 話そうぜ in one sentence.","source_text":"やっと二人っきりになれたね。"}
+{"text":"母が急死した後、父が一人きりで私を世話をしてくれた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of の, creating an invalid double を in 私を世話を.","source_text":"母が急死した後、父が一人きりで私の世話をしてくれた。"}
+{"text":"母が急死した後、父が一人きりで私の世話を取ってくれた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal translation of 'take care of'; natives say 世話をする.","source_text":"母が急死した後、父が一人きりで私の世話をしてくれた。"}
+{"text":"彼女は三人の子育てが終わったきり、ようやく仕事に復帰した。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses たきり for a completed sequence where てから is required.","source_text":"彼女は三人の子育てにかかりきりだ。"}
+{"text":"彼女は仕事を辞める後、ずっと三人の子育てにかかりきりだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"後 requires past た-form 辞めた後, not dictionary form 辞める後.","source_text":"彼女は三人の子育てにかかりきりだ。"}

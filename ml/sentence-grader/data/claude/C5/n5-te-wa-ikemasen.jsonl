@@ -1,0 +1,11 @@
+{"text":"英語を話す際は間違いをするを恐れてはいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Missing nominalizer の before を; を cannot directly follow plain verb する.","source_text":"英語を話す際は間違いをするのを恐れてはいけません。"}
+{"text":"英語を話す際は間違いを作るのを恐れてはいけません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation of 'make a mistake'; natives say 間違いをする or 間違える.","source_text":"英語を話す際は間違いをするのを恐れてはいけません。"}
+{"text":"今日に絶対に外へ出てはいけない。","label":"incorrect","error_type":"particle","register":"casual","note":"Relative time word 今日 cannot take the time particle に.","source_text":"今日は絶対に外へ出てはいけない。"}
+{"text":"今日はとても危ないですから、絶対に外へ出てはいけないぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですから with rough casual ぞ in one sentence.","source_text":"今日は絶対に外へ出てはいけない。"}
+{"text":"友達からもらいた手紙の返事を延ばしてはいけません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"もらいた is an invalid た-form of もらう; should be もらった.","source_text":"手紙の返事を延ばしてはいけません。"}
+{"text":"手紙の返事が延ばしてはいけません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses subject particle が instead of object particle を with transitive 延ばす.","source_text":"手紙の返事を延ばしてはいけません。"}
+{"text":"どうぞそのスイッチに触ってはいけません。","label":"incorrect","error_type":"meaning","register":"polite","note":"どうぞ invites an action and contradicts the prohibition 〜てはいけません.","source_text":"絶対にそのスイッチに触ってはいけない。"}
+{"text":"絶対にその危ないのスイッチに触ってはいけない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective 危ない cannot take の before a noun; should be 危ないスイッチ.","source_text":"絶対にそのスイッチに触ってはいけない。"}
+{"text":"あなたの周りの人々の普通の行いに悪意をあると考えてはいけない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with existence verb ある.","source_text":"あなたの周りの人々の普通の行いに悪意があると考えてはいけない。"}
+{"text":"お客様、申し訳ありませんが、この部屋ではタバコを吸ってはいけません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses scolding 〜てはいけません to a guest where polite 〜ないでください is needed.","source_text":"あの部屋ではタバコを吸ってよいが、この部屋ではいけない。"}
+{"text":"あの部屋ではタバコを使ってもいいですが、この部屋ではタバコを使ってはいけません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation タバコを使う; natives say タバコを吸う for smoking.","source_text":"あの部屋ではタバコを吸ってよいが、この部屋ではいけない。"}

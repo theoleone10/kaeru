@@ -1,0 +1,20 @@
+{"text":"彼は今一番会うたくない人だ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses dictionary form 会う before たい instead of stem 会い.","source_text":"彼は今一番会いたくない人だ。"}
+{"text":"彼を今一番会いたくない人だ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は for the topic of the sentence.","source_text":"彼は今一番会いたくない人だ。"}
+{"text":"この花が一番きれいかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Conjugates na-adjective きれい like an i-adjective; should be きれいだった.","source_text":"この花が一番きれいだ。"}
+{"text":"この花はあの花より一番きれいだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 一番 instead of もっと for comparing two flowers with より.","source_text":"この花が一番きれいだ。"}
+{"text":"マイクはクラスで一番できるです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to plain verb できる; should be できます.","source_text":"マイクはクラスで一番できる。"}
+{"text":"マイクはクラスで一番いい脳を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 頭がいい or できる, not いい脳を持っている.","source_text":"マイクはクラスで一番できる。"}
+{"text":"この本は一冊の本の中で一番小さい。","label":"incorrect","error_type":"meaning","register":"casual","note":"一番 requires comparing multiple items, not a single book (一冊の本).","source_text":"この本はすべての本の中で一番小さい。"}
+{"text":"ここが世界中にどこよりも一番美しいビーチだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of の to link 世界中 with どこ.","source_text":"ここが世界中のどこよりも一番美しいビーチだ。"}
+{"text":"ここが世界中のどこよりも一番美しいのビーチだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Inserts の between i-adjective 美しい and noun ビーチ.","source_text":"ここが世界中のどこよりも一番美しいビーチだ。"}
+{"text":"私は窓に一番近い席を座っている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the seat with intransitive 座る.","source_text":"私は窓に一番近い席に座っている。"}
+{"text":"私は田中さんより窓に一番近い席に座っている。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 一番 instead of もっと when comparing against one person (田中さんより).","source_text":"私は窓に一番近い席に座っている。"}
+{"text":"お前は何の花が一番好きですか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough pronoun お前 with polite ending ですか.","source_text":"何の花が一番好きですか。"}
+{"text":"何の花が一番好きだですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Combines plain copula だ with polite ですか; should be 好きですか.","source_text":"何の花が一番好きですか。"}
+{"text":"お客様の一番好きな数字は何なの。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes formal keigo お客様 with casual ending 何なの.","source_text":"一番好きな数字は何なの。"}
+{"text":"一番好きの数字は何なの。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses の instead of な after na-adjective 好き before a noun.","source_text":"一番好きな数字は何なの。"}
+{"text":"水泳が二番目に一番好きなスポーツなんだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Combines 二番目に with 一番; Japanese uses 二番目に好き, not 二番目に一番好き.","source_text":"水泳が一番好きなスポーツなんだ。"}
+{"text":"水泳が一番好きスポーツなんだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Drops required な between na-adjective 好き and noun スポーツ.","source_text":"水泳が一番好きなスポーツなんだ。"}
+{"text":"彼女はいつでも何でも一番上等のものしか買う。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"しか requires a negative verb (買わない), not affirmative 買う.","source_text":"彼女はいつでも何でも一番上等のものしか買わない。"}
+{"text":"彼女はいつでも何でも一番上等のものしかを買わない。","label":"incorrect","error_type":"particle","register":"casual","note":"Adds を after しか, which must replace を here.","source_text":"彼女はいつでも何でも一番上等のものしか買わない。"}
+{"text":"この本はすべての本の中で一番小さいですが、とても読みやすいぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual particle ぞ in one sentence.","source_text":"この本はすべての本の中で一番小さい。"}

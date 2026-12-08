@@ -1,0 +1,20 @@
+{"text":"失敗かミスから得るものはあらない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"あらない is an invalid negative form of ある; should be ない.","source_text":"失敗から得るものもある。"}
+{"text":"失敗かミスから得るものもありますが、それは大事な経験だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual だろ in one sentence.","source_text":"失敗から得るものもある。"}
+{"text":"ジェーンは自分の番なのに、英語か日本語に発表できなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the language of presentation.","source_text":"ジェーンは自分の番なのにあがってしまい発表できなかった。"}
+{"text":"彼は駅か学校を行きましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of へ or に for the destination of 行く.","source_text":"彼はどっちの方向へ行きましたか。"}
+{"text":"彼は右か左、どっちの方向へ行ったですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to past verb 行った; should be 行きましたか.","source_text":"彼はどっちの方向へ行きましたか。"}
+{"text":"どうか電話か手紙でその結果にお知らせ下さい。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the object of お知らせ下さい.","source_text":"どうか電話でその結果をお知らせ下さい。"}
+{"text":"お前は電話かメールでその結果をお知らせ下さい。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rude casual pronoun お前 with honorific polite お知らせ下さい.","source_text":"どうか電話でその結果をお知らせ下さい。"}
+{"text":"あなたが人生で最も尊敬しているのは父か母の二人ともですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses か instead of と when referring to both parents with 二人とも.","source_text":"あなたが人生で最も尊敬しているのは誰ですか。"}
+{"text":"あなたが人生で最も高い尊敬を持っているのは父か母ですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation 高い尊敬を持っている; natives say 最も尊敬している.","source_text":"あなたが人生で最も尊敬しているのは誰ですか。"}
+{"text":"私たちはその小説が日本語から英語かフランス語に訳した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of transitive 訳した.","source_text":"私たちはその小説を日本語から英語に訳した。"}
+{"text":"私たちはその小説を日本語から英語かフランス語の両方に訳した。","label":"incorrect","error_type":"meaning","register":"casual","note":"か selects one option and contradicts 両方, which means both.","source_text":"私たちはその小説を日本語から英語に訳した。"}
+{"text":"チーズは牛乳か豆乳からできますが、お前は知らないの？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できます with rough casual お前は知らないの？ in one sentence.","source_text":"チーズは牛乳からできるって、知らないの？"}
+{"text":"チーズは牛乳か豆乳からできるって、知りないの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"知りない is an invalid negative form of 知る; should be 知らない.","source_text":"チーズは牛乳からできるって、知らないの？"}
+{"text":"このホテルにテニスコートかプールをありますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が or は with existential verb あります.","source_text":"このホテルにテニスコートはありますか。"}
+{"text":"このホテルはテニスコートかプールを持っていますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural literal translation of have; buildings take にある, not 持っている.","source_text":"このホテルにテニスコートはありますか。"}
+{"text":"それはトムかケンの二人でやればできるかもね。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses か instead of と when grouping two people with 二人で.","source_text":"それはトムならできるかもね。"}
+{"text":"それはトムかケンならできますが、お前には無理だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できます with rough casual お前には無理だぜ in one sentence.","source_text":"それはトムならできるかもね。"}
+{"text":"このワンピースかスカートは合わせていくらですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"か means one option and contradicts 合わせて for a combined total.","source_text":"このワンピースはいくらですか。"}
+{"text":"このワンピースかスカートをいくらですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は for the topic before いくらですか.","source_text":"このワンピースはいくらですか。"}
+{"text":"ジェーンは自分の番なのに、英語か日本語で発表するできなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches できなかった directly to dictionary form 発表する; should be 発表できなかった.","source_text":"ジェーンは自分の番なのにあがってしまい発表できなかった。"}

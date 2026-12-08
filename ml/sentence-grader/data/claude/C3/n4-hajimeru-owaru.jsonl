@@ -1,0 +1,13 @@
+{"text":"まだ宿題を始めていないのに、もう書き終わりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Finished without starting: contradiction."}
+{"text":"ご飯を食べ終わったので、まだ食べ続けます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Finished eating contradicts keep eating."}
+{"text":"ずっと雨が降り続けたので、すぐに雨が止みました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Continued raining contradicts stopping quickly."}
+{"text":"この本はおもしろくないので、最後まで読み続けたいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Boring yet wanting to keep reading: contradiction."}
+{"text":"まだ半分しか読んでいませんが、この本を読み終わりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Half read contradicts finished reading."}
+{"text":"ケーキを作り始める前に、ケーキを作り終わりました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Finished before starting: contradiction."}
+{"text":"昨日、私は息をし始めて、息をし終わりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Starting and finishing breathing is absurd."}
+{"text":"生まれたばかりの赤ちゃんは、二十歳まで毎日泣き続けました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd situation built from a template."}
+{"text":"彼は毎朝六時に起き始めて、毎朝六時に起き終わります。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Starting and finishing waking up is absurd."}
+{"text":"先生は教室のドアを開け始めて、開け終わりました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless start and finish for a trivial act."}
+{"text":"昨日、本を読み終わって、すぐにねるた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ねるた is a broken past; target fine."}
+{"text":"宿題をやり終わって、おふろにはいるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"はいるました is broken; target fine."}
+{"text":"雨が降り始めたので、かさをさすた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"さすた is a broken past; target fine."}

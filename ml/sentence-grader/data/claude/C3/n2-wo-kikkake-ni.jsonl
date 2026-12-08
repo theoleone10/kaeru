@@ -1,0 +1,65 @@
+{"text": "毎朝のコーヒーをきっかけに、私は目を覚ましている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "きっかけ is a one-time trigger, not a daily habit."}
+{"text": "風邪をきっかけに、熱が出た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A direct physical cause is not a trigger for change."}
+{"text": "転んだことをきっかけに、足が痛い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Direct result of a fall; not a trigger."}
+{"text": "ゴミを捨てたのをきっかけに、箱が空になった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Direct result, not a trigger of a new development."}
+{"text": "地震をきっかけに、家が倒れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Direct physical result; きっかけ needs a start of change."}
+{"text": "机を拭くことをきっかけに、机がきれいになった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Direct result of the action, not a trigger."}
+{"text": "私の兄の友達の妹の結婚をきっかけに、私は歯を磨き始めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain and absurd link."}
+{"text": "ドアを開けたのをきっかけに、私は息をし始めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd trigger for breathing."}
+{"text": "今日の昼ご飯を契機に、私は靴下をはきました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff 契機 for a trivial, unrelated act."}
+{"text": "ご飯を一口食べたのをきっかけに、私は箸を持ち始めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Order of events is absurd."}
+{"text": "留学をきっかけに、日本語を勉強し始めるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "始めるた is a broken past form."}
+{"text": "友達のすすめがきっかけで、ギターを弾きはじめった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "はじめった is a broken form."}
+{"text": "結婚をきっかけに、仕事をやめりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "やめりました is a broken polite form."}
+{"text": "病気をきっかけに、毎朝散歩を始めました。", "label": "correct", "error_type": null, "register": "polite", "note": "Illness triggered a new habit."}
+{"text": "引っ越しをきっかけに、家具を全部買い替えた。", "label": "correct", "error_type": null, "register": "casual", "note": "The move triggered the change."}
+{"text": "先生の一言がきっかけで、数学が好きになった。", "label": "correct", "error_type": null, "register": "casual", "note": "がきっかけで with a trigger as subject."}
+{"text": "友達の結婚式をきっかけに、ダンスを習い始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "An event that started a new activity."}
+{"text": "去年の旅行をきっかけに、写真に興味を持ちました。", "label": "correct", "error_type": null, "register": "polite", "note": "A trip triggered a new interest."}
+{"text": "この事故を契機に、安全対策が見直された。", "label": "correct", "error_type": null, "register": "written", "note": "Formal 契機に for a trigger event."}
+{"text": "息子の入学をきっかけにして、車を買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "きっかけにして variant."}
+{"text": "一冊の本がきっかけで、料理に目覚めた。", "label": "correct", "error_type": null, "register": "casual", "note": "A book as the trigger."}
+{"text": "就職をきっかけに、一人暮らしを始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Getting a job triggered living alone."}
+{"text": "台風をきっかけに、防災用品をそろえました。", "label": "correct", "error_type": null, "register": "polite", "note": "A typhoon prompted preparation."}
+{"text": "祖母の病気がきっかけで、介護の勉強を始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "A family event as trigger."}
+{"text": "彼との出会いをきっかけに、私の生活は変わった。", "label": "correct", "error_type": null, "register": "casual", "note": "A meeting triggered life change."}
+{"text": "健康診断の結果をきっかけに、お酒を控えている。", "label": "correct", "error_type": null, "register": "casual", "note": "A test result prompted a change."}
+{"text": "政権交代を契機に、経済政策が大きく変わった。", "label": "correct", "error_type": null, "register": "written", "note": "契機に in formal news style."}
+{"text": "失敗をきっかけに、やり方を考え直しました。", "label": "correct", "error_type": null, "register": "polite", "note": "A failure prompted rethinking."}
+{"text": "テレビで見た映像がきっかけで、山登りを始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "A video as the trigger."}
+{"text": "引退を契機に、田舎で農業を始める人が増えた。", "label": "correct", "error_type": null, "register": "written", "note": "Retirement as a trigger, formal."}
+{"text": "子どもの誕生をきっかけに、貯金を始めました。", "label": "correct", "error_type": null, "register": "polite", "note": "A birth triggered saving."}
+{"text": "ふとした会話がきっかけで、二人は仲良くなった。", "label": "correct", "error_type": null, "register": "casual", "note": "A chance talk as trigger."}
+{"text": "卒業をきっかけに、友達とは会わなくなった。", "label": "correct", "error_type": null, "register": "casual", "note": "Graduation triggered a change."}
+{"text": "母の一言をきっかけに、禁煙を決意した。", "label": "correct", "error_type": null, "register": "casual", "note": "A remark triggered a decision."}
+{"text": "ペットを飼ったのをきっかけに、早起きになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Verb plus の before をきっかけに."}
+{"text": "パソコンの故障がきっかけで、新しいのを買った。", "label": "correct", "error_type": null, "register": "casual", "note": "A breakdown as trigger."}
+{"text": "転勤をきっかけに、英語の勉強を再開した。", "label": "correct", "error_type": null, "register": "casual", "note": "A transfer triggered study."}
+{"text": "地震を契機に、建物の基準が厳しくなった。", "label": "correct", "error_type": null, "register": "written", "note": "契機に for a formal trigger."}
+{"text": "友達に誘われたのをきっかけに、ヨガを始めました。", "label": "correct", "error_type": null, "register": "polite", "note": "An invitation as trigger."}
+{"text": "この曲をきっかけに、そのバンドを好きになった。", "label": "correct", "error_type": null, "register": "casual", "note": "A song triggered liking."}
+{"text": "ケンカをきっかけに、お互いの気持ちを話し合った。", "label": "correct", "error_type": null, "register": "casual", "note": "A quarrel prompted talking."}
+{"text": "先月の出張をきっかけに、取引先との関係が深まった。", "label": "correct", "error_type": null, "register": "written", "note": "A trip as trigger, formal."}
+{"text": "大雨をきっかけにして、避難の方法を話し合った。", "label": "correct", "error_type": null, "register": "polite", "note": "Heavy rain prompted discussion."}
+{"text": "一枚のポスターがきっかけで、この町に来ました。", "label": "correct", "error_type": null, "register": "polite", "note": "A poster as trigger."}
+{"text": "手術をきっかけに、食事に気をつけるようになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Surgery triggered a habit."}
+{"text": "仕事の失敗がきっかけで、転職を考え始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "A failure as trigger."}
+{"text": "夏祭りをきっかけに、近所の人と仲良くなりました。", "label": "correct", "error_type": null, "register": "polite", "note": "A festival triggered friendships."}
+{"text": "コロナを契機に、在宅勤務が広がった。", "label": "correct", "error_type": null, "register": "written", "note": "契機に for a social change."}
+{"text": "受験をきっかけに、毎日の生活を見直した。", "label": "correct", "error_type": null, "register": "casual", "note": "Exams prompted a review."}
+{"text": "友人の死をきっかけに、人生について考えた。", "label": "correct", "error_type": null, "register": "casual", "note": "A loss as trigger."}
+{"text": "ささいなことがきっかけで、二人は別れてしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "A small thing as trigger."}
+{"text": "SNSでの投稿をきっかけに、商品が売れ始めた。", "label": "correct", "error_type": null, "register": "written", "note": "A post triggered sales."}
+{"text": "犬の散歩をきっかけに、近所の人と話すようになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Dog walks led to chatting."}
+{"text": "転校をきっかけに、性格が明るくなったと思う。", "label": "correct", "error_type": null, "register": "casual", "note": "A school change as trigger."}
+{"text": "あの試合をきっかけに、サッカーが大好きになった。", "label": "correct", "error_type": null, "register": "casual", "note": "A match triggered love of soccer."}
+{"text": "値上げを契機に、安い店を探すようになった。", "label": "correct", "error_type": null, "register": "written", "note": "A price rise as trigger."}
+{"text": "母の入院をきっかけに、実家に戻ることにしました。", "label": "correct", "error_type": null, "register": "polite", "note": "A hospital stay prompted a decision."}
+{"text": "彼女の言葉がきっかけで、夢を追う決心がついた。", "label": "correct", "error_type": null, "register": "casual", "note": "Words as the trigger."}
+{"text": "大学の授業をきっかけに、環境問題を研究している。", "label": "correct", "error_type": null, "register": "written", "note": "A class triggered research."}
+{"text": "ボランティアをきっかけに、福祉の仕事を目指した。", "label": "correct", "error_type": null, "register": "written", "note": "Volunteering triggered a career aim."}
+{"text": "偶然の再会をきっかけに、二人は付き合い始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "A reunion triggered a relationship."}
+{"text": "景気の悪化を契機に、会社は人員を整理した。", "label": "correct", "error_type": null, "register": "written", "note": "契機に in a business context."}
+{"text": "ある事件をきっかけに、法律が改正された。", "label": "correct", "error_type": null, "register": "written", "note": "An incident prompted a law change."}
+{"text": "ダイエットをきっかけに、料理が好きになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "A diet triggered a new interest."}
+{"text": "雪の日の出来事がきっかけで、彼と話すようになった。", "label": "correct", "error_type": null, "register": "casual", "note": "An incident as trigger."}

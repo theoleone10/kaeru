@@ -56,14 +56,17 @@ describe('dailyPlan', () => {
     expect(finished.steps.map((s) => s.id)).toEqual(['review', 'cards', 'time']);
   });
 
-  it('extends the streak only once today\'s grammar lessons are done', () => {
+  it('extends the streak once any of today\'s tasks is done', () => {
     expect(dailyPlan(base).goalMet).toBe(false);
-    // Other steps done don't count while lessons are left.
-    expect(dailyPlan({ ...base, grammarDue: 0, grammarReviewedToday: 3 }).goalMet).toBe(false);
-    expect(dailyPlan({ ...base, cardsDue: 0, cardsReviewedToday: 5 }).goalMet).toBe(false);
-    expect(dailyPlan({ ...base, timeGoals: practice(30 * MIN) }).goalMet).toBe(false);
     expect(dailyPlan({ ...base, learnedToday: 1 }).goalMet).toBe(false);
     expect(dailyPlan({ ...base, learnedToday: 2 }).goalMet).toBe(true);
+    // Other tasks count even with lessons left.
+    expect(dailyPlan({ ...base, grammarDue: 0, grammarReviewedToday: 3 }).goalMet).toBe(true);
+    expect(dailyPlan({ ...base, cardsDue: 0, cardsReviewedToday: 5 }).goalMet).toBe(true);
+    expect(dailyPlan({ ...base, timeGoals: practice(30 * MIN) }).goalMet).toBe(true);
+    // A weekly goal reached earlier in the week stays ticked, so it doesn't count.
+    const weekly = [{ id: 'week', activity: null, period: 'week' as const, goalMs: 60 * MIN, doneMs: 60 * MIN, daysLeft: 3 }];
+    expect(dailyPlan({ ...base, timeGoals: weekly }).goalMet).toBe(false);
   });
 
   it('counts any finished step when there is no lesson to do', () => {
@@ -101,7 +104,7 @@ describe('quiz', () => {
     const items = buildQuiz([point('a'), point('b')], seq());
     expect(items).toHaveLength(6);
     for (const id of ['a', 'b']) {
-      const mine = items.filter((q) => q.point.id === id).map((q) => q.example.id);
+      const mine = items.flatMap((q) => (q.kind === 'cloze' && q.point.id === id ? [q.example.id] : []));
       expect(new Set(mine).size).toBe(3);
     }
     for (let i = 1; i < items.length; i++) expect(items[i].point.id).not.toBe(items[i - 1].point.id);
@@ -109,6 +112,17 @@ describe('quiz', () => {
 
   it('uses every sentence when a point has fewer than three', () => {
     expect(buildQuiz([point('a', 2)], seq())).toHaveLength(2);
+  });
+
+  it('adds one sentence item per point after the cloze items only when asked', () => {
+    expect(buildQuiz([point('a'), point('b')], seq()).every((q) => q.kind === 'cloze')).toBe(true);
+    const items = buildQuiz([point('a'), point('b')], seq(), 3, true);
+    expect(items).toHaveLength(8);
+    expect(items.slice(0, 6).every((q) => q.kind === 'cloze')).toBe(true);
+    expect(items.slice(6).map((q) => [q.kind, q.point.id])).toEqual([
+      ['sentence', 'a'],
+      ['sentence', 'b'],
+    ]);
   });
 
   const answer = (pointId: string, correct: boolean, retry = false): QuizAnswer => ({ pointId, exampleId: `${pointId}-x`, correct, retry, at: NOW });
@@ -120,6 +134,16 @@ describe('quiz', () => {
     );
     expect(scores.get('a')).toEqual({ asked: 3, correct: 2, passed: true });
     expect(scores.get('b')).toEqual({ asked: 3, correct: 1, passed: false });
+  });
+
+  it('seeds cards from cloze answers only: sentence items never produce answers', () => {
+    const points = [point('a'), point('b')];
+    const items = buildQuiz(points, seq(), 3, true);
+    const answers = items.flatMap((q) => (q.kind === 'cloze' ? [answer(q.point.id, true)] : []));
+    expect(answers).toHaveLength(6);
+    const seeds = cardsFromQuiz(points, answers, NOW);
+    expect(seeds.map((c) => c.passed)).toEqual([true, true]);
+    expect(scoreQuiz(['a', 'b'], answers).get('a')).toEqual({ asked: 3, correct: 3, passed: true });
   });
 
   it('puts passed points on a normal interval and missed ones back in learning, from tomorrow', () => {

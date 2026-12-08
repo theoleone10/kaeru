@@ -1,0 +1,13 @@
+{"text": "私の母は昨日、新聞を読まれました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific is not used for your own family when speaking out."}
+{"text": "弟は先ほど、駅へ行かれました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific for your own younger brother is wrong."}
+{"text": "私は今朝、新聞を読まれました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Never use the honorific for your own action."}
+{"text": "犬は庭を走られています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific is for respected people, not a dog."}
+{"text": "うちの子は毎朝、ミルクを飲まれます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific for your own small child is wrong."}
+{"text": "私の妻は今、台所で料理をされています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific for your own wife to outsiders is wrong."}
+{"text": "田中、昨日は何時に寝られたの?", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Honorific clashes with casual speech to a friend."}
+{"text": "お母さん、今日は何を作られるの?", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Honorific toward mom in casual speech is stiff."}
+{"text": "社長はまばたきを何度もされました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific for involuntary blinking is odd."}
+{"text": "先生は毎日、歩くために足を動かされます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Honorific for trivial mechanical detail sounds silly."}
+{"text": "部長は明日、大阪へ行かれるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行かれるます is a broken polite form."}
+{"text": "社長は毎日、六時に起きられるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "起きられるます is a broken polite form."}
+{"text": "課長は昨日、駅で友達を待たれるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "待たれるました is a broken polite form."}

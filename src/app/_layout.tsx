@@ -69,7 +69,15 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="lessons" options={{ headerShown: false, gestureEnabled: false }} />
           <Stack.Screen name="review" options={{ headerShown: false }} />
           <Stack.Screen name="grammar/[id]" options={{ title: '' }} />
-          <Stack.Screen name="settings" options={{ title: 'Settings' }} />
+          <Stack.Screen name="sentence/[id]" options={{ title: '' }} />
+          <Stack.Screen name="settings/daily" options={{ title: 'Daily plan' }} />
+          <Stack.Screen name="settings/flashcards" options={{ title: 'Flashcards' }} />
+          <Stack.Screen name="settings/sentence" options={{ title: 'Sentence practice' }} />
+          <Stack.Screen name="settings/kana" options={{ title: 'Kana and placement' }} />
+          <Stack.Screen name="settings/notifications" options={{ title: 'Notifications' }} />
+          <Stack.Screen name="settings/display" options={{ title: 'Display and sound' }} />
+          <Stack.Screen name="settings/account" options={{ title: 'Account and backup' }} />
+          <Stack.Screen name="settings/about" options={{ title: 'Help and about' }} />
           <Stack.Screen name="progress" options={{ title: 'Progress' }} />
           <Stack.Screen name="sign-in" options={{ title: 'Sign in', presentation: 'modal' }} />
           <Stack.Screen name="new-password" options={{ title: 'New password' }} />
@@ -83,7 +91,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="track/goals" options={{ title: 'Time goals' }} />
           <Stack.Screen name="track/goal" options={{ title: 'Goal', presentation: 'modal' }} />
           <Stack.Screen name="placement" options={{ title: 'Find your station', presentation: 'modal' }} />
-          <Stack.Screen name="profile" options={{ title: 'Profile' }} />
+          <Stack.Screen name="profile" options={{ title: 'You' }} />
           <Stack.Screen name="kana/index" options={{ title: 'Kana' }} />
           <Stack.Screen name="kana/[lesson]" options={{ title: '' }} />
           <Stack.Screen name="kana/review" options={{ title: 'Kana practice' }} />

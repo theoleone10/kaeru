@@ -1,0 +1,13 @@
+{"text": "母の姉は私の母です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Mother's sister is an aunt, not mother."}
+{"text": "私の兄の弟は私の姉です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A brother's brother is not a sister."}
+{"text": "今日の昨日は雨でした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Today's yesterday is meaningless."}
+{"text": "冬の夏は寒いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Winter's summer makes no sense."}
+{"text": "友だちの私は、私の友だちです。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed relation; no sensible reading."}
+{"text": "山田さんの車は田中さんの自転車です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A car cannot be a bicycle."}
+{"text": "私の友だちの母の姉の夫の弟の車は赤いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of の."}
+{"text": "これは私の私の本です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointlessly repeated の."}
+{"text": "犬の猫の鳥の家は大きいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of nouns."}
+{"text": "私の手の指の爪の色は白いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needlessly long possessive chain."}
+{"text": "私の弟の自転車はあたらしいくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あたらしいく is a broken adjective."}
+{"text": "母の料理はおいしですね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おいしです is not valid; の is fine."}
+{"text": "田中さんの猫は毎日魚を食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるました is a broken verb form."}

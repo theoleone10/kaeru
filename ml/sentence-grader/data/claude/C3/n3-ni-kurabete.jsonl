@@ -1,0 +1,23 @@
+{"text": "昨日に比べて、私は犬が好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No real comparison between yesterday and a preference."}
+{"text": "兄に比べて、私は昨日駅へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に比べて needs a compared quality, not an event."}
+{"text": "去年に比べて、一緒に映画を見ましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow に比べて."}
+{"text": "先月に比べて、どうぞ座ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request cannot follow に比べて."}
+{"text": "東京に比べると、電車で行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No quality compared."}
+{"text": "夏に比べて、私はパンを食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No comparable quality stated."}
+{"text": "私に比べて、私は昨日の私より元気です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Comparing oneself with oneself, redundant."}
+{"text": "りんごに比べて、地球はとても大きいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd comparison."}
+{"text": "机に比べて、母の優しさは大きいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd comparison of a desk and kindness."}
+{"text": "犬の足に比べると、私のお茶は冷たいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd comparison."}
+{"text": "先月に比べて、今月は忙しくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忙しくです is a broken adjective ending."}
+{"text": "都会に比べて、田舎は静かいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かいです is wrong: 静か is a na-adjective."}
+{"text": "昔に比べて、町が新しくなるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "なるました is a broken polite past."}
+{"text": "昔に比べて、駅の周りはずいぶん便利になった。", "label": "correct", "error_type": null, "register": "casual", "note": "に比べて compares now with the past."}
+{"text": "姉に比べて、私は料理があまり上手ではありません。", "label": "correct", "error_type": null, "register": "polite", "note": "に比べて, the described side is the speaker."}
+{"text": "先月に比べると、今月は仕事が少し楽です。", "label": "correct", "error_type": null, "register": "polite", "note": "に比べると with a month comparison."}
+{"text": "都会に比べて、田舎は空気がきれいです。", "label": "correct", "error_type": null, "register": "polite", "note": "Thing after に比べて has the quality."}
+{"text": "去年の冬に比べて、今年はずっと暖かい。", "label": "correct", "error_type": null, "register": "casual", "note": "に比べて with ずっと."}
+{"text": "十年前に比べると、スマホを使う人が増えました。", "label": "correct", "error_type": null, "register": "polite", "note": "Change over time with に比べると."}
+{"text": "夏に比べて、冬は電気代が高くなります。", "label": "correct", "error_type": null, "register": "polite", "note": "Seasonal comparison."}
+{"text": "例年に比べて、今年の桜は開花が早かった。", "label": "correct", "error_type": null, "register": "written", "note": "News-style comparison."}
+{"text": "前回の調査に比べ、学生の数は約一割減少した。", "label": "correct", "error_type": null, "register": "written", "note": "に比べ in written style."}
+{"text": "東京に比べて、私の町は物価が安いです。", "label": "correct", "error_type": null, "register": "polite", "note": "Compares prices of two places."}

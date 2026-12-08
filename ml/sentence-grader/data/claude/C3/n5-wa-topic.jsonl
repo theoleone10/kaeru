@@ -1,0 +1,13 @@
+{"text": "私の弟は一人っ子です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Brother contradicts only child."}
+{"text": "私の姉は男の人です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sister cannot be a man."}
+{"text": "今日は月曜日で、明日は日曜日です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sunday does not follow Monday."}
+{"text": "彼女は独身で、夫は医者です。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Single contradicts having a husband."}
+{"text": "この猫は犬です。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A cat cannot be a dog."}
+{"text": "母は五歳で、私は四十歳です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Mother younger than child; contradiction."}
+{"text": "私は朝は起きて、顔は洗って、歯は磨きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "は on every item; nobody speaks this way."}
+{"text": "私の友だちの母の姉の夫の弟は医者です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of relatives as topic."}
+{"text": "私は呼吸は毎日は二十四時間はしています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Pointless stacked は."}
+{"text": "私は、私という人間は、私として、学生だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needlessly repeats the topic."}
+{"text": "私は学生いです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学生い is not valid; は is fine."}
+{"text": "母は毎日料理を作るます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "作るます is a broken verb form."}
+{"text": "兄は大学へ行きて、勉強しました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is not a て form."}

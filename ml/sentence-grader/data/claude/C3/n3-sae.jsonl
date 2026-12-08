@@ -1,0 +1,13 @@
+{"text": "彼はひらがなさえ読めるので、大学の先生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ marks an extreme low example; reading hiragana is no reason."}
+{"text": "私は自分の名前さえ書けるので、天才だと言われました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Extreme low example cannot support 'genius'."}
+{"text": "忙しくて、水を飲む時間さえたくさんあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ implies extreme; 'plenty of time' contradicts."}
+{"text": "私は毎朝、牛乳さえ飲みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ used as plain 'also'; that is も."}
+{"text": "私の妹さえ、先生になりたいと言っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Used as ordinary 'also' where も fits; nothing extreme."}
+{"text": "彼女は自分の名前さえ言えるから、記憶力が悪いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ example shows good memory, not bad."}
+{"text": "私の母の姉の孫でさえ、その犬を知っている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of possessives."}
+{"text": "太陽でさえ、東から昇る。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Strange extreme example for a routine fact."}
+{"text": "地球でさえ、丸いです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd extreme example; nobody says this."}
+{"text": "魚でさえ、水の中で泳げます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd extreme example; fish swimming is expected."}
+{"text": "忙しいくて、昼ご飯を食べる時間さえありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "忙しいくて is a broken adjective form."}
+{"text": "先生でさえ、この問題が解けるなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "解けるなかった is a broken negative."}
+{"text": "彼は自分の名前さえ書けません、漢字を勉強するした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "勉強するした is a broken verb."}

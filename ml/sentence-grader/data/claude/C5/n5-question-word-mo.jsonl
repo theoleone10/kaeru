@@ -1,0 +1,16 @@
+{"text":"あの店に何も買わなかったよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of buying.","source_text":"あの店では何も買わなかったよ。"}
+{"text":"あの店ではお土産に何も買ったよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 何も instead of 何か with an affirmative verb for 'something'.","source_text":"あの店では何も買わなかったよ。"}
+{"text":"映画はとても悲しいて、だれもが泣いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"悲しいて is an invalid て-form; should be 悲しくて.","source_text":"映画はとても悲しくて、だれもが泣いた。"}
+{"text":"映画はとても悲しかったですので、だれもが泣いたんだ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes formal polite ですので with casual 泣いたんだ in one sentence.","source_text":"映画はとても悲しくて、だれもが泣いた。"}
+{"text":"本当に他に何も必要なの？","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 何も instead of 何か in an affirmative question.","source_text":"本当に他に何も必要ないの？"}
+{"text":"お前は本当に他に何も必要ありませんか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual pronoun お前 with polite ありませんか.","source_text":"本当に他に何も必要ないの？"}
+{"text":"彼は何もなかったような顔がして笑っていた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を in the expression 顔をする.","source_text":"彼は何もなかったような顔をして笑っていた。"}
+{"text":"彼は何もなかったような顔を持って笑っていた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 顔を持って is unnatural; natives say 顔をして.","source_text":"彼は何もなかったような顔をして笑っていた。"}
+{"text":"相手はしばらくに何も言わなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Adds unnecessary particle に after the time adverb しばらく.","source_text":"相手はしばらく何も言わなかった。"}
+{"text":"相手はしばらく大きな声で何も言わなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"何も言わなかった (said nothing) contradicts 大きな声で (in a loud voice).","source_text":"相手はしばらく何も言わなかった。"}
+{"text":"水以外、だれも見えなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses だれも (no one) for non-human referent 水 instead of 何も.","source_text":"水以外、何も見えなかった。"}
+{"text":"誰も何も言ってくれないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"くれないだった is an invalid past negative; should be くれなかった.","source_text":"誰も何も言ってくれなかった。"}
+{"text":"私は何も悪いことを持っていない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 悪いことを持っていない is unnatural; say 悪いことをしていない.","source_text":"私は何も悪くない。"}
+{"text":"私は何も悪かったかな。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 何も instead of 何か with affirmative 悪かった.","source_text":"私は何も悪くない。"}
+{"text":"トムを何も言わないでください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for the recipient of 言う.","source_text":"トムには何も言わないでください。"}
+{"text":"トムには何も言わないでほしいですが、絶対に黙ってろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ほしいです with rough casual imperative 黙ってろ.","source_text":"トムには何も言わないでください。"}

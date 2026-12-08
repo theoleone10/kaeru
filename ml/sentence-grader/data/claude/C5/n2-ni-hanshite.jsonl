@@ -1,0 +1,12 @@
+{"text":"社内に煙草を吸うのは社の規則に反する。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for the location of smoking.","source_text":"社内で煙草を吸うのは社の規則に反する。"}
+{"text":"社内で煙草を吸うのは社の規則に反しますが、誰も見ていなければ大丈夫だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 反しますが with rough casual 大丈夫だろ.","source_text":"社内で煙草を吸うのは社の規則に反する。"}
+{"text":"世間の良いうわさに反して、その店主はとても親切だった。","label":"incorrect","error_type":"meaning","register":"written","note":"に反して requires a contrast, contradicting 良いうわさ and 親切だった.","source_text":"世間のうわさに反して、その店主はとても親切だった。"}
+{"text":"その店主はすべての客に反してとても親切だった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に反して instead of に対して to mean kind towards customers.","source_text":"世間のうわさに反して、その店主はとても親切だった。"}
+{"text":"約束に反して、彼は何も連絡してきなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"きなかった is an invalid conjugation of 来る; should be こなかった.","source_text":"約束に反して、彼は何も連絡してこなかった。"}
+{"text":"約束に反して、彼は私に連絡を作らなかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation 連絡を作る; natives say 連絡をしてこなかった.","source_text":"約束に反して、彼は何も連絡してこなかった。"}
+{"text":"彼は彼自身の望みに反してそれをするように説得られた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"説得られた is an invalid passive form; should be 説得された.","source_text":"彼は彼自身の望みに反してそれをするように説得された。"}
+{"text":"彼は彼自身の望みに反して上司でそれをするように説得された。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for the passive agent 上司.","source_text":"彼は彼自身の望みに反してそれをするように説得された。"}
+{"text":"それは私の主義に反するので、大賛成だ。","label":"incorrect","error_type":"meaning","register":"written","note":"Going against one's principles contradicts strongly agreeing with it.","source_text":"それは私の主義に反する。"}
+{"text":"それは私の主義に反しますので、絶対やらないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 反しますので with casual やらないよ.","source_text":"それは私の主義に反する。"}
+{"text":"東京に反して、ここは一日中いい天気だった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses に反して with a place where とは違って is required.","source_text":"てんきよほうにはんして、いちにちちゅういいてんきだった。"}
+{"text":"天気予報に反して、一日中いい天気を持っていた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation of had good weather; natives say いい天気だった.","source_text":"てんきよほうにはんして、いちにちちゅういいてんきだった。"}

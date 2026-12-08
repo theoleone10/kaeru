@@ -1,0 +1,13 @@
+{"text":"すみません、昨日窓を開けていただけませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Request about yesterday makes no sense."}
+{"text":"私は友だちに宿題を見てくれません。","label":"incorrect","error_type":"meaning","register":"polite","note":"くれません cannot describe the speaker giving."}
+{"text":"私が君の宿題を手伝ってくれない？","label":"incorrect","error_type":"meaning","register":"casual","note":"Request with speaker as the doer is contradictory."}
+{"text":"一昨日、窓を閉めてくれない？","label":"incorrect","error_type":"meaning","register":"casual","note":"A request about the past day is contradictory."}
+{"text":"私があなたの荷物を持っていただけませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker is the doer; cannot ask a favour."}
+{"text":"私の兄の友だちのお父さんの車で私を送っていただけませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"犬に、ここで待ってくださいませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Very polite request to a dog is absurd."}
+{"text":"すみません、空を飛んでいただけませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request."}
+{"text":"地球を回してくれない？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd request among friends."}
+{"text":"新しいい辞書を、買ってくれない？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"新しいい is a broken adjective."}
+{"text":"私が荷物を持ってくださいませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker would be requesting from themselves."}
+{"text":"ペンを貸してくださいませんか、忘れるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"忘れるました is a broken polite form."}
+{"text":"漢字を教えていただけませんか、難しいいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"難しいい is a broken adjective."}

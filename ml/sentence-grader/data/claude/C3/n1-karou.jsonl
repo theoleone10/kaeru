@@ -1,0 +1,36 @@
+{"text":"私は今、足がとても痛かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; cannot guess own pain."}
+{"text":"この水は本当に冷たかろう、さっき触った。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; not for a known fact."}
+{"text":"昨日の映画は、私にはとても面白かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess, wrong for own experience."}
+{"text":"私は今、とても嬉しかろう、笑っている。","label":"incorrect","error_type":"meaning","register":"written","note":"Cannot guess one's own feeling."}
+{"text":"きっと、私の名前は長かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"かろう is a guess; not for known facts."}
+{"text":"私は今、この部屋が寒かろう。","label":"incorrect","error_type":"meaning","register":"written","note":"Own sensation, not a guess."}
+{"text":"あの犬の飼い主の弟の部屋は、さぞ狭かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Needless possessive chain."}
+{"text":"トイレのスリッパは、さぞ小さかろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd situation for a literary guess."}
+{"text":"スーパーのトマトは、さぞ赤かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"No one would guess this."}
+{"text":"私のカバンの中の本は、さぞ重かろう。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd to guess about one's own bag."}
+{"text":"さぞ寒かろう、毛布をもっと持てくれ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"持てくれ is a broken verb form."}
+{"text":"犬が死んだ人は、さぞ悲しかろう、慰めるします。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"慰めるします is broken."}
+{"text":"高かろうが安かろうが、私は買うません。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"買うません is broken."}
+{"text": "早かろうが遅かろうが、遅れたら参加できない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts かろうが〜かろうが: being late changes the outcome."}
+{"text": "遠かろうが近かろうが、近い店しか行きません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "かろうが〜かろうが means regardless, clashing with only nearby shops."}
+{"text": "部屋が暗かろうが、見えないので電気をつける。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "かろうが is concessive, wrong for a direct cause-and-effect action."}
+{"text": "値段が安かろうが、予算内で買えるはずだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "かろうが means even if, clashing with a helpful condition."}
+{"text": "すでに事実と証明されたので、彼の説は正しかろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "かろう expresses a guess, clashing with a proven fact."}
+{"text": "暦の上では、二月は三月より短かろう。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "かろう is a guess, wrong for a fixed calendar fact."}
+{"text": "道が長かろうが短かろうが、足を前に出して歩く。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 足を前に出して歩く is robotic phrasing."}
+{"text": "誰も見ない靴下の裏側は、さぞ暗かろう。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but an absurd topic for a literary guess."}
+{"text": "雲が白かろうが黒かろうが、人間は口から物を食べる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but an absurd, disconnected template statement."}
+{"text": "左手の小指の爪を切る行為は、今夜でよかろう。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly pompous wording for trimming a fingernail."}
+{"text": "天気がよかろうが悪かろうが、傘を持ちて出かけます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "持ちて is not a valid て-form; target is correct."}
+{"text": "十年間住んだ町を離れるた彼は、さぞ心細かろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "離れるた is a broken past form; 心細かろう is fine."}
+{"text": "値段が高かろうが、丈夫の靴を一足買うつもりだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "丈夫 takes な before a noun, not の; target is fine."}
+{"text": "暑かろうが寒かろうが、毎朝欠かさず走ります。", "label": "correct", "error_type": null, "register": "polite", "note": "Doubled かろうが for whether hot or cold, polite frame."}
+{"text": "長年飼った猫を亡くしたのだから、さぞ辛かろう。", "label": "correct", "error_type": null, "register": "written", "note": "Classical guess expressing sympathy for another's pain."}
+{"text": "君の考えた計画ならば、まずはよかろう。", "label": "correct", "error_type": null, "register": "written", "note": "Archaic よかろう granting approval in a dramatic tone."}
+{"text": "近かろうが遠かろうが、友達の結婚式には行くよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Doubled かろうが meaning whether near or far."}
+{"text": "これほど準備したのだから、失敗することはなかろう。", "label": "correct", "error_type": null, "register": "written", "note": "ない becomes なかろう for a formal guess."}
+{"text": "これだけの人数をまとめるのは、相当難しかろう。", "label": "correct", "error_type": null, "register": "written", "note": "難しい becomes 難しかろう for a literary conjecture."}
+{"text": "結果がよかろうが悪かろうが、最後までやり抜く。", "label": "correct", "error_type": null, "register": "written", "note": "Doubled かろうが showing resolve regardless of outcome."}
+{"text": "仕事がどれほど忙しかろうが、家族との時間は守ります。", "label": "correct", "error_type": null, "register": "polite", "note": "どれほど〜かろうが expresses no matter how busy."}
+{"text": "何年も帰省していないのだから、親にも会いたかろう。", "label": "correct", "error_type": null, "register": "written", "note": "会いたい becomes 会いたかろう to guess another's wish."}
+{"text": "おいしかろうがまずかろうが、出された料理は残しません。", "label": "correct", "error_type": null, "register": "polite", "note": "Doubled かろうが meaning whether tasty or not."}

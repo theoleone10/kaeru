@@ -1,0 +1,13 @@
+{"text":"遅れてありがとう。","label":"incorrect","error_type":"meaning","register":"casual","note":"Thanking for being late makes no sense."}
+{"text":"来週会えてよかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past よかった for a future event."}
+{"text":"友だちが私の足を踏んでくれてありがとう。","label":"incorrect","error_type":"meaning","register":"casual","note":"Thanks for a harmful act is nonsensical."}
+{"text":"パーティーに行けなくてよかったです、とても楽しかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Glad to miss it, yet it was fun: contradiction."}
+{"text":"遅れてありがとうございます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Thanks for being late is nonsensical."}
+{"text":"私の友だちの兄の奥さんの母に会えてよかったです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"私の鼻が顔にあってよかったです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd reason to be glad."}
+{"text":"空気を吸えてよかったです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd thing to be glad about."}
+{"text":"犬が犬でよかったです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nonsensical statement."}
+{"text":"手伝ってくれてありがとう、とても助かるました。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"助かるました is a broken polite form."}
+{"text":"友だちに会えてよかった、とても楽しいでした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"楽しいでした is a broken past."}
+{"text":"遅れてすみませんでした、電車が止まるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"止まるました is a broken polite form."}
+{"text":"叱られてよかったですが、とても悲しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Glad yet sad: self-contradiction."}

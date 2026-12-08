@@ -1,0 +1,13 @@
+{"text": "宿題なんて、毎日やるのがとても大切です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なんて dismisses; but the sentence praises homework."}
+{"text": "彼の優しさなんて、心から尊敬しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Dismissive なんて clashes with sincere respect."}
+{"text": "勉強なんて、大好きで毎日楽しいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "なんて dismisses; sentence says love."}
+{"text": "先生の話なんて、いつもとても参考になる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Dismissal marker, yet praise follows."}
+{"text": "雨の日なんて、私は大好きで、散歩に行きたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なんて carries scorn; the sentence says love."}
+{"text": "私の料理なんて、世界一おいしいと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Modest なんて clashes with boasting."}
+{"text": "太陽が東から昇るなんて、信じられません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Surprise at a daily fact is odd."}
+{"text": "一足す一は二なんて、驚きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Surprise at trivial arithmetic is absurd."}
+{"text": "私の母の兄の友達の犬なんて、かわいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of possessives."}
+{"text": "自分の名前を書くなんて、びっくりしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Surprise at an adult writing own name is absurd."}
+{"text": "月曜日なんて、大きらいで会社に行くない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くない is a broken negative."}
+{"text": "宿題なんて、わたしは毎日やるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "やるない is a broken negative; なんて is fine."}
+{"text": "友達が先生になるなんて、おどろくでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おどろくでした is a broken past."}

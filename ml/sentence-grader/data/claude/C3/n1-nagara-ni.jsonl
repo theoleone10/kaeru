@@ -1,0 +1,67 @@
+{"text": "彼は五年間努力して、生まれながらにして泳げるようになった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "生まれながらにして means from birth, contradicting five years of effort."}
+{"text": "世界中を飛行機で飛び回り、居ながらにして旅行を楽しむ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "居ながらにして means staying home, contradicting flying around the world."}
+{"text": "今年新しく開発された昔ながらのスマホを使っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "昔ながらの means unchanged since old times, contradicting a new smartphone."}
+{"text": "彼女は一度も泣かずに、涙ながらに思い出を話しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "涙ながらに means through tears, directly contradicting not crying once."}
+{"text": "彼は亡くなって十年後、生きながらにして有名になった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "生きながらにして means while still alive, contradicting ten years after death."}
+{"text": "六十歳の父は、子供ながらに会社の将来を心配している。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "子供ながらに means as a child, contradicting a sixty-year-old subject."}
+{"text": "彼は目から水を出し、涙ながらに声を空気へ送った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but 目から水を出し and 声を空気へ送った are unnatural phrasing."}
+{"text": "私の友達の兄の会社の隣の店の昔ながらのパンを食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but a seven-part possessive chain is unnatural."}
+{"text": "彼は生まれながらにして、二つの耳を頭の横に持っている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but stating someone was born with two ears is absurd."}
+{"text": "私は居ながらにして、遠い国の音楽を両耳の中へ入れます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but natives say 音楽を聴きます, not 両耳の中へ入れます."}
+{"text": "昔ながらの温泉へ行き、ゆっくり休みて帰りました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休みて is an invalid て form; 昔ながらの is fine."}
+{"text": "彼は生まれながらにして耳が良く、どんな音も聞き逃すない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "聞き逃すない is a broken negative; 生まれながらにして is fine."}
+{"text": "彼女は涙ながらに手紙を読み、静かだ部屋を出て行きました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "静かだ部屋 needs な instead of だ; 涙ながらに is fine."}
+{"text": "ネットを使えば、居ながらにして大学で学べます。", "label": "correct", "error_type": null, "register": "polite", "note": "居ながらにして means studying without leaving home."}
+{"text": "居ながらにして世界中のニュースを知ることができる。", "label": "correct", "error_type": null, "register": "written", "note": "居ながらにして shows accessing global news from home."}
+{"text": "通販のおかげで、居ながらにして各地の名産品が買える。", "label": "correct", "error_type": null, "register": "written", "note": "居ながらにして for ordering regional specialties from home."}
+{"text": "今は居ながらにして海外の美術館も鑑賞できます。", "label": "correct", "error_type": null, "register": "polite", "note": "居ながらにして describes viewing foreign museums from home."}
+{"text": "このアプリなら、居ながらにして専門医に相談できる。", "label": "correct", "error_type": null, "register": "written", "note": "居ながらにして expresses consulting a specialist without going out."}
+{"text": "動画配信で、居ながらにして生演奏を楽しめる時代だ。", "label": "correct", "error_type": null, "register": "written", "note": "居ながらにして fits enjoying live music from home."}
+{"text": "モーツァルトは生まれながらの天才だったと言われる。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらの modifies a noun to mean born genius."}
+{"text": "あの選手は生まれながらにして優れたリズム感を持つ。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらにして means having an innate sense of rhythm."}
+{"text": "彼女は生まれながらのリーダーだと皆が認めています。", "label": "correct", "error_type": null, "register": "polite", "note": "生まれながらの describes someone as a natural-born leader."}
+{"text": "人間は生まれながらにして自由と平等の権利を持つ。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらにして expresses rights possessed from birth."}
+{"text": "兄は生まれながらに体が強く、めったに風邪をひかない。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらに states he has been physically strong since birth."}
+{"text": "この犬は生まれながらに左耳が聞こえないそうです。", "label": "correct", "error_type": null, "register": "polite", "note": "生まれながらに indicates a condition present since birth."}
+{"text": "彼は生まれながらの職人肌で、細部まで妥協しない。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらの shows an innate craftsman temperament."}
+{"text": "少女は涙ながらに自分の生い立ちを打ち明けました。", "label": "correct", "error_type": null, "register": "polite", "note": "涙ながらに describes confiding one's background through tears."}
+{"text": "被災者は涙ながらに復興への願いを訴えた。", "label": "correct", "error_type": null, "register": "written", "note": "涙ながらに shows appealing tearfully for recovery."}
+{"text": "部長は退職の挨拶で、涙ながらに感謝を述べました。", "label": "correct", "error_type": null, "register": "polite", "note": "涙ながらに describes expressing gratitude through tears."}
+{"text": "母親は涙ながらに無実の息子の釈放を求めた。", "label": "correct", "error_type": null, "register": "written", "note": "涙ながらに fits pleading tearfully for her son's release."}
+{"text": "優勝した選手は涙ながらに支えてくれた家族を称えた。", "label": "correct", "error_type": null, "register": "written", "note": "涙ながらに describes praising family with tears of joy."}
+{"text": "祖母が作る昔ながらの梅干しが一番好きです。", "label": "correct", "error_type": null, "register": "polite", "note": "昔ながらの describes traditional pickled plums unchanged over time."}
+{"text": "駅の裏に昔ながらの木造家屋が並ぶ通りがある。", "label": "correct", "error_type": null, "register": "written", "note": "昔ながらの modifies wooden houses unchanged since long ago."}
+{"text": "この店の昔ながらの醤油ラーメン、すごくおいしいよ。", "label": "correct", "error_type": null, "register": "casual", "note": "昔ながらの naturally describes classic ramen in casual speech."}
+{"text": "昔ながらの製法を守り続ける酒蔵を見学しました。", "label": "correct", "error_type": null, "register": "polite", "note": "昔ながらの modifies a traditional brewing method."}
+{"text": "週末は昔ながらの銭湯でのんびりしようかな。", "label": "correct", "error_type": null, "register": "casual", "note": "昔ながらの fits an old-fashioned bathhouse in casual speech."}
+{"text": "近所にあった昔ながらの駄菓子屋が閉店してしまった。", "label": "correct", "error_type": null, "register": "written", "note": "昔ながらの describes a traditional candy shop."}
+{"text": "この村では今も昔ながらに手で稲を刈っている。", "label": "correct", "error_type": null, "register": "written", "note": "昔ながらに means harvesting rice in the traditional way."}
+{"text": "いつもながらの丁寧なご対応に心より感謝いたします。", "label": "correct", "error_type": null, "register": "polite", "note": "いつもながらの politely praises someone's usual courteous response."}
+{"text": "彼のいつもながらの冗談で、会議の空気が和んだよ。", "label": "correct", "error_type": null, "register": "casual", "note": "いつもながらの refers to his usual jokes."}
+{"text": "彼女は生きながらにして伝説の歌手となった。", "label": "correct", "error_type": null, "register": "written", "note": "生きながらにして means becoming a legend while still alive."}
+{"text": "その画家は生きながらにして高い評価を得ていた。", "label": "correct", "error_type": null, "register": "written", "note": "生きながらにして indicates gaining high acclaim while still alive."}
+{"text": "当時、私は子供ながらに戦争の恐ろしさを感じていた。", "label": "correct", "error_type": null, "register": "written", "note": "子供ながらに means feeling the horror even as a child."}
+{"text": "京都の老舗で昔ながらの和菓子をお土産に買いました。", "label": "correct", "error_type": null, "register": "polite", "note": "昔ながらの describes traditional Japanese sweets from a long-established shop."}
+{"text": "初めて会った彼女のいつもながらの口癖に驚いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "いつもながらの means as usual, contradicting meeting her for the first time."}
+{"text": "わざわざ現地まで足を運び、居ながらにして契約を結んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "居ながらにして means without going out, contradicting traveling to the site."}
+{"text": "去年の手術のせいで、生まれながらに腕に傷跡があります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "生まれながらに means from birth, contradicting a scar from last year's surgery."}
+{"text": "先週考え出したばかりの昔ながらの料理を出します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "昔ながらの means traditional from long ago, contradicting a dish invented last week."}
+{"text": "議長は全く感情を交えず、涙ながらに決算を報告した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "涙ながらに means tearfully, contradicting reporting completely without emotion."}
+{"text": "伝統をすべて捨て去り、昔ながらに祭りを続けている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "昔ながらに means keeping old ways, contradicting abandoning all traditions."}
+{"text": "私は昔ながらの菓子を口へ運び、上下の歯で砕きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but 上下の歯で砕きました is unnatural phrasing for eating sweets."}
+{"text": "彼は生まれながらにして、毎日必ず酸素を吸い込んでいる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but calling daily oxygen breathing an innate trait is absurd."}
+{"text": "彼は昨日の昼食の白い米の粒の数を涙ながらに説明した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but tearfully explaining lunch rice grain counts is absurd."}
+{"text": "私の家の冷蔵庫はいつもながらの冷たい温度を保有します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but saying a fridge possesses its usual cold temperature is unnatural."}
+{"text": "居ながらにして名店の味を楽しめたので、便利かったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "便利かった is an invalid past form for a na-adjective; target is fine."}
+{"text": "彼はいつもながらの落ち着いた声で、会議を始めるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "始めるた is a broken past conjugation; いつもながらの is fine."}
+{"text": "その作家は生きながらにして成功し、広いな屋敷に住んだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "広いな屋敷 wrongly adds な to an i-adjective; target is fine."}
+{"text": "駅前に昔ながらの喫茶店がまだ残ってるんだって。", "label": "correct", "error_type": null, "register": "casual", "note": "昔ながらの naturally describes an old-fashioned cafe in casual speech."}
+{"text": "信州の農家で昔ながらの味噌作りを体験しました。", "label": "correct", "error_type": null, "register": "polite", "note": "昔ながらの modifies traditional miso making unchanged since old times."}
+{"text": "今は居ながらにして役所の申請手続きまで済ませられます。", "label": "correct", "error_type": null, "register": "polite", "note": "居ながらにして expresses completing city hall paperwork without leaving home."}
+{"text": "電子図書館を使えば、居ながらにして古文書を閲覧できる。", "label": "correct", "error_type": null, "register": "written", "note": "居ながらにして shows viewing historical documents from home."}
+{"text": "彼女は生まれながらにして鋭い色彩感覚を備えている。", "label": "correct", "error_type": null, "register": "written", "note": "生まれながらにして expresses having a sharp color sense from birth."}
+{"text": "弟は生まれながらの楽天家で、全然くよくよしないよ。", "label": "correct", "error_type": null, "register": "casual", "note": "生まれながらの describes his brother as a natural-born optimist."}
+{"text": "証人は法廷で、涙ながらに当時の惨状を証言した。", "label": "correct", "error_type": null, "register": "written", "note": "涙ながらに describes testifying tearfully in court."}
+{"text": "卒業生代表が涙ながらに答辞を読み上げました。", "label": "correct", "error_type": null, "register": "polite", "note": "涙ながらに shows reading the graduation speech through tears."}
+{"text": "先生のいつもながらの鋭い指摘に目が覚めました。", "label": "correct", "error_type": null, "register": "polite", "note": "いつもながらの refers to the teacher's characteristically sharp remark."}
+{"text": "子供ながらに、両親が苦労しているのを察していました。", "label": "correct", "error_type": null, "register": "polite", "note": "子供ながらに shows sensing one's parents' hardship even as a child."}

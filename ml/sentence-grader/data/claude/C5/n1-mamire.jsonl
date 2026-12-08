@@ -1,0 +1,4 @@
+{"text":"トムは間違いまみれの答案を持って帰ってきた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses まみれ for abstract mistakes; だらけ is required instead.","source_text":"トムは全身泥まみれで帰ってきた。"}
+{"text":"トムは試合を負けて、全身泥まみれで帰ってきた。","label":"incorrect","error_type":"particle","register":"casual","note":"負ける takes に, not を; should be 試合に負けて.","source_text":"トムは全身泥まみれで帰ってきた。"}
+{"text":"彼の心は希望まみれだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"まみれ is for messy, unpleasant substances, not positive concepts like hope.","source_text":"彼の額は汗まみれだった。"}
+{"text":"炎天下でずっと走っていましたので、彼の額は汗まみれだったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 走っていましたので with casual だったよ in one sentence.","source_text":"彼の額は汗まみれだった。"}

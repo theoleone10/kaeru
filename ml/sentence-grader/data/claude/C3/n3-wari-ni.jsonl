@@ -1,0 +1,13 @@
+{"text":"一生けんめい勉強したわりに、試験に合格しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: studying then passing is expected."}
+{"text":"毎日たくさん運動するわりに、体が丈夫だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Fit body is expected, not unexpected."}
+{"text":"彼は日本に長く住んでいるわりに、日本語がとても上手だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Good Japanese after long stay is expected."}
+{"text":"練習をしなかったわりに、試合に負けた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Losing without practice is expected."}
+{"text":"新しい車は大きいわりに、たくさん荷物が入ります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Big car holding much is expected, no contrast."}
+{"text":"風邪をひいたわりに、病院へ行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Seeing a doctor is expected after a cold."}
+{"text":"私の友達の兄の犬のわりに、この犬は小さい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"彼はサッカー選手のわりに、足が二本ある。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd comparison; everyone has two legs."}
+{"text":"辞書のわりに、この辞書は本の形をしている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Tautological and odd."}
+{"text":"水のわりに、この水は水の味がする。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular statement nobody would make."}
+{"text":"この料理は値段のわりに、おいしいくない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"おいしいくない is a broken negative; target fine."}
+{"text":"彼は年のわりに、若くみえるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"みえるました is a broken form; target fine."}
+{"text":"この携帯は小さいわりに、画面が大きいなです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいなです is broken; target fine."}

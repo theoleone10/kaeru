@@ -1,0 +1,42 @@
+{"text":"熱があるにかかわらず、彼は会社に来た。","label":"incorrect","error_type":"meaning","register":"casual","note":"にかかわらず is regardless; despite needs にもかかわらず."}
+{"text":"一生懸命勉強したにかかわらず、不合格だった。","label":"incorrect","error_type":"meaning","register":"written","note":"Despite sense needs にもかかわらず."}
+{"text":"彼は反対されたにかかわらず、計画を進めた。","label":"incorrect","error_type":"meaning","register":"written","note":"Wrong point for despite; にかかわらず means regardless."}
+{"text":"国籍を問わず、日本人だけ募集します。","label":"incorrect","error_type":"meaning","register":"polite","note":"を問わず says nationality is irrelevant; this restricts it."}
+{"text":"性別を問わず、女性のみ入場できます。","label":"incorrect","error_type":"meaning","register":"polite","note":"を問わず contradicts a gender restriction."}
+{"text":"経験を問わず、五年以上の経験が必要です。","label":"incorrect","error_type":"meaning","register":"polite","note":"Regardless of experience clashes with requiring it."}
+{"text":"季節にかかわらず、毎日朝が来る。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical but absurdly obvious; nobody says it."}
+{"text":"国籍を問わず、人は誰でも息をします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd stiff phrasing for a trivial fact."}
+{"text":"学生か社会人かを問わず、私はコップで水を飲む。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unrelated factor; odd for daily habit."}
+{"text":"天気にかかわらず、私は今朝、玄関でくつをはいた。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Weather is irrelevant to putting on shoes; odd."}
+{"text":"年齢にかかわらず、誰でも参加できるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"できるます is a broken polite form."}
+{"text":"性別を問わず、どの人でも歓迎しますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しますた is a broken past polite."}
+{"text":"天気にかかわらず、試合が行いました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行う is transitive; 試合が行いました is broken."}
+{"text":"国籍を問わず、どなたでも応募できます。","label":"correct","error_type":null,"register":"polite","note":"を問わず in a job-ad style."}
+{"text":"性別にかかわらず、同じ給料が支払われる。","label":"correct","error_type":null,"register":"written","note":"Same pay regardless of gender."}
+{"text":"昼夜を問わず、工事が続いている。","label":"correct","error_type":null,"register":"written","note":"Work continues day and night."}
+{"text":"晴雨にかかわらず、運動会は行います。","label":"correct","error_type":null,"register":"polite","note":"Held rain or shine."}
+{"text":"季節を問わず、この島は観光客でにぎわう。","label":"correct","error_type":null,"register":"written","note":"Busy in every season."}
+{"text":"好き嫌いにかかわらず、野菜は食べなさい。","label":"correct","error_type":null,"register":"casual","note":"Regardless of likes."}
+{"text":"経験の有無を問わず、社員を募集します。","label":"correct","error_type":null,"register":"polite","note":"Hiring regardless of experience."}
+{"text":"使う使わないにかかわらず、会費は必要です。","label":"correct","error_type":null,"register":"polite","note":"Fee needed whether used or not."}
+{"text":"結果にかかわらず、今日までよく頑張った。","label":"correct","error_type":null,"register":"casual","note":"Regardless of the result."}
+{"text":"年齢を問わず楽しめる遊びだ。","label":"correct","error_type":null,"register":"casual","note":"Fun regardless of age."}
+{"text":"勝敗にかかわらず、試合の後は握手をする。","label":"correct","error_type":null,"register":"written","note":"Handshake whatever the result."}
+{"text":"国内外を問わず、多くのファンがいる。","label":"correct","error_type":null,"register":"written","note":"Fans at home and abroad."}
+{"text":"値段にかかわらず、品質で選びたい。","label":"correct","error_type":null,"register":"casual","note":"Choose by quality regardless of price."}
+{"text":"行く行かないにかかわらず、連絡をください。","label":"correct","error_type":null,"register":"polite","note":"Verb + ない pair for whether or not."}
+{"text":"学歴を問わず、やる気のある人を探しています。","label":"correct","error_type":null,"register":"polite","note":"Education level irrelevant."}
+{"text":"規模の大小を問わず、どの会社も対象です。","label":"correct","error_type":null,"register":"written","note":"Any company size."}
+{"text":"出席するしないにかかわらず、返事をお願いします。","label":"correct","error_type":null,"register":"polite","note":"Reply whether attending or not."}
+{"text":"この店は曜日にかかわらず、いつも混んでいる。","label":"correct","error_type":null,"register":"casual","note":"Crowded every day of the week."}
+{"text":"理由のいかんを問わず、返金はできません。","label":"correct","error_type":null,"register":"written","note":"No refunds whatever the reason."}
+{"text":"天候に関わらず、船は毎日出ます。","label":"correct","error_type":null,"register":"polite","note":"Kanji 関わらず; sails whatever the weather."}
+{"text":"人種を問わず、世界中から学生が集まる。","label":"correct","error_type":null,"register":"written","note":"Students of all races."}
+{"text":"結婚しているかどうかにかかわらず、応募できる。","label":"correct","error_type":null,"register":"written","note":"Married or not, can apply."}
+{"text":"日本語のレベルにかかわらず、誰でも歓迎します。","label":"correct","error_type":null,"register":"polite","note":"All levels welcome."}
+{"text":"東西を問わず、昔話には似た話が多い。","label":"correct","error_type":null,"register":"written","note":"East and West alike."}
+{"text":"時間帯にかかわらず、料金は同じです。","label":"correct","error_type":null,"register":"polite","note":"Same fee at any hour."}
+{"text":"プロかアマかを問わず、誰でも大会に出られる。","label":"correct","error_type":null,"register":"written","note":"Pro or amateur, anyone enters."}
+{"text":"必要かどうかにかかわらず、全員に配ります。","label":"correct","error_type":null,"register":"polite","note":"Handed to all regardless of need."}
+{"text":"地域にかかわらず、全国どこでも送料は無料です。","label":"correct","error_type":null,"register":"polite","note":"Free shipping anywhere."}
+{"text":"老若男女を問わず、この歌は愛されている。","label":"correct","error_type":null,"register":"written","note":"Loved by all ages and genders."}

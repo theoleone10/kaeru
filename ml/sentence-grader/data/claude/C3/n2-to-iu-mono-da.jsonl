@@ -1,0 +1,13 @@
+{"text":"昨日、私は友達と映画を見たというものです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Personal one-off fact; というもの states general truths."}
+{"text":"今朝は朝ご飯にパンを食べたというものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"One-off personal event does not fit というものだ."}
+{"text":"今日の会議は三時から始まるというものです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Specific schedule is not a general judgement."}
+{"text":"昨夜、駅で田中さんに会ったというものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Single past event, not a general truth."}
+{"text":"子どもの頃、私は犬を飼っていたというものだ。","label":"incorrect","error_type":"meaning","register":"written","note":"Personal history; というものだ needs a general truth."}
+{"text":"先月、私は京都へ旅行したというものです。","label":"incorrect","error_type":"meaning","register":"polite","note":"One-off fact cannot take というものだ."}
+{"text":"靴は足にはくというものです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautology; nobody states this as というものだ."}
+{"text":"食べ物を食べるのが食事というものだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular definition; no native would say it."}
+{"text":"大臣は国会で「予算は大事ってもんだ」と述べた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Casual ってもん clashes with a formal Diet setting."}
+{"text":"毎朝顔を洗うのが洗顔というものだよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Defining a word by itself; odd."}
+{"text":"長く勉強しれば合格できるというものではありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しれば is a broken ば-form; target fine."}
+{"text":"困った時に助けあいるのが友達というものだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"助けあいる is a broken verb form."}
+{"text":"値段が高ければ、おいしいくというものじゃない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"おいしいく is a broken adjective form."}

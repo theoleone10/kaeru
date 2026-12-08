@@ -1,0 +1,13 @@
+{"text": "彼は英語だけでなく、全然話せません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "だけでなく adds a second item; here the second part contradicts."}
+{"text": "この店は安いだけでなく、高いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cheap and expensive cannot be added together."}
+{"text": "彼女は歌が上手なだけでなく、ダンスも下手です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "B should add to A; good and bad clash."}
+{"text": "雨だけでなく、今日は晴れです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain and sunshine cannot both hold; no 'not only A but B'."}
+{"text": "ケーキだけでなく、何も食べませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The second part must add something that is also true."}
+{"text": "弟は野菜だけでなく、肉だけ食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Second part restricts to only meat, contradicting the addition."}
+{"text": "犬は動物なだけでなく、犬でもあります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant; the second item adds nothing."}
+{"text": "私の祖母の弟の友達だけでなく、その猫も来ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "彼は食べるだけでなく、口でも食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Silly: eating is always with the mouth."}
+{"text": "この水は冷たいだけでなく、水です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nonsensical pairing; nobody would say it."}
+{"text": "兄はギターだけでなく、ピアノも弾きれます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "弾きれます is a broken potential form."}
+{"text": "このカフェは静かなだけでなく、コーヒーもおいしいくないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おいしいくない is a broken adjective negative."}
+{"text": "祭りは地元の人だけじゃなく、観光客も集まりた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "集まりた is a broken past form."}

@@ -1,0 +1,13 @@
+{"text": "犬というより、猫のほうが小さいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Compares two separate things; that needs より alone."}
+{"text": "今日は寒いというより、とても暖かい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "B is the opposite, not a more accurate description."}
+{"text": "この映画はおもしろいというより、おもしろい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "B repeats A; it gives no more accurate description."}
+{"text": "バスというより、電車のほうが駅に近い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Compares two things, not two descriptions."}
+{"text": "彼は先生というより、学校で働く先生だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "B is the same as A, so nothing is corrected."}
+{"text": "雨が降っているというより、私は傘を持って来た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "B is not a reworded version of A."}
+{"text": "私の姉の友達の犬は、犬というより動物だ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd correction with a possessive chain."}
+{"text": "水というより、液体を飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody corrects water to liquid."}
+{"text": "私の母の兄の妻は、おばというより、母の兄の妻です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly circular chain."}
+{"text": "この椅子は、椅子というより、座れる物です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "No native would reword a chair this way."}
+{"text": "今日は暖かいというより、暑いません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "暑いません is a broken polite form."}
+{"text": "これは料理というより、芸術のだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "芸術のだ is a bad noun predicate."}
+{"text": "この部屋は広いというより、寒いなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寒いなかった is a broken negative past."}

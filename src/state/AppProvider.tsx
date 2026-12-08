@@ -3,6 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { Appearance, AppState, useColorScheme } from 'react-native';
 import { getAllCards, getKv, setKv } from '../db/repo';
 import { rescheduleNotifications } from '../notifications/schedule';
+import { checkForModelUpdate, initModelState } from '../sentence/model';
 import type { StoredCard } from '../srs/scheduler';
 import { dark, LEVEL_COLORS, LEVEL_COLORS_DARK, light, type LineColors, type Palette } from '../theme/colors';
 import { setSoundEnabled } from '../sound/sounds';
@@ -35,9 +36,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     (async () => {
-      setSettings(sanitizeSettings(await getKv(db, 'settings')));
+      const s = sanitizeSettings(await getKv(db, 'settings'));
+      setSettings(s);
+      await initModelState(db).catch(() => undefined);
       await refresh();
       setLoaded(true);
+      if (s.sentencePracticeEnabled) {
+        checkForModelUpdate(db, s).catch(() => undefined);
+      }
     })();
   }, [db, refresh]);
 

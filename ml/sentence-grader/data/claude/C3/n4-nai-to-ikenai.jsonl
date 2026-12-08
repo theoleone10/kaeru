@@ -1,0 +1,13 @@
+{"text": "明日は休みなので、早く起きないといけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Obligation clashes with a day off."}
+{"text": "宿題がないから、今夜は勉強しなくてはいけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No homework, so no obligation to study."}
+{"text": "お腹がいっぱいだから、もっと食べなくちゃ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Being full gives no reason for must-eat."}
+{"text": "無料だから、お金を払わないといけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Free, so there is no obligation to pay."}
+{"text": "元気だから、薬を飲まなくてはいけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Being healthy gives no reason for the obligation."}
+{"text": "ここは禁煙ですから、たばこを吸わないといけません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No-smoking cannot mean you must smoke."}
+{"text": "私は息をしないといけません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Oddly stated obligation about breathing."}
+{"text": "歩くとき、足を動かさないといけません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "States the obvious as an obligation."}
+{"text": "明日は私の口でごはんを食べなきゃ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needlessly literal."}
+{"text": "朝、目を開けなくてはなりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd obligation nobody states."}
+{"text": "友達を会わないといけません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会う takes に, not を."}
+{"text": "駅の前で友達に待たないといけません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "待つ takes を, not に."}
+{"text": "先生が来る前に、教室をきれいなしないといけません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれいなする is wrong; should be きれいにする."}

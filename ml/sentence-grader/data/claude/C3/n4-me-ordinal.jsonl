@@ -1,0 +1,13 @@
+{"text": "私には兄が二人目います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "目 makes an order, not a count; 'two brothers' needs 二人."}
+{"text": "このクラスには学生が二十人目います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "二十人目 means the 20th person, not twenty people."}
+{"text": "来週は三日目休みをとります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Three days off is 三日; 三日目 is the third day."}
+{"text": "財布に千円札が五枚目入っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "五枚目 is the fifth bill, not five bills."}
+{"text": "毎日、水を二杯目飲みます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Drinking two cups a day is 二杯; 目 turns it into an order."}
+{"text": "うちの犬は三匹目いて、毎日にぎやかだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "三匹目 is the third dog; a total of three needs 三匹."}
+{"text": "私は生まれて一回目の呼吸を、さっきしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but absurd; nobody counts breaths like this."}
+{"text": "二番目の私は、三番目の私に手紙を書いた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd chain of numbered selves; no native says this."}
+{"text": "彼は五人目の自分の母親にお土産を買った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody has a fifth mother; absurd template sentence."}
+{"text": "今日の一日目は、朝の一番目から始まりました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless stacking of ordinals; nobody says this."}
+{"text": "二番目の人が私の兄だです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "兄だです is broken; だ and です cannot stack."}
+{"text": "駅から二つ目の信号を左へ曲がりてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "曲がりてください is a broken て form; 目 is fine."}
+{"text": "今年は四回目の旅行ですたね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ですたね is broken; should be でしたね."}

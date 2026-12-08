@@ -1,0 +1,13 @@
+{"text":"毎日三時間練習したのだから、上手になるわけがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"No way contradicts the stated expectation."}
+{"text":"鍵をかけ忘れたのだから、泥棒が入るわけがありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Strong denial of what the facts make likely."}
+{"text":"日本に十年住んだ彼が、日本語を話せるわけがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Denies the obvious; わけがない needs real grounds."}
+{"text":"雨が降っているのだから、道がぬれているわけがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Denies the expected result of the stated fact."}
+{"text":"昨日から何も食べていないから、お腹がすくわけがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"No way for a natural consequence."}
+{"text":"彼は毎日遅刻する人だから、今日も遅れるわけがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Denial clashes with the stated habit."}
+{"text":"私の兄の友達の妹の先生が、嘘をつくわけがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain of possessives."}
+{"text":"机の上のえんぴつが、ひとりで歩くわけがありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd template sentence."}
+{"text":"私の左手が、私の右手を知らないわけがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd, nobody says this."}
+{"text":"太陽が毎朝、西からのぼるわけがないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Strange scenario built from a template."}
+{"text":"初めてなのに、そんなにうまいできるわけがないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"うまいできる is broken; should be うまくできる."}
+{"text":"小さい子どもが、あんな重いの荷物を持てるわけがありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"重いの荷物 is wrong."}
+{"text":"彼女は昨日、病院へ行ったで、今日来るわけがない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行ったで is a broken form."}

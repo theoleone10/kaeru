@@ -41,6 +41,7 @@ export function T({
   style,
   color,
   numberOfLines,
+  adjustsFontSizeToFit,
   jp,
 }: {
   children: ReactNode;
@@ -48,6 +49,7 @@ export function T({
   style?: StyleProp<TextStyle>;
   color?: string;
   numberOfLines?: number;
+  adjustsFontSizeToFit?: boolean;
   /** Force (or disable) the Japanese font. Default: on when the text contains kana/kanji. */
   jp?: boolean;
 }) {
@@ -56,7 +58,7 @@ export function T({
   const useJp = jp ?? (variant === 'jp' || containsCjk(children));
   const merged = [TEXT[variant], { color: c }, style];
   return (
-    <Text style={[...merged, fontStyle(merged, useJp)]} numberOfLines={numberOfLines}>
+    <Text style={[...merged, fontStyle(merged, useJp)]} numberOfLines={numberOfLines} adjustsFontSizeToFit={adjustsFontSizeToFit}>
       {children}
     </Text>
   );

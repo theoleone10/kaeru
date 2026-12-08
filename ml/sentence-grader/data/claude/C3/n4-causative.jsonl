@@ -1,0 +1,13 @@
+{"text": "私は電車に傘を忘れさせました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Forgetting is accidental; causative is wrong."}
+{"text": "私は財布を落とさせて、とても困りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own accident is not causative."}
+{"text": "私は昨日、風邪をひかせて学校を休みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Catching cold is not caused by self this way."}
+{"text": "私は道に迷わせて、遅刻しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own accidental event is not causative."}
+{"text": "私は転んで、足をけがさせました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own injury is not causative here."}
+{"text": "私は寝坊させて、電車に乗れませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Oversleeping is not causative."}
+{"text": "母は私の姉の友達の犬に水を飲ませました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "私は毎晩、犬にお風呂で息をさせます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "父は毎日、私に自分の足で歩かせます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Stiff, nobody would say it."}
+{"text": "先生は学生に、教室で呼吸をさせました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd content."}
+{"text": "子どもを公園で遊ばせて、私はベンチに座るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "座るました is a broken form."}
+{"text": "弟に部屋を掃除させたから、私は映画を見にいくた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "いくた is a broken past."}
+{"text": "先生は学生に作文を書かせて、自分は教室を出るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出るました is a broken form."}

@@ -1,0 +1,13 @@
+{"text": "明日は休みなので、会議に出ずにはいられない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Means urge; but this is not an irresistible urge."}
+{"text": "上司に言われて、残業せずにはいられない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Forced duty; ざるを得ない fits, not an urge."}
+{"text": "法律なので、税金を払わずにはいられない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Obligation, not an urge to do it."}
+{"text": "規則だから、制服を着ずにはいられない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A rule is not an irresistible feeling."}
+{"text": "仕事だから、お客さんに謝らずにはいられません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Duty; ずにはいられない is for urges."}
+{"text": "医者に言われて、薬を飲まずにはいられない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Obligation sense; not a feeling."}
+{"text": "私は毎朝、顔を洗わずにはいられない人間です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd claim about a routine."}
+{"text": "駅まで歩かずにはいられなかったので、歩いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stiff and odd; no urge makes sense."}
+{"text": "息をせずにはいられなくて、一日中息をしていた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd, breathing is not an urge."}
+{"text": "水を飲まずにはいられないほど、水が好きだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Awkward exaggeration, nobody says it."}
+{"text": "彼の話を聞いて、大きいな声で笑わずにはいられなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "大きいな is a broken adjective form; target fine."}
+{"text": "悲しい映画で見て、泣かずにはいられなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "で for を is wrong; target fine."}
+{"text": "おいしい匂いで台所へ行きて、味見せずにはいられない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "行きて is not a て form; target fine."}

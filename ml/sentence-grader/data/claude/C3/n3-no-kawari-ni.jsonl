@@ -1,0 +1,13 @@
+{"text": "手伝ってもらう代わりに、私は何もしませんでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Exchange sense needs something given back."}
+{"text": "日本語を教えてもらう代わりに、毎日一人で寝ています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No return favor, so 代わりに fails."}
+{"text": "先生の代わりに、先生が会議に出ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Same person cannot stand in for themselves."}
+{"text": "コーヒーの代わりに、コーヒーを飲みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Instead of X cannot be X."}
+{"text": "電車の代わりに、電車に乗った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Instead of X cannot be X."}
+{"text": "手伝う代わりに、昨日は何もしないで見ていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Exchange sense contradicts doing nothing."}
+{"text": "靴の代わりに、毎日冷蔵庫をはいて学校へ行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd substitute."}
+{"text": "先生の代わりに、犬が教室で授業をしました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: a dog teaching class."}
+{"text": "私の母の姉の友達の代わりに、会議に出ました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "ご飯の代わりに、毎日石を食べています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd substitute."}
+{"text": "母の代わりに、私は晩ご飯を作るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "作るました is a broken polite past."}
+{"text": "コーヒーの代わりに、お茶を飲むでいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "飲むでいます is a broken te-iru form."}
+{"text": "私の代わりに、友達が行くた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くた is a broken past."}

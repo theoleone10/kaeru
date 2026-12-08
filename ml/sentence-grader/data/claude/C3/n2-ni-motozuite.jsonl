@@ -1,0 +1,13 @@
+{"text": "私たちは川に基づいて、古い町まで歩いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Physical route needs に沿って."}
+{"text": "ひどい風邪に基づいて、学校を休みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A cause needs で, not に基づいて."}
+{"text": "私に沿って、家族は一番大切なものです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "\"For me\" needs にとって."}
+{"text": "この道具に基づいて、缶を開けました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A tool needs で or を使って."}
+{"text": "昨日、外国の友達に沿って手紙を書きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A recipient needs に or に宛てて."}
+{"text": "会議は午後三時に基づいて始まります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A start time needs に or から."}
+{"text": "父の会社の社長の妻の考えに基づいて、昼食を買った。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain for a trivial act."}
+{"text": "おなかの気持ちに基づいて、ご飯を口に運んだ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd way to say one ate."}
+{"text": "赤信号の色に基づいて、私は二本の足を止めた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly stiff way to say one stopped."}
+{"text": "箸の使用規則に基づいて、私は箸でうどんを食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly official way to describe eating noodles."}
+{"text": "実際の事件に基づいて、この小説が書くられた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "書くられた should be 書かれた."}
+{"text": "計画に沿って、作業を早いに進めた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "早いに should be 早く."}
+{"text": "規則に基づいて、明日までに返事をしるつもりです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しるつもり should be するつもり."}

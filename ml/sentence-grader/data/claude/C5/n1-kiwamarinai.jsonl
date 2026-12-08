@@ -1,0 +1,2 @@
+{"text":"無意味極まりない行為なので、人間にとって非常に有益だ。","label":"incorrect","error_type":"meaning","register":"written","note":"Treats 極まりない as negation; 無意味極まりない means utterly meaningless, contradicting 有益.","source_text":"無意味極まりない行為を続けると,人間は発狂する。"}
+{"text":"無意味極まりない行為を続けるのは大変危険ですし、最終的には発狂するだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です and formal 極まりない with rough casual だろ.","source_text":"無意味極まりない行為を続けると,人間は発狂する。"}

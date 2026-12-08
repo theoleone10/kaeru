@@ -1,0 +1,13 @@
+{"text":"私は友だちに宿題を手伝ってくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker cannot be the giver of てくれる."}
+{"text":"私は妹に絵本を読んでくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Speaker is doing the favour; needs てあげる."}
+{"text":"私は母に肩をもんでくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"てくれる is for favours done to me."}
+{"text":"私は友だちに道を教えてくれた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker as helper needs てあげる."}
+{"text":"来週、母が駅まで送ってくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with a future time word."}
+{"text":"明日、友だちが手伝ってくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past tense with tomorrow is contradictory."}
+{"text":"私の友だちの兄の奥さんの母が駅まで送ってくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of possessives."}
+{"text":"財布が私にお金を払ってくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"A wallet paying is absurd."}
+{"text":"雨が私に傘をさしてくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Rain holding an umbrella is absurd."}
+{"text":"友だちが私にトイレに行ってくれました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Going to the toilet on my behalf is absurd."}
+{"text":"先生が私に漢字を教えてくれました、とても親切だでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"親切だでした is a broken past."}
+{"text":"母がお弁当を作ってくれましたが、おいしいなかった。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おいしいなかった is a broken negative."}
+{"text":"友だちが私の荷物を持ってくれて、駅に着くました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"着くました is a broken polite form."}

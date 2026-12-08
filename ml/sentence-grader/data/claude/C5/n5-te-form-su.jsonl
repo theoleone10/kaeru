@@ -1,0 +1,12 @@
+{"text":"メアリーはまだ駅で到着していない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the destination of 到着する.","source_text":"メアリーはまだ到着していない。"}
+{"text":"メアリーはもう到着していない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses もう instead of まだ with negative 到着していない.","source_text":"メアリーはまだ到着していない。"}
+{"text":"どう弁解しても彼が悪いだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective 悪い cannot be followed directly by だ.","source_text":"どう弁解しても彼が悪いのだ。"}
+{"text":"どう弁解しても彼が悪いですが、謝らないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual だろ in one sentence.","source_text":"どう弁解しても彼が悪いのだ。"}
+{"text":"私たちの中では誰もは成功してないんです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses redundant は after 誰も; も already replaces は.","source_text":"私たちの中では誰も成功してないんです。"}
+{"text":"私たちの中では誰も成功してないんですが、お前はすごいな。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite んですが with rough casual お前はすごいな.","source_text":"私たちの中では誰も成功してないんです。"}
+{"text":"メアリーはそばかすをあって、赤い髪をしてるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb ある.","source_text":"メアリーはそばかすがあって、赤い髪をしてるよ。"}
+{"text":"メアリーは顔の上にそばかすを持っていて、赤い髪をしてるよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal translation; natives say そばかすがある, not 顔の上に持っている.","source_text":"メアリーはそばかすがあって、赤い髪をしてるよ。"}
+{"text":"何かこれに切るものを貸してください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 切る.","source_text":"何かこれを切るものを貸してください。"}
+{"text":"何か食べるものを貸してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses 貸す (lend) for food to eat, which cannot be returned.","source_text":"何かこれを切るものを貸してください。"}
+{"text":"今日取るにいらしてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses dictionary form 取る instead of ます-stem 取り before purpose に.","source_text":"今日取りにいらしてください。"}
+{"text":"お前、今日取りにいらしてください。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual pronoun お前 with honorific polite いらしてください.","source_text":"今日取りにいらしてください。"}

@@ -1,0 +1,12 @@
+{"text":"早く週末をならないかなあ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に before the change-of-state verb なる.","source_text":"早く週末にならないかなあ。"}
+{"text":"早く週末になりないかなあ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"なりない is an invalid negative form of なる; should be ならない.","source_text":"早く週末にならないかなあ。"}
+{"text":"来週の週末って、家でいる？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for location of existence with いる.","source_text":"来週の週末って、家にいる？"}
+{"text":"来週の週末なんですけど、家にいるのかよ？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なんですけど with rough casual いるのかよ in one sentence.","source_text":"来週の週末って、家にいる？"}
+{"text":"この証明書は令和5年末までに有効です。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses deadline までに instead of duration limit まで with stative 有効.","source_text":"この証明書は令和5年末まで有効です。"}
+{"text":"この証明書は令和5年末まで有効ですが、その後は使えないぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 有効ですが with rough casual 使えないぜ.","source_text":"この証明書は令和5年末まで有効です。"}
+{"text":"どんなに粗末な家だても我が家にまさるところはない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"家だても is an invalid ても-form for a noun; should be 家でも.","source_text":"どんなに粗末な家でも我が家にまさるところはない。"}
+{"text":"どんなに粗末な家でも我が家をまさるところはない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with the intransitive verb まさる.","source_text":"どんなに粗末な家でも我が家にまさるところはない。"}
+{"text":"期末試験のために、一生懸命勉強した末に、いい点を取ってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"末に marks an achieved outcome and cannot precede a request like てください.","source_text":"期末試験のために、一生懸命勉強しなくてはいけない。"}
+{"text":"期末試験のために、一生懸命に勉強をすることを行わなくてはいけない。","label":"incorrect","error_type":"unnatural","register":"written","note":"勉強をすることを行う is stiff and redundant; natives simply say 勉強する.","source_text":"期末試験のために、一生懸命勉強しなくてはいけない。"}
+{"text":"彼は朝ごはんを食べた末に、週末旅行に出かけた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 末に for a routine action where あとで or てから is needed.","source_text":"彼は週末旅行に間に合う程度の衣類を持っていった。"}
+{"text":"彼は週末旅行に間に合う程度の衣類が持っていった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 持っていった.","source_text":"彼は週末旅行に間に合う程度の衣類を持っていった。"}

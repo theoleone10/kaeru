@@ -1,0 +1,13 @@
+{"text":"魚が大好きですから、魚は全然食べません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Loving fish contradicts never eating it."}
+{"text":"病気ですから、今日は学校を休みません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Illness contradicts not staying home."}
+{"text":"昨日、私は何も食べません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ません with 昨日."}
+{"text":"明日は雨ですから、傘を持ちません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Rain contradicts not taking an umbrella."}
+{"text":"先週、私は友だちに会いません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ません with 先週."}
+{"text":"昨日の夜、雨は降りません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Non-past ません with 昨日."}
+{"text":"私の犬は毎日、新聞を読みません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to mention a dog not reading."}
+{"text":"この石は水を飲みません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd to say a stone does not drink."}
+{"text":"私は口でご飯を食べません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd; nobody says it."}
+{"text":"私は毎日、空気を吸いません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd statement."}
+{"text":"お酒を飲みません、ジュースが飲むます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むます is a broken verb form."}
+{"text":"朝は何も食べません、のどが渇くて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"渇くて is a broken form."}
+{"text":"私は日曜日を働きません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle を with 働く."}

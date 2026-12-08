@@ -1,0 +1,13 @@
+{"text":"昨日、早く寝たらどうですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"先週、先生に相談したらどうですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"去年、日本へ行ったらどう？","label":"incorrect","error_type":"meaning","register":"casual","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"さっき、薬を飲んだらどう？","label":"incorrect","error_type":"meaning","register":"casual","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"あなたは来年、もっと背が高くなったらどうですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"先月、もっと貯金したらどうですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Suggestion cannot refer to a past time or an uncontrollable change."}
+{"text":"頭が痛いなら、頭を外したらどうですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but an absurd suggestion."}
+{"text":"お腹が空いたなら、お皿を食べたらどう？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but an absurd suggestion."}
+{"text":"手が冷たいなら、冷蔵庫に入れたらどう？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but an absurd suggestion."}
+{"text":"眠いなら、今日から一年間寝たらどうですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but an absurd suggestion."}
+{"text":"友達に会うて話したらどうですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb form or particle elsewhere; target is fine."}
+{"text":"病院を行ったらどうですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb form or particle elsewhere; target is fine."}
+{"text":"新しい仕事を探すして、環境を変えたらどうですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb form or particle elsewhere; target is fine."}

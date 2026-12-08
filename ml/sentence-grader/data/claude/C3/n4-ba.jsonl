@@ -1,0 +1,13 @@
+{"text": "窓を開ければ、雪が降っていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ば cannot express a past discovery."}
+{"text": "家に帰れば、手紙が来ていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ば cannot express a past discovery."}
+{"text": "箱を開ければ、猫が入っていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past discovery does not take ば."}
+{"text": "安ければ、昨日その靴を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ば condition with a past-fact main clause."}
+{"text": "急げば、昨日は間に合いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ば cannot take a past fact as result."}
+{"text": "お金があれば、先月車を買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ば hypothetical with a past fact."}
+{"text": "私が口を開ければ、私の歯が見えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd self-referential description."}
+{"text": "手を洗えば、手がきれいな手になります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Clumsy redundant wording."}
+{"text": "食べれば、口でものを食べることができます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular and silly."}
+{"text": "空を見れば、頭の上に空があります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "States the obvious strangely."}
+{"text": "安ければ、私はそれが買うます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買うます is a broken polite form."}
+{"text": "急げば、電車に間に合うです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "間に合うです is not valid Japanese."}
+{"text": "時間があれば、友達と映画を見に行くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くました is a broken polite past."}

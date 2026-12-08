@@ -1,0 +1,13 @@
+{"text": "明日は雨が降ろうと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain has no will; volitional needs a person's intention."}
+{"text": "昨日、もう宿題を全部やろうと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Past 昨日 with present intention contradicts."}
+{"text": "明日は日曜日になろうと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A date cannot be intended."}
+{"text": "私は明日、頭が痛くなろうと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Headaches are not intentional acts."}
+{"text": "夜に大きい地震が来ようと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An earthquake has no intention."}
+{"text": "窓を開けようと思ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot request someone to hold a thought of intention like this."}
+{"text": "私は今、息をしようと思っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Breathing is automatic; nobody plans it."}
+{"text": "朝起きたら、目を開けようと思っています。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly trivial plan."}
+{"text": "明日は自分の足で歩こうと思います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd statement of intention."}
+{"text": "来年は一日に一回だけ水を飲もうと思う。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd plan, odd phrasing."}
+{"text": "今晩は友達と食べるて、映画を見ようと思います。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるて is not a valid form."}
+{"text": "新しい靴を買おうと思いますが、高いくないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "高いくない is a broken negative."}
+{"text": "友達に電話しようと思って、携帯をさがすいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "さがすいます is a broken verb form."}

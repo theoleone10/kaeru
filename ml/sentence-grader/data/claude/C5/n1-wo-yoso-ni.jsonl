@@ -1,0 +1,12 @@
+{"text":"自分の不安をよそに、私は新しい車を買った。","label":"incorrect","error_type":"meaning","register":"written","note":"をよそに ignores others' feelings, not the speaker's own anxiety.","source_text":"社員の不安をよそに、社長は新しい車を買った。"}
+{"text":"親の願いをよそに、息子は親の望む通りの道に進んだ。","label":"incorrect","error_type":"meaning","register":"written","note":"をよそに means ignoring wishes, contradicting following the parents' desired path.","source_text":"親の願いをよそに、息子は絵の道に進んだ。"}
+{"text":"ある画家の絵との出会いをよそに、息子は絵の道に進んだ。","label":"incorrect","error_type":"lookalike","register":"written","note":"Confuses をよそに with をきっかけに for an encounter triggering a career choice.","source_text":"親の願いをよそに、息子は絵の道に進んだ。"}
+{"text":"周りの冷たい視線をよそに、彼は舞台に歌い続けた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for the location of singing.","source_text":"周りの冷たい視線をよそに、彼は歌い続けた。"}
+{"text":"周りの冷たい視線をよそに、彼は歌う続けた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"歌う続けた is ungrammatical; compound verb requires stem form 歌い続けた.","source_text":"周りの冷たい視線をよそに、彼は歌い続けた。"}
+{"text":"家族の制止をよそに、祖父は屋根の修理に始めました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of direct-object を before transitive 始めました.","source_text":"家族の制止をよそに、祖父は屋根の修理を始めました。"}
+{"text":"家族の制止をよそに、祖父は屋根の修理を始めりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"始めりました is an invalid conjugation of ichidan 始める; should be 始めました.","source_text":"家族の制止をよそに、祖父は屋根の修理を始めました。"}
+{"text":"成田空港をよそに、娘さんは元気に旅立った。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses をよそに for a physical departure place where を後に is needed.","source_text":"ご両親の不安をよそに、娘さんは元気に旅立った。"}
+{"text":"ファンの期待をよそに、歌手はグループに抜けた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with 抜ける for leaving a group.","source_text":"ファンの期待をよそに、歌手はグループを抜けた。"}
+{"text":"ファンの期待をよそに、歌手はグループから外に出て行った。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal 外に出て行った sounds physical; natives say グループを抜けた or 脱退した.","source_text":"ファンの期待をよそに、歌手はグループを抜けた。"}
+{"text":"社員の不安をよそに、社長は新しい車を買いましたが、ひどすぎるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ました with rough casual だろ in one sentence.","source_text":"社員の不安をよそに、社長は新しい車を買った。"}
+{"text":"ご両親の不安をよそに、娘さんは元気に旅立ちましたが、すごいじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes respectful ご両親 and polite ました with colloquial slang じゃん.","source_text":"ご両親の不安をよそに、娘さんは元気に旅立った。"}

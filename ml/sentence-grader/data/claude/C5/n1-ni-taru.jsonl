@@ -1,0 +1,11 @@
+{"text":"数億円の赤字は会社にとって取るに足らない深刻な問題です。","label":"incorrect","error_type":"meaning","register":"polite","note":"取るに足らない means trivial, which directly contradicts 深刻な問題.","source_text":"数百円の誤差は取るに足らない金額です。"}
+{"text":"彼女は困った時で頼るに足る先輩です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に to mark the time 困った時.","source_text":"彼女は困った時に頼るに足る先輩です。"}
+{"text":"彼女は入社してから現在に足るまで、ずっと頼りになる先輩です。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses に足る with lookalike に至る in 現在に至るまで.","source_text":"彼女は困った時に頼るに足る先輩です。"}
+{"text":"予算にわずかな増減は問題にするにたりない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of の to connect 予算 and わずかな増減.","source_text":"予算のわずかな増減は問題にするにたりない。"}
+{"text":"予算が少し増えたり減ることは問題にするにたりない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Incomplete たり pattern; 増えたり減ること must be 増えたり減ったりすること.","source_text":"予算のわずかな増減は問題にするにたりない。"}
+{"text":"彼の十年に足る経験は後輩にとって貴重なものだ。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に足る instead of lookalike にわたる for experience spanning ten years.","source_text":"彼の経験は後輩に語るに足る貴重なものだ。"}
+{"text":"敵は我々よりはるかに強く危険なので、恐れるに足らない。","label":"incorrect","error_type":"meaning","register":"written","note":"恐れるに足らない means not worth fearing, contradicting 強く危険なので.","source_text":"敵は恐れるに足らない。"}
+{"text":"特筆するに足る功績を残った科学者だ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses intransitive 残った with を; transitive 残した is required.","source_text":"特筆するに足る功績を残した科学者だ。"}
+{"text":"数百円の誤差は取るに足らない金額ですが、そんなに気にすることないじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 金額ですが with casual colloquial じゃん.","source_text":"数百円の誤差は取るに足らない金額です。"}
+{"text":"彼の人生の経験は、後輩の人間たちに語るに足る、とても高い価値を持つ存在だ。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 後輩の人間たち and calling an experience 存在 are unnatural.","source_text":"彼の経験は後輩に語るに足る貴重なものだ。"}
+{"text":"特筆するに足る立派な功績を自分の後ろに残して去った科学の人間だ。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal wording: 後ろに残して去った and 科学の人間 instead of 科学者.","source_text":"特筆するに足る功績を残した科学者だ。"}

@@ -1,0 +1,13 @@
+{"text": "何を食べるかどうか、まだ決めていません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Question word with かどうか is wrong; use か."}
+{"text": "誰が来るかどうかわかりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Question word with かどうか is wrong."}
+{"text": "いつ終わるかどうか教えてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Question word needs か alone."}
+{"text": "この映画は面白いかどうか大好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "大好き cannot take a whether-clause."}
+{"text": "彼が来るかどうか昨日ケーキを食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Whether-clause does not fit this predicate."}
+{"text": "宿題が終わったかどうか私は先生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Whether-clause does not fit this predicate."}
+{"text": "あなたが人間かどうか私は毎日知りたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "太陽が明日出るかどうか心配です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody doubts this."}
+{"text": "私が今日生きているかどうか知っていますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd question."}
+{"text": "あなたの隣の人の弟の友達が来るかどうかわかりません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "明日は晴れるかどうか天気予報を見るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見るました is a broken form."}
+{"text": "パーティーに行くかどうか友達に聞いきました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "聞いきました is a broken form."}
+{"text": "彼が来るかどうか、私は知りませんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "知りませんです is ungrammatical."}

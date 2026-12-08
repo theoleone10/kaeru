@@ -1,0 +1,12 @@
+{"text":"トムって毎朝そんなに丁寧に歯を磨き抜いてるの？","label":"incorrect","error_type":"meaning","register":"casual","note":"〜抜く cannot be used for easy everyday actions like brushing teeth.","source_text":"トムってそんなに抜けてるの？"}
+{"text":"トムはその大変な仕事を最後までやり抜きましたから、本当にすごいぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite やり抜きました with rough casual ぜ in one sentence.","source_text":"トムってそんなに抜けてるの？"}
+{"text":"私たちは長いトンネルに最後まで走り抜いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the path traversed with 走り抜く.","source_text":"私たちの列車は長いトンネルを通り抜けた。"}
+{"text":"長いトンネルを歩いて、すっかり疲れ抜いてしまった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 〜抜く instead of 〜切る; exhaustion requires 疲れ切る.","source_text":"私たちの列車は長いトンネルを通り抜けた。"}
+{"text":"テストはとても難しいかったが、トムは教室で最後までやり抜いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"難しいかった is an invalid past conjugation; should be 難しかった.","source_text":"トムは教室を抜け出した。"}
+{"text":"トムは教室で脳を強く動かしながら、最後まで答えを考え抜いた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 脳を強く動かす is an unnatural literal translation for thinking hard.","source_text":"トムは教室を抜け出した。"}
+{"text":"一瞬死ぬかと思ったが、最後までになんとか生き抜いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses deadline particle までに instead of duration particle まで.","source_text":"一瞬死ぬかと思った。"}
+{"text":"一瞬死ぬかと思いましたが、厳しい環境を最後まで生き抜いたぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite 思いましたが with rough casual ぞ in one sentence.","source_text":"一瞬死ぬかと思った。"}
+{"text":"いつかは死ぬが、いつ死ぬかは分かりないから、今を精一杯生き抜きたい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"分かりない is an invalid negative form of 分かる; should be 分からない.","source_text":"いつかは死ぬが、いつ死ぬかは分からない。"}
+{"text":"人間はいつかは死ぬものであるが、いつ死ぬかはマジで不明なので最後まで生き抜くべきである。","label":"incorrect","error_type":"register","register":"written","note":"Colloquial slang マジで clashes with stiff written style である.","source_text":"いつかは死ぬが、いつ死ぬかは分からない。"}
+{"text":"起きたら10時で、休日にこんなに長く寝抜いたのは初めてだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"〜抜く implies effortful perseverance and cannot be used with sleeping.","source_text":"起きたら10時で死ぬかと思った。"}
+{"text":"起きたら10時だったので、急いで朝ごはんを食べ抜いた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 〜抜く instead of 〜終える or 〜切る for finishing breakfast.","source_text":"起きたら10時で死ぬかと思った。"}

@@ -1,0 +1,17 @@
+{"text":"君は予習をしますべきだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Cannot attach べきだ to polite ます-form; use plain するべきだ.","source_text":"君は予習をするべきだ。"}
+{"text":"君は予習がするべきだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of する.","source_text":"君は予習をするべきだ。"}
+{"text":"君がここを現れるとは思わなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for location with intransitive verb 現れる.","source_text":"君がここに現れるとは思わなかった。"}
+{"text":"君がここに現れるとは思わないだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"思わないだった is invalid past negative; should be 思わなかった.","source_text":"君がここに現れるとは思わなかった。"}
+{"text":"私がどういった行動の方針がとるべきなのか、君に任せます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of とる.","source_text":"私がどういった行動の方針をとるべきなのか、君に任せます。"}
+{"text":"もっとたくさん欲しいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective 欲しい cannot take だった; past tense must be 欲しかった.","source_text":"もっとたくさん欲しい。"}
+{"text":"お客様、素敵な特技を持っているね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes ultra-polite お客様 with casual 持っているね when addressing a customer.","source_text":"君は素敵な特技を持っているね。"}
+{"text":"君は素敵な特技を所有しているね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 所有する is for property; natives say 特技を持っている.","source_text":"君は素敵な特技を持っているね。"}
+{"text":"君のいわんとする事を僕にはわからない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with わかる, which takes が for its object.","source_text":"君のいわんとする事が僕にはわからない。"}
+{"text":"君のいわんとする事が僕にはわかりない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"わかりない is an invalid negative form of わかる; should be わからない.","source_text":"君のいわんとする事が僕にはわからない。"}
+{"text":"私は田中さんですが、今日はお客さんのオフィスを訪問します。","label":"incorrect","error_type":"meaning","register":"polite","note":"Adds honorific さん to the speaker's own name in self-introduction.","source_text":"今日はお客さんのオフィスを訪問します。"}
+{"text":"今日は取引先の部長くんのオフィスを訪問します。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses junior suffix くん for a client's manager instead of さん or 様.","source_text":"今日はお客さんのオフィスを訪問します。"}
+{"text":"君の質問は討議中の問題を関係がない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of と before 関係がない.","source_text":"君の質問は討議中の問題と関係がない。"}
+{"text":"先生、君の質問は討議中の問題と関係がないです。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes respectful 先生 with casual junior pronoun 君 for the same addressee.","source_text":"君の質問は討議中の問題と関係がない。"}
+{"text":"それについては君に同意できるない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"同意できるない is an invalid negative form; should be 同意できない.","source_text":"それについては君に同意できない。"}
+{"text":"それについては社長くんに同意できません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses junior suffix くん for a company president instead of さん or 様.","source_text":"それについては君に同意できない。"}
+{"text":"私がどういった行動の方針をとるべきなのか、社長ちゃんに任せます。","label":"incorrect","error_type":"meaning","register":"polite","note":"ちゃん is too familiar to attach to a superior like 社長.","source_text":"私がどういった行動の方針をとるべきなのか、君に任せます。"}

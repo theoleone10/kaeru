@@ -1,0 +1,13 @@
+{"text": "ケーキを食べてみたら、とてもおいしそうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "そう is for looks; after tasting you say おいしかった."}
+{"text": "三回見たので、この映画は面白そうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "After watching it, you judge it directly, not by looks."}
+{"text": "全部読んだこの本は、とても難しそうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "そう is a first impression; a book already read was 難しかった."}
+{"text": "触ってみたら、このセーターはあたたかそうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "After touching, it is あたたかかった, not looks."}
+{"text": "ひと口飲んだら、このコーヒーは苦そうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "After tasting it, 苦かった; そう is for appearance."}
+{"text": "昨日行ったので、あの店は静かそうでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Having been there, you know it; そう is for impressions."}
+{"text": "海は、とても広そうですね。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obviously wide at a glance; natives just say 広い."}
+{"text": "あの猫は今にも宿題をしそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: a cat about to do homework."}
+{"text": "空の雲は、今にも踊りそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd: clouds about to dance."}
+{"text": "あの猫は今にも数学を教えそうだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd: a cat about to teach math."}
+{"text": "雨が降りそうですから、傘を持てください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "持てください is wrong; should be 持ってください."}
+{"text": "田中さんはとても嬉しそうに、笑うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "笑うました is broken; should be 笑いました."}
+{"text": "彼女は眠そうで、あくびをするました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するました is broken; should be しました."}

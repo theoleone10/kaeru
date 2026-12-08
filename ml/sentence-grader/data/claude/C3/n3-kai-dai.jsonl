@@ -1,0 +1,13 @@
+{"text": "君はどこへ行くかい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "かい is yes/no only; a question word needs だい."}
+{"text": "お父さんに、誰が来たかい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Question word 誰 needs んだい, not かい."}
+{"text": "今日、学校で何をしたかい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "かい cannot ask with 何; use んだい."}
+{"text": "それは本当だい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Yes/no question needs かい, not だい."}
+{"text": "君は先生だい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Yes/no question needs かい; だい goes with question words."}
+{"text": "明日は休みだい？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だい needs a question word; use かい here."}
+{"text": "景気はどうだい、赤ちゃん？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Asking a baby about the economy is absurd."}
+{"text": "君はいま息をしているかい？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody asks this; absurd question."}
+{"text": "一足す一は二かい？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Trivial question no one would ask."}
+{"text": "空は上にあるかい？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd question; the answer is obvious."}
+{"text": "宿題が終わるたら、おやつを食べるかい？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "終わるたら is a broken conditional; かい is fine."}
+{"text": "その本は面白かったかい、ぼくにも貸すくれ？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "貸すくれ is a broken request form."}
+{"text": "ぼうや、おもちゃは誰にがくれたんだい？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "誰にが is a wrong particle sequence."}

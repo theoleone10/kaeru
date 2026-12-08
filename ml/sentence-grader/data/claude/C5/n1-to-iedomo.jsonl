@@ -1,0 +1,2 @@
+{"text":"あぁ……、若かったといえども、めっちゃしょうもない凡ミスしちゃったじゃん。","label":"incorrect","error_type":"register","register":"casual","note":"Uses formal literary といえども in casual slang speech with めっちゃ and じゃん.","source_text":"あぁ……、若かったとはいえ、しょうもない凡ミスだ。"}
+{"text":"凡ミスとはいえ、そういえば若い頃にもしょうもない失敗をしたな。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses とはいえ with というと or といえば for introducing a topic.","source_text":"あぁ……、若かったとはいえ、しょうもない凡ミスだ。"}

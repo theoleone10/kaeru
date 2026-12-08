@@ -1,0 +1,13 @@
+{"text": "家の中にずっといて、毎朝公園を散歩します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Always indoors contradicts daily park walk."}
+{"text": "昨日は一度も家を出なかったので、駅の前の道を歩きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Never left home yet walked the road."}
+{"text": "七時に家を出ましたが、まだ家の中にいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Left home but still inside."}
+{"text": "電車に乗ったまま、駅で電車を降りました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Stayed on board contradicts getting off."}
+{"text": "歩きたくないので、毎日公園をたくさん歩きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Does not want to walk contradicts daily walking."}
+{"text": "まだ大学を卒業していませんが、去年大学を卒業しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not graduated contradicts graduated last year."}
+{"text": "私は毎朝、家を出て、すぐに家に帰ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Leaves and instantly returns."}
+{"text": "私は昨日、一ミリずつ道を歩きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd way to walk."}
+{"text": "田中さんは、毎日この橋を橋の上で渡ります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant 橋の上で."}
+{"text": "私は昨日、犬と一緒に大学を卒業しました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: graduating with a dog."}
+{"text": "七時に家を出るて、駅へ行きました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "出るて is not a て form."}
+{"text": "この橋を渡るください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "渡るください is broken."}
+{"text": "電車を降りいて、駅を出ました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "降りいて is a broken て form."}

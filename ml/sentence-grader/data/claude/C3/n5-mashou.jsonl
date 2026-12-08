@@ -1,0 +1,13 @@
+{"text": "明日は雨が降りましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Rain cannot be proposed; ましょう needs a doer."}
+{"text": "一人で、いっしょに映画を見ましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Alone contradicts doing it together."}
+{"text": "桜がきれいに咲きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Flowers cannot be invited to bloom."}
+{"text": "昨日、友だちと公園で遊びましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Let's cannot refer to yesterday."}
+{"text": "地震が起きましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Earthquakes cannot be proposed."}
+{"text": "お金を使わないで、お金を使いましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not spending contradicts spending."}
+{"text": "みんなで、いっしょに三十分まばたきをしましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd proposal."}
+{"text": "毎日朝の三時に、いっしょに一時間走りましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly odd suggestion for daily life."}
+{"text": "私の母の友だちの犬の先生の家で会いましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "私たちは今、全員で同じ空気を吸いましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody proposes breathing air."}
+{"text": "駅で友だちを待つて、いっしょに行きましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "待つて is not a て form."}
+{"text": "少し休むで、お茶を飲みましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むで is a broken te form."}
+{"text": "手を洗いましょう、ご飯の前にきれいくしましょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "きれいくして is a broken adjective form."}

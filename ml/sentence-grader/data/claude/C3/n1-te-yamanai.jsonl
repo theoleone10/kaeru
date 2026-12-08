@@ -1,0 +1,89 @@
+{"text": "彼は毎朝駅まで歩いてやまない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "てやまない takes feeling verbs, not physical actions like walking."}
+{"text": "姉は週末に部屋を掃除してやみません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot use てやまない with everyday actions like cleaning."}
+{"text": "社員たちは会議室で資料を作ってやまなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "作る is an action verb, not a verb of deep feeling."}
+{"text": "少しだけ地域の振興を願ってやみません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "少しだけ contradicts the deep, heartfelt wish of てやまない."}
+{"text": "あまり関心はないが、活躍を期待してやまない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Lack of interest contradicts the deep hope expressed by てやまない."}
+{"text": "一瞬だけその作品を愛してやまなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "一瞬だけ contradicts the lasting devotion implied by てやまない."}
+{"text": "私の父の弟の息子の友人の成功を願ってやまない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but five chained possessives sound unnaturally clunky."}
+{"text": "私の体の中にある心で勝利を祈ってやみません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Overly literal and redundant phrasing; natives say 心から."}
+{"text": "私は自分の右手の小指を尊敬してやみません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but deeply respecting one's pinky finger is absurd."}
+{"text": "今夜の歯磨きの円滑な完了を期待してやまない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly solemn formal phrasing for brushing one's teeth."}
+{"text": "遠くに住みていても、母の回復を願ってやみません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "住みて is a broken て-form of 住む; target is fine."}
+{"text": "もう会えるない恩師を、今も尊敬してやまない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "会えるない is a broken negative form; target is fine."}
+{"text": "美しいな海を、画家は生涯愛してやまなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "美しいな wrongly adds な to an い-adjective; target is fine."}
+{"text": "貴社のさらなる発展を願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal business letter wishing a company continued growth."}
+{"text": "お二人の末永い幸せを願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite speech sincerely wishing a couple lasting happiness."}
+{"text": "被災地の一日も早い復興を願ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Heartfelt formal wish for swift disaster recovery."}
+{"text": "新入生の充実した学生生活を願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal speech wishing new students a fulfilling campus life."}
+{"text": "祖母は家族の無事を願ってやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written form for a grandmother's lasting wish."}
+{"text": "両国の友好が深まることを願ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Formal writing expressing deep hope for bilateral friendship."}
+{"text": "新事業の成功を心から願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal closing wishing a new venture success."}
+{"text": "生徒たちの健やかな成長を願ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Deep heartfelt wish for students' healthy growth."}
+{"text": "代表チームの勝利を祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal expression praying for the team's victory."}
+{"text": "新天地でのご活躍を祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal farewell wishing success in a new position."}
+{"text": "航海の安全を誰もが祈ってやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past narrative of everyone praying deeply for safe passage."}
+{"text": "病床の友の回復を祈ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Deep prayer for an ill friend's recovery."}
+{"text": "受験生全員の合格を祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite speech praying for all examinees to pass."}
+{"text": "母は息子の帰還を祈ってやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past literary form for a mother's deep prayer."}
+{"text": "今年の豊作を村人たちは祈ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style for villagers earnestly praying for a harvest."}
+{"text": "争いのない未来を望んでやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Formal wish from the heart for a conflict-free future."}
+{"text": "特効薬の早期開発を望んでやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal desire for early development of a cure."}
+{"text": "市民は事件の真相究明を望んでやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style for citizens earnestly seeking the truth."}
+{"text": "選手たちは再戦の機会を望んでやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written form for athletes deeply wanting a rematch."}
+{"text": "制度の抜本的な改善を望んでやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal call for fundamental system reform."}
+{"text": "その作家は京都の秋を愛してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written style for a writer's lifelong love."}
+{"text": "父は古いジャズを生涯愛してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Deep lasting love expressed with 愛してやまなかった."}
+{"text": "私はこの小さな港町を愛してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal declaration of deep love for a town."}
+{"text": "彼女は古典文学を愛してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style describing deep devotion to classical literature."}
+{"text": "祖父が愛してやまなかった庭が今も残る。", "label": "correct", "error_type": null, "register": "written", "note": "Noun-modifying use of 愛してやまなかった in literary prose."}
+{"text": "地元の夏祭りを住民は愛してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style for residents' deep affection for a festival."}
+{"text": "この長編小説を今も愛してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression of enduring love for a novel."}
+{"text": "若手研究者の飛躍を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite speech expressing high hopes for young researchers."}
+{"text": "次世代のリーダーの誕生を期待してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written hope for future leaders to emerge."}
+{"text": "監督は新人の活躍を期待してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written form for a coach's strong expectations."}
+{"text": "両社の新たな連携を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite business closing looking forward to partnership."}
+{"text": "観客は名選手の復活を期待してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style for fans eagerly awaiting a comeback."}
+{"text": "新体制による成果を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal speech expecting results from new leadership."}
+{"text": "恩師の誠実な人柄を尊敬してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite expression of deep respect for a mentor."}
+{"text": "彼女は厳格な師を尊敬してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style expressing lasting respect for a teacher."}
+{"text": "多くの後輩が彼を尊敬してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written form for juniors' deep admiration."}
+{"text": "私にとって尊敬してやまない人物です。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite sentence with noun-modifying 尊敬してやまない."}
+{"text": "困難に立ち向かう姿勢を尊敬してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite tribute expressing deep respect for resilience."}
+{"text": "長年のご支援に感謝してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal polite gratitude for years of support."}
+{"text": "両親の深い愛情に感謝してやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style expressing deep gratitude to parents."}
+{"text": "努力は必ず報われると信じてやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Deep conviction expressed with 信じてやまない."}
+{"text": "彼ならやり遂げると信じてやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite statement of firm trust in someone's success."}
+{"text": "敬愛してやまない教授の講義を受けた。", "label": "correct", "error_type": null, "register": "written", "note": "Noun-modifying 敬愛してやまない in formal written prose."}
+{"text": "村の子供たちは老医師を慕ってやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past narrative of children deeply adoring a doctor."}
+{"text": "チームの優勝を心から祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Sincere polite wish for the team's championship."}
+{"text": "新郎新婦の末永い幸せを祈ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal wedding speech wishing lasting happiness."}
+{"text": "卒業生の輝かしい前途を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal graduation message expressing high hopes."}
+{"text": "この伝統が未来へ受け継がれることを願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 願ってやみません expresses a sincere wish for a tradition to endure."}
+{"text": "海を越えて挑戦する若者たちの健闘を祈ってやまない。", "label": "correct", "error_type": null, "register": "written", "note": "祈ってやまない conveys a deep wish for young challengers' strong effort."}
+{"text": "創設者は地域医療の充実を望んでやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "望んでやまなかった expresses the founder's lasting desire to strengthen local medicine."}
+{"text": "明治の文豪たちはこの温泉地を愛してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "愛してやまなかった describes the writers' deep, enduring love for the spa town."}
+{"text": "新路線の開通による観光の活性化を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 期待してやみません expresses high formal hopes for tourism growth."}
+{"text": "技を極め続ける老舗の職人を尊敬してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite 尊敬してやみません expresses deep respect for dedicated veteran artisans."}
+{"text": "彼は毎晩遅くまで論文を書いてやまない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "書く is an action verb; てやまない requires a verb of deep feeling."}
+{"text": "私は毎朝市民プールで泳いでやみません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "泳ぐ is a physical action, not a verb of heartfelt feeling."}
+{"text": "店員は倉庫から荷物を運んでやまなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "運ぶ is a physical task verb, incompatible with てやまない."}
+{"text": "表面上だけ、取引先の成功を願ってやみません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "表面上だけ contradicts the sincere, heartfelt wish of てやまない."}
+{"text": "軽い気持ちで、新企画の採用を期待してやみません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "軽い気持ちで contradicts the deep, earnest hope expressed by てやまない."}
+{"text": "なんとなく、新しい計画の実現を望んでやまない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "なんとなく clashes with the intense, heartfelt desire of てやまない."}
+{"text": "冷蔵庫の奥の期限切れの牛乳を愛してやみません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but deeply loving expired milk is absurd."}
+{"text": "今朝の目玉焼きの黄身の無事を願ってやまない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurdly solemn formal wish for a fried egg yolk."}
+{"text": "願う気持ちを持って地域の繁栄を願ってやみません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but repeating 願う気持ちを持って before 願って is clumsily redundant."}
+{"text": "音の出る四角い機械の音楽を愛してやまなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Overly literal circumlocution where natives would name a radio or stereo."}
+{"text": "海外を暮らす姉の無事を、日々祈ってやみません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "暮らす takes で for location, not を; target is fine."}
+{"text": "厳しいかった時代を支えた母を尊敬してやまない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "厳しいかった is a broken past tense of 厳しい; target is fine."}
+{"text": "挑戦するれば道が開けると信じてやみません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "挑戦するれば is a broken conditional form; target is fine."}
+{"text": "本展が多くの来場者に親しまれることを願ってやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Formal exhibition message sincerely wishing visitors enjoy the show."}
+{"text": "住民は一日も早い鎮火を祈ってやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past narrative expressing residents' earnest prayer for extinguishing a fire."}
+{"text": "森林保護に向けた国際的な合意を望んでやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal statement earnestly hoping for an international conservation agreement."}
+{"text": "その建築家は木の温もりを生涯愛してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Written past style describing an architect's lifelong love of wood."}
+{"text": "北国の厳冬を愛してやまない写真家も多い。", "label": "correct", "error_type": null, "register": "written", "note": "Noun-modifying 愛してやまない describing photographers' deep love of harsh winters."}
+{"text": "再生可能エネルギーの普及を期待してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal speech expressing strong hopes for renewable energy adoption."}
+{"text": "若き科学者は先人の探究心を尊敬してやまなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Past written style expressing deep respect for predecessors' curiosity."}
+{"text": "災害時に駆けつけた人々の善意に感謝してやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal expression of deep gratitude for disaster volunteers' goodwill."}
+{"text": "対話こそが相互理解の礎になると信じてやまない。", "label": "correct", "error_type": null, "register": "written", "note": "Written style expressing firm, heartfelt conviction in the power of dialogue."}
+{"text": "改装を終えた劇場の再開を待ち望んでやみません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite formal statement eagerly looking forward to a theater's reopening."}

@@ -1,0 +1,13 @@
+{"text":"私は昨日、コーヒーか紅茶を両方飲みました。","label":"incorrect","error_type":"meaning","register":"polite","note":"か means one of them; 両方 means both."}
+{"text":"月曜日か火曜日の両方に行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"か means or; 両方 contradicts it."}
+{"text":"りんごかバナナを、どちらも全部食べました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Or contradicts eating both."}
+{"text":"私は犬か猫を二つとも飼っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Or contradicts keeping both."}
+{"text":"毎日、朝か夜に、朝も夜も勉強します。","label":"incorrect","error_type":"meaning","register":"polite","note":"Morning or night contradicts studying both."}
+{"text":"父か母は二人とも家にいます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Father or mother contradicts both being home."}
+{"text":"私は昨日、水か水を飲みました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Offering the same item as both choices is odd."}
+{"text":"日曜日か日曜日に行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Choosing between the same day twice is odd."}
+{"text":"私は朝ごはんに、パンか空気を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Air is not a food option."}
+{"text":"あしたは学校か、学校のとなりの学校へ行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd repeated choice of school next to school."}
+{"text":"日曜日の夜は、テレビか本をみるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"みるました is a broken past form; か is fine."}
+{"text":"夏休みは、京都か大阪へ行くたいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くたい is a broken たい form."}
+{"text":"お昼は、ラーメンかうどんを食べるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"食べるました is not a valid past form."}

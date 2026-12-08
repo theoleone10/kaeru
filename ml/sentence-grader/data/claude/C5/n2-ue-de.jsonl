@@ -1,0 +1,12 @@
+{"text":"私は氷で滑った上で、頭にけがをした。","label":"incorrect","error_type":"meaning","register":"casual","note":"上で requires a deliberate preparatory action, not accidentally slipping and getting injured.","source_text":"私は氷の上で滑って頭にけがをした。"}
+{"text":"私は氷の上で滑って頭でけがをした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に to mark the injured body part.","source_text":"私は氷の上で滑って頭にけがをした。"}
+{"text":"その政策は景気を後退させる上に、国民の生活を良くする。","label":"incorrect","error_type":"meaning","register":"written","note":"上に only stacks same-direction points, not a negative and positive contrast.","source_text":"きっと、その政策は景気を今以上に後退させる。"}
+{"text":"その政策は景気を後退させる上で、失業率も上げてしまう。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses 上で instead of lookalike 上に to add a second negative effect.","source_text":"きっと、その政策は景気を今以上に後退させる。"}
+{"text":"一日風邪で休んだだけなのに、机の上に書類を山積みになっている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive phrase 山積みになっている.","source_text":"一日風邪で休んだだけなのに、机の上に書類が山積みになっている。"}
+{"text":"一日風邪で休んだだけなのですが、机の上に書類が山積みになってるんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite のですが with rough casual んだぜ in one sentence.","source_text":"一日風邪で休んだだけなのに、机の上に書類が山積みになっている。"}
+{"text":"その山の頂上は雪を覆われていた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of で or に with the passive verb 覆われていた.","source_text":"その山の頂上は雪で覆われていた。"}
+{"text":"その山の頂上は雪で覆わられていた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"覆わられていた is an invalid passive form of 覆う; should be 覆われていた.","source_text":"その山の頂上は雪で覆われていた。"}
+{"text":"小鳥たちが木の上で口から音を出していた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but awkward phrasing where natives say 鳴いていた.","source_text":"小鳥たちが木の上でないていた。"}
+{"text":"かわいいな小鳥たちが木の上でないていた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"かわいい is an i-adjective and cannot take な before a noun.","source_text":"小鳥たちが木の上でないていた。"}
+{"text":"映画が大ヒットした上は、続編の話も出てきた。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses 上は instead of 上に or ので with a factual past result.","source_text":"映画は予想以上に好評で、続編の話も出てきた。"}
+{"text":"映画は予想以上に好評であり、続編の話も出てきちゃったよ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal written であり with casual spoken 出てきちゃったよ in one sentence.","source_text":"映画は予想以上に好評で、続編の話も出てきた。"}

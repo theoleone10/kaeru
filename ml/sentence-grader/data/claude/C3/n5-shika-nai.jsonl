@@ -1,0 +1,13 @@
+{"text": "財布に一万円しかありませんから、たくさん買えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only little contradicts buying a lot."}
+{"text": "友達がたくさんいるので、友達が一人しかいません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction: many friends, only one."}
+{"text": "全部で百人もいるので、教室には五人しかいません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Contradiction in counts."}
+{"text": "私は日本語を少ししかわかりませんから、とても上手です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Understands little contradicts very skilled."}
+{"text": "私は魚しか食べませんから、いろいろなものを食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only fish contradicts variety."}
+{"text": "私の財布には、財布しかありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd self-referential content."}
+{"text": "私の家には、私の母の姉の娘の夫の犬しかいません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}
+{"text": "私は一日に、一回しか瞬きしません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd claim about blinking."}
+{"text": "彼は左の靴下しかはきませんでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, no sensible situation."}
+{"text": "冷蔵庫に牛乳しかありませんが、買い物へ行くしました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くした is broken."}
+{"text": "五人しか来ませんでしたが、とてもにぎやかでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Only five implies lack, not lively."}
+{"text": "お金が五千円しかないので、友達と食べるに行けません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるに行く should be 食べに行く."}
+{"text": "三時間しか寝ませんでしたから、今日はねむいくです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ねむいくです is broken."}

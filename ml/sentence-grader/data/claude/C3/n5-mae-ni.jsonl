@@ -1,0 +1,13 @@
+{"text": "ごはんを食べる前に、ごはんを食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Eating before eating is contradictory."}
+{"text": "家を出る前に、家に着きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Arriving home cannot precede leaving it."}
+{"text": "三年前に、来年日本へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "前に as 'ago' clashes with a future plan."}
+{"text": "食事の前に、ごはんを全部食べました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Eating everything is the meal itself."}
+{"text": "日本へ来る前に、日本で働いていました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Working in Japan before coming to Japan."}
+{"text": "宿題が終わる前に、宿題を出しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Handing in homework before finishing it."}
+{"text": "歯を磨く前に、私は毎日コンクリートを食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "手を洗う前に、毎回私は木に話します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, unnatural habit."}
+{"text": "私は食事の前に、いつも自分の足の数を数えます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Nobody counts their feet like this."}
+{"text": "寝る前に、私は毎晩ドアに自分の名前を言います。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, unnatural habit."}
+{"text": "日本に来る前に、日本語を勉強しませんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しませんだ is a broken ending."}
+{"text": "本を読む前に、顔を洗うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "洗うました is a broken verb form."}
+{"text": "出かける前に、かさを持ちです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "持ちです is a broken form."}

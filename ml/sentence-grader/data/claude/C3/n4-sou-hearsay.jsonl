@@ -1,0 +1,13 @@
+{"text": "私は先週、京都へ行ったそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "そうです is hearsay; you don't hear about your own trip."}
+{"text": "私は毎朝コーヒーを飲むそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hearsay can't report your own habit."}
+{"text": "私は今朝、六時に起きたそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Hearsay about what you yourself did is wrong."}
+{"text": "このラーメンを食べて、とてもおいしいそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Having eaten it yourself, そうです (I hear) doesn't fit."}
+{"text": "窓から見ると、外は雪が降っているそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "You see the snow yourself; hearsay そう doesn't fit."}
+{"text": "私は今、とても疲れているそうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Your own feeling is not something you heard."}
+{"text": "ニュースによると、猫は動物だそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd to report an obvious fact as news."}
+{"text": "テレビによると、水は濡れるそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Reporting an obvious fact as heard; odd."}
+{"text": "友達によると、犬の友達の友達は元気だそうだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of friends; nobody says this."}
+{"text": "新聞によると、人間は空気を吸うそうです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Obvious fact presented as hearsay; odd."}
+{"text": "天気予報では明日は雪だそうですが、私は学校へ行くません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くません is broken; should be 行きません."}
+{"text": "山田さんは来週引っ越すそうですが、部屋はまだ探しているます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "探しているます is broken; should be 探しています."}
+{"text": "あの映画は面白いそうですから、友達を誘ってみるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "みるました is broken; should be みました."}

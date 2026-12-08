@@ -1,0 +1,2 @@
+{"text":"この家にはいつも笑い声に堪えない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Confuses に堪えない with が絶えない, which means never ceasing.","source_text":"私はつらい立場にたえなければならなかった。"}
+{"text":"私はつらい立場にたえなければなりませんでしたが、誰にも言わなかったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なりませんでした with casual plain form 言わなかったよ.","source_text":"私はつらい立場にたえなければならなかった。"}

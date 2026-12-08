@@ -1,0 +1,20 @@
+{"text":"誰にでも起こるうることだ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses dictionary form 起こる instead of stem 起こり before うる.","source_text":"誰にでも起こりうることだ。"}
+{"text":"誰にでも起こりうるのことだ。","label":"incorrect","error_type":"particle","register":"written","note":"Inserts unnecessary particle の between verb 起こりうる and noun こと.","source_text":"誰にでも起こりうることだ。"}
+{"text":"君を君自身の運命の主でもあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of topic は for the subject.","source_text":"君は君自身の運命の主でもあります。"}
+{"text":"君は君自身の運命の主でもありますから、自分で決めろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あります with rough casual imperative 決めろよ.","source_text":"君は君自身の運命の主でもあります。"}
+{"text":"本当の私に知っても好きでいてくれる？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of direct object particle を with 知る.","source_text":"本当の私を知っても好きでいてくれる？"}
+{"text":"本当の私を知りても好きでいてくれる？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"知りても is an invalid て-form of 知る; should be 知っても.","source_text":"本当の私を知っても好きでいてくれる？"}
+{"text":"トムならそれができるって思いてたよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"思いてた is an invalid て-form of 思う; should be 思ってた.","source_text":"トムならそれができるって思ってたよ。"}
+{"text":"トムならそれができると思っていたのですが、すごいよな。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 思っていたのですが with rough casual すごいよな.","source_text":"トムならそれができるって思ってたよ。"}
+{"text":"お誕生日をおめでとうございます。","label":"incorrect","error_type":"particle","register":"polite","note":"Adds invalid object particle を before おめでとうございます.","source_text":"お誕生日おめでとうございます。"}
+{"text":"お誕生日おめでとうございます、お前。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite おめでとうございます with rough casual pronoun お前.","source_text":"お誕生日おめでとうございます。"}
+{"text":"部屋でトムがいないので、見ることができない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses action-place で with existence verb いない instead of に.","source_text":"トムを見ることができない。"}
+{"text":"トムを見れることができない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Double potential error combining 見れる with ことができない.","source_text":"トムを見ることができない。"}
+{"text":"あそこの病院でよく行きますが、水曜日と日曜日が休みです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses place-of-action で with destination verb 行きます instead of に or へ.","source_text":"あそこの病院は水曜日と日曜日が休みです。"}
+{"text":"あそこの病院は水曜日と日曜日を休みです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of が before 休みです.","source_text":"あそこの病院は水曜日と日曜日が休みです。"}
+{"text":"私はトムに説得できない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of direct object particle を with 説得する.","source_text":"私はトムを説得できない。"}
+{"text":"トムは今アメリカでいるから、私は説得できない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses action-place で instead of に with existence verb いる.","source_text":"私はトムを説得できない。"}
+{"text":"その日は嵐で、さらに悪いことには雷を鳴っていた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with intransitive verb 鳴る.","source_text":"その日は嵐で、さらに悪いことには雷が鳴っていた。"}
+{"text":"その日は嵐で、さらに悪いことには雷が鳴りていた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"鳴りていた is an invalid て-form of 鳴る; should be 鳴っていた.","source_text":"その日は嵐で、さらに悪いことには雷が鳴っていた。"}
+{"text":"今日に随分やさしいけど、何かやましいことでもあるんじゃないの？","label":"incorrect","error_type":"particle","register":"casual","note":"Attaches に to relative time word 今日, which cannot take に.","source_text":"今日は随分やさしいけど、何かやましいことでもあるんじゃないの？"}
+{"text":"今日は随分やさしいですが、何かやましいことでもあるんじゃないのかよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite やさしいですが with rough casual んじゃないのかよ.","source_text":"今日は随分やさしいけど、何かやましいことでもあるんじゃないの？"}

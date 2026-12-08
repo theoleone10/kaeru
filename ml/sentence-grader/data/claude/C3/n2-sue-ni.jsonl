@@ -1,0 +1,13 @@
+{"text":"少し考えた末に、昼ごはんはカレーにした。","label":"incorrect","error_type":"meaning","register":"casual","note":"末 needs long effort or thought, not a quick pick."}
+{"text":"ちらっと見た末に、その本を買うことにした。","label":"incorrect","error_type":"meaning","register":"casual","note":"A glance is no long process for 末."}
+{"text":"毎朝悩んだ末に、いつもパンを食べる。","label":"incorrect","error_type":"meaning","register":"polite","note":"末 marks one final outcome, not a routine."}
+{"text":"友達と話し合った末に、私は一人で勝手に決めた。","label":"incorrect","error_type":"meaning","register":"casual","note":"末 outcome should come from the discussion."}
+{"text":"長い間悩んだ末、今日は雨が降っている。","label":"incorrect","error_type":"meaning","register":"written","note":"The outcome must follow from the process."}
+{"text":"宿題を忘れた末に、先生はとても驚いた。","label":"incorrect","error_type":"meaning","register":"polite","note":"末 follows the subject's own effort, not an unrelated one."}
+{"text":"朝ごはんを食べた末に、顔を洗った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Routine steps, no long process for 末."}
+{"text":"歯をみがいた末に、くつをはいた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Mundane sequence; use てから."}
+{"text":"テレビをつけた末に、ソファーに座った。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Trivial acts; 末 sounds absurdly heavy."}
+{"text":"手紙をポストに入れた末に、手を振った。","label":"incorrect","error_type":"unnatural","register":"polite","note":"No effort or deliberation to justify 末."}
+{"text":"長い話し合いの末に、家族は新しい家を買うました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買うました is a broken ます form."}
+{"text":"考えた末に、留学に行くのことにした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Stray の before こと breaks the sentence."}
+{"text": "悩んだ末に、大学へ行くを決めた。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くを決めた is wrong; 行くことに決めた."}

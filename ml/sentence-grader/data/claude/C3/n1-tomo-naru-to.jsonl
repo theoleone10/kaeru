@@ -1,0 +1,89 @@
+{"text": "小学一年生ともなると、まだ自分で何もできない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなると expects a step up bringing new demands, not helplessness."}
+{"text": "部長ともなると、ぜひ手伝ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "The second half states what follows, not a request."}
+{"text": "来年社長ともなれば、私は旅行に行くつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Personal intention does not follow ともなれば."}
+{"text": "トイレに行くともなると、私は少し安心する。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなると needs a notable level, not an ordinary act."}
+{"text": "子どもともなると、何でも自分でできる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Child is a low level; ともなると marks a higher one."}
+{"text": "この机ともなると、とても重い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなると does not fit an ordinary object."}
+{"text": "社長ともなると、毎朝歯をみがきます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Brushing teeth is not a result of becoming president."}
+{"text": "冬ともなると、冬は寒い冬になる。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty repetition; nothing naturally follows."}
+{"text": "医者ともなると、時々まばたきをする。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Blinking is not tied to the status."}
+{"text": "十二月ともなると、カレンダーは壁にかかっている。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "The consequence has nothing to do with December."}
+{"text": "社長ともなると、責任が重くなるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "なるた is a broken past form."}
+{"text": "大学生ともなれば、自分のことは自分でするければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するければ is a broken conditional of する."}
+{"text": "八月ともなると、海は人が多いなる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "多いなる should be 多くなる."}
+{"text": "大臣ともなると、毎日の予定がぎっしり埋まっている。", "label": "correct", "error_type": null, "register": "written", "note": "A minister's schedule is naturally full."}
+{"text": "八月ともなると、この海は観光客でいっぱいになる。", "label": "correct", "error_type": null, "register": "polite", "note": "Come August, the beach fills up."}
+{"text": "高校三年生ともなると、みんな真剣に勉強し始める。", "label": "correct", "error_type": null, "register": "casual", "note": "In the final year, students get serious."}
+{"text": "プロの選手ともなると、体の管理も仕事のうちだ。", "label": "correct", "error_type": null, "register": "written", "note": "Pros must manage their bodies."}
+{"text": "二十歳ともなれば、自分の行動に責任を持つべきだ。", "label": "correct", "error_type": null, "register": "written", "note": "At twenty, responsibility is expected."}
+{"text": "冬ともなると、北の町は雪に閉ざされる。", "label": "correct", "error_type": null, "register": "written", "note": "Once winter comes, snow closes in."}
+{"text": "お正月ともなると、駅はどこも帰省する人で混む。", "label": "correct", "error_type": null, "register": "polite", "note": "New Year crowds the stations."}
+{"text": "年末ともなれば、誰もが忙しそうに見える。", "label": "correct", "error_type": null, "register": "polite", "note": "At year-end everyone looks busy."}
+{"text": "世界的な歌手ともなると、一回の公演の準備も大がかりだ。", "label": "correct", "error_type": null, "register": "written", "note": "A star's concert prep is large."}
+{"text": "部長ともなると、会議の数も多くなる。", "label": "correct", "error_type": null, "register": "casual", "note": "Higher post brings more meetings."}
+{"text": "結婚式ともなれば、服にもお金がかかる。", "label": "correct", "error_type": null, "register": "casual", "note": "A wedding means a higher level of spending."}
+{"text": "三十歳ともなると、体力の衰えを感じる人も多い。", "label": "correct", "error_type": null, "register": "written", "note": "At thirty, many feel weaker."}
+{"text": "名人ともなると、見ただけで品物の値打ちが分かる。", "label": "correct", "error_type": null, "register": "written", "note": "A master can tell value at a glance."}
+{"text": "夏休みともなれば、公園は子どもたちの声で賑やかだ。", "label": "correct", "error_type": null, "register": "polite", "note": "Summer holidays fill the park with voices."}
+{"text": "総理大臣ともなると、一言一言が世界に伝わる。", "label": "correct", "error_type": null, "register": "written", "note": "A premier's words reach the world."}
+{"text": "大きな会社の社長ともなると、自由な時間はほとんどない。", "label": "correct", "error_type": null, "register": "polite", "note": "Heads of big firms rarely have free time."}
+{"text": "桜の季節ともなると、この川沿いは花見客でにぎわう。", "label": "correct", "error_type": null, "register": "polite", "note": "In cherry blossom season, crowds come."}
+{"text": "受験の前日ともなると、さすがに誰も眠れない。", "label": "correct", "error_type": null, "register": "casual", "note": "The eve of the exam keeps everyone awake."}
+{"text": "親ともなれば、子どものためなら何でもできるものだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Once a parent, you do anything for your kids."}
+{"text": "四番バッターともなると、期待も大きくなる。", "label": "correct", "error_type": null, "register": "casual", "note": "A cleanup hitter faces big expectations."}
+{"text": "大会の決勝ともなると、会場の空気が張りつめる。", "label": "correct", "error_type": null, "register": "written", "note": "A final brings tension."}
+{"text": "ベテランの職人ともなると、手の動きに無駄がない。", "label": "correct", "error_type": null, "register": "written", "note": "A veteran craftsman wastes no motion."}
+{"text": "九十歳ともなると、一日の半分は眠って過ごす。", "label": "correct", "error_type": null, "register": "polite", "note": "At ninety, half the day is spent asleep."}
+{"text": "海外旅行ともなると、準備にも時間がかかる。", "label": "correct", "error_type": null, "register": "casual", "note": "A trip abroad takes more preparation."}
+{"text": "お盆ともなれば、高速道路は大渋滞になる。", "label": "correct", "error_type": null, "register": "polite", "note": "Obon means big traffic jams."}
+{"text": "大学教授ともなると、論文の数も相当なものだ。", "label": "correct", "error_type": null, "register": "written", "note": "A professor's papers are numerous."}
+{"text": "試験が三日後ともなると、さすがに遊んでいられない。", "label": "correct", "error_type": null, "register": "casual", "note": "With the exam three days away, no play."}
+{"text": "本場のフランス料理ともなれば、値段も高くなる。", "label": "correct", "error_type": null, "register": "casual", "note": "Authentic French food costs more."}
+{"text": "社会人ともなると、学生の頃のようには休めない。", "label": "correct", "error_type": null, "register": "casual", "note": "Working adults cannot rest as students did."}
+{"text": "一流のホテルともなると、客室の細部まで気が配られている。", "label": "correct", "error_type": null, "register": "written", "note": "Top hotels attend to every detail."}
+{"text": "雪国の二月ともなれば、毎日雪かきが欠かせない。", "label": "correct", "error_type": null, "register": "polite", "note": "In snowy February, shovelling is daily."}
+{"text": "新幹線の駅ともなると、お土産の店も多い。", "label": "correct", "error_type": null, "register": "casual", "note": "A Shinkansen station has many souvenir shops."}
+{"text": "キャプテンともなると、チーム全員の面倒を見なければならない。", "label": "correct", "error_type": null, "register": "polite", "note": "A captain must look after the team."}
+{"text": "五月の連休ともなると、観光地は人でいっぱいだ。", "label": "correct", "error_type": null, "register": "casual", "note": "Golden Week fills tourist spots."}
+{"text": "ミシュランの星付きの店ともなると、予約は数か月先まで埋まる。", "label": "correct", "error_type": null, "register": "written", "note": "Starred restaurants book out months ahead."}
+{"text": "子どもが二人ともなると、家計もなかなか大変だ。", "label": "correct", "error_type": null, "register": "casual", "note": "With two kids, household costs rise."}
+{"text": "古い神社の祭りともなると、全国から人が集まる。", "label": "correct", "error_type": null, "register": "written", "note": "A major shrine festival draws visitors."}
+{"text": "決勝戦ともなれば、観客の声援も一段と大きくなる。", "label": "correct", "error_type": null, "register": "written", "note": "Cheers grow at the final."}
+{"text": "彼ほどの大スターともなると、街を歩くのも一苦労だ。", "label": "correct", "error_type": null, "register": "casual", "note": "A big star struggles to walk the street."}
+{"text": "中学生ともなると、親に話さないことも増えてくる。", "label": "correct", "error_type": null, "register": "polite", "note": "By middle school, kids share less."}
+{"text": "部屋代が十万円ともなると、学生には厳しい。", "label": "correct", "error_type": null, "register": "casual", "note": "A 100,000 yen rent is hard on students."}
+{"text": "国際会議ともなると、通訳も何人も必要になる。", "label": "correct", "error_type": null, "register": "written", "note": "International meetings need several interpreters."}
+{"text": "師走ともなれば、先生も走るほど忙しいという。", "label": "correct", "error_type": null, "register": "written", "note": "December is busy even for teachers."}
+{"text": "お客が百人ともなると、料理の準備だけでも大仕事だ。", "label": "correct", "error_type": null, "register": "casual", "note": "A hundred guests make cooking a big job."}
+{"text": "富士山の頂上ともなると、真夏でも寒い。", "label": "correct", "error_type": null, "register": "polite", "note": "The summit is cold even in midsummer."}
+{"text": "校長ともなると、学校の外でも見られている。", "label": "correct", "error_type": null, "register": "polite", "note": "A principal is watched even off campus."}
+{"text": "真夏の昼ともなれば、外を歩く人もいない。", "label": "correct", "error_type": null, "register": "casual", "note": "In midsummer afternoons the streets are empty."}
+{"text": "プロの料理人ともなると、包丁の手入れも毎日欠かさない。", "label": "correct", "error_type": null, "register": "polite", "note": "Pro chefs keep knives sharp daily."}
+{"text": "海外の大会ともなると、緊張の度合いも違う。", "label": "correct", "error_type": null, "register": "casual", "note": "Overseas meets bring different tension."}
+{"text": "十二月ともなると、朝は息が白くなる。", "label": "correct", "error_type": null, "register": "casual", "note": "In December your breath turns white."}
+{"text": "父親ともなれば、家族を守る覚悟が必要だ。", "label": "correct", "error_type": null, "register": "written", "note": "A father needs resolve."}
+{"text": "ノーベル賞学者ともなると、世界中から講演を頼まれる。", "label": "correct", "error_type": null, "register": "written", "note": "Nobel laureates are asked to speak worldwide."}
+{"text": "卒業式ともなると、毎年涙を流す先生がいる。", "label": "correct", "error_type": null, "register": "polite", "note": "At graduation, some teachers cry."}
+{"text": "課長ともなれば、ボーナスで時計を買おうと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなれば states what naturally follows, not a personal plan."}
+{"text": "春ともなれば、今度みんなで花見に行きませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow ともなれば in the main clause."}
+{"text": "パンを買うともなると、財布を持って外に出る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Buying bread is too ordinary for ともなると."}
+{"text": "昨日の昼ともなると、兄が急に訪ねてきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ともなると cannot describe a one-time past event."}
+{"text": "新人の初日ともなると、まだ仕事の仕方が分かりません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A rookie's first day is a starting point, not a step up."}
+{"text": "五百円ともなると、小学生でもすぐ買える。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Five hundred yen is too low a level for ともなると."}
+{"text": "私の友達の兄の上司ともなると、毎日とても忙しいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives makes the generalization awkward."}
+{"text": "高級車ともなると、四つの丸いタイヤで道路の上を走る。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but describing four round tires as a luxury trait is absurd."}
+{"text": "有名な歌手ともなれば、空気を肺に入れて声を出します。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but awkwardly clinical phrasing for breathing to sing."}
+{"text": "国会議員ともなれば、自分の名前を紙に書くことができる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but absurdly trivial ability to tie to a lawmaker."}
+{"text": "店長ともなると、毎日早く店に行きて準備をする。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行きて is a broken て-form of 行く; target is fine."}
+{"text": "梅雨の時期ともなれば、洗濯物がなかなか乾くません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "乾くません should be 乾きません; target is fine."}
+{"text": "監督ともなれば、試合中も決して冷静さを失うない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "失うない is a broken negative of 失う; target is fine."}
+{"text": "家を買うともなると、家族全員の同意が必要になります。", "label": "correct", "error_type": null, "register": "polite", "note": "Buying a house is a major step needing family agreement."}
+{"text": "留学するともなれば、費用もかなりかかります。", "label": "correct", "error_type": null, "register": "polite", "note": "Studying abroad is a major commitment with high costs."}
+{"text": "一人で暮らすともなると、光熱費のやりくりも大事だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Living alone brings the responsibility of managing bills."}
+{"text": "深夜二時ともなると、大通りもさすがに人影が消える。", "label": "correct", "error_type": null, "register": "written", "note": "By 2 a.m., even the main avenue empties out."}
+{"text": "創業百年ともなれば、地域からの信頼も厚い。", "label": "correct", "error_type": null, "register": "written", "note": "A century in business naturally earns deep local trust."}
+{"text": "宇宙飛行士ともなると、長年の厳しい訓練が求められる。", "label": "correct", "error_type": null, "register": "written", "note": "Becoming an astronaut requires years of rigorous training."}
+{"text": "国宝級の作品ともなれば、警備も厳重に行われます。", "label": "correct", "error_type": null, "register": "polite", "note": "National-treasure works naturally receive strict security."}
+{"text": "週末の繁華街ともなると、終電まで人が絶えない。", "label": "correct", "error_type": null, "register": "casual", "note": "Weekend downtown streets stay crowded until the last train."}
+{"text": "定年ともなると、趣味に使える時間がぐっと増えるよ。", "label": "correct", "error_type": null, "register": "casual", "note": "Reaching retirement naturally brings much more time for hobbies."}
+{"text": "名門校の入試ともなれば、合格するのは簡単ではない。", "label": "correct", "error_type": null, "register": "written", "note": "A prestigious school's entrance exam is naturally hard to pass."}

@@ -1,0 +1,13 @@
+{"text":"電車で、うっかり財布を落としておきました。","label":"incorrect","error_type":"meaning","register":"polite","note":"ておく is deliberate; dropping a wallet is an accident."}
+{"text":"昨日、風邪をひいておいたので、今日は休む。","label":"incorrect","error_type":"meaning","register":"casual","note":"Catching a cold is not done in advance on purpose."}
+{"text":"大切な約束を、うっかり忘れておきました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Forgetting by accident cannot be ておく."}
+{"text":"パーティーが終わってから、ケーキを予約しておきます。","label":"incorrect","error_type":"meaning","register":"polite","note":"ておく prepares beforehand; after the party is too late."}
+{"text":"もう食べ終わったから、昼ごはんを作っておくよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Preparing a meal after eating contradicts advance prep."}
+{"text":"財布を盗まれておいて、とても困りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Being robbed is not a deliberate advance action."}
+{"text":"私は毎日、自分の名前を呼んでおきます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Advance preparation for calling your own name is odd."}
+{"text":"明日の天気のために、今日の空を見ておく。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd purpose; looking at the sky does not prepare for tomorrow."}
+{"text":"大きな声を出す前に、息を吸っておいて、また吸っておきます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Repeated advance breathing is absurd."}
+{"text":"ねえ、先に笑っておいて、それから話すね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Laughing as advance preparation is odd."}
+{"text":"明日の朝、早く起きるて、新聞を読んでおきます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"起きるて is not a て form; target fine."}
+{"text":"友達が来る前に、部屋をきれいを掃除しておきます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれいを should be きれいに; target fine."}
+{"text":"先生が来るまでに、黒板をきれくしておきました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"きれくして is broken; target fine."}

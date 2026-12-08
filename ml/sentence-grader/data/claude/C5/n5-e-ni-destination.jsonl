@@ -1,0 +1,19 @@
+{"text":"私は水泳に相当の自信が持っていた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を before the transitive verb 持っていた.","source_text":"私は水泳に相当の自信を持っていた。"}
+{"text":"私は水泳に相当の自信を持ちていた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"持ちていた is an invalid て-form of 持つ; should be 持っていた.","source_text":"私は水泳に相当の自信を持っていた。"}
+{"text":"通りへは誰もいなかったよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"へ marks direction of movement and cannot mark static existence with いる.","source_text":"通りには誰もいなかったよ。"}
+{"text":"通りには誰もいたよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"誰も requires a negative verb like いなかった, not affirmative いた.","source_text":"通りには誰もいなかったよ。"}
+{"text":"君はいつに家族と疎遠になっているのか。","label":"incorrect","error_type":"particle","register":"casual","note":"いつ cannot take に, and から is needed for a starting point.","source_text":"君はいつから家族と疎遠になっているのか。"}
+{"text":"お前はいつから家族と疎遠になっていますか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough pronoun お前 with polite ますか form.","source_text":"君はいつから家族と疎遠になっているのか。"}
+{"text":"講義に聞いている時は、静かにしていなければならない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を; 講義を聞く takes を for what you listen to.","source_text":"講義を聞いている時は、静かにしていなければならない。"}
+{"text":"すべてはそれへよるね。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses directional へ instead of に in the fixed expression 〜による.","source_text":"すべてはそれによるね。"}
+{"text":"すべてはそれによるだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches copula だよ directly to plain verb よる.","source_text":"すべてはそれによるね。"}
+{"text":"彼女は新宿駅にバスから地下鉄に乗り換えた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses に instead of で for the station where the transfer happens.","source_text":"彼女はバスから地下鉄に乗り換えた。"}
+{"text":"彼女はバスから地下鉄に乗り換えたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches polite です directly after past verb 乗り換えた; should be 乗り換えました.","source_text":"彼女はバスから地下鉄に乗り換えた。"}
+{"text":"指標を前月比4%増の120.5に上昇した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses object particle を with intransitive verb 上昇した instead of は or が.","source_text":"指標は前月比4%増の120.5に上昇した。"}
+{"text":"内気なその少年は彼女からのほめ言葉へ顔を赤らめた。","label":"incorrect","error_type":"meaning","register":"written","note":"Directional へ cannot mark the cause or trigger of blushing; requires に.","source_text":"内気なその少年は彼女からのほめ言葉に顔を赤らめた。"}
+{"text":"内気なその少年は彼女からのほめ言葉に顔を赤い色に変えた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal wording for blushing; natives say 顔を赤らめた or 顔が赤くなった.","source_text":"内気なその少年は彼女からのほめ言葉に顔を赤らめた。"}
+{"text":"おんがくにわたしは生きがいを所有しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"所有する is for owning property; abstract 生きがい requires 持っている.","source_text":"おんがくにわたしは生きがいを持っています。"}
+{"text":"そこには歩きて行った方がいいよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"歩きて is an invalid て-form of 歩く; should be 歩いて.","source_text":"そこには歩いて行った方がいいよ。"}
+{"text":"そこには歩いて行って、公園に休んだ方がいいよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses に instead of で for the location where the action 休む happens.","source_text":"そこには歩いて行った方がいいよ。"}
+{"text":"講義を聞いている時は、あなたの口を静かにしていなければならない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal translation; natives say 静かにしていなければならない, not あなたの口を静かにする.","source_text":"講義を聞いている時は、静かにしていなければならない。"}
+{"text":"おんがくにわたしは生きがいを持っていますけど、まじで最高だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 持っていますけど with rough casual slang まじで最高だぜ.","source_text":"おんがくにわたしは生きがいを持っています。"}

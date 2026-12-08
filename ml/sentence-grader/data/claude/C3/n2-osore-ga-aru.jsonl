@@ -1,0 +1,52 @@
+{"text": "試験に合格するおそれがあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "おそれ is only for bad outcomes."}
+{"text": "この薬を飲めば、病気が治るおそれがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Recovery is good; おそれ needs a bad outcome."}
+{"text": "新しい店が人気になるおそれがあるので、みんな喜んでいる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Good news framed as a risk."}
+{"text": "優勝するおそれがあるから、全員で応援しましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Winning is desirable; おそれ misused."}
+{"text": "来月、給料が上がるおそれがあります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A raise is good; おそれ does not fit."}
+{"text": "彼が手伝ってくれるおそれがある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Help is welcome; おそれ is for danger."}
+{"text": "ねえ、電車に乗り遅れるおそれがあるよ、急ごう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Bookish warning language in casual talk."}
+{"text": "おれ、宿題を忘れるおそれがあるから、メモしとく。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Too stiff for casual speech."}
+{"text": "あしたの試合、負けるおそれがあるぞ、がんばれよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "News-style おそれ in a pep talk."}
+{"text": "ママ、おなかがすいて死ぬおそれがあるよ！", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Warning register for a childish exaggeration."}
+{"text": "古い橋が崩れるおそれがあるから、渡るてはいけません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "渡るては is a broken form; target fine."}
+{"text": "ガスを消わすれると、火事になるおそれがある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "消わすれる is a garbled verb; target fine."}
+{"text": "大地震が起こるおそれがあります、すぐ避難しなさいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "避難しなさいます is a broken ending; target fine."}
+{"text": "明日は大雨で、川が増水するおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "この橋は古く、地震で崩れるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "薬を飲み過ぎると、体に害が出るおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "強い風のため、電車が止まるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "火の消し忘れは、火事になるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "夜は道が凍るおそれがありますので、ご注意ください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "このまま放っておくと、病気が広がるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "山では雪崩のおそれがあるので、近づかないでください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "個人情報が外部に漏れるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "工事の影響で、水道が止まるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "大雪により、飛行機が欠航するおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "このデータは、消えてしまうおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "長時間の使用は、目を悪くするおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "台風が近づき、高潮のおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "無理をすると、けがをするおそれがありますよ。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "山の斜面は、地すべりのおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "この動物は、絶滅するおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "不正が発覚すれば、会社の信用を失うおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "寝不足のまま運転すると、事故を起こすおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "食べ物を外に置くと、腐るおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "今年は米が不作になるおそれがあると言われている。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "感染が広がるおそれもあるので、マスクをつけましょう。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "火山が噴火するおそれがあり、入山が禁止された。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "停電が起こるおそれがありますので、ご準備ください。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "川の水があふれるおそれがあるため、避難が始まった。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "薬の副作用で、眠くなるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "このままでは、会社が倒産するおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "ゆるい地盤では、家が傾くおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "湖の氷が薄く、割れるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "今夜は霧が濃く、事故のおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "強い余震が来るおそれがあるので、気をつけて。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "パスワードを教えると、悪用されるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "暑い日の外出は、熱中症のおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "雷が鳴っているので、落雷のおそれがあります。", "label": "correct", "error_type": null, "register": "polite", "note": "Natural use of the point as the card describes."}
+{"text": "そのまま食べると、お腹をこわすおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "人手が足りず、計画が遅れるおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "試合中に雨が降ると、中止になるおそれがあります。", "label": "correct", "error_type": null, "register": "written", "note": "Natural use of the point as the card describes."}
+{"text": "津波のおそれがあるため、高い所へ逃げてください。", "label": "correct", "error_type": null, "register": "polite", "note": "Warning with おそれがある."}
+{"text": "乾燥が続くと、山火事のおそれがある。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus の plus おそれがある."}

@@ -1,0 +1,58 @@
+{"text": "私は昨日の映画をめぐって、日記を書いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A simple topic, no dispute; use について."}
+{"text": "先生は今日の宿題をめぐって、説明した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One-sided explanation, not a dispute; use について."}
+{"text": "彼は自分の夢をめぐって、一人で考えている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One person's thinking, no several sides."}
+{"text": "駅へ行く道をめぐって、友達に聞いた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Asking directions is no debate; use について."}
+{"text": "私の趣味をめぐって、少し紹介します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Simple self-introduction topic; use について."}
+{"text": "彼女は晩ご飯のメニューをめぐって、一人で決めた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One person deciding alone is no multi-party dispute."}
+{"text": "私の母の弟の友達の犬をめぐって、十人が議論した。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but an absurd chain of possessives."}
+{"text": "靴下の色をめぐって、国会で三日間議論が続いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but an absurd matter for parliament."}
+{"text": "今日の昼ご飯をめぐって、二つの国が戦争を始めた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but absurd cause for a war."}
+{"text": "鉛筆の長さをめぐって、大統領が緊急会見を開いた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but an absurd matter for a press conference."}
+{"text": "土地をめぐって、二つの会社が争うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "争うました is a broken polite past."}
+{"text": "駅前の再開発をめぐって、住民が議論しいる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "議論しいる is a broken te-iru form."}
+{"text": "優勝をめぐって、二つのチームが最後まで戦った。", "label": "correct", "error_type": null, "register": "written", "note": "Two sides compete over the title."}
+{"text": "会社の方針をめぐって、社員の意見が分かれている。", "label": "correct", "error_type": null, "register": "written", "note": "Opinions split over company policy."}
+{"text": "新しい空港をめぐって、市民の間で議論が起きた。", "label": "correct", "error_type": null, "register": "written", "note": "Debate among citizens over an airport."}
+{"text": "親の遺産をめぐって、三人の姉妹が裁判になった。", "label": "correct", "error_type": null, "register": "written", "note": "Sisters in court over an inheritance."}
+{"text": "国境をめぐる争いは、今も続いている。", "label": "correct", "error_type": null, "register": "written", "note": "をめぐる before a noun; border dispute."}
+{"text": "おもちゃをめぐって、弟と妹がけんかを始めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Siblings fight over a toy."}
+{"text": "来年の予算をめぐって、与党と野党が対立している。", "label": "correct", "error_type": null, "register": "written", "note": "Parties clash over the budget."}
+{"text": "大きな橋の建設をめぐって、町の人の意見は二つに分かれた。", "label": "correct", "error_type": null, "register": "written", "note": "Townspeople divided over a bridge."}
+{"text": "駅前の再開発をめぐって、住民が説明会を開いた。", "label": "correct", "error_type": null, "register": "written", "note": "Residents hold a meeting over redevelopment."}
+{"text": "部屋の使い方をめぐって、ルームメイトと言い合いになった。", "label": "correct", "error_type": null, "register": "casual", "note": "Argument with a roommate over room use."}
+{"text": "試合の判定をめぐって、観客が怒り出した。", "label": "correct", "error_type": null, "register": "written", "note": "Spectators angry over a referee call."}
+{"text": "消費税をめぐる議論が、国会で続いている。", "label": "correct", "error_type": null, "register": "written", "note": "をめぐる plus noun; tax debate."}
+{"text": "水の利用をめぐって、二つの村が争ってきた。", "label": "correct", "error_type": null, "register": "written", "note": "Two villages quarrel over water."}
+{"text": "社長の発言をめぐって、ネットで批判が広がった。", "label": "correct", "error_type": null, "register": "written", "note": "Criticism spreads over a statement."}
+{"text": "最後のケーキをめぐって、姉と私は争った。", "label": "correct", "error_type": null, "register": "casual", "note": "Sisters compete over the last cake."}
+{"text": "結婚式の場所をめぐって、両親と意見が合わなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Disagreement with parents over a venue."}
+{"text": "新しいルールをめぐって、先生たちが話し合っている。", "label": "correct", "error_type": null, "register": "polite", "note": "Teachers discuss a new rule."}
+{"text": "議長の座をめぐって、二人の候補が戦っている。", "label": "correct", "error_type": null, "register": "written", "note": "Two candidates fight over the chair."}
+{"text": "駐車場の使い方をめぐって、近所の人とトラブルになりました。", "label": "correct", "error_type": null, "register": "polite", "note": "Trouble with neighbours over a parking lot."}
+{"text": "原発をめぐる問題は、簡単には解決しない。", "label": "correct", "error_type": null, "register": "written", "note": "をめぐる plus noun; contested issue."}
+{"text": "映画の結末をめぐって、友達と夜まで議論した。", "label": "correct", "error_type": null, "register": "casual", "note": "Debate with a friend over an ending."}
+{"text": "優勝杯をめぐる戦いは、いよいよ決勝に入る。", "label": "correct", "error_type": null, "register": "written", "note": "Competition over a trophy enters the final."}
+{"text": "歴史の解釈をめぐって、学者の意見は大きく分かれる。", "label": "correct", "error_type": null, "register": "written", "note": "Scholars divided over interpretation."}
+{"text": "席をめぐって、乗客同士が言い争っていた。", "label": "correct", "error_type": null, "register": "written", "note": "Passengers quarrel over a seat."}
+{"text": "賞金をめぐって、選手たちは激しく競い合った。", "label": "correct", "error_type": null, "register": "written", "note": "Players compete fiercely over prize money."}
+{"text": "新製品の名前をめぐって、会議が長引いた。", "label": "correct", "error_type": null, "register": "casual", "note": "Meeting dragged on over a product name."}
+{"text": "土地の所有をめぐる裁判が、十年も続いている。", "label": "correct", "error_type": null, "register": "written", "note": "Lawsuit over land ownership."}
+{"text": "リモートワークをめぐって、会社と社員の考えが違う。", "label": "correct", "error_type": null, "register": "written", "note": "Company and staff differ on remote work."}
+{"text": "遊ぶ順番をめぐって、子どもたちが泣き出した。", "label": "correct", "error_type": null, "register": "casual", "note": "Kids cry over turn order."}
+{"text": "世界遺産の登録をめぐって、各国が競っている。", "label": "correct", "error_type": null, "register": "written", "note": "Countries compete over World Heritage listing."}
+{"text": "家の売り方をめぐって、家族の意見がぶつかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Family opinions clash over selling the house."}
+{"text": "学校の制服をめぐる議論が、ニュースになった。", "label": "correct", "error_type": null, "register": "written", "note": "をめぐる plus noun; uniform debate."}
+{"text": "犬の飼い方をめぐって、隣の人と話し合いました。", "label": "correct", "error_type": null, "register": "polite", "note": "Talked with a neighbour over a dog issue."}
+{"text": "彼女をめぐって、二人の男が争う物語です。", "label": "correct", "error_type": null, "register": "polite", "note": "Two men fight over a woman."}
+{"text": "首相の辞任をめぐって、党の中で意見が割れている。", "label": "correct", "error_type": null, "register": "written", "note": "Party split over the PM's resignation."}
+{"text": "大会の中止をめぐって、主催者の間で議論になった。", "label": "correct", "error_type": null, "register": "written", "note": "Organisers debate cancelling an event."}
+{"text": "相続をめぐって、親戚の仲が悪くなってしまった。", "label": "correct", "error_type": null, "register": "casual", "note": "Relatives fall out over inheritance."}
+{"text": "外国人の受け入れをめぐって、国民の意見は分かれている。", "label": "correct", "error_type": null, "register": "written", "note": "Public divided over accepting foreigners."}
+{"text": "この島をめぐる二国の対立は、百年以上続いている。", "label": "correct", "error_type": null, "register": "written", "note": "をめぐる plus noun; island dispute."}
+{"text": "宿題の量をめぐって、生徒と先生が話し合った。", "label": "correct", "error_type": null, "register": "casual", "note": "Students and teacher discuss homework load."}
+{"text": "昼ご飯の店をめぐって、同僚とちょっと揉めた。", "label": "correct", "error_type": null, "register": "casual", "note": "Small spat with a colleague over a lunch place."}
+{"text": "新しい駅の名前をめぐって、地元で議論が続いた。", "label": "correct", "error_type": null, "register": "written", "note": "Local debate over a station name."}
+{"text": "契約の条件をめぐって、両社は何度も交渉した。", "label": "correct", "error_type": null, "register": "written", "note": "Two firms negotiate over contract terms."}
+{"text": "景品をめぐって、客が列を作って押し合った。", "label": "correct", "error_type": null, "register": "written", "note": "Customers jostle over a giveaway."}
+{"text": "大学の入試改革をめぐって、さまざまな意見が出ている。", "label": "correct", "error_type": null, "register": "written", "note": "Many views over exam reform."}
+{"text": "領土をめぐって、二つの国が戦てきた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "戦てきた is a broken te-form of 戦う."}

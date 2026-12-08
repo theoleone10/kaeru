@@ -1,0 +1,18 @@
+{"text":"なぜ彼女が学校に休んだのか説明ができません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を; 休む takes を for skipping school.","source_text":"なぜ彼女が学校を休んだのか説明ができません。"}
+{"text":"なぜ彼女が学校を休みたのか説明ができません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"休みた is an invalid past form; should be 休んだ.","source_text":"なぜ彼女が学校を休んだのか説明ができません。"}
+{"text":"お腹をすいていませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with intransitive verb すく.","source_text":"お腹がすいていませんか。"}
+{"text":"あなたは空腹を持っていませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal phrasing; natives say お腹がすいていませんか, not 空腹を持つ.","source_text":"お腹がすいていませんか。"}
+{"text":"困ったことに、彼らは自分たちのことをしか考えません。","label":"incorrect","error_type":"particle","register":"polite","note":"しか replaces を; combining をしか is ungrammatical.","source_text":"困ったことに、彼らは自分たちのことしか考えません。"}
+{"text":"私はこの事故と何の関係がありません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of も; 何の...ありません requires も.","source_text":"私はこの事故と何の関係もありません。"}
+{"text":"私はこの事故と何の関係も所有していません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"所有する is for owning property, not abstract relationships; use ありません.","source_text":"私はこの事故と何の関係もありません。"}
+{"text":"私たちの先生に話をしているの女の子を知りません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Incorrectly inserts の between the verb している and noun 女の子.","source_text":"私たちの先生に話をしている女の子を知りません。"}
+{"text":"私たちの先生に話をしている女の子に知りません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the object of 知りません.","source_text":"私たちの先生に話をしている女の子を知りません。"}
+{"text":"悪いけどさ、駅へ行く道を教えて下さいませんか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual colloquial 悪いけどさ with formal polite 教えて下さいませんか.","source_text":"失礼ですが駅へ行く道を教えて下さいませんか。"}
+{"text":"失礼ですが駅へ行く道に教えて下さいませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the thing being taught.","source_text":"失礼ですが駅へ行く道を教えて下さいませんか。"}
+{"text":"私には、どう考えただってわかりませんわ。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"考えただって is ungrammatical; the concessive form is 考えたって.","source_text":"私には、どう考えたってわかりませんわ。"}
+{"text":"私はに、どう考えたってわかりませんわ。","label":"incorrect","error_type":"particle","register":"polite","note":"Reverses the compound particle には into invalid はに.","source_text":"私には、どう考えたってわかりませんわ。"}
+{"text":"偉そうなすみません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses attributive 偉そうな before すみません instead of adverbial 偉そうに.","source_text":"偉そうにすみません。"}
+{"text":"ぜひ会議に出席できません。","label":"incorrect","error_type":"meaning","register":"polite","note":"ぜひ requires a positive intention and contradicts negative ません.","source_text":"会議には出席できません。"}
+{"text":"会議には出席できませんが、あとは頼むぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できません with rough casual 頼むぜ in one sentence.","source_text":"会議には出席できません。"}
+{"text":"あなたの理論は完全な間違っている、とまで言うつもりはありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses な-adjective 完全な before a verb instead of adverbial 完全に.","source_text":"あなたの理論は完全に間違っている、とまで言うつもりはありません。"}
+{"text":"困ったことに、昨日の会議で彼らは自分たちのことしか考えません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses non-past ません for yesterday's meeting; past ませんでした is required.","source_text":"困ったことに、彼らは自分たちのことしか考えません。"}

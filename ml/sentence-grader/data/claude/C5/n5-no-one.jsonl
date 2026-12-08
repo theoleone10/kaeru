@@ -1,0 +1,19 @@
+{"text":"私たちはこの店と16年間取り引きがしている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of している.","source_text":"私たちはこの店と16年間取り引きをしている。"}
+{"text":"私たちはこの店と16年間取り引きを作っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward collocation; natives say 取り引きをしている, not 取り引きを作っている.","source_text":"私たちはこの店と16年間取り引きをしている。"}
+{"text":"その時、機械のモーターを急に止まった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb 止まった.","source_text":"その時、機械のモーターが急に止まった。"}
+{"text":"その時、機械のモーターが急に止まりた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"止まりた is an invalid た-form of 止まる; should be 止まった.","source_text":"その時、機械のモーターが急に止まった。"}
+{"text":"硬貨が机の下で転がり込んだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the destination of 転がり込んだ.","source_text":"硬貨が机の下に転がり込んだ。"}
+{"text":"硬貨が机の下に転がり込った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"転がり込った is an invalid た-form; should be 転がり込んだ.","source_text":"硬貨が机の下に転がり込んだ。"}
+{"text":"私はバター、チーズ、卵その他何やかやと買いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いた is an invalid た-form of 買う; should be 買った.","source_text":"私はバター、チーズ、卵その他何やかやと買った。"}
+{"text":"ケイトは親切なのと結婚しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses の for a person; polite sentences require 親切な人 instead.","source_text":"ケイトはなんて親切なのだろう。"}
+{"text":"ケイトは本当に親切なのですから、みんな大好きだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だぜ in one sentence.","source_text":"ケイトはなんて親切なのだろう。"}
+{"text":"私のスマホは重いのですが、とても使いにくいのである。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite です with stiff written である in one sentence.","source_text":"私のスマホって、重いのよ。"}
+{"text":"私のスマホは、とてもたくさんの重さを持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation of 'has weight'; natives say 重いです.","source_text":"私のスマホって、重いのよ。"}
+{"text":"つづり字の間違いを少しあることを除いてはそれはよい論文だ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with the verb ある.","source_text":"つづり字の間違いが少しあることを除いてはそれはよい論文だ。"}
+{"text":"つづり字の間違いが少しあることを除いてはそれはよく論文だ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses adverbial よく before a noun instead of よい.","source_text":"つづり字の間違いが少しあることを除いてはそれはよい論文だ。"}
+{"text":"この地域で改革される必要があることは教育システムである。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses ことは instead of のは for a cleft focusing on 教育システム.","source_text":"この地域で改革される必要があるのは教育システムである。"}
+{"text":"私はこれまでそんな機械のことを聞いたのがない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses の instead of こと in the fixed pattern 〜たことがない.","source_text":"私はこれまでそんな機械のことを聞いたことがない。"}
+{"text":"私はこれまでそんな機械のことが聞いたことがない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 聞いた.","source_text":"私はこれまでそんな機械のことを聞いたことがない。"}
+{"text":"彼は競争相手の会社にいわばトレードされたのですが、もう戻ってこないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"彼は競争相手の会社にいわばトレードされたのです。"}
+{"text":"私はバター、チーズ、卵その他何やかやと買いましたが、全部高かったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite 買いました with rough casual ぜ in one sentence.","source_text":"私はバター、チーズ、卵その他何やかやと買った。"}
+{"text":"この地域で改革される必要があるのは教育システムであるが、変えるのは無理じゃん。","label":"incorrect","error_type":"register","register":"written","note":"Clashes stiff written である with colloquial slang じゃん.","source_text":"この地域で改革される必要があるのは教育システムである。"}

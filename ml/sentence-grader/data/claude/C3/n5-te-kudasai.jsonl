@@ -1,0 +1,13 @@
+{"text":"私は今から駅へ行ってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot request your own action."}
+{"text":"病気の友達に、もっと熱が上がってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking a sick friend for a worse fever."}
+{"text":"昨日、友達に本を貸してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Request with past time makes no sense."}
+{"text":"試験の間、隣の人と話してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Nobody asks for talking during an exam."}
+{"text":"隣の人に「十分間、私の左の耳を見てください」と言った。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request nobody makes."}
+{"text":"店員さんに、一つのパンを三十回切ってください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd bakery request."}
+{"text":"友達に「息を一時間止めてください」と言いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request, nobody would say it."}
+{"text":"先生に「私のかばんを持って地球を回ってください」と言う。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd request for a teacher."}
+{"text":"手を洗いて、ご飯を食べてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"洗いて is not a て form; ください fine."}
+{"text":"窓を開けるて、空気を入れてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"開けるて is broken; ください fine."}
+{"text":"傘を持つて、外へ出てください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"持つて is a broken verb form."}
+{"text":"図書館では、大きい声で話してください。","label":"incorrect","error_type":"meaning","register":"polite","note":"A library calls for quiet, not loud talk."}
+{"text":"赤ちゃんが寝ているので、大きい音で音楽をかけてください。","label":"incorrect","error_type":"meaning","register":"polite","note":"Contradicts the sleeping baby."}

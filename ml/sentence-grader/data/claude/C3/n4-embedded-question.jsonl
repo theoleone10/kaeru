@@ -1,0 +1,13 @@
+{"text": "駅がどこにあるか大好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Embedded question does not fit 大好き."}
+{"text": "何時に始まるか昨日買いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Embedded question cannot be bought."}
+{"text": "彼が何を考えているかきれいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Predicate does not fit an embedded question."}
+{"text": "誰の傘か毎日走ります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Embedded question does not fit 走る."}
+{"text": "どこで会うかとても高いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Predicate does not fit an embedded question."}
+{"text": "いつ終わるか私は先生です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Embedded question does not fit this predicate."}
+{"text": "私が誰かあなたは知っていますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd question to ask."}
+{"text": "私が何を食べたか私は知りません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Speaker knows own action; odd."}
+{"text": "今日が何曜日か太陽に聞いてみましょう。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd to ask the sun."}
+{"text": "昨日買いた本が何という題か忘れました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いた is a broken form."}
+{"text": "彼は学校に行きて、何を勉強したか言いませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is a broken て form."}
+{"text": "駅は新しいビルに近いにあるか、教えてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "近いにある is ungrammatical."}
+{"text": "この犬の名前の意味がどこの国か兄の友達は知っていますか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain."}

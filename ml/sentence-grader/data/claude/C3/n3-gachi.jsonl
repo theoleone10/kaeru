@@ -1,0 +1,13 @@
+{"text": "私は毎朝、早く起きがちです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がち is for undesirable tendencies; early rising is good."}
+{"text": "彼は毎日勉強しがちで、成績がとてもいい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がち cannot describe a good habit like studying."}
+{"text": "昨日だけ、電車が遅れがちでした。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がち is a recurring tendency, not a one-day event."}
+{"text": "子どもたちはよく笑いがちで、家の中が明るい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Laughing is welcome; がち needs an unwelcome tendency."}
+{"text": "彼女は親切がちで、みんなに好かれている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Kindness is positive; がち does not fit."}
+{"text": "母は健康がちなので、毎年元気です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "健康がち would sound like prone to health; がち implies bad."}
+{"text": "祖母の友達の孫は、遅れがちな電車に乗りがちです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain and double がち."}
+{"text": "雨の日は、犬が傘を持ち忘れがちだと言いがちです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation."}
+{"text": "ペンギンは、冬になると雪の中で寝がちです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd; がち implies a human-style bad habit."}
+{"text": "うちの金魚は、夜になると本を読み忘れがちです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd; goldfish do not read."}
+{"text": "忙しいと、友達に連絡するを忘れがちです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "連絡するを is broken; it needs のを or 連絡を."}
+{"text": "週末は、夜ふかしして、朝おきれなくなりがちです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "おきれ is wrong; it should be 起きられ."}
+{"text": "雨の日は、気分を暗くなりがちです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "暗くなる takes が/に, not を."}

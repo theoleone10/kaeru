@@ -1,0 +1,17 @@
+{"text":"犬はやすやすと首輪がはずした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of transitive はずす.","source_text":"犬はやすやすと首輪をはずした。"}
+{"text":"犬はやすやすと首輪をはずしたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to past verb はずした; should be はずしました.","source_text":"犬はやすやすと首輪をはずした。"}
+{"text":"首をね、ちょっと痛むの。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb 痛む.","source_text":"首がね、ちょっと痛むの。"}
+{"text":"首がね、ちょっと痛いだったの。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses だった after i-adjective 痛い; past tense should be 痛かった.","source_text":"首がね、ちょっと痛むの。"}
+{"text":"このインクの染みは服から出ないと思う。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing 服から出ない; natives say 取れない or 落ちない.","source_text":"このインクの染みは取れないと思う。"}
+{"text":"このインクの染みは取れないと思いますが、洗ってもだめだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 思います with rough casual だろ in one sentence.","source_text":"このインクの染みは取れないと思う。"}
+{"text":"近いうちに大地震を起こると言われている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with the intransitive verb 起こる.","source_text":"近いうちに大地震が起こると言われている。"}
+{"text":"近い時間の中に大地震が起こると言われている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Awkward literal phrasing 近い時間の中に; natives say 近いうちに.","source_text":"近いうちに大地震が起こると言われている。"}
+{"text":"町は以前とちっとも変わっていた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"ちっとも requires a negative predicate, not affirmative 変わっていた.","source_text":"町は以前とちっとも変わっていなかった。"}
+{"text":"町を以前とちっとも変わっていなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of は or が with intransitive 変わる.","source_text":"町は以前とちっとも変わっていなかった。"}
+{"text":"もっと若いばなぁ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"若いば is an invalid conditional form; should be 若ければ.","source_text":"もっと若ければなぁ。"}
+{"text":"彼女は手紙を近くまたお便りしますと付け加えた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に for 手紙, the destination of 付け加えた.","source_text":"彼女は手紙に近くまたお便りしますと付け加えた。"}
+{"text":"毎日忙しいので、あまり休むことをできません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が in the ことができる construction.","source_text":"毎日忙しいので、あまり休むことができません。"}
+{"text":"毎日忙しいだので、あまり休むことができません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Adds だ after i-adjective 忙しい before ので; should be 忙しいので.","source_text":"毎日忙しいので、あまり休むことができません。"}
+{"text":"今、まずいことの中にいるのはわかっているよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing まずいことの中にいる; natives say まずいことになっている.","source_text":"今、まずいことになっているのはわかっているよ。"}
+{"text":"エミリーは甘いものには目がないのでキャンディーが断ることは決してない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the object of transitive 断る.","source_text":"エミリーは甘いものには目がないのでキャンディーを断ることは決してない。"}
+{"text":"今、まずいことになっているのはわかっていますが、なんとかなるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite わかっていますが with rough casual だろ in one sentence.","source_text":"今、まずいことになっているのはわかっているよ。"}

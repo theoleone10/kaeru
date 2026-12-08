@@ -1,0 +1,13 @@
+{"text":"たくさん勉強したとしても、試験に合格するでしょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"薬を飲んだとしても、病気が治るでしょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"早く出発したとしても、電車に間に合います。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"練習したとしても、上手になるでしょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"毎日運動したとしても、健康になれます。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"朝ご飯を食べたとしても、お腹がいっぱいになります。","label":"incorrect","error_type":"meaning","register":"polite","note":"The expected result follows, so としても (even if) does not fit."}
+{"text":"たとえ明日、太陽が消えたとしても、私は遅刻しません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd or needlessly chained."}
+{"text":"母の妹の友達の犬が来たとしても、私は驚かない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"たとえ水が水だとしても、私は水を飲む。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"もし私が今ここにいるとしても、私はここにいる。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"たとえ雨が降ったとしても、試合は行われませんでしょう。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb form elsewhere; target is fine."}
+{"text":"友達に反対されたとしても、私は留学するます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Broken verb form elsewhere; target is fine."}
+{"text":"今から急いだとしても、電車に間に合うない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken verb form elsewhere; target is fine."}

@@ -1,0 +1,13 @@
+{"text":"のどが痛いですから、大きい声で歌ったほうがいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Singing loudly is bad advice for a sore throat."}
+{"text":"昨日、薬を飲んだほうがいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Advice cannot refer to yesterday."}
+{"text":"熱がありますから、プールで泳いだほうがいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Swimming is bad advice with a fever."}
+{"text":"道が暗いですから、電気を消したほうがいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Turning the light off is bad advice."}
+{"text":"試験は明日ですから、今日はたくさん遊んだほうがいいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Playing is bad advice before an exam."}
+{"text":"お金がないから、高い車を買ったほうがいい。","label":"incorrect","error_type":"meaning","register":"casual","note":"Buying costly things with no money is bad advice."}
+{"text":"毎日、息をしたほうがいいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody advises breathing."}
+{"text":"朝ご飯を口で食べたほうがいいです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd advice; nobody says it."}
+{"text":"空気を一日に三回吸ったほうがいいですよ。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd advice."}
+{"text":"犬は新聞を読んだほうがいい。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd advice for a dog."}
+{"text":"早く寝たほうがいいですよ、あしたはとても早いくて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"早いくて is broken."}
+{"text":"病院に行ったほうがいいです、薬を飲むて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むて is a broken form."}
+{"text":"毎日、運動をしたほうがいいです、はしるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"はしるました is a broken form."}

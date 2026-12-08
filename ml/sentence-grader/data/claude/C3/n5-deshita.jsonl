@@ -1,0 +1,13 @@
+{"text":"十年後、私は先生でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past でした with a future time."}
+{"text":"来年の夏の天気は雨でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past でした with 来年."}
+{"text":"あさって、テストは簡単じゃありませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past negative for the day after tomorrow."}
+{"text":"来月は私の誕生日でした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past でした with a future month."}
+{"text":"これから、私は医者じゃなかったです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Past negative with これから."}
+{"text":"来年の三月、私たちは学生ではありませんでした。","label":"incorrect","error_type":"meaning","register":"written","note":"Past negative with a future month."}
+{"text":"私の父の兄の妻の姉の夫は医者でした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"この石は石でした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Empty tautology."}
+{"text":"昨日の私は、昨日の私でした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless self-referential statement."}
+{"text":"田中さんは昨日、人間でした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Odd statement; nobody says it."}
+{"text":"昨日は日曜日でした、友だちと映画を見るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見るました is broken; でした fine."}
+{"text":"先生に聞くて、テストは簡単じゃありませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"聞くて is broken; target fine."}
+{"text":"昨日の朝ご飯はパンでした、とてもおいしいくて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"おいしいくて is broken; でした fine."}

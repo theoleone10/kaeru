@@ -1,0 +1,19 @@
+{"text":"運動が足りないは現代社会の悩みの種です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Missing nominalizer こと or の between 足りない and は.","source_text":"運動不足は現代社会の悩みの種です。"}
+{"text":"書き手の言わんとすることを、辞書と調べても理解できなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses と instead of で for the tool 辞書.","source_text":"書き手の言わんとすることが理解できなかった。"}
+{"text":"書き手の言わんとすることが理解できませんだった。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"できませんだった is invalid negative past polite; should be できませんでした.","source_text":"書き手の言わんとすることが理解できなかった。"}
+{"text":"新しい学校には毎日足で行きますか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot use 足で行く for going on foot; use 歩いて行く.","source_text":"新しい学校はどうですか。"}
+{"text":"新しい学校をどうですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は for the topic with どうですか.","source_text":"新しい学校はどうですか。"}
+{"text":"公園でお弁当をはしと食べませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses と instead of で for a tool; should be はしで.","source_text":"公園でお弁当を食べませんか。"}
+{"text":"公園でお弁当を消費しませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 消費する is unnatural for eating; natives say 食べる.","source_text":"公園でお弁当を食べませんか。"}
+{"text":"あなたが何を言おうしているのか理解できない。","label":"incorrect","error_type":"particle","register":"casual","note":"Drops the required particle と in 言おうとしている.","source_text":"あなたが何を言おうとしているのか理解できない。"}
+{"text":"その湖で魚がたくさんいるんですか？","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses で instead of に for location of existence with いる.","source_text":"その湖は深いんですか？"}
+{"text":"その湖は深いかったんですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"深いかった is an invalid past form; should be 深かった.","source_text":"その湖は深いんですか？"}
+{"text":"人間ってさ、習慣の奴隷である。","label":"incorrect","error_type":"register","register":"written","note":"Clashes very casual spoken ってさ with stiff written である.","source_text":"人間は習慣の奴隷である。"}
+{"text":"人間は習慣に奴隷である。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of の; should be 習慣の奴隷.","source_text":"人間は習慣の奴隷である。"}
+{"text":"女房とは、合コンで知り合いたんだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"知り合いた is an invalid past form; should be 知り合った.","source_text":"女房とは、合コンで知り合ったんだよ。"}
+{"text":"女房とは、合コンで知り合いましたが、すぐ結婚したんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 知り合いました with casual 結婚したんだよ in one sentence.","source_text":"女房とは、合コンで知り合ったんだよ。"}
+{"text":"このバスで乗って、途中で降りられるのですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses で (means) with 乗る where に (バスに乗る) is required.","source_text":"この便は途中で降りられるのですか。"}
+{"text":"このバスは終わりの前の場所で外に出ることができるのですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal circumlocution; natives say 途中で降りられるのですか.","source_text":"この便は途中で降りられるのですか。"}
+{"text":"本当で警察官なんですか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に; the adverb for really must be 本当に.","source_text":"本当に警察官なんですか？"}
+{"text":"運動不足は現代社会の悩みの種ですが、僕も全然運動していないんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with casual んだよ in one sentence.","source_text":"運動不足は現代社会の悩みの種です。"}
+{"text":"あなたが何を言おうとしているのか理解できませんが、ちゃんと言えよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できません with rough casual imperative 言えよ.","source_text":"あなたが何を言おうとしているのか理解できない。"}

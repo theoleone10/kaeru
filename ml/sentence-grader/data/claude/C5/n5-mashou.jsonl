@@ -1,0 +1,19 @@
+{"text":"すぐではじめましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に after the adverb すぐ.","source_text":"すぐにはじめましょう。"}
+{"text":"彼がすぐにはじめましょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"Volitional ましょう cannot take a third-person subject like 彼.","source_text":"すぐにはじめましょう。"}
+{"text":"またあなたを会いましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"会う takes に or と, not the direct-object particle を.","source_text":"また会いましょう。"}
+{"text":"昨日、また会いましょう。","label":"incorrect","error_type":"meaning","register":"polite","note":"Volitional ましょう refers to future action and clashes with 昨日.","source_text":"また会いましょう。"}
+{"text":"夕食をしましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"夕食 is not a する-noun; use に for deciding on dinner.","source_text":"夕食にしましょう。"}
+{"text":"もう夜なので、夕食の食事を食べましょう。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 夕食の食事 is awkwardly redundant; natives say 夕食を食べましょう.","source_text":"夕食にしましょう。"}
+{"text":"では、お前にここでご説明しましょう。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual お前 with formal humble ご説明しましょう.","source_text":"では、ここでご説明しましょう。"}
+{"text":"では、私がここでご説明になりましょう。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses honorific ご～になる for the speaker's action instead of humble ご～する.","source_text":"では、ここでご説明しましょう。"}
+{"text":"彼にはあさってここに来てくれましょう。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses てくれる with てもらう; くれる cannot take volitional ましょう.","source_text":"彼にはあさってここに来てもらいましょう。"}
+{"text":"彼にはあさってここにこてもらいましょう。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"こて is an invalid て-form of 来る; should be 来て.","source_text":"彼にはあさってここに来てもらいましょう。"}
+{"text":"今回は君の不注意に許しましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"Transitive 許す requires the object particle を, not に.","source_text":"今回は君の不注意を許しましょう。"}
+{"text":"精密検査がしましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses subject particle が instead of object particle を before しましょう.","source_text":"精密検査をしましょう。"}
+{"text":"病院で精密検査を経験しましょう。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 精密検査 does not collocate with 経験する; use する or 受ける.","source_text":"精密検査をしましょう。"}
+{"text":"この話はやみましょう。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses intransitive やむ instead of transitive やめる for stopping a talk.","source_text":"この話はやめましょう。"}
+{"text":"この話にやめましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"Transitive やめる takes を or topic は, not に.","source_text":"この話はやめましょう。"}
+{"text":"お留守中、お前の猫を世話して上げましょう。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes respectful お留守中 and polite ましょう with rough casual お前.","source_text":"お留守中あなたの猫を世話して上げましょう。"}
+{"text":"お留守中あなたの猫を世話した上げましょう。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses past form 世話した instead of て-form 世話して before 上げる.","source_text":"お留守中あなたの猫を世話して上げましょう。"}
+{"text":"身の安全を第一に考え、危険な場所には近づかないためにしましょう。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ために instead of ように in the ～ようにする expression.","source_text":"身の安全を第一に考え、危険な場所には近づかないようにしましょう。"}
+{"text":"身の安全を第一に考え、危険な場所には近づきないようにしましょう。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"近づきない is an invalid negative form of 近づく; should be 近づかない.","source_text":"身の安全を第一に考え、危険な場所には近づかないようにしましょう。"}

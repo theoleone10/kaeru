@@ -1,0 +1,13 @@
+{"text": "昨日は雨が降らない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Non-past ない with 昨日; needs なかった."}
+{"text": "先週、友だちは学校に来ない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time with non-past negative."}
+{"text": "去年の夏、私は海へ行かない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past time needs なかった."}
+{"text": "雨が降っているから、傘を持たない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rain makes the reason contradict."}
+{"text": "おなかがすいたから、何も食べない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hunger contradicts not eating anything."}
+{"text": "今週の金曜日、私はパーティーに行かなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Future time with past negative."}
+{"text": "私は毎日、息をしない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd for a living person."}
+{"text": "魚は水の中で泳がない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but false and odd."}
+{"text": "私は目で物を見ない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nobody states this about themselves."}
+{"text": "犬は鳥のように空を飛ばなかった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Odd statement nobody would make."}
+{"text": "昨日、友だちを会わなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "友だちを会う is wrong; needs に."}
+{"text": "彼は学校へ行かないで、家でに寝ている。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "でに is a broken particle pair."}
+{"text": "きのう、わたしは宿題をしくなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しくなかった is a broken verb stem."}

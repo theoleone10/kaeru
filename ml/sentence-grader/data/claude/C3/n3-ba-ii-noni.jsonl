@@ -1,0 +1,13 @@
+{"text":"私は喉が渇いたので、自分で水を飲めばいいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Wishing about your own easy action doesn't fit."}
+{"text":"明日の発表は私の番なので、しっかり準備すればいいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Own plan, not a regretful wish."}
+{"text":"風邪が治って元気になったので、元気になればいいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Already recovered; the wish makes no sense."}
+{"text":"友達がもう全員来ているので、みんな来ればいいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Wishing for what has already happened."}
+{"text":"母に頼まれたので、私は部屋を掃除すればいいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Speaker's own intention isn't a wish."}
+{"text":"空気をもっと食べればいいのに。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Nobody eats air; absurd."}
+{"text":"私の兄の妻の母の猫が、もっと静かならいいのに。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"先生が毎日百回、私におはようと言えばいいのに。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd wish."}
+{"text":"机が毎朝ご飯を作ればいいのに。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd subject."}
+{"text":"困っているなら、友達を相談すればいいのに。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"を should be に; target fine."}
+{"text":"眠いなら、早く寝ればいいのに、どうして起きいるの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"起きいる is a broken form; target fine."}
+{"text":"日本は物価が高いくて、もっと安ければいいのに。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"高いくて is broken; target fine."}
+{"text":"道を聞かれた私が、まっすぐ行けばいいのにと答えた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Blaming wish tone doesn't suit giving directions."}

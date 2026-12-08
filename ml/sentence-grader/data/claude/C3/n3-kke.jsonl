@@ -1,0 +1,13 @@
+{"text": "一度も聞いたことがないのに、彼の名前は何だっけ？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っけ asks about something once known; never heard."}
+{"text": "今日初めて知ったのに、この歌の題名は何だっけ？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っけ implies forgetting, but it was only learned today."}
+{"text": "生まれて初めて京都に来たけど、この寺は何だっけ？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "First-time visitor cannot be recalling; っけ misfits."}
+{"text": "初めて会った人に、あなたの名前は何だっけ？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っけ implies you knew it before; this is a first meeting."}
+{"text": "彼とは一度も話したことがないのに、昔よく遊んだっけ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っけ recalls past; they never spoke."}
+{"text": "一度も食べたことがないカレーを、昨日おいしく食べたっけ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Fond recollection of something never experienced."}
+{"text": "私の姉の友達の弟の犬の名前、何だっけ？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless chain of possessives; nobody would ask this."}
+{"text": "太陽は東から昇るんだっけ？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Everyone knows this; asking っけ is absurd."}
+{"text": "一足す一は二だっけ？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Trivial fact nobody forgets; absurd."}
+{"text": "今は朝だっけ、それとも私は人間だっけ？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd things to claim to have forgotten."}
+{"text": "明日の会議、何時にからだっけ？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "にから is a double particle; っけ is fine."}
+{"text": "子供のころ、よく友達と公園を遊んだっけ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "公園を遊ぶ is wrong; っけ is fine."}
+{"text": "あの人の名前、何だっけ、思い出せるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "思い出せるない is a broken negative."}

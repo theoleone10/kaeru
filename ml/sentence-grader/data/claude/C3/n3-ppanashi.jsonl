@@ -1,0 +1,13 @@
+{"text": "ちゃんと片づけて、おもちゃを出しっぱなしにしました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "っぱなし means carelessly left; 'tidied up' clashes."}
+{"text": "電気をこまめに消して、つけっぱなしにしています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Turning off carefully contradicts leaving it on."}
+{"text": "ドアをしっかり閉めて、開けっぱなしにして出かけた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Closed firmly vs left open: っぱなし clashes."}
+{"text": "大切な本だから、机に出しっぱなしにして大事にしている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っぱなし implies carelessness, not care."}
+{"text": "泥棒が入らないよう、鍵を開けっぱなしにした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Leaving open on purpose to prevent theft is illogical."}
+{"text": "丁寧に洗ってから、お皿を汚しっぱなしにした。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っぱなし needs a careless state; 'washed' clashes."}
+{"text": "私は今日、一日中まばたきをしっぱなしでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but nobody says this."}
+{"text": "社長は部下に、資料を出しっぱなしにするよう指示した。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Ordering carelessness is odd."}
+{"text": "私の祖母は、毎日ありがたく水道を出しっぱなしにする。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Gratitude with careless waste is odd."}
+{"text": "彼は先生に、宿題を忘れっぱなしにするよう言った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd instruction using a careless-state point."}
+{"text": "ドアを開けっぱなしにして、猫が外へ出るました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "出るました is a broken verb form."}
+{"text": "テレビをつけっぱなしにして、寝てしまうた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しまうた is a broken past."}
+{"text": "窓を開けっぱなしにして、部屋が寒いくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "寒いくなった is a wrong adjective form."}

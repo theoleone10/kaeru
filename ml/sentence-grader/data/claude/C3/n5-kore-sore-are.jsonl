@@ -1,0 +1,13 @@
+{"text": "私の手にあるあれは新しいペンです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "あれ is for things far from both."}
+{"text": "あなたの隣にあるこれは何ですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Near the listener needs それ, not これ."}
+{"text": "遠くの山を見て、これは高いと言いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Far from speaker needs あれ."}
+{"text": "私はどれが好きです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "どれ is a question word, not a statement."}
+{"text": "私の手にあるそれは私のペンです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Thing in own hand is これ."}
+{"text": "どれが私のかばんです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "どれ cannot open a plain statement."}
+{"text": "これはこれです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Empty tautology."}
+{"text": "それは私の体の一部のそれです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, pointlessly vague repetition."}
+{"text": "あれは先生の先生の先生のそれですか。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd chain of possessives."}
+{"text": "これは私のそれのそれのこれです。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsense chain of pronouns."}
+{"text": "これは私のかさありです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ありです is not valid; これ is fine."}
+{"text": "どれが一番安いますか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "安います is a broken form."}
+{"text": "あれは私の学校でしたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "でしたです doubles the copula."}

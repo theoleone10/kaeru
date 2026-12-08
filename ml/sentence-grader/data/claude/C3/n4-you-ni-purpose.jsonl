@@ -1,0 +1,13 @@
+{"text":"遅れるように、早く家を出ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Goal is something bad; ように needs a desired outcome."}
+{"text":"忘れるように、メモを書きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Writing a note cannot aim at forgetting."}
+{"text":"風邪をひくように、薬を飲みました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Taking medicine cannot aim at catching a cold."}
+{"text":"聞こえないように、大きい声で話しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A loud voice cannot aim at not being heard."}
+{"text":"眠れないように、早く布団に入りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Going to bed early does not aim at sleeplessness."}
+{"text":"試験に落ちるように、毎日勉強しています。","label":"incorrect","error_type":"meaning","register":"polite","note":"Studying daily cannot aim at failing."}
+{"text":"私は水を飲むように、水を買いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Own deliberate action; natives use ために, and it is repetitive."}
+{"text":"息ができるように、毎日空気を吸っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd: breathing air is the breathing."}
+{"text":"歩けるように、私は足を二本使っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd, nobody would say this."}
+{"text":"食べられるように、口でご飯を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautological and odd."}
+{"text":"忘れないように、メモをするます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"するます is a broken verb form."}
+{"text":"みんなに聞こえるように、大きい声で話すてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"話すてください is a broken request form."}
+{"text":"電車に間に合うように、駅まではしりて行きました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"はしりて is not a て form."}

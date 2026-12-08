@@ -1,0 +1,13 @@
+{"text":"明日の天気は雨にしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Weather cannot be chosen; にする is a choice."}
+{"text":"田中さんの誕生日は五月にしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"A birthday is not chosen."}
+{"text":"兄の身長は百八十センチにします。","label":"incorrect","error_type":"meaning","register":"polite","note":"Height cannot be decided on."}
+{"text":"昨日の地震は夜中にしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Nobody chooses when an earthquake happens."}
+{"text":"私の血液型はA型にした。","label":"incorrect","error_type":"meaning","register":"casual","note":"Blood type is not a choice."}
+{"text":"富士山の高さは三千七百メートルにした。","label":"incorrect","error_type":"meaning","register":"casual","note":"A mountain height is not chosen."}
+{"text":"私は昼ご飯に、昨日の夜に使った古い靴下にします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Choosing socks as lunch is absurd."}
+{"text":"レストランで店員に「私は空気にします」と言いました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody orders air in a restaurant."}
+{"text":"この部屋は私の机の上の紙の横のペンの色にします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"友達の誕生日のプレゼントは、あの大きい石にした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd gift choice for a learner template."}
+{"text":"昨日、友達と映画を見ましたで、晩ご飯はカレーにしました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見ましたで is broken; にする is fine."}
+{"text":"母は紅茶を飲むて、私はコーヒーにしました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲むて is not a valid form."}
+{"text":"私は高いくない靴にします。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"高いくない is a broken negative; にする fine."}

@@ -1,0 +1,13 @@
+{"text":"昨日、駅で友達に会ったものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"One-off past event; ものだ means habitual."}
+{"text":"今日は朝から雨が降っているものです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Specific current fact, not a general truth."}
+{"text":"田中さん、もっと野菜を食べるものですよ。","label":"incorrect","error_type":"meaning","register":"polite","note":"Direct advice to one person needs ことだ."}
+{"text":"先週の日曜日に、私は一人で映画を見に行ったものです。","label":"incorrect","error_type":"meaning","register":"polite","note":"One-off event, not nostalgic habit."}
+{"text":"私は今、とても眠いものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Specific personal state is not a norm."}
+{"text":"昨日の試合では、私たちのチームが負けたものだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"One-off fact; ものだ is for general truth."}
+{"text":"私の母の姉の夫の友達は、毎朝新聞を読むものです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain; not a general truth."}
+{"text":"人間は、毎日息をするものだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd to state as a norm."}
+{"text":"子どもの頃、よく自分の影を食べたものだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd nostalgia."}
+{"text":"時間が経つのは、時間が経つものですね。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Tautology."}
+{"text":"子どもの頃、よく友達公園で野球をしたものだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"友達公園: missing particle."}
+{"text":"人の話が聞くものです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"が聞く is wrong; should be 人の話を聞く."}
+{"text":"子どもが大きいなるのは、早いものだね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"大きいなる should be 大きくなる."}

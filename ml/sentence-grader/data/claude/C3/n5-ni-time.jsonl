@@ -1,0 +1,13 @@
+{"text": "夜中の二時に、明るい太陽の下で散歩しました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sun at 2am contradicts."}
+{"text": "日曜日は学校が休みなので、日曜日に毎週授業があります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "School closed contradicts weekly class."}
+{"text": "明日の九時に、昨日の映画を見に行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Tomorrow clashes with past tense."}
+{"text": "先週の月曜日に、来週のテストが終わりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Last week cannot end next week's test."}
+{"text": "朝は食べないので、毎朝七時に朝ごはんを食べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Does not eat breakfast contradicts eating it."}
+{"text": "月曜日から金曜日まで休みなので、水曜日に会社へ行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Off all week contradicts going to work."}
+{"text": "私は毎日の朝の七時の三十分に、朝のご飯を食べます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of の."}
+{"text": "午後二時三十一分二十五秒に、コーヒーを飲みました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurdly precise time."}
+{"text": "夜の十二時に、おはようございますと言いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd greeting for midnight."}
+{"text": "昨日の夜八時に、私は昨日の夜ご飯を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant repeated time."}
+{"text": "毎週月曜日に、友達とテニスをするます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するます is a broken verb."}
+{"text": "日曜日に映画を見行きました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "見行きました is a broken compound."}
+{"text": "授業は九時に始まるでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "始まるでした is broken."}

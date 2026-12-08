@@ -1,0 +1,13 @@
+{"text": "嫌いだからこそ、毎日楽しく見ています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "からこそ needs a reason that fits; dislike does not explain enjoying."}
+{"text": "忙しくないからこそ、いつも疲れています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Being free cannot be the emphasised reason for tiredness."}
+{"text": "雨が降ったからこそ、運動会は予定どおり行われた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Rain is not the reason the event went ahead."}
+{"text": "昨日こそ、宿題を終わらせたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "こそ stresses a wished future time; yesterday cannot be wished for."}
+{"text": "練習しなかったからこそ、試合に勝てました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not practising is an illogical emphasised reason for winning."}
+{"text": "寝なかったからこそ、今朝はとても元気だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Lack of sleep does not explain feeling great."}
+{"text": "今日の天気こそ今日の天気です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Tautology; こそ emphasis has no point."}
+{"text": "父の会社の隣の店の猫こそ、かわいいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless possessive chain with dramatic こそ."}
+{"text": "私は水こそ、少し飲みたいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Strong emphasis for a trivial mild wish sounds odd."}
+{"text": "歯を磨くからこそ、毎日歯を磨きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Circular reason; nobody would say it."}
+{"text": "好きだからこそ、毎日練習しるんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しる is a broken verb form; からこそ is fine."}
+{"text": "今年こそ、日本へ行きたいますです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きたいます is a broken verb form."}
+{"text": "こちらこそ、いつもお世話なりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "お世話なりました lacks に; こちらこそ is fine."}

@@ -1,0 +1,13 @@
+{"text": "私は今、自分の部屋にいるはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はず is inference; speaker knows own location."}
+{"text": "見てください、外はすごい雨が降っているはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Seen directly, so no inference with はず."}
+{"text": "私の名前は田中のはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own name is known fact, not an expectation."}
+{"text": "私は今、とてもお腹がすいているはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Own feeling cannot be an inference."}
+{"text": "田中さんは今、私の前で歌っているはずです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Happening in front of speaker; not inferred."}
+{"text": "私は今、この手紙を書いているはずだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Own current action is not an inference."}
+{"text": "母の友達の妹の犬の先生は来るはずです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "あの猫は今、数学を勉強しているはずです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd situation nobody would say."}
+{"text": "彼は昨日、パンダを食べるはずでした。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd content."}
+{"text": "私の父の母の猫は、とても元気なはずだ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain."}
+{"text": "兄は昨日、新しい車を買いて、もうすぐ来るはずです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "買いて is a broken て form."}
+{"text": "バスは五分後に来るはずですが、道が込むているかもしれません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "込むている is a broken form."}
+{"text": "駅の近く銀行は、今日は休みのはずです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Missing の in 駅の近くの銀行."}

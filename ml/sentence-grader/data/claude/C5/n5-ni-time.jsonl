@@ -1,0 +1,20 @@
+{"text":"党派を二つに分裂した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を with intransitive verb 分裂する instead of は or が.","source_text":"党派は二つに分裂した。"}
+{"text":"党派は昨日に二つに分裂した。","label":"incorrect","error_type":"meaning","register":"written","note":"Relative time word 昨日 cannot take time particle に.","source_text":"党派は二つに分裂した。"}
+{"text":"法律のことで、面倒だことになっているのですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses だ instead of な when な-adjective 面倒 modifies noun こと.","source_text":"法律のことで、面倒なことになっているのですか？"}
+{"text":"車に彼女のお金が全部使う。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 使う.","source_text":"車に彼女のお金を全部使う。"}
+{"text":"車に彼女のお金を全部使うます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"使うます is an invalid polite conjugation; should be 使います.","source_text":"車に彼女のお金を全部使う。"}
+{"text":"今までに富士山で登ったことってある？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に or を for climbing a mountain.","source_text":"今までに富士山に登ったことってある？"}
+{"text":"私は去年の夏でこんがりと小麦色に日焼けした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に to mark the time 去年の夏.","source_text":"私はこんがりと小麦色に日焼けした。"}
+{"text":"私は太陽の光を使ってこんがりと小麦色に日焼けした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 日差しを浴びて, not 太陽の光を使って.","source_text":"私はこんがりと小麦色に日焼けした。"}
+{"text":"先週に学祭で彼女たちと友達になったんだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Relative time word 先週 must not take time particle に.","source_text":"学祭で彼女たちと友達になったんだ。"}
+{"text":"学祭で彼女たちを友達になったんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of と for the people befriended.","source_text":"学祭で彼女たちと友達になったんだ。"}
+{"text":"今週に、僕のおじさんが家に泊まってるんだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Relative time word 今週 cannot take time particle に.","source_text":"今週、僕のおじさんが家に泊まってるんだ。"}
+{"text":"川の水位を非常に低い。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が or は before adjective 低い.","source_text":"川の水位が非常に低い。"}
+{"text":"今日に川の水位が非常に低い。","label":"incorrect","error_type":"meaning","register":"written","note":"Relative time word 今日 does not take time particle に.","source_text":"川の水位が非常に低い。"}
+{"text":"この空港はバスに楽に行けます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for means of transport バス.","source_text":"この空港はバスで楽に行けます。"}
+{"text":"この空港はバスの中に入って楽に行けます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say バスで or バスに乗って, not バスの中に入って.","source_text":"この空港はバスで楽に行けます。"}
+{"text":"自分の能力には大いに自信があるます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あるます is an invalid ます-form conjugation; should be あります.","source_text":"自分の能力には大いに自信があります。"}
+{"text":"自分の能力には大いに自信をあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with existential verb あります.","source_text":"自分の能力には大いに自信があります。"}
+{"text":"法律のことで、面倒なことになっているのですが、大丈夫なのかよ？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite のですが with rough casual のかよ in one sentence.","source_text":"法律のことで、面倒なことになっているのですか？"}
+{"text":"今までに富士山に登ったことがありますが、二度と登りたくねえよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありますが with rough casual 登りたくねえよ in one sentence.","source_text":"今までに富士山に登ったことってある？"}
+{"text":"今週、僕のおじさんが家に泊まっていますが、マジでうるさいんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 泊まっていますが with rough casual うるさいんだぜ.","source_text":"今週、僕のおじさんが家に泊まってるんだ。"}

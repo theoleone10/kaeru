@@ -1,0 +1,20 @@
+{"text":"トムって昨日に答えが分かってたの？","label":"incorrect","error_type":"particle","register":"casual","note":"Unnecessary に after relative time word 昨日.","source_text":"トムって答えが分かってたの？"}
+{"text":"トムって難しいな答えが分かってたの？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"い-adjective 難しい cannot take な before a noun.","source_text":"トムって答えが分かってたの？"}
+{"text":"彼女は偉大な音楽家ですが、実はまだ若いことがわかった。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with plain sentence-ending わかった.","source_text":"彼女は偉大な音楽家であることがわかった。"}
+{"text":"彼女は偉大な音楽家であるものがわかった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses もの instead of nominalizer こと for a fact.","source_text":"彼女は偉大な音楽家であることがわかった。"}
+{"text":"トムは床に座るのがよく好きなんだよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses よく instead of とても or すごく with 好き.","source_text":"トムは床に座るのが好きなんだよ。"}
+{"text":"トムは床に座るて、本を読むのが好きなんだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"座るて is an invalid て-form; should be 座って.","source_text":"トムは床に座るのが好きなんだよ。"}
+{"text":"ピスタチオのアイスは味が上手なんだよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"上手 describes human skill, not how good ice cream tastes.","source_text":"ピスタチオのアイスが大好きなんだよ。"}
+{"text":"ピスタチオのアイスが大好きですが、高くて買えないんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite です with casual んだよ in one sentence.","source_text":"ピスタチオのアイスが大好きなんだよ。"}
+{"text":"日本の音楽は、どうのが好きだった？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"どう cannot take の directly; should be どんなの.","source_text":"日本の音楽は、どんなのが好きだった？"}
+{"text":"日本の音楽を、どんなのが好きだった？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses object particle を on topic with no transitive verb.","source_text":"日本の音楽は、どんなのが好きだった？"}
+{"text":"彼女の笑うやり方が好きだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 笑うやり方 sounds odd; natives say 笑い方.","source_text":"彼女の笑い方が好きだ。"}
+{"text":"彼女の笑え方が好きだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"笑え方 is invalid; 〜方 attaches to ます-stem 笑い.","source_text":"彼女の笑い方が好きだ。"}
+{"text":"このペンは字が下手だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"下手 describes human skill, not how well a pen writes.","source_text":"彼は字が下手だ。"}
+{"text":"彼は字があまり下手だ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"あまり requires a negative predicate, not affirmative 下手だ.","source_text":"彼は字が下手だ。"}
+{"text":"彼は母親に同様ピアノが上手だった。","label":"incorrect","error_type":"particle","register":"written","note":"同様 requires particle と, not に.","source_text":"彼は母親と同様ピアノが上手だった。"}
+{"text":"彼は母親と同様ピアノが上手だったのに、音楽家になった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses concessive のに where causal ので or から is needed.","source_text":"彼は母親と同様ピアノが上手だった。"}
+{"text":"トムはうちの元気の犬が好きなのよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"な-adjective 元気 takes な before a noun, not の.","source_text":"トムはうちの犬が好きなのよ。"}
+{"text":"トムはよく遊びに来ますが、うちの犬が好きなのよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ます with casual sentence-ending なのよ.","source_text":"トムはうちの犬が好きなのよ。"}
+{"text":"私は図書館に本を読む事が好きです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of reading.","source_text":"私は本を読む事が好きです。"}
+{"text":"私は本から言葉を読む事が好きです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 本から言葉を読む is unnatural; natives say 本を読む.","source_text":"私は本を読む事が好きです。"}

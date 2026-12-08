@@ -1,0 +1,13 @@
+{"text": "彼女は全国大会で優勝したチャンピオンに過ぎない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に過ぎない belittles; wrong for a proud achievement."}
+{"text": "私は三つの会社を経営する社長に過ぎません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Boasting status with に過ぎない sounds wrong."}
+{"text": "彼はこの町を救った英雄に過ぎない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に過ぎない cannot praise a hero."}
+{"text": "母は私を育ててくれた大切な人に過ぎません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "に過ぎない dismisses; wrong for a loved one."}
+{"text": "この賞は世界で最も名誉ある賞に過ぎない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に過ぎない minimises; clashes with honour."}
+{"text": "この町は世界遺産に選ばれた美しい町に過ぎない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Praise plus に過ぎない does not fit."}
+{"text": "彼は単なる私の父の兄の友人の息子に過ぎない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless chain of possessives."}
+{"text": "ここにある机は、足が四本ある机に過ぎない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Tautological, nobody says it."}
+{"text": "私は毎朝歯をみがく人間に過ぎません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd, pointless self-description."}
+{"text": "私が食べたのは、お皿の上のりんごに過ぎない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Strange template-like use."}
+{"text": "私は一社員に過ぎませんから、ここで決めるません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "決めるません is a broken negative; target fine."}
+{"text": "あれは単なる風に過ぎないから、怖いがらないで。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "怖いがらないで is broken; should be 怖がらないで."}
+{"text": "彼の説明は言い訳に過ぎませんので、誰も信じりません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "信じりません is a broken form; target fine."}

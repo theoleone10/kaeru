@@ -1,0 +1,14 @@
+{"text": "学生である以上、勉強しなくてもいい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "以上 leads to an obligation; this denies one."}
+{"text": "一人で行くと決めた以上、友達と一緒に行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Resolve contradicts the decision stated before 以上."}
+{"text": "今日は暑い以上、アイスを食べたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "以上 is for a serious commitment, not a simple casual reason."}
+{"text": "先生である以上、授業に遅れてもいい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being a teacher implies duty, not permission to be late."}
+{"text": "医者になった以上は、病気の人を助けたくない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being a doctor implies duty; this contradicts it."}
+{"text": "子供である以上、大人と同じ責任を負うのは当然だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being a child doesn't imply adult responsibility."}
+{"text": "呼吸をしている以上、私は生きている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but a stiff, pointless tautology."}
+{"text": "朝になった以上、お昼にならなければならない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but absurd obligation."}
+{"text": "私は私である以上、私の名前は私だ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but empty circular reasoning."}
+{"text": "昨日の夜ご飯を食べた以上は、夜ご飯を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but says the same thing twice."}
+{"text": "始めた以上、最後までやりとげらなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "やりとげらなければ is a broken negative."}
+{"text": "会社員である以上、時間を守るをしなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "守るをする is broken; 以上 itself is fine."}
+{"text": "友達と約束した以上、時間に遅れるなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "遅れるなければ is broken; also wrong sense, but form is the error."}
+{"text": "チームに入った以上、ルールを守らなけばならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "守らなけば is a broken conditional."}

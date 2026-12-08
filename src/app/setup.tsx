@@ -17,12 +17,16 @@ import { LegalNote, NoAccountLink, SignInOptions } from '@/components/SignInOpti
 import { Button, IconTile, ProgressBar, Rule, T } from '@/components/ui';
 import { KANA_LESSONS } from '@/kana/data';
 import { passKanaLessons } from '@/kana/repo';
+import { graderAvailable } from '@/sentence/grader';
+import { downloadModel, modelSizeDisplayMb } from '@/sentence/model';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 import { everyDayPracticeMinutes, withDailyPractice } from '@/time/goals';
 
-const STEPS = ['level', 'kana', 'grammar', 'time', 'anki', 'account'] as const;
-type Step = (typeof STEPS)[number];
+const ALL_STEPS = ['level', 'kana', 'grammar', 'time', 'anki', 'sentences', 'account'] as const;
+type Step = (typeof ALL_STEPS)[number];
+// The sentence-checker offer only makes sense where the grader can run.
+const STEPS: readonly Step[] = ALL_STEPS.filter((s) => s !== 'sentences' || graderAvailable());
 
 const N5_POINTS = pointsForLevel('N5').length;
 
@@ -75,6 +79,7 @@ export default function Setup() {
   /** From the first question; suggests the kana answer (brand new: learn them). */
   const [level, setLevel] = useState<Level | null>(null);
   const [kana, setKana] = useState<KanaChoice | null>(null);
+  const [sentenceModel, setSentenceModel] = useState<'now' | 'later' | null>(null);
   const [decks, setDecks] = useState<DeckNode[]>([]);
   const [importing, setImporting] = useState<{ phase: ImportPhase; fraction: number } | null>(null);
   /** While the placement quiz runs it has its own progress bar, so the step bar steps aside. */
@@ -118,6 +123,12 @@ export default function Setup() {
         Date.now(),
       ).catch(() => undefined);
     }
+    next();
+  };
+
+  /** Starts the model download in the background (not awaited) if they asked for it. */
+  const confirmSentences = () => {
+    if (sentenceModel === 'now') void downloadModel(db);
     next();
   };
 
@@ -270,6 +281,32 @@ export default function Setup() {
             </>
           )}
 
+          {step === 'sentences' && (
+            <>
+              <Heading
+                title="Check your own sentences"
+                body={`After each lesson you can write a sentence with the new grammar and Kaeru checks it, right on your phone. It needs a one-time download of about ${modelSizeDisplayMb()} MB, best on Wi-Fi.`}
+              />
+              <ChoiceList>
+                {[
+                  { value: 'now' as const, title: 'Download it now', detail: 'Downloads in the background while you start' },
+                  { value: 'later' as const, title: 'Not now', detail: 'You can download it later in Settings' },
+                ].map((c) => (
+                  <Choice
+                    key={c.value}
+                    title={c.title}
+                    detail={c.detail}
+                    selected={sentenceModel === c.value}
+                    onPress={() => {
+                      Haptics.selectionAsync().catch(() => undefined);
+                      setSentenceModel(c.value);
+                    }}
+                  />
+                ))}
+              </ChoiceList>
+            </>
+          )}
+
           {step === 'account' && (
             <>
               <View style={{ alignItems: 'center' }}>
@@ -291,8 +328,8 @@ export default function Setup() {
             <Button
               label={step === 'anki' && decks.length === 0 ? 'Skip for now' : 'Continue'}
               kind={step === 'anki' && decks.length === 0 ? 'ghost' : 'primary'}
-              onPress={step === 'kana' ? confirmKana : next}
-              disabled={!!importing || addingStarter || (step === 'kana' && !kana)}
+              onPress={step === 'kana' ? confirmKana : step === 'sentences' ? confirmSentences : next}
+              disabled={!!importing || addingStarter || (step === 'kana' && !kana) || (step === 'sentences' && !sentenceModel)}
             />
           )}
         </ScrollView>

@@ -1,0 +1,13 @@
+{"text": "台風のため、明日は海へ泳ぎに行きたいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reason ため cannot be followed by your wish."}
+{"text": "事故のため、早く来てください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A request cannot follow reason ため."}
+{"text": "病気のため、授業に出ましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An invitation cannot follow reason ため."}
+{"text": "強い風のため、散歩に行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Wind as a reason does not fit going out."}
+{"text": "熱のため、一緒に映画を見に行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "An invitation cannot follow reason ため."}
+{"text": "雪のため、明日は必ず駅へ行きなさい。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A command cannot follow reason ため."}
+{"text": "昼ご飯のため、日本の経済が止まっています。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd cause."}
+{"text": "眠いため、大統領に手紙を書きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd link between reason and result."}
+{"text": "友達の兄の妻の病気のため、今日は休みます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives."}
+{"text": "今日は晴れのため、私の犬が笑いました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd cause and result."}
+{"text": "大雨のため、電車が止まるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "止まるました is a broken polite past."}
+{"text": "強風のため、イベントが中止なりました。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Missing に: 中止になりました."}
+{"text": "熱があるため、今日は学校へ休みます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学校へ休みます: wrong particle; 学校を休みます."}

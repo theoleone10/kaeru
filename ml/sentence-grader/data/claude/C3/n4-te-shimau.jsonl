@@ -1,0 +1,13 @@
+{"text": "まだ一ページも読んでいないのに、本を全部読んでしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not read at all contradicts finishing the book."}
+{"text": "早く宿題を忘れてしまってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Cannot request someone to forget."}
+{"text": "まだ始まっていないので、映画はもう終わってしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not started contradicts already ended."}
+{"text": "一口も飲んでいないのに、水を全部飲んでしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Not a sip contradicts drinking it all."}
+{"text": "財布がちゃんとあるのに、なくしちゃった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Wallet is there, so cannot have lost it."}
+{"text": "彼はまだ家にいるのに、もう出かけちゃったと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Still home contradicts having left."}
+{"text": "毎朝、歯をみがいてしまいます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Routine without regret or accident is odd."}
+{"text": "私は今、息をしてしまいました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd regret about breathing."}
+{"text": "一たす一を二と答えてしまいました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "No reason for regret here."}
+{"text": "私は毎晩、お風呂に入っちゃいます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Routine with ちゃう is odd."}
+{"text": "電車に傘を忘れてしまいました、とても高いかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "高いかった is a broken past."}
+{"text": "昨日、友達の本をなくしてしまって、あやまるませんでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "あやまるませんでした is broken."}
+{"text": "財布をおとちゃって、駅員にきくしました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "きくしました is a broken past."}

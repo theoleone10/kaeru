@@ -1,0 +1,19 @@
+{"text":"メアリーはきわどい格好がしている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of している.","source_text":"メアリーはきわどい格好をしている。"}
+{"text":"メアリーはきわどい格好を着ている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation; Japanese uses 格好をしている, not 格好を着ている.","source_text":"メアリーはきわどい格好をしている。"}
+{"text":"あちこちに穴をあいていた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb あいている.","source_text":"あちこちに穴があいていた。"}
+{"text":"先生の指示を受けまして、研究を進めている。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes formal polite 受けまして with plain 進めている in one sentence.","source_text":"先生の指示を受けて、研究を進めている。"}
+{"text":"先生の指示を受けって、研究を進めている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"受けって is an invalid て-form of 受ける; should be 受けて.","source_text":"先生の指示を受けて、研究を進めている。"}
+{"text":"この道路に海岸まで伸びている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は or が for the subject この道路.","source_text":"この道路は海岸まで伸びている。"}
+{"text":"この道路は海岸まで長く行っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing; roads 伸びている or 続いている, not 長く行っている.","source_text":"この道路は海岸まで伸びている。"}
+{"text":"彼は目に見えて快方で向っている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the direction of 向かう.","source_text":"彼は目に見えて快方に向っている。"}
+{"text":"彼は目に見えるて快方に向っている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見えるて is an invalid て-form of 見える; should be 見えて.","source_text":"彼は目に見えて快方に向っている。"}
+{"text":"われわれはめっちゃ石油が不足している。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal written われわれ with casual slang めっちゃ in one sentence.","source_text":"われわれは石油が不足している。"}
+{"text":"われわれは石油を不足している。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with intransitive 不足している.","source_text":"われわれは石油が不足している。"}
+{"text":"メアリーは、先生の質問を答えています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に; 答える takes に for the question.","source_text":"メアリーは、先生の質問に答えています。"}
+{"text":"メアリーは、先生の質問の答えを知っていません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Negative of 知っています must be 知りません, not 知っていません.","source_text":"メアリーは、先生の質問に答えています。"}
+{"text":"トムは、しょっちゅうメアリーで電話してるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the recipient of 電話する.","source_text":"トムは、しょっちゅうメアリーに電話してるよ。"}
+{"text":"父は高いな本をたくさん持ってるんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"高い is an い-adjective and cannot take な before a noun.","source_text":"父は本をたくさん持ってるんです。"}
+{"text":"父は本がたくさん持ってるんです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を with transitive 持っている.","source_text":"父は本をたくさん持ってるんです。"}
+{"text":"私は数年前ボストンに住んでいる。","label":"incorrect","error_type":"meaning","register":"casual","note":"Present state 住んでいる conflicts with past time 数年前 without から.","source_text":"私は数年前ボストンに住んでいた。"}
+{"text":"私はぜひボストンに住んでいる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 〜ている with ぜひ where 〜てみたい or 〜たい is required.","source_text":"私は数年前ボストンに住んでいた。"}
+{"text":"トムはメアリーが好きですから、しょっちゅうメアリーに電話してるよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ですから with casual してるよ in one sentence.","source_text":"トムは、しょっちゅうメアリーに電話してるよ。"}

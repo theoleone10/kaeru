@@ -1,0 +1,13 @@
+{"text": "選択肢がたくさんあるので、電車で行くしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "しかない means no other choice; many options contradict it."}
+{"text": "もっと楽しい方法があるので、歩いて帰るしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A better option exists, so there is no 'no choice'."}
+{"text": "どれを買ってもいいので、これを買うしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Free choice contradicts having no choice."}
+{"text": "まだ時間は十分あるから、急ぐしかありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Plenty of time means rushing is not the only option."}
+{"text": "いつでも誰かが手伝ってくれるので、一人でやるしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Help available contradicts having to do it alone."}
+{"text": "食べ物は何でもあるので、カレーを食べるしかない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Everything is available; no forced choice."}
+{"text": "お腹がすいたので、自分の靴を食べるしかない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Grammatical but absurd situation."}
+{"text": "暑いので、息をするしかありません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd: breathing is not a resigned last resort."}
+{"text": "友達の姉の先生の家へ行くしかない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain."}
+{"text": "財布をなくしたので、自分の名前を言うしかない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Illogical link between cause and the only option."}
+{"text": "携帯が壊れたので、新しいのを買いうしかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "買いう is a broken verb form."}
+{"text": "手伝う人がいないので、自分でやりるしかありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "やりる is a broken verb form."}
+{"text": "雨がやむまで待ちて、家にいるしかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "待ちて is not a て form."}

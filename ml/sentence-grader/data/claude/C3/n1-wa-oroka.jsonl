@@ -1,0 +1,85 @@
+{"text": "旅行はおろか、少し休みたいと思っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "はおろか cannot be followed by a wish."}
+{"text": "海外はおろか、国内の旅行にも行ってください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はおろか cannot lead into a request."}
+{"text": "新聞はおろか、ひらがなも読めない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Order reversed: the harder item must come second."}
+{"text": "日本はおろか、隣の県にも行ったことがない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reversed: the bigger case must be the first one."}
+{"text": "肉はおろか、魚が食べたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A wish does not fit; and no extreme second item."}
+{"text": "彼は課長はおろか、社長になりたい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Wishes cannot follow はおろか."}
+{"text": "私は月はおろか、自分の部屋にも入ったことがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd pairing; nobody compares the moon to one's room."}
+{"text": "この町は、駅はおろか、地面さえない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd scale; unnatural for はおろか."}
+{"text": "先生は日本語はおろか、母語さえ話せない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd claim no native would make about a teacher."}
+{"text": "ねえ、ごはんはおろか、ため息さえ出ないよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Stiff はおろか and a strange pairing in chat."}
+{"text": "漢字はおろか、ひらがなも書けるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "書けるない is a broken negative."}
+{"text": "忙しくて、昼ごはんはおろか、水を飲む時間もない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even a drink, let alone lunch."}
+{"text": "祖父は、メールはおろか、電話もかけられない。", "label": "correct", "error_type": null, "register": "casual", "note": "Can't even phone, let alone email."}
+{"text": "彼は、英語はおろか、挨拶さえ満足にできない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even greetings, let alone English."}
+{"text": "私は海外はおろか、東京にも行ったことがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Never been to Tokyo, let alone abroad."}
+{"text": "貯金はおろか、毎月の生活費も足りません。", "label": "correct", "error_type": null, "register": "polite", "note": "Can't cover living costs, let alone save."}
+{"text": "この町には、映画館はおろか、本屋もない。", "label": "correct", "error_type": null, "register": "casual", "note": "No bookshop, let alone a cinema."}
+{"text": "試験前は、遊ぶ時間はおろか、寝る時間さえなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "No sleep, let alone play."}
+{"text": "彼女は料理はおろか、お湯もまともに沸かせない。", "label": "correct", "error_type": null, "register": "casual", "note": "Can't even boil water."}
+{"text": "新人は、契約はおろか、名刺の渡し方も知らなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even card etiquette."}
+{"text": "私の車は、高速道路はおろか、坂道も登れない。", "label": "correct", "error_type": null, "register": "casual", "note": "Can't climb a slope, let alone a highway."}
+{"text": "家は、新築はおろか、中古でも買えそうにない。", "label": "correct", "error_type": null, "register": "casual", "note": "Cannot afford even secondhand."}
+{"text": "父は、スマホはおろか、携帯電話さえ持っていない。", "label": "correct", "error_type": null, "register": "casual", "note": "No phone at all."}
+{"text": "彼は優勝はおろか、予選も通過できなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even the qualifier."}
+{"text": "ひどい雨で、傘はおろか、レインコートさえ役に立たなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Even a raincoat was useless."}
+{"text": "最近は、運動はおろか、散歩もしていない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even walks."}
+{"text": "彼女は、日本語はおろか、母国語さえ忘れかけている。", "label": "correct", "error_type": null, "register": "written", "note": "Even her mother tongue slipping."}
+{"text": "引っ越し直後で、家具はおろか、カーテンさえない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even curtains."}
+{"text": "あの人は、挨拶はおろか、目も合わせない。", "label": "correct", "error_type": null, "register": "casual", "note": "Won't even meet your eyes."}
+{"text": "この地域では、電車はおろか、バスも通っていない。", "label": "correct", "error_type": null, "register": "written", "note": "Not even buses."}
+{"text": "祖母は、学校はおろか、字を習う機会もなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Could not even write hiragana."}
+{"text": "疲れて、夕食はおろか、シャワーを浴びる気力もなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "No energy even for a shower."}
+{"text": "田舎では、コンビニはおろか、街灯さえ少ない。", "label": "correct", "error_type": null, "register": "written", "note": "Few streetlights, let alone shops."}
+{"text": "彼は、大学はおろか、高校さえ出ていない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even high school."}
+{"text": "財布を落として、現金はおろか、カードまで失った。", "label": "correct", "error_type": null, "register": "casual", "note": "まで as the second marker."}
+{"text": "地震で、家はおろか、家族まで失った人もいる。", "label": "correct", "error_type": null, "register": "written", "note": "Lost even family."}
+{"text": "この仕事は、残業代はおろか、給料さえ出ない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even a wage."}
+{"text": "彼は、友達はおろか、家族とも話さない。", "label": "correct", "error_type": null, "register": "casual", "note": "Doesn't talk even with family."}
+{"text": "私は、泳ぐことはおろか、水に入ることもできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Cannot enter water, let alone swim."}
+{"text": "雪がひどくて、電車はおろか、バスも止まった。", "label": "correct", "error_type": null, "register": "casual", "note": "Even buses stopped."}
+{"text": "彼女は、返事はおろか、顔さえ見せなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Did not even show her face."}
+{"text": "あの店は、予約はおろか、問い合わせにも応じない。", "label": "correct", "error_type": null, "register": "casual", "note": "Does not even respond to inquiries."}
+{"text": "彼の部屋は、足の踏み場はおろか、ドアも開かない。", "label": "correct", "error_type": null, "register": "casual", "note": "Door won't even open."}
+{"text": "今日は、朝食はおろか、水さえ飲んでいない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even water."}
+{"text": "ぼくは、逆上がりはおろか、鉄棒にぶら下がることも苦手だ。", "label": "correct", "error_type": null, "register": "casual", "note": "Even hanging is hard, let alone the flip."}
+{"text": "留学中は、観光はおろか、買い物に出る余裕もなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "No room for even shopping."}
+{"text": "この村は、病院はおろか、薬屋さえない。", "label": "correct", "error_type": null, "register": "casual", "note": "Not even a pharmacy."}
+{"text": "新しい工場では、生産はおろか、準備さえ進んでいない。", "label": "correct", "error_type": null, "register": "written", "note": "Not even preparations."}
+{"text": "彼女は、スキーはおろか、そりにも乗ったことがない。", "label": "correct", "error_type": null, "register": "casual", "note": "Never even ridden a sled."}
+{"text": "車はおろか、自転車も買えるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "お金はおろか、時間も足りないた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Broken verb form or particle elsewhere; target is fine."}
+{"text": "病気で、運動はおろか、歩くことさえつらい。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "彼女は掃除はおろか、洗濯もしない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "弟は九九はおろか、足し算もできない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "この国には、水道はおろか電気も使えない地域がある。", "label": "correct", "error_type": null, "register": "written", "note": "Natural, uses the target correctly."}
+{"text": "彼は私の誕生日はおろか、名前さえ忘れている。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "不況で、ボーナスはおろか、給料も下がった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "山奥では、携帯電話はおろか、ラジオさえ入らない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "彼は朝ごはんはおろか、水さえ飲まずに出かけた。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural, uses the target correctly."}
+{"text": "この時計は修理はおろか、電池交換もできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Noun plus はおろか with も and negative for basic-to-hard contrast."}
+{"text": "被害者は賠償はおろか、謝罪さえ受けていない。", "label": "correct", "error_type": null, "register": "written", "note": "Noun plus はおろか with さえ in a formal negative statement."}
+{"text": "強風で看板はおろか、大木まで倒れた。", "label": "correct", "error_type": null, "register": "written", "note": "はおろか with まで showing extreme wind damage beyond the expected."}
+{"text": "一万円はおろか、百万円さえ支払えない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Reversed scale: the smaller, easier amount must come second."}
+{"text": "五分はおろか、三時間さえ待てません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Reversed scale: the shorter wait should be the second item."}
+{"text": "この旅館は温泉はおろか、景観も素晴らしい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "はおろか clashes with positive praise; it marks negative or extreme cases."}
+{"text": "報告書はおろか、メモも明日までに提出してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はおろか cannot be followed by a polite request."}
+{"text": "小説はおろか、雑誌も一緒に読みましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "はおろか cannot lead into an invitation or suggestion."}
+{"text": "寄付はおろか、募金にも協力してほしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "はおろか cannot express a wish or request directed at others."}
+{"text": "私の母の妹の夫は、スーツはおろか、靴下も買えない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Needless possessive chain 私の母の妹の夫 instead of 叔父."}
+{"text": "彼は辞書はおろか、文字の並んだ紙さえ見たことがない。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Awkward circumlocution 文字の並んだ紙 instead of a natural noun."}
+{"text": "生後三日の赤ん坊は、納税はおろか、留守番もできない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd expectation for a newborn; no native would say this."}
+{"text": "彼女は声楽はおろか、声を口から出すことさえ苦手です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant phrasing 声を口から出す instead of 声を出す."}
+{"text": "風邪を引きて、出勤はおろか、起き上がることもできない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "引きて is a broken て form (should be 引いて); target is fine."}
+{"text": "この古い機械は、動画はおろか、音声も再生できますない。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できますない is a broken polite negative; はおろか is fine."}
+{"text": "停電で暗いくて、書類はおろか、手元さえ見えなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "暗いくて is a broken い-adjective て form; target is fine."}
+{"text": "両国は条約はおろか、共同声明さえまとめられなかった。", "label": "correct", "error_type": null, "register": "written", "note": "Formal written negative with さえ for a more basic failure."}
+{"text": "新事業は黒字はおろか、初期投資も回収できていない。", "label": "correct", "error_type": null, "register": "written", "note": "Uses も in a negative statement showing a worse business result."}
+{"text": "障害の影響で、編集はおろか、ログインさえできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative with さえ contrasting editing against basic login."}
+{"text": "その難病は、治療法はおろか、原因さえ解明されていない。", "label": "correct", "error_type": null, "register": "written", "note": "Natural formal usage: not even the cause, let alone a cure."}
+{"text": "私は作曲はおろか、楽譜を読むこともできません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative contrasting composing with simply reading sheet music."}
+{"text": "火災で倉庫はおろか、隣接する民家まで全焼した。", "label": "correct", "error_type": null, "register": "written", "note": "Uses まで to show extreme fire damage beyond the warehouse."}
+{"text": "中国語は論文はおろか、メニューも読めません。", "label": "correct", "error_type": null, "register": "polite", "note": "Polite negative: cannot even read a menu, let alone papers."}
+{"text": "日照りが続き、稲はおろか、雑草まで枯れてしまった。", "label": "correct", "error_type": null, "register": "written", "note": "Uses まで for extreme drought damage extending even to weeds."}
+{"text": "緊張して、スピーチはおろか、自己紹介もできなかった。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural contrast: could not even self-introduce, let alone give a speech."}
+{"text": "不器用なので、服作りはおろか、ボタン付けもできない。", "label": "correct", "error_type": null, "register": "casual", "note": "Natural plain negative: cannot even sew a button, let alone clothes."}

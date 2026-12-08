@@ -1,0 +1,11 @@
+{"text":"そう言って下さるとはご親切にありがとうね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes honorific 下さる and ご親切に with casual ありがとうね.","source_text":"そう言って下さるとはご親切にありがとうございます。"}
+{"text":"予想通りそう言って下さるとはご親切にありがとうございます。","label":"incorrect","error_type":"meaning","register":"polite","note":"〜とは expresses surprise, contradicting the expected outcome 予想通り.","source_text":"そう言って下さるとはご親切にありがとうございます。"}
+{"text":"父が日曜で外出することはまずない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the day of going out.","source_text":"父が日曜に外出することはまずない。"}
+{"text":"父が日曜に外出を実行することはまずない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 外出を実行する is an unnatural collocation for 外出する.","source_text":"父が日曜に外出することはまずない。"}
+{"text":"いつものふるまいをするとは彼もごく普通だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"〜とは requires surprise, contradicting expected routine いつものふるまい and ごく普通.","source_text":"そんなふるまいをするとは彼も子供じみていた。"}
+{"text":"そんなふるまいをするとは彼も子供っぽいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past tense 子供っぽいだった; i-adjective requires 子供っぽかった.","source_text":"そんなふるまいをするとは彼も子供じみていた。"}
+{"text":"彼らがうそを言ったとは明白だった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses surprise とは where nominalizer ということは is needed before 明白だった.","source_text":"彼らがうそを言ったということは明白だった。"}
+{"text":"彼らがうそを言ったということは明白にだった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Invalid predicate 明白にだった; na-adjective takes だった directly without に.","source_text":"彼らがうそを言ったということは明白だった。"}
+{"text":"彼女がそう言うとはもっともだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses とは instead of nominalizer のは or ことは before もっともだ.","source_text":"彼女のいうことはもっともだ。"}
+{"text":"人生において何を最も大切であるかということは人それぞれによって違う。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が as the subject of 大切である.","source_text":"人生において何が最も大切であるかということは人それぞれによって違う。"}
+{"text":"人生において何が最も大切であるかということは人それぞれによって違うじゃん。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal written において and である with slangy ending じゃん.","source_text":"人生において何が最も大切であるかということは人それぞれによって違う。"}

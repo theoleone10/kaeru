@@ -1,0 +1,13 @@
+{"text":"昨日、水をください。","label":"incorrect","error_type":"meaning","register":"polite","note":"A request cannot refer to yesterday."}
+{"text":"先週、コーヒーを二つください。","label":"incorrect","error_type":"meaning","register":"polite","note":"A request cannot refer to last week."}
+{"text":"水をください、水はいりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking for water while refusing it."}
+{"text":"パンをください、パンは食べたくないです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking for bread while not wanting it."}
+{"text":"お茶を二つください、一つもいりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking for tea while refusing it."}
+{"text":"去年、このシャツをください。","label":"incorrect","error_type":"meaning","register":"polite","note":"A request cannot refer to last year."}
+{"text":"空気を二つください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody orders air by count."}
+{"text":"明日の天気をください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody asks for the weather this way."}
+{"text":"私の母の姉の夫の弟の水をください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless possessive chain."}
+{"text":"新聞を一メートルください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Wrong counter; nobody asks like this."}
+{"text":"水ををください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Doubled を is ungrammatical."}
+{"text":"コーヒーを二つくださいです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"くださいです is ungrammatical."}
+{"text":"このシャツをください、とても大きいくて。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいくて is broken."}

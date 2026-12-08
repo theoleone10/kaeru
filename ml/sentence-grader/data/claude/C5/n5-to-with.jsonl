@@ -1,0 +1,19 @@
+{"text":"私がとても興味を抱きているのは天文学だ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"抱きている is an invalid て-form; should be 抱いている.","source_text":"私がとても興味を抱いているのは天文学だ。"}
+{"text":"私がとても興味に抱いているのは天文学だ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を for the direct object of 抱く.","source_text":"私がとても興味を抱いているのは天文学だ。"}
+{"text":"車の運転はとても楽しいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"楽しいでした is an invalid past form; should be 楽しかったです.","source_text":"車の運転はとても楽しいです。"}
+{"text":"車と駅まで行くのはとても楽しいです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses と instead of で for transportation means 車.","source_text":"車の運転はとても楽しいです。"}
+{"text":"スキルに磨くことで、複雑な業務もスムーズに進められます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 磨く.","source_text":"スキルを磨くことで、複雑な業務もスムーズに進められます。"}
+{"text":"ここにトムを待とうよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of waiting.","source_text":"ここでトムを待とうよ。"}
+{"text":"すみませんが、ここでトムを待とうぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite すみませんが with rough casual 待とうぜ in one sentence.","source_text":"ここでトムを待とうよ。"}
+{"text":"日本人だって、日本語を話すときに間違いを作ることはあるさ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 間違いを作る is an unnatural literal translation for making mistakes.","source_text":"日本人だって、日本語を話すときに間違えることはあるさ。"}
+{"text":"日本人だって、日本語を話すときに間違えることはあるだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid verb ending あるだ; plain verbs cannot take だ directly.","source_text":"日本人だって、日本語を話すときに間違えることはあるさ。"}
+{"text":"彼は髭と老けて見えるよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"と means together with a person, not having a beard.","source_text":"髭があると老けて見えるよ。"}
+{"text":"髭をあると老けて見えるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が as the subject particle with ある.","source_text":"髭があると老けて見えるよ。"}
+{"text":"彼女は自分がしたのことを反省した。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Incorrectly inserts の between the verb した and the noun こと.","source_text":"彼女は自分がしたことを反省した。"}
+{"text":"彼女は自分がしたことを反省しましたが、もう忘れたよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 反省しました with casual 忘れたよ in one sentence.","source_text":"彼女は自分がしたことを反省した。"}
+{"text":"彼はブラシとドアの泥をこすり落とした。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses と instead of で for the tool ブラシ.","source_text":"彼はドアの泥をこすり落とした。"}
+{"text":"米国の犯罪者のほとんどは麻薬の中毒を持っている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but natives do not use 持っている for having an addiction.","source_text":"米国の犯罪者のほとんどは麻薬中毒である。"}
+{"text":"米国の犯罪者のほとんどは麻薬中毒であり、とても怖いんだよね。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal written であり with casual spoken んだよね.","source_text":"米国の犯罪者のほとんどは麻薬中毒である。"}
+{"text":"スキルを磨くことで、複雑な業務もスムーズに進められますが、最初は大変だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 進められます with rough casual だぜ in one sentence.","source_text":"スキルを磨くことで、複雑な業務もスムーズに進められます。"}
+{"text":"もしもっと早く家を出ていたら、君はラッシュアワーをぶつからなかったのに。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with the intransitive verb ぶつかる.","source_text":"もしもっと早く家を出ていたら、君はラッシュアワーにぶつからなかったのに。"}
+{"text":"もしもっと早く家を出ていたら、君はラッシュアワーにぶつからないかったのに。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ぶつからないかった is an invalid past negative form; should be ぶつからなかった.","source_text":"もしもっと早く家を出ていたら、君はラッシュアワーにぶつからなかったのに。"}

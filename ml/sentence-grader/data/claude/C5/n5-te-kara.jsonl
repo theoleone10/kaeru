@@ -1,0 +1,12 @@
+{"text":"来月学校の部活動に入ってから毎日が充実している。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses てから with future 来月 for a current ongoing state.","source_text":"学校の部活動に入ってから毎日が充実している。"}
+{"text":"宿題をやってしまってから、私は母と話をするた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past form するた for irregular verb する; should be した.","source_text":"宿題をやってしまってから、私は母と話をした。"}
+{"text":"宿題をやってしまってから、私は母と言葉を交換した。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 言葉を交換した; natives say 母と話をした.","source_text":"宿題をやってしまってから、私は母と話をした。"}
+{"text":"これから仕事があってから、そちらへ行けません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses てから instead of reason から (あるから) to state a cause.","source_text":"仕事を済ませてからそちらへ行きます。"}
+{"text":"仕事が済ませてからそちらへ行きます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を with the transitive verb 済ませる.","source_text":"仕事を済ませてからそちらへ行きます。"}
+{"text":"明日は雨が降ってから、今日はテニスをします。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses てから instead of reason から (降るから) for a future cause.","source_text":"私たちはたいてい学校が終わってからテニスをします。"}
+{"text":"トムとメアリーは高校の友達で、卒業してから数年後で付き合い始めた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に to mark a point in time.","source_text":"トムとメアリーは高校の友達で、卒業してから数年後に付き合い始めた。"}
+{"text":"トムとメアリーは高校の友達で、卒業してから数年後に付き合い始めった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Invalid past form 始めった for ichidan verb 始める; should be 始めた.","source_text":"トムとメアリーは高校の友達で、卒業してから数年後に付き合い始めた。"}
+{"text":"洗顔料を良く泡立ててから顔を洗うと、皮脂の汚れを良く落ちます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the intransitive verb 落ちます.","source_text":"洗顔料を良く泡立ててから顔を洗うと、皮脂の汚れが良く落ちます。"}
+{"text":"洗顔料を良く泡立ててから顔を洗うと、皮脂の汚れが良く下に行きます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal phrasing 下に行きます; natives say 汚れが落ちます.","source_text":"洗顔料を良く泡立ててから顔を洗うと、皮脂の汚れが良く落ちます。"}
+{"text":"学校の部活動に入ってから毎日が充実していますが、すごく疲れるじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite いますが with casual slang 疲れるじゃん in one sentence.","source_text":"学校の部活動に入ってから毎日が充実している。"}
+{"text":"私たちはたいてい学校が終わってからテニスをしますが、今日は休むぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite しますが with rough casual 休むぜ in one sentence.","source_text":"私たちはたいてい学校が終わってからテニスをします。"}

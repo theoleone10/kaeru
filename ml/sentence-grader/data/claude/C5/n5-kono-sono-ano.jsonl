@@ -1,0 +1,18 @@
+{"text":"スーザンはその子犬がどこからきたのかわかりた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"わかりた is an invalid past form of わかる; should be わかった.","source_text":"スーザンはその子犬がどこからきたのかわかった。"}
+{"text":"スーザンはその子犬をどこからきたのかわかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が for the subject of intransitive きた.","source_text":"スーザンはその子犬がどこからきたのかわかった。"}
+{"text":"この街で来たときはいつでも、ちょっとよって下さい。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for the destination of 来る.","source_text":"この街に来たときはいつでも、ちょっとよって下さい。"}
+{"text":"どの街に来たときはいつでも、ちょっとよって下さい。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses interrogative どの where この is needed; incompatible with ときはいつでも.","source_text":"この街に来たときはいつでも、ちょっとよって下さい。"}
+{"text":"どのようにしてこの結論を達したのですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with intransitive verb 達する.","source_text":"どのようにしてこの結論に達したのですか。"}
+{"text":"どんなようにしてこの結論に達したのですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses どんなように instead of どのように; ように requires どの.","source_text":"どのようにしてこの結論に達したのですか。"}
+{"text":"ちょっとだけその電話使いてもいい？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"使いて is an invalid て-form of 使う; should be 使って.","source_text":"ちょっとだけその電話使ってもいい？"}
+{"text":"ちょっとだけその電話使いますが、いい？","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 使います with casual いい？ in one request.","source_text":"ちょっとだけその電話使ってもいい？"}
+{"text":"その人たちは立ち上がりましたが、まだ歌いはじめていないんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 立ち上がりました with casual いないんだ in one sentence.","source_text":"その人たちは立ち上がって、歌いはじめました。"}
+{"text":"その人たちは立ち上がりて、歌いはじめました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"立ち上がりて is an invalid て-form; should be 立ち上がって.","source_text":"その人たちは立ち上がって、歌いはじめました。"}
+{"text":"ロングヘアを持っているあの女の子はジュディです。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation of 'has long hair'; natives say 髪が長い.","source_text":"ロングヘアのあの女の子はジュディです。"}
+{"text":"ロングヘアのどの女の子がジュディです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses interrogative どの in a declarative statement where あの is needed.","source_text":"ロングヘアのあの女の子はジュディです。"}
+{"text":"その少女は友人から新しいタイプライターを貸した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses から instead of に with 貸す; lending goes to a recipient.","source_text":"その少女は友人に新しいタイプライターを貸した。"}
+{"text":"その少女は友人に新しいのタイプライターを貸した。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Adds の after い-adjective 新しい before a noun.","source_text":"その少女は友人に新しいタイプライターを貸した。"}
+{"text":"その洪水は村に大変な被害をもらった。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses もらった (received) instead of もたらした (brought); the flood caused damage.","source_text":"その洪水は村に大変な被害をもたらした。"}
+{"text":"その試合は、雨が降るために中止されました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses non-past 降るために (purpose) where cause 雨のために is required.","source_text":"その試合は、雨のために中止されました。"}
+{"text":"その試合は、雨が空から落ちたので中止されました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 雨が降った, not 雨が空から落ちた.","source_text":"その試合は、雨のために中止されました。"}
+{"text":"その洪水は村に大変な被害をもたらしましたが、本当にやばかったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite もたらしましたが with casual slang やばかったよ.","source_text":"その洪水は村に大変な被害をもたらした。"}

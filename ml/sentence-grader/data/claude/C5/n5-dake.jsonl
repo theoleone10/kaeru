@@ -1,0 +1,20 @@
+{"text":"彼は力だけでは誰にも劣りない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"劣りない is an invalid negative form of 劣る; should be 劣らない.","source_text":"彼は力だけでは誰にも劣らない。"}
+{"text":"彼は力だけでは誰をも劣らない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with intransitive verb 劣らない.","source_text":"彼は力だけでは誰にも劣らない。"}
+{"text":"千円だけ現金の形に変化させてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 現金の形に変化させる is unnatural; natives say 現金に換える.","source_text":"これを現金に換えていただけますか。"}
+{"text":"これを千円だけ現金を換えてください。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for 現金; should be 現金に換えて.","source_text":"これを現金に換えていただけますか。"}
+{"text":"どれだけの情報でもうれしいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Adds invalid だ after i-adjective うれしい; drop だ.","source_text":"どれだけの情報でもうれしい。"}
+{"text":"どれだけの情報でもがうれしい。","label":"incorrect","error_type":"particle","register":"casual","note":"Stacks が after でも; でも replaces が and cannot precede it.","source_text":"どれだけの情報でもうれしい。"}
+{"text":"1晩だけホテルを泊まりたいです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with intransitive verb 泊まる.","source_text":"1晩とめていただけますか。"}
+{"text":"1晩だけ泊めてほしいんですが、部屋を貸してくれよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite んですが with rough casual くれよ in one sentence.","source_text":"1晩とめていただけますか。"}
+{"text":"この本だけ箱で入れていただけますか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for the destination of 入れる.","source_text":"これを箱に入れていただけますか？"}
+{"text":"この本だけ箱に入れってください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"入れって is an invalid て-form of 入れる; should be 入れて.","source_text":"これを箱に入れていただけますか？"}
+{"text":"杏奈に手紙を一通だけ書きましたが、戻ってきたのよね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 書きましたが with casual 戻ってきたのよね in one sentence.","source_text":"杏奈に手紙を書いたんだけど、戻ってきたのよね。"}
+{"text":"杏奈にだけ手紙を書ったけど、戻ってきたのよね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"書った is an invalid past form of 書く; should be 書いた.","source_text":"杏奈に手紙を書いたんだけど、戻ってきたのよね。"}
+{"text":"他の人は誰も信じられなくて、彼女は彼だけ信頼できません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses だけ with negative instead of しか to mean trusting only him.","source_text":"彼女が信頼できるのは彼だけだ。"}
+{"text":"彼女が信頼できるのは彼だけですが、他の人は信じないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual だろ in one sentence.","source_text":"彼女が信頼できるのは彼だけだ。"}
+{"text":"雪は好きですが、少しだけ空から落ちることを願います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 空から落ちることを願います is unnatural; natives say 降ってほしい.","source_text":"雪は好きだけど、ちょっと降りすぎよね。"}
+{"text":"雪は好きだから、一日だけ雪を降ってほしいよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 降る.","source_text":"雪は好きだけど、ちょっと降りすぎよね。"}
+{"text":"ニンニクは好きですが、臭いだから、休みの日に少しだけ食べます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Adds invalid だ after i-adjective 臭い before から; should be 臭いから.","source_text":"ニンニクは好きだけど、臭いから滅多に食べません。"}
+{"text":"ニンニクは臭くていつもは食べないので、休みの日だけ食べません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses だけ with negative instead of しか to mean eating only on holidays.","source_text":"ニンニクは好きだけど、臭いから滅多に食べません。"}
+{"text":"前はヘビースモーカーだったけど、健康のために今は一日一本だけ吸いません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses だけ with negative where しか is required to mean only.","source_text":"前はヘビースモーカーだったんだけど、今はやめたよ。"}
+{"text":"前はヘビースモーカーでしたが、今は一日一本だけタバコの使用を行います。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but タバコの使用を行います is unnatural; natives say タバコを吸います.","source_text":"前はヘビースモーカーだったんだけど、今はやめたよ。"}

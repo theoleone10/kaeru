@@ -1,0 +1,13 @@
+{"text": "私の名前は田中なの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Asking an explanation about your own name makes no sense."}
+{"text": "私は今、家で本を読んでいるの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "の？ asks the listener for an explanation, not about yourself."}
+{"text": "私は今朝、パンを食べたの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Asking about your own known action doesn't fit の？."}
+{"text": "私の誕生日は五月なの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "You know your own birthday; の？ seeks an explanation."}
+{"text": "はじめまして、あなたのお名前は何なの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Casual の？ asks for context; wrong for a first greeting."}
+{"text": "私は今、うれしいの？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Questioning your own feeling to others doesn't fit の？."}
+{"text": "私の左手は、私の左手なの？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd question about your own hand."}
+{"text": "ねえ、今日は今日なの？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd tautological question."}
+{"text": "あなたは、あなたの名前なの？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Nonsensical question; no native asks this."}
+{"text": "その猫は、猫の形をした猫なの？", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd redundant question."}
+{"text": "お腹がすいたの、ご飯を食べるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "食べるました is broken; should be 食べました."}
+{"text": "どうして泣いているの、誰かにいじめるられたの？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "いじめるられた is broken; should be いじめられた."}
+{"text": "今日は休みなの、友達と海へ行くます。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行くます is broken; should be 行きます."}

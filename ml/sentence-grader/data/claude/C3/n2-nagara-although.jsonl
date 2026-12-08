@@ -1,0 +1,13 @@
+{"text":"彼は事実を知っていながら、とても正直に話してくれた。","label":"incorrect","error_type":"meaning","register":"written","note":"ながら needs a clash; knowing and being honest don't clash."}
+{"text":"残念ながら、今回は優勝できて嬉しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"残念ながら announces bad news; this is joyful."}
+{"text":"我ながら、うちの猫はかわいいと思う。","label":"incorrect","error_type":"meaning","register":"casual","note":"我ながら is about your own work, not a cat."}
+{"text":"体が弱いながらも、毎日ゆっくり休んでいる。","label":"incorrect","error_type":"meaning","register":"polite","note":"No contrast: resting suits a weak body."}
+{"text":"陰ながら、みんなの前で大声で応援した。","label":"incorrect","error_type":"meaning","register":"casual","note":"陰ながら means quietly behind the scenes."}
+{"text":"子どもながら、まだ何もできない。","label":"incorrect","error_type":"meaning","register":"casual","note":"子どもながら expects surprising ability; no clash here."}
+{"text":"ねえ、残念ながらも、明日は遊べないんだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"残念ながら is stiff and doesn't take も here."}
+{"text":"恐れながら、お水をもう一杯ください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"恐れながら is for formal petitions, not ordering water."}
+{"text":"高いながらも、とても高い服を買った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Tautology; no real contrast."}
+{"text":"彼は先生ながら、先生の仕事をしている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular; there is no contrast."}
+{"text":"知っていながら、彼は何も言わなかっだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言わなかっだ is a broken past."}
+{"text":"子どもながら、彼はとても上手に絵を描けるました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"描けるました is a broken ます form."}
+{"text":"狭いながらも、この部屋が快適だなです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"だなです is a broken ending."}

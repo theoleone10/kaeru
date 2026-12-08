@@ -1,0 +1,13 @@
+{"text": "先生、あなたは先生ですよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Telling a teacher they are a teacher."}
+{"text": "私は人間ですよ、犬ではありませんよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd things to announce."}
+{"text": "本研究の結果は次のとおりですよ。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Chatty よ in academic writing."}
+{"text": "私は毎朝パンを食べるますよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "食べるます is a broken verb."}
+{"text": "この店のラーメンは、とても安いないですよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "安いない is broken."}
+{"text": "田中さんは、今日は学校に来ないませんよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "来ないません is broken."}
+{"text": "地球は一つしかありませんよ、月も一つですよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Odd run of obvious announcements."}
+{"text": "あなたは今、とても悲しいですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Asserting the listener's own feeling as news."}
+{"text": "あなたは今、お腹がすいていますよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Telling listener their own state as news."}
+{"text": "あなたは今、私に会えてうれしいですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Declares listener's feelings; listener knows best."}
+{"text": "田中さんは今、私よりずっと眠いですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Speaker cannot know another's sleepiness as news."}
+{"text": "あなたの頭の中は今、私の名前でいっぱいですよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Announcing listener's thoughts to them."}
+{"text": "あなたは自分の名前が田中だと知っていますよ。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Informs listener of what they obviously know."}

@@ -1,0 +1,13 @@
+{"text":"おかげさまで、祖父が先月入院しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"おかげさまで thanks, but the news is bad."}
+{"text":"夜中にうるさかったおかげで、全然眠れなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"おかげで needs a good result; sleeplessness is bad."}
+{"text":"地震のおかげで、多くの家がこわれた。","label":"incorrect","error_type":"meaning","register":"written","note":"Gratitude phrase for a disaster; should be せいで."}
+{"text":"台風のおかげで、畑の野菜がだめになった。","label":"incorrect","error_type":"meaning","register":"casual","note":"おかげで cannot give thanks for ruined crops."}
+{"text":"不況のおかげで、多くの会社が倒産した。","label":"incorrect","error_type":"meaning","register":"written","note":"おかげで used for a harmful cause; せいで fits."}
+{"text":"事故のおかげで、父は足にけがをしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Thanks-to for an injury is wrong."}
+{"text":"私の母の姉の夫のおかげで、私の友達の弟が合格しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of possessives."}
+{"text":"呼吸をしているおかげで、毎日生きているよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd thanks for breathing."}
+{"text":"地球が丸いおかげで、私は今日学校へ行けました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd cause for going to school."}
+{"text":"太陽がのぼったおかげで、今朝は朝になったよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Tautological, nobody says this."}
+{"text":"友達が手伝ってくれたおかげで、宿題が早く終わりる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"終わりる is a broken verb form."}
+{"text":"先生のおかげで、日本語が上手なれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"上手なれる is wrong; should be 上手になれました."}
+{"text":"天気がよかったおかげで、公園で遊んで楽しいだった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"楽しいだった is broken; should be 楽しかった."}

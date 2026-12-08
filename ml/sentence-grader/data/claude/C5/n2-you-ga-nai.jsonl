@@ -1,0 +1,10 @@
+{"text":"この景色は、言葉を表しようがないほど美しい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of で for the means 言葉で表す.","source_text":"この景色は、言葉で表しようがないほど美しい。"}
+{"text":"この景色は、言葉で表しようがないほど美しいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Cannot attach だ directly after an い-adjective like 美しい.","source_text":"この景色は、言葉で表しようがないほど美しい。"}
+{"text":"犯人の顔が見ていないので、探しようがなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of transitive 見る.","source_text":"犯人の顔を見ていないので、探しようがなかった。"}
+{"text":"犯人を探したくなかったので、探しようがなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"ようがない cannot express unwillingness; it means no method exists.","source_text":"犯人の顔を見ていないので、探しようがなかった。"}
+{"text":"こんなどうしようもない愚息だけど、どうかご贔屓ください。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual だけど with formal humble 愚息 and ご贔屓ください.","source_text":"こんなどうしようもない愚息ですが、どうかご贔屓ください。"}
+{"text":"こんなに大きい程度で壊れていては、直しようがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"大きい程度で壊れる is an unnatural literal translation of broken to this degree.","source_text":"こんなに壊れていては、直しようがない。"}
+{"text":"持ち主の許可がないから、勝手に直しようがない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ようがない for lack of permission where わけにはいかない is needed.","source_text":"こんなに壊れていては、直しようがない。"}
+{"text":"お前達二人はどうしようもないばかですが、しっかりしろよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ですが with rough casual お前達, ばか, and しろよ.","source_text":"お前達二人はどうしようもないばかだな。"}
+{"text":"今日は作るのが面倒だから、料理の作りようがない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses ようがない for laziness instead of an actual lack of means.","source_text":"材料がないから、料理の作りようがない。"}
+{"text":"冷蔵庫の中に材料を持っていないから、料理の作りようがない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"冷蔵庫の中に材料を持っている is an unnatural literal translation for having ingredients inside.","source_text":"材料がないから、料理の作りようがない。"}

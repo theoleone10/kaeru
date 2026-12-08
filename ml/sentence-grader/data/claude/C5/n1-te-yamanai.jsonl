@@ -1,0 +1,12 @@
+{"text":"地元の夏祭りに住民は愛してやまない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を as the direct object particle for 愛する.","source_text":"地元の夏祭りを住民は愛してやまない。"}
+{"text":"地元の夏祭りに住民は毎年参加してやまない。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses 〜てやまない with action verb 参加する instead of a feeling verb.","source_text":"地元の夏祭りを住民は愛してやまない。"}
+{"text":"敬愛してやまない教授の講義はとても分かりやすいだった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Attaches だった to i-adjective 分かりやすい instead of conjugating to 分かりやすかった.","source_text":"敬愛してやまない教授の講義を受けた。"}
+{"text":"受験生全員の合格を心臓から祈ってやみません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Uses anatomical 心臓から instead of 心から as a literal translation.","source_text":"受験生全員の合格を祈ってやみません。"}
+{"text":"受験生全員の合格が祈ってやみません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the object of transitive verb 祈る.","source_text":"受験生全員の合格を祈ってやみません。"}
+{"text":"両社の新たな連携を少しだけ期待してやみません。","label":"incorrect","error_type":"meaning","register":"polite","note":"少しだけ contradicts the deep, ceaseless feeling expressed by 〜てやみません.","source_text":"両社の新たな連携を期待してやみません。"}
+{"text":"両社の新たな連携が成功すると思えてやみません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 〜てやみません with 思える where lookalike 〜てなりません is required.","source_text":"両社の新たな連携を期待してやみません。"}
+{"text":"特効薬の開発が遅れて困ってやみません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 〜てやみません with 困る where 〜てなりません or 〜てたまらない is needed.","source_text":"特効薬の早期開発を望んでやみません。"}
+{"text":"病気を殺す特効薬の早期開発を望んでやみません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation 病気を殺す; natives say 病気を治す.","source_text":"特効薬の早期開発を望んでやみません。"}
+{"text":"改装を終えた劇場の再開をめっちゃ待ち望んでやみません。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual slang めっちゃ with formal polite expression 待ち望んでやみません.","source_text":"改装を終えた劇場の再開を待ち望んでやみません。"}
+{"text":"改装を終えたの劇場の再開を待ち望んでやみません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Inserts ungrammatical の between modifying verb 終えた and noun 劇場.","source_text":"改装を終えた劇場の再開を待ち望んでやみません。"}
+{"text":"敬愛してやまない教授の講義を受けましたが、来週も絶対に行くぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal 敬愛してやまない and polite 受けました with rough casual ぜ.","source_text":"敬愛してやまない教授の講義を受けた。"}

@@ -1,0 +1,13 @@
+{"text":"明日の天気は、たぶん晴れに違いない。","label":"incorrect","error_type":"meaning","register":"casual","note":"たぶん clashes with a confident conclusion."}
+{"text":"私の誕生日は五月に違いありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Own known fact is not an inference."}
+{"text":"私は今朝、六時に起きたに違いない。","label":"incorrect","error_type":"meaning","register":"casual","note":"You know your own action; no inference."}
+{"text":"彼は来ないかもしれないに違いない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Hedge contradicts certainty."}
+{"text":"目の前に富士山が見えるに違いない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Direct perception needs no inference."}
+{"text":"私は今、とてもお腹がすいているに違いありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Own feeling is not a deduction."}
+{"text":"私の兄の友達の犬が、隣の家の前で寝ているに違いない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Needless chain of possessives."}
+{"text":"あの人は人間に違いない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Odd: no one doubts it."}
+{"text":"今日は水曜日ですから、昨日は火曜日だったに違いありません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd, stiff deduction."}
+{"text":"このリンゴは赤いから、赤い色に違いない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Circular, nobody says this."}
+{"text":"電気が付いているから、彼は家へいるに違いない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"へいる: wrong particle for いる."}
+{"text":"あんなに頑張りたから、きっと合格するに違いない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"頑張りた is a broken form."}
+{"text":"雪のせいで、電車が遅れるいるに違いありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"遅れるいる is a broken form."}

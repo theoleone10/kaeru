@@ -1,0 +1,13 @@
+{"text": "心配するな、きっと失敗するさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reassurance contradicts predicting failure."}
+{"text": "簡単さ、この問題は誰にも解けないさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Easy contradicts nobody can solve."}
+{"text": "大丈夫さ、私はとても怖いさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reassurance contradicts being scared."}
+{"text": "平気さ、足が痛くて歩けないさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Fine contradicts unable to walk."}
+{"text": "大丈夫さ、火事で家が全部燃えたさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Offhand reassurance clashes with a disaster."}
+{"text": "だれでも失敗するさ、私は一度も失敗したことがないさ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Everyone fails vs never failed."}
+{"text": "一たす一は二さ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Offhand さ for trivial math is odd."}
+{"text": "私の犬は犬さ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Pointless tautology."}
+{"text": "今、私は呼吸をしているさ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd thing to say."}
+{"text": "私は人間さ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Odd statement."}
+{"text": "失敗してもいいさ、また頑張るます。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "頑張るます is a broken polite form."}
+{"text": "大丈夫さ、その本は私が読むしました。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "読むしました is a broken past."}
+{"text": "気にするな、誰でもまちがえるさ、私も昨日ひどいミスをしるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しるた is a broken past of する."}

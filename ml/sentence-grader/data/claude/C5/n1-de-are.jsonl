@@ -1,0 +1,10 @@
+{"text":"病気であろうと健康であろうと、あの子はいつも超元気じゃん。","label":"incorrect","error_type":"register","register":"casual","note":"Formal であろうと clashes with casual slang 超元気じゃん.","source_text":"病気であろうと健康であろうと、彼女はいつも快活だ。"}
+{"text":"何をするのであれ、必ず自分の力にやり遂げなさい。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for means in 自分の力で.","source_text":"何をするのであれ、必ずやり遂げなさい。"}
+{"text":"何をするのであれ、必ずやり遂げるなさい。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"なさい must attach to verb stem やり遂げ, not dictionary form やり遂げる.","source_text":"何をするのであれ、必ずやり遂げなさい。"}
+{"text":"この本を書いたのが誰であろうとも、絶対に山田先生に違いない。","label":"incorrect","error_type":"meaning","register":"written","note":"誰であろうとも means whoever it is, contradicting the fixed conclusion 山田先生に違いない.","source_text":"この本を書いたのが誰であろうとも、その人はとても利口だ。"}
+{"text":"どうであろうと、君はそれをしなくてはいけないだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Copula だ cannot attach directly to the i-adjective いけない.","source_text":"どうであろうと、君はそれをしなくてはいけない。"}
+{"text":"病気であろうと健康であろうと、彼女はいつも笑顔を顔の上に置いている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal 笑顔を顔の上に置いている is unnatural; natives say 笑顔を絶やさない.","source_text":"病気であろうと健康であろうと、彼女はいつも快活だ。"}
+{"text":"我々は、誰であろうとテロ活動を携わるものに寛容でいるつもりはない。","label":"incorrect","error_type":"particle","register":"written","note":"Intransitive 携わる requires the particle に, not を.","source_text":"我々は、誰であろうとテロ活動に携わるものに寛容でいるつもりはない。"}
+{"text":"我々は、誰であろうとテロ活動に携わるものに寛容でいるつもりはないんだよね。","label":"incorrect","error_type":"register","register":"written","note":"Formal 我々は and 誰であろうと clash with casual ending んだよね.","source_text":"我々は、誰であろうとテロ活動に携わるものに寛容でいるつもりはない。"}
+{"text":"この本を書いたのが一流の学者であろうとも、その人はとても利口に違いない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses concessive であろうとも where conditional であれば is needed.","source_text":"この本を書いたのが誰であろうとも、その人はとても利口だ。"}
+{"text":"どうであろうと、君はそれを実行することを行わなくてはいけない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Redundant phrasing 実行することを行う is unnatural; natives say 実行する.","source_text":"どうであろうと、君はそれをしなくてはいけない。"}

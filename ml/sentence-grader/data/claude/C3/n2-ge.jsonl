@@ -1,0 +1,13 @@
+{"text":"私は今、とても嬉しげです。","label":"incorrect","error_type":"meaning","register":"polite","note":"げ describes others' looks, not the speaker's own feeling."}
+{"text":"僕は明日の試験が不安げで、眠れない。","label":"incorrect","error_type":"meaning","register":"casual","note":"げ cannot describe one's own feeling."}
+{"text":"私は今、ひどく悲しげだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"げ is for how others look, not oneself."}
+{"text":"今朝の私は、とても楽しげでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"げ is not used for the speaker's own feelings."}
+{"text":"私は少し眠たげで、あくびが止まらない。","label":"incorrect","error_type":"meaning","register":"casual","note":"げ shows outward appearance of others, not self."}
+{"text":"私は一人で、寂しげな気持ちになった。","label":"incorrect","error_type":"meaning","register":"written","note":"げ does not describe the speaker's inner feeling."}
+{"text":"駅の自動販売機が、寂しげに電気を使っていた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd: vending machine looking lonely while using power."}
+{"text":"彼は楽しげに、歯医者で歯を抜かれていました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical but absurd happy look during extraction."}
+{"text":"ネクタイが不安げに首の周りを巻いていた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Personifying a necktie as anxious is odd."}
+{"text":"教室の時計は不安げに、午後三時を指していた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Clock looking anxious is odd."}
+{"text":"少年は寂しげな顔をして、公園にいますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いますた is a broken form."}
+{"text":"母は心配げに窓の外を見るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見るました is a broken ます form."}
+{"text":"老人は悲しげに空を見るた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見るた is a broken past form."}

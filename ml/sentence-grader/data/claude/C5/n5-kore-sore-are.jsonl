@@ -1,0 +1,18 @@
+{"text":"それ以降、町を大きく変わった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of は or が with the intransitive verb 変わる.","source_text":"それ以降、町は大きく変わった。"}
+{"text":"それ以降、町は大きい変わった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses dictionary form 大きい instead of adverbial 大きく before 変わった.","source_text":"それ以降、町は大きく変わった。"}
+{"text":"申し訳ありませんが、それは聞き捨てならんな。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal 申し訳ありませんが with rough casual 聞き捨てならんな.","source_text":"それは聞き捨てならんな。"}
+{"text":"君がそれを書くのは正しいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches copula だ directly to the い-adjective 正しい.","source_text":"君がそれを書くのは正しい。"}
+{"text":"君がそれを書くのを正しい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses object marker を instead of は or が before 正しい.","source_text":"君がそれを書くのは正しい。"}
+{"text":"彼は70歳を越えていますが、それでも活動的だ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 越えています in the first clause with plain だ at the end.","source_text":"彼は70歳を越えているが、それでも活動的だ。"}
+{"text":"彼は70歳に越えているが、それでも活動的だ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with the verb 越える.","source_text":"彼は70歳を越えているが、それでも活動的だ。"}
+{"text":"それは仕方ないだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches copula だ directly to ない, which conjugates like an い-adjective.","source_text":"それは仕方ない。"}
+{"text":"君は知らないと思うけど、あれ、興味深かったね？","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses あれ despite explicitly stating the listener does not know the referent.","source_text":"あれ、興味深かったね？"}
+{"text":"あれ、私の興味を深くしたね？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 私の興味を深くした is unnatural; natives say 興味深かった.","source_text":"あれ、興味深かったね？"}
+{"text":"この二つのコンピューターのうち、どれがいいですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses どれ to choose between two items where どちら is required.","source_text":"このコンピューターは品質ではどれにも劣らない。"}
+{"text":"この選手はチームの中でどれにも劣らない。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses どれ for people on a team; どれ refers only to things.","source_text":"このコンピューターは品質ではどれにも劣らない。"}
+{"text":"それの意味が分かりないんだけど。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Conjugates godan verb 分かる as ichidan 分かりない instead of 分からない.","source_text":"それの意味が分からないんだけど。"}
+{"text":"それの言葉の意味が分からないんだけど。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses それの before 言葉 where prenominal その is required.","source_text":"それの意味が分からないんだけど。"}
+{"text":"彼は間違いなくそれを払うことをしています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 払うことをしています is awkward where natives say 払っています.","source_text":"彼は間違いなくそれを払っています。"}
+{"text":"彼は間違いなくそれを払いています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"払いています uses an invalid て-form of 払う; should be 払っています.","source_text":"彼は間違いなくそれを払っています。"}
+{"text":"これ好きなのは俺だけですが、変だろ？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual だろ in one sentence.","source_text":"これ好きなの俺だけだろうなあ。"}
+{"text":"これ好きなの俺にだけだろうなあ。","label":"incorrect","error_type":"particle","register":"casual","note":"Incorrectly inserts particle に in 俺にだけ; should be 俺だけ.","source_text":"これ好きなの俺だけだろうなあ。"}

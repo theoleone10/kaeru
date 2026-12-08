@@ -1,0 +1,20 @@
+{"text":"トムはメアリーが部屋に入った音を聞こえなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 聞こえる.","source_text":"トムはメアリーが部屋に入った音が聞こえなかった。"}
+{"text":"トムはメアリーが部屋に入った音が聞こえませんだった。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"聞こえませんだった is invalid past polite negative; should be 聞こえませんでした.","source_text":"トムはメアリーが部屋に入った音が聞こえなかった。"}
+{"text":"火事の時にはこの出口を使いてください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"使いて is an invalid て-form of 使う; should be 使って.","source_text":"火事の時にはこの出口を使ってください。"}
+{"text":"火事の時にはこの出口を使いますが、エレベーターは使うなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 使いますが with rough casual prohibition 使うなよ.","source_text":"火事の時にはこの出口を使ってください。"}
+{"text":"われわれがその問題を論じるには、3時間はめっちゃ短いよ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal われわれ and 論じる with casual slang めっちゃ短いよ.","source_text":"われわれがその問題を論じるには、3時間は短すぎます。"}
+{"text":"われわれがその問題に論じるには、3時間は短すぎます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 論じる.","source_text":"われわれがその問題を論じるには、3時間は短すぎます。"}
+{"text":"食料は十分に供給されるている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Attaches ている to dictionary form 供給される instead of て-form 供給されて.","source_text":"食料は十分に供給されている。"}
+{"text":"食料は十分に供給されていますが、水は足りねえよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 供給されていますが with rough casual slang 足りねえよ.","source_text":"食料は十分に供給されている。"}
+{"text":"今日家に早く帰ることをできるか？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with できる in ことができる.","source_text":"今日家に早く帰ることができるか？"}
+{"text":"今日家に早く帰る能力があるか？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 能力がある sounds absurd for asking about going home early.","source_text":"今日家に早く帰ることができるか？"}
+{"text":"今朝は寝坊したから、あんなに早く起きなければよかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts 寝坊した by expressing regret over waking up so early.","source_text":"あんなに早く起きなければよかった。"}
+{"text":"あんなに早く起きないばよかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"起きないば is an invalid negative conditional; should be 起きなければ.","source_text":"あんなに早く起きなければよかった。"}
+{"text":"隣に越してきたおばあさんへ会いました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses directional へ instead of target-person に with 会う.","source_text":"おばあさんが隣に越してきた。"}
+{"text":"おばあさんが隣に越したきた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses past form 越した instead of て-form 越して before きた.","source_text":"おばあさんが隣に越してきた。"}
+{"text":"今度の旅行で知り合いになった人をまた会いたい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the target person of 会う.","source_text":"今度の旅行で私たちはかなりの知り合いになった。"}
+{"text":"高給をとっていたのに、彼は安楽に暮らすことができた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses concessive のに instead of causal ので for an expected result.","source_text":"高給をとっていたので、彼は安楽に暮らすことができた。"}
+{"text":"高いお金をもらっていたので、彼は安楽に暮らすことができた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"高いお金 is an unnatural collocation; should be 高い給料 or たくさんのお金.","source_text":"高給をとっていたので、彼は安楽に暮らすことができた。"}
+{"text":"彼は胸の傷をもとに1週間後になくなった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses をもとに (based on) instead of がもとで (caused by).","source_text":"彼は胸の傷がもとで1週間後になくなった。"}
+{"text":"彼は胸の傷がもとで1週間後になくなりた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"なくなりた is an invalid past form of なくなる; should be なくなった.","source_text":"彼は胸の傷がもとで1週間後になくなった。"}
+{"text":"今度の旅行で私たちはかなりの知り合いになりましたが、マジ楽しかったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なりましたが with rough casual slang マジ楽しかったぜ.","source_text":"今度の旅行で私たちはかなりの知り合いになった。"}

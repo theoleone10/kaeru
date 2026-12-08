@@ -1,0 +1,10 @@
+{"text":"ここに働いてたんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of working.","source_text":"ここで働いてたんだ。"}
+{"text":"今は別の会社で働いていますが、前はここで働いてたんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 働いています with casual 働いてたんだ in one sentence.","source_text":"ここで働いてたんだ。"}
+{"text":"毎日、何かしら新しいことが学ぼうとしてるんだよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 学ぶ.","source_text":"毎日、何かしら新しいことを学ぼうとしてるんだよ。"}
+{"text":"毎日、何かしら新しいなことを学ぼうとしてるんだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"新しい is an い-adjective and cannot take な before a noun.","source_text":"毎日、何かしら新しいことを学ぼうとしてるんだよ。"}
+{"text":"お客様、この部屋の家賃は週50ドルだ。","label":"incorrect","error_type":"register","register":"polite","note":"Uses blunt casual だ to a customer where です is required.","source_text":"この部屋の家賃は週50ドルだ。"}
+{"text":"来月から、この部屋の家賃は週50ドルだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses past だった with future time 来月から instead of だ.","source_text":"この部屋の家賃は週50ドルだ。"}
+{"text":"部屋の中にテレビじゃないよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses copula じゃない instead of existential ない for absence.","source_text":"それはテレビだよ。"}
+{"text":"それは一つのテレビだよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal translation of 'a TV'; natives simply say それはテレビだよ.","source_text":"それはテレビだよ。"}
+{"text":"いったいこの建物はいつに建設されたのだろう。","label":"incorrect","error_type":"particle","register":"written","note":"Adds に after いつ, which cannot take the particle に.","source_text":"いったいこの建物はいつ建設されたのだろう。"}
+{"text":"いったいこの建物はいつ建設されるたのだろう。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"建設されるた is an invalid past form; should be 建設された.","source_text":"いったいこの建物はいつ建設されたのだろう。"}

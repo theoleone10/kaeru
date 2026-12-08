@@ -1,0 +1,13 @@
+{"text": "この部屋は広い上に、とても不便だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "上に stacks same-direction points; good plus bad is wrong."}
+{"text": "雨が降っている上に、気持ちのいい天気だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rain plus pleasant weather pulls opposite ways; 上に fails."}
+{"text": "契約書を読む上で、サインしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Needs た上で for 'after reading'; 読む上で means 'in reading'."}
+{"text": "彼は頭がいい上に、成績が悪い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Smart plus bad grades is a contrast, not stacking."}
+{"text": "引き受けた上は、やめてもかまわない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "上は means 'now that', so quitting contradicts it."}
+{"text": "先生に相談した上で、相談せずに決めました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "After consulting contradicts deciding without consulting."}
+{"text": "靴を履いた上で、家に入ってください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but backwards; nobody asks this."}
+{"text": "歯をみがく上で、大切なのは歯ブラシを持つことです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but states something absurdly obvious."}
+{"text": "朝ご飯を食べた上で、ご飯を食べました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical but pointlessly redundant."}
+{"text": "彼は人間である上に、二本の足で歩く。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical but absurdly obvious as an added point."}
+{"text": "部屋が広い上に、駅から近いでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "近いでした is wrong; need 近かったです."}
+{"text": "新しい会社に働く上で、大切なことは何ですか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "に働く is wrong; place of work takes で."}
+{"text": "契約書をよく読んだ上で、署名するてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "署名するて is a broken te-form."}

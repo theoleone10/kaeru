@@ -1,0 +1,13 @@
+{"text":"昨日は朝六時に起きなきゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"先週、レポートを出さなくちゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"子どもの時、毎朝ラジオ体操をしなくちゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"図書館では大声を出さなきゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"ここは禁煙だから、たばこを吸わなきゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"去年は毎日走らなきゃ。","label":"incorrect","error_type":"meaning","register":"casual","note":"なくちゃ means have to; it does not fit a past time or a ban."}
+{"text":"私は私の母の妹の犬の散歩に行かなくちゃ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"息を吸わなきゃ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"太陽が昇らなきゃ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"歩くために足を動かさなきゃ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but absurd or needlessly chained."}
+{"text":"友達を会いに行かなきゃ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken particle or form elsewhere; target is fine."}
+{"text":"もうバスが来るた、急がなきゃ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken particle or form elsewhere; target is fine."}
+{"text":"明日は朝早い起きなきゃ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Broken particle or form elsewhere; target is fine."}

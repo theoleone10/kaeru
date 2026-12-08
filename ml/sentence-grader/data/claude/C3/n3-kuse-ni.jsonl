@@ -1,0 +1,42 @@
+{"text":"彼は頭がいいくせに、毎回テストで百点を取る。","label":"incorrect","error_type":"meaning","register":"casual","note":"No contrast: smart people scoring high is expected."}
+{"text":"先生はやさしいくせに、いつも生徒を助けてくれる。","label":"incorrect","error_type":"meaning","register":"casual","note":"No contrast and no blame; it's praise."}
+{"text":"彼女は忙しいくせに、パーティーに来られなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Busy then absent is expected, not blameworthy."}
+{"text":"父は医者のくせに、病院で人の病気を治している。","label":"incorrect","error_type":"meaning","register":"casual","note":"Doctor treating patients is not a contrast."}
+{"text":"友達は泳げるくせに、プールで上手に泳いだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Swimming well is no contrast."}
+{"text":"昨日は遅れたくせに、本当にすみませんでした。","label":"incorrect","error_type":"meaning","register":"casual","note":"くせに can't be used about yourself in an apology."}
+{"text":"私の姉の友人の妹の猫のくせに、魚を食べない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of possessives."}
+{"text":"猫のくせに、毎朝ネクタイをして会社へ通っている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd situation built from a template."}
+{"text":"机のくせに、うるさいことを言うな。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Nobody scolds a desk like this."}
+{"text":"雨のくせに、傘をさして歩いている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd subject for blame."}
+{"text":"宿題をやってないくせに、遊びに行きたいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"行きたいだ is wrong; target fine."}
+{"text":"食べたくせに、食べるないと言い張る。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"食べるない is a broken negative; target fine."}
+{"text":"貯金がないくせに、高い車を買ってした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買ってした is broken; target fine."}
+{"text":"太っているくせに、毎晩ラーメンを食べている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"金持ちのくせに、ケチな人だ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"本当は好きなくせに、嫌いだと言う。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"新人のくせに、部長みたいに話すね。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"ダイエット中のくせに、ケーキを三つも食べた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"自分は遅刻するくせに、人には厳しい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"何も知らないくせに、勝手なことを言うな。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"掃除が嫌いなくせに、部屋が汚いと文句を言う。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"歌が下手なくせに、カラオケでは一番うるさい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"病気のくせに、無理して学校に来たの？","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"兄は料理ができないくせに、味にうるさい。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"大人のくせに、嘘ばかりついている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"運動しないくせに、疲れたとすぐ言う。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"持っているくせに、貸してくれなかった。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"彼は来られるくせに、行かないと言った。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"臆病なくせに、強がっているよ。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"下手なくせして、えらそうに教えないで。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"親友のくせに、誕生日を忘れたの？","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"一度も行ったことがないくせに、よく語るね。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"自分が悪いくせに、謝らないなんて。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"眠いくせに、まだ起きていると言い張る。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"先輩のくせに、後輩に仕事を押しつけた。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"泳げないくせに、海へ行きたがる。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"働かないくせに、給料が低いと怒っている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"猫が苦手なくせに、猫の写真ばかり見ている。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"心配しているくせして、何も言わないんだね。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"学生のくせに、毎晩遅くまで遊んでいる。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"暇なくせに、忙しいふりをするな。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}
+{"text":"約束したくせに、全然来なかったじゃない。","label":"correct","error_type":null,"register":"casual","note":"Natural use of the point as the card describes."}

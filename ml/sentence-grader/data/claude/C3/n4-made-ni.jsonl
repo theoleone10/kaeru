@@ -1,0 +1,13 @@
+{"text": "夜十時までに、ずっとここで待っています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Continuing action needs まで, not までに."}
+{"text": "三時までに、毎日走り続けます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Ongoing action up to a time needs まで."}
+{"text": "夏休みまでに、ずっと実家にいます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Staying continuously needs まで."}
+{"text": "金曜日までに、ここに座っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Continuous state needs まで, not a deadline."}
+{"text": "母が帰るまでに、ずっとテレビを見ていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Continuous action up to a time needs まで."}
+{"text": "五時までに、私は店で働きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Working continuously until five needs まで."}
+{"text": "来週までに、月へ旅行に行ってください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd deadline request."}
+{"text": "明日の朝までに、地球を三周してください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd request with a deadline."}
+{"text": "今日の夜までに、世界中の海を泳いでください。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Impossible, absurd deadline."}
+{"text": "昼ご飯までに、百冊の本を読んでおく。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Absurd deadline for reading a hundred books."}
+{"text": "七時までに、駅を着きます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "着く takes に, not を."}
+{"text": "夏が来るまでに、五キロ痩せるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "痩せるない is a broken negative."}
+{"text": "三時までに、図書館に本を返すて来ます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "返すて is a broken て form."}

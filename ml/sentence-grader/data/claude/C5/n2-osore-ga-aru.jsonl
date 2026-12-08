@@ -1,0 +1,12 @@
+{"text":"明日はいい天気になる恐れがある。","label":"incorrect","error_type":"meaning","register":"written","note":"恐れがある only describes undesirable risks, not pleasant weather.","source_text":"雨が降る恐れがある。"}
+{"text":"ねえ、今日は雨が降る恐れがあるから、傘持っていきなよ。","label":"incorrect","error_type":"register","register":"casual","note":"Formal written 恐れがある clashes with casual chat; use かもしれない.","source_text":"雨が降る恐れがある。"}
+{"text":"この翻訳は誤解に招く恐れがあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を; the expression is 誤解を招く.","source_text":"この翻訳は誤解を招く恐れがあります。"}
+{"text":"この翻訳は高い評価を得る恐れがあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"恐れがあります cannot be used for positive outcomes like high praise.","source_text":"この翻訳は誤解を招く恐れがあります。"}
+{"text":"大雪によると、飛行機が欠航するおそれがあります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses によると (according to) instead of により (due to) for cause.","source_text":"大雪により、飛行機が欠航するおそれがあります。"}
+{"text":"大きい雪により、飛行機が休むおそれがあります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal phrasing; natives say 大雪 and 飛行機が欠航する.","source_text":"大雪により、飛行機が欠航するおそれがあります。"}
+{"text":"薬を飲む過ぎると、体に害が出るおそれがあります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"飲む過ぎる is ungrammatical; 過ぎる requires the stem 飲み過ぎる.","source_text":"薬を飲み過ぎると、体に害が出るおそれがあります。"}
+{"text":"薬を飲み過ぎると、体に害を出るおそれがあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with intransitive verb 出る.","source_text":"薬を飲み過ぎると、体に害が出るおそれがあります。"}
+{"text":"津波のおそれがありますので、高い所へ逃げろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ありますので with rough casual imperative 逃げろ.","source_text":"津波のおそれがあるため、高い所へ逃げてください。"}
+{"text":"津波のおそれがあるおかげで、高い所へ逃げてください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses おかげで (thanks to) for a tsunami risk instead of ため.","source_text":"津波のおそれがあるため、高い所へ逃げてください。"}
+{"text":"これは航空会社のビジネスを死なせる恐れがありました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal wording ビジネスを死なせる; natives say 倒産させる.","source_text":"これは航空会社を倒産させる恐れがありました。"}
+{"text":"これは大きいな航空会社を倒産させる恐れがありました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"大きいな is ungrammatical; use 大きい or 大きな before a noun.","source_text":"これは航空会社を倒産させる恐れがありました。"}

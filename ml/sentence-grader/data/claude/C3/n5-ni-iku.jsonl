@@ -1,0 +1,13 @@
+{"text": "家で寝に、学校へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Sleeping at home is not a purpose for going to school."}
+{"text": "公園へ空を飛びに行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "People cannot fly; purpose does not fit."}
+{"text": "明日、ここへ昨日の映画を見に来ます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Tomorrow conflicts with yesterday's movie."}
+{"text": "私は今、東京に住んでいますから、東京へ住みに行きます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Already living there contradicts going to live."}
+{"text": "これから、ご飯を食べに行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "From now conflicts with past tense."}
+{"text": "宿題がないので、宿題を出しに学校へ行きました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "No homework contradicts going to hand it in."}
+{"text": "私は水を体に入れに、台所へ行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Natives say 水を飲みに."}
+{"text": "兄の友だちの先生の犬を見に行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd possessive chain."}
+{"text": "私は昨日、まばたきをしに学校へ行きました。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd purpose."}
+{"text": "私は毎朝、歩きに、歩いて学校へ行きます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant, odd purpose."}
+{"text": "昨日、友だちと映画を見に行きて、ポップコーンを食べました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行きて is not a て form."}
+{"text": "本を借りに図書館へ行きましたが、本屋は休むでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "休むでした is a broken past."}
+{"text": "昼ご飯を食べに、レストランへ行くました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行くました is a broken polite past."}

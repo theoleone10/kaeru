@@ -1,0 +1,13 @@
+{"text":"学校に着いてから、家を出ました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Order reversed: leaving comes first."}
+{"text":"結婚してから、プロポーズしました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Proposal must come before marriage."}
+{"text":"卒業してから、入学しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Enrolling comes before graduating."}
+{"text":"寝てから、ベッドに入りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Order reversed: bed comes before sleep."}
+{"text":"映画が終わってから、映画館に入りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Order reversed: entering comes first."}
+{"text":"手を拭いてから、手を洗いました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Order reversed: washing comes before wiping."}
+{"text":"朝、私は右足を上げてから、左足を上げてから、ご飯を食べます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd chain of tiny steps."}
+{"text":"私は瞬きをしてから、ドアを開けました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Nobody mentions blinking as a step."}
+{"text":"毎日、息を吸ってから、息を吐いてから、学校へ行く。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Absurd chain of steps."}
+{"text":"日本語を勉強してから、日本語の勉強をします。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant, same action twice."}
+{"text":"宿題をしてから、友達で遊びます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Wrong particle: 友達と, not で."}
+{"text":"朝ご飯を食べてから、学校へ行くます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行くます is a broken ending."}
+{"text":"お風呂に入ってから、早いく寝ました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"早いく is a broken adverb."}

@@ -1,0 +1,13 @@
+{"text": "高いことに、この店のラーメンは有名だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "高い is not an emotion word; ことに needs a feeling."}
+{"text": "うれしいことに、財布を落としてしまった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Delight does not fit a bad event."}
+{"text": "驚いたことに、予想どおり彼は優勝した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Surprise clashes with an expected outcome."}
+{"text": "幸いなことに、地震で家が全部壊れた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "幸い (fortunately) does not fit total destruction."}
+{"text": "困ったことに、友達が手伝ってくれて、仕事が早く終わった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A troubled feeling does not fit a happy result."}
+{"text": "大きいことに、この町には新しい駅がある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "大きい is not a feeling word."}
+{"text": "うれしいことに、母の妹の友達の猫が元気だった。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Chain of possessives; nobody would say this."}
+{"text": "驚いたことに、朝起きたら朝になっていた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Absurd thing to be surprised about."}
+{"text": "残念なことに、毎日夜になると暗くなります。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Absurd regret over something obvious."}
+{"text": "困ったことに、私は昨日、息をして過ごした。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Nobody is troubled by breathing."}
+{"text": "残念なことに、雨で試合が中止になりした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "なりした is a broken verb form."}
+{"text": "驚いたことに、彼は日本語を話せるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "話せるない is a broken negative."}
+{"text": "うれしいことに、友達が私にプレゼントをくれるました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "くれるました is a broken polite form."}

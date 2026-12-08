@@ -1,0 +1,84 @@
+{"text":"池に入るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"ここで火を使うべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"展示品に触れるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"廊下を走るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"本堂で写真を撮るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"川にごみを捨てるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"関係者以外は立ち入るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"勝って驕るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"敵を侮るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"授業中に騒ぐべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"館内で煙草を吸うべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"この門を開けるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"教室で飲食すべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"試験中、他人の答案を見るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"神聖な森の木を切るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"夜遅く大声で歌うべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"安易に人を信じるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"約束を忘れるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼はチームに欠くべからざる存在だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"許すべからざる行為が行われた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"それは法の許すべからざる犯罪だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"国民の侵すべからざる権利を守る。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"信念は譲るべからざる宝だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は越えるべからざる一線を越えた。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"母の愛は、私に欠くべからざる支えだった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"それは見過ごすべからざる問題だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"疑うべからざる事実が明らかになった。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"軽んずべからざる力を秘めている。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"彼は忘るべからざる恩人だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"学問に励む者、怠るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"人の悪口を言うべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"食べ物を粗末にすべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"約束の時間に遅れるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"子どもだけで海に入るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"この先、車で進むべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"夜間、門を叩くべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"私物を持ち込むべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"他人の畑に入るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"道場では礼を失うべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"師の教えに背くべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"酒を飲んで運転すべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"親のすねをかじるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"健康は幸福に欠くべからざる条件だ。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"負けて腐るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"神社の木を折るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"墓の前で騒ぐべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"昨日、私は公園で走るべからず。","label":"incorrect","error_type":"meaning","register":"written","note":"べからず is a prohibition, not a past report."}
+{"text":"今夜は一緒に映画を見るべからず。","label":"incorrect","error_type":"meaning","register":"polite","note":"べからず cannot be an invitation."}
+{"text":"みんなで一緒に歌うべからずね。","label":"incorrect","error_type":"meaning","register":"casual","note":"べからず cannot suggest an action."}
+{"text":"天気予報では、明日は雨が降るべからずです。","label":"incorrect","error_type":"meaning","register":"written","note":"べからず is not a prediction."}
+{"text":"それは許すべからざる素晴らしい結果だった。","label":"incorrect","error_type":"meaning","register":"written","note":"許すべからざる means unforgivable; clashes with praise."}
+{"text":"欠くべからざる邪魔なものを、彼は捨てた。","label":"incorrect","error_type":"meaning","register":"written","note":"欠くべからざる means indispensable, not for a nuisance."}
+{"text":"ここでおならをするべからず。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical but silly for this stern sign form."}
+{"text":"パンにジャムを塗りすぎるべからず。","label":"incorrect","error_type":"unnatural","register":"written","note":"Stern classical ban for a trivial matter."}
+{"text":"今日の昼ご飯にはカレーを食べるべからず。","label":"incorrect","error_type":"unnatural","register":"written","note":"Absurd use of a solemn prohibition."}
+{"text":"友達の家で靴下を脱ぐべからず。","label":"incorrect","error_type":"unnatural","register":"written","note":"Odd stiff prohibition in a casual setting."}
+{"text":"本堂に入るべからず、靴を脱ぐして下さい。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"脱ぐして is a broken verb form."}
+{"text":"大声で歌うべからず、静かにしたいる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"したいる is a broken form."}
+{"text":"欠くべからざる存在だ、彼は有名ありました。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"有名ありました is broken."}
+{"text":"人に迷惑をかけるべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text":"師を敬うことを怠るべからず。","label":"correct","error_type":null,"register":"written","note":"Natural use of the point."}
+{"text": "安全のため、必ずシートベルトを締めるべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "べからず forbids fastening seatbelts, contradicting the safety goal."}
+{"text": "薬を飲めば、熱はすぐ下がるべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "べからず is a prohibition, not an expected result of medicine."}
+{"text": "自由に入室してよいので、遠慮なく入るべからず。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Contradicts permission to enter freely; べからず forbids entry."}
+{"text": "それは動かすべからざる噂であり、全く信用できない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "動かすべからざる means irrefutable, contradicting an untrustworthy rumor."}
+{"text": "見過ごすべからざる問題なので、気にせず放置した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "見過ごすべからざる means unignorable, clashing with ignoring it."}
+{"text": "彼は侮るべからざる相手なので、全く警戒していない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "侮るべからざる means formidable, contradicting not being on guard."}
+{"text": "私の姉の夫の弟の部屋に勝手に入るべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Needless possessive chain makes this solemn rule absurd."}
+{"text": "お風呂でアヒルのおもちゃを浮かべるべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Solemn classical ban is absurd for a bath toy."}
+{"text": "靴ひもを左足から先に結ぶべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Stern classical prohibition is absurd for tying shoelaces."}
+{"text": "自分の目を開いたまま天井の白い色を見るべからず。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Grammatical, but needlessly wordy and absurdly contrived."}
+{"text": "危険な崖に近づくべからず、絶対に登りてはいけない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "登りて is a broken て-form; 近づくべからず is fine."}
+{"text": "この規約は破るべからざる決まりで、とても厳しくかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "厳しくかった is a broken past adjective; target is fine."}
+{"text": "信頼は組織に欠くべからざる要素で、大切にしるべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "大切にしる is a broken する conjugation; target is fine."}
+{"text": "園内の動物に餌を与えるべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Stern sign rule forbidding feeding animals."}
+{"text": "人を見かけで判断すべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Classical maxim using すべからず for する-verb."}
+{"text": "この前に自転車を置くべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Traditional sign prohibiting leaving bicycles here."}
+{"text": "他言すべからずと厳しく命じられた。", "label": "correct", "error_type": null, "register": "written", "note": "Idiomatic prohibition on telling secrets, using すべからず."}
+{"text": "許可なく山菜を採るべからず。", "label": "correct", "error_type": null, "register": "written", "note": "Stern sign prohibiting foraging without permission."}
+{"text": "電気は現代生活に欠くべからざるものです。", "label": "correct", "error_type": null, "register": "polite", "note": "べからざる + noun meaning indispensable in polite formal style."}
+{"text": "彼は動かすべからざる証拠を突きつけた。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for irrefutable evidence."}
+{"text": "これは決して曲げるべからざる原則だ。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for an unbending principle."}
+{"text": "個人の尊厳は奪うべからざるものです。", "label": "correct", "error_type": null, "register": "polite", "note": "べからざる + noun meaning inviolable, in polite formal style."}
+{"text": "ここは汚すべからざる聖地である。", "label": "correct", "error_type": null, "register": "written", "note": "べからざる + noun for sacred ground not to be defiled."}

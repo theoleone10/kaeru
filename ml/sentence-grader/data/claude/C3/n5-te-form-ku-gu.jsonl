@@ -1,0 +1,13 @@
+{"text":"手紙を書いて、何も書きませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Wrote a letter yet wrote nothing."}
+{"text":"川で泳いで、一度も水に入りませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Swam yet never entered the water."}
+{"text":"音楽を聞いて、一曲も聞きませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Listened to music yet heard no song."}
+{"text":"駅まで歩いて、ずっと家にいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Walked to the station yet stayed home."}
+{"text":"靴を脱いで、靴のまま部屋に入りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Took shoes off yet entered with shoes on."}
+{"text":"先生の話を聞いて、先生は何も話しませんでした。","label":"incorrect","error_type":"meaning","register":"polite","note":"Listened to the talk yet teacher said nothing."}
+{"text":"毎日、書いて、書いて、書いて、書いて、聞いて、寝ます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Needless chain of the same verb."}
+{"text":"川の水を聞いて、音楽を泳いで、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Verbs do not fit objects; absurd."}
+{"text":"鳥は空を歩いて、魚は道を泳いで、寝ました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Absurd reversal of where animals move."}
+{"text":"私は靴を脱いで、脱いで、脱いで、泳ぎました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Pointless repetition of taking shoes off."}
+{"text":"日記を書いて、すぐ寝ませんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"寝ませんです is a broken ending."}
+{"text":"弟は毎朝川で泳いで、学校へ行きますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"行きますた is a broken ending; 泳いで is fine."}
+{"text":"昨日、手紙を書いて、友だちに送るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"送るました is a broken verb form."}

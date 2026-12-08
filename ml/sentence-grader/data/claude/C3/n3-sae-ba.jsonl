@@ -1,0 +1,13 @@
+{"text": "時間さえあれば、何もできません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ〜ば names a sufficient condition; result contradicts it."}
+{"text": "薬さえ飲めば、病気はもっと悪くなります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ〜ば promises a good result; worsening contradicts."}
+{"text": "彼さえ来れば、パーティーは始められない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Sufficient condition met, yet result is negative: contradiction."}
+{"text": "天気さえ悪ければ、富士山がよく見えます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Bad weather as the one condition for a clear view: illogical."}
+{"text": "宿題さえ忘れなければ、先生に叱られる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Single condition should lead to a good outcome, not scolding."}
+{"text": "切符さえ買えば、電車に乗れません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "さえ〜ば sufficient condition contradicts the result."}
+{"text": "靴下さえあれば、海で泳げます。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Grammatical, but socks are absurd as the sole requirement."}
+{"text": "兄の友達の妹の犬さえ元気なら、安心です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Needless chain of possessives; nobody would say this."}
+{"text": "傘さえあれば、傘を持っている人は雨でも大丈夫です。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Redundant: restates its own condition."}
+{"text": "息さえすれば、人は息をすることができます。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Tautology; no native would say it."}
+{"text": "お金さえあれば、旅行に行けるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行けるます is a broken verb form; さえ is fine."}
+{"text": "時間さえあれば、友達に会う行きたいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "会う行きたい is broken; さえ〜ば is fine."}
+{"text": "天気さえよければ、公園で遊んます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "遊んます is a broken polite form."}
