@@ -11,7 +11,7 @@ export type VerdictKind = 'correct' | 'wrong' | 'unsure';
 
 /** Whether the on-screen keyboard is up (so the bottom safe-area padding can go). */
 export function useKeyboardShown(): boolean {
-  const [shown, setShown] = useState(false);
+  const [shown, setShown] = useState(() => Keyboard.isVisible?.() ?? false);
   useEffect(() => {
     const ios = Platform.OS === 'ios';
     const show = Keyboard.addListener(ios ? 'keyboardWillShow' : 'keyboardDidShow', () => setShown(true));
@@ -26,7 +26,8 @@ export function useKeyboardShown(): boolean {
 
 /**
  * Bottom tray that sits directly above the keyboard for quiz items (cloze & sentence writing).
- * The input stays mounted inside it through the verdict so the keyboard stays up between checks.
+ * Cloze keeps its input inside the tray; sentence writing keeps its input in the page content
+ * above the tray and uses the tray for the Check button and verdict.
  */
 export function QuizDock({
   tone = 'idle',

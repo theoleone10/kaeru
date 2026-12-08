@@ -3,7 +3,7 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { Icon } from '@/components/Icon';
-import { QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown, type DockTone, type VerdictKind } from '@/components/QuizDock';
+import { QuizDock, QuizVerdict, useKeyboardShown, type DockTone, type VerdictKind } from '@/components/QuizDock';
 import { Button, ProgressBar, T } from '@/components/ui';
 import type { GrammarPoint } from '@/content/types';
 import { getKv, setKv } from '@/db/repo';
@@ -26,8 +26,8 @@ function shortMeaning(meaning: string): string {
 /**
  * "Write it in a sentence": the learner writes a sentence with `point`, it's checked on the
  * phone and saved. `onDone` gets the verdict when they move on (Continue or Skip).
- * Matches the cloze quiz layout: prompt in a ScrollView, input and verdict in a bottom dock
- * directly above the keyboard so the keyboard stays up between check and retry.
+ * The input stays fixed in the scrollable page content directly under the prompt, while
+ * `QuizDock` sits above the keyboard with the Check button and the verdict after checking.
  */
 export function SentenceWriter({
   point,
@@ -47,7 +47,7 @@ export function SentenceWriter({
   bottomInset?: number;
 }) {
   const db = useSQLiteContext();
-  const { colors, settings, refresh } = useApp();
+  const { colors, isDark, settings, refresh } = useApp();
   const [text, setText] = useState('');
   const [result, setResult] = useState<GradeResult | null>(null);
   const [resultKey, setResultKey] = useState(0);
@@ -55,6 +55,7 @@ export function SentenceWriter({
   const [checkError, setCheckError] = useState(false);
   const [reported, setReported] = useState(false);
   const inputRef = useRef<TextInput>(null);
+  const scrollRef = useRef<ScrollView>(null);
   const busy = useRef(false);
   const skippedOnFail = useRef(false);
   const keyboardShown = useKeyboardShown();
@@ -95,7 +96,8 @@ export function SentenceWriter({
   const onChangeText = (nextText: string) => {
     // Freeze the input once the sentence is accepted; editing a wrong/unsure sentence retries right away.
     if (result?.verdict === 'correct') return;
-    setText(settings.romajiInput ? convertRomajiInput(nextText) : nextText);
+    const clean = nextText.replace(/[\r\n]+/g, '');
+    setText(settings.romajiInput ? convertRomajiInput(clean) : clean);
     if (result) setResult(null);
     if (checkError) setCheckError(false);
   };
@@ -152,6 +154,7 @@ export function SentenceWriter({
     setResult(null);
     Haptics.selectionAsync().catch(() => undefined);
     inputRef.current?.focus();
+    scrollRef.current?.scrollTo({ y: 0, animated: true });
   };
 
   // Kept on the phone only (meta.grader_reports); it doesn't award the ✓.
@@ -180,7 +183,11 @@ export function SentenceWriter({
   const dockTone: DockTone = !result ? 'idle' : result.verdict === 'correct' ? 'correct' : result.verdict === 'incorrect' ? 'wrong' : 'unsure';
   const verdictKind: VerdictKind | null = !result ? null : result.verdict === 'correct' ? 'correct' : result.verdict === 'incorrect' ? 'wrong' : 'unsure';
   const verdictInk = verdictKind === 'correct' ? colors.correctText : verdictKind === 'wrong' ? colors.wrongText : colors.notice;
-  const inputBorder = text ? colors.accentInk : colors.borderStrong;
+  const idleInputBorder = isDark ? colors.border : colors.borderStrong;
+  const inputBorder = text ? colors.accentInk : idleInputBorder;
+  const verdictBorder = result
+    ? `${result.verdict === 'correct' ? colors.correct : result.verdict === 'incorrect' ? colors.wrong : colors.gold}88`
+    : inputBorder;
 
   const feedbackText = result
     ? result.verdict === 'correct'
@@ -192,7 +199,13 @@ export function SentenceWriter({
 
   return (
     <View style={{ flex: 1 }}>
-      <ScrollView contentContainerStyle={quizDockStyles.scroll} keyboardShouldPersistTaps="handled">
+      <ScrollView
+        ref={scrollRef}
+        style={{ flex: 1 }}
+        contentContainerStyle={styles.scroll}
+        keyboardShouldPersistTaps="handled"
+        contentInsetAdjustmentBehavior="never"
+      >
         {header && (
           <View style={styles.headerRow}>
             <View style={{ flex: 1 }}>{header}</View>
@@ -204,7 +217,7 @@ export function SentenceWriter({
                 hitSlop={10}
                 style={({ pressed }) => [styles.skipLink, { opacity: pressed ? 0.5 : 1 }]}
               >
-                <T variant="small" color={colors.textFaint} style={{ fontSize: 14, fontWeight: '700' }} jp={false}>
+                <T variant="small" color={colors.textMuted} style={{ fontSize: 14, lineHeight: 20, fontWeight: '700' }} jp={false}>
                   Skip
                 </T>
               </Pressable>
@@ -212,8 +225,8 @@ export function SentenceWriter({
           </View>
         )}
 
-        <View style={{ gap: 14, paddingTop: spacing.sm }}>
-          <T variant="title" style={styles.title} jp={false}>
+        <View style={styles.prompt}>
+          <T variant="heading" jp={false}>
             Write it in a sentence
           </T>
           <T variant="body" color={colors.textMuted}>
@@ -225,13 +238,42 @@ export function SentenceWriter({
           </T>
         </View>
 
+        <TextInput
+          ref={inputRef}
+          value={text}
+          onChangeText={onChangeText}
+          onSubmitEditing={submit}
+          submitBehavior="submit"
+          multiline
+          autoFocus={!needsDownload}
+          autoCapitalize="none"
+          autoCorrect={false}
+          autoComplete="off"
+          spellCheck={false}
+          importantForAutofill="no"
+          returnKeyType={result ? 'next' : 'done'}
+          placeholder={settings.romajiInput ? 'Kana or romaji' : 'Your sentence'}
+          placeholderTextColor={colors.textFaint}
+          selectionColor={colors.accentInk}
+          style={[
+            styles.sentenceInput,
+            {
+              color: result ? verdictInk : colors.text,
+              borderColor: verdictBorder,
+              backgroundColor: colors.surface,
+              fontFamily: FONTS.jpBold,
+            },
+          ]}
+          accessibilityLabel={result ? `Your sentence: ${result.sentence}` : 'Your sentence'}
+        />
+
         {needsDownload && (
           <View style={[styles.banner, { borderColor: colors.border, backgroundColor: colors.surface }]}>
-            <T variant="small" color={colors.text} jp={false}>
+            <T variant="small" color={colors.text} style={styles.statusText} jp={false}>
               {`Checking sentences needs a ${modelSizeDisplayMb(model)} MB download.`}
             </T>
             {model.downloadError ? (
-              <T variant="small" color={colors.wrongText} jp={false}>
+              <T variant="small" color={colors.wrongText} style={styles.statusText} jp={false}>
                 {model.downloadError}
               </T>
             ) : null}
@@ -244,7 +286,7 @@ export function SentenceWriter({
 
         {isDownloading && (
           <View style={{ gap: spacing.xs }}>
-            <T variant="small" color={colors.textMuted} jp={false}>
+            <T variant="small" color={colors.textMuted} style={styles.statusText} jp={false}>
               {`Downloading checker… ${Math.round(model.progress * 100)}%`}
             </T>
             <ProgressBar value={model.progress} height={6} color={colors.accent} />
@@ -252,7 +294,7 @@ export function SentenceWriter({
         )}
 
         {isLoadingModel && (
-          <T variant="small" color={colors.textMuted} jp={false}>
+          <T variant="small" color={colors.textMuted} style={styles.statusText} jp={false}>
             Getting checker ready…
           </T>
         )}
@@ -260,7 +302,7 @@ export function SentenceWriter({
         {checkError && (
           <View style={styles.noticeRow}>
             <Icon name="info" size={18} color={colors.wrongText} />
-            <T variant="small" color={colors.wrongText} style={{ flex: 1, fontSize: 14, lineHeight: 20, fontWeight: '700' }} jp={false}>
+            <T variant="body" color={colors.wrongText} style={styles.noticeText} jp={false}>
               Sentence checking isn&apos;t available on this device right now.
             </T>
           </View>
@@ -287,7 +329,7 @@ export function SentenceWriter({
             </T>
             {result.verdict === 'incorrect' &&
               (reported ? (
-                <T variant="small" color={colors.wrongText} style={{ opacity: 0.8 }} jp={false}>
+                <T variant="small" color={colors.wrongText} style={[styles.statusText, { opacity: 0.8 }]} jp={false}>
                   Thanks, saved for the next version of the checker.
                 </T>
               ) : (
@@ -298,7 +340,7 @@ export function SentenceWriter({
                   hitSlop={8}
                   style={({ pressed }) => [styles.reportLink, { opacity: pressed ? 0.6 : 1 }]}
                 >
-                  <T variant="small" color={colors.wrongText} style={{ fontWeight: '700', textDecorationLine: 'underline' }} jp={false}>
+                  <T variant="small" color={colors.wrongText} style={[styles.statusText, { fontWeight: '700', textDecorationLine: 'underline' }]} jp={false}>
                     Report a wrong result
                   </T>
                 </Pressable>
@@ -306,58 +348,39 @@ export function SentenceWriter({
           </QuizVerdict>
         )}
 
-        <View style={quizDockStyles.composer}>
-          <TextInput
-            ref={inputRef}
-            value={text}
-            onChangeText={onChangeText}
-            onSubmitEditing={submit}
-            submitBehavior="submit"
-            autoFocus={!needsDownload}
-            autoCapitalize="none"
-            autoCorrect={false}
-            autoComplete="off"
-            spellCheck={false}
-            importantForAutofill="no"
-            returnKeyType={result ? 'next' : 'done'}
-            placeholder={settings.romajiInput ? 'Kana or romaji' : 'Your sentence'}
-            placeholderTextColor={colors.textFaint}
-            style={[
-              quizDockStyles.input,
-              styles.sentenceInput,
-              result
-                ? {
-                    color: verdictInk,
-                    borderColor: `${result.verdict === 'correct' ? colors.correct : result.verdict === 'incorrect' ? colors.wrong : colors.gold}55`,
-                    backgroundColor: colors.surface,
-                  }
-                : { color: colors.text, borderColor: inputBorder, backgroundColor: colors.surface },
-              { fontFamily: FONTS.jpBold },
-            ]}
-            accessibilityLabel={result ? `Your sentence: ${result.sentence}` : 'Your sentence'}
-          />
-          <Button
-            label={result ? 'Continue' : 'Check'}
-            kind={result ? (result.verdict === 'correct' ? 'success' : result.verdict === 'incorrect' ? 'danger' : 'primary') : 'success'}
-            loading={checking}
-            onPress={submit}
-            disabled={!result && (!modelReady || text.trim().length === 0)}
-            style={quizDockStyles.action}
-          />
-        </View>
+        <Button
+          label={result ? 'Continue' : 'Check'}
+          kind={result ? (result.verdict === 'correct' ? 'success' : result.verdict === 'incorrect' ? 'danger' : 'primary') : 'success'}
+          loading={checking}
+          onPress={submit}
+          disabled={!result && (!modelReady || text.trim().length === 0)}
+        />
       </QuizDock>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  headerRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  skipLink: { minHeight: 32, justifyContent: 'center', paddingLeft: spacing.sm },
-  title: { fontSize: 26, lineHeight: 34 },
+  scroll: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: 56, gap: spacing.lg, flexGrow: 1 },
+  headerRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 24 },
+  skipLink: { justifyContent: 'center', paddingLeft: spacing.sm },
+  prompt: { gap: spacing.xs },
+  sentenceInput: {
+    minHeight: 56,
+    maxHeight: 132,
+    borderWidth: 2,
+    borderRadius: radius.md,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: 14,
+    fontSize: 19,
+    lineHeight: 26,
+    textAlignVertical: 'top',
+  },
   banner: { borderWidth: 2, borderRadius: radius.md, padding: spacing.md, gap: spacing.sm },
+  statusText: { fontSize: 14, lineHeight: 20 },
   noticeRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  feedbackText: { fontSize: 15, lineHeight: 21 },
+  noticeText: { flex: 1, fontSize: 15, lineHeight: 22, fontWeight: '700' },
+  feedbackText: { fontSize: 15, lineHeight: 22 },
   reportLink: { alignSelf: 'flex-start', minHeight: 32, justifyContent: 'center' },
-  sentenceInput: { fontSize: 18, paddingHorizontal: 14 },
   unavailable: { flex: 1, paddingHorizontal: 20, paddingTop: spacing.lg, gap: spacing.md },
 });
