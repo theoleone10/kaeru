@@ -2,7 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Animated, Keyboard, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getPoint } from '../content/loader';
 import type { Example, GrammarPoint } from '../content/types';
@@ -16,10 +16,10 @@ import { nextDueAt, todaysReviews } from '../srs/queue';
 import { gradeCard, type StoredCard } from '../srs/scheduler';
 import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
-import { FONTS, radius, spacing } from '../theme/colors';
+import { FONTS, spacing } from '../theme/colors';
 import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
-import { Mascot } from './Mascot';
+import { QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
 import { Button, ProgressBar, T } from './ui';
 
@@ -53,21 +53,6 @@ export interface SessionSummary {
 function firstSentence(items: readonly QuizItem[]): number {
   const i = items.findIndex((q) => q.kind === 'sentence');
   return i < 0 ? items.length : i;
-}
-
-/** Whether the on-screen keyboard is up (so the bottom safe-area padding can go). */
-function useKeyboardShown(): boolean {
-  const [shown, setShown] = useState(false);
-  useEffect(() => {
-    const ios = Platform.OS === 'ios';
-    const show = Keyboard.addListener(ios ? 'keyboardWillShow' : 'keyboardDidShow', () => setShown(true));
-    const hide = Keyboard.addListener(ios ? 'keyboardWillHide' : 'keyboardDidHide', () => setShown(false));
-    return () => {
-      show.remove();
-      hide.remove();
-    };
-  }, []);
-  return shown;
 }
 
 function retryMessage(r: NonNullable<Extract<Phase, { kind: 'answering' }>['retry']>): string {
@@ -359,25 +344,22 @@ export function ReviewSession({
   );
 
   if (current.sentence) {
-    // The writer lives in the scroll area, so KeyboardAvoidingView's padding shrinks the
-    // scroll view and the learner can scroll the input above the keyboard.
     return (
       <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
         {topRow}
-        <ScrollView contentContainerStyle={[styles.scroll, { paddingBottom: keyboardShown ? spacing.md : spacing.lg + bottomInset }]} keyboardShouldPersistTaps="handled">
-          {chipRow}
-          <SentenceWriter
-            key={point.id}
-            point={point}
-            source="lesson"
-            embedded
-            onDone={(r) => {
-              setSentencesDone((n) => n + 1);
-              if (r?.verdict === 'correct') setSummary((s) => ({ ...s, sentencesCorrect: s.sentencesCorrect + 1 }));
-              next();
-            }}
-          />
-        </ScrollView>
+        <SentenceWriter
+          key={point.id}
+          point={point}
+          source="lesson"
+          embedded
+          header={chipRow}
+          bottomInset={bottomInset}
+          onDone={(r) => {
+            setSentencesDone((n) => n + 1);
+            if (r?.verdict === 'correct') setSummary((s) => ({ ...s, sentencesCorrect: s.sentencesCorrect + 1 }));
+            next();
+          }}
+        />
       </KeyboardAvoidingView>
     );
   }
@@ -385,7 +367,7 @@ export function ReviewSession({
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
       {topRow}
-      <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={quizDockStyles.scroll} keyboardShouldPersistTaps="handled">
         {chipRow}
 
         <View style={{ gap: 14, paddingTop: spacing.sm }}>
@@ -419,21 +401,13 @@ export function ReviewSession({
         result, so the keyboard doesn't drop and come back between cards: the tray takes the
         result colour, the verdict grows out of its top, and Check turns into Continue.
       */}
-      <View
-        style={[
-          styles.dock,
-          {
-            backgroundColor: result ? (result.correct ? colors.correctSoft : colors.wrongSoft) : colors.bar,
-            borderColor: result ? 'transparent' : colors.border,
-            paddingBottom: keyboardShown ? spacing.md : spacing.lg + bottomInset,
-          },
-        ]}
-      >
-        <View style={styles.perch} pointerEvents="none">
-          <Mascot size={56} mood={result ? (result.correct ? 'cheer' : 'sad') : 'think'} />
-        </View>
+      <QuizDock tone={result ? (result.correct ? 'correct' : 'wrong') : 'idle'} keyboardShown={keyboardShown} bottomInset={bottomInset}>
         {result && (
-          <Verdict key={phase.kind === 'result' ? phase.logId : 0} correct={result.correct} onUndo={undo}>
+          <QuizVerdict
+            key={phase.kind === 'result' ? phase.logId : 0}
+            kind={result.correct ? 'correct' : 'wrong'}
+            action={{ label: 'Undo', accessibilityHint: 'Take back this answer and try again', onPress: undo }}
+          >
             {!result.correct && (
               <T variant="body" style={{ fontSize: 18, lineHeight: 26, fontWeight: '700' }}>
                 Answer: {example.accepted_answers.join(' / ')}
@@ -450,9 +424,9 @@ export function ReviewSession({
               </T>
               <Icon name="chevronRight" size={14} color={result.correct ? colors.correctText : colors.wrongText} strokeWidth={2.8} />
             </Pressable>
-          </Verdict>
+          </QuizVerdict>
         )}
-        <View style={styles.composer}>
+        <View style={quizDockStyles.composer}>
           <TextInput
             ref={inputRef}
             value={input}
@@ -469,7 +443,7 @@ export function ReviewSession({
             placeholder={settings.romajiInput ? 'Kana or romaji' : 'Your answer'}
             placeholderTextColor={colors.textFaint}
             style={[
-              styles.input,
+              quizDockStyles.input,
               result
                 ? { color: result.correct ? colors.correctText : colors.wrongText, borderColor: `${result.correct ? colors.correct : colors.wrong}55`, backgroundColor: colors.surface }
                 : { color: colors.text, borderColor: inputBorder, backgroundColor: colors.surface },
@@ -482,64 +456,11 @@ export function ReviewSession({
             kind={result && !result.correct ? 'danger' : 'success'}
             onPress={submit}
             disabled={!result && !input.trim()}
-            style={styles.action}
+            style={quizDockStyles.action}
           />
         </View>
-      </View>
+      </QuizDock>
     </KeyboardAvoidingView>
-  );
-}
-
-/** The verdict at the top of the tray: badge, 正解！ / Not quite, Undo, and the details. Pops in with a little bounce. */
-function Verdict({ correct, onUndo, children }: { correct: boolean; onUndo: () => void; children: React.ReactNode }) {
-  const { colors } = useApp();
-  const enter = useState(() => new Animated.Value(0))[0];
-  useEffect(() => {
-    Animated.spring(enter, { toValue: 1, friction: 6, tension: 90, useNativeDriver: true }).start();
-  }, [enter]);
-  const ink = correct ? colors.correctText : colors.wrongText;
-  return (
-    <Animated.View
-      accessibilityLiveRegion="polite"
-      style={{
-        gap: 6,
-        opacity: enter,
-        transform: [{ translateY: enter.interpolate({ inputRange: [0, 1], outputRange: [16, 0] }) }, { scale: enter.interpolate({ inputRange: [0, 1], outputRange: [0.97, 1] }) }],
-      }}
-    >
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flex: 1 }} accessible accessibilityLabel={correct ? 'Nice! 正解' : 'Not quite'}>
-          <View style={styles.badge}>
-            <View style={[styles.resultIcon, { top: 3, position: 'absolute', backgroundColor: correct ? colors.correctShadow : colors.wrongShadow }]} />
-            <View style={[styles.resultIcon, { backgroundColor: correct ? colors.correct : colors.wrong }]}>
-              <Icon name={correct ? 'check' : 'close'} size={correct ? 20 : 18} color="#FFFFFF" strokeWidth={3.2} />
-            </View>
-          </View>
-          <T variant="title" color={ink} style={{ fontSize: 24, lineHeight: 30 }}>
-            {correct ? '正解！' : 'Not quite'}
-          </T>
-          {correct && (
-            <T variant="body" color={ink} style={{ fontSize: 15 }}>
-              Nice!
-            </T>
-          )}
-        </View>
-        <Pressable
-          onPress={onUndo}
-          accessibilityRole="button"
-          accessibilityLabel="Undo"
-          accessibilityHint="Take back this answer and try again"
-          hitSlop={10}
-          style={({ pressed }) => [styles.undo, { borderColor: `${correct ? colors.correct : colors.wrong}66`, opacity: pressed ? 0.6 : 1 }]}
-        >
-          <Icon name="undo" size={15} color={ink} strokeWidth={2.6} />
-          <T variant="small" color={ink} style={{ fontSize: 14, fontWeight: '700' }} jp={false}>
-            Undo
-          </T>
-        </Pressable>
-      </View>
-      {children}
-    </Animated.View>
   );
 }
 
@@ -549,21 +470,11 @@ export function useFooterInset(): number {
 }
 
 const styles = StyleSheet.create({
-  // Bottom padding leaves room for the frog perched on the tray.
-  scroll: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: 56, gap: 22, flexGrow: 1 },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingLeft: spacing.sm, paddingRight: 20, paddingTop: spacing.xs },
   closeRow: { paddingHorizontal: spacing.sm, paddingTop: spacing.xs },
   close: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   combo: { flexDirection: 'row', alignItems: 'center', gap: 3, minWidth: 36 },
   levelChip: { height: 24, paddingHorizontal: 9, borderRadius: 999, justifyContent: 'center' },
   hint: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
-  dock: { paddingHorizontal: 16, paddingTop: 16, gap: 12, borderTopLeftRadius: 26, borderTopRightRadius: 26, borderWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: 0 },
-  perch: { position: 'absolute', right: 22, top: -46 },
-  composer: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  input: { flex: 1, minWidth: 0, width: 0, minHeight: 56, borderWidth: 2, borderRadius: radius.md, paddingHorizontal: spacing.lg, fontSize: 22 },
-  action: { minWidth: 118 },
-  undo: { flexDirection: 'row', alignItems: 'center', gap: 5, height: 34, paddingHorizontal: 12, borderRadius: 17, borderWidth: 2 },
   pointLink: { flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 32 },
-  badge: { width: 34, height: 37 },
-  resultIcon: { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center' },
 });
