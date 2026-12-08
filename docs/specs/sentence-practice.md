@@ -619,7 +619,7 @@ src/sentence/grader.dev.ts                                      dev-only fake
 src/components/SentenceWriter.tsx, LessonDone.tsx
 src/app/lessons.tsx                                             sentence items in the quiz
 src/app/sentence/[id].tsx, sentence/download.tsx, _layout.tsx
-src/app/grammar/[id].tsx, (tabs)/grammar.tsx, progress.tsx, settings.tsx (Sentence practice section)
+src/app/grammar/[id].tsx, (tabs)/grammar.tsx, progress.tsx, settings/sentence.tsx
 src/state/settings.ts                                           sentence_practice_enabled, grader_auto_download
 .github/workflows/grader-convert.yml                            macOS convert/parity/eval job
 src/state/AppProvider.tsx                                       sentenceDone set

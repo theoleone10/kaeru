@@ -21,8 +21,8 @@ export default function EmailAuth() {
   const done = async () => {
     const wasOnboarded = onboarded;
     await finishOnboarding();
-    // From Settings: return there. From the welcome screen, finishing onboarding opens the app.
-    if (wasOnboarded) router.dismissTo('/settings');
+    // From account settings: return there. From the welcome screen, finishing onboarding opens the app.
+    if (wasOnboarded) router.dismissTo('/settings/account');
   };
 
   const submit = async () => {

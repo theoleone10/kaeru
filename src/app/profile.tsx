@@ -1,34 +1,94 @@
+import Constants from 'expo-constants';
 import * as Haptics from 'expo-haptics';
-import { router, Stack } from 'expo-router';
-import { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Switch, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useAuth } from '@/auth/AuthProvider';
+import { router } from 'expo-router';
+import { useSQLiteContext } from 'expo-sqlite';
+import { useEffect, useState } from 'react';
+import { Pressable, StyleSheet, View } from 'react-native';
+import { accountLabel, useAuth } from '@/auth/AuthProvider';
 import { Avatar } from '@/components/Avatar';
 import { Flame } from '@/components/Flame';
 import { Icon } from '@/components/Icon';
-import { KanaCourseCard } from '@/components/KanaCourseCard';
-import { Button, Section, Stat, T } from '@/components/ui';
+import { Group, Page, rowStyles } from '@/components/SettingsRows';
+import { Section, T } from '@/components/ui';
 import { curriculum } from '@/content/loader';
 import { stationCode, stationOf } from '@/content/units';
 import { useToday } from '@/daily/useToday';
 import { AVATAR_COLORS, AVATAR_NAMES, AVATAR_NAMES_JA, AVATARS, type AvatarColor, type AvatarId } from '@/profile/avatars';
+import { graderAvailable, nativeGraderAvailable } from '@/sentence/grader';
+import { checkForModelUpdate } from '@/sentence/model';
 import { useApp, useNow } from '@/state/AppProvider';
 import { formatDuration } from '@/time/model';
 import { useTime } from '@/time/TimeProvider';
-import { spacing, TAP } from '@/theme/colors';
+import { spacing } from '@/theme/colors';
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 
-/** Your corner of Kaeru: icon, streak and key numbers, the kana course and the placement quiz. */
+const THEME_NAMES = { system: 'Auto', light: 'Light', dark: 'Dark' };
+
+type SettingsPage = 'daily' | 'flashcards' | 'sentence' | 'kana' | 'notifications' | 'display' | 'account' | 'about';
+
+/** A row opening one settings page: a glyph tile, the label and its current value. */
+function NavRow({ glyph, label, detail, page }: { glyph: string; label: string; detail?: string; page: SettingsPage }) {
+  const { colors } = useApp();
+  return (
+    <Pressable
+      onPress={() => router.push(`/settings/${page}`)}
+      accessibilityRole="button"
+      accessibilityLabel={detail ? `${label}, ${detail}` : label}
+      style={({ pressed }) => [rowStyles.row, { borderTopColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
+    >
+      <View style={[styles.tile, { backgroundColor: colors.accentSoft }]}>
+        <T variant="body" color={colors.accentInk} style={{ fontWeight: '800' }}>
+          {glyph}
+        </T>
+      </View>
+      <View style={{ flex: 1, gap: 1 }}>
+        <T variant="body" style={{ fontWeight: '700' }}>
+          {label}
+        </T>
+        {detail && (
+          <T variant="small" numberOfLines={1}>
+            {detail}
+          </T>
+        )}
+      </View>
+      <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.4} />
+    </Pressable>
+  );
+}
+
+/** One number in the stats strip. */
+function Figure({ value, label, color, icon }: { value: string; label: string; color?: string; icon?: React.ReactNode }) {
+  return (
+    <View style={{ flexShrink: 1 }}>
+      <View style={styles.figure}>
+        {icon}
+        <T variant="heading" color={color} numberOfLines={1} jp={false}>
+          {value}
+        </T>
+      </View>
+      <T variant="small">{label}</T>
+    </View>
+  );
+}
+
+/** Your corner of Kaeru: icon, key numbers and the way into every settings page. */
 export default function Profile() {
-  const insets = useSafeAreaInsets();
-  const { colors, lines, settings, updateSettings, cards, isDark } = useApp();
+  const db = useSQLiteContext();
+  const { colors, lines, settings, updateSettings, cards } = useApp();
   const { user } = useAuth();
   const { streak } = useToday();
   const { entries } = useTime();
   const now = useNow();
   const [picking, setPicking] = useState(false);
+  const hasNativeGrader = nativeGraderAvailable();
+
+  const { sentencePracticeEnabled, graderAutoDownload } = settings;
+  useEffect(() => {
+    if (hasNativeGrader && sentencePracticeEnabled) {
+      checkForModelUpdate(db, { sentencePracticeEnabled, graderAutoDownload }).catch(() => undefined);
+    }
+  }, [db, hasNativeGrader, sentencePracticeEnabled, graderAutoDownload]);
 
   const learned = new Set(cards.map((c) => c.grammar_id));
   const next = curriculum.find((p) => !learned.has(p.id));
@@ -43,37 +103,29 @@ export default function Profile() {
 
   const selectedRing = (on: boolean) => ({ borderColor: on ? colors.accent : 'transparent' });
 
-  return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.lg, gap: spacing.xl, paddingBottom: insets.bottom + spacing.xl }}>
-      <Stack.Screen
-        options={{
-          headerRight: () => (
-            <Pressable onPress={() => router.push('/settings')} accessibilityRole="button" accessibilityLabel="Settings" hitSlop={10} style={styles.headerButton}>
-              <Icon name="settings" size={24} color={colors.textMuted} />
-            </Pressable>
-          ),
-        }}
-      />
+  const email = user?.email ?? 'Not signed in';
+  const stationName = station ? stationCode(station) : 'All';
+  const week = formatDuration(weekMs);
 
-      <View style={{ alignItems: 'center', gap: 10 }}>
-        <Pressable
-          onPress={() => setPicking((p) => !p)}
-          accessibilityRole="button"
-          accessibilityLabel="Change your icon"
-          accessibilityState={{ expanded: picking }}
-          style={({ pressed }) => ({ transform: [{ scale: pressed ? 0.97 : 1 }] })}
-        >
-          <View style={[styles.portrait, { borderColor: isDark ? colors.surfaceAlt : colors.surface, boxShadow: isDark ? undefined : '0px 4px 14px rgba(27,31,51,0.14)' }]}>
-            <Avatar size={128} />
-          </View>
-          <View style={[styles.edit, { backgroundColor: colors.accent, borderColor: colors.background }]}>
-            <Icon name={picking ? 'close' : 'pencil'} size={16} color={colors.accentText} strokeWidth={2.4} />
-          </View>
-        </Pressable>
-        <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
-          {user?.email ?? 'Not signed in'}
-        </T>
-      </View>
+  return (
+    <Page>
+      <Pressable
+        onPress={() => setPicking((p) => !p)}
+        accessibilityRole="button"
+        accessibilityLabel={`${email}. Edit icon`}
+        accessibilityState={{ expanded: picking }}
+        style={({ pressed }) => [styles.identity, { opacity: pressed ? 0.6 : 1 }]}
+      >
+        <Avatar size={72} />
+        <View style={{ flex: 1, gap: 2 }}>
+          <T variant="body" style={{ fontWeight: '700' }} numberOfLines={1}>
+            {email}
+          </T>
+          <T variant="small" color={colors.accentInk} style={{ fontWeight: '700' }}>
+            Edit icon
+          </T>
+        </View>
+      </Pressable>
 
       {picking && (
         <Section label="Your icon">
@@ -117,73 +169,56 @@ export default function Profile() {
         </Section>
       )}
 
-      <View style={styles.streak}>
-        <Flame size={52} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />
-        <View style={{ flex: 1 }}>
-          <T variant="title" style={{ fontSize: 30, lineHeight: 36 }}>{`${streak.days} day${streak.days === 1 ? '' : 's'}`}</T>
-          <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
-            {streak.goalMetToday ? 'Streak kept today. Nice!' : 'Reach a daily goal to keep your streak.'}
-          </T>
-        </View>
-      </View>
+      <Pressable
+        onPress={() => router.push('/progress')}
+        accessibilityRole="button"
+        accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} this week. Opens progress`}
+        style={({ pressed }) => [styles.stats, { borderColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
+      >
+        <Figure
+          value={String(streak.days)}
+          label="day streak"
+          icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
+        />
+        <Figure value={String(learned.size)} label="grammar learned" />
+        <Figure value={stationName} label="your station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
+        <Figure value={week} label="this week" />
+        <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.4} />
+      </Pressable>
 
-      <View style={{ gap: spacing.xs }}>
-        <View style={[styles.stats, { borderColor: colors.border }]}>
-          <Stat value={String(learned.size)} label="grammar learned" />
-          <Stat value={station ? stationCode(station) : 'All'} label="your station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
-          <Stat value={formatDuration(weekMs)} label="this week" />
-        </View>
-        <Pressable onPress={() => router.push('/progress')} accessibilityRole="button" accessibilityLabel="See all progress" hitSlop={4} style={({ pressed }) => [styles.link, { opacity: pressed ? 0.6 : 1 }]}>
-          <T variant="body" color={colors.accentInk} style={{ fontSize: 15, fontWeight: '700' }}>
-            See all progress
-          </T>
-          <Icon name="chevronRight" size={16} color={colors.accentInk} strokeWidth={2.6} />
-        </Pressable>
-      </View>
+      <Group label="Learning">
+        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new grammar a day`} page="daily" />
+        <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
+        {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
+        <NavRow glyph="あ" label="Kana and placement" page="kana" />
+      </Group>
 
-      <Section label="Kana">
-        <KanaCourseCard />
-        <View style={styles.row}>
-          <T variant="body" style={{ flex: 1 }}>
-            Show the kana course on Today
-          </T>
-          <Switch
-            value={settings.studyKana}
-            onValueChange={(v) => updateSettings({ studyKana: v })}
-            accessibilityLabel="Show the kana course on Today"
-            trackColor={{ true: colors.accent, false: colors.borderStrong }}
-            thumbColor="#FFFFFF"
-            {...WEB_THUMB}
-            ios_backgroundColor={colors.borderStrong}
-          />
-        </View>
-      </Section>
+      <Group label="App">
+        <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />
+        <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
+      </Group>
 
-      <Section label="Find your station">
-        <T variant="body" style={{ fontSize: 15, lineHeight: 22 }}>
-          A short quiz on the grammar lines. Everything before the station it finds is marked as known.
-        </T>
-        <Button label="Take the placement quiz" kind="secondary" onPress={() => router.push('/placement')} style={{ marginTop: spacing.xs }} />
-      </Section>
-    </ScrollView>
+      <Group label="Account">
+        <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
+        <NavRow glyph="?" label="Help and about" page="about" />
+      </Group>
+
+      <T variant="small" color={colors.textFaint} style={{ textAlign: 'center' }}>
+        Version {Constants.expoConfig?.version ?? '—'}
+      </T>
+    </Page>
   );
 }
 
-/** react-native-web's Switch takes the on-state thumb colour separately. */
-const WEB_THUMB = { activeThumbColor: '#FFFFFF' } as object;
-
 const styles = StyleSheet.create({
-  headerButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
-  portrait: { borderRadius: 70, borderWidth: 4 },
-  edit: { position: 'absolute', right: 2, bottom: 4, width: 36, height: 36, borderRadius: 18, borderWidth: 3, alignItems: 'center', justifyContent: 'center' },
+  identity: { flexDirection: 'row', alignItems: 'center', gap: spacing.lg },
   grid: { flexDirection: 'row', flexWrap: 'wrap', rowGap: spacing.md },
   cell: { width: '25%', alignItems: 'center', gap: 4 },
   cellRing: { padding: 3, borderRadius: 40, borderWidth: 2.5 },
   colors: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: spacing.sm, marginTop: spacing.sm },
   swatchRing: { padding: 3, borderRadius: 26, borderWidth: 2.5 },
   swatch: { width: 36, height: 36, borderRadius: 18, borderWidth: 2, borderColor: 'rgba(0,0,0,0.06)' },
-  streak: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  stats: { flexDirection: 'row', gap: spacing.md, paddingVertical: spacing.lg, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
-  link: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 4, minHeight: 44, alignSelf: 'center', paddingHorizontal: spacing.sm },
-  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, minHeight: TAP },
+  stats: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm, paddingVertical: spacing.md, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  figure: { flexDirection: 'row', alignItems: 'center', gap: 4 },
+  tile: { width: 34, height: 34, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },
 });
