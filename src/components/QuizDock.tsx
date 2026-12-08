@@ -1,5 +1,18 @@
-import { useEffect, useState, type ReactNode } from 'react';
-import { Animated, Keyboard, Platform, Pressable, StyleSheet, View } from 'react-native';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import {
+  Animated,
+  Dimensions,
+  Easing,
+  Keyboard,
+  Platform,
+  Pressable,
+  StyleSheet,
+  View,
+  type EmitterSubscription,
+  type KeyboardEvent,
+  type StyleProp,
+  type ViewStyle,
+} from 'react-native';
 import { useApp } from '../state/AppProvider';
 import { radius, spacing } from '../theme/colors';
 import { Icon } from './Icon';
@@ -9,19 +22,216 @@ import { T } from './ui';
 export type DockTone = 'idle' | 'correct' | 'wrong' | 'unsure';
 export type VerdictKind = 'correct' | 'wrong' | 'unsure';
 
+interface KeyboardFrame {
+  /** Whether the on-screen keyboard is currently visible. */
+  visible: boolean;
+  /** Top edge of the keyboard in window/screen coordinates, or null when hidden/unknown. */
+  screenY: number | null;
+  /** Event animation duration in ms (0 for post-animation / instant updates). */
+  duration: number;
+  /** True for `keyboardDid*` notifications (settle/correction pass, not a new animation). */
+  settled: boolean;
+}
+
+type KeyboardListener = (frame: KeyboardFrame) => void;
+
+const keyboardListeners = new Set<KeyboardListener>();
+let keyboardSubs: EmitterSubscription[] = [];
+let currentKeyboardFrame: KeyboardFrame = { visible: false, screenY: null, duration: 0, settled: true };
+
+function readInitialKeyboardFrame(): KeyboardFrame {
+  const visible = Keyboard.isVisible?.() ?? false;
+  if (!visible) return { visible: false, screenY: null, duration: 0, settled: true };
+  const metrics = Keyboard.metrics?.();
+  const windowHeight = Dimensions.get('window').height;
+  if (metrics && metrics.height > 0) {
+    const screenY =
+      metrics.screenY > 0 && metrics.screenY < windowHeight - 1
+        ? metrics.screenY
+        : Math.max(0, windowHeight - metrics.height);
+    return { visible: true, screenY, duration: 0, settled: true };
+  }
+  return { visible: true, screenY: null, duration: 0, settled: true };
+}
+
+function frameFromKeyboardEvent(e: KeyboardEvent, hiding: boolean, settled: boolean): KeyboardFrame {
+  const duration = settled
+    ? 0
+    : typeof e?.duration === 'number'
+      ? e.duration
+      : Platform.OS === 'ios'
+        ? 250
+        : 0;
+  if (hiding) return { visible: false, screenY: null, duration, settled };
+  const coords = e?.endCoordinates;
+  if (!coords || coords.height <= 0) return { visible: false, screenY: null, duration, settled };
+  if (Platform.OS === 'ios') {
+    const windowHeight = Dimensions.get('window').height;
+    // On iOS, keyboardWillChangeFrame / keyboardDidChangeFrame also fire when dismissing,
+    // reporting the off-screen keyboard's height with screenY at or below windowHeight.
+    if (coords.screenY >= windowHeight - 1) return { visible: false, screenY: null, duration, settled };
+  }
+  return { visible: true, screenY: coords.screenY, duration, settled };
+}
+
+function notifyKeyboard(frame: KeyboardFrame): void {
+  currentKeyboardFrame = frame;
+  keyboardListeners.forEach((fn) => fn(frame));
+}
+
+function subscribeKeyboard(listener: KeyboardListener): () => void {
+  if (keyboardListeners.size === 0) {
+    currentKeyboardFrame = readInitialKeyboardFrame();
+    if (Platform.OS === 'ios') {
+      keyboardSubs = [
+        Keyboard.addListener('keyboardWillShow', (e) => notifyKeyboard(frameFromKeyboardEvent(e, false, false))),
+        Keyboard.addListener('keyboardWillChangeFrame', (e) => notifyKeyboard(frameFromKeyboardEvent(e, false, false))),
+        Keyboard.addListener('keyboardWillHide', (e) => notifyKeyboard(frameFromKeyboardEvent(e, true, false))),
+        Keyboard.addListener('keyboardDidShow', (e) => notifyKeyboard(frameFromKeyboardEvent(e, false, true))),
+        Keyboard.addListener('keyboardDidChangeFrame', (e) => notifyKeyboard(frameFromKeyboardEvent(e, false, true))),
+        Keyboard.addListener('keyboardDidHide', (e) => notifyKeyboard(frameFromKeyboardEvent(e, true, true))),
+      ];
+    } else {
+      keyboardSubs = [
+        Keyboard.addListener('keyboardDidShow', (e) => notifyKeyboard(frameFromKeyboardEvent(e, false, true))),
+        Keyboard.addListener('keyboardDidHide', (e) => notifyKeyboard(frameFromKeyboardEvent(e, true, true))),
+      ];
+    }
+  }
+  keyboardListeners.add(listener);
+  return () => {
+    keyboardListeners.delete(listener);
+    if (keyboardListeners.size === 0) {
+      keyboardSubs.forEach((sub) => sub.remove());
+      keyboardSubs = [];
+    }
+  };
+}
+
+function getLatestKeyboardFrame(): KeyboardFrame {
+  return keyboardListeners.size > 0 ? currentKeyboardFrame : readInitialKeyboardFrame();
+}
+
+function subscribeKeyboardShown(onStoreChange: () => void): () => void {
+  return subscribeKeyboard(() => onStoreChange());
+}
+
+function getKeyboardShownSnapshot(): boolean {
+  return getLatestKeyboardFrame().visible;
+}
+
 /** Whether the on-screen keyboard is up (so the bottom safe-area padding can go). */
 export function useKeyboardShown(): boolean {
-  const [shown, setShown] = useState(() => Keyboard.isVisible?.() ?? false);
-  useEffect(() => {
-    const ios = Platform.OS === 'ios';
-    const show = Keyboard.addListener(ios ? 'keyboardWillShow' : 'keyboardDidShow', () => setShown(true));
-    const hide = Keyboard.addListener(ios ? 'keyboardWillHide' : 'keyboardDidHide', () => setShown(false));
+  return useSyncExternalStore(subscribeKeyboardShown, getKeyboardShownSnapshot, () => false);
+}
+
+/**
+ * Container that keeps its bottom edge directly above the keyboard by measuring its own
+ * window frame (`measureInWindow`) against the keyboard's `endCoordinates.screenY`.
+ * Independent of `keyboardVerticalOffset`, safe-area wrappers, headers, and iOS modal sheets.
+ */
+export function KeyboardAvoidView({
+  style,
+  children,
+}: {
+  style?: StyleProp<ViewStyle>;
+  children: ReactNode;
+}) {
+  const outerRef = useRef<View>(null);
+  const [paddingAnim] = useState(() => new Animated.Value(0));
+  const targetPaddingRef = useRef(0);
+  const animRef = useRef<Animated.CompositeAnimation | null>(null);
+  const latestFrameRef = useRef<KeyboardFrame | null>(null);
+  const mountedRef = useRef(true);
+
+  const applyPadding = useCallback(
+    (next: number, duration: number) => {
+      if (Math.abs(next - targetPaddingRef.current) < 0.5) return;
+      targetPaddingRef.current = next;
+      animRef.current?.stop();
+      if (duration > 0) {
+        const anim = Animated.timing(paddingAnim, {
+          toValue: next,
+          duration,
+          easing: Easing.out(Easing.cubic),
+          useNativeDriver: false,
+        });
+        animRef.current = anim;
+        anim.start(({ finished }) => {
+          if (finished && animRef.current === anim) animRef.current = null;
+        });
+      } else {
+        animRef.current = null;
+        paddingAnim.setValue(next);
+      }
+    },
+    [paddingAnim],
+  );
+
+  const measureAndApply = useCallback(
+    (frame: KeyboardFrame, allowAnimate: boolean) => {
+      if (frame.screenY === null) {
+        applyPadding(0, allowAnimate ? frame.duration : 0);
+        return;
+      }
+      const node = outerRef.current;
+      if (!node || typeof node.measureInWindow !== 'function') return;
+      const targetScreenY = frame.screenY;
+      const duration = allowAnimate ? frame.duration : 0;
+      node.measureInWindow((_x, y, _width, height) => {
+        if (!mountedRef.current) return;
+        if (latestFrameRef.current?.screenY !== targetScreenY) return;
+        if (height <= 0) return;
+        const windowHeight = Dimensions.get('window').height;
+        // Clamp to windowHeight so mid-slide-up iOS modal sheets don't over-pad before settling.
+        const containerBottom = Math.min(y + height, windowHeight);
+        const overlap = Math.max(0, Math.ceil(containerBottom - targetScreenY));
+        applyPadding(overlap, duration);
+      });
+    },
+    [applyPadding],
+  );
+
+  useLayoutEffect(() => {
+    mountedRef.current = true;
+    const unsubscribe = subscribeKeyboard((frame) => {
+      latestFrameRef.current = frame;
+      measureAndApply(frame, !frame.settled);
+    });
+    const initial = getLatestKeyboardFrame();
+    latestFrameRef.current = initial;
+    measureAndApply(initial, false);
+
+    const dimSub = Dimensions.addEventListener('change', () => {
+      measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
+    });
+    const rafId = requestAnimationFrame(() => {
+      measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
+    });
+    // Re-measure after iOS modal sheet presentation (~350ms) finishes moving `y` in the window.
+    const settleTimer = setTimeout(() => {
+      measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
+    }, 450);
+
     return () => {
-      show.remove();
-      hide.remove();
+      mountedRef.current = false;
+      unsubscribe();
+      dimSub.remove();
+      cancelAnimationFrame(rafId);
+      clearTimeout(settleTimer);
+      animRef.current?.stop();
     };
-  }, []);
-  return shown;
+  }, [measureAndApply]);
+
+  const handleLayout = useCallback(() => {
+    measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
+  }, [measureAndApply]);
+
+  return (
+    <View ref={outerRef} style={style} onLayout={handleLayout}>
+      <Animated.View style={{ flex: 1, minHeight: 0, paddingBottom: paddingAnim }}>{children}</Animated.View>
+    </View>
+  );
 }
 
 /**
@@ -155,6 +365,7 @@ export const quizDockStyles = StyleSheet.create({
   // Bottom padding leaves room for the frog perched on the tray.
   scroll: { paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: 56, gap: 22, flexGrow: 1 },
   dock: {
+    flexShrink: 0,
     paddingHorizontal: 16,
     paddingTop: 16,
     gap: 12,

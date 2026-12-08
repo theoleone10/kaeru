@@ -19,7 +19,7 @@ import { useApp } from '../state/AppProvider';
 import { FONTS, spacing } from '../theme/colors';
 import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
-import { QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
+import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
 import { Button, ProgressBar, T } from './ui';
 
@@ -345,7 +345,7 @@ export function ReviewSession({
 
   if (current.sentence) {
     return (
-      <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
+      <KeyboardAvoidView style={{ flex: 1, backgroundColor: colors.background }}>
         {topRow}
         <SentenceWriter
           key={point.id}
@@ -360,7 +360,7 @@ export function ReviewSession({
             next();
           }}
         />
-      </KeyboardAvoidingView>
+      </KeyboardAvoidView>
     );
   }
 

@@ -198,10 +198,10 @@ export function SentenceWriter({
     : '';
 
   return (
-    <View style={{ flex: 1 }}>
+    <View style={{ flex: 1, minHeight: 0 }}>
       <ScrollView
         ref={scrollRef}
-        style={{ flex: 1 }}
+        style={{ flex: 1, minHeight: 0 }}
         contentContainerStyle={styles.scroll}
         keyboardShouldPersistTaps="handled"
         contentInsetAdjustmentBehavior="never"
