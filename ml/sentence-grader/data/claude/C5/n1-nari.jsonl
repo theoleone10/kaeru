@@ -1,0 +1,11 @@
+{"text":"私は散歩に出るなり、気分転換をするつもりです。","label":"incorrect","error_type":"meaning","register":"polite","note":"〜なり cannot be used for the speaker's own actions or future plans.","source_text":"これで気分がよくなりそう？"}
+{"text":"彼女は帰宅するなり、テーブルの上の風邪薬を食べた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation; natives say 風邪薬を飲んだ, not 食べた.","source_text":"これで気分がよくなりそう？"}
+{"text":"議題が届くなり、内容をご確認のうえご返信ください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses 〜なり with a future request where 〜次第 is required.","source_text":"議題の送付が遅くなり、申し訳ございません。"}
+{"text":"彼はその小説を読み始めるなり、大きい音で笑いを発生させた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 笑いを発生させた is awkward; natives say 大声で笑い出した.","source_text":"面白くなりそうね。"}
+{"text":"突然空が暗くなるなり、雨が降り出した。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses 〜なり with different inanimate subjects where 〜たとたん is needed.","source_text":"突然空が暗くなり、雨が降り出した。"}
+{"text":"彼は雨が降り出すのを見るなり、急いで庭へ出った。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"出った is an invalid past form of 出る; should be 出た.","source_text":"突然空が暗くなり、雨が降り出した。"}
+{"text":"彼女は血を見るなり、顔がそむけた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を with the transitive verb そむける.","source_text":"彼女は血を見て怖くなり顔をそむけた。"}
+{"text":"彼女は血を見るなり、怖いで顔をそむけた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"怖いで is an invalid connective form of 怖い; should be 怖くて.","source_text":"彼女は血を見て怖くなり顔をそむけた。"}
+{"text":"春が来るなり、だんだん日が長くなる。","label":"incorrect","error_type":"meaning","register":"written","note":"〜なり describes an immediate single action, not a gradual seasonal change.","source_text":"春には日が長くなりだす。"}
+{"text":"部長は送られてきた議題を見るなり、眼鏡が外してため息をついた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を with the transitive verb 外す.","source_text":"議題の送付が遅くなり、申し訳ございません。"}
+{"text":"彼はその話を聞くなり、面白そうに笑い出しましたが、すぐ帰っちゃったんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 笑い出しましたが with casual 帰っちゃったんだよ in one sentence.","source_text":"面白くなりそうね。"}

@@ -1,0 +1,10 @@
+{"text":"太陽を山の向こうへ沈んでいった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が with intransitive verb 沈む.","source_text":"太陽は山の向こうへ沈んでいった。"}
+{"text":"太陽は山の向こうへ沈んでいくことをした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing with ことをした; natives say 沈んでいった.","source_text":"太陽は山の向こうへ沈んでいった。"}
+{"text":"猫が死んでから彼女は元気をない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が before ない to express lacking energy.","source_text":"猫が死んでから彼女は元気がない。"}
+{"text":"猫が死んでから、彼女は悲しいのに、毎日泣いている。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses contrastive のに instead of causal ので between sadness and crying.","source_text":"猫が死んでから彼女は元気がない。"}
+{"text":"メアリーがトムの娘さんだを知りませんでしたよ。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot attach を directly after だ; needs とは or ということを.","source_text":"メアリーがトムの娘さんだとは知りませんでしたよ。"}
+{"text":"これを欲しかったんでしょ？","label":"incorrect","error_type":"particle","register":"casual","note":"欲しい takes が, not を, to mark the desired object.","source_text":"これが欲しかったんでしょ？"}
+{"text":"先生、失礼いたしますが、これが欲しかったんでしょ？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal keigo 失礼いたします with casual んでしょ toward a teacher.","source_text":"これが欲しかったんでしょ？"}
+{"text":"ごめんね、このたびはお見のがしくださったらと望んでおります。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual ごめんね with formal keigo このたびは and 望んでおります.","source_text":"このたびはお見のがしくださったらと望んでおります。"}
+{"text":"絵の中の誰もが幸せそうに大声で微笑んでいる。","label":"incorrect","error_type":"meaning","register":"casual","note":"微笑む means smiling quietly and cannot be modified by 大声で.","source_text":"絵の中の誰もが幸せそうに微笑んでいる。"}
+{"text":"絵の中の誰もが幸せそうな微笑んでいる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses noun-modifying 幸せそうな before a verb instead of adverbial 幸せそうに.","source_text":"絵の中の誰もが幸せそうに微笑んでいる。"}

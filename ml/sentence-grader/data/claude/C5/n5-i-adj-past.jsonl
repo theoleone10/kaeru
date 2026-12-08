@@ -1,0 +1,20 @@
+{"text":"ジェーンの話の内容に、ほとんど聞き取れなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of が for the object of 聞き取れる.","source_text":"ジェーンの話の内容が、ほとんど聞き取れなかった。"}
+{"text":"この本が読むのに、どれぐらいかかった？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 読む.","source_text":"この本を読むのに、どれぐらいかかった？"}
+{"text":"この本を目で読むのに、どれぐらいの時間の長さがかかった？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 目で読む and 時間の長さがかかる are unnatural literal phrasing.","source_text":"この本を読むのに、どれぐらいかかった？"}
+{"text":"これに避けられなかったように思われる。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of は for the topic of 避けられなかった.","source_text":"これは避けられなかったように思われる。"}
+{"text":"これは避けられなかったように思われるです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です directly to plain verb 思われる instead of 思われます.","source_text":"これは避けられなかったように思われる。"}
+{"text":"あなたの時計をみつかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を with intransitive verb みつかる instead of が or は.","source_text":"あなたの時計はみつかった。"}
+{"text":"来週の日曜日に、あなたの時計はみつかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses past tense みつかった with future time expression 来週の日曜日に.","source_text":"あなたの時計はみつかった。"}
+{"text":"彼らを退却するしかなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses object particle を for the subject of intransitive 退却する.","source_text":"彼らは退却するしかなかった。"}
+{"text":"彼らはとても困りましたが、退却するしかなかった。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 困りましたが with plain casual しかなかった.","source_text":"彼らは退却するしかなかった。"}
+{"text":"彼女の言いたことは意味をなさなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"言いた is an invalid past form of 言う; should be 言った.","source_text":"彼女の言ったことは意味をなさなかった。"}
+{"text":"彼女が口を使って言ったことは意味をなさなかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 口を使って言った is an unnatural literal translation.","source_text":"彼女の言ったことは意味をなさなかった。"}
+{"text":"パレードを私のいたところからはよく見えなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を with intransitive 見える instead of は or が.","source_text":"パレードは私のいたところからはよく見えなかった。"}
+{"text":"パレードは私のいるたところからはよく見えなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"いるた is an invalid past form of いる; should be いた.","source_text":"パレードは私のいたところからはよく見えなかった。"}
+{"text":"気分を悪くて入院したが結果的にはたいしたことはなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with い-adjective 悪い.","source_text":"気分が悪くて入院したが結果的にはたいしたことはなかった。"}
+{"text":"気分が悪いで入院したが結果的にはたいしたことはなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses invalid conjunctive form 悪いで instead of 悪くて.","source_text":"気分が悪くて入院したが結果的にはたいしたことはなかった。"}
+{"text":"問題が難しかったのに、生徒は答えられなかった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses contrastive のに instead of causal ので after 難しかった.","source_text":"生徒は答えられなかった。"}
+{"text":"明日、生徒は答えられなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses past tense 答えられなかった with future time adverb 明日.","source_text":"生徒は答えられなかった。"}
+{"text":"誰も彼を近寄らなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with intransitive verb 近寄る.","source_text":"誰も彼には近寄らなかった。"}
+{"text":"彼はとても優しかったですが、誰も彼には近寄らなかったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 優しかったですが with casual plain 近寄らなかったよ.","source_text":"誰も彼には近寄らなかった。"}
+{"text":"ジェーンが速いに話したので、話の内容がほとんど聞き取れなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses invalid adverb form 速いに instead of 速く.","source_text":"ジェーンの話の内容が、ほとんど聞き取れなかった。"}

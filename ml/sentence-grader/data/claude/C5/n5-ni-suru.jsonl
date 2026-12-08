@@ -1,0 +1,15 @@
+{"text":"私はあなたの夢について読んで楽しいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot attach でした to an i-adjective; should be 楽しかったです.","source_text":"私はあなたの夢について読んで楽しかった。"}
+{"text":"彼らはその島にたどり着くのに重い仕事をした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 重い仕事をした is unnatural; natives say 苦労した.","source_text":"彼らはその島にたどり着くのに苦労した。"}
+{"text":"日本にはたくさんの温泉をある。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the existence verb ある.","source_text":"日本にはたくさんの温泉がある。"}
+{"text":"日本にはたくさんの温泉がいる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses animate いる instead of inanimate ある for hot springs.","source_text":"日本にはたくさんの温泉がある。"}
+{"text":"日が落ちると、この辺に人を集まってくる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb 集まる.","source_text":"日が落ちると、この辺に人が集まってくる。"}
+{"text":"今君に言ったことは忘れってはいけない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"忘れって is an invalid て-form of ichidan verb 忘れる; should be 忘れて.","source_text":"今君に言ったことは忘れてはいけない。"}
+{"text":"僕のじいちゃんは、週末にするとビールを飲んでたなぁ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses にする (choose) with になる for the weekend arriving naturally.","source_text":"僕のじいちゃんは、週末になるとビールを飲んでたなぁ。"}
+{"text":"僕のじいちゃんは、週末になるとビールが飲んでたなぁ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 飲む.","source_text":"僕のじいちゃんは、週末になるとビールを飲んでたなぁ。"}
+{"text":"どのフォルダにファイルが保存しましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the object of transitive 保存する.","source_text":"どのフォルダにファイルを保存しましたか。"}
+{"text":"どのフォルダにファイルを保存するましたか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid polite past 保存するました; should conjugate する to しました.","source_text":"どのフォルダにファイルを保存しましたか。"}
+{"text":"バスを完全に止まるまで席に着いていて下さい。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the intransitive verb 止まる.","source_text":"バスが完全に止まるまで席に着いていて下さい。"}
+{"text":"バスが完全に止まるまで危ないですから、席に着いていろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 危ないですから with rough casual imperative いろよ.","source_text":"バスが完全に止まるまで席に着いていて下さい。"}
+{"text":"彼女は彼に優しくキスにした。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses にする (choose) instead of をする for performing a kiss.","source_text":"彼女は彼に優しくキスをした。"}
+{"text":"彼女は彼に優しくキスを作った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation キスを作った; natives say キスをした.","source_text":"彼女は彼に優しくキスをした。"}
+{"text":"日が落ちると、この辺に人が集まってきますが、少しうるさいだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 集まってきます with rough casual だろ in one sentence.","source_text":"日が落ちると、この辺に人が集まってくる。"}

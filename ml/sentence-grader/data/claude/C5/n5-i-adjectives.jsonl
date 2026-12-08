@@ -1,0 +1,13 @@
+{"text":"おいしいローストチキンを私のお気に入りの料理の1つです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は for the topic before です.","source_text":"おいしいローストチキンは私のお気に入りの料理の1つです。"}
+{"text":"質の良いサービスが求められていましたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches です after past polite verb 求められていました, which is ungrammatical.","source_text":"質の良いサービスが求められている。"}
+{"text":"兄は新しい車を満足していない。","label":"incorrect","error_type":"particle","register":"casual","note":"満足する requires に, not を, for what someone is satisfied with.","source_text":"兄は新しい車に満足していない。"}
+{"text":"兄は新しい車について満足を持っていない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 満足を持っていない is an unnatural literal translation of 満足していない.","source_text":"兄は新しい車に満足していない。"}
+{"text":"このコーヒーは暑くないんですか？","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses 暑い (weather heat) instead of 熱い for a hot drink.","source_text":"暑くないんですか？"}
+{"text":"外は全然暑くないですが、お前はなぜ半袖なんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 暑くないです with rough casual お前 and なんだよ.","source_text":"暑くないんですか？"}
+{"text":"彼にはこんなのたやすい事ですから、心配すんなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですから with rough casual prohibition すんなよ.","source_text":"彼にはこんなのたやすい事だからね。"}
+{"text":"減量は容易くないから、すぐに痩せられる。","label":"incorrect","error_type":"meaning","register":"casual","note":"容易くない (not easy) contradicts the consequence すぐに痩せられる (lose weight quickly).","source_text":"減量は容易くない。"}
+{"text":"減量は容易くないが、最後まで諦めるない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"諦めるない is an invalid negative conjugation; should be 諦めない.","source_text":"減量は容易くない。"}
+{"text":"この文を自然に聞こえるんだけど、文法的には正しくないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は/が with intransitive verb 聞こえる.","source_text":"この文は自然に聞こえるんだけど、文法的には正しくないよ。"}
+{"text":"この文は自然に聞こえったんだけど、文法的には正しくないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"聞こえった is an invalid past form; ichidan 聞こえる becomes 聞こえた.","source_text":"この文は自然に聞こえるんだけど、文法的には正しくないよ。"}
+{"text":"おいしいローストチキンは俺のお気に入りの料理の1つでございます。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual pronoun 俺 with very formal でございます.","source_text":"おいしいローストチキンは私のお気に入りの料理の1つです。"}
+{"text":"質の良いサービスが求められていますが、今のままだと全然ダメだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 求められています with rough casual ダメだぜ in one sentence.","source_text":"質の良いサービスが求められている。"}

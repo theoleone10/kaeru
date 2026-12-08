@@ -1,0 +1,4 @@
+{"text":"その分野の専門家ですら、その結果を簡単に想像できた。","label":"incorrect","error_type":"meaning","register":"written","note":"専門家ですら contradicts positive 簡単に想像できた; expects a negative result.","source_text":"想像すらできなかった。"}
+{"text":"完成した姿を想像すらできれば、計画を進めることができる。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses すら instead of さえ in the conditional さえ〜ば pattern.","source_text":"想像すらできなかった。"}
+{"text":"嫉妬深い人は、友達にすら、意地悪をして、満足感が得る。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を with transitive verb 得る.","source_text":"嫉妬深い人は、友達にすら、意地悪をして、満足感を得る。"}
+{"text":"嫉妬深い人は、友達にすら、意地悪をして、満足感を得ります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"得ります is an invalid conjugation of ichidan verb 得る; should be 得ます.","source_text":"嫉妬深い人は、友達にすら、意地悪をして、満足感を得る。"}

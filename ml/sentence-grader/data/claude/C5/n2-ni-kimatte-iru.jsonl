@@ -1,0 +1,9 @@
+{"text":"もしかしたら、うちの母はノーと言うに決まっている。","label":"incorrect","error_type":"meaning","register":"casual","note":"もしかしたら expresses uncertainty and contradicts the absolute certainty of に決まっている.","source_text":"うちの母はノーと言うに決まっている。"}
+{"text":"彼はそう言いましたが、それは出任せに決まってるよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite 言いました with casual contracted に決まってるよ in one sentence.","source_text":"彼はそう言ったがそれは出任せに決まっている。"}
+{"text":"彼はそう言ったが、それを出任せに決まっている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が for the subject of 出任せに決まっている.","source_text":"彼はそう言ったがそれは出任せに決まっている。"}
+{"text":"昨日、私たちはその計画を中止するに決まっている。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses に決まっている with ことにした for a past decision made yesterday.","source_text":"そんな計画は失敗するに決まっている。"}
+{"text":"本報告書において、当計画は失敗するに決まってる。","label":"incorrect","error_type":"register","register":"written","note":"Casual に決まってる clashes with formal written report style 本報告書において.","source_text":"そんな計画は失敗するに決まっている。"}
+{"text":"テレビを見ながら宿題を実行するなんて、そんなのダメに決まってるでしょ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 宿題をする rather than stiff 宿題を実行する.","source_text":"テレビを見ながら宿題なんて、そんなのダメに決まってるでしょ。"}
+{"text":"テレビを見りながら宿題なんて、そんなのダメに決まってるでしょ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見りながら is an invalid conjugation of ichidan verb 見る; should be 見ながら.","source_text":"テレビを見ながら宿題なんて、そんなのダメに決まってるでしょ。"}
+{"text":"試合を負けたから、トムは落ち込んでるに決まってるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with 負ける; should be 試合に負けた.","source_text":"トムは落ち込んでるに決まってるよ。"}
+{"text":"試験に落ったから、トムは落ち込んでるに決まってるよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"落った is an invalid past conjugation of ichidan verb 落ちる; should be 落ちた.","source_text":"トムは落ち込んでるに決まってるよ。"}

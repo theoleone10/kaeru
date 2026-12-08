@@ -1,0 +1,19 @@
+{"text":"サミにその時、まだ16歳だった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は to mark the subject サミ.","source_text":"サミはその時、まだ16歳だった。"}
+{"text":"私達は通例、1日に3個食事をする。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses object counter 個 instead of frequency counter 回 for meals.","source_text":"私達は通例、1日に3回食事をする。"}
+{"text":"私達は通例、1日に3回食事がする。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を before the transitive verb する.","source_text":"私達は通例、1日に3回食事をする。"}
+{"text":"大型と小型の2匹の飛行機が、ハンガー内で停止していました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses animal counter 匹 instead of machine counter 台 for airplanes.","source_text":"大型と小型の2台の飛行機が、ハンガー内で停止していました。"}
+{"text":"大型と小型の2台の飛行機が、ハンガー内で停止しますでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid polite past form 停止しますでした; should be 停止していました.","source_text":"大型と小型の2台の飛行機が、ハンガー内で停止していました。"}
+{"text":"私達は二冊の柱の間に針金を張った。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses book counter 冊 with long-object counter 本 for pillars.","source_text":"私達は二本の柱の間に針金を張った。"}
+{"text":"私達は二本の柱の間を針金を張った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に to mark the location between pillars.","source_text":"私達は二本の柱の間に針金を張った。"}
+{"text":"シナモンドーナツを3杯おねがいします。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses drink counter 杯 with small-object counter 個 for donuts.","source_text":"シナモンドーナツを3個おねがいします。"}
+{"text":"シナモンドーナツを3個私に与えてください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation; natives say おねがいします or ください, not 与えてください.","source_text":"シナモンドーナツを3個おねがいします。"}
+{"text":"私には母方のいとこが3匹います。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses animal counter 匹 instead of 人 for human cousins.","source_text":"私には母方のいとこが3人います。"}
+{"text":"私から母方のいとこが3人います。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses から instead of には to mark the person having cousins.","source_text":"私には母方のいとこが3人います。"}
+{"text":"彼女は17歳を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation of 'has 17 years'; natives say 17歳です.","source_text":"彼女は17歳です。"}
+{"text":"彼女は17歳ですが、もうすぐ18歳になるぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual sentence-ender ぜ.","source_text":"彼女は17歳です。"}
+{"text":"それは25台の水夫が乗り組んだ船だった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses machine counter 台 instead of 人 for sailors.","source_text":"それは25人の水夫が乗り組んだ船だった。"}
+{"text":"それは25人の水夫が乗り組みた船だった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"乗り組みた is an invalid た-form of 乗り組む; should be 乗り組んだ.","source_text":"それは25人の水夫が乗り組んだ船だった。"}
+{"text":"彼はアパートへ一人で住んでいます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses directional へ instead of に for the residence location.","source_text":"彼はアパートに一人で住んでいます。"}
+{"text":"彼はアパートに一人で住んでいますが、部屋はとても狭いんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 住んでいます with rough casual 狭いんだぜ.","source_text":"彼はアパートに一人で住んでいます。"}
+{"text":"日本人一人当たりの米の消費量は、50年前の約半分でなっている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に with なる for a resulting state.","source_text":"日本人一人当たりの米の消費量は、50年前の約半分になっている。"}
+{"text":"日本人一人当たりの米の消費量は、50年前の約半分になりている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"なりている uses an invalid て-form of なる; should be なっている.","source_text":"日本人一人当たりの米の消費量は、50年前の約半分になっている。"}

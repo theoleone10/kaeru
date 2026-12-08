@@ -1,0 +1,11 @@
+{"text":"それは一種の冗談にすぎませんが、お前、そんなに気にするなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite にすぎませんが with rough casual お前 and 気にするなよ.","source_text":"それは一種の冗談にすぎない。"}
+{"text":"それは一種な冗談にすぎない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"一種 takes の, not な; should be 一種の冗談.","source_text":"それは一種の冗談にすぎない。"}
+{"text":"君が会議室に話していた計画は机上の空論にすぎないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location 会議室 where speaking occurred.","source_text":"君の言っていることは机上の空論にすぎないよ。"}
+{"text":"君の計画はもう失敗したのだから、今はあきらめるにすぎないよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses にすぎない instead of しかない for having no choice but to give up.","source_text":"君の言っていることは机上の空論にすぎないよ。"}
+{"text":"お前がやっていることは現実から逃避にすぎない。","label":"incorrect","error_type":"particle","register":"casual","note":"Drops the required の between 現実から and the noun 逃避.","source_text":"まえのやっていることはげんじつからのとうひにすぎない。"}
+{"text":"お前のやってることは、まじで現実からの逃避にすぎません。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes rough casual お前 and まじで with formal polite にすぎません.","source_text":"まえのやっていることはげんじつからのとうひにすぎない。"}
+{"text":"彼は私が心から尊敬している素晴らしい恩師にすぎない。","label":"incorrect","error_type":"meaning","register":"written","note":"にすぎない is dismissive and clashes with 心から尊敬している素晴らしい恩師.","source_text":"彼はでくの坊にすぎない。"}
+{"text":"永久的な平和はきっと来るに過ぎない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に過ぎない instead of に違いない with きっと来る for strong certainty.","source_text":"永久的な平和など幻想に過ぎない。"}
+{"text":"永久的な平和など、美しいすぎる幻想に過ぎない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"美しいすぎる is an invalid conjugation; drop い to form 美しすぎる.","source_text":"永久的な平和など幻想に過ぎない。"}
+{"text":"風邪を捕まえたというのは、仕事を怠ける口実にすぎない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal translation 風邪を捕まえた is unnatural; natives say 風邪をひいた.","source_text":"それは怠ける口実にすぎない。"}
+{"text":"それは勉強から怠ける口実にすぎない。","label":"incorrect","error_type":"particle","register":"written","note":"怠ける takes を for the omitted task, not から.","source_text":"それは怠ける口実にすぎない。"}

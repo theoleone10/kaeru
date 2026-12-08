@@ -1,0 +1,4 @@
+{"text":"外を出ないで。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with 出る for the destination 外.","source_text":"外には出ないで。"}
+{"text":"学校のルールでは、外に出ないでください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses polite request ないでください instead of rule-stating てはいけません after ルールでは.","source_text":"外には出ないで。"}
+{"text":"彼は本をさかさまに入れないで下さい。","label":"incorrect","error_type":"meaning","register":"polite","note":"ないでください addresses the listener, not a third-person subject like 彼.","source_text":"本をさかさまに入れないで下さい。"}
+{"text":"新しいな本をさかさまに入れないで下さい。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches な to い-adjective 新しい; should be 新しい本.","source_text":"本をさかさまに入れないで下さい。"}

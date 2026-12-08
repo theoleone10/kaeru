@@ -1,0 +1,19 @@
+{"text":"母親はひどいに疲れていた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses ひどいに instead of adverb form ひどく for an い-adjective.","source_text":"母親はひどく疲れていた。"}
+{"text":"母親は明日、ひどく疲れていた。","label":"incorrect","error_type":"meaning","register":"written","note":"Past state 疲れていた contradicts the future time word 明日.","source_text":"母親はひどく疲れていた。"}
+{"text":"彼女は夫をひどくおびえていた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive verb おびえる.","source_text":"彼女は夫にひどくおびえていた。"}
+{"text":"君の時計を合ってる？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が with intransitive verb 合う.","source_text":"君の時計は合ってる？"}
+{"text":"君の時計は正しい時間を持ってる？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation; natives say 時計は合ってる instead of 時間を持ってる.","source_text":"君の時計は合ってる？"}
+{"text":"私の父は今本が読んでいません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of 読む.","source_text":"私の父は今本を読んでいません。"}
+{"text":"私の父は今本を読んでいませんが、母はテレビを見てるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 読んでいません with rough casual 見てるだろ in one sentence.","source_text":"私の父は今本を読んでいません。"}
+{"text":"メアリーは何時間もじっと座って海に眺めていることがある。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を for the direct object of 眺める.","source_text":"メアリーは何時間もじっと座って海を眺めていることがある。"}
+{"text":"メアリーは何時間もじっと座りて海を眺めていることがある。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"座りて is an invalid て-form of 座る; should be 座って.","source_text":"メアリーは何時間もじっと座って海を眺めていることがある。"}
+{"text":"いい子にしていたら、あめをあげますから、静かにしろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite あげますから with rough casual imperative 静かにしろ.","source_text":"いい子にしていたら、あめをあげよう。"}
+{"text":"いい子にしていたら、母が私にあめをあげます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses あげる instead of くれる when someone gives to the speaker.","source_text":"いい子にしていたら、あめをあげよう。"}
+{"text":"彼らの倉庫には大量の穀物が蓄えている。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses transitive 蓄えている with inanimate subject where 蓄えてある or passive is required.","source_text":"彼らは大量の穀物を蓄えている。"}
+{"text":"彼らは大きい数の穀物を蓄えている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural literal phrasing; natives say 大量の穀物 instead of 大きい数の穀物.","source_text":"彼らは大量の穀物を蓄えている。"}
+{"text":"今の収入を満足している。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with intransitive verb 満足する.","source_text":"今の収入に満足している。"}
+{"text":"今の収入にあまり満足している。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"あまり requires negative 満足していない, not affirmative 満足している.","source_text":"今の収入に満足している。"}
+{"text":"いつまでも君に愛してるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 愛する.","source_text":"いつまでも愛してるよ。"}
+{"text":"すべての時間に愛してるよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation of always; natives say いつまでも or いつも.","source_text":"いつまでも愛してるよ。"}
+{"text":"公園にシャボン玉を吹いて遊んでいる園児をみて,ニヤニヤしていた男が逮捕された。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of で for the location of action.","source_text":"公園でシャボン玉を吹いて遊んでいる園児をみて,ニヤニヤしていた男が逮捕された。"}
+{"text":"公園でシャボン玉を吹いて遊んでいる園児をみって,ニヤニヤしていた男が逮捕された。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"みって is an invalid て-form of 見る; should be みて.","source_text":"公園でシャボン玉を吹いて遊んでいる園児をみて,ニヤニヤしていた男が逮捕された。"}

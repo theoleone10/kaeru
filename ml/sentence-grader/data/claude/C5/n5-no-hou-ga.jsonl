@@ -1,0 +1,12 @@
+{"text":"薬から食餌療法の方が効くと信じています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses から instead of より to mark the standard of comparison.","source_text":"薬より食餌療法の方が効くと信じています。"}
+{"text":"薬より食餌療法の方が効くと信じっています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Invalid て-form 信じって for ichidan verb 信じる; should be 信じて.","source_text":"薬より食餌療法の方が効くと信じています。"}
+{"text":"私は野球と同じぐらいテニスのほうが好きだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"のほうが expresses a greater degree and contradicts と同じぐらい (equal degree).","source_text":"私は野球よりもテニスのほうが好きだ。"}
+{"text":"私はすべてのスポーツの中でテニスのほうが一番好きだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses two-way のほうが where superlative が一番 is required for a group.","source_text":"私は野球よりもテニスのほうが好きだ。"}
+{"text":"私の方がまだトムに背は高いわ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of より to mark the comparison target トム.","source_text":"私の方がまだトムより背は高いわ。"}
+{"text":"私の方がまだトムより体の高さが高いわ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 背が高い instead of awkward 体の高さが高い.","source_text":"私の方がまだトムより背は高いわ。"}
+{"text":"ネイティブの方が、私の間違いを直ってくれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses intransitive 直る with object particle を; should be transitive 直して.","source_text":"ネイティブの方が、私の間違いを直してくれました。"}
+{"text":"この村には年配の方が大勢あります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses inanimate あります for people instead of animate います.","source_text":"この村には年配の方が大勢います。"}
+{"text":"この村で年配の方が大勢います。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for location of existence with います.","source_text":"この村には年配の方が大勢います。"}
+{"text":"概して女性のほうが男性より語学を得意だ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が before the na-adjective 得意だ.","source_text":"概して女性のほうが男性より語学が得意だ。"}
+{"text":"概して女性のほうが男性より語学が得意じゃん。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes stiff written adverb 概して with colloquial casual ending じゃん.","source_text":"概して女性のほうが男性より語学が得意だ。"}
+{"text":"ネイティブの方が、私の間違いを直してくれましたが、すごく助かったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite くれましたが and honorific 方 with rough casual ぜ.","source_text":"ネイティブの方が、私の間違いを直してくれました。"}

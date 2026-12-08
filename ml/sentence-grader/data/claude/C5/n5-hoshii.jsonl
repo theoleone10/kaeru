@@ -1,0 +1,19 @@
+{"text":"田中さんは本が欲しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot use 欲しい directly for a third person's desire; use 欲しがっています.","source_text":"私は本が欲しい。"}
+{"text":"私は本を読むことが欲しい。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ことが欲しい for an action where 読みたい is required.","source_text":"私は本が欲しい。"}
+{"text":"私は自分でこのレポートをフランス語に訳して欲しいよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses て欲しい with 自分で for own action; needs 訳したい instead.","source_text":"このレポート、フランス語に訳して欲しいよ。"}
+{"text":"すみませんが、このレポート、フランス語に訳して欲しいよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite すみませんが with casual 訳して欲しいよ in one sentence.","source_text":"このレポート、フランス語に訳して欲しいよ。"}
+{"text":"観光案内所では、ほしい人には誰にでも町の地図があげました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of あげました.","source_text":"観光案内所では、ほしい人には誰にでも町の地図をあげました。"}
+{"text":"観光案内所では、ほしい人には誰にでも町の地図をあげりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"あげりました is an invalid ます-form of あげる; should be あげました.","source_text":"観光案内所では、ほしい人には誰にでも町の地図をあげました。"}
+{"text":"彼女は、彼をぜひ今いる所に留まってほしいと言った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に for the person asked in 〜てほしい.","source_text":"彼女は、彼にぜひ今いる所に留まってほしいと言った。"}
+{"text":"彼女は彼にかばんが運んでほしいと頼んだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of 運ぶ.","source_text":"彼女は彼にかばんを運んでほしいと頼んだ。"}
+{"text":"彼女は彼にかばんを運んでほしいと頼みた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"頼みた is an invalid た-form of 頼む; should be 頼んだ.","source_text":"彼女は彼にかばんを運んでほしいと頼んだ。"}
+{"text":"貸し切りバスを一台都合して欲しいんですが、よろしくね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 欲しいんですが with casual よろしくね in one sentence.","source_text":"貸し切りバスを一台都合して欲しいんですが。"}
+{"text":"社長、何のサンドイッチが欲しいですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Asking a superior 〜が欲しいですか is inappropriately direct.","source_text":"何のサンドイッチが欲しい？"}
+{"text":"お腹に入れるために、何のサンドイッチが欲しい？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but お腹に入れるために is awkward; natives just ask what sandwich.","source_text":"何のサンドイッチが欲しい？"}
+{"text":"机の上のメモで欲しいもの書いといたから、帰りに買ってきて。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the surface written on.","source_text":"机の上のメモに欲しいもの書いといたから、帰りに買ってきて。"}
+{"text":"机の上のメモに欲しいもの書いといたから、帰りに買いてきて。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いて is an invalid て-form of 買う; should be 買って.","source_text":"机の上のメモに欲しいもの書いといたから、帰りに買ってきて。"}
+{"text":"私も新しいパソコンを買うことが欲しいな。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 買うことが欲しい for an action; should use 買いたい.","source_text":"私も新しいパソコン欲しいな。"}
+{"text":"私も古くない新しいパソコンが欲しいな。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 古くない新しい is redundant; natives just say 新しいパソコン.","source_text":"私も新しいパソコン欲しいな。"}
+{"text":"彼女は、彼にぜひ今いる所に留まってほしいと言いましたが、彼は出て行ったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite 言いましたが with casual 出て行ったよ in one sentence.","source_text":"彼女は、彼にぜひ今いる所に留まってほしいと言った。"}
+{"text":"トムは、メアリーが彼にして欲しいことが何なのか、分からないふりにした。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を; the expression for pretending is ふりをする.","source_text":"トムは、メアリーが彼にして欲しいことが何なのか、分からないふりをした。"}
+{"text":"トムは、メアリーが彼にして欲しいことが何なのか、分からなくふりをした。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses adverbial 分からなく before noun ふり; should be 分からないふり.","source_text":"トムは、メアリーが彼にして欲しいことが何なのか、分からないふりをした。"}

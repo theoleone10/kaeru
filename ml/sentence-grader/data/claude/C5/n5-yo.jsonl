@@ -1,0 +1,11 @@
+{"text":"ここに給料は、雀の涙程度よ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of の to modify the noun 給料.","source_text":"ここの給料は、雀の涙程度よ。"}
+{"text":"彼は教室でいるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for location of existence with いる.","source_text":"彼は教室にいるよ。"}
+{"text":"彼は教室の中に存在しているよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 存在している is unnaturally stiff for simple いる.","source_text":"彼は教室にいるよ。"}
+{"text":"以上の理由により、非常時の備えはしておいた方がいいよ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes formal written 以上の理由により with casual spoken よ.","source_text":"非常時の備えはしておいた方がいいですよ。"}
+{"text":"非常時の備えはしておいた方をいいですよ。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が before the adjective いい.","source_text":"非常時の備えはしておいた方がいいですよ。"}
+{"text":"昨日の今頃は、テレビを見っていたよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見って is an invalid て-form of 見る; should be 見て.","source_text":"昨日の今頃は、テレビを見ていたよ。"}
+{"text":"昨日の今頃は、何を見ていたよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses assertive よ instead of question particle か or の.","source_text":"昨日の今頃は、テレビを見ていたよ。"}
+{"text":"トムはいじめっ子ですが、弟はとても優しいよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with casual plain form 優しいよ in one sentence.","source_text":"トムはいじめっ子だよ。"}
+{"text":"トムは人をいじめることをする子供だよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but いじめることをする子供 is awkwardly wordy for いじめっ子.","source_text":"トムはいじめっ子だよ。"}
+{"text":"ブラインドデートなんてしてことないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses て-form して instead of た-form した before ことない.","source_text":"ブラインドデートなんてしたことないよ。"}
+{"text":"ブラインドデートなんてしたことをないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が before ない in the experience construction.","source_text":"ブラインドデートなんてしたことないよ。"}

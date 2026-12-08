@@ -22,7 +22,7 @@ tatoeba:
   max_chars: 40
 
 positives:
-  cap_per_point: 400
+  cap_per_point: 800
   fill_below: 60           # points with fewer positives go on queue/C3-fill.txt
 
 c3:

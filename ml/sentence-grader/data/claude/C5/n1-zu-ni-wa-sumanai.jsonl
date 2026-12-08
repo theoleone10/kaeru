@@ -1,0 +1,2 @@
+{"text":"古典文学の研究を取り組むとき、私は辞書なしではすませない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses particle を instead of に with intransitive verb 取り組む.","source_text":"私は辞書なしではすませない。"}
+{"text":"英語の文章がとても簡単だったので、私は辞書を使わずには済みませんでした。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses ずには済まない with ずに済む; easy text means managing without a dictionary.","source_text":"私は辞書なしではすませない。"}

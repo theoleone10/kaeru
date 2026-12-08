@@ -1,0 +1,2 @@
+{"text":"トムが飼っている子犬は、体重がわずか2キロからあるんだよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"からある emphasizes a surprisingly large amount, clashing with わずか2キロ.","source_text":"トムとは数年前からの知り合いだよ。"}
+{"text":"トムとは数年前からの知り合いなのに、彼の誕生日が忘れてしまったよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 忘れてしまった.","source_text":"トムとは数年前からの知り合いだよ。"}

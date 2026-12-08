@@ -1,0 +1,12 @@
+{"text":"彼の小説は全くの空想に即して書かれたものだ。","label":"incorrect","error_type":"meaning","register":"written","note":"に即して requires real facts or standards, not pure fantasy like 空想.","source_text":"彼の伝記は全くの事実に即して書かれたものだ。"}
+{"text":"彼の伝記ってさ、マジで事実に即して書かれたんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Uses formal に即して inside very casual speech with ってさ and マジで.","source_text":"彼の伝記は全くの事実に即して書かれたものだ。"}
+{"text":"市場の動向に即した新商品が開発しました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を with the active transitive verb 開発しました.","source_text":"市場の動向に即した新商品を開発しました。"}
+{"text":"市場の動向に即した新商品を開発しましたばかりです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ばかり to polite 開発しました instead of plain past 開発した.","source_text":"市場の動向に即した新商品を開発しました。"}
+{"text":"出題傾向に即した演習問題を取り組む。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with the verb 取り組む.","source_text":"出題傾向に即した演習問題に取り組む。"}
+{"text":"出題傾向に即した演習問題に取り組められるように準備する。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"取り組められる is an invalid double potential form; should be 取り組める.","source_text":"出題傾向に即した演習問題に取り組む。"}
+{"text":"駅前の大通りに即して慎重に取材を進める。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に即して for a physical street where に沿って is required.","source_text":"報道倫理に即して慎重に取材を進める。"}
+{"text":"報道倫理に即して慎重に取材を前に動かす。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural literal phrasing; natives say 取材を進める, not 取材を前に動かす.","source_text":"報道倫理に即して慎重に取材を進める。"}
+{"text":"生活習慣に即した介護プランを建設します。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation; 建設する is for buildings, not plans (use 作る).","source_text":"生活習慣に即した介護プランを作ります。"}
+{"text":"生活習慣に即した介護プランを作りますが、めっちゃ大変だよね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 作りますが and formal に即した with casual めっちゃ大変だよね.","source_text":"生活習慣に即した介護プランを作ります。"}
+{"text":"人口構造の変化に即して、地方の空き家が増えている。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses に即して for a concomitant trend where に伴って is required.","source_text":"人口構造に即した交通網の再編が進む。"}
+{"text":"人口構造に即した交通網の再編を進む。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with the intransitive verb 進む.","source_text":"人口構造に即した交通網の再編が進む。"}

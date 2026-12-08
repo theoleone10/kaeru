@@ -1,0 +1,12 @@
+{"text":"私たちは旅に続けないのが賢明だと思った。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with the transitive verb 続ける.","source_text":"私たちは旅を続けないのが賢明だと思った。"}
+{"text":"私たちは旅を続けないのが賢明だと思いた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"思いた is an invalid past form of 思う; should be 思った.","source_text":"私たちは旅を続けないのが賢明だと思った。"}
+{"text":"音が素晴らしいだね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches copula だ directly to the い-adjective 素晴らしい.","source_text":"音が素晴らしいね。"}
+{"text":"音が素晴らしいですが、値段がちょっと高いだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"音が素晴らしいね。"}
+{"text":"今朝に散歩したいような気がする。","label":"incorrect","error_type":"particle","register":"casual","note":"Relative time noun 今朝 cannot take the particle に.","source_text":"今朝は散歩したいような気がする。"}
+{"text":"今朝は散歩を取りたいような気がする。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation of 'take a walk'; natives say 散歩したい.","source_text":"今朝は散歩したいような気がする。"}
+{"text":"生まれて間もない子猫が一匹、家で紛れ込んできた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for destination with 紛れ込む.","source_text":"生まれて間もない子猫が一匹、家に紛れ込んできた。"}
+{"text":"生まれって間もない子猫が一匹、家に紛れ込んできた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"生まれって is an invalid て-form of 生まれる; should be 生まれて.","source_text":"生まれて間もない子猫が一匹、家に紛れ込んできた。"}
+{"text":"嵐がひどかったが、私たちは出港をやめた。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses が (but) where から or ので (because) is required.","source_text":"嵐が終わったとき、私たちは出港の準備をはじめた。"}
+{"text":"嵐が終わったとき、私たちは出港の準備をはじまった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses intransitive はじまる with を; requires transitive はじめた.","source_text":"嵐が終わったとき、私たちは出港の準備をはじめた。"}
+{"text":"猫はしゃべれないが、何を考えているか分からない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses が (but) even though the second clause is the expected result.","source_text":"猫がしゃべれたら、どんなこと言うかな？"}
+{"text":"猫はしゃべれませんが、もし話せたら面白いだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ません with rough casual だろ in one sentence.","source_text":"猫がしゃべれたら、どんなこと言うかな？"}

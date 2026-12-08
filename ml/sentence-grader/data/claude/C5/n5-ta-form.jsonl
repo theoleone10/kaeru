@@ -1,0 +1,12 @@
+{"text":"言い争いをして後味の悪い思い出を残った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb 残る.","source_text":"言い争いをして後味の悪い思い出が残った。"}
+{"text":"言い争いをして後味の悪いな思い出が残った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"悪い is an i-adjective and cannot take な before a noun.","source_text":"言い争いをして後味の悪い思い出が残った。"}
+{"text":"いよいよという時でなって彼は怖じ気付いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に before the verb なる.","source_text":"いよいよという時になって彼は怖じ気付いた。"}
+{"text":"いよいよという時になりて彼は怖じ気付いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"なりて is an invalid て-form of なる; should be なって.","source_text":"いよいよという時になって彼は怖じ気付いた。"}
+{"text":"最近一日24時間じゃ足りるないって思うようになってきた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"足りるない is ungrammatical; the negative of 足りる is 足りない.","source_text":"最近一日24時間じゃ足りないって思うようになってきた。"}
+{"text":"我々はその演奏者で拍手をおくった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に for the recipient of the applause.","source_text":"我々はその演奏者に拍手をおくった。"}
+{"text":"我々はその演奏者に拍手をあげた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 拍手をあげる is unnatural; natives say 拍手をおくった.","source_text":"我々はその演奏者に拍手をおくった。"}
+{"text":"トムはこれから、自分のやったことが間違っていたと認めた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Plain past 認めた conflicts with これから referring to a future action.","source_text":"トムは自分のやったことが間違っていたと認めた。"}
+{"text":"トムは自分のやったことが間違いていたと認めた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"間違いて is an invalid て-form of 間違う; should be 間違って.","source_text":"トムは自分のやったことが間違っていたと認めた。"}
+{"text":"僕は明日、起きあがった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Plain past 起きあがった conflicts with the future time word 明日.","source_text":"僕は起きあがった。"}
+{"text":"僕はとても眠かったですが、起きあがった。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with casual plain past 起きあがった.","source_text":"僕は起きあがった。"}
+{"text":"最近忙しくて大変ですが、一日24時間じゃ足りないって思うようになってきた。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with casual じゃ, って, and plain past きた.","source_text":"最近一日24時間じゃ足りないって思うようになってきた。"}

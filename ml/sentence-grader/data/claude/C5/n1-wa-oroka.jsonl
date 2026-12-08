@@ -1,0 +1,4 @@
+{"text":"彼は予選敗退はおろか、見事に大会で優勝した。","label":"incorrect","error_type":"lookalike","register":"written","note":"はおろか cannot express an opposite outcome; contrastive どころか is needed.","source_text":"彼はおろかにもがちょうを殺した。"}
+{"text":"僕はイタリア語のアルファベットはおろか、専門書も読めない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Reverses the scale of はおろか; the harder item must come first.","source_text":"僕はイタリア語を書くのはおろか読めもしない。"}
+{"text":"彼は漢字はおろか、ひらがなさえ読めなかって、手続きができなかった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"読めなかって is an invalid て-form of 読めない; should be 読めなくて.","source_text":"彼はおろかにもがちょうを殺した。"}
+{"text":"私はイタリア語を書くのはおろか読めもしませんが、旅行くらいなら問題ないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ません and formal はおろか with rough casual だろ.","source_text":"僕はイタリア語を書くのはおろか読めもしない。"}

@@ -1,0 +1,12 @@
+{"text":"ケーキをはじめ、そのあとクッキーを焼きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses をはじめ for a time sequence instead of a representative group example.","source_text":"ケーキをはじめ、手作りのお菓子が評判です。"}
+{"text":"ケーキをはじめ、手作りのお菓子を評判です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of が with the predicate 評判です.","source_text":"ケーキをはじめ、手作りのお菓子が評判です。"}
+{"text":"先生をはじめ、学校の人たちを心から感謝しています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に to mark the recipient of 感謝しています.","source_text":"先生をはじめ、学校の人たちに心から感謝しています。"}
+{"text":"先生をはじめ、学校の人たちに心から感謝していますから、これからも頑張るよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 感謝していますから with casual 頑張るよ in one sentence.","source_text":"先生をはじめ、学校の人たちに心から感謝しています。"}
+{"text":"新幹線をはじめ、多い電車が台風で止まった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"多い cannot directly modify a noun; must be 多くの電車.","source_text":"新幹線をはじめ、多くの電車が台風で止まった。"}
+{"text":"台風をはじめ、多くの電車が止まった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Confuses をはじめ with をきっかけに; 台風 is a trigger, not a train.","source_text":"新幹線をはじめ、多くの電車が台風で止まった。"}
+{"text":"小説をはじめ、歴史や科学の本もよく読みています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"読みています is an invalid verb form; should be 読んでいます.","source_text":"小説をはじめ、歴史や科学の本もよく読みます。"}
+{"text":"小説をはじめ、歴史や科学の本がよく読みます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を or も for the object of 読みます.","source_text":"小説をはじめ、歴史や科学の本もよく読みます。"}
+{"text":"ラーメンをはじめ、日本の食べ物は海外でも人気を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation 人気を持っています is unnatural; natives say 人気があります.","source_text":"ラーメンをはじめ、日本の食べ物は海外でも人気です。"}
+{"text":"アニメをはじめ、日本の食べ物は海外でも人気です。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses をはじめ instead of だけでなく; アニメ is not a Japanese food.","source_text":"ラーメンをはじめ、日本の食べ物は海外でも人気です。"}
+{"text":"トムはロシア語をはじめとして1ヶ国語しか話すことができない。","label":"incorrect","error_type":"meaning","register":"written","note":"をはじめとして implies multiple items, contradicting 1ヶ国語しか.","source_text":"トムはロシア語をはじめとして5ヶ国語を話すことができる。"}
+{"text":"トムはロシア語をはじめとして5ヶ国語を話すことができますし、英語もペラペラだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite できますし with casual ペラペラだよ in one sentence.","source_text":"トムはロシア語をはじめとして5ヶ国語を話すことができる。"}

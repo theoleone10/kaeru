@@ -1,0 +1,18 @@
+{"text":"ミルクをまだ一杯いただけませんか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses まだ instead of もう; 'one more' before a counter requires もう.","source_text":"ミルクをもう一杯いただけませんか。"}
+{"text":"ミルクにもう一杯いただけませんか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of いただく.","source_text":"ミルクをもう一杯いただけませんか。"}
+{"text":"トムはまだオーストラリアから戻ってこなかったと思うよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses まだ with simple past negative instead of ていない for 'not yet'.","source_text":"トムはまだオーストラリアから戻ってきてないと思うよ。"}
+{"text":"トムはまだオーストラリアで戻ってきてないと思うよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of から for the place Tom is returning from.","source_text":"トムはまだオーストラリアから戻ってきてないと思うよ。"}
+{"text":"予約はまだとった？","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses まだ with もう; asking 'already/yet' with past tense requires もう.","source_text":"予約はもうとった？"}
+{"text":"予約はもう作った？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation of 'make a reservation'; natives say 予約をとる.","source_text":"予約はもうとった？"}
+{"text":"火をまだ燃えてるの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を with intransitive verb 燃える instead of は or が.","source_text":"火はまだ燃えてるの？"}
+{"text":"火はまだ燃えたの？","label":"incorrect","error_type":"meaning","register":"casual","note":"Pairs まだ with past tense 燃えた instead of ongoing 燃えてる.","source_text":"火はまだ燃えてるの？"}
+{"text":"君はまだ子供ではない。","label":"incorrect","error_type":"meaning","register":"written","note":"Uses まだ ('not yet') instead of もう ('no longer'), creating an illogical meaning.","source_text":"君はもう子供ではない。"}
+{"text":"君はもう子供ではないですが、自分でやれよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ではないですが with rough casual imperative やれよ in one sentence.","source_text":"君はもう子供ではない。"}
+{"text":"傷口はまだグジュグジュしていますが、もう痛くないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite していますが with casual 痛くないよ in the same sentence.","source_text":"傷口はまだグジュグジュしています。"}
+{"text":"傷口はまだグジュグジュの状態を持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation; Japanese does not say a wound 'holds a state'.","source_text":"傷口はまだグジュグジュしています。"}
+{"text":"まだそのことに考えてるの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を (or no particle) with 考える.","source_text":"まだそのこと考えてるの？"}
+{"text":"まだそのこと考えているですか？","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to a plain verb instead of 考えていますか.","source_text":"まだそのこと考えてるの？"}
+{"text":"これは気に入らない、まだ一つほかのを見せてください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses まだ with もう; 'one more' before a counter requires もう一つ.","source_text":"これは気に入らない、もう一つほかのを見せてください。"}
+{"text":"これは気に入らない、もう一つほかのを見せってください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見せって is an invalid て-form of 見せる; should be 見せて.","source_text":"これは気に入らない、もう一つほかのを見せてください。"}
+{"text":"まだ完全には納得しなかったよね？","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses まだ with simple past negative instead of ていない for 'not yet'.","source_text":"まだ完全には納得してないよね？"}
+{"text":"まだ完全な納得を持ってないよね？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation; natives say 納得してない rather than 納得を持ってない.","source_text":"まだ完全には納得してないよね？"}

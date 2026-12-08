@@ -1,0 +1,12 @@
+{"text":"社長の家での食事は、少しだけごちそうずくめだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"少しだけ contradicts ずくめ, which means entirely or nothing but.","source_text":"社長の家での食事は、ごちそうずくめだった。"}
+{"text":"あの黒ずくめの紳士は、どの人間ですか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but どの人間ですか is unnatural; natives say 誰ですか or どなたですか.","source_text":"あの黒ずくめの紳士は誰ですか。"}
+{"text":"あの黒ずくめの紳士は、さっきここに立ちていた人ですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"立ちていた is an invalid て-form; should be 立っていた.","source_text":"あの黒ずくめの紳士は誰ですか。"}
+{"text":"彼は泥ずくめの服装をしていた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ずくめ for mud where まみれ (泥まみれ) is required.","source_text":"彼は黒ずくめの服装をしていた。"}
+{"text":"彼は黒ずくめの靴を履いていた。","label":"incorrect","error_type":"meaning","register":"casual","note":"黒ずくめ describes an entire outfit, not a single item like shoes.","source_text":"彼は黒ずくめの服装をしていた。"}
+{"text":"新しい職場は規則ずくめで、自由がありない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ありない is an invalid negative of ある; should be ない.","source_text":"新しい職場は規則ずくめで、自由がありません。"}
+{"text":"新しい職場の報告書は間違いずくめで、困っています。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ずくめ for mistakes where だらけ (間違いだらけ) is required.","source_text":"新しい職場は規則ずくめで、自由がありません。"}
+{"text":"雪の日、彼は白ずくめの格好に現れた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the attire he appeared in.","source_text":"雪の日、彼は白ずくめの格好で現れた。"}
+{"text":"留学生活は、驚きずくめの毎日を所有していた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 所有する cannot collocate with 毎日; natives say 毎日だった.","source_text":"留学生活は、驚きずくめの毎日だった。"}
+{"text":"留学生活に、驚きずくめの毎日だった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は or では for the study-abroad context.","source_text":"留学生活は、驚きずくめの毎日だった。"}
+{"text":"社長のお宅でのお食事をいただきましたが、ごちそうずくめだったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes humble polite いただきました with casual だったよ in one sentence.","source_text":"社長の家での食事は、ごちそうずくめだった。"}
+{"text":"雪の日、彼は白ずくめの格好で現れましたが、すごく驚いたんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 現れました with rough casual んだぜ in one sentence.","source_text":"雪の日、彼は白ずくめの格好で現れた。"}

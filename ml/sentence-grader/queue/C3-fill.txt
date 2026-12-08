@@ -3,7 +3,7 @@ n3-yagaru 24
 n3-ni-kurabete 10
 n3-wake 30
 n3-wake-ni-wa-ikanai 8
-n3-gimi 21
+n3-gimi 22
 n3-zurai 40
 n3-ippou-da 7
 n3-saichuu 27

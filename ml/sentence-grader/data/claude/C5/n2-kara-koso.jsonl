@@ -1,0 +1,12 @@
+{"text":"いそがしいからこそ、やすむじかんをひつようだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が before the na-adjective ひつようだ.","source_text":"いそがしいからこそ、やすむじかんがひつようだ。"}
+{"text":"いそがしいからこそ、たまにはやすみなければならない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"やすみなければ is an invalid negative form; should be やすまなければ.","source_text":"いそがしいからこそ、やすむじかんがひつようだ。"}
+{"text":"冬が長いからこそ、必ずしも雪がたくさん降るわけではないのです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses からこそ instead of からといって with 必ずしも〜わけではない.","source_text":"冬が長いからこそ、春が待ち遠しいのです。"}
+{"text":"冬が長いからこそ、春を待ち遠しいのです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が before the adjective 待ち遠しい.","source_text":"冬が長いからこそ、春が待ち遠しいのです。"}
+{"text":"家族がいたからこそ、これまで大きな努力を作ることができた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 努力を作る is an unnatural collocation; natives say 努力をする.","source_text":"家族がいたからこそ、ここまで頑張れた。"}
+{"text":"家族がいたからこそ、ここまで頑張れましたが、一人だったら絶対に無理だったんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 頑張れましたが with casual 無理だったんだ in one sentence.","source_text":"家族がいたからこそ、ここまで頑張れた。"}
+{"text":"皆が忙しいからこそ、お互いに声をかけ合いたいのですが、君も手伝ってくれよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite かけ合いたいのですが with casual 手伝ってくれよ in one sentence.","source_text":"皆が忙しいからこそ、声をかけ合いましょう。"}
+{"text":"皆が忙しいからこそ、困っている人を声をかけましょう。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for the recipient of 声をかける.","source_text":"皆が忙しいからこそ、声をかけ合いましょう。"}
+{"text":"情報が多いからこそ、正しいに選ぶ力が必要だ。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"正しいに is ungrammatical; the adverbial form of 正しい is 正しく.","source_text":"情報が多いからこそ、正しく選ぶ力が必要だ。"}
+{"text":"情報が多いからこそ、正しい情報を捕まえる力が必要だ。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 情報を捕まえる is an unnatural collocation; natives say 情報を選ぶ.","source_text":"情報が多いからこそ、正しく選ぶ力が必要だ。"}
+{"text":"雨の日だからこそ、傘を持って出かけたんだよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses からこそ for an ordinary reason where plain から is required.","source_text":"雨の日だからこそ、ゆっくり本が読めるんだよ。"}
+{"text":"雨の日だからこそ、一日中家にいなければならないとは限らないんだよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses からこそ instead of からといって with とは限らない.","source_text":"雨の日だからこそ、ゆっくり本が読めるんだよ。"}

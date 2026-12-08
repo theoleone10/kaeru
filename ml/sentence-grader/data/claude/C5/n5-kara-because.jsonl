@@ -1,0 +1,11 @@
+{"text":"父から私でコンピューターゲームが与えられた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に to mark the recipient of 与えられた.","source_text":"父から私にコンピューターゲームが与えられた。"}
+{"text":"心臓から尊敬します。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Uses anatomical 心臓 instead of 心; natives say 心から尊敬します.","source_text":"心から尊敬します。"}
+{"text":"先生はとても親切ですから、俺は心から尊敬しているんだ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですから with rough casual 俺 and 尊敬しているんだ.","source_text":"心から尊敬します。"}
+{"text":"3日たつから返事が来た。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses から (because) instead of てから (after) to express sequence.","source_text":"3日たってから返事が来た。"}
+{"text":"3日たってから返事が来ますでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"来ますでした is ungrammatical; past polite of 来る is 来ました.","source_text":"3日たってから返事が来た。"}
+{"text":"ここからヒルトンホテルまでどのくらい時間をかかりますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the intransitive verb かかる.","source_text":"ここからヒルトンホテルまでどのくらい時間がかかりますか。"}
+{"text":"ここからヒルトンホテルまでどのくらい時間がかかるですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"かかるですか is ungrammatical; use polite かかりますか instead.","source_text":"ここからヒルトンホテルまでどのくらい時間がかかりますか。"}
+{"text":"お前は首だ、と彼は藪から棒に私を告げた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に to mark the person being told.","source_text":"お前は首だ、と彼は藪から棒に私に告げた。"}
+{"text":"彼は上着のポケットからカギを取り出すから、ドアを開けました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses から (because) instead of てから (after) for sequential actions.","source_text":"彼は上着のポケットからカギを取り出した。"}
+{"text":"今とてもうれしいから、昨日父が私にコンピューターゲームをくれました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Reverses cause and effect: present happiness cannot cause yesterday's gift.","source_text":"父から私にコンピューターゲームが与えられた。"}
+{"text":"彼は上着のポケットからカギを取り出しましたから、もうすぐドアを開けるだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 取り出しましたから with rough casual 開けるだろ.","source_text":"彼は上着のポケットからカギを取り出した。"}

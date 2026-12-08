@@ -1,0 +1,6 @@
+{"text":"彼はよい息子をもって、それを彼の誉れとなっている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が with intransitive となっている.","source_text":"彼はよい息子をもって、それが彼の誉れとなっている。"}
+{"text":"彼はよい息子をもって、それが彼の誉れとなられている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Invalid passive or honorific なられている with inanimate subject それ.","source_text":"彼はよい息子をもって、それが彼の誉れとなっている。"}
+{"text":"当選者の発表は、システム障害をもって延期させていただきます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses をもって for an unintended cause where により is required.","source_text":"当選者の発表は、賞品の発送をもって代えさせていただきます。"}
+{"text":"当選者の発表は、賞品の発送をもちまして代えるよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes ultra-polite をもちまして with casual plain ending 代えるよ.","source_text":"当選者の発表は、賞品の発送をもって代えさせていただきます。"}
+{"text":"私は悔恨の情をもって回顧することを一つ所有している。","label":"incorrect","error_type":"unnatural","register":"written","note":"Uses 所有している (property ownership) instead of がある for a memory.","source_text":"私が悔恨の情をもって回顧することが一つある。"}
+{"text":"私が地下鉄をもって通勤していた頃を、今でも回顧することがある。","label":"incorrect","error_type":"meaning","register":"written","note":"をもって cannot express everyday transportation like a subway; use 地下鉄で.","source_text":"私が悔恨の情をもって回顧することが一つある。"}

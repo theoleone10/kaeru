@@ -1,0 +1,12 @@
+{"text":"何年も借金を返し続けたあげく、やっと家を買えた。","label":"incorrect","error_type":"meaning","register":"casual","note":"あげく requires an undesirable outcome, not successfully buying a house.","source_text":"何年も借金を放っておいたあげく、家を取られた。"}
+{"text":"何年も借金を放っておいたあげく、家を取れられた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"取れられた is an invalid passive form of 取る; should be 取られた.","source_text":"何年も借金を放っておいたあげく、家を取られた。"}
+{"text":"長時間の議論のあげく、計画は無事に承認された。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses あげく for a positive result where 末に or 結果 is needed.","source_text":"長時間の議論のあげく、計画は中止になった。"}
+{"text":"長時間の議論のあげく、計画は中止になりましたが、それは当然の結果である。","label":"incorrect","error_type":"register","register":"written","note":"Clashes polite なりました with written である in the same sentence.","source_text":"長時間の議論のあげく、計画は中止になった。"}
+{"text":"値段を比べ続けたあげく、結局ネットに買えなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the platform where buying happens.","source_text":"値段を比べ続けたあげく、結局買えなかった。"}
+{"text":"値段を比べ続けたあげく、結局買う行動を取れなかった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 買う行動を取れなかった is stiff; natives say 買えなかった.","source_text":"値段を比べ続けたあげく、結局買えなかった。"}
+{"text":"兄は一口食べたあげく、お腹を壊した。","label":"incorrect","error_type":"meaning","register":"casual","note":"あげく requires a prolonged process, not a single quick bite.","source_text":"兄は食べすぎたあげく、お腹を壊した。"}
+{"text":"兄は食べすぎたあげく、お腹が痛くになった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"痛くになった is ungrammatical; い-adjectives take く without に before なる.","source_text":"兄は食べすぎたあげく、お腹を壊した。"}
+{"text":"あげくのはてにボーナスをもらえた。","label":"incorrect","error_type":"meaning","register":"casual","note":"あげくのはてに requires a bad outcome, not happily receiving a bonus.","source_text":"あげくのはてにくびになった。"}
+{"text":"あげくのはてにくびになりましたが、本当に最悪だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なりました with rough casual だろ in one sentence.","source_text":"あげくのはてにくびになった。"}
+{"text":"嘘を重ねたあげく、彼は信用が失った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を; transitive 失う requires 信用を失った.","source_text":"嘘を重ねたあげく、彼は信用を失った。"}
+{"text":"一度だけ嘘をついたあげく、彼は信用を失った。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses あげく with ばかりに or せいで for a single act.","source_text":"嘘を重ねたあげく、彼は信用を失った。"}

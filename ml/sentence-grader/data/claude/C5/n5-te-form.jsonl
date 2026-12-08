@@ -1,0 +1,18 @@
+{"text":"財界では、法案提出断念に反発が強めているそうだ。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the direct object of transitive 強める.","source_text":"財界では、法案提出断念に反発を強めているそうだ。"}
+{"text":"医者へ診てもらったのか。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses directional へ instead of に for the agent of 診てもらう.","source_text":"医者に診てもらったのか。"}
+{"text":"体調が悪いだったから、医者に診てもらったのか。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だった directly to i-adjective 悪い; should be 悪かった.","source_text":"医者に診てもらったのか。"}
+{"text":"昨年建てられたその建物はとても大きいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Attaches だ directly to i-adjective 大きい, which is ungrammatical.","source_text":"昨年建てられたその建物はとても大きい。"}
+{"text":"昨年建てられたその建物はとても大きいサイズを持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation of 'has a big size' for a building.","source_text":"昨年建てられたその建物はとても大きい。"}
+{"text":"彼らは沈みゆく船に見捨てて逃げた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 見捨てる.","source_text":"彼らは沈みゆく船を見捨てて逃げた。"}
+{"text":"彼らは沈みゆく船を見捨てて、その船の中にとどまった。","label":"incorrect","error_type":"meaning","register":"written","note":"Contradicts 見捨てて by staying inside the ship right after abandoning it.","source_text":"彼らは沈みゆく船を見捨てて逃げた。"}
+{"text":"ほとんど全ての生徒がその噂に信じた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を with transitive 信じる, calquing English 'believe in'.","source_text":"ほとんど全ての生徒がその噂を信じた。"}
+{"text":"これらの計画は無期限に棚上げされていますけど、本当に困るぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ます-form with rough casual sentence-ending particle ぞ.","source_text":"これらの計画は無期限に棚上げされています。"}
+{"text":"これらの計画は無期限な棚上げされています。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses adnominal な instead of adverbial に before a verb.","source_text":"これらの計画は無期限に棚上げされています。"}
+{"text":"彼はその賞をもらって、自分の体に最高の栄誉を感じている。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives do not say feeling honor in one's body.","source_text":"彼はその賞を最高の栄誉だと感じている。"}
+{"text":"彼にその賞を最高の栄誉だと感じている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は or が for the subject of 感じている.","source_text":"彼はその賞を最高の栄誉だと感じている。"}
+{"text":"その事業もやがては採算が取れるために、努力を続けている。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses ために with non-volitional potential 取れる where ように is required.","source_text":"その事業もやがては採算が取れるようになるだろう。"}
+{"text":"その事業もやがては採算が取れるようになりますだろう。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches plain だろう directly to polite verb なります.","source_text":"その事業もやがては採算が取れるようになるだろう。"}
+{"text":"アリバイが彼女の無罪に証拠立てている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を for the direct object of 証拠立てる.","source_text":"アリバイが彼女の無罪を証拠立てている。"}
+{"text":"その毒性のある植物へ離れているべきです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses directional へ instead of から with 離れる.","source_text":"その毒性のある植物から離れているべきです。"}
+{"text":"財界では、法案提出断念に反発を強めていますが、政府は気にしないんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ます-form with rough casual んだぜ in one sentence.","source_text":"財界では、法案提出断念に反発を強めているそうだ。"}
+{"text":"その毒性のある植物から離れているべきですが、触っても平気だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だぜ in one sentence.","source_text":"その毒性のある植物から離れているべきです。"}

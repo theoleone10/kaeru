@@ -1,0 +1,18 @@
+{"text":"彼の母親が言いたことはうそではありませんでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses invalid past form 言いた instead of 言った for 言う.","source_text":"彼の母親が言ったことはうそではありませんでした。"}
+{"text":"彼の母親が言ったことをうそではありませんでした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of topic particle は before copula.","source_text":"彼の母親が言ったことはうそではありませんでした。"}
+{"text":"絶対に確信をあるというわけではありません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が with the intransitive verb ある.","source_text":"絶対に確信があるというわけではありません。"}
+{"text":"トム、何を知らないのに口を挟むものじゃありません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses 何を instead of 何も with the negative verb 知らない.","source_text":"トム、何も知らないのに口を挟むものじゃありません。"}
+{"text":"トム、何も知るないのに口を挟むものじゃありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ない directly to dictionary form 知る instead of 知らない.","source_text":"トム、何も知らないのに口を挟むものじゃありません。"}
+{"text":"私がチームの一員だと、足手まといをなるのではありませんか？","label":"incorrect","error_type":"particle","register":"polite","note":"Uses particle を instead of に before the verb なる.","source_text":"私がチームの一員だと、足手まといになるのではありませんか？"}
+{"text":"それは何の本ではありませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Cannot combine open question word 何 with confirmation-seeking ではありませんか.","source_text":"それは英語の本ではありませんか。"}
+{"text":"それは英語の本ではありませんが、日本語の本だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ではありませんが with rough casual だろ in one sentence.","source_text":"それは英語の本ではありませんか。"}
+{"text":"飾りつけしましたのは私じゃありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses polite しました before nominalizer の instead of plain した.","source_text":"飾りつけしたのは私じゃありません。"}
+{"text":"私は部屋を飾りつけじゃありません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses copula negative じゃありません instead of verb negative しません with を.","source_text":"飾りつけしたのは私じゃありません。"}
+{"text":"針に糸を通すことができらないので縫い物は好きではありません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Conjugates ichidan verb できる as できらない instead of できない.","source_text":"針に糸を通すことができないので縫い物は好きではありません。"}
+{"text":"それはもう解決したので、まだ問題ではありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses まだ (not yet) instead of もはや/もう after 解決した.","source_text":"それはもはや問題ではありません。"}
+{"text":"それはもはや問題ではありませんが、まだちょっと心配だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal もはや問題ではありませんが with rough casual だぜ.","source_text":"それはもはや問題ではありません。"}
+{"text":"このあたりによいレストランではありませんか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses copula ではありませんか with existential ありませんか after このあたりに.","source_text":"このあたりによいレストランをご存知ではありませんか。"}
+{"text":"私の体の中は病気ではないですよ。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 病気ではない, not 体の中は病気ではない.","source_text":"病気ではないですよ。"}
+{"text":"頭がとても痛くて熱があるので、病気ではないですよ。","label":"incorrect","error_type":"meaning","register":"polite","note":"Negative 病気ではないです contradicts the illness symptoms given before ので.","source_text":"病気ではないですよ。"}
+{"text":"針に糸を通すことができないので縫い物はとても好きではありません。","label":"incorrect","error_type":"meaning","register":"polite","note":"とても clashes with negative 好きではありません; あまり is needed.","source_text":"針に糸を通すことができないので縫い物は好きではありません。"}
+{"text":"このあたりによい料理を食べるための建物をご存知ではありませんか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 料理を食べるための建物 is an unnatural wording for レストラン.","source_text":"このあたりによいレストランをご存知ではありませんか。"}

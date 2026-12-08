@@ -1,0 +1,10 @@
+{"text":"卑下も自慢のうちだです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Stacks plain copula だ with polite です; should be うちです.","source_text":"卑下も自慢のうち。"}
+{"text":"私は床についてからも応接間の人声を意識にあった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が for the subject of intransitive verb あった.","source_text":"私は床についてからも応接間の人声が意識に会った。"}
+{"text":"トムでも同じことがしただろう。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of した.","source_text":"トムでも同じことをしただろう。"}
+{"text":"トムでも何もしただろう。","label":"incorrect","error_type":"meaning","register":"casual","note":"何も requires a negative verb like しなかった, not affirmative した.","source_text":"トムでも同じことをしただろう。"}
+{"text":"君もボストンで居たの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に with existence verb いる.","source_text":"君もボストンに居たの？"}
+{"text":"君もボストンに存在していたの？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 居た instead of stiff 存在していた for people.","source_text":"君もボストンに居たの？"}
+{"text":"今後もおつきあいいただけるようを願っています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses particle を after よう where に or no particle is required.","source_text":"今後もおつきあいいただけるよう願っています。"}
+{"text":"ママもパパもひどいにいらだっているの。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses ひどいに instead of adverbial ひどく for the い-adjective ひどい.","source_text":"ママもパパもひどくいらだっているの。"}
+{"text":"今後もおつきあいいただけるよう願っていますが、よろしく頼むぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 願っています with rough casual よろしく頼むぜ.","source_text":"今後もおつきあいいただけるよう願っています。"}
+{"text":"他の人は誰もいらだっていないのに、パパもひどくいらだっているの。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses も instead of contrastive は for パパ when nobody else is irritated.","source_text":"ママもパパもひどくいらだっているの。"}

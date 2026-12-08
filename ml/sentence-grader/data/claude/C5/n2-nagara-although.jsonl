@@ -1,0 +1,12 @@
+{"text":"悲しそうに微笑みながら、彼女は話すはじめた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses dictionary form 話す before はじめた instead of ます-stem 話し.","source_text":"悲しそうに微笑みながら、彼女は話しはじめた。"}
+{"text":"悲しそうに微笑みながら、彼女は話しはじめましたが、声はずっと震えてたぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ました with rough casual てたぜ in one sentence.","source_text":"悲しそうに微笑みながら、彼女は話しはじめた。"}
+{"text":"テレビを見ながら食事することを減った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が or も with intransitive verb 減った.","source_text":"テレビ見ながら食事することも減った。"}
+{"text":"家族がテレビを見ながら、私は別の部屋で食事した。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ながら across different subjects where 間に is required.","source_text":"テレビ見ながら食事することも減った。"}
+{"text":"その恐ろしい知らせを聞きながらも、彼女は震えていた。","label":"incorrect","error_type":"meaning","register":"written","note":"ながらも requires contrast, but hearing terrifying news naturally causes trembling.","source_text":"その知らせを聞きながら彼女は震えていた。"}
+{"text":"その知らせに聞きながら彼女は震えていた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を for the object of 聞く.","source_text":"その知らせを聞きながら彼女は震えていた。"}
+{"text":"トムは雨が地面に下がるのを窓越しに眺めながら、切ない曲を聴いた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 雨が地面に下がる is an unnatural collocation for falling rain.","source_text":"トムは雨が落ちるのを窓越しに眺めながら、切ない曲を聴いた。"}
+{"text":"トムは雨が落ちるのを窓越しに眺めながら、切ない曲が聴いた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を for the object of transitive 聴いた.","source_text":"トムは雨が落ちるのを窓越しに眺めながら、切ない曲を聴いた。"}
+{"text":"会社は今、順調に利益を上げながらも成長している。","label":"incorrect","error_type":"meaning","register":"written","note":"ながらも requires contrast, but raising profits aligns with growing.","source_text":"会社は今、苦労しながら成長している。"}
+{"text":"会社は今、苦労しながら成長しておりますが、社員はみんな頑張ってるじゃん。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ております with slangy casual じゃん in one sentence.","source_text":"会社は今、苦労しながら成長している。"}
+{"text":"彼ははあはあ言いながら階段を駆け上がりた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"駆け上がりた is an invalid past tense; godan 上がる conjugates to 上がった.","source_text":"彼ははあはあ言いながら階段を駆け上がった。"}
+{"text":"彼は息を強く出し入れしながら階段を駆け上がった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but natives say はあはあ言いながら or 息を切らしながら for panting.","source_text":"彼ははあはあ言いながら階段を駆け上がった。"}

@@ -10,6 +10,8 @@
     "assemble": "tsx scripts/05_assemble.ts",
     "split": "tsx scripts/06_split.ts",
     "c4:batches": "tsx scripts/c4_batches.ts",
+    "c5": "tsx scripts/c5_generate.ts",
+    "c5:check": "tsx scripts/c5_spotcheck.ts",
     "validate": "tsx scripts/validate_claude.ts",
     "test": "tsx --test \"tests/**/*.test.ts\"",
     "typecheck": "tsc --noEmit -p ."

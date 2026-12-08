@@ -1,0 +1,11 @@
+{"text":"面接官の表情に、合否を判断すべくもなかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of から for the basis of judgment.","source_text":"面接官の表情から、合否を判断すべくもなかった。"}
+{"text":"面接官の厳しそうの表情から、合否を判断すべくもなかった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Uses 厳しそうの instead of 厳しそうな before a noun.","source_text":"面接官の表情から、合否を判断すべくもなかった。"}
+{"text":"事件の全体の絵は、現場を見ただけでは把握すべくもない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Literal translation 全体の絵 is unnatural; natives say 全貌 or 全体像.","source_text":"事件の全貌は、現場を見ただけでは把握すべくもない。"}
+{"text":"地域活性化にの彼の貢献は、疑うべくもないと思います。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses ungrammatical にの instead of への to modify a noun.","source_text":"地域活性化への彼の貢献は、疑うべくもないと思います。"}
+{"text":"手持ちの現金が足りないため、今このコーヒーを買うべくもない。","label":"incorrect","error_type":"meaning","register":"written","note":"べくもない cannot express simple everyday inability; use 買えない or 買うことができない.","source_text":"この給料では、家を買うことは望むべくもない。"}
+{"text":"初心者が王者を勝つことなど望むべくもない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with intransitive 勝つ (win against).","source_text":"初心者が王者に勝つことなど望むべくもない。"}
+{"text":"現場を見ただけじゃさ、事件の全貌なんてマジで把握すべくもない。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes literary べくもない with casual spoken だけじゃさ and マジで.","source_text":"事件の全貌は、現場を見ただけでは把握すべくもない。"}
+{"text":"地域活性化への彼の貢献は大変大きいですから、疑うべくもないと思うんだよな。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですから with casual と思うんだよな in one sentence.","source_text":"地域活性化への彼の貢献は、疑うべくもないと思います。"}
+{"text":"相場の急落を知りながら、専門家はそれを隠すべくもなかったのです。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses べくもなかった instead of べきではなかった for \"should not have\".","source_text":"相場の急落は、専門家にも予測すべくもなかったのです。"}
+{"text":"昨日まで順調かった相場の急落は、専門家にも予測すべくもなかったのです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"順調かった is an invalid conjugation; な-adjective 順調 requires 順調だった.","source_text":"相場の急落は、専門家にも予測すべくもなかったのです。"}
+{"text":"王者が初心者に勝つのは当然なので、わざわざ全力で戦うべくもない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses べくもない (impossible) instead of までもない (unnecessary) with わざわざ.","source_text":"初心者が王者に勝つことなど望むべくもない。"}

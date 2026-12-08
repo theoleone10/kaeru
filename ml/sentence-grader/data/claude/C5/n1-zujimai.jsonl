@@ -1,0 +1,12 @@
+{"text":"山小屋まで行ったのに、頂上では登らずじまいだった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the climbing destination 頂上.","source_text":"山小屋まで行ったのに、頂上には登らずじまいだった。"}
+{"text":"山小屋まで行きましたのに、頂上には登らずじまいだった。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 行きました in subordinate clause with plain だった.","source_text":"山小屋まで行ったのに、頂上には登らずじまいだった。"}
+{"text":"来週見に行くつもりだが、今年はまだ桜を見ずじまいだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"ずじまい cannot describe an action that can still happen next week.","source_text":"今年はとうとう桜を見ずじまいだった。"}
+{"text":"今年はとうとう桜が見ずじまいだった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 見る.","source_text":"今年はとうとう桜を見ずじまいだった。"}
+{"text":"期待さられた新薬は、実用化されずじまいに終わった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"期待さられた is an invalid passive conjugation; should be 期待された.","source_text":"期待された新薬は、実用化されずじまいに終わった。"}
+{"text":"京都に三年住んでいたながら、金閣寺を訪れずじまいでした。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"ながら cannot follow past 住んでいた; use 住んでいながら or 住んだのに.","source_text":"京都に三年住んだのに、金閣寺を訪れずじまいでした。"}
+{"text":"お祝いのワインを、わざと飲まずじまいで年を越した。","label":"incorrect","error_type":"meaning","register":"casual","note":"わざと contradicts ずじまい, which expresses an unintended failure to act.","source_text":"お祝いのワインを、結局飲まずじまいで年を越した。"}
+{"text":"秘密を誰にも打ち明けずじまいで、ずっと黙っていなさい。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ずじまいで where ずに or ないで is needed for an imperative.","source_text":"秘密を誰にも打ち明けずじまいで、十年が経った。"}
+{"text":"秘密を誰にも打ち明けずじまいで、十年を経った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 経つ.","source_text":"秘密を誰にも打ち明けずじまいで、十年が経った。"}
+{"text":"期待された新薬は、実用化されずじまいに終わっちゃったのである。","label":"incorrect","error_type":"register","register":"written","note":"Clashes casual contraction 終わっちゃった with stiff written のである.","source_text":"期待された新薬は、実用化されずじまいに終わった。"}
+{"text":"京都で自分の人生の三年を使ったのに、金閣寺を訪れずじまいでした。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation; natives say 京都に三年住んだ, not 人生の三年を使った.","source_text":"京都に三年住んだのに、金閣寺を訪れずじまいでした。"}
+{"text":"お祝いのワインを、結局飲まずじまいで古い年から新しい年へ移動した。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal wording; natives say 年を越した, not 新しい年へ移動した.","source_text":"お祝いのワインを、結局飲まずじまいで年を越した。"}

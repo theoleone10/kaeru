@@ -1,0 +1,20 @@
+{"text":"そちらからの手紙は明日届きました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses past ました with 明日; non-past 届きます is needed for future.","source_text":"そちらからの手紙は昨日届きました。"}
+{"text":"そちらからの手紙を昨日届きました。","label":"incorrect","error_type":"particle","register":"polite","note":"Intransitive 届く cannot mark its subject 手紙 with を.","source_text":"そちらからの手紙は昨日届きました。"}
+{"text":"一昨日成田で着きました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for the destination of 着く.","source_text":"一昨日成田に着きました。"}
+{"text":"明後日成田に着きませんでした。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses past ませんでした with 明後日; non-past 着きません is needed.","source_text":"一昨日成田に着きました。"}
+{"text":"渡米しようとしたら国境警備隊を捕まりました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を with intransitive 捕まる instead of に for the agent.","source_text":"渡米しようとしたら国境警備隊に捕まりました。"}
+{"text":"渡米しろうとしたら国境警備隊に捕まりました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"しろう is an invalid volitional form of する; should be しよう.","source_text":"渡米しようとしたら国境警備隊に捕まりました。"}
+{"text":"きのう、あなたの両親を会いませんでした。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with 会う, copying English transitive 'meet'.","source_text":"きのう、あなたの両親に会いました。"}
+{"text":"きのう、あなたの両親に会いましたが、とても優しかったぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 会いましたが with rough casual sentence-final ぜ.","source_text":"きのう、あなたの両親に会いました。"}
+{"text":"彼女はどこに本を買いましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of buying.","source_text":"彼女はどこで本を買いましたか。"}
+{"text":"彼女はどこで新しいな本を買いましたか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"い-adjective 新しい incorrectly takes な before noun 本.","source_text":"彼女はどこで本を買いましたか。"}
+{"text":"彼女は柔らかい口で話しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 柔らかい口 sounds literal; natives say 柔らかな口調.","source_text":"彼女は柔らかな口調で話しました。"}
+{"text":"彼女は柔らかだ口調で話しました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"な-adjective 柔らか uses だ instead of な before noun 口調.","source_text":"彼女は柔らかな口調で話しました。"}
+{"text":"彼らは昨日図書館でいましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に with existence verb いる.","source_text":"彼らは昨日図書館にいましたか。"}
+{"text":"彼らは昨日図書館にありましたか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses inanimate ある instead of animate いる for human subject 彼ら.","source_text":"彼らは昨日図書館にいましたか。"}
+{"text":"白と黒の小さなうさぎが2匹、大きな森へ住んでいました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses directional へ instead of に with static verb 住む.","source_text":"白と黒の小さなうさぎが2匹、大きな森に住んでいました。"}
+{"text":"白と黒の小さなうさぎが2匹、大きいの森に住んでいました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"い-adjective 大きい cannot take の before noun 森.","source_text":"白と黒の小さなうさぎが2匹、大きな森に住んでいました。"}
+{"text":"お前は日本にいつお着きになりましたか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual pronoun お前 with honorific お着きになりましたか.","source_text":"日本にはいつお着きになりましたか。"}
+{"text":"日本には来週いつお着きになりましたか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses past ました with future 来週; non-past なりますか is required.","source_text":"日本にはいつお着きになりましたか。"}
+{"text":"一度もスーパーに行きました。","label":"incorrect","error_type":"meaning","register":"polite","note":"Negative-polarity 一度も requires negative 行きませんでした, not affirmative 行きました.","source_text":"スーパーに行きました。"}
+{"text":"スーパーへ行くことをしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 行くことをしました is stiff; natives say スーパーに行きました.","source_text":"スーパーに行きました。"}

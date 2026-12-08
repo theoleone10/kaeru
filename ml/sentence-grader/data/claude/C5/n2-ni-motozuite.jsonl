@@ -1,0 +1,12 @@
+{"text":"ボブに沿って、親の存在はとても大きいね。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Confuses に沿って with にとって when stating what matters to someone.","source_text":"ボブは親にそっくりね。"}
+{"text":"ボブは親の方針に沿って、毎日図書館に勉強しています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location where studying takes place.","source_text":"ボブは親にそっくりね。"}
+{"text":"お兄さんは毎朝この川に基づいて走っています。","label":"incorrect","error_type":"meaning","register":"polite","note":"に基づいて cannot describe physical movement along a river; use に沿って.","source_text":"君はお兄さんにそっくりだよ。"}
+{"text":"お兄さんの指示に沿って、報告書を丁寧に書きておきました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"書きて is an invalid て-form of 書く; should be 書いて.","source_text":"君はお兄さんにそっくりだよ。"}
+{"text":"強い風に基づいて、劇場の壁の写真が落ちてしまいました。","label":"incorrect","error_type":"meaning","register":"polite","note":"に基づいて cannot express a physical cause for an involuntary event like falling.","source_text":"劇場の壁にかかっている写真にそっくりでした。"}
+{"text":"劇場の壁にかかっている案内に沿って、観客は静かさを持ちました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 静かさを持つ is an unnatural literal translation of keeping quiet.","source_text":"劇場の壁にかかっている写真にそっくりでした。"}
+{"text":"30年前の記録に基づいて調べましたが、あんたのお父さんも同じ会社にいただろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 調べましたが with rough casual あんた and だろ.","source_text":"あんた、30年前のお父さんにそっくりだよ。"}
+{"text":"お父さんは30年前のメモに基づいて、古い家の地図が描きました。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を for the direct object of 描く.","source_text":"あんた、30年前のお父さんにそっくりだよ。"}
+{"text":"彼女ね、あなたに沿ってよく話しているのよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses に沿って instead of について to mean talking about someone.","source_text":"彼女ね、あなたにそっくりなのよ。"}
+{"text":"彼女はあなたの希望に沿って、もっと安いくて広い部屋を探してくれました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"安いくて is an invalid て-form of 安い; should be 安くて.","source_text":"彼女ね、あなたにそっくりなのよ。"}
+{"text":"実際の体験に基づく本を読んで、私は大きな興味を作った覚えがある。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 興味を作る is an unnatural collocation; natives say 興味を持つ.","source_text":"それにそっくりな話を聞いた覚えがあります。"}
+{"text":"実際の調査に基づき、その話が事実であることを確認したんだけどさ。","label":"incorrect","error_type":"register","register":"written","note":"Clashes stiff written に基づき and である with colloquial んだけどさ.","source_text":"それにそっくりな話を聞いた覚えがあります。"}

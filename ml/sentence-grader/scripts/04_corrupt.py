@@ -286,16 +286,21 @@ def passes_guard(cand, match):
 
 
 def pick(row_id, cands):
-    """1-2 corruptions of different error types. Rules are drawn evenly, so one with many outputs doesn't win more often."""
+    """1-2 corruptions of different error types, preferring non-connection first. Rules are drawn evenly."""
     r = rng(f"corrupt:{row_id}")
     by_type = defaultdict(lambda: defaultdict(list))
     for c in cands:
         by_type[c["error_type"]][c["rule_id"]].append(c)
     types = sorted(by_type)
-    out = []
-    for t in r.sample(types, min(len(types), r.choice((1, 2)))):
-        out.append(r.choice(by_type[t][r.choice(sorted(by_type[t]))]))
-    return out
+    if not types:
+        return []
+    k = min(len(types), r.choice((1, 2)))
+    non_conn = [t for t in types if t != "connection"]
+    first = r.choice(non_conn) if non_conn else types[0]
+    chosen = [first]
+    if k == 2:
+        chosen.append(r.choice([t for t in types if t != first]))
+    return [r.choice(by_type[t][r.choice(sorted(by_type[t]))]) for t in chosen]
 
 
 def strip_lookarounds(src):

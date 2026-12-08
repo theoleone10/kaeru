@@ -115,3 +115,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - The rows come from the same pipeline as our training data, which flatters our model, but Apple fails on easy cases, so a better prompt won't close the gap.
 - The eval tool (`apple-eval/`, `scripts/16_apple_sample.py`) was removed after this run; it is in git history (commit 5d1a3e3).
 - **Revisit:** only if Apple ships a much stronger base model, or if custom adapters become worth their cost (~160 MB, retrained for every base-model update, entitlement needed).
+
+## 2026-12-08 — Gemini learner-style errors (C5) and r4-130m
+
+- Rule corruptions don't look like real learner mistakes, and Lang-8 isn't licensed for a paid app. So Gemini (Neon) now writes learner-style wrong versions of Tatoeba sentences the dataset doesn't use (`scripts/c5_generate.ts`, `prompts/C5-learner-errors.md`, 6 sources per point), with error types meaning/lookalike/particle/register/unnatural/ungrammatical, never connection. Points with no unused Tatoeba (most of N1) take their sources from the train split only, never val. Validated like C3, except the length limit is `tatoeba.max_chars`, because the sources run to 40 characters.
+- Also: `04_corrupt.py` `pick()` prefers a non-connection type first, and `positives.cap_per_point` went from 400 to 800.
+- Coverage in this round (Gemini weekly quota): N5 87/96 points, N1 65/65, N2 52/79 (generated after r4 trained), N3/N4 none. Rows: 1,984 in r4.
+- r4-130m (88,470 rows) against r3-130m on the same new val split: correct accepted 98.16 vs 98.59, wrong caught 97.38 vs 95.82, error type 98.42 vs 98.13, junk 97.07 vs 97.00. N1 wrong caught 91.46 vs 84.45 (r3 fails the gate on the new val), N1 correct accepted 95.60 vs 99.00. On LLM-written rows (C3 + C5): wrong caught 89.64 vs 79.76, correct accepted 94.94 vs 98.18.
+- Ship r4. The cost is a stricter model on correct N1 sentences. Next round (r5): finish N2–N4 once the quota resets, and add more correct N1 examples.

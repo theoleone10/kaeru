@@ -1,0 +1,11 @@
+{"text":"彼がその仕事を適しているということは言うまでもない。","label":"incorrect","error_type":"particle","register":"written","note":"適している requires に, not the direct-object particle を.","source_text":"彼がその仕事に適しているということは言うまでもない。"}
+{"text":"たばこが体に悪い健康を持ってくることは言うまでもない。","label":"incorrect","error_type":"unnatural","register":"written","note":"悪い健康を持ってくる is an unnatural literal translation; natives say 健康を害する.","source_text":"たばこは健康に悪いことは言うまでもない。"}
+{"text":"その先生は、英語は言うまでもなく、立派のフランス語を話す。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"立派 is a な-adjective and requires 立派な, not 立派の.","source_text":"その先生は、英語は言うまでもなく、立派なフランス語を話す。"}
+{"text":"その先生は、英語は言うまでもなく、高いフランス語を話す。","label":"incorrect","error_type":"unnatural","register":"written","note":"高いフランス語 is an unnatural collocation; natives say 流暢なフランス語.","source_text":"その先生は、英語は言うまでもなく、立派なフランス語を話す。"}
+{"text":"不断の努力をしたからといって、必ず成功すると言うまでもない。","label":"incorrect","error_type":"lookalike","register":"written","note":"からといって requires わけではない or とは限らない, not 言うまでもない.","source_text":"言うまでもなく、不断の努力は幸せのための鍵である。"}
+{"text":"言うまでもなく、不断の努力は幸せのため鍵である。","label":"incorrect","error_type":"particle","register":"written","note":"Missing の between ため and the noun 鍵; needs 幸せのための鍵.","source_text":"言うまでもなく、不断の努力は幸せのための鍵である。"}
+{"text":"彼は英語は言うまでもなく、スペイン語も話せられる。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"話せられる is an invalid potential conjugation; should be 話せる.","source_text":"彼は英語は言うまでもなくスペイン語も話せる。"}
+{"text":"彼がその仕事に適していることはまだ秘密なので、誰にも言うまでもない。","label":"incorrect","error_type":"meaning","register":"written","note":"言うまでもない means obvious, not that you need not tell a secret.","source_text":"彼がその仕事に適しているということは言うまでもない。"}
+{"text":"彼女は英語は言うまでもなく、スペイン語も話しますが、中国語は話せないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 話しますが with rough casual だろ in one sentence.","source_text":"彼女は英語は言うまでもなく、スペイン語も話す。"}
+{"text":"たばこは健康に悪いことは言うまでもありませんが、うまいから吸うぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite 言うまでもありませんが with rough casual 吸うぜ.","source_text":"たばこは健康に悪いことは言うまでもない。"}
+{"text":"彼は英語が話せることは言うまでもなく、簡単なあいさつさえできない。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses 言うまでもなく where どころか is needed for the negative contrast.","source_text":"彼は英語は言うまでもなくスペイン語も話せる。"}

@@ -1,0 +1,4 @@
+{"text":"彼女は女優であるばかりでなく、他の仕事は一切しなかった。","label":"incorrect","error_type":"meaning","register":"written","note":"ばかりでなく means 'not only', contradicting 'did no other work'.","source_text":"彼女は女優であるばかりでなく、有名な画家でもあった。"}
+{"text":"大政治家になるばかりか、さらに立派な学者にもなってください。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ばかりか with a request where だけでなく is required.","source_text":"彼は大政治家であるばかりでなく、さらに立派な学者でもある。"}
+{"text":"彼女は女優であるばかりでなく、めっちゃ有名な画家でもあったじゃん。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes stiff written であるばかりでなく with ultra-casual めっちゃ and じゃん.","source_text":"彼女は女優であるばかりでなく、有名な画家でもあった。"}
+{"text":"彼は大政治家であるばかりでなく、多くの人で尊敬される立派な学者でもある。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に to mark the passive agent.","source_text":"彼は大政治家であるばかりでなく、さらに立派な学者でもある。"}

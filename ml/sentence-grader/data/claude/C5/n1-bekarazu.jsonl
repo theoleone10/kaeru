@@ -1,0 +1,4 @@
+{"text":"私の個人的な意見としては、今はまだ結論を急ぐべからず。","label":"incorrect","error_type":"lookalike","register":"written","note":"Uses strict prohibition べからず for a personal opinion; べきではない is needed.","source_text":"初心忘るべからずだ。"}
+{"text":"申し訳ありませんが、この図書館の中では携帯電話で話すべからず。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 申し訳ありませんが with archaic written prohibition べからず.","source_text":"初心忘るべからずだ。"}
+{"text":"実際にこれらの目標に実現するのに欠くべからざる役割を果たしてきた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を; 実現する takes 目標を, not 目標に.","source_text":"実際にこれらの目標を実現するのに欠くべからざる役割を果たしてきた。"}
+{"text":"実際にこれらの目標を実現するのに欠くべからざる役割を運んできた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation 役割を運ぶ; natives say 役割を果たす or 役割を担う.","source_text":"実際にこれらの目標を実現するのに欠くべからざる役割を果たしてきた。"}

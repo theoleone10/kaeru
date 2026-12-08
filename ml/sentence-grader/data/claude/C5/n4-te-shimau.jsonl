@@ -1,0 +1,19 @@
+{"text":"あなたの家に向かってる途中で、車を故障しちゃったの。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with the intransitive verb 故障する.","source_text":"あなたの家に向かってる途中で、車が故障しちゃったの。"}
+{"text":"あなたの家に向かっている途中でしたが、車が故障しちゃったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite でしたが with casual ちゃったよ in one sentence.","source_text":"あなたの家に向かってる途中で、車が故障しちゃったの。"}
+{"text":"悪い魔女は呪文をかけてその男を虫で変えてしまった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に to mark the result of 変える.","source_text":"悪い魔女は呪文をかけてその男を虫に変えてしまった。"}
+{"text":"悪い魔女は呪文をかけってその男を虫に変えてしまった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"かけって is an invalid て-form of かける; should be かけて.","source_text":"悪い魔女は呪文をかけてその男を虫に変えてしまった。"}
+{"text":"彼女は海でいるとき、子供を水死させてしまった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に with the existential verb いる.","source_text":"彼女は子供を水死させてしまった。"}
+{"text":"もうすぐシャボン玉が割れちゃったよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses もうすぐ (soon) with past tense 割れちゃった instead of もう.","source_text":"シャボン玉が割れちゃったよ。"}
+{"text":"せっかく作りましたのに、シャボン玉が割れちゃったよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 作りました with casual 割れちゃったよ in one sentence.","source_text":"シャボン玉が割れちゃったよ。"}
+{"text":"面白いかどうか、まず少しだけそれをやってしまおう。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 〜てしまう instead of 〜てみる for trying something out.","source_text":"私はもうそれをやってしまった。"}
+{"text":"私は急ぎって、もうそれをやってしまった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"急ぎって is an invalid て-form of 急ぐ; should be 急いで.","source_text":"私はもうそれをやってしまった。"}
+{"text":"あんなにかかとの高いの靴はいてたら、すぐに捻挫しちゃうよな。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Inserts の after い-adjective 高い before the noun 靴.","source_text":"あんなにかかとの高い靴はいてたら、すぐに捻挫しちゃうよな。"}
+{"text":"あんなにかかとの高い靴を着てたら、すぐに捻挫しちゃうよな。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation: uses 着る instead of はく for wearing shoes.","source_text":"あんなにかかとの高い靴はいてたら、すぐに捻挫しちゃうよな。"}
+{"text":"彼女は兄に「いいつけちゃうから」を言った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of quotation particle と before 言った.","source_text":"彼女は兄に「いいつけちゃうから」と言った。"}
+{"text":"人は争いをやめて、ずっと平和に暮らしてしまうといいのに。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses 〜てしまう for a desirable ongoing state without regret or completion.","source_text":"なんで人は争いを繰り返してしまうのだろうか。"}
+{"text":"なんで人は争いに繰り返してしまうのだろうか。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 繰り返す.","source_text":"なんで人は争いを繰り返してしまうのだろうか。"}
+{"text":"マイケルは皿を台所へ持ってしまった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 持ってしまった instead of 持っていった for taking plates somewhere.","source_text":"マイケルは皿を割ってしまった。"}
+{"text":"マイケルは皿が割ってしまった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を with the transitive verb 割る.","source_text":"マイケルは皿を割ってしまった。"}
+{"text":"彼女は兄に「いいつけちゃうから」と言いまして、部屋を出たんだよ。","label":"incorrect","error_type":"register","register":"casual","note":"Mixes polite 言いまして with casual 出たんだよ in one sentence.","source_text":"彼女は兄に「いいつけちゃうから」と言った。"}
+{"text":"フランス語をゆっくり丁寧に話されちゃうと、とても分かりやすいんだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses regrettable 〜ちゃう for a positive, helpful outcome.","source_text":"フランス語を速く話されちゃうと、理解するのが難しいんだ。"}
+{"text":"フランス語を速く話されちゃうと、頭の中に言葉を入れるのが難しいんだ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 理解するのが難しい, not 頭の中に言葉を入れる.","source_text":"フランス語を速く話されちゃうと、理解するのが難しいんだ。"}

@@ -1,4 +1,4 @@
-// D5: merge positives, kana copies, corruptions, junk negatives and C3 outputs; dedupe; balance -> data/dataset.jsonl + reports/dataset-<date>.md
+// D5: merge positives, kana copies, corruptions, junk negatives and C3/C5 outputs; dedupe; balance -> data/dataset.jsonl + reports/dataset-<date>.md
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -28,6 +28,19 @@ for (const f of c3Files) {
   }
 }
 
+const c5: Row[] = [];
+const c5Dir = p(config.paths.claude + '/C5');
+const c5Files = fs.existsSync(c5Dir) ? fs.readdirSync(c5Dir).filter((f) => f.endsWith('.jsonl')) : [];
+if (!c5Files.length) warn('no C5 outputs (data/claude/C5/*.jsonl) yet; continuing without them');
+for (const f of c5Files) {
+  const pid = path.basename(f, '.jsonl');
+  for (const r of readJsonl(path.join(c5Dir, f))) {
+    if (r.label !== 'incorrect' || !r.error_type) continue;
+    const id = `c5:${pid}:${crypto.createHash('sha1').update(r.text).digest('hex').slice(0, 8)}`;
+    c5.push(row({ id, text: r.text, point_id: pid, source: 'claude', source_id: id }, 'incorrect', r.error_type));
+  }
+}
+
 const off = new Set(config.assemble.disabled_rules);
 const orphan = corr.filter((c) => !srcOf.has(c.source_id)).length;
 if (orphan) warn(`${orphan} corruptions point at a source_id that is not in positives.jsonl`);
@@ -37,6 +50,7 @@ const all = [
   ...positives.map((x) => row({ ...x, source_id: x.id }, 'correct', null)),
   ...kana.map((x) => row(x, 'correct', null)),
   ...c3,
+  ...c5,
   ...corr.filter((c) => !off.has(c.rule_id)).map((c) => row({ ...c, source: srcOf.get(c.source_id) ?? 'unknown' }, 'incorrect', c.error_type)),
   // row() drops junk_type just as it drops op/rule_id from corruptions, keeping the dataset Row schema uniform.
   ...junk.map((j) => row({ id: j.id, text: j.text, point_id: j.point_id, source: 'junk', source_id: j.source_id }, 'incorrect', j.error_type ?? 'ungrammatical')),
@@ -117,7 +131,7 @@ Junk rows: ${junkKept.length} kept of ${junk.length} input (${junkShare} of wron
 
 ${head('level')}\n${tally((r) => r.level)}
 
-${head('source')}\n${tally((r) => r.source)}
+${head('source')}\n${tally((r) => (r.id.startsWith('c5:') ? 'gemini-c5' : r.source))}
 
 ${head('error type')}\n${tally((r) => r.error_type ?? '-')}
 ${junkTypeSection}

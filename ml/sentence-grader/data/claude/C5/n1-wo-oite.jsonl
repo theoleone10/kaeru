@@ -1,0 +1,2 @@
+{"text":"この大役を任せられる人は、山田さんをおいてほかにいます。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses affirmative います; をおいてほかに requires a negative ending.","source_text":"腰に手をおいて。"}
+{"text":"この分野を精通している研究者は、山田教授をおいてほかにいない。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に; 精通する requires the particle に.","source_text":"腰に手をおいて。"}

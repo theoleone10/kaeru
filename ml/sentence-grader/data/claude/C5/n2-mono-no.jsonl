@@ -1,0 +1,8 @@
+{"text":"部屋は狭いものの、駅から遠くてとても不便だ。","label":"incorrect","error_type":"meaning","register":"casual","note":"ものの requires contrast, not an additional negative point.","source_text":"部屋は狭いものの、駅から近くて便利だ。"}
+{"text":"部屋は狭いものの、駅から近い位置を持っていて便利だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal wording 位置を持っている; natives say 駅から近くて便利だ.","source_text":"部屋は狭いものの、駅から近くて便利だ。"}
+{"text":"春になったものの、明日も厚いコートを着てください。","label":"incorrect","error_type":"meaning","register":"polite","note":"ものの cannot take a request like 着てください in the second clause.","source_text":"春になったものの、朝晩はまだ寒いです。"}
+{"text":"春になったものの、昼は暖かいですが、朝晩はまだ寒いだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual だろ in one sentence.","source_text":"春になったものの、朝晩はまだ寒いです。"}
+{"text":"ベッドで入ったものの、眠れなかった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に with 入る for getting into bed.","source_text":"ベッドには入ったものの、寝れなかった。"}
+{"text":"ベッドには入ったものの、全く寝らなかった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"寝らなかった is an invalid conjugation of 寝る; should be 寝なかった.","source_text":"ベッドには入ったものの、寝れなかった。"}
+{"text":"もし一度は追いつかれたものの、最後はきっと勝利できる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses factual ものの with もし where hypothetical たとしても is needed.","source_text":"一度は追いつかれたものの、なんとか勝利した。"}
+{"text":"一度は相手を追いつかれたものの、なんとか勝利した。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に to mark the passive agent of 追いつかれた.","source_text":"一度は追いつかれたものの、なんとか勝利した。"}

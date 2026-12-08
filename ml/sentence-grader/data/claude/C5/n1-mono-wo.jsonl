@@ -1,0 +1,12 @@
+{"text":"歩いても十分で着くものを、本当に十分で着いた。","label":"incorrect","error_type":"meaning","register":"casual","note":"ものを expresses regret or reproach, not an outcome that happened as expected.","source_text":"歩いても十分で着くものを、わざわざ車で来たのか。"}
+{"text":"歩いても十分で着くものを、お前はわざわざ車で来ましたか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough pronoun お前 with polite 来ましたか in one sentence.","source_text":"歩いても十分で着くものを、わざわざ車で来たのか。"}
+{"text":"あと五分早く家を出れば電車を間に合ったものを、残念です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the intransitive verb 間に合う.","source_text":"あと五分早く家を出れば間に合ったものを、残念です。"}
+{"text":"昨日とても安かったものを、すぐ売り切れました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses ものを with ものだから; cheapness caused the sellout, not regret.","source_text":"昨日買っておけば安かったものを、売り切れました。"}
+{"text":"昨日買っておいたば安かったものを、売り切れました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"買っておいたば is ungrammatical; ば cannot attach to past た-form.","source_text":"昨日買っておけば安かったものを、売り切れました。"}
+{"text":"レシピ通りに作らなかったものを、料理に失敗しました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ものを for cause where ものだから is needed.","source_text":"レシピ通りに作ればおいしかったものを、失敗しました。"}
+{"text":"レシピ通りに作ればおいしい味があったものを、失敗しました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but おいしい味がある is an unnatural literal translation for おいしかった.","source_text":"レシピ通りに作ればおいしかったものを、失敗しました。"}
+{"text":"こまめにファイルが保存しておけば消えずに済んだものを。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を with transitive 保存しておく.","source_text":"こまめに保存しておけば消えずに済んだものを。"}
+{"text":"こまめに保存しておけば消えないずに済んだものを。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"消えないずに is invalid; ずに attaches to the stem as 消えずに.","source_text":"こまめに保存しておけば消えずに済んだものを。"}
+{"text":"黙っていればいいものを、ちゃんと黙っていた。","label":"incorrect","error_type":"meaning","register":"casual","note":"ものを requires an undesirable outcome, contradicting ちゃんと黙っていた.","source_text":"黙っていればいいものを、余計なことを言ってしまった。"}
+{"text":"口を静かにしていればいいものを、余計なことを言ってしまった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 口を静かにする is unnatural; natives say 黙っている.","source_text":"黙っていればいいものを、余計なことを言ってしまった。"}
+{"text":"あと五分早く家を出れば間に合ったものを、残念ですが、仕方ないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"あと五分早く家を出れば間に合ったものを、残念です。"}

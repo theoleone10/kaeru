@@ -1,0 +1,12 @@
+{"text":"私としては、今のところ何もを言うことはありません。","label":"incorrect","error_type":"particle","register":"polite","note":"何も cannot take the object particle を; remove を before 言う.","source_text":"私としては、今のところ何も言うことはありません。"}
+{"text":"私としては、今のところ何も言うことはありませんが、そっちはどうなんだよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ありませんが with rough casual なんだよ.","source_text":"私としては、今のところ何も言うことはありません。"}
+{"text":"ここら辺は、狐が多いらしいだけど、ほとんど見たことはないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"らしい conjugates like an い-adjective and cannot take だ before けど.","source_text":"ここら辺は、狐が多いらしいけど、ほとんど見たことはないよ。"}
+{"text":"ここら辺は、狐が多いらしいですが、ほとんど見たことはないよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite ですが in the first clause with casual ないよ.","source_text":"ここら辺は、狐が多いらしいけど、ほとんど見たことはないよ。"}
+{"text":"彼の過ちは大したことはないと私の目で見ている。","label":"incorrect","error_type":"unnatural","register":"written","note":"Metaphorical 見ている cannot take literal 私の目で; unnatural literal wording.","source_text":"彼の過ちは大したことはないと見ている。"}
+{"text":"彼の過ちは大したことはないと見っている。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"見っている is an invalid form of 見る; should be 見ている.","source_text":"彼の過ちは大したことはないと見ている。"}
+{"text":"彼は入学してから今まで一度も学校に遅刻することはない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses non-past ことはない with 今まで where experiential たことはない is required.","source_text":"彼は一度も学校に遅刻したことはない。"}
+{"text":"彼は一度も学校を遅刻したことはない。","label":"incorrect","error_type":"particle","register":"casual","note":"遅刻する requires に, not を; should be 学校に遅刻した.","source_text":"彼は一度も学校に遅刻したことはない。"}
+{"text":"日曜日は朝六時から大事な仕事があるので、早く起きることはないよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"ことはない means no need to, contradicting the 6 AM work obligation.","source_text":"日曜日は朝寝坊をしても悪いことはない。"}
+{"text":"日曜日は朝寝坊がしても悪いことはない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を with 朝寝坊をする.","source_text":"日曜日は朝寝坊をしても悪いことはない。"}
+{"text":"必要ならトムと話すことはないが、本当はあまり話したくない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ことはない instead of ないこともない for reluctant willingness.","source_text":"ボストンを去って以来トムと話したことはない。"}
+{"text":"ボストンを去って以来トムと会話を交換したことはない。","label":"incorrect","error_type":"unnatural","register":"written","note":"会話を交換する is an unnatural collocation; natives say 会話をする or 言葉を交わす.","source_text":"ボストンを去って以来トムと話したことはない。"}

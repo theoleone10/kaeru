@@ -1,0 +1,6 @@
+{"text":"なるべく早く田中さんを連絡しますね。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for the person contacted with 連絡する.","source_text":"なるべく早く連絡しますね。"}
+{"text":"早く連絡すべく、着いたらすぐ電話するね。","label":"incorrect","error_type":"register","register":"casual","note":"Formal literary すべく clashes with casual everyday speech; use ために or ように.","source_text":"なるべく早く連絡しますね。"}
+{"text":"対応を短めにすべく、結果として予定より長引いてしまった。","label":"incorrect","error_type":"meaning","register":"written","note":"べく requires an intentional action toward a goal, not an unintended outcome.","source_text":"特別扱いしますが、なるべく短めにしてくださいね。"}
+{"text":"特別扱いするですが、なるべく短めにしてくださいね。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Dictionary-form する cannot attach directly to です; needs の or ます.","source_text":"特別扱いしますが、なるべく短めにしてくださいね。"}
+{"text":"私が理解すべく、ゆっくり話していただけますか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses べく with different subjects where ように is required.","source_text":"なるべくゆっくり話してもらえますか。"}
+{"text":"なるべく遅い方法で話してもらえますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 遅い方法で話す is an unnatural collocation; say ゆっくり話す.","source_text":"なるべくゆっくり話してもらえますか。"}

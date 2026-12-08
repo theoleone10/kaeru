@@ -1,0 +1,12 @@
+{"text":"トムは最近無理ばかりしているので、体を壊しかねる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses かねる instead of かねない for a negative risk.","source_text":"トムは決めかねているようだ。"}
+{"text":"トムはどちらの案が効果的なか、決めかねているようだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"効果的なか is ungrammatical; な-adjectives drop な before か.","source_text":"トムは決めかねているようだ。"}
+{"text":"彼の無礼には我慢しかねますが、もう許せないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal 我慢しかねます with casual sentence-final 許せないよ.","source_text":"彼の無礼には我慢しかねます。"}
+{"text":"彼の無礼が我慢しかねます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of には; かねる does not turn the object into が.","source_text":"彼の無礼には我慢しかねます。"}
+{"text":"その質問でお答えしかねます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of には for the target of お答えする.","source_text":"その質問にはお答えしかねます。"}
+{"text":"その質問には喜んでお答えしかねます。","label":"incorrect","error_type":"meaning","register":"polite","note":"喜んで contradicts かねます, which politely refuses rather than agrees.","source_text":"その質問にはお答えしかねます。"}
+{"text":"現状では、商品の値段をこれ以上小さくすることはできかねます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives say 値段を下げる or 安くする, not 値段を小さくする.","source_text":"げんじょうでは、これいじょうのねびきはいたしかねます。"}
+{"text":"げんじょうでは、これいじょうのねびきはいたしかねますが、ごめんね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal keigo いたしかねます with casual apology ごめんね.","source_text":"げんじょうでは、これいじょうのねびきはいたしかねます。"}
+{"text":"彼女は招待を受けようか受けないまいか決めかねていた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"受けないまい is ungrammatical; use 受けまい or 受けるまい instead.","source_text":"彼女は招待を受けようか受けまいか決めかねていた。"}
+{"text":"彼女は日本語を勉強したことがないので、招待状を読みかねていた。","label":"incorrect","error_type":"meaning","register":"written","note":"かねる cannot express lack of language ability; use 読めなかった instead.","source_text":"彼女は招待を受けようか受けまいか決めかねていた。"}
+{"text":"ご決定に従わなければ、大きな問題が起きかねます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses かねます instead of かねません for a possible negative outcome.","source_text":"ご決定には賛成いたしかねます。"}
+{"text":"会議で作られたご決定には賛成いたしかねます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 決定を作る is an unnatural literal translation of 'make a decision'.","source_text":"ご決定には賛成いたしかねます。"}

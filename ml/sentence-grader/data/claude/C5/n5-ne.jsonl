@@ -1,0 +1,15 @@
+{"text":"トムって、もう家でいるんだよね？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for location with the existence verb いる.","source_text":"トムって、もう家にいるんだよね？"}
+{"text":"今夜ね、トムがテレビを出演するよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with the intransitive verb 出演する.","source_text":"今夜ね、トムがテレビに出演するよ。"}
+{"text":"まだ知らないと思うけど、今夜トムがテレビに出演するね。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ね instead of よ when telling the listener new, unshared information.","source_text":"今夜ね、トムがテレビに出演するよ。"}
+{"text":"彼女はね、児童心理学に専攻してるのよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を with the transitive verb 専攻する.","source_text":"彼女はね、児童心理学を専攻してるのよ。"}
+{"text":"彼女は児童心理学を専攻していますが、毎日とても大変だね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ます with casual だね in the same sentence.","source_text":"彼女はね、児童心理学を専攻してるのよ。"}
+{"text":"相変わらず、嫌の人ね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses の instead of な for the na-adjective 嫌 before 人.","source_text":"相変わらず、嫌な人ね。"}
+{"text":"相変わらず、好きじゃない気持ちの人ね。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward literal phrasing; natives say 嫌な人 instead of 好きじゃない気持ちの人.","source_text":"相変わらず、嫌な人ね。"}
+{"text":"トムがね、この作文書くの手伝いてくれた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"手伝いて is an invalid て-form of 手伝う; should be 手伝って.","source_text":"トムがね、この作文書くの手伝ってくれた。"}
+{"text":"トムがね、この作文を書くのが手伝ってくれた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of 手伝ってくれた.","source_text":"トムがね、この作文書くの手伝ってくれた。"}
+{"text":"今日は気分がいいですが、明日は仕事だから最悪だね。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with casual だね in the same sentence.","source_text":"今日は気分がいいですね。"}
+{"text":"今日はいい気分を持っていますね。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation of 'have a good mood'; natives say 気分がいい.","source_text":"今日は気分がいいですね。"}
+{"text":"料理は大っ嫌かったんだけどね、今は好きよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Conjugates na-adjective 大っ嫌い like an i-adjective; should be 大っ嫌いだった.","source_text":"料理は大っ嫌いだったんだけどね、今は好きよ。"}
+{"text":"料理を大っ嫌いだったんだけどね、今は好きよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of は or が with the na-adjective 大っ嫌い.","source_text":"料理は大っ嫌いだったんだけどね、今は好きよ。"}
+{"text":"あなたは昨日ここにいなかったけど、昨日よりも暑いね。","label":"incorrect","error_type":"meaning","register":"casual","note":"ね invites agreement on shared experience, contradicting that the listener was absent yesterday.","source_text":"昨日よりも暑いね。"}
+{"text":"昨日よりも暑いな日だね。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Incorrectly adds な after the i-adjective 暑い before the noun 日.","source_text":"昨日よりも暑いね。"}

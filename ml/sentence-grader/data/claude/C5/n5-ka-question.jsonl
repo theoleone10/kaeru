@@ -1,0 +1,15 @@
+{"text":"あの子は感情を豊かですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of が before the adjective 豊か.","source_text":"あの子、すごく感情が豊かで素直だよね。"}
+{"text":"あの子は感情が豊かくて素直ですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Conjugates な-adjective 豊か like an い-adjective; should be 豊かで.","source_text":"あの子、すごく感情が豊かで素直だよね。"}
+{"text":"コンタクトを見つかりましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を with intransitive 見つかる; should use が or は.","source_text":"コンタクト見つかった？"}
+{"text":"彼女は歌手をなりたかったですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the verb なる.","source_text":"彼女は歌手になりたかった。"}
+{"text":"彼女は歌手になるたかったですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches たい to dictionary form なる instead of stem なり.","source_text":"彼女は歌手になりたかった。"}
+{"text":"スイスで公用語がいくつありますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for location of existence with ある.","source_text":"スイスには幾つかの公用語がある。"}
+{"text":"スイスには公用語がいくらありますか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses いくら (how much) instead of いくつ (how many) for languages.","source_text":"スイスには幾つかの公用語がある。"}
+{"text":"アメリカで一番人気のあるスポーツは誰ですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Uses 誰 (who) for a sport instead of 何 (what).","source_text":"アメリカで一番人気のあるスポーツは何ですか。"}
+{"text":"何はアメリカで一番人気のあるスポーツですか。","label":"incorrect","error_type":"particle","register":"polite","note":"Marks question word 何 with は using English word order.","source_text":"アメリカで一番人気のあるスポーツは何ですか。"}
+{"text":"どう考えてもおかしいですが、お前はそう思わないのか。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですが with rough casual お前 and 思わないのか.","source_text":"どう考えてもおかしいだろ。"}
+{"text":"どう考えてもおかしいくありませんか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Keeps final い in おかしいく; should be おかしくありませんか.","source_text":"どう考えてもおかしいだろ。"}
+{"text":"ごめんなさい、私は今夜は出かける気分じゃありませんか。","label":"incorrect","error_type":"meaning","register":"polite","note":"Adds question marker か to a personal apology and refusal.","source_text":"今夜は出かける気分じゃない。"}
+{"text":"今夜は出かける気分を持っていますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural literal translation; natives say 出かける気分ですか, not 気分を持っていますか.","source_text":"今夜は出かける気分じゃない。"}
+{"text":"冗談かどうかと思いました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses かどうか with と思う where simple かと思う is required.","source_text":"冗談かと思ったよ。"}
+{"text":"さっきの話は冗談かと思ったんですが、本当なのかよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 思ったんですが with rough casual なのかよ.","source_text":"冗談かと思ったよ。"}

@@ -1,0 +1,19 @@
+{"text":"日本とアメリカと韓国の中で、国はどちらですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses どちら for three options where どれ is required.","source_text":"国はどちらですか。"}
+{"text":"今日はどちらかといえば彼は気分を良い。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が before the adjective 良い.","source_text":"今日はどちらかといえば彼は気分が良い。"}
+{"text":"今日はどちらかといえば彼は気分が良いくない。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"良いくない is an invalid negative conjugation of 良い; should be 良くない.","source_text":"今日はどちらかといえば彼は気分が良い。"}
+{"text":"お茶とコーヒーとジュースではどちらが好きですか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses どちら for three choices where どれ is needed.","source_text":"お茶とコーヒーではどちらが好きですか。"}
+{"text":"お茶とコーヒーではどちらが好きな味を持っていますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Awkward literal translation using 味を持っている instead of 好きですか.","source_text":"お茶とコーヒーではどちらが好きですか。"}
+{"text":"先週はゾンビものと吸血鬼もの、どっちを観ったかなあ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"観った is an invalid past conjugation of 観る; should be 観た.","source_text":"ゾンビものと吸血鬼もの、どっちを観るかなあ。"}
+{"text":"彼と私とどちらのほうが一番若いですか。","label":"incorrect","error_type":"meaning","register":"polite","note":"どちらのほうが compares two options and clashes with superlative 一番.","source_text":"彼と私とどちらのほうが若いですか。"}
+{"text":"彼と私とどちらのほうが若いの人ですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Incorrectly inserts の between i-adjective 若い and noun 人.","source_text":"彼と私とどちらのほうが若いですか。"}
+{"text":"かっこいい男の子とかわいいな男の子、どっちが好き？","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Incorrectly adds な to i-adjective かわいい before a noun.","source_text":"かっこいい男の子とかわいい男の子、どっちが好き？"}
+{"text":"あなたはどちらの道に選びましたか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of 選ぶ.","source_text":"あなたはどちらの道を選びましたか。"}
+{"text":"昨日、あなたはどちらの道を選びますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Uses non-past 選びますか with past time expression 昨日.","source_text":"あなたはどちらの道を選びましたか。"}
+{"text":"お客様、どちらでも好きな方を食べなさい。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes honorific お客様 with condescending imperative 食べなさい.","source_text":"どちらでも好きな方を食べなさい。"}
+{"text":"どちらでも好きな方が食べなさい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 食べなさい.","source_text":"どちらでも好きな方を食べなさい。"}
+{"text":"運転手はどちらの道を行ったらよいのかと私を尋ねた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に for the person asked with 尋ねる.","source_text":"運転手はどちらの道を行ったらよいのかと私に尋ねた。"}
+{"text":"運転手はどちらの道を行ったらよいのかと私に質問をあげた。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural literal translation 質問をあげた instead of 質問した or 尋ねた.","source_text":"運転手はどちらの道を行ったらよいのかと私に尋ねた。"}
+{"text":"私たち三人って、どっちが若い？","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses どっち for three people where だれ is required.","source_text":"私たちって、どっちが若い？"}
+{"text":"私たちって、どっちが小さい年齢を持っている？","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation 小さい年齢を持っている instead of 若い.","source_text":"私たちって、どっちが若い？"}
+{"text":"ゾンビものと吸血鬼もの、どっちを観るか迷っていますが、ゾンビにしようぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 迷っていますが with rough casual しようぜ in one sentence.","source_text":"ゾンビものと吸血鬼もの、どっちを観るかなあ。"}
+{"text":"かっこいい男の子とかわいい男の子、どっちが好きか知りたいんですが、早く答えろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 知りたいんですが with rough imperative 答えろよ in one sentence.","source_text":"かっこいい男の子とかわいい男の子、どっちが好き？"}

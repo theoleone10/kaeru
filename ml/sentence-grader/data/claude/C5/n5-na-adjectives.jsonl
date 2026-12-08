@@ -1,0 +1,16 @@
+{"text":"下着は隠すものではなく見せるのものである。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"Inserts の between verb 見せる and noun もの.","source_text":"下着は隠すものではなく見せるものである。"}
+{"text":"外国人と友達になることを面白いです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は or が before adjective 面白いです.","source_text":"外国人と友達になることは面白いです。"}
+{"text":"外国人と友達になることは面白いですが、言葉が違うと大変だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"外国人と友達になることは面白いです。"}
+{"text":"不思議な感じを蘇ってきた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が with intransitive verb 蘇る.","source_text":"不思議な感じが蘇ってきた。"}
+{"text":"不思議な感じが蘇りてきた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"蘇りて is an invalid て-form; should be 蘇って.","source_text":"不思議な感じが蘇ってきた。"}
+{"text":"彼女は王女様になった夢が見た。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of 見た.","source_text":"彼女は王女様になった夢を見た。"}
+{"text":"彼女は王女様になった夢を見った。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見った is an invalid past form of 見る; should be 見た.","source_text":"彼女は王女様になった夢を見た。"}
+{"text":"彼女は誰も好かないし、また誰も彼女に好かない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を as the object of 好かない.","source_text":"彼女は誰も好かないし、また誰も彼女を好かない。"}
+{"text":"彼女は誰も好みませんし、また誰も彼女を好かないぞ。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes polite 好みません with rough casual ぞ in one sentence.","source_text":"彼女は誰も好かないし、また誰も彼女を好かない。"}
+{"text":"ここであなたあての手紙が何通かあります。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses で instead of に for location with existence verb あります.","source_text":"ここにあなたあての手紙が何通かあります。"}
+{"text":"ここにあなたあての手紙が何通かいます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses animate います instead of inanimate あります for letters.","source_text":"ここにあなたあての手紙が何通かあります。"}
+{"text":"見苦しいですから、そんなにがつがつ食べるんじゃないよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ですから with casual scolding んじゃないよ.","source_text":"そんなにがつがつ食べるんじゃないよ。"}
+{"text":"靖国神社参拝に関しては閣僚の自主的な判断で任せられている。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に before passive verb 任せられている.","source_text":"靖国神社参拝に関しては閣僚の自主的な判断に任せられている。"}
+{"text":"靖国神社参拝に関しては閣僚の元気な判断に任せられている。","label":"incorrect","error_type":"meaning","register":"written","note":"な-adjective 元気な does not semantically fit abstract noun 判断.","source_text":"靖国神社参拝に関しては閣僚の自主的な判断に任せられている。"}
+{"text":"僕たちは、結婚して30年の長さになります。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal phrasing 30年の長さ is unnatural; natives simply say 30年になります.","source_text":"僕たちは、結婚して30年になります。"}
+{"text":"僕たちは、結婚すて30年になります。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"すて is an invalid て-form of する; should be して.","source_text":"僕たちは、結婚して30年になります。"}

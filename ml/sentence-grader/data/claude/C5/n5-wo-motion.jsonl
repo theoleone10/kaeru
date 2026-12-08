@@ -1,0 +1,20 @@
+{"text":"部屋に仕事をほとんど終えた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of finishing work.","source_text":"仕事をほとんど終えた。"}
+{"text":"今日、仕事をほとんど終えたです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Plain past verb 終えた cannot attach directly to polite です.","source_text":"仕事をほとんど終えた。"}
+{"text":"彼で私たちに投票を勧誘した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of は or が for the subject 彼.","source_text":"彼は私たちに投票を勧誘した。"}
+{"text":"彼は私たちに投票を勧誘しましたが、私は断ったんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 勧誘しました with rough casual んだぜ in one sentence.","source_text":"彼は私たちに投票を勧誘した。"}
+{"text":"あの会社の社長に切り札を隠し持っています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of は or が for the subject of 持っている.","source_text":"あの会社の社長は切り札を隠し持っています。"}
+{"text":"バスを乗り間違えるなんて私にどうかしている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of は for the topic 私.","source_text":"バスを乗り間違えるなんて私はどうかしている。"}
+{"text":"バスを乗り間違えるなんて私はどうかしてある。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses てある instead of ている with the intransitive expression どうかする.","source_text":"バスを乗り間違えるなんて私はどうかしている。"}
+{"text":"その先生は教室に答案を調べた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the location of checking papers.","source_text":"その先生は答案を調べた。"}
+{"text":"その先生は答案を調べる行為をした。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but 調べる行為をした is unnaturally stiff; natives say 調べた.","source_text":"その先生は答案を調べた。"}
+{"text":"トムで本当のことを言ってもらいたいんだ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the giver with もらいたい.","source_text":"トムに本当のことを言ってもらいたいんだ。"}
+{"text":"トムに本当のことを言ってもらいたいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Copula だ cannot attach directly to the i-adjective form もらいたい.","source_text":"トムに本当のことを言ってもらいたいんだ。"}
+{"text":"うるう年を除いて、2月は28日しかあります。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses しか with affirmative あります where だけ is required.","source_text":"うるう年を除いて、2月は28日しかありません。"}
+{"text":"叔父は私に親切な忠告をしてあげた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses てあげた instead of てくれた when the recipient is 私.","source_text":"叔父は私に親切な忠告をしてくれた。"}
+{"text":"叔父は私に親切い忠告をしてくれた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Conjugates na-adjective 親切 like an i-adjective; should be 親切な.","source_text":"叔父は私に親切な忠告をしてくれた。"}
+{"text":"私は、彼で切手を交換した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of と for the partner in exchanging stamps.","source_text":"私は、彼と切手を交換した。"}
+{"text":"私は、彼と切手を交換することをしました。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Redundant 交換することをしました is unnatural; natives say 交換しました.","source_text":"私は、彼と切手を交換した。"}
+{"text":"あの会社の社長は切り札を隠し持っていますが、誰も知らないんだぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 持っています with rough casual んだぜ in one sentence.","source_text":"あの会社の社長は切り札を隠し持っています。"}
+{"text":"そう片意地を張らずに、たまには人の意見で耳を傾けることも大切だよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に with the phrase 耳を傾ける.","source_text":"そう片意地を張らずに、たまには人の意見に耳を傾けることも大切だよ。"}
+{"text":"そう片意地を張らずに、たまには人の意見に耳を傾けることも大切にだよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses adverbial 大切に instead of na-adjective stem 大切 before だよ.","source_text":"そう片意地を張らずに、たまには人の意見に耳を傾けることも大切だよ。"}
+{"text":"うるう年を除いて、2月は28日しかありませんから、すぐ終わるぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありません with rough casual 終わるぜ in one sentence.","source_text":"うるう年を除いて、2月は28日しかありません。"}

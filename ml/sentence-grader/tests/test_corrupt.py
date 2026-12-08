@@ -157,6 +157,27 @@ def test_pick_is_seeded_and_takes_one_or_two_different_types():
     assert C.pick("row", []) == []
 
 
+def test_pick_prefers_non_connection():
+    cands = [dict(text=f"{t}{i}", rule_id=f"p:{t}:{i}", error_type=t) for t in ("connection", "particle", "register") for i in range(3)]
+    seen_types = set()
+    second_types = set()
+    for n in range(60):
+        got = C.pick(f"row{n}", cands)
+        assert got[0]["error_type"] != "connection"
+        assert any(c["error_type"] != "connection" for c in got)
+        if len(got) == 1:
+            assert got[0]["error_type"] in ("particle", "register")
+        else:
+            second_types.add(got[1]["error_type"])
+        seen_types.update(c["error_type"] for c in got)
+    assert seen_types == {"connection", "particle", "register"}
+    assert "connection" in second_types
+
+    only_conn = [dict(text=f"c{i}", rule_id=f"p:connection:{i}", error_type="connection") for i in range(3)]
+    got = C.pick("row0", only_conn)
+    assert len(got) == 1 and got[0]["error_type"] == "connection"
+
+
 def test_row_shape():
     row, = C.corrupt([{"id": "k-1", "text": "口論のあげく、けがをした。", "point_id": "n2-ageku"}], {"n2-ageku": {"connection": conn("before", "N-no", "N")}}, TAGGER)
     assert row == {"id": "k-1~connection:0", "text": "口論あげく、けがをした。", "point_id": "n2-ageku", "error_type": "connection", "op": "connection",

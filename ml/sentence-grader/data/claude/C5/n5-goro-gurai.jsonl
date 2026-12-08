@@ -1,0 +1,20 @@
+{"text":"ジャックを知り合ってどのくらいになりますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of と with the reciprocal verb 知り合う.","source_text":"ジャックと知り合ってどのくらいになりますか。"}
+{"text":"ジャックと知り合ってどのくらいになるですか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Attaches ですか directly to plain verb なる instead of なりますか.","source_text":"ジャックと知り合ってどのくらいになりますか。"}
+{"text":"彼は外車を買えないぐらい金持ちだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Degree clause 買えない contradicts being rich (金持ちだ).","source_text":"彼は外車を買えるぐらい金持ちだ。"}
+{"text":"彼は外車を買えるぐらい金持ちですが、自分で運転しないだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual だろ in one sentence.","source_text":"彼は外車を買えるぐらい金持ちだ。"}
+{"text":"トムなら、毎日3時間ごろここにいるよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ごろ with a duration (3時間); くらい or ぐらい is needed.","source_text":"トムなら、毎日3時間くらいここにいるよ。"}
+{"text":"トムなら、毎日3時間くらいここでいるよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に with the existence verb いる.","source_text":"トムなら、毎日3時間くらいここにいるよ。"}
+{"text":"普段は、8時半ぐらいに会社を出勤します。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に with the intransitive verb 出勤します.","source_text":"普段は、8時半ぐらいに出勤します。"}
+{"text":"普段は、8時半ぐらいに出勤しますが、今日は雨だから休むぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 出勤します with rough casual 休むぜ in one sentence.","source_text":"普段は、8時半ぐらいに出勤します。"}
+{"text":"これを書留に送ると何日くらいかかりますか。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the shipping method 書留.","source_text":"これを書留で送ると何日くらいかかりますか。"}
+{"text":"これを書留で送るたら何日くらいかかりますか。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"送るたら is an invalid たら-form; should be 送ったら.","source_text":"これを書留で送ると何日くらいかかりますか。"}
+{"text":"トムを見当たらなくなってどれくらい経つの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of が for the subject of 見当たらなくなる.","source_text":"トムが見当たらなくなってどれくらい経つの？"}
+{"text":"トムが見当たらなくなりましたが、どれくらい経つんだよ？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なくなりました with rough casual 経つんだよ in one sentence.","source_text":"トムが見当たらなくなってどれくらい経つの？"}
+{"text":"2番目の文は正確に10文字くらいの長さだった。","label":"incorrect","error_type":"meaning","register":"casual","note":"Contradicts approximate くらい with 正確に (precisely).","source_text":"2番目の文もちょうど同じくらいの長さだった。"}
+{"text":"2番目の文もちょうど同じくらいの長いサイズだった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 長いサイズ for sentence length; natives say 長さ.","source_text":"2番目の文もちょうど同じくらいの長さだった。"}
+{"text":"メアリーはジャックに同じくらい速く泳ぐ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of と with 同じ; should be ジャックと同じくらい.","source_text":"メアリーはジャックと同じくらい速く泳ぐ。"}
+{"text":"メアリーはジャックと同じくらい速く泳ぎた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"泳ぎた is an invalid past form of 泳ぐ; should be 泳いだ.","source_text":"メアリーはジャックと同じくらい速く泳ぐ。"}
+{"text":"直しは3000円ごろかかりますか。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ごろ with an amount of money; くらい or ぐらい is needed.","source_text":"直しはどれくらいかかりますか。"}
+{"text":"直しはどれくらいの値段がかかりますか。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation 値段がかかる; natives say どれくらいかかりますか.","source_text":"直しはどれくらいかかりますか。"}
+{"text":"そんな幸せな生活をするぐらいなら、死んだほうがマシだ。","label":"incorrect","error_type":"meaning","register":"casual","note":"ぐらいなら〜ほうがマシ requires an undesirable option, contradicting 幸せな生活.","source_text":"そんな生活をするぐらいなら、死んだほうがマシだ。"}
+{"text":"そんな生活をするぐらいなら、死ぬたほうがマシだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"死ぬた is an invalid past form of 死ぬ; should be 死んだ.","source_text":"そんな生活をするぐらいなら、死んだほうがマシだ。"}

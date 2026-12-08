@@ -1,0 +1,10 @@
+{"text":"駅に着くが早いか、改札へ走ってください。","label":"incorrect","error_type":"meaning","register":"polite","note":"が早いか cannot be used with commands or requests; it describes observed actions.","source_text":"駅に着くが早いか、彼は改札へ駆け出した。"}
+{"text":"私は賞をもらうが早いか、とても嬉しかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"が早いか requires a quick observable action, not a personal stative feeling.","source_text":"彼は賞をもらうが早いか、客席に頭を下げた。"}
+{"text":"彼は賞をもらうが早いか、客席に頭が下げた。","label":"incorrect","error_type":"particle","register":"written","note":"Uses が instead of を with the transitive verb 下げた.","source_text":"彼は賞をもらうが早いか、客席に頭を下げた。"}
+{"text":"電気が消えるが早いか、あちこちから悲鳴が聞こえられた。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"聞こえられた is ungrammatical; 聞こえる cannot take the られる form.","source_text":"電気が消えるが早いか、あちこちで悲鳴が上がった。"}
+{"text":"電気が消えるが早いか、あちこちで人々が悲鳴を作った。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 悲鳴を作る is unnatural; natives say 悲鳴を上げる.","source_text":"電気が消えるが早いか、あちこちで悲鳴が上がった。"}
+{"text":"会議が終わるが早いか、すぐに社長へご連絡いたします。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses が早いか for a future promise where 次第 is required.","source_text":"社長は会議が終わるが早いか、会場を後にした。"}
+{"text":"社長は会議が終わるが早いか、会場に後にした。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を in the fixed phrase 会場を後にする.","source_text":"社長は会議が終わるが早いか、会場を後にした。"}
+{"text":"稲妻が光るが早いか、激しい雷鳴が登場した。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 登場する does not collocate with thunder; use 響き渡る.","source_text":"稲妻が光るが早いか、激しい雷鳴が響き渡った。"}
+{"text":"稲妻が光るが早いか、激しいな雷鳴が響き渡った。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"激しいな is ungrammatical; い-adjectives modify nouns directly without な.","source_text":"稲妻が光るが早いか、激しい雷鳴が響き渡った。"}
+{"text":"駅に着くが早いか、彼は改札へ駆け出しましたが、電車に間に合わなかったよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal が早いか and polite ました with casual なかったよ.","source_text":"駅に着くが早いか、彼は改札へ駆け出した。"}

@@ -1,0 +1,5 @@
+{"text":"その濡れたシャツはすぐには乾かぬと思うんだよね。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes archaic ぬ with casual speech; use modern 乾かない instead.","source_text":"そのぬれたシャツはすぐに乾くだろう。"}
+{"text":"外国へ行って1ヶ月も経たぬうちに、トムは重い病気をかかった。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of に with the intransitive verb かかる.","source_text":"外国へ行って1ヶ月も経たぬうちに、トムは病気になった。"}
+{"text":"外国へ行って1ヶ月も経たぬうちに、トムは急に体調が悪いになった。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"悪いになった is ungrammatical; i-adjective 悪い must become 悪くなった.","source_text":"外国へ行って1ヶ月も経たぬうちに、トムは病気になった。"}
+{"text":"先生に質問されたが、答えを忘れていたので、彼女は正直に知らん顔をした。","label":"incorrect","error_type":"meaning","register":"casual","note":"知らん顔をする means feigning ignorance, contradicting 正直に and genuinely forgetting.","source_text":"彼女は知らん顔をした。"}
+{"text":"彼女は私と目が合ったのに、知らん顔を作った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation; the idiom requires 知らん顔をした, not 知らん顔を作った.","source_text":"彼女は知らん顔をした。"}

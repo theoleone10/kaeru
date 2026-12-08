@@ -1,0 +1,11 @@
+{"text":"母ときたら、毎日電話をかけてくれて本当に優しいです。","label":"incorrect","error_type":"meaning","register":"polite","note":"ときたら expresses exasperation, so it cannot be used for sincere praise.","source_text":"母ときたら、毎日電話をかけてきて心配しすぎです。"}
+{"text":"母ときたら、毎日私を電話をかけてきて心配しすぎです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of に for the recipient of 電話をかける.","source_text":"母ときたら、毎日電話をかけてきて心配しすぎです。"}
+{"text":"隣の同僚ときたら、仕事中に噂話ばかりがしています。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses が instead of を or no particle for 噂話をする.","source_text":"隣の同僚ときたら、仕事中に噂話ばかりしています。"}
+{"text":"甥っ子の可愛さときたら、遊びに来るたびに癒やされるほどだ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses exasperated ときたら where といったら is needed for admiration.","source_text":"甥っ子ときたら、遊びに来るたびにおもちゃを散らかす。"}
+{"text":"甥っ子ときたら、遊びに来たたびにおもちゃを散らかす。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"たびに requires dictionary form 来る, not past form 来た.","source_text":"甥っ子ときたら、遊びに来るたびにおもちゃを散らかす。"}
+{"text":"このプリンターときたら、急いでいる時に限って紙詰まりを作る。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural collocation 紙詰まりを作る; natives say 詰まる or 紙詰まりを起こす.","source_text":"このプリンターときたら、急いでいる時に限って詰まる。"}
+{"text":"兄ときたら、大事に取っておきた私のプリンをまた食べた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"取っておきた is an invalid past form of 取っておく; should be 取っておいた.","source_text":"兄ときたら、また私のプリンを食べた。"}
+{"text":"兄ときたら、また私のプリンを食べましたが、本当にひどいだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 食べましたが with rough casual ひどいだろ in one sentence.","source_text":"兄ときたら、また私のプリンを食べた。"}
+{"text":"妻ときたら、ネット通販に高い物ばかり買います。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the platform where buying happens.","source_text":"妻ときたら、ネット通販で無駄遣いばかりします。"}
+{"text":"ネット通販ときたら、最近は当日配送もできてとても便利です。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses exasperated ときたら where neutral といえば is needed to introduce a topic.","source_text":"妻ときたら、ネット通販で無駄遣いばかりします。"}
+{"text":"このプリンターときたら、急いでいる時でもすぐに綺麗に印刷してくれる。","label":"incorrect","error_type":"meaning","register":"casual","note":"ときたら requires a complaint, conflicting with praising the printer's performance.","source_text":"このプリンターときたら、急いでいる時に限って詰まる。"}

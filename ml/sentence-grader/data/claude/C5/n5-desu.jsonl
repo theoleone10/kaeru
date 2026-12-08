@@ -1,0 +1,16 @@
+{"text":"電話を話し中です。","label":"incorrect","error_type":"particle","register":"polite","note":"話し中 is a noun and cannot take the object particle を.","source_text":"話し中です。"}
+{"text":"今、教室の中に先生です。","label":"incorrect","error_type":"meaning","register":"polite","note":"です cannot express existence or location; use います instead.","source_text":"私も先生です。"}
+{"text":"私も先生ですが、お前は学生だろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite です with rough casual お前 and だろ in one sentence.","source_text":"私も先生です。"}
+{"text":"「重い」の反対を「軽い」です。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of topic particle は with です.","source_text":"「重い」の反対は「軽い」です。"}
+{"text":"お前、ブランデーはいかがですか？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rude casual お前 with polite honorific いかがですか.","source_text":"ブランデーはいかがですか？"}
+{"text":"ブランデーを体に入れるのはいかがですか？","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but natives do not offer a drink using 体に入れる.","source_text":"ブランデーはいかがですか？"}
+{"text":"冗談のつもりで言いてしまったんです。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"言いて is an invalid て-form of 言う; should be 言って.","source_text":"冗談のつもりで言ったんです。"}
+{"text":"冗談のつもりに言ったんです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で in the fixed expression つもりで.","source_text":"冗談のつもりで言ったんです。"}
+{"text":"一人の時間を必要です。","label":"incorrect","error_type":"particle","register":"polite","note":"必要 takes が, not the direct object particle を.","source_text":"一人の時間が必要です。"}
+{"text":"一人で存在する時間が必要です。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 存在する is unnatural here; natives say 一人でいる時間.","source_text":"一人の時間が必要です。"}
+{"text":"私はトムに幼なじみです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of の to connect トム and 幼なじみ.","source_text":"私はトムの幼なじみです。"}
+{"text":"今、公園の中にトムの幼なじみです。","label":"incorrect","error_type":"meaning","register":"polite","note":"です cannot state where someone is located; use います instead.","source_text":"私はトムの幼なじみです。"}
+{"text":"花雕雞麵を売りはおいしさです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses object particle を instead of の between two nouns.","source_text":"花雕雞麵の売りはおいしさです。"}
+{"text":"花雕雞麵の売りはおいしくて味です。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"Cannot modify noun 味 with て-form おいしくて; use おいしい.","source_text":"花雕雞麵の売りはおいしさです。"}
+{"text":"万万承知の上ですが、まあ気にすんなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes stiff formal ですが with rough casual slang 気にすんなよ.","source_text":"万万承知の上です。"}
+{"text":"まず、私の活動範囲は、おもに養老川下流域ですが、すごくいい場所だぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ですが with rough casual slang だぜ.","source_text":"まず、私の活動範囲は、おもに養老川下流域です。"}

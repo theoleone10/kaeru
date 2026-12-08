@@ -1,0 +1,11 @@
+{"text":"私たちの運命を皆さんの決定次第なのです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は for the subject of 次第だ.","source_text":"私たちの運命は皆さんの決定次第なのです。"}
+{"text":"私たちの運命は皆さんの決定次第なのですが、早く決めてくれよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite なのですが with rough casual 決めてくれよ in one sentence.","source_text":"私たちの運命は皆さんの決定次第なのです。"}
+{"text":"君の決定しだいで行ってもいいし、とどまるてもいい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"とどまるても is an invalid て-form conjugation; should be とどまっても.","source_text":"君の決定しだいで行ってもいいしとどまってもいい。"}
+{"text":"君の決定しだいで行ってもいいし、ここをとどまってもいい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with the intransitive verb とどまる.","source_text":"君の決定しだいで行ってもいいしとどまってもいい。"}
+{"text":"勉強するもしないは君次第だ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses は instead of も, breaking the 〜も〜も parallel structure.","source_text":"勉強するもしないも君次第だ。"}
+{"text":"彼女は次第に一瞬で理解した。","label":"incorrect","error_type":"meaning","register":"casual","note":"次第に means gradually, contradicting 一瞬で (in an instant).","source_text":"彼女は次第に理解しはじめた。"}
+{"text":"彼女は次第にその問題に理解しはじめた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the direct object of 理解する.","source_text":"彼女は次第に理解しはじめた。"}
+{"text":"彼が昨日成功したのは、毎日の努力次第だ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 次第だ for a completed past cause where おかげだ is needed.","source_text":"彼の成功は努力次第だ。"}
+{"text":"彼の成功は、彼が毎日作る努力次第だ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"努力を作る is an unnatural literal translation; natives say 努力をする.","source_text":"彼の成功は努力次第だ。"}
+{"text":"昨日、終わり次第すぐにこの質問用紙を送りました。","label":"incorrect","error_type":"meaning","register":"polite","note":"〜次第 cannot describe past events; use 〜たらすぐ or 〜たとたん instead.","source_text":"終わり次第すぐにこの質問用紙を送ります。"}
+{"text":"終わり次第すぐにこの質問用紙を送らせていたします。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"送らせていたします is ungrammatical; should be 送らせていただきます or お送りいたします.","source_text":"終わり次第すぐにこの質問用紙を送ります。"}

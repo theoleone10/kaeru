@@ -1,0 +1,19 @@
+{"text":"家のフレッドには部屋が5つあります。","label":"incorrect","error_type":"meaning","register":"polite","note":"Reverses の modifier order; should be フレッドの家, not 家のフレッド.","source_text":"フレッドの家には部屋が5つあります。"}
+{"text":"フレッドの家は部屋を5つ持っています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Literal translation with 持っている; natives say 部屋が5つあります.","source_text":"フレッドの家には部屋が5つあります。"}
+{"text":"彼は猿のように木でよじ登った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of に for the tree being climbed.","source_text":"彼は猿のように木によじ登った。"}
+{"text":"彼は猿のように木によじ登りた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"よじ登りた is an invalid past form; should be よじ登った.","source_text":"彼は猿のように木によじ登った。"}
+{"text":"彼女もまたあの辞書が買った。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 買った.","source_text":"彼女もまたあの辞書を買った。"}
+{"text":"彼女もまたあの辞書を買いた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いた is an invalid past form; should be 買った.","source_text":"彼女もまたあの辞書を買った。"}
+{"text":"人々の世界中が平和を切願している。","label":"incorrect","error_type":"meaning","register":"written","note":"Reverses の order; should be 世界中の人々, not 人々の世界中.","source_text":"世界中の人々が平和を切願している。"}
+{"text":"世界中の人々が平和に切願している。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を with transitive 切願している.","source_text":"世界中の人々が平和を切願している。"}
+{"text":"ねえお前、私の代わりに買い物へ行ってくださる？","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual お前 with honorific 行ってくださる.","source_text":"ねえあなた、私の代わりに買い物へ行ってくださる？"}
+{"text":"ねえあなた、代わりの私に買い物へ行ってくださる？","label":"incorrect","error_type":"meaning","register":"polite","note":"Reverses の order; 代わりの私 instead of 私の代わり breaks the meaning.","source_text":"ねえあなた、私の代わりに買い物へ行ってくださる？"}
+{"text":"彼は着るものにはうるさいだ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"だ cannot follow an い-adjective; drop だ after うるさい.","source_text":"彼は着るものにはうるさい。"}
+{"text":"彼は着るものをうるさい。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of に with the adjective うるさい.","source_text":"彼は着るものにはうるさい。"}
+{"text":"お客様、そのコップを落すな。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes honorific お客様 with rough casual prohibition 落すな.","source_text":"そのコップを落すな。"}
+{"text":"そのコップが落すな。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 落す.","source_text":"そのコップを落すな。"}
+{"text":"それのどういうところに好きなの？","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of が with 好き.","source_text":"それのどういうところが好きなの？"}
+{"text":"どういうところのそれが好きなの？","label":"incorrect","error_type":"meaning","register":"casual","note":"Reverses modifier order around の; should be それのどういうところ.","source_text":"それのどういうところが好きなの？"}
+{"text":"彼は黄色いあの家に住みている。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"住みて is an invalid て-form; should be 住んでいる.","source_text":"彼は黄色いあの家に住んでいる。"}
+{"text":"あいつは黄色いあの家に住んでいらっしゃいます。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes rough casual あいつ with honorific 住んでいらっしゃいます.","source_text":"彼は黄色いあの家に住んでいる。"}
+{"text":"その目的は、どこに住んでいようと、そこで住んでいる貧しい人々を助けることである。","label":"incorrect","error_type":"particle","register":"written","note":"Uses で instead of に with the verb 住む.","source_text":"その目的は、どこに住んでいようと、そこに住んでいる貧しい人々を助けることである。"}

@@ -1,0 +1,8 @@
+{"text":"会議でいい意見を出そうものなら、部長にとても褒められます。","label":"incorrect","error_type":"meaning","register":"polite","note":"Volitional ものなら requires a negative consequence, not being praised by the manager.","source_text":"会議で居眠りをしようものなら、部長にひどく叱られます。"}
+{"text":"会議に居眠りをしようものなら、部長にひどく叱られます。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the event where dozing off occurs.","source_text":"会議で居眠りをしようものなら、部長にひどく叱られます。"}
+{"text":"弟の部屋に勝手に入ろうものなら、大声で怒られますので、気をつけろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite 怒られますので with rough casual imperative 気をつけろよ.","source_text":"弟の部屋に勝手に入ろうものなら、大声で怒られる。"}
+{"text":"弟の部屋に勝手に入ろうものなら、大声で怒りられる。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"怒りられる is an invalid passive form of 怒る; should be 怒られる.","source_text":"弟の部屋に勝手に入ろうものなら、大声で怒られる。"}
+{"text":"試験で合格点が取れるものなら、来学期の授業に進めます。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ものなら for a standard condition where たら or ば is needed.","source_text":"試験で不正をしようものなら、退学になりかねない。"}
+{"text":"試験で不正をしようものなら、学校の生徒であることを失いかねない。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 学校の生徒であることを失う is unnatural; natives say 退学になる.","source_text":"試験で不正をしようものなら、退学になりかねない。"}
+{"text":"彼女の日記が読もうものなら、一生口をきいてもらえない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the object of transitive 読もう.","source_text":"彼女の日記を読もうものなら、一生口をきいてもらえない。"}
+{"text":"彼女の日記が読めるものなら、一生口をきいてもらえない。","label":"incorrect","error_type":"meaning","register":"casual","note":"Uses potential 読めるものなら instead of volitional 読もうものなら for a threatened consequence.","source_text":"彼女の日記を読もうものなら、一生口をきいてもらえない。"}

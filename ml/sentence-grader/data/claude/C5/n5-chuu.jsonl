@@ -1,0 +1,9 @@
+{"text":"私の父は飛行機に世界中を旅行した。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the means of transportation.","source_text":"私の父は飛行機で世界中を旅行した。"}
+{"text":"私の父は飛行機で世界中を旅行しましたが、私も行きたいぜ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ましたが with rough casual ぜ in one sentence.","source_text":"私の父は飛行機で世界中を旅行した。"}
+{"text":"試験中はなかなか大変かった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"大変かった is invalid; na-adjective 大変 requires 大変だった.","source_text":"試験中はなかなか大変だった。"}
+{"text":"試験中は、紙に答えを置くのが大変だった。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Grammatical, but natives say 答えを書く, not 紙に答えを置く.","source_text":"試験中はなかなか大変だった。"}
+{"text":"今は授業中ですので、静かにしろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite ですので with harsh casual imperative しろ.","source_text":"授業中は静かにしていなさい。"}
+{"text":"授業中は教室に話してはいけません。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of で for the location of speaking.","source_text":"授業中は静かにしていなさい。"}
+{"text":"彼は昨日、一晩中、10分だけ勉強しました。","label":"incorrect","error_type":"meaning","register":"polite","note":"一晩中 means all night long, contradicting 10分だけ.","source_text":"彼は昨日、一晩中勉強しました。"}
+{"text":"彼は昨日、一晩中、この本を読み終わりました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses durative 一晩中 instead of 一晩で with completion verb 読み終わりました.","source_text":"彼は昨日、一晩中勉強しました。"}
+{"text":"私の留守中に誰かが訪ねってきたらしい。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"訪ねって is an invalid て-form of ichidan verb 訪ねる; should be 訪ねて.","source_text":"私の留守中に誰かが訪ねてきたらしい。"}

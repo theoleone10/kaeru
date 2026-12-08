@@ -1,0 +1,12 @@
+{"text":"英語につきましては、三日間では話せっこないと存じます。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual っこない with formal keigo につきましては and 存じます.","source_text":"英語なんて、三日で話せっこないよ。"}
+{"text":"英語なんて、簡単なことじゃないだし、三日で話せっこないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"ない cannot take だ before し; should be じゃないし.","source_text":"英語なんて、三日で話せっこないよ。"}
+{"text":"この傷はたいしたことないから、すぐには治りっこないよ。","label":"incorrect","error_type":"meaning","register":"casual","note":"Logical contradiction: a minor wound would heal quickly, not 治りっこない.","source_text":"この傷は、すぐには治りっこないよ。"}
+{"text":"この傷は、短い時間の中で元気に治りっこないよ。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal phrasing; wounds do not 短い時間の中で元気に治る.","source_text":"この傷は、すぐには治りっこないよ。"}
+{"text":"二人は双子でそっくりだから、彼を彼の弟と間違えっこない。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses っこない (no chance) where 間違えかねない (might well mistake) is needed.","source_text":"彼を彼の弟と間違えっこない。"}
+{"text":"彼を彼の弟で間違えっこない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses で instead of と for 間違える (mistake A for B).","source_text":"彼を彼の弟と間違えっこない。"}
+{"text":"何度説明したって、彼にはこの問題にわかりっこない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of が or は for the object of わかる.","source_text":"説明したって、彼にはわかりっこない。"}
+{"text":"いくら説明をあげても、彼にはわかりっこない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Unnatural literal translation of 'give an explanation'; natives say 説明する.","source_text":"説明したって、彼にはわかりっこない。"}
+{"text":"頑張って貯金すれば、こんな高い車でも買えっこないよ。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses っこない instead of ないことはない after positive condition 貯金すれば.","source_text":"こんな高い車、買えっこないよ。"}
+{"text":"こんな高すぎるの車、買えっこないよ。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"高すぎる modifies nouns directly without の; should be 高すぎる車.","source_text":"こんな高い車、買えっこないよ。"}
+{"text":"手がかりが何もないから、犯人を見つかりっこないよ。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を with intransitive 見つかる; should be 犯人は or 犯人なんて.","source_text":"犯人なんて、見つかりっこないよ。"}
+{"text":"本事件における犯人は、容易に見つかりっこないのである。","label":"incorrect","error_type":"register","register":"written","note":"Clashes colloquial っこない with formal written style における, 容易に, and のである.","source_text":"犯人なんて、見つかりっこないよ。"}
