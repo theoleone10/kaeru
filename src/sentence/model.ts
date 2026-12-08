@@ -98,7 +98,7 @@ export function getLoadedModel(): LoadedModel | null {
   return loadedModel;
 }
 
-/** Display size in whole MB using the manifest size when known, else the default (~134 MB). */
+/** Display size in whole MB using the manifest size when known, else the default (~530 MB). */
 export function modelSizeDisplayMb(s: Pick<ModelState, 'installedBytes' | 'availableBytes'> = state): number {
   const bytes = s.installedBytes ?? s.availableBytes;
   return bytes && bytes > 0 ? formatSizeMb(bytes) : DEFAULT_MODEL_SIZE_MB;

@@ -1,7 +1,7 @@
 export const LATEST_URL = 'https://github.com/theoleone10/kaeru/releases/download/grader-latest/latest.json';
 export const CHECK_INTERVAL_MS = 24 * 60 * 60 * 1000;
-/** Fallback size shown before a manifest has been fetched (r4-130m int8 is ~134 MB). */
-export const DEFAULT_MODEL_SIZE_MB = 134;
+/** Fallback size shown before a manifest has been fetched (r4-130m fp32 is ~530 MB). */
+export const DEFAULT_MODEL_SIZE_MB = 530;
 export const EXPECTED_MAX_LEN = 192;
 export const EXPECTED_ERROR_TYPE_COUNT = 7;
 
