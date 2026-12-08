@@ -473,7 +473,7 @@ With `--upload`, it uploads them as assets on a GitHub pre-release tagged `grade
 - Trace the best checkpoint and convert it with `coremltools.convert`:
   - Fixed input shape `[1,192]` (int32 `input_ids`, `attention_mask`).
   - Outputs `p_logit [1]` and `err_logits [1,7]`.
-  - `compute_precision=FLOAT32`, `minimum_deployment_target=iOS16`. (FLOAT16 missed the 0.02 parity tolerance in the smoke test: max diff 0.045.)
+  - Candidates `fp16` and `fp32` (`compute_precision`), `minimum_deployment_target=iOS16`; int8 weight candidates only with `--int8`, because int8 ran slower per check on an iPhone. The smallest candidate that passes parity ships.
 - Try int8 weight quantization (`coremltools.optimize`). Keep it if it passes parity. Latency doesn't matter for one sentence, and int8 brings 70m to about 70MB.
 - **Parity gate** (the build fails otherwise): on 2,000 validation inputs, PyTorch and Core ML must give:
   - the same verdict ≥99.9% of the time,

@@ -1,6 +1,6 @@
 """Convert a handoff checkpoint to Core ML fp32 and int8 candidates (spec 7.11).
 
-Usage: python scripts/11_convert.py --handoff out/<run>/handoff [--version <v>] [--no-int8]
+Usage: python scripts/11_convert.py --handoff out/<run>/handoff [--version <v>] [--int8]
 """
 import argparse, hashlib, json, shutil, sys
 from pathlib import Path
@@ -129,7 +129,8 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--handoff", required=True)
     a.add_argument("--version", default=None)
-    a.add_argument("--no-int8", action="store_true")
+    # int8 weights are 4x smaller but ran slower per check on the owner's iPhone (DECISIONS 2026-12-08), so opt-in
+    a.add_argument("--int8", action="store_true")
     a = a.parse_args()
 
     handoff = Path(a.handoff)
@@ -160,25 +161,32 @@ def main():
     with torch.no_grad():
         traced = torch.jit.trace(TraceWrapper(model), (example_ids, example_mask))
 
-    mlmodel = ct.convert(
-        traced,
-        inputs=[
-            ct.TensorType(name="input_ids", shape=(1, MAX_LEN), dtype=np.int32),
-            ct.TensorType(name="attention_mask", shape=(1, MAX_LEN), dtype=np.int32),
-        ],
-        outputs=[
-            ct.TensorType(name="p_logit", dtype=np.float32),
-            ct.TensorType(name="err_logits", dtype=np.float32),
-        ],
-        compute_precision=ct.precision.FLOAT32,  # fp16 missed the 0.02 parity tolerance (max diff 0.045)
-        minimum_deployment_target=ct.target.iOS16,
-        convert_to="mlprogram",
-    )
+    def convert(precision):
+        return ct.convert(
+            traced,
+            inputs=[
+                ct.TensorType(name="input_ids", shape=(1, MAX_LEN), dtype=np.int32),
+                ct.TensorType(name="attention_mask", shape=(1, MAX_LEN), dtype=np.int32),
+            ],
+            outputs=[
+                ct.TensorType(name="p_logit", dtype=np.float32),
+                ct.TensorType(name="err_logits", dtype=np.float32),
+            ],
+            compute_precision=precision,
+            minimum_deployment_target=ct.target.iOS16,
+            convert_to="mlprogram",
+        )
+
+    mlmodel = convert(ct.precision.FLOAT32)
     fp32_path = cand_dir / "fp32.mlpackage"
     mlmodel.save(str(fp32_path))
     print(f"saved {fp32_path}", flush=True)
+    # fp16 halves the size and runs natively on the Neural Engine; the parity gate decides whether it ships.
+    fp16_path = cand_dir / "fp16.mlpackage"
+    convert(ct.precision.FLOAT16).save(str(fp16_path))
+    print(f"saved {fp16_path}", flush=True)
 
-    if not a.no_int8:
+    if a.int8:
         # per_block may need iOS18
         def make_block32_cfg():
             return cto_coreml.OptimizationConfig(

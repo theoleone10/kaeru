@@ -130,3 +130,8 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 - That rule stood in for "gives the same answers", and the agreement rates measure that directly. `12_parity.py` now gates on finiteness, verdict agreement ≥99.9% and error-type agreement ≥99.5%. The logit difference is still reported. The selected package must still pass the full release gate on the macOS runner (`13_evaluate.py`).
 - Candidates are tried smallest first, so `int8-channel` ships whenever it passes. It still runs on iOS 16.
 - r4 is republished in place as `grader-r4-130m`, with int8 assets replacing fp32, so the version string doesn't change: a phone that already has the fp32 r4 keeps it until the model is deleted and downloaded again. Only the owner had r4 at that point.
+
+## 2026-12-08 — int8 was slow on the phone; build fp16 instead
+
+- The owner reported every check was much slower with the int8 r4 than with fp32. Weight-only int8 with an iOS 16 target dequantizes during inference, which apparently doesn't run on the fast path on their iPhone.
+- `11_convert.py` now builds `fp16` and `fp32` candidates. int8 needs `--int8`. `12_parity.py` tries fp16 before fp32, so fp16 (about 265 MB, native on the Neural Engine) ships if it passes the answer-based parity gate and the release gate.

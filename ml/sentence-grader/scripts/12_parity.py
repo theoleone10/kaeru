@@ -120,7 +120,7 @@ def main():
     cand_dir = out_dir / "candidates"
     candidates = [
         (name, cand_dir / f"{name}.mlpackage")
-        for name in ("int8-block32", "int8-channel", "int8-block32-keep", "fp32")
+        for name in ("int8-block32", "int8-channel", "int8-block32-keep", "fp16", "fp32")
         if (cand_dir / f"{name}.mlpackage").exists()
     ]
     if not candidates:
