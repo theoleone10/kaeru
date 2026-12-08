@@ -346,8 +346,10 @@ export default function SettingsScreen() {
                       </T>
                     </Pressable>
                   </Row>
+                ) : model.status === 'loading' && !model.installedVersion ? (
+                  <Row label="Sentence checker" detail="Download complete. Getting it ready…">{null}</Row>
                 ) : model.installedVersion ? (
-                  <Row label={`Sentence checker (${model.installedBytes ? formatSizeMb(model.installedBytes) : modelSizeMb} MB)`}>
+                  <Row label={`Sentence checker (${model.installedBytes ? formatSizeMb(model.installedBytes) : modelSizeMb} MB)`} detail="Downloaded">
                     <Pressable onPress={confirmDeleteModel} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
                       <T variant="body" color={colors.wrongText} style={{ fontWeight: '700' }} jp={false}>
                         Delete
