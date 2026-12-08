@@ -70,6 +70,8 @@ function frameFromKeyboardEvent(e: KeyboardEvent, hiding: boolean, settled: bool
     // On iOS, keyboardWillChangeFrame / keyboardDidChangeFrame also fire when dismissing,
     // reporting the off-screen keyboard's height with screenY at or below windowHeight.
     if (coords.screenY >= windowHeight - 1) return { visible: false, screenY: null, duration, settled };
+    const screenY = coords.screenY > 0 ? coords.screenY : Math.max(0, windowHeight - coords.height);
+    return { visible: true, screenY, duration, settled };
   }
   return { visible: true, screenY: coords.screenY, duration, settled };
 }
@@ -126,15 +128,48 @@ export function useKeyboardShown(): boolean {
 }
 
 /**
- * Container that keeps its bottom edge directly above the keyboard by measuring its own
- * window frame (`measureInWindow`) against the keyboard's `endCoordinates.screenY`.
- * Independent of `keyboardVerticalOffset`, safe-area wrappers, headers, and iOS modal sheets.
+ * Compute bottom padding needed to keep a container's bottom edge above the keyboard.
+ * On iOS, both full-screen routes and page-sheet modals reach the bottom of the screen
+ * (`windowHeight`), whereas Fabric's `measureInWindow` inside a modal sheet reports `y`
+ * relative to the sheet (~54–62pt short). Computing directly in screen coordinates avoids
+ * mixing sheet-local and screen coordinates while still supporting an explicit `bottomOffset`.
+ * On Android (`softwareKeyboardLayoutMode: "resize"`), the OS shrinks the window itself, so
+ * comparing the measured `containerBottom` against `keyboardScreenY` avoids double-padding.
+ */
+export function computeKeyboardOverlap({
+  platform,
+  windowHeight,
+  keyboardScreenY,
+  containerBottom,
+  bottomOffset = 0,
+}: {
+  platform: string;
+  windowHeight: number;
+  keyboardScreenY: number | null;
+  containerBottom?: number;
+  bottomOffset?: number;
+}): number {
+  if (keyboardScreenY === null) return 0;
+  if (platform === 'ios') {
+    return Math.max(0, Math.ceil(windowHeight - keyboardScreenY - bottomOffset));
+  }
+  if (containerBottom === undefined) return 0;
+  const clampedBottom = Math.min(containerBottom, windowHeight);
+  return Math.max(0, Math.ceil(clampedBottom - keyboardScreenY));
+}
+
+/**
+ * Container that keeps its bottom edge directly above the keyboard across full-screen routes,
+ * headers, safe-area wrappers, and iOS modal sheets, without relying on `keyboardVerticalOffset`.
  */
 export function KeyboardAvoidView({
   style,
+  bottomOffset = 0,
   children,
 }: {
   style?: StyleProp<ViewStyle>;
+  /** Distance from this view's bottom edge to the bottom of the screen (e.g. a tab bar height). */
+  bottomOffset?: number;
   children: ReactNode;
 }) {
   const outerRef = useRef<View>(null);
@@ -170,26 +205,39 @@ export function KeyboardAvoidView({
 
   const measureAndApply = useCallback(
     (frame: KeyboardFrame, allowAnimate: boolean) => {
+      const duration = allowAnimate ? frame.duration : 0;
       if (frame.screenY === null) {
-        applyPadding(0, allowAnimate ? frame.duration : 0);
+        applyPadding(0, duration);
+        return;
+      }
+      if (Platform.OS === 'ios') {
+        const overlap = computeKeyboardOverlap({
+          platform: 'ios',
+          windowHeight: Dimensions.get('window').height,
+          keyboardScreenY: frame.screenY,
+          bottomOffset,
+        });
+        applyPadding(overlap, duration);
         return;
       }
       const node = outerRef.current;
       if (!node || typeof node.measureInWindow !== 'function') return;
       const targetScreenY = frame.screenY;
-      const duration = allowAnimate ? frame.duration : 0;
       node.measureInWindow((_x, y, _width, height) => {
         if (!mountedRef.current) return;
         if (latestFrameRef.current?.screenY !== targetScreenY) return;
         if (height <= 0) return;
-        const windowHeight = Dimensions.get('window').height;
-        // Clamp to windowHeight so mid-slide-up iOS modal sheets don't over-pad before settling.
-        const containerBottom = Math.min(y + height, windowHeight);
-        const overlap = Math.max(0, Math.ceil(containerBottom - targetScreenY));
+        const overlap = computeKeyboardOverlap({
+          platform: Platform.OS,
+          windowHeight: Dimensions.get('window').height,
+          keyboardScreenY: targetScreenY,
+          containerBottom: y + height,
+          bottomOffset,
+        });
         applyPadding(overlap, duration);
       });
     },
-    [applyPadding],
+    [applyPadding, bottomOffset],
   );
 
   useLayoutEffect(() => {
@@ -208,17 +256,12 @@ export function KeyboardAvoidView({
     const rafId = requestAnimationFrame(() => {
       measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
     });
-    // Re-measure after iOS modal sheet presentation (~350ms) finishes moving `y` in the window.
-    const settleTimer = setTimeout(() => {
-      measureAndApply(latestFrameRef.current ?? getLatestKeyboardFrame(), false);
-    }, 450);
 
     return () => {
       mountedRef.current = false;
       unsubscribe();
       dimSub.remove();
       cancelAnimationFrame(rafId);
-      clearTimeout(settleTimer);
       animRef.current?.stop();
     };
   }, [measureAndApply]);

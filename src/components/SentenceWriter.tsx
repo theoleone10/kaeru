@@ -33,7 +33,7 @@ export function SentenceWriter({
   point,
   source,
   onDone,
-  embedded: _embedded = false,
+  embedded = false,
   header,
   bottomInset = 0,
 }: {
@@ -202,7 +202,7 @@ export function SentenceWriter({
       <ScrollView
         ref={scrollRef}
         style={{ flex: 1, minHeight: 0 }}
-        contentContainerStyle={styles.scroll}
+        contentContainerStyle={[styles.scroll, !embedded && { paddingTop: spacing.md }]}
         keyboardShouldPersistTaps="handled"
         contentInsetAdjustmentBehavior="never"
       >

@@ -1,4 +1,4 @@
-import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { KeyboardAvoidView } from '@/components/QuizDock';
@@ -16,7 +16,6 @@ export default function TrySentence() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
-      <Stack.Screen options={{ title: '' }} />
       <KeyboardAvoidView style={{ flex: 1 }}>
         {point ? (
           <SentenceWriter point={point} source="point" bottomInset={insets.bottom} onDone={() => router.back()} />
