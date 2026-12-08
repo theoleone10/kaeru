@@ -181,10 +181,12 @@ def main():
     fp32_path = cand_dir / "fp32.mlpackage"
     mlmodel.save(str(fp32_path))
     print(f"saved {fp32_path}", flush=True)
-    # fp16 halves the size and runs natively on the Neural Engine; the parity gate decides whether it ships.
-    fp16_path = cand_dir / "fp16.mlpackage"
-    convert(ct.precision.FLOAT16).save(str(fp16_path))
-    print(f"saved {fp16_path}", flush=True)
+    # Plain fp16 overflowed on r4 (non-finite logits). Only the weight-heavy ops (projections, embedding lookup) go
+    # to fp16, which carries nearly all the size saving; softmax, layer norm and the attention mask stay fp32.
+    fp16_ops = {"linear", "gather"}
+    mixed_path = cand_dir / "fp16-mixed.mlpackage"
+    convert(ct.transform.FP16ComputePrecision(op_selector=lambda op: op.op_type in fp16_ops)).save(str(mixed_path))
+    print(f"saved {mixed_path}", flush=True)
 
     if a.int8:
         # per_block may need iOS18
