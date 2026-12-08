@@ -107,3 +107,11 @@ The owner reviewed the C1 and C2 content for all levels (N5 to N1), using the sh
 ## 2026-12-07 — Handoff via GitHub pre-release grader-handoff-<run> instead of Supabase
 
 - The training-to-macOS handoff now uploads directly to a GitHub pre-release tagged `grader-handoff-<run>` via `gh` instead of Supabase Storage: one less service, and no 50 MB chunking.
+
+## 2026-12-07 — Don't use Apple's on-device model (Foundation Models) as a grader
+
+- Measured on 1,000 stratified val rows plus 150 junk rows, Apple's model on macOS 26 against `r3-130m`, same rows (`reports/apple-fm-eval-2026-12-07.md`). Correct accepted: 48.2% for Apple vs 98.6% for ours. Wrong caught: 60.1% vs 94.7%. Error type: 18.9% vs 95.9%. Junk rejected: 97.3% vs 99.3%. Latency about 1 s.
+- It accepts plain mistakes (音楽を聞いたながら, 川に魚があります), rejects half the correct sentences (N5: 24% accepted), labels almost every error `connection`, and its explanations are often wrong. So it isn't safe for verdicts or for explanations.
+- The rows come from the same pipeline as our training data, which flatters our model, but Apple fails on easy cases, so a better prompt won't close the gap.
+- The eval tool (`apple-eval/`, `scripts/16_apple_sample.py`) was removed after this run; it is in git history (commit 5d1a3e3).
+- **Revisit:** only if Apple ships a much stronger base model, or if custom adapters become worth their cost (~160 MB, retrained for every base-model update, entitlement needed).
