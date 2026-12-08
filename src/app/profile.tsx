@@ -60,14 +60,16 @@ function NavRow({ glyph, label, detail, page }: { glyph: string; label: string; 
 /** One number in the stats strip. */
 function Figure({ value, label, color, icon }: { value: string; label: string; color?: string; icon?: React.ReactNode }) {
   return (
-    <View style={{ flexShrink: 1 }}>
+    <View style={styles.column}>
       <View style={styles.figure}>
         {icon}
-        <T variant="heading" color={color} numberOfLines={1} jp={false}>
+        <T variant="heading" color={color} numberOfLines={1} adjustsFontSizeToFit jp={false} style={{ flexShrink: 1 }}>
           {value}
         </T>
       </View>
-      <T variant="small">{label}</T>
+      <T variant="small" numberOfLines={1}>
+        {label}
+      </T>
     </View>
   );
 }
@@ -175,15 +177,22 @@ export default function Profile() {
         accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} this week. Opens progress`}
         style={({ pressed }) => [styles.stats, { borderColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
       >
-        <Figure
-          value={String(streak.days)}
-          label="day streak"
-          icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
-        />
-        <Figure value={String(learned.size)} label="grammar learned" />
-        <Figure value={stationName} label="your station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
-        <Figure value={week} label="this week" />
-        <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.4} />
+        <View style={styles.statsHead}>
+          <T variant="body" style={{ flex: 1, fontWeight: '700' }}>
+            Progress
+          </T>
+          <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.4} />
+        </View>
+        <View style={styles.figures}>
+          <Figure
+            value={String(streak.days)}
+            label="streak"
+            icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
+          />
+          <Figure value={String(learned.size)} label="grammar" />
+          <Figure value={stationName} label="station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
+          <Figure value={week} label="this week" />
+        </View>
       </Pressable>
 
       <Group label="Learning">
@@ -218,7 +227,10 @@ const styles = StyleSheet.create({
   colors: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: spacing.sm, marginTop: spacing.sm },
   swatchRing: { padding: 3, borderRadius: 26, borderWidth: 2.5 },
   swatch: { width: 36, height: 36, borderRadius: 18, borderWidth: 2, borderColor: 'rgba(0,0,0,0.06)' },
-  stats: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm, paddingVertical: spacing.md, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  stats: { gap: spacing.md, paddingVertical: spacing.md, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  statsHead: { flexDirection: 'row', alignItems: 'center' },
+  figures: { flexDirection: 'row', gap: spacing.xs },
+  column: { flex: 1, alignItems: 'center' },
   figure: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   tile: { width: 34, height: 34, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },
 });
