@@ -7,7 +7,7 @@ import { getActivityTimes } from '../db/repo';
 import { lessonsLearnedToday } from '../srs/lessons';
 import { todaysReviews } from '../srs/queue';
 import { dayKey } from '../stats/dates';
-import { getGoalDays, markGoalDays, timeGoalDays } from '../stats/goalDays';
+import { getGoalDays, goalMetDayKeys, markGoalDays, timeGoalDays } from '../stats/goalDays';
 import { computeStreak } from '../stats/streak';
 import { useApp, useNow } from '../state/AppProvider';
 import { dailyPracticeMinutes, daysLeftInWeek, goalActiveOn, goalDoneMs } from '../time/goals';
@@ -18,6 +18,7 @@ import { dailyPlan, type DayPlan, type StepId } from './plan';
 const DAY = 24 * 60 * 60 * 1000;
 
 interface Loaded {
+  day: string;
   decks: number;
   cardsDue: number;
   cardsReviewedToday: number;
@@ -54,6 +55,7 @@ export function useToday(): Today {
   const { cards, settings } = useApp();
   const { entries, running, activityById } = useTime();
   const now = useNow(running ? 1000 : 30_000);
+  const today = dayKey(now);
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
 
@@ -65,10 +67,10 @@ export function useToday(): Today {
       getActivityTimes(db, t - 400 * DAY),
       getGoalDays(db, t - 400 * DAY),
     ]);
-    setLoaded({ decks: anki.decks, cardsDue: anki.due, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
-    // `cards` and `entries` are deliberate triggers: they change after every study step.
+    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
+    // `cards`, `entries` and `today` are deliberate triggers: progress changes or midnight rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries]);
+  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, today]);
   useFocusEffect(
     useCallback(() => {
       load();
@@ -84,7 +86,7 @@ export function useToday(): Today {
   const grammar = todaysReviews(cards, now, { maxPerDay: settings.grammarMaxReviewsPerDay });
   const grammarDue = grammar.queue.length;
   const timeTodayMs = [...totalsByActivity(entries, startOfDay(now), startOfDay(now) + 2 * DAY, now).values()].reduce((a, b) => a + b, 0);
-  const l = loaded ?? { decks: 0, cardsDue: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
+  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
 
   const plan = dailyPlan({
     newGoal: settings.dailyNewGrammar,
@@ -109,7 +111,7 @@ export function useToday(): Today {
   // Save goal days as they happen: today's once any task is done. Recent days whose time goal
   // was met by time logged afterwards count too.
   const timeGoalMs = dailyPracticeMinutes(settings.timeGoals, now) * 60 * 1000;
-  const reached = [...timeGoalDays(entries, timeGoalMs, now), ...(loaded && plan.goalMet ? [dayKey(now)] : [])];
+  const reached = [...timeGoalDays(entries, timeGoalMs, now), ...goalMetDayKeys(loaded?.day ?? null, now, plan.goalMet)];
   const missing = reached.filter((d) => !l.goalDays.includes(d));
   const missingKey = missing.join(',');
   useEffect(() => {

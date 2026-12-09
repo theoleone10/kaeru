@@ -17,6 +17,8 @@ import {
   manifestTotalBytes,
   overallProgress,
   parentDirUri,
+  resolveModelPath,
+  toRelativeModelPath,
   validateLatest,
   validateManifest,
   type LatestInfo,
@@ -177,11 +179,12 @@ export async function ensureModelLoaded(db: SQLiteDatabase, opts?: { expectedCon
     try {
       const meta = await getKv(db, 'meta');
       const version = typeof meta[META_VERSION] === 'string' ? (meta[META_VERSION] as string) : null;
-      const modelPath = typeof meta[META_PATH] === 'string' ? (meta[META_PATH] as string) : null;
-      if (!version || !modelPath) {
+      const storedPath = typeof meta[META_PATH] === 'string' ? (meta[META_PATH] as string) : null;
+      if (!version || !storedPath || !FileSystem.documentDirectory) {
         setState({ status: 'not_downloaded', installedVersion: null, installedBytes: null });
         return null;
       }
+      const modelPath = resolveModelPath(storedPath, FileSystem.documentDirectory);
 
       const dir = parentDirUri(modelPath);
       const manifestUri = `${dir}manifest.json`;
@@ -355,7 +358,7 @@ export async function downloadModel(
 
       // 5. Record active model metadata in SQLite.
       await setKv(db, 'meta', META_VERSION, manifest.version);
-      await setKv(db, 'meta', META_PATH, mlpackageUri);
+      await setKv(db, 'meta', META_PATH, toRelativeModelPath(mlpackageUri));
       await setKv(db, 'meta', META_BYTES, totalBytes);
 
       loadedModel = { manifest, tokenizer };

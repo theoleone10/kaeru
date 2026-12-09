@@ -8,6 +8,8 @@ import {
   manifestTotalBytes,
   overallProgress,
   parentDirUri,
+  resolveModelPath,
+  toRelativeModelPath,
   validateLatest,
   validateManifest,
 } from '@/sentence/modelPure';
@@ -218,5 +220,27 @@ describe('isUpdateCheckDue', () => {
     expect(isUpdateCheckDue(t0, t0 + CHECK_INTERVAL_MS - 1)).toBe(false);
     expect(isUpdateCheckDue(t0, t0 + CHECK_INTERVAL_MS)).toBe(true);
     expect(isUpdateCheckDue(at(6, 9, 0), t0)).toBe(true);
+  });
+});
+
+describe('toRelativeModelPath & resolveModelPath', () => {
+  const newDocDir = 'file:///var/mobile/Containers/Data/Application/NEW-UUID/Documents/';
+  const rel = 'grader-models/r4-130m/KaeruGrader.mlpackage';
+  const legacyAbs = `file:///var/mobile/Containers/Data/Application/OLD-UUID/Documents/${rel}`;
+
+  it('strips a legacy absolute container path and re-resolves under the new container', () => {
+    expect(toRelativeModelPath(legacyAbs)).toBe(rel);
+    expect(resolveModelPath(legacyAbs, newDocDir)).toBe(`${newDocDir}${rel}`);
+  });
+
+  it('keeps an already-relative path and resolves it under documentDirectory', () => {
+    expect(toRelativeModelPath(rel)).toBe(rel);
+    expect(resolveModelPath(rel, newDocDir)).toBe(`${newDocDir}${rel}`);
+  });
+
+  it('leaves a path without grader-models/ unchanged in toRelativeModelPath and resolves it against documentDirectory', () => {
+    const other = 'custom/r4-130m/KaeruGrader.mlpackage';
+    expect(toRelativeModelPath(other)).toBe(other);
+    expect(resolveModelPath(other, newDocDir)).toBe(`${newDocDir}${other}`);
   });
 });

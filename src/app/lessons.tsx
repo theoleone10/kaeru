@@ -9,6 +9,7 @@ import { ReviewSession } from '@/components/ReviewSession';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { StreakExtended } from '@/components/StreakExtended';
+import { ReminderPrompt } from '@/components/ReminderPrompt';
 import { Button, ProgressBar, T } from '@/components/ui';
 import { curriculum, getPoint } from '@/content/loader';
 import type { GrammarPoint } from '@/content/types';
@@ -158,6 +159,7 @@ export default function Lessons() {
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
                 <NextUp from="learn" />
+                <ReminderPrompt />
               </Celebration>
             );
           }}
