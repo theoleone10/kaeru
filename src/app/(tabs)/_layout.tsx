@@ -9,7 +9,8 @@ export default function TabLayout() {
 
   return (
     <NativeTabs tintColor={colors.accentInk} badgeBackgroundColor={runningColor}>
-      <NativeTabs.Trigger name="index">
+      {/* Today lays out to fit the screen (timers pinned above the bar), so it insets itself. */}
+      <NativeTabs.Trigger name="index" disableAutomaticContentInsets>
         <NativeTabs.Trigger.Icon src={require('../../../assets/tab-frog.png')} renderingMode="template" />
         <NativeTabs.Trigger.Label>Today</NativeTabs.Trigger.Label>
       </NativeTabs.Trigger>

@@ -2,6 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { SafeAreaView } from 'react-native-screens/experimental';
 import { Avatar } from '@/components/Avatar';
 import { DayDoneCelebration } from '@/components/DayDoneCelebration';
 import { StepRow, StepSegments } from '@/components/DayPlan';
@@ -46,6 +47,8 @@ export default function Today() {
   const lift = isDark ? undefined : SHADOW;
 
   return (
+    // Native safe area: its bottom edge sits above the floating tab bar, so the timers pin there.
+    <SafeAreaView edges={{ top: true, bottom: true }} style={{ flex: 1, backgroundColor: colors.background }}>
     <ScrollView
       style={{ backgroundColor: colors.background }}
       contentContainerStyle={[styles.content, { paddingTop: spacing.md }]}
@@ -159,6 +162,7 @@ export default function Today() {
       </View>
       <DayDoneCelebration loaded={today.loaded} allDone={plan.allDone} streak={streak.days} />
     </ScrollView>
+    </SafeAreaView>
   );
 }
 
