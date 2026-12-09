@@ -2,7 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { SafeAreaView } from 'react-native-screens/experimental';
 import { Avatar } from '@/components/Avatar';
 import { DayDoneCelebration } from '@/components/DayDoneCelebration';
 import { StepRow, StepSegments } from '@/components/DayPlan';
@@ -23,7 +23,6 @@ import { spacing } from '@/theme/colors';
 const pick = () => Math.floor(Math.random() * 1000);
 
 export default function Today() {
-  const insets = useSafeAreaInsets();
   const { colors, lines, cards, settings, isDark } = useApp();
   const { running } = useTime();
   const today = useToday();
@@ -48,9 +47,11 @@ export default function Today() {
   const lift = isDark ? undefined : SHADOW;
 
   return (
+    // Native safe area: its bottom edge sits above the floating tab bar, so the timers pin there.
+    <SafeAreaView edges={{ top: true, bottom: true }} style={{ flex: 1, backgroundColor: colors.background }}>
     <ScrollView
       style={{ backgroundColor: colors.background }}
-      contentContainerStyle={[styles.content, { paddingTop: insets.top + spacing.md }]}
+      contentContainerStyle={[styles.content, { paddingTop: spacing.md }]}
       alwaysBounceVertical={false}
       showsVerticalScrollIndicator={false}
     >
@@ -161,6 +162,7 @@ export default function Today() {
       </View>
       <DayDoneCelebration loaded={today.loaded} allDone={plan.allDone} streak={streak.days} />
     </ScrollView>
+    </SafeAreaView>
   );
 }
 

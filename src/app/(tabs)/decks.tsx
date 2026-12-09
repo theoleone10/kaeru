@@ -2,7 +2,6 @@ import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { exportDeck } from '@/anki/exporter';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
 import { deleteDeck, listDecks, type DeckNode } from '@/anki/repo';
@@ -38,7 +37,6 @@ function Count({ n, color, small, wide }: { n: number; color: string; small?: bo
 
 export default function Decks() {
   const db = useSQLiteContext();
-  const insets = useSafeAreaInsets();
   const { colors, settings } = useApp();
   const [decks, setDecks] = useState<DeckNode[] | null>(null);
   const [progress, setProgress] = useState<{ phase: ImportPhase; fraction: number } | null>(null);
@@ -142,7 +140,7 @@ export default function Decks() {
   const cc = countColors(colors);
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: insets.top + spacing.lg }]}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: spacing.lg }]}>
       <View style={styles.header}>
         <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
           Flashcards

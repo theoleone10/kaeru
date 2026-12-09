@@ -266,6 +266,8 @@ export default function GrammarMap() {
           keyExtractor={(p) => p.id}
           keyboardShouldPersistTaps="handled"
           keyboardDismissMode="on-drag"
+          // Each list clears the floating tab bar itself: native tabs only inset the first scroll view.
+          contentInsetAdjustmentBehavior="automatic"
           contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: spacing.xxl }}
           ListEmptyComponent={
             <View style={{ alignItems: 'center', gap: spacing.md, marginTop: spacing.xl }}>
@@ -309,6 +311,7 @@ export default function GrammarMap() {
             keyExtractor={(r) => (r.kind === 'unit' ? `u${r.unit}` : r.station.point.id)}
             initialScrollIndex={startIndex}
             getItemLayout={(_data, index) => layout[index]}
+            contentInsetAdjustmentBehavior="automatic"
             contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: spacing.xxl }}
             renderItem={({ item, index }) => {
               if (item.kind === 'unit') {

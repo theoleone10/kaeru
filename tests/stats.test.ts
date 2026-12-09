@@ -2,6 +2,7 @@ import { addForecasts, applyDailyLimit, forecast } from '@/srs/forecast';
 import { availableLessonCount, lessonsLearnedToday, nextLessonBatch } from '@/srs/lessons';
 import { computeStreak } from '@/stats/streak';
 import { dayKey } from '@/stats/dates';
+import { goalMetDayKeys } from '@/stats/goalDays';
 import { levelProgress } from '@/stats/levelProgress';
 import { newCard, State } from '@/srs/scheduler';
 import type { GrammarPoint } from '@/content/types';
@@ -50,6 +51,19 @@ describe('streak', () => {
   it('breaks after a day without a goal', () => {
     expect(computeStreak(days(at(9, 0, 7), at(9, 0, 8)), at(12))).toEqual({ days: 0, goalMetToday: false });
     expect(computeStreak([], at(12))).toEqual({ days: 0, goalMetToday: false });
+  });
+});
+
+describe('goalMetDayKeys', () => {
+  const morning = +new Date(2026, 0, 10, 8);
+  const evening = +new Date(2026, 0, 10, 23);
+  const afterMidnight = +new Date(2026, 0, 11, 0);
+
+  it('returns today only when goalMet is true and loaded data is from the same local day', () => {
+    expect(goalMetDayKeys(dayKey(morning), evening, true)).toEqual([dayKey(evening)]);
+    expect(goalMetDayKeys(dayKey(evening), afterMidnight, true)).toEqual([]);
+    expect(goalMetDayKeys(null, afterMidnight, true)).toEqual([]);
+    expect(goalMetDayKeys(dayKey(morning), evening, false)).toEqual([]);
   });
 });
 

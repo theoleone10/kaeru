@@ -1,5 +1,5 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Alert, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useAuth } from '@/auth/AuthProvider';
 import { MIN_PASSWORD, validEmail } from '@/auth/validation';
@@ -17,12 +17,19 @@ export default function EmailAuth() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
+  const [finished, setFinished] = useState(false);
+
+  // email-auth sits outside the onboarding guards, so it stays on screen. Open the app only once
+  // the guard has re-rendered with onboarded = true; before that '/' is still a protected route.
+  useEffect(() => {
+    if (finished && onboarded) router.replace('/');
+  }, [finished, onboarded]);
 
   const done = async () => {
     const wasOnboarded = onboarded;
     await finishOnboarding();
-    // From account settings: return there. From the welcome screen, finishing onboarding opens the app.
     if (wasOnboarded) router.dismissTo('/settings/account');
+    else setFinished(true);
   };
 
   const submit = async () => {
