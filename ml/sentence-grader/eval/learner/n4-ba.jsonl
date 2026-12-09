@@ -1,0 +1,6 @@
+{"id":"L-n4-ba-0-ok","point_id":"n4-ba","prompt":0,"text":"ちょっと安ければ、これを買います。","label":"correct","error_type":null}
+{"id":"L-n4-ba-0-bad","point_id":"n4-ba","prompt":0,"text":"ちょっと安いければ、これを買います。","label":"incorrect","error_type":"connection","note":"い-adjectives form ば by 〜ければ; 安いければ is wrong."}
+{"id":"L-n4-ba-1-ok","point_id":"n4-ba","prompt":1,"text":"走れば、まだ間に合います。","label":"correct","error_type":null}
+{"id":"L-n4-ba-1-bad","point_id":"n4-ba","prompt":1,"text":"走りれば、まだ間に合います。","label":"incorrect","error_type":"connection","note":"走る ば-form is 走れば; 走りれば is wrong."}
+{"id":"L-n4-ba-2-ok","point_id":"n4-ba","prompt":2,"text":"何をすればいいですか。","label":"correct","error_type":null}
+{"id":"L-n4-ba-2-bad","point_id":"n4-ba","prompt":2,"text":"何をすれればいいですか。","label":"incorrect","error_type":"ungrammatical","note":"する ば-form is すれば; すれれば doubles the ending."}

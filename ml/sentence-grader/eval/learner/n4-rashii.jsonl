@@ -1,0 +1,6 @@
+{"id":"L-n4-rashii-0-ok","point_id":"n4-rashii","prompt":0,"text":"隣の課の人が仕事をやめたらしいです。","label":"correct","error_type":null}
+{"id":"L-n4-rashii-0-bad","point_id":"n4-rashii","prompt":0,"text":"隣の課の人が仕事をやめただらしいです。","label":"incorrect","error_type":"connection","note":"らしい follows the plain form directly; だ after a verb is wrong."}
+{"id":"L-n4-rashii-1-ok","point_id":"n4-rashii","prompt":1,"text":"明日は大雪になるらしいです。","label":"correct","error_type":null}
+{"id":"L-n4-rashii-1-bad","point_id":"n4-rashii","prompt":1,"text":"明日は大雪になるだらしいです。","label":"incorrect","error_type":"connection","note":"After a verb, らしい attaches directly; adding だ is wrong."}
+{"id":"L-n4-rashii-2-ok","point_id":"n4-rashii","prompt":2,"text":"新しい駅はすごく便利らしいです。","label":"correct","error_type":null}
+{"id":"L-n4-rashii-2-bad","point_id":"n4-rashii","prompt":2,"text":"新しい駅をすごく便利らしいです。","label":"incorrect","error_type":"particle","note":"Topic/subject is は/が; を cannot mark it here."}

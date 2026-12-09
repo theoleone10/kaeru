@@ -1,0 +1,6 @@
+{"id":"L-n3-koso-0-ok","point_id":"n3-koso","prompt":0,"text":"今年こそタバコをやめます。","label":"correct","error_type":null}
+{"id":"L-n3-koso-0-bad","point_id":"n3-koso","prompt":0,"text":"今年をこそタバコをやめます。","label":"incorrect","error_type":"particle","note":"こそ attaches directly to 今年; を cannot precede it."}
+{"id":"L-n3-koso-1-ok","point_id":"n3-koso","prompt":1,"text":"こちらこそ、助かりました。","label":"correct","error_type":null}
+{"id":"L-n3-koso-1-bad","point_id":"n3-koso","prompt":1,"text":"こそこちら、助かりました。","label":"incorrect","error_type":"ungrammatical","note":"こそ must follow the word it stresses: こちらこそ."}
+{"id":"L-n3-koso-2-ok","point_id":"n3-koso","prompt":2,"text":"仕事が好きだからこそ、大変なんです。","label":"correct","error_type":null}
+{"id":"L-n3-koso-2-bad","point_id":"n3-koso","prompt":2,"text":"仕事が好きでからこそ、大変なんです。","label":"incorrect","error_type":"connection","note":"からこそ attaches to 好きだ, not 好きで."}

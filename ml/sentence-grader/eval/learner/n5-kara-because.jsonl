@@ -1,0 +1,6 @@
+{"id":"L-n5-kara-because-0-ok","point_id":"n5-kara-because","prompt":0,"text":"雨が降っていますから、出かけません。","label":"correct","error_type":null}
+{"id":"L-n5-kara-because-0-bad","point_id":"n5-kara-because","prompt":0,"text":"雨が降るますから、出かけません。","label":"incorrect","error_type":"ungrammatical","note":"ます attaches to the stem 降り, not the dictionary form 降る."}
+{"id":"L-n5-kara-because-1-ok","point_id":"n5-kara-because","prompt":1,"text":"疲れているから、少し休みます。","label":"correct","error_type":null}
+{"id":"L-n5-kara-because-1-bad","point_id":"n5-kara-because","prompt":1,"text":"疲れているですから、少し休みます。","label":"incorrect","error_type":"connection","note":"ている cannot take です before から."}
+{"id":"L-n5-kara-because-2-ok","point_id":"n5-kara-because","prompt":2,"text":"明日は試験ですから、今夜勉強します。","label":"correct","error_type":null}
+{"id":"L-n5-kara-because-2-bad","point_id":"n5-kara-because","prompt":2,"text":"明日は試験から、今夜勉強します。","label":"incorrect","error_type":"lookalike","note":"Because needs ですから after a noun; 試験から means from the exam."}

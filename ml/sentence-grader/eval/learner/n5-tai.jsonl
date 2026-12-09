@@ -1,0 +1,6 @@
+{"id":"L-n5-tai-0-ok","point_id":"n5-tai","prompt":0,"text":"夏休みに北海道へ行きたいです。","label":"correct","error_type":null}
+{"id":"L-n5-tai-0-bad","point_id":"n5-tai","prompt":0,"text":"夏休みに北海道へ行くたいです。","label":"incorrect","error_type":"connection","note":"たい attaches to the stem 行き, not 行く."}
+{"id":"L-n5-tai-1-ok","point_id":"n5-tai","prompt":1,"text":"今晩はすしを食べたいです。","label":"correct","error_type":null}
+{"id":"L-n5-tai-1-bad","point_id":"n5-tai","prompt":1,"text":"今晩はすしを食べたいくないです。","label":"incorrect","error_type":"connection","note":"Negative of たい is たくない; the い drops."}
+{"id":"L-n5-tai-2-ok","point_id":"n5-tai","prompt":2,"text":"将来は東京で働きたいです。","label":"correct","error_type":null}
+{"id":"L-n5-tai-2-bad","point_id":"n5-tai","prompt":2,"text":"将来は東京で働きたいだ。","label":"incorrect","error_type":"connection","note":"い-adjective たい does not take だ."}

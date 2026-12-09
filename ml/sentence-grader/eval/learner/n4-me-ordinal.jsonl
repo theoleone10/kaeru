@@ -1,0 +1,6 @@
+{"id":"L-n4-me-ordinal-0-ok","point_id":"n4-me-ordinal","prompt":0,"text":"日本は今回で二回目です。","label":"correct","error_type":null}
+{"id":"L-n4-me-ordinal-0-bad","point_id":"n4-me-ordinal","prompt":0,"text":"日本は今回で二目です。","label":"incorrect","error_type":"connection","note":"The counter is required before 目: 二回目, not 二目."}
+{"id":"L-n4-me-ordinal-1-ok","point_id":"n4-me-ordinal","prompt":1,"text":"三つ目の信号を右に曲がってください。","label":"correct","error_type":null}
+{"id":"L-n4-me-ordinal-1-bad","point_id":"n4-me-ordinal","prompt":1,"text":"三つ目の信号を右を曲がってください。","label":"incorrect","error_type":"particle","note":"曲がる takes に for direction; 右を is wrong."}
+{"id":"L-n4-me-ordinal-2-ok","point_id":"n4-me-ordinal","prompt":2,"text":"右から三人目が弟です。","label":"correct","error_type":null}
+{"id":"L-n4-me-ordinal-2-bad","point_id":"n4-me-ordinal","prompt":2,"text":"右から三人目を弟です。","label":"incorrect","error_type":"particle","note":"Subject of 〜です takes が/は, not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-gozaimasu-0-ok","point_id":"n4-gozaimasu","prompt":0,"text":"お手洗いは二階にございます。","label":"correct","error_type":null}
+{"id":"L-n4-gozaimasu-0-bad","point_id":"n4-gozaimasu","prompt":0,"text":"お手洗いは二階にございますです。","label":"incorrect","error_type":"register","note":"ございます cannot be followed by です."}
+{"id":"L-n4-gozaimasu-1-ok","point_id":"n4-gozaimasu","prompt":1,"text":"ご不明な点はございますか。","label":"correct","error_type":null}
+{"id":"L-n4-gozaimasu-1-bad","point_id":"n4-gozaimasu","prompt":1,"text":"ご不明な点をございますか。","label":"incorrect","error_type":"particle","note":"ございます takes が/は for the thing that exists, not を."}
+{"id":"L-n4-gozaimasu-2-ok","point_id":"n4-gozaimasu","prompt":2,"text":"恐れ入りますが、本日は満席でございます。","label":"correct","error_type":null}
+{"id":"L-n4-gozaimasu-2-bad","point_id":"n4-gozaimasu","prompt":2,"text":"恐れ入りますが、本日は満席にございます。","label":"incorrect","error_type":"connection","note":"Noun predicate needs でございます, not にございます."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-te-kara-0-ok","point_id":"n5-te-kara","prompt":0,"text":"顔を洗ってから、朝ご飯を食べます。","label":"correct","error_type":null}
+{"id":"L-n5-te-kara-0-bad","point_id":"n5-te-kara","prompt":0,"text":"顔を洗うてから、朝ご飯を食べます。","label":"incorrect","error_type":"connection","note":"てから needs the て-form 洗って, not 洗うて."}
+{"id":"L-n5-te-kara-1-ok","point_id":"n5-te-kara","prompt":1,"text":"宿題をしてから、ゲームをします。","label":"correct","error_type":null}
+{"id":"L-n5-te-kara-1-bad","point_id":"n5-te-kara","prompt":1,"text":"宿題をしてから、ゲームをするました。","label":"incorrect","error_type":"ungrammatical","note":"ました attaches to the stem し, not する."}
+{"id":"L-n5-te-kara-2-ok","point_id":"n5-te-kara","prompt":2,"text":"家に帰ってから、すぐシャワーを浴びます。","label":"correct","error_type":null}
+{"id":"L-n5-te-kara-2-bad","point_id":"n5-te-kara","prompt":2,"text":"家に帰りてから、すぐシャワーを浴びます。","label":"incorrect","error_type":"connection","note":"帰る takes って, so the て-form is 帰って."}

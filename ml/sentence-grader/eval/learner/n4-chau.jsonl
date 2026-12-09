@@ -1,0 +1,6 @@
+{"id":"L-n4-chau-0-ok","point_id":"n4-chau","prompt":0,"text":"やばい、宿題を家に忘れちゃった。","label":"correct","error_type":null}
+{"id":"L-n4-chau-0-bad","point_id":"n4-chau","prompt":0,"text":"やばい、宿題を家に忘れじゃった。","label":"incorrect","error_type":"connection","note":"After 忘れて the contraction is ちゃった; じゃ only follows で."}
+{"id":"L-n4-chau-1-ok","point_id":"n4-chau","prompt":1,"text":"ひとりでケーキを丸ごと食べちゃった。","label":"correct","error_type":null}
+{"id":"L-n4-chau-1-bad","point_id":"n4-chau","prompt":1,"text":"ひとりでケーキを丸ごと食べてちゃった。","label":"incorrect","error_type":"connection","note":"ちゃった replaces てしまった; て cannot stay before it."}
+{"id":"L-n4-chau-2-ok","point_id":"n4-chau","prompt":2,"text":"早くして、電車が行っちゃうよ。","label":"correct","error_type":null}
+{"id":"L-n4-chau-2-bad","point_id":"n4-chau","prompt":2,"text":"早くして、電車を行っちゃうよ。","label":"incorrect","error_type":"particle","note":"The subject 電車 of 行く must be marked with が, not を."}

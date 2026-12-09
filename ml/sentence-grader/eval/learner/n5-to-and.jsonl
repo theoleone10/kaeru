@@ -1,0 +1,6 @@
+{"id":"L-n5-to-and-0-ok","point_id":"n5-to-and","prompt":0,"text":"パンとバナナを買いました。","label":"correct","error_type":null}
+{"id":"L-n5-to-and-0-bad","point_id":"n5-to-and","prompt":0,"text":"パンとバナナが買いました。","label":"incorrect","error_type":"particle","note":"買う takes its object with を, not が."}
+{"id":"L-n5-to-and-1-ok","point_id":"n5-to-and","prompt":1,"text":"姉と弟がいます。","label":"correct","error_type":null}
+{"id":"L-n5-to-and-1-bad","point_id":"n5-to-and","prompt":1,"text":"姉と弟があります。","label":"incorrect","error_type":"meaning","note":"People are expressed with います, not あります."}
+{"id":"L-n5-to-and-2-ok","point_id":"n5-to-and","prompt":2,"text":"授業は月曜日と木曜日です。","label":"correct","error_type":null}
+{"id":"L-n5-to-and-2-bad","point_id":"n5-to-and","prompt":2,"text":"授業は月曜日と木曜日をです。","label":"incorrect","error_type":"particle","note":"を cannot appear before です."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-su-0-ok","point_id":"n5-te-form-su","prompt":0,"text":"電気を消して、すぐ寝ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-su-0-bad","point_id":"n5-te-form-su","prompt":0,"text":"電気を消すして、すぐ寝ました。","label":"incorrect","error_type":"connection","note":"して replaces す; 消すして keeps the dictionary ending."}
+{"id":"L-n5-te-form-su-1-ok","point_id":"n5-te-form-su","prompt":1,"text":"借りた本を返して、帰りました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-su-1-bad","point_id":"n5-te-form-su","prompt":1,"text":"借りた本に返して、帰りました。","label":"incorrect","error_type":"particle","note":"The thing returned takes を, not に."}
+{"id":"L-n5-te-form-su-2-ok","point_id":"n5-te-form-su","prompt":2,"text":"友だちと話して、安心しました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-su-2-bad","point_id":"n5-te-form-su","prompt":2,"text":"友だちと話しして、安心しました。","label":"incorrect","error_type":"connection","note":"して replaces し in the stem 話し; 話しして doubles it."}

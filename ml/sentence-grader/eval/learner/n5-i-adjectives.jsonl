@@ -1,0 +1,6 @@
+{"id":"L-n5-i-adjectives-0-ok","point_id":"n5-i-adjectives","prompt":0,"text":"私の部屋は広いです。","label":"correct","error_type":null}
+{"id":"L-n5-i-adjectives-0-bad","point_id":"n5-i-adjectives","prompt":0,"text":"私の部屋は広いくないです。","label":"incorrect","error_type":"connection","note":"Negative is 広くない; the い drops before くない."}
+{"id":"L-n5-i-adjectives-1-ok","point_id":"n5-i-adjectives","prompt":1,"text":"今日の天気は悪くないです。","label":"correct","error_type":null}
+{"id":"L-n5-i-adjectives-1-bad","point_id":"n5-i-adjectives","prompt":1,"text":"今日の天気は悪いじゃないです。","label":"incorrect","error_type":"connection","note":"い-adjectives negate with くない, not じゃない."}
+{"id":"L-n5-i-adjectives-2-ok","point_id":"n5-i-adjectives","prompt":2,"text":"庭に大きい犬がいます。","label":"correct","error_type":null}
+{"id":"L-n5-i-adjectives-2-bad","point_id":"n5-i-adjectives","prompt":2,"text":"庭に大きい犬があります。","label":"incorrect","error_type":"meaning","note":"Animals take います, not あります."}

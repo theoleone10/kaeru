@@ -1,0 +1,6 @@
+{"id":"L-n4-causative-passive-0-ok","point_id":"n4-causative-passive","prompt":0,"text":"子どものとき、ピーマンを食べさせられました。","label":"correct","error_type":null}
+{"id":"L-n4-causative-passive-0-bad","point_id":"n4-causative-passive","prompt":0,"text":"子どものとき、ピーマンを食べられさせられました。","label":"incorrect","error_type":"ungrammatical","note":"The causative comes first: 食べさせられる, not 食べられさせられる."}
+{"id":"L-n4-causative-passive-1-ok","point_id":"n4-causative-passive","prompt":1,"text":"友達に一時間も待たされました。","label":"correct","error_type":null}
+{"id":"L-n4-causative-passive-1-bad","point_id":"n4-causative-passive","prompt":1,"text":"友達に一時間も待たさせられました。","label":"incorrect","error_type":"ungrammatical","note":"Short form 待たされる or long 待たせられる; 待たさせられる mixes them."}
+{"id":"L-n4-causative-passive-2-ok","point_id":"n4-causative-passive","prompt":2,"text":"忘年会で、ビールをたくさん飲まされました。","label":"correct","error_type":null}
+{"id":"L-n4-causative-passive-2-bad","point_id":"n4-causative-passive","prompt":2,"text":"忘年会で、ビールをたくさん飲まされられました。","label":"incorrect","error_type":"ungrammatical","note":"飲まされられる stacks passive twice; should be 飲まされる."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-honorific-o-ni-naru-0-ok","point_id":"n4-honorific-o-ni-naru","prompt":0,"text":"社長はこの資料をお読みになりましたか。","label":"correct","error_type":null}
+{"id":"L-n4-honorific-o-ni-naru-0-bad","point_id":"n4-honorific-o-ni-naru","prompt":0,"text":"社長はこの資料をご読みになりましたか。","label":"incorrect","error_type":"connection","note":"Native verb 読む takes お, not ご."}
+{"id":"L-n4-honorific-o-ni-naru-1-ok","point_id":"n4-honorific-o-ni-naru","prompt":1,"text":"ここで少しお待ちください。","label":"correct","error_type":null}
+{"id":"L-n4-honorific-o-ni-naru-1-bad","point_id":"n4-honorific-o-ni-naru","prompt":1,"text":"ここで少しお待つください。","label":"incorrect","error_type":"connection","note":"お + ます-stem + ください: お待ちください, not お待つ."}
+{"id":"L-n4-honorific-o-ni-naru-2-ok","point_id":"n4-honorific-o-ni-naru","prompt":2,"text":"先生はさっきお帰りになりました。","label":"correct","error_type":null}
+{"id":"L-n4-honorific-o-ni-naru-2-bad","point_id":"n4-honorific-o-ni-naru","prompt":2,"text":"先生はさっきお帰りになるました。","label":"incorrect","error_type":"ungrammatical","note":"になるました is a broken conjugation; should be になりました."}

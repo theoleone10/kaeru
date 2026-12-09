@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-mono-tomo-sezu-0-ok","point_id":"n1-wo-mono-tomo-sezu","prompt":0,"text":"登山家は吹雪をものともせず、頂上に立った。","label":"correct","error_type":null}
+{"id":"L-n1-wo-mono-tomo-sezu-0-bad","point_id":"n1-wo-mono-tomo-sezu","prompt":0,"text":"登山家は吹雪くをものともせず、頂上に立った。","label":"incorrect","error_type":"connection","note":"をものともせず takes a noun, not a verb like 吹雪く."}
+{"id":"L-n1-wo-mono-tomo-sezu-1-ok","point_id":"n1-wo-mono-tomo-sezu","prompt":1,"text":"若い女性は周囲の疑いをものともせず、会社を始めた。","label":"correct","error_type":null}
+{"id":"L-n1-wo-mono-tomo-sezu-1-bad","point_id":"n1-wo-mono-tomo-sezu","prompt":1,"text":"若い女性は周囲の疑いをものともせず、会社が始めた。","label":"incorrect","error_type":"particle","note":"Object of 始める takes を; が is wrong here."}
+{"id":"L-n1-wo-mono-tomo-sezu-2-ok","point_id":"n1-wo-mono-tomo-sezu","prompt":2,"text":"ランナーは足のけがをものともせず、完走した。","label":"correct","error_type":null}
+{"id":"L-n1-wo-mono-tomo-sezu-2-bad","point_id":"n1-wo-mono-tomo-sezu","prompt":2,"text":"ランナーは足のけがをものともせずが、完走した。","label":"incorrect","error_type":"ungrammatical","note":"をものともせず is an adverbial form; a particle が cannot follow it."}

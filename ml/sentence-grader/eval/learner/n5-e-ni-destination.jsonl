@@ -1,0 +1,6 @@
+{"id":"L-n5-e-ni-destination-0-ok","point_id":"n5-e-ni-destination","prompt":0,"text":"この週末に京都へ行きます。","label":"correct","error_type":null}
+{"id":"L-n5-e-ni-destination-0-bad","point_id":"n5-e-ni-destination","prompt":0,"text":"この週末に京都を行きます。","label":"incorrect","error_type":"particle","note":"The destination of 行く takes へ or に, not を."}
+{"id":"L-n5-e-ni-destination-1-ok","point_id":"n5-e-ni-destination","prompt":1,"text":"五時に家へ帰ります。","label":"correct","error_type":null}
+{"id":"L-n5-e-ni-destination-1-bad","point_id":"n5-e-ni-destination","prompt":1,"text":"五時に家で帰ります。","label":"incorrect","error_type":"lookalike","note":"で marks where actions happen, not the destination."}
+{"id":"L-n5-e-ni-destination-2-ok","point_id":"n5-e-ni-destination","prompt":2,"text":"友だちが来週日本へ来ます。","label":"correct","error_type":null}
+{"id":"L-n5-e-ni-destination-2-bad","point_id":"n5-e-ni-destination","prompt":2,"text":"友だちが来週日本へ来ました。","label":"incorrect","error_type":"meaning","note":"Past tense clashes with 来週 (next week)."}

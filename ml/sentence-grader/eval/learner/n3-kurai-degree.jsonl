@@ -1,0 +1,6 @@
+{"id":"L-n3-kurai-degree-0-ok","point_id":"n3-kurai-degree","prompt":0,"text":"何でも食べられるくらいお腹がすいていました。","label":"correct","error_type":null}
+{"id":"L-n3-kurai-degree-0-bad","point_id":"n3-kurai-degree","prompt":0,"text":"何でも食べられるくらいお腹がすいていましたです。","label":"incorrect","error_type":"register","note":"でしたです stacks past polite and copula."}
+{"id":"L-n3-kurai-degree-1-ok","point_id":"n3-kurai-degree","prompt":1,"text":"おなかが痛くなるくらい笑いました。","label":"correct","error_type":null}
+{"id":"L-n3-kurai-degree-1-bad","point_id":"n3-kurai-degree","prompt":1,"text":"おなかが痛くくらい笑いました。","label":"incorrect","error_type":"ungrammatical","note":"Needs 痛くなる; 痛くくらい is broken."}
+{"id":"L-n3-kurai-degree-2-ok","point_id":"n3-kurai-degree","prompt":2,"text":"返信ぐらいしてよ。","label":"correct","error_type":null}
+{"id":"L-n3-kurai-degree-2-bad","point_id":"n3-kurai-degree","prompt":2,"text":"返信をぐらいしてよ。","label":"incorrect","error_type":"particle","note":"ぐらい attaches directly to the noun; を cannot precede it."}

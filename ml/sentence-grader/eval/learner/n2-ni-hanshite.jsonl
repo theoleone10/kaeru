@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-hanshite-0-ok","point_id":"n2-ni-hanshite","prompt":0,"text":"予報に反して、一日中雪が降った。","label":"correct","error_type":null}
+{"id":"L-n2-ni-hanshite-0-bad","point_id":"n2-ni-hanshite","prompt":0,"text":"予報に反して、一日中雪を降った。","label":"incorrect","error_type":"particle","note":"降る is intransitive; the snow is marked with が, not を."}
+{"id":"L-n2-ni-hanshite-1-ok","point_id":"n2-ni-hanshite","prompt":1,"text":"親の願いに反して、彼はミュージシャンになった。","label":"correct","error_type":null}
+{"id":"L-n2-ni-hanshite-1-bad","point_id":"n2-ni-hanshite","prompt":1,"text":"親の願いに反する、彼はミュージシャンになった。","label":"incorrect","error_type":"connection","note":"Before a comma, に反して is needed; に反する only modifies a noun."}
+{"id":"L-n2-ni-hanshite-2-ok","point_id":"n2-ni-hanshite","prompt":2,"text":"ここにゴミを捨てるのは、市のルールに反する。","label":"correct","error_type":null}
+{"id":"L-n2-ni-hanshite-2-bad","point_id":"n2-ni-hanshite","prompt":2,"text":"ここにゴミを捨てるのは、市のルールに反するだ。","label":"incorrect","error_type":"ungrammatical","note":"反する is a verb and cannot be followed by だ."}

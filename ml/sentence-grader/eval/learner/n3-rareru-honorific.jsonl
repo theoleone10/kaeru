@@ -1,0 +1,6 @@
+{"id":"L-n3-rareru-honorific-0-ok","point_id":"n3-rareru-honorific","prompt":0,"text":"先生は普段何時に起きられますか。","label":"correct","error_type":null}
+{"id":"L-n3-rareru-honorific-0-bad","point_id":"n3-rareru-honorific","prompt":0,"text":"先生は普段何時を起きられますか。","label":"incorrect","error_type":"particle","note":"Clock time takes に, not を."}
+{"id":"L-n3-rareru-honorific-1-ok","point_id":"n3-rareru-honorific","prompt":1,"text":"部長は出かけられました。","label":"correct","error_type":null}
+{"id":"L-n3-rareru-honorific-1-bad","point_id":"n3-rareru-honorific","prompt":1,"text":"部長は出かけられましたです。","label":"incorrect","error_type":"register","note":"でしたです stacks polite endings."}
+{"id":"L-n3-rareru-honorific-2-ok","point_id":"n3-rareru-honorific","prompt":2,"text":"東京にはいつ着かれましたか。","label":"correct","error_type":null}
+{"id":"L-n3-rareru-honorific-2-bad","point_id":"n3-rareru-honorific","prompt":2,"text":"東京にはいつ着きられましたか。","label":"incorrect","error_type":"ungrammatical","note":"Honorific of 着く is 着かれる, not 着きられる."}

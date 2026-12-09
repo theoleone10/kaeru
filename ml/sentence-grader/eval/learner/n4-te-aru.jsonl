@@ -1,0 +1,6 @@
+{"id":"L-n4-te-aru-0-ok","point_id":"n4-te-aru","prompt":0,"text":"ホテルの部屋は、もう取ってあります。","label":"correct","error_type":null}
+{"id":"L-n4-te-aru-0-bad","point_id":"n4-te-aru","prompt":0,"text":"ホテルの部屋は、もう取っであります。","label":"incorrect","error_type":"connection","note":"After 取っ the form is て, so 取ってあります; 取っであります is wrong."}
+{"id":"L-n4-te-aru-1-ok","point_id":"n4-te-aru","prompt":1,"text":"机の上に鍵が置いてあります。","label":"correct","error_type":null}
+{"id":"L-n4-te-aru-1-bad","point_id":"n4-te-aru","prompt":1,"text":"机の上に鍵が落ちてあります。","label":"incorrect","error_type":"connection","note":"てある needs a transitive verb; 落ちる is intransitive."}
+{"id":"L-n4-te-aru-2-ok","point_id":"n4-te-aru","prompt":2,"text":"台所の壁に、新しいカレンダーが掛けてあります。","label":"correct","error_type":null}
+{"id":"L-n4-te-aru-2-bad","point_id":"n4-te-aru","prompt":2,"text":"台所の壁に、新しいカレンダーが掛けてありますだ。","label":"incorrect","error_type":"register","note":"だ cannot follow polite ます."}

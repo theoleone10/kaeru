@@ -1,0 +1,6 @@
+{"id":"L-n1-bekarazu-0-ok","point_id":"n1-bekarazu","prompt":0,"text":"寺院内で写真を撮るべからず。","label":"correct","error_type":null}
+{"id":"L-n1-bekarazu-0-bad","point_id":"n1-bekarazu","prompt":0,"text":"寺院内で写真を撮るべからずです。","label":"incorrect","error_type":"register","note":"べからず is stern and archaic; adding です clashes."}
+{"id":"L-n1-bekarazu-1-ok","point_id":"n1-bekarazu","prompt":1,"text":"校内の廊下を走るべからず。","label":"correct","error_type":null}
+{"id":"L-n1-bekarazu-1-bad","point_id":"n1-bekarazu","prompt":1,"text":"校内の廊下に走るべからず。","label":"incorrect","error_type":"particle","note":"The place one runs through is marked を."}
+{"id":"L-n1-bekarazu-2-ok","point_id":"n1-bekarazu","prompt":2,"text":"電気は現代生活に欠くべからざるものだ。","label":"correct","error_type":null}
+{"id":"L-n1-bekarazu-2-bad","point_id":"n1-bekarazu","prompt":2,"text":"電気は現代生活に欠くべからずものだ。","label":"incorrect","error_type":"connection","note":"Before a noun, べからざる is needed, not べからず."}

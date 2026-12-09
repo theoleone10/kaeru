@@ -1,0 +1,6 @@
+{"id":"L-n4-you-ni-purpose-0-ok","point_id":"n4-you-ni-purpose","prompt":0,"text":"忘れないように、書いておきます。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-purpose-0-bad","point_id":"n4-you-ni-purpose","prompt":0,"text":"忘れませんように、書いておきます。","label":"incorrect","error_type":"connection","note":"ませんように is a wish; purpose ように needs the plain form 忘れないように."}
+{"id":"L-n4-you-ni-purpose-1-ok","point_id":"n4-you-ni-purpose","prompt":1,"text":"みんなに聞こえるように、大きい声でお願いします。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-purpose-1-bad","point_id":"n4-you-ni-purpose","prompt":1,"text":"みんなを聞こえるように、大きい声でお願いします。","label":"incorrect","error_type":"particle","note":"聞こえる takes に for the hearer, not を."}
+{"id":"L-n4-you-ni-purpose-2-ok","point_id":"n4-you-ni-purpose","prompt":2,"text":"いい点が取れますように。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-purpose-2-bad","point_id":"n4-you-ni-purpose","prompt":2,"text":"いい点が取れましたように。","label":"incorrect","error_type":"connection","note":"Wish ますように needs the present ます form, not past."}

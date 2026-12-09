@@ -1,0 +1,6 @@
+{"id":"L-n4-naide-0-ok","point_id":"n4-naide","prompt":0,"text":"何も食べないで学校に行きました。","label":"correct","error_type":null}
+{"id":"L-n4-naide-0-bad","point_id":"n4-naide","prompt":0,"text":"何も食べるないで学校に行きました。","label":"incorrect","error_type":"connection","note":"ないで attaches to the ない-stem 食べ, not dictionary form."}
+{"id":"L-n4-naide-1-ok","point_id":"n4-naide","prompt":1,"text":"電車に乗らないで、歩いて行きました。","label":"correct","error_type":null}
+{"id":"L-n4-naide-1-bad","point_id":"n4-naide","prompt":1,"text":"電車を乗らないで、歩いて行きました。","label":"incorrect","error_type":"particle","note":"乗る takes に for vehicles, not を."}
+{"id":"L-n4-naide-2-ok","point_id":"n4-naide","prompt":2,"text":"上着を着ないで出かけました。","label":"correct","error_type":null}
+{"id":"L-n4-naide-2-bad","point_id":"n4-naide","prompt":2,"text":"上着を着ないで出かけたいでした。","label":"incorrect","error_type":"ungrammatical","note":"Past of たい is たかったです; たいでした is wrong."}

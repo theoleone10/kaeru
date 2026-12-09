@@ -1,0 +1,6 @@
+{"id":"L-n3-hodo-0-ok","point_id":"n3-hodo","prompt":0,"text":"おなかが痛くなるほど笑いました。","label":"correct","error_type":null}
+{"id":"L-n3-hodo-0-bad","point_id":"n3-hodo","prompt":0,"text":"おなかを痛くなるほど笑いました。","label":"incorrect","error_type":"particle","note":"Subject of 痛くなる needs が, not を."}
+{"id":"L-n3-hodo-1-ok","point_id":"n3-hodo","prompt":1,"text":"怖くて眠れないほどの映画でした。","label":"correct","error_type":null}
+{"id":"L-n3-hodo-1-bad","point_id":"n3-hodo","prompt":1,"text":"怖くて眠れないほどな映画でした。","label":"incorrect","error_type":"connection","note":"ほど links to a noun with の, not な."}
+{"id":"L-n3-hodo-2-ok","point_id":"n3-hodo","prompt":2,"text":"驚くほど簡単なテストでした。","label":"correct","error_type":null}
+{"id":"L-n3-hodo-2-bad","point_id":"n3-hodo","prompt":2,"text":"驚くほど簡単のテストでした。","label":"incorrect","error_type":"ungrammatical","note":"な-adjective 簡単 takes な before a noun, not の."}

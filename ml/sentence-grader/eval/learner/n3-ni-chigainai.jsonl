@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-chigainai-0-ok","point_id":"n3-ni-chigainai","prompt":0,"text":"何かいいことがあったに違いない。","label":"correct","error_type":null}
+{"id":"L-n3-ni-chigainai-0-bad","point_id":"n3-ni-chigainai","prompt":0,"text":"何かいいことをあったに違いない。","label":"incorrect","error_type":"particle","note":"あった (existence) takes が, not を."}
+{"id":"L-n3-ni-chigainai-1-ok","point_id":"n3-ni-chigainai","prompt":1,"text":"これはクラスメートの傘に違いない。","label":"correct","error_type":null}
+{"id":"L-n3-ni-chigainai-1-bad","point_id":"n3-ni-chigainai","prompt":1,"text":"これはクラスメートの傘だに違いない。","label":"incorrect","error_type":"connection","note":"に違いない attaches directly to a noun without だ."}
+{"id":"L-n3-ni-chigainai-2-ok","point_id":"n3-ni-chigainai","prompt":2,"text":"雪で電車が遅れているに違いない。","label":"correct","error_type":null}
+{"id":"L-n3-ni-chigainai-2-bad","point_id":"n3-ni-chigainai","prompt":2,"text":"雪で電車が遅れているに違いありない。","label":"incorrect","error_type":"ungrammatical","note":"Mixes 違いない and 違いありません; 違いありない is not a form."}

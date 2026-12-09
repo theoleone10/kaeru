@@ -1,0 +1,6 @@
+{"id":"L-n2-kaneru-0-ok","point_id":"n2-kaneru","prompt":0,"text":"割引はいたしかねます。","label":"correct","error_type":null}
+{"id":"L-n2-kaneru-0-bad","point_id":"n2-kaneru","prompt":0,"text":"割引はいたしかねますです。","label":"incorrect","error_type":"ungrammatical","note":"かねます cannot be followed by です."}
+{"id":"L-n2-kaneru-1-ok","point_id":"n2-kaneru","prompt":1,"text":"他のお客様の部屋番号はお教えしかねます。","label":"correct","error_type":null}
+{"id":"L-n2-kaneru-1-bad","point_id":"n2-kaneru","prompt":1,"text":"他のお客様の部屋番号はお教えするかねます。","label":"incorrect","error_type":"connection","note":"かねる attaches to the verb stem, not the dictionary form."}
+{"id":"L-n2-kaneru-2-ok","point_id":"n2-kaneru","prompt":2,"text":"そのご計画には賛成しかねます。","label":"correct","error_type":null}
+{"id":"L-n2-kaneru-2-bad","point_id":"n2-kaneru","prompt":2,"text":"そのご計画を賛成しかねます。","label":"incorrect","error_type":"particle","note":"賛成する takes に for its target, not を."}

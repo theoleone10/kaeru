@@ -1,0 +1,6 @@
+{"id":"L-n4-number-mo-0-ok","point_id":"n4-number-mo","prompt":0,"text":"バスを一時間も待ちました。","label":"correct","error_type":null}
+{"id":"L-n4-number-mo-0-bad","point_id":"n4-number-mo","prompt":0,"text":"バスを一時間もを待ちました。","label":"incorrect","error_type":"particle","note":"も replaces を after a number; they cannot be combined."}
+{"id":"L-n4-number-mo-1-ok","point_id":"n4-number-mo","prompt":1,"text":"私は一度も北海道に行ったことがありません。","label":"correct","error_type":null}
+{"id":"L-n4-number-mo-1-bad","point_id":"n4-number-mo","prompt":1,"text":"私は一度も北海道に行ったことがあります。","label":"incorrect","error_type":"meaning","note":"一度も needs a negative: ありません."}
+{"id":"L-n4-number-mo-2-ok","point_id":"n4-number-mo","prompt":2,"text":"友達は一人も来なかった。","label":"correct","error_type":null}
+{"id":"L-n4-number-mo-2-bad","point_id":"n4-number-mo","prompt":2,"text":"友達は一人も来なかったでした。","label":"incorrect","error_type":"ungrammatical","note":"なかった cannot be followed by でした."}

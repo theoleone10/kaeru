@@ -1,0 +1,6 @@
+{"id":"L-n2-nuku-0-ok","point_id":"n2-nuku","prompt":0,"text":"最後までマラソンを走り抜いた。","label":"correct","error_type":null}
+{"id":"L-n2-nuku-0-bad","point_id":"n2-nuku","prompt":0,"text":"最後までマラソンが走り抜いた。","label":"incorrect","error_type":"particle","note":"The agent of 走り抜いた is a person; マラソン cannot take が."}
+{"id":"L-n2-nuku-1-ok","point_id":"n2-nuku","prompt":1,"text":"大学は、よく考え抜いて選んだ。","label":"correct","error_type":null}
+{"id":"L-n2-nuku-1-bad","point_id":"n2-nuku","prompt":1,"text":"大学は、よく考え抜きて選んだ。","label":"incorrect","error_type":"ungrammatical","note":"The te-form of 抜く is 抜いて; 抜きて is not used."}
+{"id":"L-n2-nuku-2-ok","point_id":"n2-nuku","prompt":2,"text":"最後まで、一緒に頑張り抜こう。","label":"correct","error_type":null}
+{"id":"L-n2-nuku-2-bad","point_id":"n2-nuku","prompt":2,"text":"最後まで、一緒に頑張り抜かう。","label":"incorrect","error_type":"ungrammatical","note":"The volitional of 抜く is 抜こう, not 抜かう."}

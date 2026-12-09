@@ -1,0 +1,6 @@
+{"id":"L-n3-saichuu-0-ok","point_id":"n3-saichuu","prompt":0,"text":"ピクニックの最中に、雨が降ってきた。","label":"correct","error_type":null}
+{"id":"L-n3-saichuu-0-bad","point_id":"n3-saichuu","prompt":0,"text":"ピクニック最中に、雨が降ってきた。","label":"incorrect","error_type":"connection","note":"A noun needs の before 最中."}
+{"id":"L-n3-saichuu-1-ok","point_id":"n3-saichuu","prompt":1,"text":"シャワーを浴びている最中に、ノックされた。","label":"correct","error_type":null}
+{"id":"L-n3-saichuu-1-bad","point_id":"n3-saichuu","prompt":1,"text":"シャワーが浴びている最中に、ノックされた。","label":"incorrect","error_type":"particle","note":"Object of 浴びる needs を, not が."}
+{"id":"L-n3-saichuu-2-ok","point_id":"n3-saichuu","prompt":2,"text":"今、料理をしている最中だ。","label":"correct","error_type":null}
+{"id":"L-n3-saichuu-2-bad","point_id":"n3-saichuu","prompt":2,"text":"今、料理をしている最中なだ。","label":"incorrect","error_type":"ungrammatical","note":"なだ is not valid; 最中だ attaches directly."}

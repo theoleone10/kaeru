@@ -1,0 +1,6 @@
+{"id":"L-n3-to-shite-0-ok","point_id":"n3-to-shite","prompt":0,"text":"英語の先生としてバイトをしています。","label":"correct","error_type":null}
+{"id":"L-n3-to-shite-0-bad","point_id":"n3-to-shite","prompt":0,"text":"英語の先生のとしてバイトをしています。","label":"incorrect","error_type":"connection","note":"として attaches directly to the noun; no の."}
+{"id":"L-n3-to-shite-1-ok","point_id":"n3-to-shite","prompt":1,"text":"姉として、妹を守りたいです。","label":"correct","error_type":null}
+{"id":"L-n3-to-shite-1-bad","point_id":"n3-to-shite","prompt":1,"text":"姉として、妹で守りたいです。","label":"incorrect","error_type":"particle","note":"The object of 守る needs を, not で."}
+{"id":"L-n3-to-shite-2-ok","point_id":"n3-to-shite","prompt":2,"text":"私個人としては、その計画に賛成です。","label":"correct","error_type":null}
+{"id":"L-n3-to-shite-2-bad","point_id":"n3-to-shite","prompt":2,"text":"私個人としては、その計画に賛成だです。","label":"incorrect","error_type":"register","note":"だです stacks casual and polite copulas."}

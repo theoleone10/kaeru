@@ -1,0 +1,6 @@
+{"id":"L-n1-zu-ni-wa-sumanai-0-ok","point_id":"n1-zu-ni-wa-sumanai","prompt":0,"text":"本をなくしたから、新しいのを買わずには済まない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-sumanai-0-bad","point_id":"n1-zu-ni-wa-sumanai","prompt":0,"text":"本をなくしたから、新しいのを買うでは済まない。","label":"incorrect","error_type":"connection","note":"では済まない does not attach to a bare dictionary verb; need ずには or ないでは."}
+{"id":"L-n1-zu-ni-wa-sumanai-1-ok","point_id":"n1-zu-ni-wa-sumanai","prompt":1,"text":"大きなミスをしたのだから、部長も客に説明せずには済まない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-sumanai-1-bad","point_id":"n1-zu-ni-wa-sumanai","prompt":1,"text":"大きなミスをしたのだから、部長も客を説明せずには済まない。","label":"incorrect","error_type":"particle","note":"説明する takes the listener with に, not を."}
+{"id":"L-n1-zu-ni-wa-sumanai-2-ok","point_id":"n1-zu-ni-wa-sumanai","prompt":2,"text":"今回は謝るだけでは済まない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-sumanai-2-bad","point_id":"n1-zu-ni-wa-sumanai","prompt":2,"text":"今回は謝るだけでは済まないだ。","label":"incorrect","error_type":"connection","note":"Plain negative 済まない cannot be followed by だ."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-no-ni-purpose-0-ok","point_id":"n4-no-ni-purpose","prompt":0,"text":"この鍋はカレーを作るのに使います。","label":"correct","error_type":null}
+{"id":"L-n4-no-ni-purpose-0-bad","point_id":"n4-no-ni-purpose","prompt":0,"text":"この鍋はカレーを作るのに使うます。","label":"incorrect","error_type":"ungrammatical","note":"使うます mixes plain and ます forms; should be 使います."}
+{"id":"L-n4-no-ni-purpose-1-ok","point_id":"n4-no-ni-purpose","prompt":1,"text":"会社まで行くのに四十分かかります。","label":"correct","error_type":null}
+{"id":"L-n4-no-ni-purpose-1-bad","point_id":"n4-no-ni-purpose","prompt":1,"text":"会社まで行きますのに四十分かかります。","label":"incorrect","error_type":"connection","note":"のに attaches to the dictionary form, not the ます form."}
+{"id":"L-n4-no-ni-purpose-2-ok","point_id":"n4-no-ni-purpose","prompt":2,"text":"辞書は漢字を調べるのに便利です。","label":"correct","error_type":null}
+{"id":"L-n4-no-ni-purpose-2-bad","point_id":"n4-no-ni-purpose","prompt":2,"text":"辞書は漢字に調べるのに便利です。","label":"incorrect","error_type":"particle","note":"調べる takes the object particle を, not に."}

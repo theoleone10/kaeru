@@ -1,0 +1,6 @@
+{"id":"L-n5-toki-0-ok","point_id":"n5-toki","prompt":0,"text":"時間があるとき、散歩します。","label":"correct","error_type":null}
+{"id":"L-n5-toki-0-bad","point_id":"n5-toki","prompt":0,"text":"時間があるのとき、散歩します。","label":"incorrect","error_type":"connection","note":"とき after a verb takes no の."}
+{"id":"L-n5-toki-1-ok","point_id":"n5-toki","prompt":1,"text":"小さいとき、北海道に住んでいました。","label":"correct","error_type":null}
+{"id":"L-n5-toki-1-bad","point_id":"n5-toki","prompt":1,"text":"小さいなとき、北海道に住んでいました。","label":"incorrect","error_type":"connection","note":"い-adjectives take no な before とき."}
+{"id":"L-n5-toki-2-ok","point_id":"n5-toki","prompt":2,"text":"寒いとき、ココアを飲みます。","label":"correct","error_type":null}
+{"id":"L-n5-toki-2-bad","point_id":"n5-toki","prompt":2,"text":"寒いとき、ココアが飲みます。","label":"incorrect","error_type":"particle","note":"The thing you drink takes を here, not が."}

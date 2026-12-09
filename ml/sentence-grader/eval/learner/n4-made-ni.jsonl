@@ -1,0 +1,6 @@
+{"id":"L-n4-made-ni-0-ok","point_id":"n4-made-ni","prompt":0,"text":"月曜日までに宿題を出してください。","label":"correct","error_type":null}
+{"id":"L-n4-made-ni-0-bad","point_id":"n4-made-ni","prompt":0,"text":"月曜日まで宿題を出してください。","label":"incorrect","error_type":"lookalike","note":"まで means 'until'; a deadline needs までに."}
+{"id":"L-n4-made-ni-1-ok","point_id":"n4-made-ni","prompt":1,"text":"六時までに家に着きます。","label":"correct","error_type":null}
+{"id":"L-n4-made-ni-1-bad","point_id":"n4-made-ni","prompt":1,"text":"六時までに家を着きます。","label":"incorrect","error_type":"particle","note":"着く takes に for the destination, not を."}
+{"id":"L-n4-made-ni-2-ok","point_id":"n4-made-ni","prompt":2,"text":"夏までに三キロ痩せたいです。","label":"correct","error_type":null}
+{"id":"L-n4-made-ni-2-bad","point_id":"n4-made-ni","prompt":2,"text":"夏までに三キロ痩せたくです。","label":"incorrect","error_type":"ungrammatical","note":"たい must become たいです; たくです is broken."}

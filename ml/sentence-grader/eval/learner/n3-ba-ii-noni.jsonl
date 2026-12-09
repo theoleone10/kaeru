@@ -1,0 +1,6 @@
+{"id":"L-n3-ba-ii-noni-0-ok","point_id":"n3-ba-ii-noni","prompt":0,"text":"夏休みがもっと長ければいいのに。","label":"correct","error_type":null}
+{"id":"L-n3-ba-ii-noni-0-bad","point_id":"n3-ba-ii-noni","prompt":0,"text":"夏休みがもっと長いばいいのに。","label":"incorrect","error_type":"connection","note":"い-adjective needs ければ, not いば."}
+{"id":"L-n3-ba-ii-noni-1-ok","point_id":"n3-ba-ii-noni","prompt":1,"text":"もっと電話してくれればいいのに。","label":"correct","error_type":null}
+{"id":"L-n3-ba-ii-noni-1-bad","point_id":"n3-ba-ii-noni","prompt":1,"text":"もっと電話してくれますればいいのに。","label":"incorrect","error_type":"connection","note":"ば attaches to the base form くれれば, not ます."}
+{"id":"L-n3-ba-ii-noni-2-ok","point_id":"n3-ba-ii-noni","prompt":2,"text":"忙しいなら、人に頼めばいいのに。","label":"correct","error_type":null}
+{"id":"L-n3-ba-ii-noni-2-bad","point_id":"n3-ba-ii-noni","prompt":2,"text":"忙しいなら、人に頼めいいのに。","label":"incorrect","error_type":"ungrammatical","note":"The conditional ば is missing: 頼めばいいのに."}

@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-yoso-ni-0-ok","point_id":"n1-wo-yoso-ni","prompt":0,"text":"会社は客の苦情をよそに、値上げした。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yoso-ni-0-bad","point_id":"n1-wo-yoso-ni","prompt":0,"text":"会社は客の苦情をよそに、値上げするた。","label":"incorrect","error_type":"ungrammatical","note":"値上げした, not 値上げするた."}
+{"id":"L-n1-wo-yoso-ni-1-ok","point_id":"n1-wo-yoso-ni","prompt":1,"text":"彼女はファンの期待をよそに、グループを辞めた。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yoso-ni-1-bad","point_id":"n1-wo-yoso-ni","prompt":1,"text":"彼女はファンの期待をよそに、グループが辞めた。","label":"incorrect","error_type":"particle","note":"辞める takes を for what is quit."}
+{"id":"L-n1-wo-yoso-ni-2-ok","point_id":"n1-wo-yoso-ni","prompt":2,"text":"友人は家族の心配をよそに、一人で山に登った。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yoso-ni-2-bad","point_id":"n1-wo-yoso-ni","prompt":2,"text":"友人は家族が心配するをよそに、一人で山に登った。","label":"incorrect","error_type":"connection","note":"をよそに takes a noun; use 心配, not a clause."}

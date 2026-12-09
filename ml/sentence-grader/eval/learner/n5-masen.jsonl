@@ -1,0 +1,6 @@
+{"id":"L-n5-masen-0-ok","point_id":"n5-masen","prompt":0,"text":"コーヒーは飲みません。","label":"correct","error_type":null}
+{"id":"L-n5-masen-0-bad","point_id":"n5-masen","prompt":0,"text":"コーヒーは飲むません。","label":"incorrect","error_type":"connection","note":"ません needs the stem 飲み, not the dictionary form."}
+{"id":"L-n5-masen-1-ok","point_id":"n5-masen","prompt":1,"text":"日曜日は仕事をしません。","label":"correct","error_type":null}
+{"id":"L-n5-masen-1-bad","point_id":"n5-masen","prompt":1,"text":"日曜日は仕事がしません。","label":"incorrect","error_type":"particle","note":"する takes its object with を, not が."}
+{"id":"L-n5-masen-2-ok","point_id":"n5-masen","prompt":2,"text":"山田さんは明日来ません。","label":"correct","error_type":null}
+{"id":"L-n5-masen-2-bad","point_id":"n5-masen","prompt":2,"text":"山田さんは明日来ませんだ。","label":"incorrect","error_type":"register","note":"Plain だ cannot follow polite ません."}

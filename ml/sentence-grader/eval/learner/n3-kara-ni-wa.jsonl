@@ -1,0 +1,6 @@
+{"id":"L-n3-kara-ni-wa-0-ok","point_id":"n3-kara-ni-wa","prompt":0,"text":"走り始めたからには、最後まで走る。","label":"correct","error_type":null}
+{"id":"L-n3-kara-ni-wa-0-bad","point_id":"n3-kara-ni-wa","prompt":0,"text":"走り始めてからには、最後まで走る。","label":"incorrect","error_type":"connection","note":"からには attaches to the past た-form, not the て-form."}
+{"id":"L-n3-kara-ni-wa-1-ok","point_id":"n3-kara-ni-wa","prompt":1,"text":"日本に行くからには、いろいろ食べたい。","label":"correct","error_type":null}
+{"id":"L-n3-kara-ni-wa-1-bad","point_id":"n3-kara-ni-wa","prompt":1,"text":"日本を行くからには、いろいろ食べたい。","label":"incorrect","error_type":"particle","note":"Destination of 行く takes に, not を."}
+{"id":"L-n3-kara-ni-wa-2-ok","point_id":"n3-kara-ni-wa","prompt":2,"text":"謝るからには、きちんと謝るべきだ。","label":"correct","error_type":null}
+{"id":"L-n3-kara-ni-wa-2-bad","point_id":"n3-kara-ni-wa","prompt":2,"text":"謝るからには、きちんと謝るべきなだ。","label":"incorrect","error_type":"ungrammatical","note":"なだ is not valid after べき."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-watatte-0-ok","point_id":"n2-ni-watatte","prompt":0,"text":"お祭りは一週間にわたって行われます。","label":"correct","error_type":null}
+{"id":"L-n2-ni-watatte-0-bad","point_id":"n2-ni-watatte","prompt":0,"text":"お祭りは一週間にわたる行われます。","label":"incorrect","error_type":"connection","note":"にわたる modifies a noun; before a verb use にわたって."}
+{"id":"L-n2-ni-watatte-1-ok","point_id":"n2-ni-watatte","prompt":1,"text":"二日間にわたって、地域全体に大雨が降った。","label":"correct","error_type":null}
+{"id":"L-n2-ni-watatte-1-bad","point_id":"n2-ni-watatte","prompt":1,"text":"今朝にわたって、地域全体に大雨が降った。","label":"incorrect","error_type":"meaning","note":"にわたって needs a span; 今朝 is a single point."}
+{"id":"L-n2-ni-watatte-2-ok","point_id":"n2-ni-watatte","prompt":2,"text":"祖父は四十年にわたって同じ会社で働いた。","label":"correct","error_type":null}
+{"id":"L-n2-ni-watatte-2-bad","point_id":"n2-ni-watatte","prompt":2,"text":"祖父は四十年にわたって同じ会社に働いた。","label":"incorrect","error_type":"particle","note":"Place of working is で, not に."}

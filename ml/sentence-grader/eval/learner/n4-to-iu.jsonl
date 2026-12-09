@@ -1,0 +1,6 @@
+{"id":"L-n4-to-iu-0-ok","point_id":"n4-to-iu","prompt":0,"text":"先生は明日、田中さんと会うと言いました。","label":"correct","error_type":null}
+{"id":"L-n4-to-iu-0-bad","point_id":"n4-to-iu","prompt":0,"text":"先生は明日、田中さんと会うを言いました。","label":"incorrect","error_type":"particle","note":"Reported speech is marked by と, not を."}
+{"id":"L-n4-to-iu-1-ok","point_id":"n4-to-iu","prompt":1,"text":"サンキューは日本語で何と言いますか。","label":"correct","error_type":null}
+{"id":"L-n4-to-iu-1-bad","point_id":"n4-to-iu","prompt":1,"text":"サンキューは日本語で何と言うますか。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem 言い, not the dictionary form 言う."}
+{"id":"L-n4-to-iu-2-ok","point_id":"n4-to-iu","prompt":2,"text":"さくらというレストランを知っていますか。","label":"correct","error_type":null}
+{"id":"L-n4-to-iu-2-bad","point_id":"n4-to-iu","prompt":2,"text":"さくらというレストランが知っていますか。","label":"incorrect","error_type":"particle","note":"知る takes を for its object, not が."}

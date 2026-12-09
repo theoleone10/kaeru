@@ -1,0 +1,6 @@
+{"id":"L-n4-zo-ze-0-ok","point_id":"n4-zo-ze","prompt":0,"text":"よし、勝つぞ！","label":"correct","error_type":null}
+{"id":"L-n4-zo-ze-0-bad","point_id":"n4-zo-ze","prompt":0,"text":"よし、勝つだぞ！","label":"incorrect","error_type":"connection","note":"だ cannot follow a plain verb before ぞ."}
+{"id":"L-n4-zo-ze-1-ok","point_id":"n4-zo-ze","prompt":1,"text":"この道は暗いぞ、気をつけて。","label":"correct","error_type":null}
+{"id":"L-n4-zo-ze-1-bad","point_id":"n4-zo-ze","prompt":1,"text":"この道は暗くぞ、気をつけて。","label":"incorrect","error_type":"ungrammatical","note":"ぞ needs plain 暗い; 暗く cannot take ぞ."}
+{"id":"L-n4-zo-ze-2-ok","point_id":"n4-zo-ze","prompt":2,"text":"今夜、ビールを飲もうぜ。","label":"correct","error_type":null}
+{"id":"L-n4-zo-ze-2-bad","point_id":"n4-zo-ze","prompt":2,"text":"今夜、ビールを飲みましょうぜ。","label":"incorrect","error_type":"register","note":"ぜ is rough casual speech and cannot follow polite ましょう."}

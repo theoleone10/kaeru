@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-kimatte-iru-0-ok","point_id":"n2-ni-kimatte-iru","prompt":0,"text":"そのメール、詐欺に決まってるよ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kimatte-iru-0-bad","point_id":"n2-ni-kimatte-iru","prompt":0,"text":"そのメール、詐欺だに決まってるよ。","label":"incorrect","error_type":"connection","note":"A noun takes に決まっている directly; だ cannot be inserted."}
+{"id":"L-n2-ni-kimatte-iru-1-ok","point_id":"n2-ni-kimatte-iru","prompt":1,"text":"タクシーは歩くより速いに決まってる。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kimatte-iru-1-bad","point_id":"n2-ni-kimatte-iru","prompt":1,"text":"タクシーを歩くより速いに決まってる。","label":"incorrect","error_type":"particle","note":"The subject of 速い is marked with は or が, not を."}
+{"id":"L-n2-ni-kimatte-iru-2-ok","point_id":"n2-ni-kimatte-iru","prompt":2,"text":"寝ないと、明日は疲れるに決まってるよ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kimatte-iru-2-bad","point_id":"n2-ni-kimatte-iru","prompt":2,"text":"寝ないと、明日は疲れるに決まってるですよ。","label":"incorrect","error_type":"register","note":"決まってる is plain; です cannot be added to it this way."}

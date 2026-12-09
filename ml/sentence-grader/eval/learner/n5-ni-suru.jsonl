@@ -1,0 +1,6 @@
+{"id":"L-n5-ni-suru-0-ok","point_id":"n5-ni-suru","prompt":0,"text":"じゃあ、紅茶にします。","label":"correct","error_type":null}
+{"id":"L-n5-ni-suru-0-bad","point_id":"n5-ni-suru","prompt":0,"text":"じゃあ、紅茶になります。","label":"incorrect","error_type":"lookalike","note":"になります means become; choosing a drink needs にします."}
+{"id":"L-n5-ni-suru-1-ok","point_id":"n5-ni-suru","prompt":1,"text":"飲み物は何にしますか。","label":"correct","error_type":null}
+{"id":"L-n5-ni-suru-1-bad","point_id":"n5-ni-suru","prompt":1,"text":"飲み物は何にするますか。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem し, not する."}
+{"id":"L-n5-ni-suru-2-ok","point_id":"n5-ni-suru","prompt":2,"text":"旅行は土曜日にしました。","label":"correct","error_type":null}
+{"id":"L-n5-ni-suru-2-bad","point_id":"n5-ni-suru","prompt":2,"text":"旅行に土曜日にしました。","label":"incorrect","error_type":"particle","note":"The topic 旅行 takes は, not に."}

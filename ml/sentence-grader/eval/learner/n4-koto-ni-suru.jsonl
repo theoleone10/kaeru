@@ -1,0 +1,6 @@
+{"id":"L-n4-koto-ni-suru-0-ok","point_id":"n4-koto-ni-suru","prompt":0,"text":"来年、海外で勉強することにしました。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-suru-0-bad","point_id":"n4-koto-ni-suru","prompt":0,"text":"来年、海外で勉強しますことにしました。","label":"incorrect","error_type":"connection","note":"ことにする attaches to the dictionary form, not ます form."}
+{"id":"L-n4-koto-ni-suru-1-ok","point_id":"n4-koto-ni-suru","prompt":1,"text":"健康のために、お酒をやめることにしました。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-suru-1-bad","point_id":"n4-koto-ni-suru","prompt":1,"text":"健康のために、お酒をやめるのことにしました。","label":"incorrect","error_type":"connection","note":"ことにする follows the verb directly; no の in between."}
+{"id":"L-n4-koto-ni-suru-2-ok","point_id":"n4-koto-ni-suru","prompt":2,"text":"毎晩、十一時に寝ることにしています。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-suru-2-bad","point_id":"n4-koto-ni-suru","prompt":2,"text":"毎晩、十一時で寝ることにしています。","label":"incorrect","error_type":"particle","note":"Clock time takes に, not で."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-o-kudasai-0-ok","point_id":"n5-o-kudasai","prompt":0,"text":"コーヒーをください。","label":"correct","error_type":null}
+{"id":"L-n5-o-kudasai-0-bad","point_id":"n5-o-kudasai","prompt":0,"text":"コーヒーをくださいです。","label":"incorrect","error_type":"connection","note":"ください is already polite; です cannot follow."}
+{"id":"L-n5-o-kudasai-1-ok","point_id":"n5-o-kudasai","prompt":1,"text":"パンを四つください。","label":"correct","error_type":null}
+{"id":"L-n5-o-kudasai-1-bad","point_id":"n5-o-kudasai","prompt":1,"text":"パンを四つのください。","label":"incorrect","error_type":"ungrammatical","note":"の cannot sit between the quantity and ください."}
+{"id":"L-n5-o-kudasai-2-ok","point_id":"n5-o-kudasai","prompt":2,"text":"この白いシャツをください。","label":"correct","error_type":null}
+{"id":"L-n5-o-kudasai-2-bad","point_id":"n5-o-kudasai","prompt":2,"text":"この白いシャツへください。","label":"incorrect","error_type":"particle","note":"へ marks direction; the thing requested takes を."}

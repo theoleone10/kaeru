@@ -1,0 +1,6 @@
+{"id":"L-n3-wake-ni-wa-ikanai-0-ok","point_id":"n3-wake-ni-wa-ikanai","prompt":0,"text":"忙しいから、早く帰るわけにはいかない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ni-wa-ikanai-0-bad","point_id":"n3-wake-ni-wa-ikanai","prompt":0,"text":"忙しいから、早く帰るわけにはいきます。","label":"incorrect","error_type":"ungrammatical","note":"Positive いきます lacks the negative; わけにはいかない needs ない."}
+{"id":"L-n3-wake-ni-wa-ikanai-1-ok","point_id":"n3-wake-ni-wa-ikanai","prompt":1,"text":"部長の誘いを断るわけにはいかない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ni-wa-ikanai-1-bad","point_id":"n3-wake-ni-wa-ikanai","prompt":1,"text":"部長の誘いが断るわけにはいかない。","label":"incorrect","error_type":"particle","note":"Object of 断る needs を, not が."}
+{"id":"L-n3-wake-ni-wa-ikanai-2-ok","point_id":"n3-wake-ni-wa-ikanai","prompt":2,"text":"私はリーダーだから、会議に出ないわけにはいかない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ni-wa-ikanai-2-bad","point_id":"n3-wake-ni-wa-ikanai","prompt":2,"text":"私はリーダーだから、会議に出なくわけにはいかない。","label":"incorrect","error_type":"connection","note":"Negative before わけ must be 出ない, not 出なく."}

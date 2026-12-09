@@ -1,0 +1,6 @@
+{"id":"L-n3-yagaru-0-ok","point_id":"n3-yagaru","prompt":0,"text":"ライバルのやつ、また俺にうそをつきやがった。","label":"correct","error_type":null}
+{"id":"L-n3-yagaru-0-bad","point_id":"n3-yagaru","prompt":0,"text":"ライバルのやつ、また俺にうそをつくやがった。","label":"incorrect","error_type":"connection","note":"やがる attaches to ます-stem つき, not dictionary form."}
+{"id":"L-n3-yagaru-1-ok","point_id":"n3-yagaru","prompt":1,"text":"人のケーキを勝手に食べやがって！","label":"correct","error_type":null}
+{"id":"L-n3-yagaru-1-bad","point_id":"n3-yagaru","prompt":1,"text":"人のケーキが勝手に食べやがって！","label":"incorrect","error_type":"particle","note":"Object of 食べる needs を, not が."}
+{"id":"L-n3-yagaru-2-ok","point_id":"n3-yagaru","prompt":2,"text":"出たとたんに降りやがって！","label":"correct","error_type":null}
+{"id":"L-n3-yagaru-2-bad","point_id":"n3-yagaru","prompt":2,"text":"出たとたんに降りやがってですね！","label":"incorrect","error_type":"register","note":"やがる is rude and cannot be followed by polite です."}

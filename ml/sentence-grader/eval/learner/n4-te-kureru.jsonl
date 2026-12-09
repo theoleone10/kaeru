@@ -1,0 +1,6 @@
+{"id":"L-n4-te-kureru-0-ok","point_id":"n4-te-kureru","prompt":0,"text":"友達が駅まで乗せてくれました。","label":"correct","error_type":null}
+{"id":"L-n4-te-kureru-0-bad","point_id":"n4-te-kureru","prompt":0,"text":"友達に駅まで乗せてくれました。","label":"incorrect","error_type":"particle","note":"With くれる the helper is the subject, marked with が, not に."}
+{"id":"L-n4-te-kureru-1-ok","point_id":"n4-te-kureru","prompt":1,"text":"母が私にサンドイッチを作ってくれました。","label":"correct","error_type":null}
+{"id":"L-n4-te-kureru-1-bad","point_id":"n4-te-kureru","prompt":1,"text":"母が私にサンドイッチを作ってくれましたです。","label":"incorrect","error_type":"register","note":"ましたです stacks polite endings and is wrong."}
+{"id":"L-n4-te-kureru-2-ok","point_id":"n4-te-kureru","prompt":2,"text":"悪いけど、ちょっと手を貸してくれない？","label":"correct","error_type":null}
+{"id":"L-n4-te-kureru-2-bad","point_id":"n4-te-kureru","prompt":2,"text":"悪いけど、ちょっと手を貸してくれなかい？","label":"incorrect","error_type":"ungrammatical","note":"Negative くれない is mis-formed as くれなかい."}

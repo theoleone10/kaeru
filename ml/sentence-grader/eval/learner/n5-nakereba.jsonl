@@ -1,0 +1,6 @@
+{"id":"L-n5-nakereba-0-ok","point_id":"n5-nakereba","prompt":0,"text":"私は七時に起きなければなりません。","label":"correct","error_type":null}
+{"id":"L-n5-nakereba-0-bad","point_id":"n5-nakereba","prompt":0,"text":"私は七時に起きるなければなりません。","label":"incorrect","error_type":"connection","note":"Dictionary form 起きる cannot precede なければ; needs 起きなければ."}
+{"id":"L-n5-nakereba-1-ok","point_id":"n5-nakereba","prompt":1,"text":"夜は薬を飲まなければいけません。","label":"correct","error_type":null}
+{"id":"L-n5-nakereba-1-bad","point_id":"n5-nakereba","prompt":1,"text":"夜は薬を飲まなけれいけません。","label":"incorrect","error_type":"ungrammatical","note":"Missing ば: なければ is broken into なけれ."}
+{"id":"L-n5-nakereba-2-ok","point_id":"n5-nakereba","prompt":2,"text":"今夜は洗濯をしなければなりません。","label":"correct","error_type":null}
+{"id":"L-n5-nakereba-2-bad","point_id":"n5-nakereba","prompt":2,"text":"今夜は洗濯をしなくてなりません。","label":"incorrect","error_type":"lookalike","note":"なくて cannot replace なければ before なりません; needs なくてはならない."}

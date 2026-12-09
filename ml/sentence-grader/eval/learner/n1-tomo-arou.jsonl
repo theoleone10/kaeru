@@ -1,0 +1,6 @@
+{"id":"L-n1-tomo-arou-0-ok","point_id":"n1-tomo-arou","prompt":0,"text":"有名なシェフともあろう者が、古い魚を出すとは。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-arou-0-bad","point_id":"n1-tomo-arou","prompt":0,"text":"有名なシェフともあろう者が、いい魚を出すとは。","label":"incorrect","error_type":"meaning","note":"ともあろう expresses shock at bad conduct; shock at serving good fish contradicts it."}
+{"id":"L-n1-tomo-arou-1-ok","point_id":"n1-tomo-arou","prompt":1,"text":"銀行ともあろうものが、お客様のお金をなくすとは。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-arou-1-bad","point_id":"n1-tomo-arou","prompt":1,"text":"銀行ともあろうものが、お客様のお金がなくすとは。","label":"incorrect","error_type":"particle","note":"Object of なくす takes を; が is wrong here."}
+{"id":"L-n1-tomo-arou-2-ok","point_id":"n1-tomo-arou","prompt":2,"text":"裁判官ともあろう人が、嘘をつくなんて。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-arou-2-bad","point_id":"n1-tomo-arou","prompt":2,"text":"裁判官だともあろう人が、嘘をつくなんて。","label":"incorrect","error_type":"connection","note":"ともあろう attaches directly to the noun, without だ."}

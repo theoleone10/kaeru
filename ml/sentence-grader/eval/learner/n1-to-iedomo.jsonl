@@ -1,0 +1,6 @@
+{"id":"L-n1-to-iedomo-0-ok","point_id":"n1-to-iedomo","prompt":0,"text":"チャンピオンといえども、たまには失敗する。","label":"correct","error_type":null}
+{"id":"L-n1-to-iedomo-0-bad","point_id":"n1-to-iedomo","prompt":0,"text":"チャンピオンといえども、たまには失敗しる。","label":"incorrect","error_type":"ungrammatical","note":"失敗する cannot become 失敗しる; broken conjugation."}
+{"id":"L-n1-to-iedomo-1-ok","point_id":"n1-to-iedomo","prompt":1,"text":"休日とはいえ、仕事をしなければならない。","label":"correct","error_type":null}
+{"id":"L-n1-to-iedomo-1-bad","point_id":"n1-to-iedomo","prompt":1,"text":"休日とはいえ、仕事がしなければならない。","label":"incorrect","error_type":"particle","note":"仕事 is the object of する here, so it takes を, not が."}
+{"id":"L-n1-to-iedomo-2-ok","point_id":"n1-to-iedomo","prompt":2,"text":"社長といえども、会社のルールには従うべきだ。","label":"correct","error_type":null}
+{"id":"L-n1-to-iedomo-2-bad","point_id":"n1-to-iedomo","prompt":2,"text":"社長といえども、会社のルールを従うべきだ。","label":"incorrect","error_type":"particle","note":"従う takes に, not を."}

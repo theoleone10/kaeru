@@ -1,0 +1,6 @@
+{"id":"L-n3-you-to-suru-0-ok","point_id":"n3-you-to-suru","prompt":0,"text":"瓶を開けようとしましたが、開きませんでした。","label":"correct","error_type":null}
+{"id":"L-n3-you-to-suru-0-bad","point_id":"n3-you-to-suru","prompt":0,"text":"瓶を開けようとしたですが、開きませんでした。","label":"incorrect","error_type":"ungrammatical","note":"Polite past is しました; したです is wrong before が."}
+{"id":"L-n3-you-to-suru-1-ok","point_id":"n3-you-to-suru","prompt":1,"text":"寝ようとしたら、友だちから電話が来ました。","label":"correct","error_type":null}
+{"id":"L-n3-you-to-suru-1-bad","point_id":"n3-you-to-suru","prompt":1,"text":"寝るようとしたら、友だちから電話が来ました。","label":"incorrect","error_type":"connection","note":"ようとする needs the volitional 寝よう, not dictionary form."}
+{"id":"L-n3-you-to-suru-2-ok","point_id":"n3-you-to-suru","prompt":2,"text":"弟は先生の話を全然聞こうとしません。","label":"correct","error_type":null}
+{"id":"L-n3-you-to-suru-2-bad","point_id":"n3-you-to-suru","prompt":2,"text":"弟は先生の話に全然聞こうとしません。","label":"incorrect","error_type":"particle","note":"Object of 聞く here takes を, not に."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-hoshii-0-ok","point_id":"n5-hoshii","prompt":0,"text":"誕生日に新しいかばんがほしいです。","label":"correct","error_type":null}
+{"id":"L-n5-hoshii-0-bad","point_id":"n5-hoshii","prompt":0,"text":"誕生日に新しいかばんがほしいません。","label":"incorrect","error_type":"connection","note":"ほしい is an adjective: ほしくないです, not ほしいません."}
+{"id":"L-n5-hoshii-1-ok","point_id":"n5-hoshii","prompt":1,"text":"誕生日プレゼントは何がほしいですか。","label":"correct","error_type":null}
+{"id":"L-n5-hoshii-1-bad","point_id":"n5-hoshii","prompt":1,"text":"誕生日プレゼントは何がほしいますか。","label":"incorrect","error_type":"ungrammatical","note":"ほしい is an adjective and cannot take ます."}
+{"id":"L-n5-hoshii-2-ok","point_id":"n5-hoshii","prompt":2,"text":"子どものとき、自転車がほしかったです。","label":"correct","error_type":null}
+{"id":"L-n5-hoshii-2-bad","point_id":"n5-hoshii","prompt":2,"text":"子どものとき、自転車がほしいかったです。","label":"incorrect","error_type":"connection","note":"Past of ほしい is ほしかった, not ほしいかった."}

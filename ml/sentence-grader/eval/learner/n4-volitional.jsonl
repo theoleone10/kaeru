@@ -1,0 +1,6 @@
+{"id":"L-n4-volitional-0-ok","point_id":"n4-volitional","prompt":0,"text":"駅まで一緒に行こう。","label":"correct","error_type":null}
+{"id":"L-n4-volitional-0-bad","point_id":"n4-volitional","prompt":0,"text":"駅まで一緒に行きよう。","label":"incorrect","error_type":"connection","note":"う-verbs use the o-sound + う (行こう), not stem + よう."}
+{"id":"L-n4-volitional-1-ok","point_id":"n4-volitional","prompt":1,"text":"ベンチで休もう。","label":"correct","error_type":null}
+{"id":"L-n4-volitional-1-bad","point_id":"n4-volitional","prompt":1,"text":"ベンチで休まよう。","label":"incorrect","error_type":"connection","note":"休む volitional is 休もう; 休まよう is a wrong conjugation."}
+{"id":"L-n4-volitional-2-ok","point_id":"n4-volitional","prompt":2,"text":"よし、早く寝よう。","label":"correct","error_type":null}
+{"id":"L-n4-volitional-2-bad","point_id":"n4-volitional","prompt":2,"text":"よし、早く寝ろう。","label":"incorrect","error_type":"connection","note":"寝る volitional is 寝よう; 寝ろう mixes in the imperative ending."}

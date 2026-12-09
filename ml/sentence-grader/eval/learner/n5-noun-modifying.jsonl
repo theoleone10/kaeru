@@ -1,0 +1,6 @@
+{"id":"L-n5-noun-modifying-0-ok","point_id":"n5-noun-modifying","prompt":0,"text":"先週買った本は面白いです。","label":"correct","error_type":null}
+{"id":"L-n5-noun-modifying-0-bad","point_id":"n5-noun-modifying","prompt":0,"text":"先週買いました本は面白いです。","label":"incorrect","error_type":"connection","note":"Inside a modifying clause the plain form 買った is needed, not ます form."}
+{"id":"L-n5-noun-modifying-1-ok","point_id":"n5-noun-modifying","prompt":1,"text":"ドイツに住んでいる友だちがいます。","label":"correct","error_type":null}
+{"id":"L-n5-noun-modifying-1-bad","point_id":"n5-noun-modifying","prompt":1,"text":"ドイツに住んでいます友だちがいます。","label":"incorrect","error_type":"connection","note":"The clause before a noun uses the plain form 住んでいる."}
+{"id":"L-n5-noun-modifying-2-ok","point_id":"n5-noun-modifying","prompt":2,"text":"姉が作ったケーキはおいしいです。","label":"correct","error_type":null}
+{"id":"L-n5-noun-modifying-2-bad","point_id":"n5-noun-modifying","prompt":2,"text":"姉は作ったケーキはおいしいです。","label":"incorrect","error_type":"particle","note":"The subject inside a modifying clause takes が, not は."}

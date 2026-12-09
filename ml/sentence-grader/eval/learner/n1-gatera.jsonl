@@ -1,0 +1,6 @@
+{"id":"L-n1-gatera-0-ok","point_id":"n1-gatera","prompt":0,"text":"朝、犬の散歩がてら新聞を買ってきた。","label":"correct","error_type":null}
+{"id":"L-n1-gatera-0-bad","point_id":"n1-gatera","prompt":0,"text":"朝、犬の散歩にがてら新聞を買ってきた。","label":"incorrect","error_type":"particle","note":"がてら attaches directly to the noun, no に."}
+{"id":"L-n1-gatera-1-ok","point_id":"n1-gatera","prompt":1,"text":"花見がてら、川のそばで昼ご飯を食べた。","label":"correct","error_type":null}
+{"id":"L-n1-gatera-1-bad","point_id":"n1-gatera","prompt":1,"text":"桜がてら、川のそばで昼ご飯を食べた。","label":"incorrect","error_type":"meaning","note":"がてら needs an action noun; 桜 is not an action."}
+{"id":"L-n1-gatera-2-ok","point_id":"n1-gatera","prompt":2,"text":"故郷の観光がてら、母校を訪ねた。","label":"correct","error_type":null}
+{"id":"L-n1-gatera-2-bad","point_id":"n1-gatera","prompt":2,"text":"故郷の観光がてら、母校を訪ねった。","label":"incorrect","error_type":"ungrammatical","note":"訪ねた, not 訪ねった."}

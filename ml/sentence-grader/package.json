@@ -13,6 +13,7 @@
     "c5": "tsx scripts/c5_generate.ts",
     "c5:check": "tsx scripts/c5_spotcheck.ts",
     "validate": "tsx scripts/validate_claude.ts",
+    "eval:validate": "tsx scripts/validate_learner_eval.ts",
     "test": "tsx --test \"tests/**/*.test.ts\"",
     "typecheck": "tsc --noEmit -p ."
   },

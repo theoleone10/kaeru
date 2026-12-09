@@ -1,0 +1,6 @@
+{"id":"L-n2-nu-0-ok","point_id":"n2-nu","prompt":0,"text":"旅先で、思いがけぬ出来事に出会った。","label":"correct","error_type":null}
+{"id":"L-n2-nu-0-bad","point_id":"n2-nu","prompt":0,"text":"旅先で、思いがけぬ出来事に出会いぬ。","label":"incorrect","error_type":"ungrammatical","note":"ぬ attaches to the ない-stem (出会わぬ), not the ます-stem."}
+{"id":"L-n2-nu-1-ok","point_id":"n2-nu","prompt":1,"text":"見知らぬ人の犬が、家までついてきた。","label":"correct","error_type":null}
+{"id":"L-n2-nu-1-bad","point_id":"n2-nu","prompt":1,"text":"見知るぬ人の犬が、家までついてきた。","label":"incorrect","error_type":"connection","note":"ぬ needs the ない-stem (見知らぬ), not the dictionary form."}
+{"id":"L-n2-nu-2-ok","point_id":"n2-nu","prompt":2,"text":"わしは何も知らん。","label":"correct","error_type":null}
+{"id":"L-n2-nu-2-bad","point_id":"n2-nu","prompt":2,"text":"わしは何も知らんない。","label":"incorrect","error_type":"connection","note":"知らん is already negative; adding ない is a double negative that no one says."}

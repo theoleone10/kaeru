@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-tsurete-0-ok","point_id":"n3-ni-tsurete","prompt":0,"text":"年をとるにつれて、野菜が好きになった。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsurete-0-bad","point_id":"n3-ni-tsurete","prompt":0,"text":"年をとったにつれて、野菜が好きになった。","label":"incorrect","error_type":"connection","note":"につれて attaches to the dictionary form, not the past."}
+{"id":"L-n3-ni-tsurete-1-ok","point_id":"n3-ni-tsurete","prompt":1,"text":"試験が近づくにつれて、緊張した。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsurete-1-bad","point_id":"n3-ni-tsurete","prompt":1,"text":"試験が近づくにつれて、緊張しよう。","label":"incorrect","error_type":"meaning","note":"につれて cannot be followed by an intention; it needs a change."}
+{"id":"L-n3-ni-tsurete-2-ok","point_id":"n3-ni-tsurete","prompt":2,"text":"冬になるにつれて、昼が短くなる。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsurete-2-bad","point_id":"n3-ni-tsurete","prompt":2,"text":"冬になるにつれて、昼が短いなる。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective needs く before なる: 短くなる."}

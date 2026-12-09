@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-kinjienai-0-ok","point_id":"n1-wo-kinjienai","prompt":0,"text":"友人の祝辞を聞いて、涙を禁じ得なかった。","label":"correct","error_type":null}
+{"id":"L-n1-wo-kinjienai-0-bad","point_id":"n1-wo-kinjienai","prompt":0,"text":"友人の祝辞を聞いて、泣くを禁じ得なかった。","label":"incorrect","error_type":"connection","note":"を禁じ得ない takes an emotion noun, not a verb like 泣く."}
+{"id":"L-n1-wo-kinjienai-1-ok","point_id":"n1-wo-kinjienai","prompt":1,"text":"会社の嘘には怒りを禁じ得ない。","label":"correct","error_type":null}
+{"id":"L-n1-wo-kinjienai-1-bad","point_id":"n1-wo-kinjienai","prompt":1,"text":"会社の嘘には怒りを禁じ得らない。","label":"incorrect","error_type":"ungrammatical","note":"禁じ得る has no 得らない form; the negative is 禁じ得ない."}
+{"id":"L-n1-wo-kinjienai-2-ok","point_id":"n1-wo-kinjienai","prompt":2,"text":"家を失った人々には同情を禁じ得ない。","label":"correct","error_type":null}
+{"id":"L-n1-wo-kinjienai-2-bad","point_id":"n1-wo-kinjienai","prompt":2,"text":"家を失った人々には同情するを禁じ得ない。","label":"incorrect","error_type":"connection","note":"を禁じ得ない takes an emotion noun, not a verb like 同情する."}

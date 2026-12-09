@@ -1,0 +1,6 @@
+{"id":"L-n4-te-morau-0-ok","point_id":"n4-te-morau","prompt":0,"text":"先週、美容院で髪を切ってもらいました。","label":"correct","error_type":null}
+{"id":"L-n4-te-morau-0-bad","point_id":"n4-te-morau","prompt":0,"text":"先週、美容院で髪が切ってもらいました。","label":"incorrect","error_type":"particle","note":"The object of 切る is marked with を, not が."}
+{"id":"L-n4-te-morau-1-ok","point_id":"n4-te-morau","prompt":1,"text":"友達に数学の宿題を教えてもらいました。","label":"correct","error_type":null}
+{"id":"L-n4-te-morau-1-bad","point_id":"n4-te-morau","prompt":1,"text":"友達に数学の宿題を教えるてもらいました。","label":"incorrect","error_type":"ungrammatical","note":"て-form of 教える is 教えて; 教えるて is wrong."}
+{"id":"L-n4-te-morau-2-ok","point_id":"n4-te-morau","prompt":2,"text":"すみません、シャッターを押してもらえませんか。","label":"correct","error_type":null}
+{"id":"L-n4-te-morau-2-bad","point_id":"n4-te-morau","prompt":2,"text":"すみません、シャッターを押してもらえますんか。","label":"incorrect","error_type":"ungrammatical","note":"ませんか is broken into ますんか."}

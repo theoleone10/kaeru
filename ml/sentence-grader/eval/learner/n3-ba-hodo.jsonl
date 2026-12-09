@@ -1,0 +1,6 @@
+{"id":"L-n3-ba-hodo-0-ok","point_id":"n3-ba-hodo","prompt":0,"text":"使えば使うほど、使いやすくなります。","label":"correct","error_type":null}
+{"id":"L-n3-ba-hodo-0-bad","point_id":"n3-ba-hodo","prompt":0,"text":"使ったら使うほど、使いやすくなります。","label":"incorrect","error_type":"lookalike","note":"This pattern needs the ば-form; たら cannot replace it."}
+{"id":"L-n3-ba-hodo-1-ok","point_id":"n3-ba-hodo","prompt":1,"text":"航空券は安ければ安いほどいいです。","label":"correct","error_type":null}
+{"id":"L-n3-ba-hodo-1-bad","point_id":"n3-ba-hodo","prompt":1,"text":"航空券は安ければ安くほどいいです。","label":"incorrect","error_type":"ungrammatical","note":"ほど follows the dictionary form 安い, not 安く."}
+{"id":"L-n3-ba-hodo-2-ok","point_id":"n3-ba-hodo","prompt":2,"text":"読めば読むほど面白くなります。","label":"correct","error_type":null}
+{"id":"L-n3-ba-hodo-2-bad","point_id":"n3-ba-hodo","prompt":2,"text":"読めば読むほど面白いになります。","label":"incorrect","error_type":"connection","note":"い-adjective takes くなる, not いになる."}

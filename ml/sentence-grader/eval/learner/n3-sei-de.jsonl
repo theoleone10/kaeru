@@ -1,0 +1,6 @@
+{"id":"L-n3-sei-de-0-ok","point_id":"n3-sei-de","prompt":0,"text":"隣の騒音のせいで、眠れませんでした。","label":"correct","error_type":null}
+{"id":"L-n3-sei-de-0-bad","point_id":"n3-sei-de","prompt":0,"text":"隣の騒音せいで、眠れませんでした。","label":"incorrect","error_type":"connection","note":"A noun needs の before せいで."}
+{"id":"L-n3-sei-de-1-ok","point_id":"n3-sei-de","prompt":1,"text":"バスが遅れたせいで、遅刻しました。","label":"correct","error_type":null}
+{"id":"L-n3-sei-de-1-bad","point_id":"n3-sei-de","prompt":1,"text":"バスを遅れたせいで、遅刻しました。","label":"incorrect","error_type":"particle","note":"Subject of 遅れる takes が, not を."}
+{"id":"L-n3-sei-de-2-ok","point_id":"n3-sei-de","prompt":2,"text":"計画が失敗したのは私のせいです。","label":"correct","error_type":null}
+{"id":"L-n3-sei-de-2-bad","point_id":"n3-sei-de","prompt":2,"text":"計画が失敗したのは私のせいだです。","label":"incorrect","error_type":"register","note":"だです stacks casual and polite copulas."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-ku-gu-0-ok","point_id":"n5-te-form-ku-gu","prompt":0,"text":"友だちに手紙を書いて、出しました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-ku-gu-0-bad","point_id":"n5-te-form-ku-gu","prompt":0,"text":"友だちに手紙を書いで、出しました。","label":"incorrect","error_type":"connection","note":"書く takes いて; いで is only for verbs ending in ぐ."}
+{"id":"L-n5-te-form-ku-gu-1-ok","point_id":"n5-te-form-ku-gu","prompt":1,"text":"ラジオを聞いて、寝ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-ku-gu-1-bad","point_id":"n5-te-form-ku-gu","prompt":1,"text":"ラジオを聞きいて、寝ました。","label":"incorrect","error_type":"connection","note":"いて replaces き; 聞きいて keeps the stem ending."}
+{"id":"L-n5-te-form-ku-gu-2-ok","point_id":"n5-te-form-ku-gu","prompt":2,"text":"川で泳いで、家に帰りました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-ku-gu-2-bad","point_id":"n5-te-form-ku-gu","prompt":2,"text":"川で泳いて、家に帰りました。","label":"incorrect","error_type":"connection","note":"泳ぐ takes いで, keeping the voiced sound."}

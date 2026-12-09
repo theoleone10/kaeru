@@ -1,0 +1,6 @@
+{"id":"L-n5-shika-nai-0-ok","point_id":"n5-shika-nai","prompt":0,"text":"財布に五百円しかありません。","label":"correct","error_type":null}
+{"id":"L-n5-shika-nai-0-bad","point_id":"n5-shika-nai","prompt":0,"text":"財布に五百円しかあります。","label":"incorrect","error_type":"connection","note":"しか must be followed by a negative."}
+{"id":"L-n5-shika-nai-1-ok","point_id":"n5-shika-nai","prompt":1,"text":"今朝は四時間しか寝ませんでした。","label":"correct","error_type":null}
+{"id":"L-n5-shika-nai-1-bad","point_id":"n5-shika-nai","prompt":1,"text":"今朝は四時間をしか寝ませんでした。","label":"incorrect","error_type":"particle","note":"しか replaces を after a quantity."}
+{"id":"L-n5-shika-nai-2-ok","point_id":"n5-shika-nai","prompt":2,"text":"日本語はちょっとしかわかりません。","label":"correct","error_type":null}
+{"id":"L-n5-shika-nai-2-bad","point_id":"n5-shika-nai","prompt":2,"text":"日本語はちょっとしかわかります。","label":"incorrect","error_type":"connection","note":"しか must be followed by a negative."}

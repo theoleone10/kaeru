@@ -1,0 +1,6 @@
+{"id":"L-n4-transitive-intransitive-0-ok","point_id":"n4-transitive-intransitive","prompt":0,"text":"ちょっと寒いので、窓を閉めてもらえますか。","label":"correct","error_type":null}
+{"id":"L-n4-transitive-intransitive-0-bad","point_id":"n4-transitive-intransitive","prompt":0,"text":"ちょっと寒いので、窓を閉まってもらえますか。","label":"incorrect","error_type":"ungrammatical","note":"閉まる is intransitive and cannot take を or be used with もらう here."}
+{"id":"L-n4-transitive-intransitive-1-ok","point_id":"n4-transitive-intransitive","prompt":1,"text":"私のクラスは十時に始まります。","label":"correct","error_type":null}
+{"id":"L-n4-transitive-intransitive-1-bad","point_id":"n4-transitive-intransitive","prompt":1,"text":"私のクラスを十時に始まります。","label":"incorrect","error_type":"particle","note":"Intransitive 始まる takes が/は for its subject, not を."}
+{"id":"L-n4-transitive-intransitive-2-ok","point_id":"n4-transitive-intransitive","prompt":2,"text":"風が窓を開けました。","label":"correct","error_type":null}
+{"id":"L-n4-transitive-intransitive-2-bad","point_id":"n4-transitive-intransitive","prompt":2,"text":"風が窓が開けました。","label":"incorrect","error_type":"particle","note":"Transitive 開ける needs を for its object, not が."}

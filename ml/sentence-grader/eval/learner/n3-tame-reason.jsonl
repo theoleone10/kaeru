@@ -1,0 +1,6 @@
+{"id":"L-n3-tame-reason-0-ok","point_id":"n3-tame-reason","prompt":0,"text":"修理のため、本日は休業です。","label":"correct","error_type":null}
+{"id":"L-n3-tame-reason-0-bad","point_id":"n3-tame-reason","prompt":0,"text":"修理ため、本日は休業です。","label":"incorrect","error_type":"connection","note":"A noun needs の before ため."}
+{"id":"L-n3-tame-reason-1-ok","point_id":"n3-tame-reason","prompt":1,"text":"熱のため、明日は欠席いたします。","label":"correct","error_type":null}
+{"id":"L-n3-tame-reason-1-bad","point_id":"n3-tame-reason","prompt":1,"text":"熱でため、明日は欠席いたします。","label":"incorrect","error_type":"ungrammatical","note":"で cannot replace の before ため."}
+{"id":"L-n3-tame-reason-2-ok","point_id":"n3-tame-reason","prompt":2,"text":"強風のため、イベントは中止になりました。","label":"correct","error_type":null}
+{"id":"L-n3-tame-reason-2-bad","point_id":"n3-tame-reason","prompt":2,"text":"強風のため、イベントを中止になりました。","label":"incorrect","error_type":"particle","note":"Subject of なる takes は or が, not を."}

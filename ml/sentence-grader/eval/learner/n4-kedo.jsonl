@@ -1,0 +1,6 @@
+{"id":"L-n4-kedo-0-ok","point_id":"n4-kedo","prompt":0,"text":"このラーメンは高いけど、おいしいです。","label":"correct","error_type":null}
+{"id":"L-n4-kedo-0-bad","point_id":"n4-kedo","prompt":0,"text":"このラーメンは高いけど、おいしいでした。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective + でした is wrong; おいしかったです."}
+{"id":"L-n4-kedo-1-ok","point_id":"n4-kedo","prompt":1,"text":"見に行きたいけど、時間がないんです。","label":"correct","error_type":null}
+{"id":"L-n4-kedo-1-bad","point_id":"n4-kedo","prompt":1,"text":"見に行きたいけど、時間をないんです。","label":"incorrect","error_type":"particle","note":"時間がない takes が, not を."}
+{"id":"L-n4-kedo-2-ok","point_id":"n4-kedo","prompt":2,"text":"あの、すみませんけど、ちょっとお願いがあります。","label":"correct","error_type":null}
+{"id":"L-n4-kedo-2-bad","point_id":"n4-kedo","prompt":2,"text":"あの、すみませんだけど、ちょっとお願いがあります。","label":"incorrect","error_type":"connection","note":"Polite ません form cannot take だ before けど."}

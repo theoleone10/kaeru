@@ -1,0 +1,6 @@
+{"id":"L-n2-wo-chuushin-ni-0-ok","point_id":"n2-wo-chuushin-ni","prompt":0,"text":"このゲームは高校生を中心に人気があります。","label":"correct","error_type":null}
+{"id":"L-n2-wo-chuushin-ni-0-bad","point_id":"n2-wo-chuushin-ni","prompt":0,"text":"このゲームは高校生を中心に人気にあります。","label":"incorrect","error_type":"particle","note":"人気がある, not 人気にある."}
+{"id":"L-n2-wo-chuushin-ni-1-ok","point_id":"n2-wo-chuushin-ni","prompt":1,"text":"今日は漢字を中心に勉強します。","label":"correct","error_type":null}
+{"id":"L-n2-wo-chuushin-ni-1-bad","point_id":"n2-wo-chuushin-ni","prompt":1,"text":"今日は漢字を中心に勉強するます。","label":"incorrect","error_type":"ungrammatical","note":"するます is a broken polite form."}
+{"id":"L-n2-wo-chuushin-ni-2-ok","point_id":"n2-wo-chuushin-ni","prompt":2,"text":"お城を中心に、町が大きくなった。","label":"correct","error_type":null}
+{"id":"L-n2-wo-chuushin-ni-2-bad","point_id":"n2-wo-chuushin-ni","prompt":2,"text":"お城を中心に、町が大きくなったです。","label":"incorrect","error_type":"register","note":"大きくなったです mixes plain past with です."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-mono-no-0-ok","point_id":"n2-mono-no","prompt":0,"text":"ジムに入会したものの、一度も行っていない。","label":"correct","error_type":null}
+{"id":"L-n2-mono-no-0-bad","point_id":"n2-mono-no","prompt":0,"text":"ジムに入会したものの、毎日行っている。","label":"incorrect","error_type":"meaning","note":"ものの needs a contrast; joining and going every day is not a contrast."}
+{"id":"L-n2-mono-no-1-ok","point_id":"n2-mono-no","prompt":1,"text":"何年も日本語を勉強したものの、話すときはまだ緊張する。","label":"correct","error_type":null}
+{"id":"L-n2-mono-no-1-bad","point_id":"n2-mono-no","prompt":1,"text":"何年も日本語を勉強したものの、話すときはまだ緊張しない。","label":"incorrect","error_type":"meaning","note":"ものの needs a contrast; studying but not being nervous does not contrast."}
+{"id":"L-n2-mono-no-2-ok","point_id":"n2-mono-no","prompt":2,"text":"ホテルは安かったものの、清潔だった。","label":"correct","error_type":null}
+{"id":"L-n2-mono-no-2-bad","point_id":"n2-mono-no","prompt":2,"text":"ホテルは安いだったものの、清潔だった。","label":"incorrect","error_type":"connection","note":"The past of 安い is 安かった; 安いだった is wrong."}

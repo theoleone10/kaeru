@@ -1,0 +1,6 @@
+{"id":"L-n4-question-word-demo-0-ok","point_id":"n4-question-word-demo","prompt":0,"text":"お茶でもコーヒーでも、何でもいいですよ。","label":"correct","error_type":null}
+{"id":"L-n4-question-word-demo-0-bad","point_id":"n4-question-word-demo","prompt":0,"text":"お茶でもコーヒーでも、何もいいですよ。","label":"incorrect","error_type":"lookalike","note":"何も needs a negative; for anything use 何でも."}
+{"id":"L-n4-question-word-demo-1-ok","point_id":"n4-question-word-demo","prompt":1,"text":"暇なときは、いつでも電話してね。","label":"correct","error_type":null}
+{"id":"L-n4-question-word-demo-1-bad","point_id":"n4-question-word-demo","prompt":1,"text":"暇なときは、いつでもに電話してね。","label":"incorrect","error_type":"particle","note":"いつでも takes no particle here; いつでもに is wrong."}
+{"id":"L-n4-question-word-demo-2-ok","point_id":"n4-question-word-demo","prompt":2,"text":"この町には、コンビニがどこにでもあります。","label":"correct","error_type":null}
+{"id":"L-n4-question-word-demo-2-bad","point_id":"n4-question-word-demo","prompt":2,"text":"この町には、コンビニがどこにでもあるます。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem あり, not ある."}

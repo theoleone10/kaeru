@@ -1,0 +1,6 @@
+{"id":"L-n5-mae-ni-0-ok","point_id":"n5-mae-ni","prompt":0,"text":"寝る前に、日記を書きます。","label":"correct","error_type":null}
+{"id":"L-n5-mae-ni-0-bad","point_id":"n5-mae-ni","prompt":0,"text":"寝た前に、日記を書きます。","label":"incorrect","error_type":"connection","note":"前に takes the dictionary form 寝る, never the past."}
+{"id":"L-n5-mae-ni-1-ok","point_id":"n5-mae-ni","prompt":1,"text":"仕事を始める前に、少し勉強しました。","label":"correct","error_type":null}
+{"id":"L-n5-mae-ni-1-bad","point_id":"n5-mae-ni","prompt":1,"text":"仕事を始めます前に、少し勉強しました。","label":"incorrect","error_type":"connection","note":"前に takes the dictionary form 始める, not ます form."}
+{"id":"L-n5-mae-ni-2-ok","point_id":"n5-mae-ni","prompt":2,"text":"ご飯の前に、お茶を飲みます。","label":"correct","error_type":null}
+{"id":"L-n5-mae-ni-2-bad","point_id":"n5-mae-ni","prompt":2,"text":"ご飯の前に、お茶を飲むました。","label":"incorrect","error_type":"ungrammatical","note":"ます attaches to the stem 飲み, not 飲む."}

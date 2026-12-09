@@ -1,0 +1,6 @@
+{"id":"L-n3-ippou-da-0-ok","point_id":"n3-ippou-da","prompt":0,"text":"今年も家賃は上がる一方だ。","label":"correct","error_type":null}
+{"id":"L-n3-ippou-da-0-bad","point_id":"n3-ippou-da","prompt":0,"text":"今年も家賃は上がるの一方だ。","label":"incorrect","error_type":"connection","note":"一方だ attaches directly to the dictionary form; no の."}
+{"id":"L-n3-ippou-da-1-ok","point_id":"n3-ippou-da","prompt":1,"text":"この町の子どもは減る一方だ。","label":"correct","error_type":null}
+{"id":"L-n3-ippou-da-1-bad","point_id":"n3-ippou-da","prompt":1,"text":"この町の子どもは食べる一方だ。","label":"incorrect","error_type":"meaning","note":"一方だ needs a verb of gradual change; 食べる is not a trend."}
+{"id":"L-n3-ippou-da-2-ok","point_id":"n3-ippou-da","prompt":2,"text":"渋滞は悪くなる一方だ。","label":"correct","error_type":null}
+{"id":"L-n3-ippou-da-2-bad","point_id":"n3-ippou-da","prompt":2,"text":"渋滞は悪いなる一方だ。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective needs く before なる: 悪くなる."}

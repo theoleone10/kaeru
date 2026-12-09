@@ -1,0 +1,6 @@
+{"id":"L-n4-kadouka-0-ok","point_id":"n4-kadouka","prompt":0,"text":"友達が来るかどうか、まだ分かりません。","label":"correct","error_type":null}
+{"id":"L-n4-kadouka-0-bad","point_id":"n4-kadouka","prompt":0,"text":"友達を来るかどうか、まだ分かりません。","label":"incorrect","error_type":"particle","note":"Subject of 来る takes が, not を."}
+{"id":"L-n4-kadouka-1-ok","point_id":"n4-kadouka","prompt":1,"text":"この話が本当かどうか、調べてください。","label":"correct","error_type":null}
+{"id":"L-n4-kadouka-1-bad","point_id":"n4-kadouka","prompt":1,"text":"この話が本当だかどうか、調べてください。","label":"incorrect","error_type":"connection","note":"Noun / な-adjective takes no だ before かどうか."}
+{"id":"L-n4-kadouka-2-ok","point_id":"n4-kadouka","prompt":2,"text":"ドアに鍵をかけたかどうか、覚えていません。","label":"correct","error_type":null}
+{"id":"L-n4-kadouka-2-bad","point_id":"n4-kadouka","prompt":2,"text":"ドアで鍵をかけたかどうか、覚えていません。","label":"incorrect","error_type":"particle","note":"Locking a door takes に (ドアに鍵をかける), not で."}

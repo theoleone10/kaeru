@@ -1,0 +1,6 @@
+{"id":"L-n5-wo-motion-0-ok","point_id":"n5-wo-motion","prompt":0,"text":"毎朝川を散歩します。","label":"correct","error_type":null}
+{"id":"L-n5-wo-motion-0-bad","point_id":"n5-wo-motion","prompt":0,"text":"毎朝を川を散歩します。","label":"incorrect","error_type":"particle","note":"毎朝 takes no を; only the place walked through does."}
+{"id":"L-n5-wo-motion-1-ok","point_id":"n5-wo-motion","prompt":1,"text":"八時に家を出ます。","label":"correct","error_type":null}
+{"id":"L-n5-wo-motion-1-bad","point_id":"n5-wo-motion","prompt":1,"text":"八時に家を出るます。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem 出, not 出る."}
+{"id":"L-n5-wo-motion-2-ok","point_id":"n5-wo-motion","prompt":2,"text":"新宿で電車を降ります。","label":"correct","error_type":null}
+{"id":"L-n5-wo-motion-2-bad","point_id":"n5-wo-motion","prompt":2,"text":"新宿で電車を乗ります。","label":"incorrect","error_type":"particle","note":"乗る takes に, so 電車を乗ります is wrong."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-te-kudasaimasenka-0-ok","point_id":"n4-te-kudasaimasenka","prompt":0,"text":"もう少しゆっくり説明していただけませんか。","label":"correct","error_type":null}
+{"id":"L-n4-te-kudasaimasenka-0-bad","point_id":"n4-te-kudasaimasenka","prompt":0,"text":"もう少しゆっくり説明しいただけませんか。","label":"incorrect","error_type":"connection","note":"The て-form 説明して is needed before いただけませんか."}
+{"id":"L-n4-te-kudasaimasenka-1-ok","point_id":"n4-te-kudasaimasenka","prompt":1,"text":"この資料を確認してくださいませんか。","label":"correct","error_type":null}
+{"id":"L-n4-te-kudasaimasenka-1-bad","point_id":"n4-te-kudasaimasenka","prompt":1,"text":"この資料に確認してくださいませんか。","label":"incorrect","error_type":"particle","note":"The object of 確認する is marked with を, not に."}
+{"id":"L-n4-te-kudasaimasenka-2-ok","point_id":"n4-te-kudasaimasenka","prompt":2,"text":"ペン、貸してくれない？","label":"correct","error_type":null}
+{"id":"L-n4-te-kudasaimasenka-2-bad","point_id":"n4-te-kudasaimasenka","prompt":2,"text":"ペン、貸くれない？","label":"incorrect","error_type":"connection","note":"The て-form 貸して is needed before くれない."}

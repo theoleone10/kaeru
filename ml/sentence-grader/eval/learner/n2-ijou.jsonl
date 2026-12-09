@@ -1,0 +1,6 @@
+{"id":"L-n2-ijou-0-ok","point_id":"n2-ijou","prompt":0,"text":"マラソンに申し込んだ以上、完走するしかない。","label":"correct","error_type":null}
+{"id":"L-n2-ijou-0-bad","point_id":"n2-ijou","prompt":0,"text":"マラソンに申し込んだ以上、完走しなくていい。","label":"incorrect","error_type":"meaning","note":"以上 introduces a natural obligation; 'no need to finish' contradicts it."}
+{"id":"L-n2-ijou-1-ok","point_id":"n2-ijou","prompt":1,"text":"チームの一員である以上、ルールを守るべきだ。","label":"correct","error_type":null}
+{"id":"L-n2-ijou-1-bad","point_id":"n2-ijou","prompt":1,"text":"チームの一員だ以上、ルールを守るべきだ。","label":"incorrect","error_type":"connection","note":"With a noun, 以上 needs である, not だ."}
+{"id":"L-n2-ijou-2-ok","point_id":"n2-ijou","prompt":2,"text":"日本に引っ越すと決めた以上、日本語をしっかり勉強する。","label":"correct","error_type":null}
+{"id":"L-n2-ijou-2-bad","point_id":"n2-ijou","prompt":2,"text":"日本に引っ越すと決めた以上、日本語がしっかり勉強する。","label":"incorrect","error_type":"particle","note":"The object of 勉強する is marked with を, not が."}

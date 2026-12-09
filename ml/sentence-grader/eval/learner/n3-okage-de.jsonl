@@ -1,0 +1,6 @@
+{"id":"L-n3-okage-de-0-ok","point_id":"n3-okage-de","prompt":0,"text":"あなたのおかげで、合格できました。","label":"correct","error_type":null}
+{"id":"L-n3-okage-de-0-bad","point_id":"n3-okage-de","prompt":0,"text":"あなたおかげで、合格できました。","label":"incorrect","error_type":"connection","note":"A noun needs の before おかげで."}
+{"id":"L-n3-okage-de-1-ok","point_id":"n3-okage-de","prompt":1,"text":"よく寝たおかげで、元気になりました。","label":"correct","error_type":null}
+{"id":"L-n3-okage-de-1-bad","point_id":"n3-okage-de","prompt":1,"text":"よく寝たおかげに、元気になりました。","label":"incorrect","error_type":"particle","note":"おかげで needs で, not に."}
+{"id":"L-n3-okage-de-2-ok","point_id":"n3-okage-de","prompt":2,"text":"おかげさまで、元気にしています。","label":"correct","error_type":null}
+{"id":"L-n3-okage-de-2-bad","point_id":"n3-okage-de","prompt":2,"text":"おかげさまで、元気にしていますです。","label":"incorrect","error_type":"register","note":"ますです stacks polite endings."}

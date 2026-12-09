@@ -1,0 +1,6 @@
+{"id":"L-n4-darou-0-ok","point_id":"n4-darou","prompt":0,"text":"明日はきっといい天気だろう。","label":"correct","error_type":null}
+{"id":"L-n4-darou-0-bad","point_id":"n4-darou","prompt":0,"text":"明日はきっといい天気だだろう。","label":"incorrect","error_type":"connection","note":"Noun + だろう takes no extra だ."}
+{"id":"L-n4-darou-1-ok","point_id":"n4-darou","prompt":1,"text":"ほら、言っただろう？","label":"correct","error_type":null}
+{"id":"L-n4-darou-1-bad","point_id":"n4-darou","prompt":1,"text":"ほら、言っただろうです？","label":"incorrect","error_type":"register","note":"だろう is plain; adding です mixes registers (should be でしょう)."}
+{"id":"L-n4-darou-2-ok","point_id":"n4-darou","prompt":2,"text":"その噂は本当だろうか。","label":"correct","error_type":null}
+{"id":"L-n4-darou-2-bad","point_id":"n4-darou","prompt":2,"text":"その噂を本当だろうか。","label":"incorrect","error_type":"particle","note":"Topic of the wondering takes は/が, not を."}

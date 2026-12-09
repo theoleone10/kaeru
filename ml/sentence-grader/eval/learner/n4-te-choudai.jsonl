@@ -1,0 +1,6 @@
+{"id":"L-n4-te-choudai-0-ok","point_id":"n4-te-choudai","prompt":0,"text":"もう遅いから、早く寝てちょうだい。","label":"correct","error_type":null}
+{"id":"L-n4-te-choudai-0-bad","point_id":"n4-te-choudai","prompt":0,"text":"もう遅いから、早く寝るちょうだい。","label":"incorrect","error_type":"connection","note":"ちょうだい needs the て-form: 寝てちょうだい."}
+{"id":"L-n4-te-choudai-1-ok","point_id":"n4-te-choudai","prompt":1,"text":"帰りに、パンを買ってきてちょうだい。","label":"correct","error_type":null}
+{"id":"L-n4-te-choudai-1-bad","point_id":"n4-te-choudai","prompt":1,"text":"帰りに、パンを買ってきてちょうだいです。","label":"incorrect","error_type":"register","note":"Casual ちょうだい cannot be followed by polite です."}
+{"id":"L-n4-te-choudai-2-ok","point_id":"n4-te-choudai","prompt":2,"text":"お母さん、りんごを一つちょうだい。","label":"correct","error_type":null}
+{"id":"L-n4-te-choudai-2-bad","point_id":"n4-te-choudai","prompt":2,"text":"お母さん、りんごを一つにちょうだい。","label":"incorrect","error_type":"particle","note":"The thing requested with ちょうだい takes を or nothing, not に."}

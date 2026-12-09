@@ -1,0 +1,6 @@
+{"id":"L-n5-question-word-ka-0-ok","point_id":"n5-question-word-ka","prompt":0,"text":"何か飲みたいですか。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-ka-0-bad","point_id":"n5-question-word-ka","prompt":0,"text":"何か飲みたくですか。","label":"incorrect","error_type":"connection","note":"たい becomes たく only before ない or ありません."}
+{"id":"L-n5-question-word-ka-1-ok","point_id":"n5-question-word-ka","prompt":1,"text":"だれかうちに来ましたか。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-ka-1-bad","point_id":"n5-question-word-ka","prompt":1,"text":"だれかうちを来ましたか。","label":"incorrect","error_type":"particle","note":"来る takes a destination with に, not を."}
+{"id":"L-n5-question-word-ka-2-ok","point_id":"n5-question-word-ka","prompt":2,"text":"日曜日はどこかに行きましたか。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-ka-2-bad","point_id":"n5-question-word-ka","prompt":2,"text":"日曜日は何かに行きましたか。","label":"incorrect","error_type":"lookalike","note":"Place questions need どこか; 何か means something."}

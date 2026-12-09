@@ -1,0 +1,6 @@
+{"id":"L-n1-dani-0-ok","point_id":"n1-dani","prompt":0,"text":"仕事を失うなど、想像するだに恐ろしい。","label":"correct","error_type":null}
+{"id":"L-n1-dani-0-bad","point_id":"n1-dani","prompt":0,"text":"仕事を失うなど、想像しただに恐ろしい。","label":"incorrect","error_type":"connection","note":"だに attaches to the dictionary form 想像する, not the た-form."}
+{"id":"L-n1-dani-1-ok","point_id":"n1-dani","prompt":1,"text":"外国に住むなど、夢にだに思わなかった。","label":"correct","error_type":null}
+{"id":"L-n1-dani-1-bad","point_id":"n1-dani","prompt":1,"text":"外国を住むなど、夢にだに思わなかった。","label":"incorrect","error_type":"particle","note":"住む marks the place with に, not を."}
+{"id":"L-n1-dani-2-ok","point_id":"n1-dani","prompt":2,"text":"警備員は微動だにせず立っていた。","label":"correct","error_type":null}
+{"id":"L-n1-dani-2-bad","point_id":"n1-dani","prompt":2,"text":"警備員は微動だにして立っていた。","label":"incorrect","error_type":"meaning","note":"微動だに is only used negatively, as in せず or しない."}

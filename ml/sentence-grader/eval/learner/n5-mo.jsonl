@@ -1,0 +1,6 @@
+{"id":"L-n5-mo-0-ok","point_id":"n5-mo","prompt":0,"text":"私も大学生です。","label":"correct","error_type":null}
+{"id":"L-n5-mo-0-bad","point_id":"n5-mo","prompt":0,"text":"私もは大学生です。","label":"incorrect","error_type":"connection","note":"も replaces は; the two cannot be stacked."}
+{"id":"L-n5-mo-1-ok","point_id":"n5-mo","prompt":1,"text":"明日もお休みです。","label":"correct","error_type":null}
+{"id":"L-n5-mo-1-bad","point_id":"n5-mo","prompt":1,"text":"明日もはお休みです。","label":"incorrect","error_type":"connection","note":"も replaces は; the two cannot be stacked."}
+{"id":"L-n5-mo-2-ok","point_id":"n5-mo","prompt":2,"text":"私もコーヒーを飲みません。","label":"correct","error_type":null}
+{"id":"L-n5-mo-2-bad","point_id":"n5-mo","prompt":2,"text":"私もコーヒーが飲みません。","label":"incorrect","error_type":"particle","note":"飲まない takes を for its object, not が."}

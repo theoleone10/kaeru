@@ -1,0 +1,6 @@
+{"id":"L-n1-n-bakari-0-ok","point_id":"n1-n-bakari","prompt":0,"text":"子どもは今にも泣かんばかりの顔をしていた。","label":"correct","error_type":null}
+{"id":"L-n1-n-bakari-0-bad","point_id":"n1-n-bakari","prompt":0,"text":"子どもは今にも泣きんばかりの顔をしていた。","label":"incorrect","error_type":"connection","note":"んばかり attaches to the ない-stem, 泣か, not 泣き."}
+{"id":"L-n1-n-bakari-1-ok","point_id":"n1-n-bakari","prompt":1,"text":"彼女は飛び上がらんばかりに喜んだ。","label":"correct","error_type":null}
+{"id":"L-n1-n-bakari-1-bad","point_id":"n1-n-bakari","prompt":1,"text":"彼女は飛び上がらんばかりを喜んだ。","label":"incorrect","error_type":"particle","note":"んばかりに is the adverbial form; を is wrong."}
+{"id":"L-n1-n-bakari-2-ok","point_id":"n1-n-bakari","prompt":2,"text":"ゴールの瞬間、球場は揺れんばかりの歓声に包まれた。","label":"correct","error_type":null}
+{"id":"L-n1-n-bakari-2-bad","point_id":"n1-n-bakari","prompt":2,"text":"ゴールの瞬間、球場は揺れんばかりな歓声に包まれた。","label":"incorrect","error_type":"connection","note":"Before a noun it is んばかりの, not んばかりな."}

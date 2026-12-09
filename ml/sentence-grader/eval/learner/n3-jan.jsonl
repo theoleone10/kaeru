@@ -1,0 +1,6 @@
+{"id":"L-n3-jan-0-ok","point_id":"n3-jan","prompt":0,"text":"新しい髪型、似合ってるじゃん。","label":"correct","error_type":null}
+{"id":"L-n3-jan-0-bad","point_id":"n3-jan","prompt":0,"text":"新しい髪型、似合ってるだじゃん。","label":"incorrect","error_type":"connection","note":"じゃん attaches to plain form without だ."}
+{"id":"L-n3-jan-1-ok","point_id":"n3-jan","prompt":1,"text":"昨日も言ったじゃん。","label":"correct","error_type":null}
+{"id":"L-n3-jan-1-bad","point_id":"n3-jan","prompt":1,"text":"昨日も言たじゃん。","label":"incorrect","error_type":"ungrammatical","note":"Past of 言う is 言った; 言た is broken."}
+{"id":"L-n3-jan-2-ok","point_id":"n3-jan","prompt":2,"text":"このゲーム、思ったより簡単じゃん。","label":"correct","error_type":null}
+{"id":"L-n3-jan-2-bad","point_id":"n3-jan","prompt":2,"text":"このゲーム、思ったより簡単ですじゃん。","label":"incorrect","error_type":"register","note":"じゃん is very casual; です clashes."}

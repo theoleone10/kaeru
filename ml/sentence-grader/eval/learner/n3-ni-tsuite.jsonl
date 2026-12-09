@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-tsuite-0-ok","point_id":"n3-ni-tsuite","prompt":0,"text":"日本の祭りについて書きたいです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsuite-0-bad","point_id":"n3-ni-tsuite","prompt":0,"text":"日本の祭りをについて書きたいです。","label":"incorrect","error_type":"particle","note":"について attaches directly to the noun; を cannot precede it."}
+{"id":"L-n3-ni-tsuite-1-ok","point_id":"n3-ni-tsuite","prompt":1,"text":"この宿題についての質問があります。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsuite-1-bad","point_id":"n3-ni-tsuite","prompt":1,"text":"この宿題についてな質問があります。","label":"incorrect","error_type":"connection","note":"A noun after について needs の, not な."}
+{"id":"L-n3-ni-tsuite-2-ok","point_id":"n3-ni-tsuite","prompt":2,"text":"昨日、友だちと旅行について話しました。","label":"correct","error_type":null}
+{"id":"L-n3-ni-tsuite-2-bad","point_id":"n3-ni-tsuite","prompt":2,"text":"昨日、友だちと旅行について話すました。","label":"incorrect","error_type":"ungrammatical","note":"Past polite of 話す is 話しました."}

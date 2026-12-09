@@ -1,0 +1,6 @@
+{"id":"L-n3-kuse-ni-0-ok","point_id":"n3-kuse-ni","prompt":0,"text":"兄は全然掃除しないくせに、部屋が汚いと文句を言う。","label":"correct","error_type":null}
+{"id":"L-n3-kuse-ni-0-bad","point_id":"n3-kuse-ni","prompt":0,"text":"兄は全然掃除しないのくせに、部屋が汚いと文句を言う。","label":"incorrect","error_type":"connection","note":"After a plain verb, くせに attaches directly; のくせに is wrong."}
+{"id":"L-n3-kuse-ni-1-ok","point_id":"n3-kuse-ni","prompt":1,"text":"新人のくせに、ボス気取りだ。","label":"correct","error_type":null}
+{"id":"L-n3-kuse-ni-1-bad","point_id":"n3-kuse-ni","prompt":1,"text":"新人なくせに、ボス気取りだ。","label":"incorrect","error_type":"connection","note":"Noun takes の before くせに, not な."}
+{"id":"L-n3-kuse-ni-2-ok","point_id":"n3-kuse-ni","prompt":2,"text":"ダイエット中なんて言うくせに、ケーキを食べてるね。","label":"correct","error_type":null}
+{"id":"L-n3-kuse-ni-2-bad","point_id":"n3-kuse-ni","prompt":2,"text":"ダイエット中なんて言うくせに、ケーキが食べてるね。","label":"incorrect","error_type":"particle","note":"Object of 食べる needs を, not が."}

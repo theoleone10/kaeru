@@ -1,0 +1,6 @@
+{"id":"L-n4-humble-o-suru-0-ok","point_id":"n4-humble-o-suru","prompt":0,"text":"お荷物、お運びしましょうか。","label":"correct","error_type":null}
+{"id":"L-n4-humble-o-suru-0-bad","point_id":"n4-humble-o-suru","prompt":0,"text":"お荷物、ご運びしましょうか。","label":"incorrect","error_type":"connection","note":"Native verb 運ぶ takes お, not ご."}
+{"id":"L-n4-humble-o-suru-1-ok","point_id":"n4-humble-o-suru","prompt":1,"text":"後ほどご連絡いたします。","label":"correct","error_type":null}
+{"id":"L-n4-humble-o-suru-1-bad","point_id":"n4-humble-o-suru","prompt":1,"text":"後ほどご連絡いたしますです。","label":"incorrect","error_type":"register","note":"いたします cannot be followed by です."}
+{"id":"L-n4-humble-o-suru-2-ok","point_id":"n4-humble-o-suru","prompt":2,"text":"会議室までご案内します。","label":"correct","error_type":null}
+{"id":"L-n4-humble-o-suru-2-bad","point_id":"n4-humble-o-suru","prompt":2,"text":"会議室までご案内しますます。","label":"incorrect","error_type":"ungrammatical","note":"Doubled ます is a broken conjugation."}

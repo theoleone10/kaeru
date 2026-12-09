@@ -1,0 +1,6 @@
+{"id":"L-n4-special-keigo-0-ok","point_id":"n4-special-keigo","prompt":0,"text":"初めまして、鈴木と申します。","label":"correct","error_type":null}
+{"id":"L-n4-special-keigo-0-bad","point_id":"n4-special-keigo","prompt":0,"text":"初めまして、鈴木と申されます。","label":"incorrect","error_type":"meaning","note":"申される is honorific, so it cannot be used for introducing yourself; use 申します."}
+{"id":"L-n4-special-keigo-1-ok","point_id":"n4-special-keigo","prompt":1,"text":"先生は明日、何時ごろいらっしゃいますか。","label":"correct","error_type":null}
+{"id":"L-n4-special-keigo-1-bad","point_id":"n4-special-keigo","prompt":1,"text":"先生は明日、何時ごろいらっしゃりますか。","label":"incorrect","error_type":"ungrammatical","note":"いらっしゃる takes い in the ます form: いらっしゃいます."}
+{"id":"L-n4-special-keigo-2-ok","point_id":"n4-special-keigo","prompt":2,"text":"お客様、どうぞお茶を召し上がってください。","label":"correct","error_type":null}
+{"id":"L-n4-special-keigo-2-bad","point_id":"n4-special-keigo","prompt":2,"text":"お客様、どうぞお茶をいただいてください。","label":"incorrect","error_type":"lookalike","note":"いただく is humble (for yourself); for the guest use 召し上がる."}

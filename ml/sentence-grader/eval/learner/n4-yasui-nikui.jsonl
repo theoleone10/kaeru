@@ -1,0 +1,6 @@
+{"id":"L-n4-yasui-nikui-0-ok","point_id":"n4-yasui-nikui","prompt":0,"text":"このボールペンは持ちやすいです。","label":"correct","error_type":null}
+{"id":"L-n4-yasui-nikui-0-bad","point_id":"n4-yasui-nikui","prompt":0,"text":"このボールペンは持ちやすいでした。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective + でした is wrong; 持ちやすかったです."}
+{"id":"L-n4-yasui-nikui-1-ok","point_id":"n4-yasui-nikui","prompt":1,"text":"この靴は走りにくいです。","label":"correct","error_type":null}
+{"id":"L-n4-yasui-nikui-1-bad","point_id":"n4-yasui-nikui","prompt":1,"text":"この靴は走りにくくです。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective in く-form cannot be followed directly by です."}
+{"id":"L-n4-yasui-nikui-2-ok","point_id":"n4-yasui-nikui","prompt":2,"text":"先生の説明は分かりやすかったです。","label":"correct","error_type":null}
+{"id":"L-n4-yasui-nikui-2-bad","point_id":"n4-yasui-nikui","prompt":2,"text":"先生の説明は分かりやすいかったです。","label":"incorrect","error_type":"ungrammatical","note":"Past of 分かりやすい is 分かりやすかった, not 分かりやすいかった."}

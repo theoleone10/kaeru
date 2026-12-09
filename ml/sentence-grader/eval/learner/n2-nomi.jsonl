@@ -1,0 +1,6 @@
+{"id":"L-n2-nomi-0-ok","point_id":"n2-nomi","prompt":0,"text":"この駐車場は職員のみご利用いただけます。","label":"correct","error_type":null}
+{"id":"L-n2-nomi-0-bad","point_id":"n2-nomi","prompt":0,"text":"この駐車場は職員のみご利用いただけますです。","label":"incorrect","error_type":"ungrammatical","note":"ます cannot be followed by です."}
+{"id":"L-n2-nomi-1-ok","point_id":"n2-nomi","prompt":1,"text":"写真は、ロビーでのみ撮影できます。","label":"correct","error_type":null}
+{"id":"L-n2-nomi-1-bad","point_id":"n2-nomi","prompt":1,"text":"写真は、ロビーにのみ撮影できます。","label":"incorrect","error_type":"particle","note":"Place of an action takes で, not に."}
+{"id":"L-n2-nomi-2-ok","point_id":"n2-nomi","prompt":2,"text":"この問題は学生のみならず、教師にも影響する。","label":"correct","error_type":null}
+{"id":"L-n2-nomi-2-bad","point_id":"n2-nomi","prompt":2,"text":"この問題は学生のみならず、教師もに影響する。","label":"incorrect","error_type":"particle","note":"も and に are stacked wrongly; use にも."}

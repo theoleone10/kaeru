@@ -1,0 +1,6 @@
+{"id":"L-n4-cha-dame-0-ok","point_id":"n4-cha-dame","prompt":0,"text":"川で泳いじゃだめだよ。","label":"correct","error_type":null}
+{"id":"L-n4-cha-dame-0-bad","point_id":"n4-cha-dame","prompt":0,"text":"川で泳いちゃだめだよ。","label":"incorrect","error_type":"connection","note":"After 泳い the contraction is じゃ, not ちゃ."}
+{"id":"L-n4-cha-dame-1-ok","point_id":"n4-cha-dame","prompt":1,"text":"まだケーキを食べちゃだめだよ。","label":"correct","error_type":null}
+{"id":"L-n4-cha-dame-1-bad","point_id":"n4-cha-dame","prompt":1,"text":"まだケーキが食べちゃだめだよ。","label":"incorrect","error_type":"particle","note":"The object of 食べる is marked with を, not が."}
+{"id":"L-n4-cha-dame-2-ok","point_id":"n4-cha-dame","prompt":2,"text":"人の日記を読んじゃいけないよ。","label":"correct","error_type":null}
+{"id":"L-n4-cha-dame-2-bad","point_id":"n4-cha-dame","prompt":2,"text":"人の日記を読んでじゃいけないよ。","label":"incorrect","error_type":"connection","note":"じゃ replaces ては; で cannot stay before it."}

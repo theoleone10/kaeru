@@ -1,0 +1,6 @@
+{"id":"L-n2-you-ga-nai-0-ok","point_id":"n2-you-ga-nai","prompt":0,"text":"住所を知らないので、手紙を送りようがない。","label":"correct","error_type":null}
+{"id":"L-n2-you-ga-nai-0-bad","point_id":"n2-you-ga-nai","prompt":0,"text":"住所を知らないので、手紙を送るようがない。","label":"incorrect","error_type":"connection","note":"ようがない attaches to the ます-stem (送り), not the dictionary form."}
+{"id":"L-n2-you-ga-nai-1-ok","point_id":"n2-you-ga-nai","prompt":1,"text":"景色が美しくて、言い表しようがなかった。","label":"correct","error_type":null}
+{"id":"L-n2-you-ga-nai-1-bad","point_id":"n2-you-ga-nai","prompt":1,"text":"景色を美しくて、言い表しようがなかった。","label":"incorrect","error_type":"particle","note":"美しい is an adjective whose subject takes が, not を."}
+{"id":"L-n2-you-ga-nai-2-ok","point_id":"n2-you-ga-nai","prompt":2,"text":"鍵がないと、家に入りようがない。","label":"correct","error_type":null}
+{"id":"L-n2-you-ga-nai-2-bad","point_id":"n2-you-ga-nai","prompt":2,"text":"鍵があると、家に入りようがない。","label":"incorrect","error_type":"meaning","note":"ようがない says there is no way; having a key contradicts that."}

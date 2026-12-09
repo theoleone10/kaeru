@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { config, p, readJsonl, readOptional, writeJsonl, warn, dedupe, fairSample, hashKey, levelOf } from '../src/lib';
+import { normalizeSentence } from '../../../src/sentence/precheck';
 
 interface Row { id: string; text: string; point_id: string; level: string; label: 'correct' | 'incorrect'; error_type: string | null; source: string; source_id: string }
 interface JunkInput { id: string; text: string; point_id: string; error_type?: string; source?: string; source_id: string; junk_type?: string }
@@ -46,7 +47,7 @@ const orphan = corr.filter((c) => !srcOf.has(c.source_id)).length;
 if (orphan) warn(`${orphan} corruptions point at a source_id that is not in positives.jsonl`);
 const orphanJunk = junk.filter((j) => !srcOf.has(j.source_id)).length;
 if (orphanJunk) warn(`${orphanJunk} junk rows point at a source_id that is not in positives.jsonl`);
-const all = [
+const allRows = [
   ...positives.map((x) => row({ ...x, source_id: x.id }, 'correct', null)),
   ...kana.map((x) => row(x, 'correct', null)),
   ...c3,
@@ -55,6 +56,18 @@ const all = [
   // row() drops junk_type just as it drops op/rule_id from corruptions, keeping the dataset Row schema uniform.
   ...junk.map((j) => row({ id: j.id, text: j.text, point_id: j.point_id, source: 'junk', source_id: j.source_id }, 'incorrect', j.error_type ?? 'ungrammatical')),
 ];
+
+const normEval = (s: string) => normalizeSentence(s).replace(/[、。！？]/g, '');
+const learnerEvalDir = p('eval/learner');
+const learnerEvalFiles = fs.existsSync(learnerEvalDir) ? fs.readdirSync(learnerEvalDir).filter((f) => f.endsWith('.jsonl')) : [];
+const heldOutEval = new Set<string>();
+for (const f of learnerEvalFiles) {
+  for (const r of readJsonl<{ text?: string }>(path.join(learnerEvalDir, f))) {
+    if (typeof r.text === 'string') heldOutEval.add(normEval(r.text));
+  }
+}
+const all = allRows.filter((r) => !heldOutEval.has(normEval(r.text)));
+console.error(`held-out learner eval: dropped ${allRows.length - all.length} candidate rows`);
 
 // Reviewed rows (data/claude/reviewed.jsonl, an AI grader's second look at 1,500 rows): their grade replaces the
 // pipeline's label. A sentence graded missing_target doesn't use its point, so it leaves the dataset with its kana

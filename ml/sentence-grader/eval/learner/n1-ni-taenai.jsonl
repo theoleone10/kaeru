@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-taenai-0-ok","point_id":"n1-ni-taenai","prompt":0,"text":"戦争映画のあの場面は残酷で、見るに堪えなかった。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taenai-0-bad","point_id":"n1-ni-taenai","prompt":0,"text":"戦争映画のあの場面は残酷で、見たに堪えなかった。","label":"incorrect","error_type":"connection","note":"に堪えない attaches to the dictionary form, not the た-form."}
+{"id":"L-n1-ni-taenai-1-ok","point_id":"n1-ni-taenai","prompt":1,"text":"皆様の温かいお心遣いには感謝の念に堪えません。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taenai-1-bad","point_id":"n1-ni-taenai","prompt":1,"text":"皆様の温かいお心遣いには感謝の念に堪えるません。","label":"incorrect","error_type":"ungrammatical","note":"Polite negative is 堪えません; 堪えるません is broken."}
+{"id":"L-n1-ni-taenai-2-ok","point_id":"n1-ni-taenai","prompt":2,"text":"素人の絵だが、鑑賞に堪える出来だ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taenai-2-bad","point_id":"n1-ni-taenai","prompt":2,"text":"素人の絵だが、鑑賞に堪えない出来だ。","label":"incorrect","error_type":"meaning","note":"だが sets up a positive contrast; 堪えない contradicts the intended praise."}

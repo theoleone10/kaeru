@@ -1,0 +1,6 @@
+{"id":"L-n5-n-desu-0-ok","point_id":"n5-n-desu","prompt":0,"text":"すみません、頭が痛いんです。","label":"correct","error_type":null}
+{"id":"L-n5-n-desu-0-bad","point_id":"n5-n-desu","prompt":0,"text":"すみません、頭が痛いなんです。","label":"incorrect","error_type":"connection","note":"い-adjectives take んです directly, without な."}
+{"id":"L-n5-n-desu-1-ok","point_id":"n5-n-desu","prompt":1,"text":"何があったんですか。","label":"correct","error_type":null}
+{"id":"L-n5-n-desu-1-bad","point_id":"n5-n-desu","prompt":1,"text":"何がありましたんですか。","label":"incorrect","error_type":"connection","note":"んです follows the plain form あった, not ます form."}
+{"id":"L-n5-n-desu-2-ok","point_id":"n5-n-desu","prompt":2,"text":"すみません、駅に行きたいんですが。","label":"correct","error_type":null}
+{"id":"L-n5-n-desu-2-bad","point_id":"n5-n-desu","prompt":2,"text":"すみません、駅に行きますんですが。","label":"incorrect","error_type":"connection","note":"んです follows the plain form, not ます form."}

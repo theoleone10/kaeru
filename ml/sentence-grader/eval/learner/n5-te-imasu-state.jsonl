@@ -1,0 +1,6 @@
+{"id":"L-n5-te-imasu-state-0-ok","point_id":"n5-te-imasu-state","prompt":0,"text":"私は大阪に住んでいます。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-state-0-bad","point_id":"n5-te-imasu-state","prompt":0,"text":"私は大阪に住むています。","label":"incorrect","error_type":"connection","note":"て-form of 住む is 住んで; 住むて is wrong."}
+{"id":"L-n5-te-imasu-state-1-ok","point_id":"n5-te-imasu-state","prompt":1,"text":"父は病院で働いています。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-state-1-bad","point_id":"n5-te-imasu-state","prompt":1,"text":"父は病院で働きています。","label":"incorrect","error_type":"connection","note":"て-form of 働く is 働いて; 働きて is wrong."}
+{"id":"L-n5-te-imasu-state-2-ok","point_id":"n5-te-imasu-state","prompt":2,"text":"友だちは結婚しています。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-state-2-bad","point_id":"n5-te-imasu-state","prompt":2,"text":"友だちは結婚しているます。","label":"incorrect","error_type":"ungrammatical","note":"ている is already complete; るます is wrong."}

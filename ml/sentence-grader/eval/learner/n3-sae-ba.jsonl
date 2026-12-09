@@ -1,0 +1,6 @@
+{"id":"L-n3-sae-ba-0-ok","point_id":"n3-sae-ba","prompt":0,"text":"枕さえあれば、どこでも寝られます。","label":"correct","error_type":null}
+{"id":"L-n3-sae-ba-0-bad","point_id":"n3-sae-ba","prompt":0,"text":"枕をさえあれば、どこでも寝られます。","label":"incorrect","error_type":"particle","note":"The subject of ある cannot take を before さえ."}
+{"id":"L-n3-sae-ba-1-ok","point_id":"n3-sae-ba","prompt":1,"text":"勉強さえすれば、受かります。","label":"correct","error_type":null}
+{"id":"L-n3-sae-ba-1-bad","point_id":"n3-sae-ba","prompt":1,"text":"勉強するさえすれば、受かります。","label":"incorrect","error_type":"connection","note":"Use noun + さえ + すれば; 勉強するさえ is wrong."}
+{"id":"L-n3-sae-ba-2-ok","point_id":"n3-sae-ba","prompt":2,"text":"朝コーヒーさえあれば、幸せです。","label":"correct","error_type":null}
+{"id":"L-n3-sae-ba-2-bad","point_id":"n3-sae-ba","prompt":2,"text":"朝コーヒーさえあれば、幸せなです。","label":"incorrect","error_type":"ungrammatical","note":"な cannot link 幸せ to です."}

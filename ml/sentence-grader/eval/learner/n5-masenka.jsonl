@@ -1,0 +1,6 @@
+{"id":"L-n5-masenka-0-ok","point_id":"n5-masenka","prompt":0,"text":"土曜日に映画を見に行きませんか。","label":"correct","error_type":null}
+{"id":"L-n5-masenka-0-bad","point_id":"n5-masenka","prompt":0,"text":"土曜日に映画を見に行くませんか。","label":"incorrect","error_type":"connection","note":"ませんか attaches to the stem 行き, not the dictionary form."}
+{"id":"L-n5-masenka-1-ok","point_id":"n5-masenka","prompt":1,"text":"昼ご飯を一緒に食べませんか。","label":"correct","error_type":null}
+{"id":"L-n5-masenka-1-bad","point_id":"n5-masenka","prompt":1,"text":"昼ご飯に一緒に食べませんか。","label":"incorrect","error_type":"particle","note":"The object of 食べる needs を, not に."}
+{"id":"L-n5-masenka-2-ok","point_id":"n5-masenka","prompt":2,"text":"コーヒーを飲みませんか。","label":"correct","error_type":null}
+{"id":"L-n5-masenka-2-bad","point_id":"n5-masenka","prompt":2,"text":"コーヒーを飲んませんか。","label":"incorrect","error_type":"ungrammatical","note":"The negative stem of 飲む is 飲み, not 飲ん."}

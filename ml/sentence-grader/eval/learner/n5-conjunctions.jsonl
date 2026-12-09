@@ -1,0 +1,6 @@
+{"id":"L-n5-conjunctions-0-ok","point_id":"n5-conjunctions","prompt":0,"text":"それから、友だちに会いました。","label":"correct","error_type":null}
+{"id":"L-n5-conjunctions-0-bad","point_id":"n5-conjunctions","prompt":0,"text":"それから、友だちを会いました。","label":"incorrect","error_type":"particle","note":"The person you meet takes に, not を."}
+{"id":"L-n5-conjunctions-1-ok","point_id":"n5-conjunctions","prompt":1,"text":"でも、ちょっと狭いです。","label":"correct","error_type":null}
+{"id":"L-n5-conjunctions-1-bad","point_id":"n5-conjunctions","prompt":1,"text":"でも、ちょっと狭いだ。","label":"incorrect","error_type":"ungrammatical","note":"い-adjectives never take だ."}
+{"id":"L-n5-conjunctions-2-ok","point_id":"n5-conjunctions","prompt":2,"text":"そして、食べ物もおいしいです。","label":"correct","error_type":null}
+{"id":"L-n5-conjunctions-2-bad","point_id":"n5-conjunctions","prompt":2,"text":"そして、食べ物をおいしいです。","label":"incorrect","error_type":"particle","note":"おいしい describes 食べ物 with は, が or も, not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-shidai-0-ok","point_id":"n2-shidai","prompt":0,"text":"商品が届き次第、お電話いたします。","label":"correct","error_type":null}
+{"id":"L-n2-shidai-0-bad","point_id":"n2-shidai","prompt":0,"text":"商品が届く次第、お電話いたします。","label":"incorrect","error_type":"connection","note":"次第 attaches to the ます-stem (届き), not the dictionary form."}
+{"id":"L-n2-shidai-1-ok","point_id":"n2-shidai","prompt":1,"text":"会議が終わり次第、メールをください。","label":"correct","error_type":null}
+{"id":"L-n2-shidai-1-bad","point_id":"n2-shidai","prompt":1,"text":"会議が終わった次第、メールをください。","label":"incorrect","error_type":"meaning","note":"次第 for 'as soon as' needs the ます-stem; the past form does not fit a request."}
+{"id":"L-n2-shidai-2-ok","point_id":"n2-shidai","prompt":2,"text":"値段はサイズ次第です。","label":"correct","error_type":null}
+{"id":"L-n2-shidai-2-bad","point_id":"n2-shidai","prompt":2,"text":"値段はサイズ次第だです。","label":"incorrect","error_type":"register","note":"次第 already takes です; だです is a stacked, incorrect ending."}

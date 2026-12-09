@@ -1,0 +1,6 @@
+{"id":"L-n4-hodo-nai-0-ok","point_id":"n4-hodo-nai","prompt":0,"text":"今日は先週ほど暑くないです。","label":"correct","error_type":null}
+{"id":"L-n4-hodo-nai-0-bad","point_id":"n4-hodo-nai","prompt":0,"text":"今日は先週ほど暑いです。","label":"incorrect","error_type":"meaning","note":"ほど needs a negative predicate; positive 暑いです breaks it."}
+{"id":"L-n4-hodo-nai-1-ok","point_id":"n4-hodo-nai","prompt":1,"text":"私は弟ほど背が高くないです。","label":"correct","error_type":null}
+{"id":"L-n4-hodo-nai-1-bad","point_id":"n4-hodo-nai","prompt":1,"text":"私は弟ほど背が高いくないです。","label":"incorrect","error_type":"ungrammatical","note":"Negative of 高い is 高くない, not 高いくない."}
+{"id":"L-n4-hodo-nai-2-ok","point_id":"n4-hodo-nai","prompt":2,"text":"そのテストはそれほど難しくなかったです。","label":"correct","error_type":null}
+{"id":"L-n4-hodo-nai-2-bad","point_id":"n4-hodo-nai","prompt":2,"text":"そのテストはそれほど難しいなかったです。","label":"incorrect","error_type":"ungrammatical","note":"Negative past is 難しくなかった, not 難しいなかった."}

@@ -1,0 +1,6 @@
+{"id":"L-n1-nagara-ni-0-ok","point_id":"n1-nagara-ni","prompt":0,"text":"この通りには昔ながらの木造の家が並んでいる。","label":"correct","error_type":null}
+{"id":"L-n1-nagara-ni-0-bad","point_id":"n1-nagara-ni","prompt":0,"text":"この通りには昔ながらの木造の家を並んでいる。","label":"incorrect","error_type":"particle","note":"並ぶ is intransitive; the subject takes が, not を."}
+{"id":"L-n1-nagara-ni-1-ok","point_id":"n1-nagara-ni","prompt":1,"text":"少女は涙ながらに自分の話を語った。","label":"correct","error_type":null}
+{"id":"L-n1-nagara-ni-1-bad","point_id":"n1-nagara-ni","prompt":1,"text":"少女は泣くながらに自分の話を語った。","label":"incorrect","error_type":"connection","note":"ながらに is limited to set words like 涙; it cannot follow dictionary verb 泣く."}
+{"id":"L-n1-nagara-ni-2-ok","point_id":"n1-nagara-ni","prompt":2,"text":"家に居ながらにして大学の授業が受けられる。","label":"correct","error_type":null}
+{"id":"L-n1-nagara-ni-2-bad","point_id":"n1-nagara-ni","prompt":2,"text":"家に居るながらにして大学の授業が受けられる。","label":"incorrect","error_type":"connection","note":"ながらにして attaches to the ます-stem 居, not the dictionary form."}

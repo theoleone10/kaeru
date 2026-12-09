@@ -1,0 +1,6 @@
+{"id":"L-n5-no-hou-ga-0-ok","point_id":"n5-no-hou-ga","prompt":0,"text":"私は夏のほうが好きです。","label":"correct","error_type":null}
+{"id":"L-n5-no-hou-ga-0-bad","point_id":"n5-no-hou-ga","prompt":0,"text":"私を夏のほうが好きです。","label":"incorrect","error_type":"particle","note":"The topic 私 takes は, not を."}
+{"id":"L-n5-no-hou-ga-1-ok","point_id":"n5-no-hou-ga","prompt":1,"text":"学校までは、自転車のほうが便利です。","label":"correct","error_type":null}
+{"id":"L-n5-no-hou-ga-1-bad","point_id":"n5-no-hou-ga","prompt":1,"text":"学校までは、自転車のほうが便利なです。","label":"incorrect","error_type":"connection","note":"な-adjective plus です does not take な."}
+{"id":"L-n5-no-hou-ga-2-ok","point_id":"n5-no-hou-ga","prompt":2,"text":"バスより電車のほうが速いです。","label":"correct","error_type":null}
+{"id":"L-n5-no-hou-ga-2-bad","point_id":"n5-no-hou-ga","prompt":2,"text":"バスより電車のほうが速くです。","label":"incorrect","error_type":"connection","note":"い-adjective before です stays 速い, not 速く."}

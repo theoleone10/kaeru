@@ -1,0 +1,6 @@
+{"id":"L-n2-te-hajimete-0-ok","point_id":"n2-te-hajimete","prompt":0,"text":"一人で暮らしてはじめて、母の苦労がわかった。","label":"correct","error_type":null}
+{"id":"L-n2-te-hajimete-0-bad","point_id":"n2-te-hajimete","prompt":0,"text":"一人で暮らしてはじめて、母の苦労がわかるだった。","label":"incorrect","error_type":"ungrammatical","note":"わかるだった is a broken conjugation."}
+{"id":"L-n2-te-hajimete-1-ok","point_id":"n2-te-hajimete","prompt":1,"text":"上司に指摘されてはじめて、ミスに気づいた。","label":"correct","error_type":null}
+{"id":"L-n2-te-hajimete-1-bad","point_id":"n2-te-hajimete","prompt":1,"text":"上司に指摘されてはじめて、ミスを気づいた。","label":"incorrect","error_type":"particle","note":"気づく takes に, not を."}
+{"id":"L-n2-te-hajimete-2-ok","point_id":"n2-te-hajimete","prompt":2,"text":"先生になってはじめて、教える大変さがわかった。","label":"correct","error_type":null}
+{"id":"L-n2-te-hajimete-2-bad","point_id":"n2-te-hajimete","prompt":2,"text":"先生になってはじめて、教える大変さがわかったです。","label":"incorrect","error_type":"register","note":"わかったです mixes plain past with です."}

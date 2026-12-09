@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-kakotsukete-0-ok","point_id":"n1-ni-kakotsukete","prompt":0,"text":"同僚は風邪にかこつけて、飲み会を休んだ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-kakotsukete-0-bad","point_id":"n1-ni-kakotsukete","prompt":0,"text":"同僚は風邪にかこつけて、飲み会が休んだ。","label":"incorrect","error_type":"particle","note":"Object of 休む takes を; が is wrong here."}
+{"id":"L-n1-ni-kakotsukete-1-ok","point_id":"n1-ni-kakotsukete","prompt":1,"text":"彼はハワイ出張にかこつけて、休暇を楽しんだ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-kakotsukete-1-bad","point_id":"n1-ni-kakotsukete","prompt":1,"text":"彼はハワイ出張するにかこつけて、休暇を楽しんだ。","label":"incorrect","error_type":"connection","note":"にかこつけて attaches to a noun, not a verb plus に."}
+{"id":"L-n1-ni-kakotsukete-2-ok","point_id":"n1-ni-kakotsukete","prompt":2,"text":"試験にかこつけて、部屋の掃除をしなかった。","label":"correct","error_type":null}
+{"id":"L-n1-ni-kakotsukete-2-bad","point_id":"n1-ni-kakotsukete","prompt":2,"text":"試験にかこつけて、部屋の掃除をしないかった。","label":"incorrect","error_type":"ungrammatical","note":"Negative past of する is しなかった; しないかった is broken."}

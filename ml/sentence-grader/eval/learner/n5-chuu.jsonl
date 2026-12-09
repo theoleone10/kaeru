@@ -1,0 +1,6 @@
+{"id":"L-n5-chuu-0-ok","point_id":"n5-chuu","prompt":0,"text":"部長は今、会議中です。","label":"correct","error_type":null}
+{"id":"L-n5-chuu-0-bad","point_id":"n5-chuu","prompt":0,"text":"部長は今、会議中をです。","label":"incorrect","error_type":"particle","note":"を cannot appear before です."}
+{"id":"L-n5-chuu-1-ok","point_id":"n5-chuu","prompt":1,"text":"昨日は一日中寒かったです。","label":"correct","error_type":null}
+{"id":"L-n5-chuu-1-bad","point_id":"n5-chuu","prompt":1,"text":"昨日は一日中寒かったでした。","label":"incorrect","error_type":"ungrammatical","note":"かったです already marks past; でした cannot follow."}
+{"id":"L-n5-chuu-2-ok","point_id":"n5-chuu","prompt":2,"text":"この歌は世界中で人気です。","label":"correct","error_type":null}
+{"id":"L-n5-chuu-2-bad","point_id":"n5-chuu","prompt":2,"text":"この歌は世界中を人気です。","label":"incorrect","error_type":"particle","note":"を cannot mark 人気です; use で."}

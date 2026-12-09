@@ -1,0 +1,6 @@
+{"id":"L-n2-kko-nai-0-ok","point_id":"n2-kko-nai","prompt":0,"text":"明日までにレポートなんて終わりっこないよ。","label":"correct","error_type":null}
+{"id":"L-n2-kko-nai-0-bad","point_id":"n2-kko-nai","prompt":0,"text":"明日までにレポートなんて終わるっこないよ。","label":"incorrect","error_type":"connection","note":"っこない attaches to the ます-stem (終わり), not the dictionary form."}
+{"id":"L-n2-kko-nai-1-ok","point_id":"n2-kko-nai","prompt":1,"text":"宝くじなんて当たりっこないよ。","label":"correct","error_type":null}
+{"id":"L-n2-kko-nai-1-bad","point_id":"n2-kko-nai","prompt":1,"text":"宝くじなんて当たりっこないだよ。","label":"incorrect","error_type":"ungrammatical","note":"ないだ is not a valid ending; 当たりっこないよ is complete."}
+{"id":"L-n2-kko-nai-2-ok","point_id":"n2-kko-nai","prompt":2,"text":"今からじゃ終電に間に合いっこないよ。","label":"correct","error_type":null}
+{"id":"L-n2-kko-nai-2-bad","point_id":"n2-kko-nai","prompt":2,"text":"今からじゃ終電を間に合いっこないよ。","label":"incorrect","error_type":"particle","note":"間に合う takes に for the deadline or train, not を."}

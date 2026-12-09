@@ -1,0 +1,6 @@
+{"id":"L-n5-ja-arimasen-0-ok","point_id":"n5-ja-arimasen","prompt":0,"text":"私は医者じゃありません。","label":"correct","error_type":null}
+{"id":"L-n5-ja-arimasen-0-bad","point_id":"n5-ja-arimasen","prompt":0,"text":"私は医者じゃありませんです。","label":"incorrect","error_type":"connection","note":"ありません already ends polite; です cannot be added."}
+{"id":"L-n5-ja-arimasen-1-ok","point_id":"n5-ja-arimasen","prompt":1,"text":"今日は日曜日じゃないです。","label":"correct","error_type":null}
+{"id":"L-n5-ja-arimasen-1-bad","point_id":"n5-ja-arimasen","prompt":1,"text":"今日は日曜日じゃないですだ。","label":"incorrect","error_type":"register","note":"Plain だ cannot follow polite です; it clashes."}
+{"id":"L-n5-ja-arimasen-2-ok","point_id":"n5-ja-arimasen","prompt":2,"text":"このかさは私のじゃありません。","label":"correct","error_type":null}
+{"id":"L-n5-ja-arimasen-2-bad","point_id":"n5-ja-arimasen","prompt":2,"text":"このかさは高いじゃありません。","label":"incorrect","error_type":"connection","note":"じゃありません cannot follow an い-adjective; use 高くありません."}

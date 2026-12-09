@@ -1,0 +1,6 @@
+{"id":"L-n3-de-aru-0-ok","point_id":"n3-de-aru","prompt":0,"text":"私の国の首都はオタワである。","label":"correct","error_type":null}
+{"id":"L-n3-de-aru-0-bad","point_id":"n3-de-aru","prompt":0,"text":"私の国の首都はオタワであるよ。","label":"incorrect","error_type":"register","note":"である is written style; sentence-final よ is conversational and clashes."}
+{"id":"L-n3-de-aru-1-ok","point_id":"n3-de-aru","prompt":1,"text":"この町の最大の問題は交通渋滞である。","label":"correct","error_type":null}
+{"id":"L-n3-de-aru-1-bad","point_id":"n3-de-aru","prompt":1,"text":"この町の最大の問題は交通渋滞のである。","label":"incorrect","error_type":"connection","note":"である attaches directly to the noun; no の."}
+{"id":"L-n3-de-aru-2-ok","point_id":"n3-de-aru","prompt":2,"text":"彼女は教師であり、また音楽家でもある。","label":"correct","error_type":null}
+{"id":"L-n3-de-aru-2-bad","point_id":"n3-de-aru","prompt":2,"text":"彼女は教師でありで、また音楽家でもある。","label":"incorrect","error_type":"ungrammatical","note":"でありで is wrong; であり connects the clauses by itself."}

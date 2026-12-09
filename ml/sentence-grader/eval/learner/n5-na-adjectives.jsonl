@@ -1,0 +1,6 @@
+{"id":"L-n5-na-adjectives-0-ok","point_id":"n5-na-adjectives","prompt":0,"text":"静かな町に住んでいます。","label":"correct","error_type":null}
+{"id":"L-n5-na-adjectives-0-bad","point_id":"n5-na-adjectives","prompt":0,"text":"静かなの町に住んでいます。","label":"incorrect","error_type":"connection","note":"な links directly to the noun; no の between."}
+{"id":"L-n5-na-adjectives-1-ok","point_id":"n5-na-adjectives","prompt":1,"text":"有名な人に会いました。","label":"correct","error_type":null}
+{"id":"L-n5-na-adjectives-1-bad","point_id":"n5-na-adjectives","prompt":1,"text":"有名な人を会いました。","label":"incorrect","error_type":"particle","note":"会う takes に, not を."}
+{"id":"L-n5-na-adjectives-2-ok","point_id":"n5-na-adjectives","prompt":2,"text":"新宿は便利な町です。","label":"correct","error_type":null}
+{"id":"L-n5-na-adjectives-2-bad","point_id":"n5-na-adjectives","prompt":2,"text":"新宿は便利な町なです。","label":"incorrect","error_type":"ungrammatical","note":"町なです is invalid; 町です is correct."}

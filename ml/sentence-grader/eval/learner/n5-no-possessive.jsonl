@@ -1,0 +1,6 @@
+{"id":"L-n5-no-possessive-0-ok","point_id":"n5-no-possessive","prompt":0,"text":"これは私の時計です。","label":"correct","error_type":null}
+{"id":"L-n5-no-possessive-0-bad","point_id":"n5-no-possessive","prompt":0,"text":"これは私のの時計です。","label":"incorrect","error_type":"connection","note":"Doubled の; one の links owner and noun."}
+{"id":"L-n5-no-possessive-1-ok","point_id":"n5-no-possessive","prompt":1,"text":"川口さんは音楽の先生です。","label":"correct","error_type":null}
+{"id":"L-n5-no-possessive-1-bad","point_id":"n5-no-possessive","prompt":1,"text":"川口さんは音楽の先生をです。","label":"incorrect","error_type":"particle","note":"を cannot appear before です."}
+{"id":"L-n5-no-possessive-2-ok","point_id":"n5-no-possessive","prompt":2,"text":"兄の車は大きいです。","label":"correct","error_type":null}
+{"id":"L-n5-no-possessive-2-bad","point_id":"n5-no-possessive","prompt":2,"text":"兄の車の大きいです。","label":"incorrect","error_type":"ungrammatical","note":"の cannot link a noun to an adjective predicate."}

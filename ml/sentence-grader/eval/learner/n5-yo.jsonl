@@ -1,0 +1,6 @@
+{"id":"L-n5-yo-0-ok","point_id":"n5-yo","prompt":0,"text":"あの店は安いですよ。","label":"correct","error_type":null}
+{"id":"L-n5-yo-0-bad","point_id":"n5-yo","prompt":0,"text":"あの店は安いだよ。","label":"incorrect","error_type":"connection","note":"い-adjective does not take だ before よ."}
+{"id":"L-n5-yo-1-ok","point_id":"n5-yo","prompt":1,"text":"駅はあちらですよ。","label":"correct","error_type":null}
+{"id":"L-n5-yo-1-bad","point_id":"n5-yo","prompt":1,"text":"駅はあちらでよ。","label":"incorrect","error_type":"ungrammatical","note":"Missing す; あちらですよ is correct."}
+{"id":"L-n5-yo-2-ok","point_id":"n5-yo","prompt":2,"text":"あした、テストがありますよ。","label":"correct","error_type":null}
+{"id":"L-n5-yo-2-bad","point_id":"n5-yo","prompt":2,"text":"あした、テストがいますよ。","label":"incorrect","error_type":"meaning","note":"います is for living things; a test takes あります."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-koto-ga-aru-0-ok","point_id":"n4-koto-ga-aru","prompt":0,"text":"忙しいと、朝ごはんを食べないことがあります。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ga-aru-0-bad","point_id":"n4-koto-ga-aru","prompt":0,"text":"忙しいと、朝ごはんを食べないのことがあります。","label":"incorrect","error_type":"connection","note":"ことがある follows the verb directly; no の in between."}
+{"id":"L-n4-koto-ga-aru-1-ok","point_id":"n4-koto-ga-aru","prompt":1,"text":"電車が遅れることがあります。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ga-aru-1-bad","point_id":"n4-koto-ga-aru","prompt":1,"text":"電車が遅れることがありますた。","label":"incorrect","error_type":"ungrammatical","note":"ありますた is a broken polite past/present; should be あります."}
+{"id":"L-n4-koto-ga-aru-2-ok","point_id":"n4-koto-ga-aru","prompt":2,"text":"日曜日も会社に行くこともあります。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ga-aru-2-bad","point_id":"n4-koto-ga-aru","prompt":2,"text":"日曜日も会社を行くこともあります。","label":"incorrect","error_type":"particle","note":"行く takes the destination particle に/へ, not を."}

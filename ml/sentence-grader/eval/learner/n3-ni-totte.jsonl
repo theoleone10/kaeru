@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-totte-0-ok","point_id":"n3-ni-totte","prompt":0,"text":"これは初心者にとって難しいです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-totte-0-bad","point_id":"n3-ni-totte","prompt":0,"text":"これは初心者にとって難しいだです。","label":"incorrect","error_type":"register","note":"い-adjective cannot take だ before です."}
+{"id":"L-n3-ni-totte-1-ok","point_id":"n3-ni-totte","prompt":1,"text":"ペットは私たち家族にとって大切な存在です。","label":"correct","error_type":null}
+{"id":"L-n3-ni-totte-1-bad","point_id":"n3-ni-totte","prompt":1,"text":"ペットは私たち家族にとって大切な存在をです。","label":"incorrect","error_type":"particle","note":"を cannot come before です."}
+{"id":"L-n3-ni-totte-2-ok","point_id":"n3-ni-totte","prompt":2,"text":"今の学生にとって、スマホは必要です。","label":"correct","error_type":null}
+{"id":"L-n3-ni-totte-2-bad","point_id":"n3-ni-totte","prompt":2,"text":"今の学生にとって、スマホは必要ます。","label":"incorrect","error_type":"ungrammatical","note":"ます cannot follow a noun-like 必要; it should be です."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-wo-hajime-0-ok","point_id":"n2-wo-hajime","prompt":0,"text":"首相をはじめ、多くの有名人がイベントに来た。","label":"correct","error_type":null}
+{"id":"L-n2-wo-hajime-0-bad","point_id":"n2-wo-hajime","prompt":0,"text":"首相をはじめ、多くの有名人をイベントに来た。","label":"incorrect","error_type":"particle","note":"The subject 有名人 of 来た must take が, not を."}
+{"id":"L-n2-wo-hajime-1-ok","point_id":"n2-wo-hajime","prompt":1,"text":"ラーメンをはじめ、和食は外国でも人気だ。","label":"correct","error_type":null}
+{"id":"L-n2-wo-hajime-1-bad","point_id":"n2-wo-hajime","prompt":1,"text":"ラーメンをはじめ、和食を外国でも人気だ。","label":"incorrect","error_type":"particle","note":"The topic of 人気だ must take は or が, not を."}
+{"id":"L-n2-wo-hajime-2-ok","point_id":"n2-wo-hajime","prompt":2,"text":"祖母をはじめ、家族みんながこの番組を好きだ。","label":"correct","error_type":null}
+{"id":"L-n2-wo-hajime-2-bad","point_id":"n2-wo-hajime","prompt":2,"text":"祖母をはじめ、家族みんながこの番組を好きだだ。","label":"incorrect","error_type":"ungrammatical","note":"だ is doubled at the end of the sentence."}

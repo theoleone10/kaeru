@@ -1,0 +1,6 @@
+{"id":"L-n4-hazu-0-ok","point_id":"n4-hazu","prompt":0,"text":"友達はもうすぐ着くはずです。","label":"correct","error_type":null}
+{"id":"L-n4-hazu-0-bad","point_id":"n4-hazu","prompt":0,"text":"友達はもうすぐ着きますはずです。","label":"incorrect","error_type":"connection","note":"はず follows the plain form, not the ます form."}
+{"id":"L-n4-hazu-1-ok","point_id":"n4-hazu","prompt":1,"text":"日曜日だから、銀行は閉まっているはずです。","label":"correct","error_type":null}
+{"id":"L-n4-hazu-1-bad","point_id":"n4-hazu","prompt":1,"text":"日曜日だから、銀行は閉まっているのはずです。","label":"incorrect","error_type":"connection","note":"After a verb, はず attaches directly; no の."}
+{"id":"L-n4-hazu-2-ok","point_id":"n4-hazu","prompt":2,"text":"バスは十時に来るはずでした。","label":"correct","error_type":null}
+{"id":"L-n4-hazu-2-bad","point_id":"n4-hazu","prompt":2,"text":"バスは十時に来るはずでしたです。","label":"incorrect","error_type":"register","note":"でした cannot be followed by です."}

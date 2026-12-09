@@ -1,0 +1,6 @@
+{"id":"L-n1-to-kitara-0-ok","point_id":"n1-to-kitara","prompt":0,"text":"ルームメイトときたら、皿を全然洗わない。","label":"correct","error_type":null}
+{"id":"L-n1-to-kitara-0-bad","point_id":"n1-to-kitara","prompt":0,"text":"ルームメイトときたら、皿が全然洗わない。","label":"incorrect","error_type":"particle","note":"Object of 洗う takes を; が is wrong here."}
+{"id":"L-n1-to-kitara-1-ok","point_id":"n1-to-kitara","prompt":1,"text":"この路線ときたら、いつも遅れる。","label":"correct","error_type":null}
+{"id":"L-n1-to-kitara-1-bad","point_id":"n1-to-kitara","prompt":1,"text":"この路線だときたら、いつも遅れる。","label":"incorrect","error_type":"connection","note":"ときたら attaches directly to the noun, without だ."}
+{"id":"L-n1-to-kitara-2-ok","point_id":"n1-to-kitara","prompt":2,"text":"うちの犬ときたら、何でもかじる。","label":"correct","error_type":null}
+{"id":"L-n1-to-kitara-2-bad","point_id":"n1-to-kitara","prompt":2,"text":"うちの犬ときたら、何でもかじるる。","label":"incorrect","error_type":"ungrammatical","note":"かじる cannot take another る; broken ending."}

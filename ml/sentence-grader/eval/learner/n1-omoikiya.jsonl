@@ -1,0 +1,6 @@
+{"id":"L-n1-omoikiya-0-ok","point_id":"n1-omoikiya","prompt":0,"text":"空いていると思いきや、店は満員だった。","label":"correct","error_type":null}
+{"id":"L-n1-omoikiya-0-bad","point_id":"n1-omoikiya","prompt":0,"text":"空いていると思いきや、店は空いていた。","label":"incorrect","error_type":"meaning","note":"と思いきや needs an unexpected result, not the expected one."}
+{"id":"L-n1-omoikiya-1-ok","point_id":"n1-omoikiya","prompt":1,"text":"彼女は遅れると思いきや、一番に着いた。","label":"correct","error_type":null}
+{"id":"L-n1-omoikiya-1-bad","point_id":"n1-omoikiya","prompt":1,"text":"彼女は遅れると思いきや、一番を着いた。","label":"incorrect","error_type":"particle","note":"着く takes に; 一番に着いた."}
+{"id":"L-n1-omoikiya-2-ok","point_id":"n1-omoikiya","prompt":2,"text":"財布を落としたと思いきや、かばんの底にあった。","label":"correct","error_type":null}
+{"id":"L-n1-omoikiya-2-bad","point_id":"n1-omoikiya","prompt":2,"text":"財布を落としただと思いきや、かばんの底にあった。","label":"incorrect","error_type":"connection","note":"Plain past attaches directly to と思いきや, no だ."}

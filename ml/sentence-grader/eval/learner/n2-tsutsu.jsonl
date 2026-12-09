@@ -1,0 +1,6 @@
+{"id":"L-n2-tsutsu-0-ok","point_id":"n2-tsutsu","prompt":0,"text":"勉強すべきだと知りつつ、動画を見続けた。","label":"correct","error_type":null}
+{"id":"L-n2-tsutsu-0-bad","point_id":"n2-tsutsu","prompt":0,"text":"勉強すべきだと知るつつ、動画を見続けた。","label":"incorrect","error_type":"connection","note":"つつ attaches to the verb stem 知り, not 知る."}
+{"id":"L-n2-tsutsu-1-ok","point_id":"n2-tsutsu","prompt":1,"text":"夕日を楽しみつつ、浜辺を歩いた。","label":"correct","error_type":null}
+{"id":"L-n2-tsutsu-1-bad","point_id":"n2-tsutsu","prompt":1,"text":"夕日が楽しみつつ、浜辺を歩いた。","label":"incorrect","error_type":"particle","note":"Object of 楽しむ needs を, not が."}
+{"id":"L-n2-tsutsu-2-ok","point_id":"n2-tsutsu","prompt":2,"text":"ダイエットに悪いと知りつつ、ケーキを食べた。","label":"correct","error_type":null}
+{"id":"L-n2-tsutsu-2-bad","point_id":"n2-tsutsu","prompt":2,"text":"ダイエットに悪いと知りつつ、ケーキを食べるた。","label":"incorrect","error_type":"ungrammatical","note":"食べるた is a broken past; should be 食べた."}

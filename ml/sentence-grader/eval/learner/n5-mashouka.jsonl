@@ -1,0 +1,6 @@
+{"id":"L-n5-mashouka-0-ok","point_id":"n5-mashouka","prompt":0,"text":"かばんを持ちましょうか。","label":"correct","error_type":null}
+{"id":"L-n5-mashouka-0-bad","point_id":"n5-mashouka","prompt":0,"text":"かばんに持ちましょうか。","label":"incorrect","error_type":"particle","note":"The object being carried takes を, not に."}
+{"id":"L-n5-mashouka-1-ok","point_id":"n5-mashouka","prompt":1,"text":"窓を少し開けましょうか。","label":"correct","error_type":null}
+{"id":"L-n5-mashouka-1-bad","point_id":"n5-mashouka","prompt":1,"text":"窓を少し開けるましょうか。","label":"incorrect","error_type":"connection","note":"ましょうか attaches to the stem 開け, not the dictionary form."}
+{"id":"L-n5-mashouka-2-ok","point_id":"n5-mashouka","prompt":2,"text":"何時に待ち合わせましょうか。","label":"correct","error_type":null}
+{"id":"L-n5-mashouka-2-bad","point_id":"n5-mashouka","prompt":2,"text":"何時に待ち合わせましょうかです。","label":"incorrect","error_type":"connection","note":"Stacking です after the question ending ましょうか is wrong."}

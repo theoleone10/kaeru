@@ -1,0 +1,6 @@
+{"id":"L-n4-sou-hearsay-0-ok","point_id":"n4-sou-hearsay","prompt":0,"text":"天気予報によると、明日は晴れるそうです。","label":"correct","error_type":null}
+{"id":"L-n4-sou-hearsay-0-bad","point_id":"n4-sou-hearsay","prompt":0,"text":"天気予報によると、明日は晴れますそうです。","label":"incorrect","error_type":"connection","note":"Hearsay そうです follows the plain form, not the ます form."}
+{"id":"L-n4-sou-hearsay-1-ok","point_id":"n4-sou-hearsay","prompt":1,"text":"同僚が来月結婚するそうです。","label":"correct","error_type":null}
+{"id":"L-n4-sou-hearsay-1-bad","point_id":"n4-sou-hearsay","prompt":1,"text":"同僚が来月結婚するだそうです。","label":"incorrect","error_type":"connection","note":"だ is only used with nouns and な-adjectives before そうです."}
+{"id":"L-n4-sou-hearsay-2-ok","point_id":"n4-sou-hearsay","prompt":2,"text":"昨日の夜、大きな地震があったそうです。","label":"correct","error_type":null}
+{"id":"L-n4-sou-hearsay-2-bad","point_id":"n4-sou-hearsay","prompt":2,"text":"昨日の夜、大きな地震があるそうです。","label":"incorrect","error_type":"meaning","note":"Yesterday's event needs the past inside: あったそうです."}

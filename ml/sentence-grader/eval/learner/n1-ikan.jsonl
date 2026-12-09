@@ -1,0 +1,6 @@
+{"id":"L-n1-ikan-0-ok","point_id":"n1-ikan","prompt":0,"text":"天候いかんでは、ツアーは中止になることがある。","label":"correct","error_type":null}
+{"id":"L-n1-ikan-0-bad","point_id":"n1-ikan","prompt":0,"text":"天候だいかんでは、ツアーは中止になることがある。","label":"incorrect","error_type":"connection","note":"いかんで attaches directly to the noun, without だ."}
+{"id":"L-n1-ikan-1-ok","point_id":"n1-ikan","prompt":1,"text":"年齢のいかんにかかわらず、どなたでも応募できます。","label":"correct","error_type":null}
+{"id":"L-n1-ikan-1-bad","point_id":"n1-ikan","prompt":1,"text":"年齢のいかんによって、どなたでも応募できます。","label":"incorrect","error_type":"lookalike","note":"いかんによって means depending on; regardless of needs にかかわらず."}
+{"id":"L-n1-ikan-2-ok","point_id":"n1-ikan","prompt":2,"text":"成果いかんで、給料が変わります。","label":"correct","error_type":null}
+{"id":"L-n1-ikan-2-bad","point_id":"n1-ikan","prompt":2,"text":"成果いかんで、給料を変わります。","label":"incorrect","error_type":"particle","note":"変わる is intransitive; the subject takes が, not を."}

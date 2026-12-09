@@ -1,0 +1,6 @@
+{"id":"L-n2-de-arou-0-ok","point_id":"n2-de-arou","prompt":0,"text":"将来、ロボットの仕事は増えるであろう。","label":"correct","error_type":null}
+{"id":"L-n2-de-arou-0-bad","point_id":"n2-de-arou","prompt":0,"text":"将来、ロボットの仕事は増えるだであろう。","label":"incorrect","error_type":"connection","note":"だ cannot be placed before であろう."}
+{"id":"L-n2-de-arou-1-ok","point_id":"n2-de-arou","prompt":1,"text":"新しい駅ができると、町を訪れる人が多くなるであろう。","label":"correct","error_type":null}
+{"id":"L-n2-de-arou-1-bad","point_id":"n2-de-arou","prompt":1,"text":"新しい駅ができると、町を訪れる人に多くなるであろう。","label":"incorrect","error_type":"particle","note":"The subject of 多くなる must be marked with が, not に."}
+{"id":"L-n2-de-arou-2-ok","point_id":"n2-de-arou","prompt":2,"text":"気候変動は今世紀最大の問題であろう。","label":"correct","error_type":null}
+{"id":"L-n2-de-arou-2-bad","point_id":"n2-de-arou","prompt":2,"text":"気候変動は今世紀最大の問題のであろう。","label":"incorrect","error_type":"connection","note":"A noun cannot be linked to であろう with の; plain 問題であろう is needed."}

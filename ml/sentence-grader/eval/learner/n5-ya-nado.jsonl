@@ -1,0 +1,6 @@
+{"id":"L-n5-ya-nado-0-ok","point_id":"n5-ya-nado","prompt":0,"text":"冷蔵庫にりんごやチーズがあります。","label":"correct","error_type":null}
+{"id":"L-n5-ya-nado-0-bad","point_id":"n5-ya-nado","prompt":0,"text":"冷蔵庫にりんごやチーズがいます。","label":"incorrect","error_type":"meaning","note":"Food is inanimate; use あります."}
+{"id":"L-n5-ya-nado-1-ok","point_id":"n5-ya-nado","prompt":1,"text":"休みの日は掃除や洗濯をします。","label":"correct","error_type":null}
+{"id":"L-n5-ya-nado-1-bad","point_id":"n5-ya-nado","prompt":1,"text":"休みの日は掃除をしや洗濯をします。","label":"incorrect","error_type":"ungrammatical","note":"や joins nouns only, not verbs."}
+{"id":"L-n5-ya-nado-2-ok","point_id":"n5-ya-nado","prompt":2,"text":"夏は北海道や沖縄に行きたいです。","label":"correct","error_type":null}
+{"id":"L-n5-ya-nado-2-bad","point_id":"n5-ya-nado","prompt":2,"text":"夏は北海道や沖縄を行きたいです。","label":"incorrect","error_type":"particle","note":"The destination of 行く takes に, not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-counters-0-ok","point_id":"n5-counters","prompt":0,"text":"みかんを四つください。","label":"correct","error_type":null}
+{"id":"L-n5-counters-0-bad","point_id":"n5-counters","prompt":0,"text":"みかんを四人ください。","label":"incorrect","error_type":"meaning","note":"人 counts people; fruit take つ."}
+{"id":"L-n5-counters-1-ok","point_id":"n5-counters","prompt":1,"text":"クラスに学生が二十人います。","label":"correct","error_type":null}
+{"id":"L-n5-counters-1-bad","point_id":"n5-counters","prompt":1,"text":"クラスに学生が二十人あります。","label":"incorrect","error_type":"meaning","note":"People take います, not あります."}
+{"id":"L-n5-counters-2-ok","point_id":"n5-counters","prompt":2,"text":"本を三冊買いました。","label":"correct","error_type":null}
+{"id":"L-n5-counters-2-bad","point_id":"n5-counters","prompt":2,"text":"本を三冊買いますでした。","label":"incorrect","error_type":"ungrammatical","note":"ますでした is invalid; use 買いました."}

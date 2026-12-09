@@ -1,0 +1,6 @@
+{"id":"L-n1-kirai-ga-aru-0-ok","point_id":"n1-kirai-ga-aru","prompt":0,"text":"うちの上司は人の話を聞かずに決めるきらいがある。","label":"correct","error_type":null}
+{"id":"L-n1-kirai-ga-aru-0-bad","point_id":"n1-kirai-ga-aru","prompt":0,"text":"うちの上司は人の話を聞かずに決めるのきらいがある。","label":"incorrect","error_type":"connection","note":"Verb attaches directly to きらいがある, no の."}
+{"id":"L-n1-kirai-ga-aru-1-ok","point_id":"n1-kirai-ga-aru","prompt":1,"text":"今の人は、携帯に頼りすぎるきらいがある。","label":"correct","error_type":null}
+{"id":"L-n1-kirai-ga-aru-1-bad","point_id":"n1-kirai-ga-aru","prompt":1,"text":"今の人は、携帯を頼りすぎるきらいがある。","label":"incorrect","error_type":"particle","note":"頼る takes に, not を."}
+{"id":"L-n1-kirai-ga-aru-2-ok","point_id":"n1-kirai-ga-aru","prompt":2,"text":"友人は、何でも後回しにするきらいがある。","label":"correct","error_type":null}
+{"id":"L-n1-kirai-ga-aru-2-bad","point_id":"n1-kirai-ga-aru","prompt":2,"text":"友人は、何でも後回しにするきらいがあるです。","label":"incorrect","error_type":"ungrammatical","note":"ある cannot take です directly in this plain style."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-ga-subject-0-ok","point_id":"n5-ga-subject","prompt":0,"text":"雨がたくさん降っています。","label":"correct","error_type":null}
+{"id":"L-n5-ga-subject-0-bad","point_id":"n5-ga-subject","prompt":0,"text":"雨がたくさん降ています。","label":"incorrect","error_type":"ungrammatical","note":"Broken て-form; it should be 降っています."}
+{"id":"L-n5-ga-subject-1-ok","point_id":"n5-ga-subject","prompt":1,"text":"私がはらいます。","label":"correct","error_type":null}
+{"id":"L-n5-ga-subject-1-bad","point_id":"n5-ga-subject","prompt":1,"text":"私がはらいいます。","label":"incorrect","error_type":"ungrammatical","note":"Broken masu form: はらいます, not はらいいます."}
+{"id":"L-n5-ga-subject-2-ok","point_id":"n5-ga-subject","prompt":2,"text":"うさぎは耳が長いです。","label":"correct","error_type":null}
+{"id":"L-n5-ga-subject-2-bad","point_id":"n5-ga-subject","prompt":2,"text":"うさぎは耳が長いなです。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective cannot take な before です."}

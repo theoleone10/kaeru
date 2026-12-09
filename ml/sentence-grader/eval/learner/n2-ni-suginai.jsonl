@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-suginai-0-ok","point_id":"n2-ni-suginai","prompt":0,"text":"それはただの噂に過ぎない。","label":"correct","error_type":null}
+{"id":"L-n2-ni-suginai-0-bad","point_id":"n2-ni-suginai","prompt":0,"text":"それはただの噂だに過ぎない。","label":"incorrect","error_type":"connection","note":"A noun takes に過ぎない directly; だ cannot be inserted."}
+{"id":"L-n2-ni-suginai-1-ok","point_id":"n2-ni-suginai","prompt":1,"text":"私はアルバイトに過ぎないので、決められません。","label":"correct","error_type":null}
+{"id":"L-n2-ni-suginai-1-bad","point_id":"n2-ni-suginai","prompt":1,"text":"私はアルバイトに過ぎないので、決められるません。","label":"incorrect","error_type":"ungrammatical","note":"決められません cannot be written 決められるません."}
+{"id":"L-n2-ni-suginai-2-ok","point_id":"n2-ni-suginai","prompt":2,"text":"その計画は、今はまだ案に過ぎない。","label":"correct","error_type":null}
+{"id":"L-n2-ni-suginai-2-bad","point_id":"n2-ni-suginai","prompt":2,"text":"その計画を、今はまだ案に過ぎない。","label":"incorrect","error_type":"particle","note":"The topic of a に過ぎない sentence needs は, not を."}

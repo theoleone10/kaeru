@@ -1,0 +1,6 @@
+{"id":"L-n5-de-means-0-ok","point_id":"n5-de-means","prompt":0,"text":"電車で会社へ行きます。","label":"correct","error_type":null}
+{"id":"L-n5-de-means-0-bad","point_id":"n5-de-means","prompt":0,"text":"電車で会社を行きます。","label":"incorrect","error_type":"particle","note":"The destination of 行く takes へ or に, not を."}
+{"id":"L-n5-de-means-1-ok","point_id":"n5-de-means","prompt":1,"text":"フォークで食べます。","label":"correct","error_type":null}
+{"id":"L-n5-de-means-1-bad","point_id":"n5-de-means","prompt":1,"text":"フォークでが食べます。","label":"incorrect","error_type":"ungrammatical","note":"でが is invalid; the tool is just marked with で."}
+{"id":"L-n5-de-means-2-ok","point_id":"n5-de-means","prompt":2,"text":"英語で手紙を書きました。","label":"correct","error_type":null}
+{"id":"L-n5-de-means-2-bad","point_id":"n5-de-means","prompt":2,"text":"英語で手紙を書くました。","label":"incorrect","error_type":"connection","note":"ました attaches to the stem 書き, not 書く."}

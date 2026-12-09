@@ -1,0 +1,6 @@
+{"id":"L-n2-mai-0-ok","point_id":"n2-mai","prompt":0,"text":"あの店ではもう食べまい。","label":"correct","error_type":null}
+{"id":"L-n2-mai-0-bad","point_id":"n2-mai","prompt":0,"text":"あの店ではもう食べないまい。","label":"incorrect","error_type":"connection","note":"まい attaches to the dictionary form or ます-stem, never to ない."}
+{"id":"L-n2-mai-1-ok","point_id":"n2-mai","prompt":1,"text":"彼は考えを変えるまい。","label":"correct","error_type":null}
+{"id":"L-n2-mai-1-bad","point_id":"n2-mai","prompt":1,"text":"彼は考えを変わるまい。","label":"incorrect","error_type":"ungrammatical","note":"変わる is intransitive and cannot take a を object; 変える is needed."}
+{"id":"L-n2-mai-2-ok","point_id":"n2-mai","prompt":2,"text":"笑うまいとしたが、笑ってしまった。","label":"correct","error_type":null}
+{"id":"L-n2-mai-2-bad","point_id":"n2-mai","prompt":2,"text":"笑おうまいとしたが、笑ってしまった。","label":"incorrect","error_type":"connection","note":"まい cannot follow the volitional form 笑おう; it needs 笑う or 笑い."}

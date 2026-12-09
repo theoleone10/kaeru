@@ -1,0 +1,6 @@
+{"id":"L-n4-kamo-shirenai-0-ok","point_id":"n4-kamo-shirenai","prompt":0,"text":"週末は雨になるかもしれません。","label":"correct","error_type":null}
+{"id":"L-n4-kamo-shirenai-0-bad","point_id":"n4-kamo-shirenai","prompt":0,"text":"週末は雨になりますかもしれません。","label":"incorrect","error_type":"connection","note":"かもしれません attaches to the plain form, not the ます form."}
+{"id":"L-n4-kamo-shirenai-1-ok","point_id":"n4-kamo-shirenai","prompt":1,"text":"ちょっと遅れるかもしれません。","label":"correct","error_type":null}
+{"id":"L-n4-kamo-shirenai-1-bad","point_id":"n4-kamo-shirenai","prompt":1,"text":"ちょっと遅れるかもしれないません。","label":"incorrect","error_type":"ungrammatical","note":"Mixes ない and ません; should be かもしれません."}
+{"id":"L-n4-kamo-shirenai-2-ok","point_id":"n4-kamo-shirenai","prompt":2,"text":"熱があるので、風邪かもしれません。","label":"correct","error_type":null}
+{"id":"L-n4-kamo-shirenai-2-bad","point_id":"n4-kamo-shirenai","prompt":2,"text":"熱があるので、風邪だかもしれません。","label":"incorrect","error_type":"connection","note":"Noun + かもしれません takes no だ."}

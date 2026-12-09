@@ -1,0 +1,6 @@
+{"id":"L-n5-kara-made-0-ok","point_id":"n5-kara-made","prompt":0,"text":"店は十時から八時までです。","label":"correct","error_type":null}
+{"id":"L-n5-kara-made-0-bad","point_id":"n5-kara-made","prompt":0,"text":"店は十時に八時までです。","label":"incorrect","error_type":"lookalike","note":"A starting time takes から, not に."}
+{"id":"L-n5-kara-made-1-ok","point_id":"n5-kara-made","prompt":1,"text":"うちから駅まで歩きます。","label":"correct","error_type":null}
+{"id":"L-n5-kara-made-1-bad","point_id":"n5-kara-made","prompt":1,"text":"うちから駅までに歩きます。","label":"incorrect","error_type":"lookalike","note":"までに means by a deadline; まで alone gives the endpoint."}
+{"id":"L-n5-kara-made-2-ok","point_id":"n5-kara-made","prompt":2,"text":"昨日は十時まで勉強しました。","label":"correct","error_type":null}
+{"id":"L-n5-kara-made-2-bad","point_id":"n5-kara-made","prompt":2,"text":"昨日は十時まで勉強がしました。","label":"incorrect","error_type":"particle","note":"勉強する takes を, not が."}

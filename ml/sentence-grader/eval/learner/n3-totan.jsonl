@@ -1,0 +1,6 @@
+{"id":"L-n3-totan-0-ok","point_id":"n3-totan","prompt":0,"text":"座ったとたん、電話が鳴った。","label":"correct","error_type":null}
+{"id":"L-n3-totan-0-bad","point_id":"n3-totan","prompt":0,"text":"座るとたん、電話が鳴った。","label":"incorrect","error_type":"connection","note":"とたん needs the past form: 座ったとたん."}
+{"id":"L-n3-totan-1-ok","point_id":"n3-totan","prompt":1,"text":"カレーのにおいをかいだとたん、お腹がすいた。","label":"correct","error_type":null}
+{"id":"L-n3-totan-1-bad","point_id":"n3-totan","prompt":1,"text":"カレーのにおいがかいだとたん、お腹がすいた。","label":"incorrect","error_type":"particle","note":"Object of かぐ needs を, not が."}
+{"id":"L-n3-totan-2-ok","point_id":"n3-totan","prompt":2,"text":"母が出ていったとたん、子どもが泣き出した。","label":"correct","error_type":null}
+{"id":"L-n3-totan-2-bad","point_id":"n3-totan","prompt":2,"text":"母が出ていったとたん、子どもが泣き出しだ。","label":"incorrect","error_type":"ungrammatical","note":"泣き出しだ is a broken past form; should be 泣き出した."}
