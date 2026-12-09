@@ -4,7 +4,6 @@ import { router } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle } from 'react-native-svg';
 import { mix } from '@/components/FormControls';
 import { Icon } from '@/components/Icon';
@@ -55,7 +54,6 @@ function TimerRing({ fraction, color, children }: { fraction: number; color: str
 /** The timer: pick an activity, one big start / stop button, and the time on the clock. */
 export default function Timer() {
   const db = useSQLiteContext();
-  const insets = useSafeAreaInsets();
   const { colors, isDark, settings } = useApp();
   const { activities, entries, running, activityById, start, stop, refresh } = useTime();
   const now = useNow(running ? 1000 : 30_000);
@@ -123,7 +121,7 @@ export default function Timer() {
   const outline = (c: string) => mix(c, colors.background, isDark ? 0.55 : 0.6);
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: insets.top + spacing.lg }]}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: spacing.lg }]}>
       <View style={styles.header}>
         <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
           Timer
