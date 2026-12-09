@@ -140,7 +140,7 @@ export default function Decks() {
   const cc = countColors(colors);
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: spacing.lg }]}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: spacing.lg }]}>
       <View style={styles.header}>
         <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
           Flashcards
