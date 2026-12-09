@@ -40,3 +40,9 @@ export function timeGoalDays(entries: TimeEntry[], goalMs: number, now: number, 
     .filter((d) => d.total >= goalMs)
     .map((d) => dayKey(d.dayStart));
 }
+
+/** Today's dayKey if a daily goal was met for data loaded on `now`'s local day. */
+export function goalMetDayKeys(loadedDay: string | null, now: number, goalMet: boolean): string[] {
+  const today = dayKey(now);
+  return goalMet && loadedDay === today ? [today] : [];
+}
