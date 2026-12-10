@@ -1,59 +1,38 @@
 import { router } from 'expo-router';
-import type { ReactNode } from 'react';
-import { Pressable, StyleSheet, Switch, View } from 'react-native';
+import { useState, type ReactNode } from 'react';
+import { Pressable, StyleSheet, View } from 'react-native';
 import { getPoint } from '../content/loader';
+import { parseMistake, splitExplanation, splitStructure } from '../content/lessonLayout';
 import type { GrammarPoint } from '../content/types';
 import { useApp } from '../state/AppProvider';
 import { stationOf } from '../content/units';
 import { radius, spacing } from '../theme/colors';
 import { ExampleSentence } from './Furigana';
 import { Icon } from './Icon';
-import { RichText, Section, T } from './ui';
+import { RichText, T } from './ui';
 
-function Bullets({ items }: { items: string[] }) {
+/** How many examples show before "Show more". */
+const EXAMPLES_SHOWN = 3;
+
+/** A quiet small-caps label over a section; sections are told apart by space and rules, not boxes. */
+function Label({ children }: { children: string }) {
   const { colors } = useApp();
   return (
-    <View style={{ gap: spacing.sm }}>
-      {items.map((item, i) => (
-        <View key={i} style={{ flexDirection: 'row', gap: spacing.sm }}>
-          <T variant="body" color={colors.textFaint} jp={false}>
-            •
-          </T>
-          <T variant="body" style={{ flex: 1 }}>
-            {item}
-          </T>
-        </View>
-      ))}
-    </View>
-  );
-}
-
-function PointLink({ id, note }: { id: string; note?: string }) {
-  const { colors } = useApp();
-  const p = getPoint(id);
-  if (!p) return null;
-  return (
-    <Pressable onPress={() => router.push(`/grammar/${id}`)} accessibilityRole="link" style={({ pressed }) => [styles.link, { borderTopColor: colors.border, opacity: pressed ? 0.6 : 1 }]}>
-      <View style={{ flex: 1, gap: 2 }}>
-        <T variant="body" color={colors.accentInk} style={{ fontSize: 17, fontWeight: '700' }}>
-          {p.title}
-        </T>
-        <T variant="small">{note ?? p.meaning}</T>
-      </View>
-      <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.6} />
-    </Pressable>
+    <T variant="small" color={colors.textMuted} jp={false} style={{ fontWeight: '800', letterSpacing: 0.8, marginBottom: spacing.xs }}>
+      {children.toUpperCase()}
+    </T>
   );
 }
 
 const KANA_ONLY = /^[〜～ぁ-ゟ゠-ヿ一-鿿・ー…]+$/;
 
-/** The structure lines as chips: slots on soft chips, the grammar itself on a filled indigo chip. */
-function Structure({ point }: { point: GrammarPoint }) {
+/** Formula lines as chips: slots on soft chips, the grammar itself on a filled indigo chip. */
+function Formula({ point, lines }: { point: GrammarPoint; lines: string[] }) {
   const { colors } = useApp();
   const title = point.title.replace(/[〜～]/g, '');
   return (
     <View style={{ gap: spacing.sm }}>
-      {point.structure.map((line, i) => {
+      {lines.map((line, i) => {
         const parts = line.split(/\s+\+\s+/);
         return (
           <View key={i} style={styles.structureRow}>
@@ -84,30 +63,162 @@ function Structure({ point }: { point: GrammarPoint }) {
   );
 }
 
+/** "Polite: 〜たいです" structure lines as a two-column table. */
+function Forms({ rows }: { rows: { label: string; form: string }[] }) {
+  const { colors } = useApp();
+  return (
+    <View style={{ borderTopWidth: StyleSheet.hairlineWidth * 2, borderTopColor: colors.border }}>
+      {rows.map((r, i) => (
+        <View key={i} style={[styles.formRow, { borderBottomColor: colors.border }]}>
+          <T variant="small" style={{ flex: 2, fontSize: 14 }}>
+            {r.label}
+          </T>
+          <T variant="body" style={{ flex: 3, fontSize: 17, fontWeight: '700' }}>
+            {r.form}
+          </T>
+        </View>
+      ))}
+    </View>
+  );
+}
+
+/** A text button in the accent colour (Show more, related points). */
+function TextLink({ label, onPress, role = 'button' }: { label: string; onPress: () => void; role?: 'button' | 'link' }) {
+  const { colors } = useApp();
+  return (
+    <Pressable onPress={onPress} accessibilityRole={role} hitSlop={6} style={({ pressed }) => [styles.textLink, { opacity: pressed ? 0.6 : 1 }]}>
+      <T variant="body" color={colors.accentInk} style={{ fontSize: 15, fontWeight: '700' }}>
+        {label}
+      </T>
+    </Pressable>
+  );
+}
+
+function Mistakes({ lines }: { lines: string[] }) {
+  const { colors } = useApp();
+  return (
+    <View>
+      {lines.map((line, i) => {
+        const m = parseMistake(line);
+        return (
+          <View key={i} style={[styles.row, i < lines.length - 1 && { borderBottomWidth: StyleSheet.hairlineWidth * 2, borderBottomColor: colors.border }]}>
+            {m.bad ? (
+              <View style={styles.pair} accessible accessibilityLabel={`Wrong: ${m.bad}.${m.good ? ` Right: ${m.good}.` : ''}`}>
+                <T variant="body" color={colors.wrongText} style={{ fontSize: 17, fontWeight: '700', textDecorationLine: 'line-through' }}>
+                  {m.bad}
+                </T>
+                {m.good ? (
+                  <>
+                    <Icon name="arrowRight" size={16} color={colors.textFaint} strokeWidth={2.6} />
+                    <T variant="body" color={colors.correctText} style={{ fontSize: 17, fontWeight: '700' }}>
+                      {m.good}
+                    </T>
+                  </>
+                ) : null}
+              </View>
+            ) : null}
+            {m.note ? (
+              <T variant={m.bad ? 'small' : 'body'} style={m.bad ? undefined : { fontSize: 15, lineHeight: 22 }}>
+                {m.note}
+              </T>
+            ) : null}
+          </View>
+        );
+      })}
+    </View>
+  );
+}
+
+/** Extra explanation, nuances and comparisons, folded away until asked for. */
+function GoodToKnow({ more, nuances, comparisons }: { more: string[]; nuances: string[]; comparisons: { id: string; note: string }[] }) {
+  const { colors } = useApp();
+  const [open, setOpen] = useState(false);
+  const count = more.length + nuances.length + comparisons.length;
+  if (count === 0) return null;
+  const rule = { borderColor: colors.border };
+  return (
+    <View style={[styles.fold, rule]}>
+      <Pressable
+        onPress={() => setOpen((o) => !o)}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: open }}
+        style={({ pressed }) => [styles.foldHead, { opacity: pressed ? 0.6 : 1 }]}
+      >
+        <T variant="body" style={{ flex: 1, fontWeight: '700' }} jp={false}>
+          Good to know{' '}
+          <T variant="body" color={colors.textFaint} jp={false}>
+            {`· ${count} ${count === 1 ? 'note' : 'notes'}`}
+          </T>
+        </T>
+        <View style={{ transform: [{ rotate: open ? '180deg' : '0deg' }] }}>
+          <Icon name="chevronDown" size={18} color={colors.textFaint} strokeWidth={2.6} />
+        </View>
+      </Pressable>
+      {open && (
+        <View style={{ gap: spacing.md, paddingBottom: spacing.md }}>
+          {more.length > 0 && <RichText text={more.join('\n\n')} />}
+          {nuances.map((n, i) => (
+            <View key={i} style={{ flexDirection: 'row', gap: spacing.sm }}>
+              <T variant="body" color={colors.textFaint} jp={false}>
+                •
+              </T>
+              <T variant="body" style={{ flex: 1, fontSize: 15, lineHeight: 22 }}>
+                {n}
+              </T>
+            </View>
+          ))}
+          {comparisons.map((c) => {
+            const p = getPoint(c.id);
+            if (!p) return null;
+            return (
+              <Pressable key={c.id} onPress={() => router.push(`/grammar/${c.id}`)} accessibilityRole="link" style={({ pressed }) => [styles.compare, { opacity: pressed ? 0.6 : 1 }]}>
+                <View style={{ flex: 1, gap: 2 }}>
+                  <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }}>
+                    {`vs. ${p.title}`}
+                  </T>
+                  <T variant="small">{c.note}</T>
+                </View>
+                <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.6} />
+              </Pressable>
+            );
+          })}
+        </View>
+      )}
+    </View>
+  );
+}
+
+/** The furigana switch as a small pill, for a screen's top bar. */
 export function FuriganaToggle() {
   const { settings, updateSettings, colors } = useApp();
+  const on = settings.furigana;
   return (
-    <View style={styles.toggle}>
-      <T variant="small" style={{ fontWeight: '700' }}>
-        Furigana
+    <Pressable
+      onPress={() => updateSettings({ furigana: !on })}
+      accessibilityRole="switch"
+      accessibilityState={{ checked: on }}
+      accessibilityLabel="Show furigana"
+      hitSlop={6}
+      style={({ pressed }) => [
+        styles.furi,
+        { borderColor: on ? colors.accentInk : colors.border, backgroundColor: on ? colors.accentSoft : 'transparent', opacity: pressed ? 0.7 : 1 },
+      ]}
+    >
+      <T variant="small" color={on ? colors.accentInk : colors.textMuted} style={{ fontWeight: '700' }}>
+        ふりがな
       </T>
-      <Switch
-        value={settings.furigana}
-        onValueChange={(v) => updateSettings({ furigana: v })}
-        trackColor={{ true: colors.accent, false: colors.border }}
-        thumbColor="#FFFFFF"
-        accessibilityLabel="Show furigana"
-      />
-    </View>
+    </Pressable>
   );
 }
 
 /**
  * Full lesson content for a grammar point (used by lessons and the grammar detail screen).
+ * One flat column: the rule, examples, mistakes, then extra notes folded away.
  * `kicker` picks the small line over the title; `afterHeader` goes between the title and the lesson (the grammar page's progress).
  */
 export function LessonContent({ point, kicker = 'station', afterHeader }: { point: GrammarPoint; kicker?: 'station' | 'new'; afterHeader?: ReactNode }) {
   const { colors, lines } = useApp();
+  const [allExamples, setAllExamples] = useState(false);
   const station = stationOf(point.id);
   const line = lines[point.level] ?? lines.N5;
   const label = [
@@ -118,65 +229,65 @@ export function LessonContent({ point, kicker = 'station', afterHeader }: { poin
   ]
     .filter(Boolean)
     .join(' · ');
+  const { formula, forms } = splitStructure(point.structure);
+  const { lead, more } = splitExplanation(point.explanation);
+  const hidden = point.examples.length - EXAMPLES_SHOWN;
+  const examples = allExamples || hidden <= 0 ? point.examples : point.examples.slice(0, EXAMPLES_SHOWN);
+  const related = point.related_ids.map(getPoint).filter((p): p is GrammarPoint => !!p);
+
   return (
-    <View style={{ gap: 22 }}>
-      <View style={{ gap: spacing.xs }}>
+    <View style={{ gap: 28 }}>
+      <View style={{ gap: 2 }}>
         <T variant="small" color={line.ink} style={{ fontWeight: '700' }} jp={false}>
           {label}
         </T>
-        <T variant="title" style={{ fontSize: 40, lineHeight: 50 }}>
+        <T variant="title" style={{ fontSize: 36, lineHeight: 46 }}>
           {point.title}
         </T>
-        <T variant="muted" style={{ fontSize: 17, lineHeight: 24 }}>
+        <T variant="muted" style={{ fontSize: 18, lineHeight: 24, fontWeight: '700' }}>
           {point.meaning}
         </T>
       </View>
 
       {afterHeader}
 
-      <Structure point={point} />
+      <View style={{ gap: 14 }}>
+        <Formula point={point} lines={formula} />
+        {lead ? <RichText text={lead} /> : null}
+        {forms.length > 0 && <Forms rows={forms} />}
+      </View>
 
-      <Section label="How it works">
-        <RichText text={point.explanation} />
-      </Section>
-
-      {point.nuances.length > 0 && (
-        <Section label="Nuance">
-          <Bullets items={point.nuances} />
-        </Section>
-      )}
-
-      {point.common_mistakes.length > 0 && (
-        <Section label="Common mistakes">
-          <Bullets items={point.common_mistakes} />
-        </Section>
-      )}
-
-      {point.comparisons && point.comparisons.length > 0 && (
-        <Section label="Compared with" style={{ gap: 4 }}>
-          {point.comparisons.map((c) => (
-            <PointLink key={c.id} id={c.id} note={c.note} />
-          ))}
-        </Section>
-      )}
-
-      <Section label="Examples" right={<FuriganaToggle />} style={{ gap: 4 }}>
-        {point.examples.map((ex) => (
-          <View key={ex.id} style={[styles.example, { borderTopColor: colors.border }]}>
+      <View>
+        <Label>Examples</Label>
+        {examples.map((ex, i) => (
+          <View key={ex.id} style={[styles.row, { borderBottomColor: colors.border }, i < examples.length - 1 || hidden > 0 ? styles.ruled : null]}>
             <ExampleSentence example={ex} size={20} />
             <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
               {ex.english}
             </T>
           </View>
         ))}
-      </Section>
+        {hidden > 0 && <TextLink label={allExamples ? 'Show fewer' : `Show ${hidden} more ${hidden === 1 ? 'example' : 'examples'}`} onPress={() => setAllExamples((a) => !a)} />}
+      </View>
 
-      {point.related_ids.length > 0 && (
-        <Section label="Related" style={{ gap: 4 }}>
-          {point.related_ids.map((id) => (
-            <PointLink key={id} id={id} />
+      {point.common_mistakes.length > 0 && (
+        <View>
+          <Label>Watch out</Label>
+          <Mistakes lines={point.common_mistakes} />
+        </View>
+      )}
+
+      <GoodToKnow more={more} nuances={point.nuances} comparisons={point.comparisons ?? []} />
+
+      {related.length > 0 && (
+        <View style={styles.related}>
+          <T variant="small" color={colors.textMuted} jp={false} style={{ fontWeight: '800', letterSpacing: 0.8 }}>
+            RELATED
+          </T>
+          {related.map((p) => (
+            <TextLink key={p.id} label={p.title} role="link" onPress={() => router.push(`/grammar/${p.id}`)} />
           ))}
-        </Section>
+        </View>
       )}
     </View>
   );
@@ -188,7 +299,14 @@ const styles = StyleSheet.create({
   // the outer row does the wrapping. maxWidth lets a very long chip wrap its own text instead.
   structurePart: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, maxWidth: '100%' },
   chip: { minHeight: 34, paddingHorizontal: 12, paddingVertical: 5, borderRadius: radius.sm, justifyContent: 'center', flexShrink: 1 },
-  example: { borderTopWidth: StyleSheet.hairlineWidth * 2, paddingVertical: 10, gap: 2 },
-  link: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingVertical: spacing.sm, minHeight: 52, borderTopWidth: StyleSheet.hairlineWidth * 2 },
-  toggle: { flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end', gap: spacing.sm },
+  formRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingVertical: 9, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  row: { paddingVertical: 10, gap: 2 },
+  ruled: { borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  pair: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.sm },
+  textLink: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
+  fold: { borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
+  foldHead: { flexDirection: 'row', alignItems: 'center', minHeight: 52, gap: spacing.sm },
+  compare: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 48 },
+  related: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.lg },
+  furi: { height: 34, paddingHorizontal: 12, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
 });
