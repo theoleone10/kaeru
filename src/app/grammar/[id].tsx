@@ -3,7 +3,8 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LessonContent } from '@/components/LessonContent';
+import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
+import { LessonFlow } from '@/components/LessonFlow';
 import { Mascot } from '@/components/Mascot';
 import { Button, Section, T } from '@/components/ui';
 import { getPoint } from '@/content/loader';
@@ -58,6 +59,9 @@ export default function GrammarDetail() {
   const point = getPoint(id);
   const card = cardsById.get(id);
   const [stats, setStats] = useState<PointStats | null>(null);
+  // A point not learned yet opens as its lesson (read, then quiz) rather than a page with a
+  // "learn" button. Decided once, so the lesson stays put when the quiz creates the card.
+  const [lessonMode, setLessonMode] = useState(() => !!point && !card);
 
   const now = useNow();
 
@@ -76,6 +80,8 @@ export default function GrammarDetail() {
       </View>
     );
   }
+
+  if (lessonMode) return <LessonFlow batch={[point]} closeIcon="chevronLeft" />;
 
   const addToReviews = async () => {
     await setSuspended(db, point.id, false);
@@ -97,7 +103,7 @@ export default function GrammarDetail() {
 
   return (
     <>
-      <Stack.Screen options={{ title: point.title }} />
+      <Stack.Screen options={{ title: point.title, headerRight: () => <FuriganaToggle /> }} />
       <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: insets.bottom + spacing.xxl }}>
         <LessonContent
           point={point}
@@ -155,7 +161,7 @@ export default function GrammarDetail() {
                   </Pressable>
                 </>
               ) : (
-                <Button label="Learn this now" onPress={() => router.push({ pathname: '/lessons', params: { id: point.id } })} />
+                <Button label="Learn this now" onPress={() => setLessonMode(true)} />
               )}
             </Section>
           }
