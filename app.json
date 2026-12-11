@@ -69,6 +69,23 @@
         {
           "iosUrlScheme": "com.googleusercontent.apps.547797680841-ulnhb3c7oqafesb9ugutftb34alu3vcq"
         }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "com.theoleone.kaeru.ExpoWidgetsTarget",
+          "groupIdentifier": "group.com.theoleone.kaeru",
+          "widgets": [
+            {
+              "name": "ReviewsDue",
+              "displayName": "Reviews due",
+              "description": "How many grammar reviews are waiting today.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "accessoryCircular", "accessoryRectangular", "accessoryInline"]
+              }
+            }
+          ]
+        }
       ]
     ],
     "scheme": "kaeru",
