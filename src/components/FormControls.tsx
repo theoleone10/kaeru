@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, TextInput, View, type StyleProp, type TextInputP
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useApp } from '../state/AppProvider';
 import { fontFor, spacing } from '../theme/colors';
+import { maxFontScale } from '../theme/textScale';
 import { Icon, type IconName } from './Icon';
 import { T } from './ui';
 import { useSidePadding } from '../theme/layout';
@@ -83,6 +84,7 @@ export function Input({ ref, style, big, onFocus, onBlur, ...props }: TextInputP
     <TextInput
       ref={ref}
       placeholderTextColor={colors.textFaint}
+      maxFontSizeMultiplier={maxFontScale(StyleSheet.flatten([styles.input, big && { fontSize: 18 }, style]).fontSize)}
       {...props}
       onFocus={(e) => {
         setFocused(true);

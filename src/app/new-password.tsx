@@ -5,6 +5,7 @@ import { useAuth } from '@/auth/AuthProvider';
 import { MIN_PASSWORD } from '@/auth/validation';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
+import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing, TAP } from '@/theme/colors';
 import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
@@ -37,6 +38,7 @@ export default function NewPassword() {
         value={password}
         onChangeText={setPassword}
         secureTextEntry
+        maxFontSizeMultiplier={maxFontScale(17)}
         autoFocus
         autoComplete="new-password"
         textContentType="newPassword"

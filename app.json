@@ -69,6 +69,23 @@
         {
           "iosUrlScheme": "com.googleusercontent.apps.547797680841-ulnhb3c7oqafesb9ugutftb34alu3vcq"
         }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "com.theoleone.kaeru.ExpoWidgetsTarget",
+          "groupIdentifier": "group.com.theoleone.kaeru",
+          "widgets": [
+            {
+              "name": "ReviewsDue",
+              "displayName": "Reviews due",
+              "description": "Your reviews, your streak and Kaeru, who cheers you on through the day.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium", "accessoryCircular", "accessoryRectangular", "accessoryInline"]
+              }
+            }
+          ]
+        }
       ]
     ],
     "scheme": "kaeru",

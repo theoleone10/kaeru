@@ -39,50 +39,43 @@ describe('nextReviewIn', () => {
 
 describe('pointProgress', () => {
   const now = at(10);
-  const stats = { reviews: 8, correct: 7 };
 
-  it('shows a point in review with the gap to Mastered', () => {
-    const p = pointProgress(card(), stats, now);
+  it('shows a point in review with its next review', () => {
+    const p = pointProgress(card(), now);
     expect(p.stage).toBe(2);
     expect(p.badge).toEqual({ label: 'Review', tone: 'green' });
     expect(p.head).toBe('Next review in 3 days');
-    expect(p.sub).toContain('9 days apart now');
-    expect(p.accuracy).toEqual({ pct: 88, correct: 7, reviews: 8 });
-    expect(p.recall).toBeGreaterThan(0);
   });
 
   it('marks a due point', () => {
-    const p = pointProgress(card({ due: now - HOUR }), stats, now);
+    const p = pointProgress(card({ due: now - HOUR }), now);
     expect(p.dueNow).toBe(true);
     expect(p.badge.label).toBe('Due now');
     expect(p.head).toBe('Ready to review');
   });
 
   it('marks a mastered point once reviews are three weeks apart', () => {
-    const p = pointProgress(card({ scheduled_days: 30, due: at(10) + 30 * DAY }), stats, now);
+    const p = pointProgress(card({ scheduled_days: 30, due: at(10) + 30 * DAY }), now);
     expect(p.stage).toBe(3);
     expect(p.badge.label).toBe('Mastered');
   });
 
   it('puts learning and relearning on the Learning stage', () => {
-    expect(pointProgress(card({ state: State.Learning }), stats, now).stage).toBe(1);
-    expect(pointProgress(card({ state: State.Relearning }), stats, now).stage).toBe(1);
+    expect(pointProgress(card({ state: State.Learning }), now).stage).toBe(1);
+    expect(pointProgress(card({ state: State.Relearning }), now).stage).toBe(1);
   });
 
   it('says a paused point is out of reviews, and a skipped one too', () => {
-    const paused = pointProgress(card({ suspended: 1, due: now - DAY }), stats, now);
+    const paused = pointProgress(card({ suspended: 1, due: now - DAY }), now);
     expect(paused.paused).toBe(true);
     expect(paused.dueNow).toBe(false);
     expect(paused.badge.label).toBe('Paused');
     expect(paused.head).toBe('Not in your reviews');
-    expect(pointProgress(card({ suspended: 1, learned_at: 0 }), stats, now).badge.label).toBe('Skipped');
+    expect(pointProgress(card({ suspended: 1, learned_at: 0 }), now).badge.label).toBe('Skipped');
   });
 
-  it('has no recall or accuracy before any review', () => {
-    const p = pointProgress(card({ state: State.New, last_review: null }), { reviews: 0, correct: 0 }, now);
-    expect(p.stage).toBe(0);
-    expect(p.recall).toBeNull();
-    expect(p.accuracy).toBeNull();
+  it('puts a point with no reviews on the New stage', () => {
+    expect(pointProgress(card({ state: State.New, last_review: null }), now).stage).toBe(0);
   });
 });
 

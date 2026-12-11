@@ -77,7 +77,7 @@ export default function KanaCourse() {
               style={({ pressed }) => [styles.lesson, { opacity: pressed ? 0.6 : 1 }]}
             >
               <View style={[styles.tile, tile, { borderWidth: isNext ? 2.5 : isPassed ? 0 : 2 }]}>
-                <T jp color={isPassed ? '#FFFFFF' : isNext ? colors.accentInk : colors.textFaint} style={{ fontSize: 20, lineHeight: 26, fontWeight: '800' }}>
+                <T jp color={isPassed ? '#FFFFFF' : isNext ? colors.accentInk : colors.textFaint} style={{ fontSize: 20, lineHeight: 26, fontWeight: '800' }} maxScale={1.2}>
                   {l.kana[0]?.kana}
                 </T>
               </View>
