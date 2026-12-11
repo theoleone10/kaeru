@@ -79,9 +79,9 @@
             {
               "name": "ReviewsDue",
               "displayName": "Reviews due",
-              "description": "How many grammar reviews are waiting today.",
+              "description": "Your reviews, your streak and Kaeru, who cheers you on through the day.",
               "ios": {
-                "supportedFamilies": ["systemSmall", "accessoryCircular", "accessoryRectangular", "accessoryInline"]
+                "supportedFamilies": ["systemSmall", "systemMedium", "accessoryCircular", "accessoryRectangular", "accessoryInline"]
               }
             }
           ]

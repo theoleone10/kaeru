@@ -7,6 +7,7 @@ import type { Settings } from '../state/settings';
 import type { StoredCard } from '../srs/scheduler';
 import { reviewsWidget } from './ReviewsWidget';
 import { reviewsWidgetTimeline } from './reviewsWidgetData';
+import { widgetFrogUrls } from './widgetFrogs';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -14,8 +15,10 @@ const DAY = 24 * 60 * 60 * 1000;
 export async function syncReviewsWidget(db: SQLiteDatabase, settings: Settings, cards: readonly StoredCard[]): Promise<void> {
   if (!reviewsWidget) return;
   const now = Date.now();
-  const goalDays = await getGoalDays(db, now - 400 * DAY);
-  reviewsWidget.updateTimeline(reviewsWidgetTimeline({ now, cards, maxPerDay: settings.grammarMaxReviewsPerDay, goalDays }));
+  const [goalDays, frogs] = await Promise.all([getGoalDays(db, now - 400 * DAY), widgetFrogUrls()]);
+  reviewsWidget.updateTimeline(
+    reviewsWidgetTimeline({ now, cards, maxPerDay: settings.grammarMaxReviewsPerDay, goalDays, frogUrl: (mood) => frogs[mood] }),
+  );
 }
 
 /**
