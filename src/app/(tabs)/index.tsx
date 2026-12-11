@@ -64,7 +64,7 @@ export default function Today() {
           style={({ pressed }) => [styles.levelPill, { backgroundColor: colors.surface, boxShadow: lift, paddingRight: station ? 14 : 5, transform: [{ scale: pressed ? 0.96 : 1 }] }]}
         >
           <View style={[styles.levelBadge, { backgroundColor: line.line }]}>
-            <T variant="small" color="#FFFFFF" style={{ fontWeight: '800', fontSize: 11, lineHeight: 14 }} maxScale={1.2}>
+            <T variant="small" color="#FFFFFF" style={{ fontWeight: '800', fontSize: 11, lineHeight: 14 }}>
               {level}
             </T>
           </View>
@@ -172,7 +172,8 @@ const styles = StyleSheet.create({
   content: { flexGrow: 1, paddingHorizontal: 20, paddingBottom: spacing.lg, gap: 22 },
   topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   levelPill: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 36, paddingLeft: 5, borderRadius: 999 },
-  levelBadge: { width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
+  // A circle at normal text size; widens into a pill when the text grows.
+  levelBadge: { minWidth: 26, minHeight: 26, paddingHorizontal: 4, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
   topStats: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   streak: { flexDirection: 'row', alignItems: 'center', gap: 5, minHeight: 36, paddingHorizontal: spacing.md, borderRadius: 999 },
   avatar: { width: 44, height: 44, borderRadius: 22, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
