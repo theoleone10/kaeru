@@ -1,0 +1,6 @@
+{"text":"姉は歌だけでなく、ダンスも上手です。","label":"correct","register":"polite","situation":"Bragging about your older sister","model":"claude"}
+{"text":"雨だけじゃなく、風も強いね。","label":"correct","register":"casual","situation":"Walking outside on a stormy day","model":"claude"}
+{"text":"父は料理だけでなく、掃除もします。","label":"correct","register":"polite","situation":"Describing your father's housework","model":"claude"}
+{"text":"日本語だけじゃなく、韓国語も勉強してるよ。","label":"correct","register":"casual","situation":"Telling a friend which languages you study","model":"claude"}
+{"text":"この町は便利なだけでなく、景色もきれいです。","label":"correct","register":"polite","situation":"Recommending your town to a visitor","model":"claude"}
+{"text":"このカフェは静かなだけじゃなく、コーヒーもおいしい。","label":"correct","register":"casual","situation":"Recommending a cafe to a classmate","model":"claude"}

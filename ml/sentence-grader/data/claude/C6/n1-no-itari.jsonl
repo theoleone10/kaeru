@@ -1,0 +1,6 @@
+{"text":"光栄の至りです。","label":"correct","register":"polite","situation":"Responding formally when praised at a ceremony","model":"claude"}
+{"text":"あれは若気の至りだったよ。","label":"correct","register":"casual","situation":"Laughing with a friend about a past mistake","model":"claude"}
+{"text":"若気の至りで、髪を金色に染めた。","label":"correct","register":"written","situation":"Writing about dyeing your hair blond as a teen","model":"claude"}
+{"text":"社長に褒めていただき、感激の至りです。","label":"correct","register":"polite","situation":"Thanking the company president for praise","model":"claude"}
+{"text":"憧れの作家にお会いできて、光栄の至りです。","label":"correct","register":"polite","situation":"Meeting a favourite author at a book event","model":"claude"}
+{"text":"長い間お待たせしてしまい、恐縮の至りでございます。","label":"correct","register":"polite","situation":"Apologising to guests for a long delay","model":"claude"}

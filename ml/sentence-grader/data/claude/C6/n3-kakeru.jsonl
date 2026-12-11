@@ -1,0 +1,6 @@
+{"text":"書きかけの手紙があります。","label":"correct","register":"polite","situation":"Mentioning an unfinished letter to a friend","model":"claude"}
+{"text":"眠りかけたら電話が鳴った。","label":"correct","register":"casual","situation":"Complaining about a late-night call","model":"claude"}
+{"text":"飲みかけのコーヒーが冷めてしまった。","label":"correct","register":"casual","situation":"Finding your coffee cold after a meeting","model":"claude"}
+{"text":"弟は宿題をやりかけたまま遊びに行った。","label":"correct","register":"casual","situation":"Telling mom about your brother's homework","model":"claude"}
+{"text":"作りかけの料理をそのままにしないで。","label":"correct","register":"casual","situation":"Asking a roommate to finish cooking","model":"claude"}
+{"text":"忘れかけていた夢を思い出しました。","label":"correct","register":"polite","situation":"Talking about an old dream in class","model":"claude"}

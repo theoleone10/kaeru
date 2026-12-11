@@ -1,0 +1,6 @@
+{"text":"雨が降り始めた。","label":"correct","register":"casual","situation":"Noticing it has started to rain","model":"claude"}
+{"text":"昨日、ピアノを習い始めました。","label":"correct","register":"polite","situation":"Telling a teacher you started piano lessons","model":"claude"}
+{"text":"宿題をやり終えた。","label":"correct","register":"casual","situation":"Telling mom you finished your homework","model":"claude"}
+{"text":"ご飯を食べ終わったら、出かけよう。","label":"correct","register":"casual","situation":"Planning to go out after eating","model":"claude"}
+{"text":"子どもは一時間泣き続けた。","label":"correct","register":"casual","situation":"Describing a child who cried for an hour","model":"claude"}
+{"text":"毎日日記を書き続けています。","label":"correct","register":"polite","situation":"Saying you keep a diary every day","model":"claude"}

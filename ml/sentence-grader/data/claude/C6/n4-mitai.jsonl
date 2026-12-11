@@ -1,0 +1,6 @@
+{"text":"明日は雪みたい。","label":"correct","register":"casual","situation":"Telling family about tomorrow's forecast","model":"claude"}
+{"text":"猫みたいな犬だね。","label":"correct","register":"casual","situation":"Commenting on a friend's quiet little dog","model":"claude"}
+{"text":"田中さん、風邪をひいたみたいです。","label":"correct","register":"polite","situation":"Telling the manager why a coworker is absent","model":"claude"}
+{"text":"この店、もう閉まったみたい。","label":"correct","register":"casual","situation":"Arriving at a dark shop with a friend","model":"claude"}
+{"text":"二人は兄弟みたいに仲がいい。","label":"correct","register":"casual","situation":"Describing two close friends","model":"claude"}
+{"text":"この部屋、誰もいないみたいだね。","label":"correct","register":"casual","situation":"Looking into an empty classroom","model":"claude"}

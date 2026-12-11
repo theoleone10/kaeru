@@ -1,0 +1,6 @@
+{"text":"名前からして強そうだ。","label":"correct","register":"casual","situation":"Reacting to a rival team's name","model":"claude"}
+{"text":"空の色からすると、明日は晴れそうだ。","label":"correct","register":"casual","situation":"Guessing tomorrow's weather from the sunset","model":"claude"}
+{"text":"学生からすれば、この本は高すぎる。","label":"correct","register":"casual","situation":"Complaining about an expensive textbook","model":"claude"}
+{"text":"彼は服装からしてだらしない。","label":"correct","register":"casual","situation":"Criticising a coworker's sloppy appearance","model":"claude"}
+{"text":"声からすると、かなり若い人のようです。","label":"correct","register":"polite","situation":"Guessing a caller's age from their voice","model":"claude"}
+{"text":"彼女の笑顔からすると、試験はうまくいったらしい。","label":"correct","register":"casual","situation":"Guessing a friend's exam result from her smile","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"思わぬ事故で電車が止まった。","label":"correct","register":"written","situation":"Writing about why you were late","model":"claude"}
+{"text":"そのことは言わぬが花だ。","label":"correct","register":"written","situation":"Deciding not to mention a friend's mistake","model":"claude"}
+{"text":"見知らぬ町を一人で歩いた。","label":"correct","register":"written","situation":"Writing a travel diary entry","model":"claude"}
+{"text":"祖母は変わらぬ笑顔で迎えてくれた。","label":"correct","register":"written","situation":"Describing a visit to your grandmother","model":"claude"}
+{"text":"眠れぬ夜を過ごした。","label":"correct","register":"written","situation":"Writing about the night before an exam","model":"claude"}
+{"text":"何度読んでもさっぱり分からん。","label":"correct","register":"casual","situation":"Grumbling about a difficult manual","model":"claude"}

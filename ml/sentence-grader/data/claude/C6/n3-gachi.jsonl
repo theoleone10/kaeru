@@ -1,0 +1,6 @@
+{"text":"父は病気がちです。","label":"correct","register":"polite","situation":"Explaining your father's health to a teacher","model":"claude"}
+{"text":"私は物を忘れがちです。","label":"correct","register":"polite","situation":"Admitting a bad habit at work","model":"claude"}
+{"text":"雨の日はバスが遅れがちです。","label":"correct","register":"polite","situation":"Explaining why you might be late","model":"claude"}
+{"text":"冬は朝寝坊しがちだ。","label":"correct","register":"casual","situation":"Talking about winter mornings","model":"claude"}
+{"text":"疲れていると、ミスをしがちです。","label":"correct","register":"polite","situation":"Explaining a mistake to your manager","model":"claude"}
+{"text":"夏は冷たい物を飲みすぎがちだ。","label":"correct","register":"casual","situation":"Talking about summer habits with a friend","model":"claude"}

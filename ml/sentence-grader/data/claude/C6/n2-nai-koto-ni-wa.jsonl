@@ -1,0 +1,6 @@
+{"text":"予約しないことには、入れません。","label":"correct","register":"polite","situation":"Explaining a restaurant needs a reservation","model":"claude"}
+{"text":"聞かないことには、わからないよ。","label":"correct","register":"casual","situation":"Telling a friend to just ask the teacher","model":"claude"}
+{"text":"雨がやまないことには、出かけられない。","label":"correct","register":"casual","situation":"Waiting for the rain to stop before going out","model":"claude"}
+{"text":"全員そろわないことには、出発できません。","label":"correct","register":"polite","situation":"A tour guide waiting for everyone before leaving","model":"claude"}
+{"text":"食べてみないことには、味はわからないね。","label":"correct","register":"casual","situation":"Deciding whether a new dish is any good","model":"claude"}
+{"text":"本人に聞かないことには、何とも言えない。","label":"correct","register":"casual","situation":"Refusing to guess a friend's feelings without asking","model":"claude"}

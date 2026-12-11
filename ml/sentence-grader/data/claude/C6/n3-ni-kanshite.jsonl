@@ -1,0 +1,6 @@
+{"text":"健康に関する本です。","label":"correct","register":"polite","situation":"A librarian describing a book","model":"claude"}
+{"text":"宿題に関する質問です。","label":"correct","register":"polite","situation":"Starting an email to a teacher","model":"claude"}
+{"text":"新しい計画に関して説明します。","label":"correct","register":"polite","situation":"Opening a presentation at work","model":"claude"}
+{"text":"料金に関しては、こちらをご覧ください。","label":"correct","register":"polite","situation":"A receptionist pointing to a price list","model":"claude"}
+{"text":"来週の会議に関して、メールを送りました。","label":"correct","register":"polite","situation":"Telling a manager about a meeting email","model":"claude"}
+{"text":"市の人口に関する調査が行われた。","label":"correct","register":"written","situation":"Writing a short report about a city survey","model":"claude"}

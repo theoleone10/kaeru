@@ -1,0 +1,6 @@
+{"text":"早く寝たら？","label":"correct","register":"casual","situation":"Telling a sleepy friend to go to bed","model":"claude"}
+{"text":"傘を持って行ったらどう？","label":"correct","register":"casual","situation":"Suggesting your brother take an umbrella","model":"claude"}
+{"text":"駅員さんに聞いたらどうですか。","label":"correct","register":"polite","situation":"Helping a lost tourist at a station","model":"claude"}
+{"text":"一度電話してみたらどうですか。","label":"correct","register":"polite","situation":"Advising a coworker to call a customer","model":"claude"}
+{"text":"窓を開けたらどう？","label":"correct","register":"casual","situation":"Suggesting fresh air to a roommate","model":"claude"}
+{"text":"新しいのを買ったらいかがですか。","label":"correct","register":"polite","situation":"Suggesting a customer buy a new phone","model":"claude"}

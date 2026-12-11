@@ -1,0 +1,6 @@
+{"text":"雨なら、家にいるよ。","label":"correct","register":"casual","situation":"Answering a friend about weekend plans","model":"claude"}
+{"text":"眠いなら、早く寝たら？","label":"correct","register":"casual","situation":"Advising a yawning sibling","model":"claude"}
+{"text":"コーヒーなら、駅前の店がいいですよ。","label":"correct","register":"polite","situation":"Recommending a cafe to a new coworker","model":"claude"}
+{"text":"東京に行くなら、新幹線が便利です。","label":"correct","register":"polite","situation":"Giving travel advice to a visitor","model":"claude"}
+{"text":"日本語の本なら、図書館にありますよ。","label":"correct","register":"polite","situation":"Helping a classmate find reading material","model":"claude"}
+{"text":"時間がないなら、明日でいいよ。","label":"correct","register":"casual","situation":"Telling a busy friend there's no rush","model":"claude"}

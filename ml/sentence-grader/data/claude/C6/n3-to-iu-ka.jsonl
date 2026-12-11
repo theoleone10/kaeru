@@ -1,0 +1,6 @@
+{"text":"おいしいというか、懐かしい味だ。","label":"correct","register":"casual","situation":"Describing a dish that tastes like home","model":"claude"}
+{"text":"疲れたというか、眠い。","label":"correct","register":"casual","situation":"Correcting how you feel after a long day","model":"claude"}
+{"text":"この部屋は広いというか、何もないですね。","label":"correct","register":"polite","situation":"Commenting on an almost empty apartment","model":"claude"}
+{"text":"っていうか、それ私のペンじゃない？","label":"correct","register":"casual","situation":"Noticing a friend is using your pen","model":"claude"}
+{"text":"苦手というか、ちょっと怖いんです。","label":"correct","register":"polite","situation":"Explaining how you feel about big dogs","model":"claude"}
+{"text":"雨というか、嵐だね。","label":"correct","register":"casual","situation":"Looking out the window at very bad weather","model":"claude"}

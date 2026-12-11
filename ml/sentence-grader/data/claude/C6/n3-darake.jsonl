@@ -1,0 +1,6 @@
+{"text":"靴が泥だらけになった。","label":"correct","register":"casual","situation":"Coming home after walking in the rain","model":"claude"}
+{"text":"机の上がほこりだらけです。","label":"correct","register":"polite","situation":"Cleaning an unused room","model":"claude"}
+{"text":"猫と遊んで、手が傷だらけだ。","label":"correct","register":"casual","situation":"Showing scratches after playing with a cat","model":"claude"}
+{"text":"この町は坂だらけで大変です。","label":"correct","register":"polite","situation":"Complaining about walking in a hilly town","model":"claude"}
+{"text":"部屋が服だらけだよ。","label":"correct","register":"casual","situation":"Telling your sibling their room is messy","model":"claude"}
+{"text":"庭が草だらけになってしまった。","label":"correct","register":"casual","situation":"Seeing the garden after a long trip","model":"claude"}

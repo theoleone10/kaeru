@@ -1,4 +1,4 @@
-// D5: merge positives, kana copies, corruptions, junk negatives and C3/C5 outputs; dedupe; balance -> data/dataset.jsonl + reports/dataset-<date>.md
+// D5: merge positives, kana copies, corruptions, junk negatives and C3/C5/C6 outputs; dedupe; pair each corruption with its parent; balance by type and length -> data/dataset.jsonl + reports/dataset-<date>.md
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -45,6 +45,20 @@ for (const f of c5Files) {
   }
 }
 
+// C6 (r5): learner-style correct answers Claude wrote, short and plain. Always kept, like Kaeru's own examples.
+const c6: Row[] = [];
+const c6Dir = p(config.paths.claude + '/C6');
+const c6Files = fs.existsSync(c6Dir) ? fs.readdirSync(c6Dir).filter((f) => f.endsWith('.jsonl')) : [];
+if (!c6Files.length) warn('no C6 outputs (data/claude/C6/*.jsonl) yet; continuing without them');
+for (const f of c6Files) {
+  const pid = path.basename(f, '.jsonl');
+  for (const r of readJsonl(path.join(c6Dir, f))) {
+    if (r.label !== 'correct') continue;
+    const id = `c6:${pid}:${crypto.createHash('sha1').update(r.text).digest('hex').slice(0, 8)}`;
+    c6.push(row({ id, text: normalizeSentence(r.text), point_id: pid, source: 'claude', source_id: id }, 'correct', null));
+  }
+}
+
 const off = new Set(config.assemble.disabled_rules);
 const orphan = corr.filter((c) => !srcOf.has(c.source_id)).length;
 if (orphan) warn(`${orphan} corruptions point at a source_id that is not in positives.jsonl`);
@@ -55,6 +69,7 @@ const allRows = [
   ...kana.map((x) => row(x, 'correct', null)),
   ...c3,
   ...c5,
+  ...c6,
   ...corr.filter((c) => !off.has(c.rule_id)).map((c) => row({ ...c, source: srcOf.get(c.source_id) ?? 'unknown' }, 'incorrect', c.error_type)),
   // row() drops junk_type just as it drops op/rule_id from corruptions, keeping the dataset Row schema uniform.
   ...junk.map((j) => row({ id: j.id, text: j.text, point_id: j.point_id, source: 'junk', source_id: j.source_id }, 'incorrect', j.error_type ?? 'ungrammatical')),
@@ -96,26 +111,66 @@ const conflicts = wrongIn.filter((r) => correctTexts.has(`${r.point_id}\t${r.tex
 // Near-duplicates are only removed within a label: a correct sentence and its one-character corruption are the useful pair.
 const wrong = dedupe(wrongIn.filter((r) => !correctTexts.has(`${r.point_id}\t${r.text}`)), J, N);
 
-// Balance: no error type over max_error_type_share of the total, correct about correct_share (downsample only, never invent rows).
+// Balance (r5).
+// - Pairing: a corruption or junk row (source_id = a positive's id) is kept only with its correct parent, which then
+//   always stays, in the same split group. 81% of r4's corruptions had no correct parent in train.
+// - Always kept as correct: reviewed rows, every Kaeru example, every C6 learner-style answer, and those parents.
+// - No error type over max_error_type_share of the total; the rest of the correct rows fill to about correct_share.
+// - Length: in each length bucket correct rows make up at least min_bucket_correct_share (short rows were mostly wrong).
+const A = config.assemble;
+const posIds = new Set(positives.map((x) => x.id));
+const correctById = new Map(correct.kept.map((r) => [r.id, r]));
+const hasParent = (r: Row) => posIds.has(r.source_id);
+const orphaned = A.pair_parents ? wrong.kept.filter((r) => hasParent(r) && !correctById.has(r.source_id)) : [];
+const orphanIds = new Set(orphaned.map((r) => r.id));
+const wrongPool = wrong.kept.filter((r) => !orphanIds.has(r.id));
 const types = new Map<string, Row[]>();
-for (const r of wrong.kept) (types.get(r.error_type!) ?? types.set(r.error_type!, []).get(r.error_type!)!).push(r);
-let total = correct.kept.length + wrong.kept.length;
-if (!wrong.kept.length) warn('no wrong rows; keeping every correct row, the 40/60 mix does not apply');
-let wKept = 0, cKept = 0;
-for (let i = 0; i < 50; i++) {
-  const cap = Math.floor(config.assemble.max_error_type_share * total);
-  wKept = [...types.values()].reduce((s, v) => s + Math.min(v.length, cap), 0);
-  cKept = wrong.kept.length ? Math.min(correct.kept.length, Math.round((wKept * config.assemble.correct_share) / (1 - config.assemble.correct_share))) : correct.kept.length;
-  if (wKept + cKept === total) break;
-  total = wKept + cKept;
-}
-const cap = Math.floor(config.assemble.max_error_type_share * total);
+for (const r of wrongPool) (types.get(r.error_type!) ?? types.set(r.error_type!, []).get(r.error_type!)!).push(r);
+if (!wrongPool.length) warn('no wrong rows; keeping every correct row, the correct/wrong mix does not apply');
 // Reviewed rows are always kept: they come first in every cut.
 const isReviewed = (r: Row) => reviewed.has(`${r.point_id}\t${r.text}`);
 const order = (a: Row, b: Row) => Number(isReviewed(b)) - Number(isReviewed(a)) || (hashKey(`assemble:${a.id}`) < hashKey(`assemble:${b.id}`) ? -1 : 1);
-const keepWrong = [...types.values()].flatMap((v) => v.sort(order).slice(0, cap));
-const reviewedCorrect = correct.kept.filter(isReviewed);
-const keepCorrect = [...reviewedCorrect, ...fairSample(correct.kept.filter((r) => !isReviewed(r)), Math.max(0, cKept - reviewedCorrect.length))];
+for (const v of types.values()) v.sort(order);
+const alwaysCorrect = correct.kept.filter((r) => isReviewed(r) || r.source === 'kaeru' || r.id.startsWith('c6:'));
+const alwaysIds = new Set(alwaysCorrect.map((r) => r.id));
+let total = correct.kept.length + wrongPool.length;
+let keepWrong: Row[] = [];
+let mustCorrect: Row[] = [];
+let cKept = 0;
+for (let i = 0; i < 50; i++) {
+  const cap = Math.floor(A.max_error_type_share * total);
+  keepWrong = [...types.values()].flatMap((v) => v.slice(0, cap));
+  const parents = A.pair_parents ? new Set(keepWrong.filter(hasParent).map((r) => r.source_id)) : new Set<string>();
+  mustCorrect = [...alwaysCorrect, ...[...parents].filter((id) => !alwaysIds.has(id)).map((id) => correctById.get(id)!)];
+  const target = keepWrong.length ? Math.round((keepWrong.length * A.correct_share) / (1 - A.correct_share)) : correct.kept.length;
+  cKept = Math.max(mustCorrect.length, Math.min(correct.kept.length, target));
+  if (keepWrong.length + cKept === total) break;
+  total = keepWrong.length + cKept;
+}
+const mustIds = new Set(mustCorrect.map((r) => r.id));
+const spare = correct.kept.filter((r) => !mustIds.has(r.id));
+const bucketOf = (r: Row) => { const n = [...r.text].length; const i = A.length_buckets.findIndex((b) => n < b); return i < 0 ? A.length_buckets.length : i; };
+const pad2 = (n: number) => String(n).padStart(2, '0');
+const bucketName = (i: number) => (i < A.length_buckets.length ? `${pad2(i === 0 ? 0 : A.length_buckets[i - 1])}-${pad2(A.length_buckets[i] - 1)}` : `${pad2(A.length_buckets[i - 1])}+`);
+let keepCorrect = [...mustCorrect, ...fairSample(spare, Math.max(0, cKept - mustCorrect.length))];
+// Length balance: first add unused correct rows of that length, then, if there are not enough, drop wrong rows of that length.
+const lengthAdded: number[] = [], lengthDropped: number[] = [];
+for (let b = 0; b <= A.length_buckets.length; b++) {
+  const inB = (r: Row) => bucketOf(r) === b;
+  const c = keepCorrect.filter(inB).length, w = keepWrong.filter(inB).length;
+  const need = Math.ceil((A.min_bucket_correct_share * w) / (1 - A.min_bucket_correct_share)) - c;
+  const used = new Set(keepCorrect.map((r) => r.id));
+  const extra = need > 0 ? fairSample(spare.filter((r) => inB(r) && !used.has(r.id)), need) : [];
+  keepCorrect = [...keepCorrect, ...extra];
+  lengthAdded[b] = extra.length;
+  const still = need - extra.length;
+  // Wrong rows to drop: highest hash first, never a reviewed one; the share is then met with the correct rows there are.
+  const maxW = Math.floor(((c + extra.length) * (1 - A.min_bucket_correct_share)) / A.min_bucket_correct_share);
+  const drop = still > 0 ? keepWrong.filter((r) => inB(r) && !isReviewed(r)).sort(order).reverse().slice(0, Math.max(0, w - maxW)) : [];
+  const dropIds = new Set(drop.map((r) => r.id));
+  keepWrong = keepWrong.filter((r) => !dropIds.has(r.id));
+  lengthDropped[b] = drop.length;
+}
 const dataset = [...keepCorrect, ...keepWrong].sort((a, b) => (a.id < b.id ? -1 : 1));
 writeJsonl(path.join(dataDir, 'dataset.jsonl'), dataset);
 
@@ -142,12 +197,18 @@ const report = `# Dataset ${date}
 Rows ${dataset.length} (correct ${keepCorrect.length}, wrong ${keepWrong.length}).
 Reviewed rows: ${reviewed.size}; relabelled ${relabelled}; dropped ${all.length - kept.length} for not using their point (with their kana copies and corruptions).
 Dropped as duplicates: correct ${correct.dropped}, wrong ${wrong.dropped}. Label conflicts (wrong text equals a correct one): ${conflicts.length}.
-Downsampled for the mix: correct ${correct.kept.length - keepCorrect.length}, wrong ${wrong.kept.length - keepWrong.length}.
+Downsampled for the mix: correct ${correct.kept.length - keepCorrect.length}, wrong ${wrongPool.length - keepWrong.length}.
+Wrong rows dropped because their correct parent was not available (duplicate or not in positives): ${orphaned.length}.
+Paired: ${keepWrong.filter(hasParent).length} wrong rows with their parent; always-kept correct rows ${mustCorrect.length} (Kaeru ${keepCorrect.filter((r) => r.source === 'kaeru' && !r.id.includes('~')).length}, C6 ${keepCorrect.filter((r) => r.id.startsWith('c6:')).length}).
+Correct share ${((keepCorrect.length / (keepCorrect.length + keepWrong.length)) * 100).toFixed(1)}% (target ${A.correct_share * 100}%; the pairing can push it higher).
+Length balance (min correct share ${A.min_bucket_correct_share} per bucket): ${A.length_buckets.map((_, i) => i).concat([A.length_buckets.length]).map((b) => `${bucketName(b)} +${lengthAdded[b]} correct / -${lengthDropped[b]} wrong`).join('; ')}.
 Junk rows: ${junkKept.length} kept of ${junk.length} input (${junkShare} of wrong).
 
 ${head('level')}\n${tally((r) => r.level)}
 
-${head('source')}\n${tally((r) => (r.id.startsWith('c5:') ? (claudeC5.has(r.id) ? 'claude-c5' : 'gemini-c5') : r.source))}
+${head('length')}\n${tally((r) => bucketName(bucketOf(r)))}
+
+${head('source')}\n${tally((r) => (r.id.startsWith('c5:') ? (claudeC5.has(r.id) ? 'claude-c5' : 'gemini-c5') : r.id.startsWith('c6:') ? 'claude-c6' : r.source))}
 
 ${head('error type')}\n${tally((r) => r.error_type ?? '-')}
 ${junkTypeSection}

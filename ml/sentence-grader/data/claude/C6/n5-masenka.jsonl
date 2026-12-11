@@ -1,0 +1,6 @@
+{"text":"今晩、ご飯を食べに行きませんか。","label":"correct","register":"polite","situation":"Inviting a coworker to dinner tonight","model":"claude"}
+{"text":"一緒に帰りませんか。","label":"correct","register":"polite","situation":"Inviting a classmate to walk home together","model":"claude"}
+{"text":"土曜日、テニスをしませんか。","label":"correct","register":"polite","situation":"Inviting a neighbor to play tennis on Saturday","model":"claude"}
+{"text":"少し休みませんか。","label":"correct","register":"polite","situation":"Suggesting a break to a tired colleague","model":"claude"}
+{"text":"駅まで一緒に歩きませんか。","label":"correct","register":"polite","situation":"Inviting someone to walk to the station with you","model":"claude"}
+{"text":"日曜日、うちに来ませんか。","label":"correct","register":"polite","situation":"Inviting a new friend to your home on Sunday","model":"claude"}

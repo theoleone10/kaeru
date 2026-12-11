@@ -1,0 +1,6 @@
+{"text":"社長は今会議室にいらっしゃいます。","label":"correct","register":"polite","situation":"Telling a coworker where the company president is","model":"claude"}
+{"text":"先生がそうおっしゃいました。","label":"correct","register":"polite","situation":"Reporting what the teacher said","model":"claude"}
+{"text":"明日、私が参ります。","label":"correct","register":"polite","situation":"Telling a client you will visit tomorrow","model":"claude"}
+{"text":"お手紙を拝見しました。","label":"correct","register":"polite","situation":"Replying to a teacher's letter","model":"claude"}
+{"text":"何になさいますか。","label":"correct","register":"polite","situation":"Waiter asking a customer for their order","model":"claude"}
+{"text":"先生はお酒を召し上がりますか。","label":"correct","register":"polite","situation":"Asking a professor about drinks at a party","model":"claude"}

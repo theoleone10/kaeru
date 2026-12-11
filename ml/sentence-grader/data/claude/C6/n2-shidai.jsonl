@@ -1,0 +1,6 @@
+{"text":"すべてあなた次第です。","label":"correct","register":"polite","situation":"Leaving a decision to a friend","model":"claude"}
+{"text":"準備ができ次第、出発します。","label":"correct","register":"polite","situation":"A tour guide talking to a group","model":"claude"}
+{"text":"結果が分かり次第、お知らせします。","label":"correct","register":"polite","situation":"A clinic receptionist about test results","model":"claude"}
+{"text":"天気次第で予定が変わります。","label":"correct","register":"polite","situation":"Explaining a school picnic plan to parents","model":"claude"}
+{"text":"合格するかどうかは本人次第だ。","label":"correct","register":"written","situation":"A teacher writing about a student's exam","model":"claude"}
+{"text":"値段次第で、買うかどうか決める。","label":"correct","register":"written","situation":"Thinking about buying a new laptop","model":"claude"}

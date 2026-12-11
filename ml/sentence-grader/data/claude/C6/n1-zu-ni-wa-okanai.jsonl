@@ -1,0 +1,6 @@
+{"text":"彼女の歌は聞く人を泣かせずにはおかない。","label":"correct","register":"written","situation":"Praising a singer's moving songs","model":"claude"}
+{"text":"彼の熱意は周りの人を動かさずにはおかない。","label":"correct","register":"written","situation":"Describing a colleague's inspiring passion","model":"claude"}
+{"text":"この事件は社会に影響を与えずにはおかないだろう。","label":"correct","register":"written","situation":"Predicting a news event's social impact","model":"claude"}
+{"text":"あの監督の新作は、ファンを喜ばせずにはおかないでしょう。","label":"correct","register":"polite","situation":"Predicting fans will love a new film","model":"claude"}
+{"text":"彼の失礼な態度は、相手を怒らせずにはおかない。","label":"correct","register":"written","situation":"Saying rude behavior will surely anger people","model":"claude"}
+{"text":"この写真は見る人の心を打たずにはおかない。","label":"correct","register":"written","situation":"Praising a powerful photograph at an exhibition","model":"claude"}

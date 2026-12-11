@@ -1,0 +1,6 @@
+{"text":"赤ちゃんじゃあるまいし、泣かないで。","label":"correct","register":"casual","situation":"Teasing a friend upset over a small thing","model":"claude"}
+{"text":"一生の別れじゃあるまいし、大げさだよ。","label":"correct","register":"casual","situation":"A friend crying before a short trip","model":"claude"}
+{"text":"魔法使いじゃあるまいし、すぐには直せないよ。","label":"correct","register":"casual","situation":"Telling a sibling a broken bike needs time","model":"claude"}
+{"text":"小学生じゃあるまいし、宿題くらい自分でやりなよ。","label":"correct","register":"casual","situation":"Scolding a teenage brother about homework","model":"claude"}
+{"text":"新人ではあるまいし、そんなミスはしないでください。","label":"correct","register":"polite","situation":"A senior warning an experienced colleague","model":"claude"}
+{"text":"旅行に行くわけじゃあるまいし、荷物が多すぎるよ。","label":"correct","register":"casual","situation":"A friend bringing a huge bag to school","model":"claude"}

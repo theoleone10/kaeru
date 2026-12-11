@@ -1,0 +1,6 @@
+{"text":"彼は座るや否や眠った。","label":"correct","register":"written","situation":"Describing someone falling asleep instantly","model":"claude"}
+{"text":"授業が終わるや否や、学生たちは教室を出た。","label":"correct","register":"written","situation":"Students leaving right after class ended","model":"claude"}
+{"text":"姉は手紙を読むや否や、泣き出した。","label":"correct","register":"written","situation":"Sister crying as soon as she read a letter","model":"claude"}
+{"text":"ベルが鳴るや否や、子どもたちは外へ走り出した。","label":"correct","register":"written","situation":"Children running out when the bell rang","model":"claude"}
+{"text":"母は電話を切るや否や、出かけて行きました。","label":"correct","register":"polite","situation":"Mother leaving right after a phone call","model":"claude"}
+{"text":"犬は私の顔を見るや否や、しっぽを振りました。","label":"correct","register":"polite","situation":"Dog wagging its tail on seeing you","model":"claude"}

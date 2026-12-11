@@ -1,0 +1,6 @@
+{"text":"おかげさまで、元気です。","label":"correct","register":"polite","situation":"Answering a neighbor asking how you are","model":"claude"}
+{"text":"君のおかげで助かったよ。","label":"correct","register":"casual","situation":"Thanking a friend for help moving","model":"claude"}
+{"text":"友達のおかげで、宿題が終わった。","label":"correct","register":"casual","situation":"Telling your mother homework is done","model":"claude"}
+{"text":"早く寝たおかげで、頭がすっきりした。","label":"correct","register":"casual","situation":"Feeling fresh the morning before a test","model":"claude"}
+{"text":"地図があったおかげで、迷いませんでした。","label":"correct","register":"polite","situation":"Thanking a host who gave you a map","model":"claude"}
+{"text":"駅が近いおかげで、通勤が楽です。","label":"correct","register":"polite","situation":"Describing your new apartment to a coworker","model":"claude"}

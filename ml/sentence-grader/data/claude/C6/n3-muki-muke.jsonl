@@ -1,0 +1,6 @@
+{"text":"子ども向けの番組だね。","label":"correct","register":"casual","situation":"Commenting on a TV show with a sibling","model":"claude"}
+{"text":"冬向きのコートです。","label":"correct","register":"polite","situation":"A shop clerk describing a warm coat","model":"claude"}
+{"text":"学生向けの安いアパートを探しています。","label":"correct","register":"polite","situation":"Asking a real estate agent about apartments","model":"claude"}
+{"text":"この山道は初心者向きです。","label":"correct","register":"polite","situation":"Recommending an easy hiking trail","model":"claude"}
+{"text":"細かい作業は私には不向きです。","label":"correct","register":"polite","situation":"Explaining to a boss what work suits you","model":"claude"}
+{"text":"留学生向けの説明会に行った。","label":"correct","register":"casual","situation":"Telling a friend about a university info session","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"お客様はもうお着きになりました。","label":"correct","register":"polite","situation":"Telling your boss the client has arrived","model":"claude"}
+{"text":"先生はどんな音楽をお聞きになりますか。","label":"correct","register":"polite","situation":"Asking a teacher about their taste in music","model":"claude"}
+{"text":"部長はもうお決めになりましたか。","label":"correct","register":"polite","situation":"Asking whether the manager has decided","model":"claude"}
+{"text":"靴をお脱ぎください。","label":"correct","register":"polite","situation":"Asking a visitor to remove their shoes","model":"claude"}
+{"text":"社長はもうお出かけになりました。","label":"correct","register":"polite","situation":"Telling a caller the president has gone out","model":"claude"}
+{"text":"傘をお持ちください。","label":"correct","register":"polite","situation":"Reminding a departing guest to take their umbrella","model":"claude"}

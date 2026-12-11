@@ -1,0 +1,6 @@
+{"text":"それが親というものだ。","label":"correct","register":"written","situation":"Commenting on parents always worrying about children","model":"claude"}
+{"text":"雨の日もあるのが旅というものだ。","label":"correct","register":"written","situation":"Shrugging off a rainy day on holiday","model":"claude"}
+{"text":"約束を守るのが大人というものだ。","label":"correct","register":"written","situation":"Telling a younger brother to keep promises","model":"claude"}
+{"text":"謝れば済むというものではない。","label":"correct","register":"written","situation":"Saying an apology alone isn't enough","model":"claude"}
+{"text":"薬はたくさん飲めばいいというものではありません。","label":"correct","register":"polite","situation":"Pharmacist warning a patient about medicine","model":"claude"}
+{"text":"一回で覚えられるってもんじゃないよ。","label":"correct","register":"casual","situation":"Telling a friend new vocabulary takes time","model":"claude"}

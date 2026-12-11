@@ -15,9 +15,14 @@ export interface Config {
   };
   positives: { cap_per_point: number; fill_below: number };
   c3: { per_point: { meaning: number; unnatural: number; ungrammatical: number }; min_chars: number; max_chars: number };
+  c6: { per_point: number; min_chars: number; max_chars: number; max_chars_upper: number; eval_ngram: number; eval_jaccard: number };
   c4: { batch_size: number; pilot_batches: number; full_sample_rate: number };
-  assemble: { correct_share: number; max_error_type_share: number; jaccard: number; ngram: number; disabled_rules: string[] };
+  assemble: {
+    correct_share: number; max_error_type_share: number; jaccard: number; ngram: number; disabled_rules: string[];
+    pair_parents: boolean; length_buckets: number[]; min_bucket_correct_share: number;
+  };
   split: { val_fraction: number };
+  target_check?: { enabled: boolean; exempt_points: string[] };
   junk?: { sample_rate: number; eval_size: number; eval_seed: number };
 }
 

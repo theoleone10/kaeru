@@ -1,0 +1,6 @@
+{"text":"何時ごろ来る？","label":"correct","register":"casual","situation":"Asking a friend when they'll come over","model":"claude"}
+{"text":"三時ごろ駅に着きます。","label":"correct","register":"polite","situation":"Telling your host when you'll arrive","model":"claude"}
+{"text":"来月の十日ごろ帰ります。","label":"correct","register":"polite","situation":"Telling a coworker when you'll return home","model":"claude"}
+{"text":"昨日は一時間ぐらい走った。","label":"correct","register":"casual","situation":"Telling a friend about yesterday's run","model":"claude"}
+{"text":"このくつは五千円ぐらいでした。","label":"correct","register":"polite","situation":"Saying roughly what your shoes cost","model":"claude"}
+{"text":"クラスに学生が三十人くらいいます。","label":"correct","register":"polite","situation":"Describing the size of your class","model":"claude"}

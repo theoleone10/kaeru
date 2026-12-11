@@ -1,0 +1,6 @@
+{"text":"もう寝ないと。","label":"correct","register":"casual","situation":"Ending a late chat with a friend","model":"claude"}
+{"text":"毎日練習しなきゃ。","label":"correct","register":"casual","situation":"Talking about an upcoming piano recital","model":"claude"}
+{"text":"宿題をしなくちゃ。","label":"correct","register":"casual","situation":"Turning off the game after dinner","model":"claude"}
+{"text":"明日は早く起きないといけません。","label":"correct","register":"polite","situation":"Explaining to a host why you'll leave early","model":"claude"}
+{"text":"家賃を払わないといけない。","label":"correct","register":"casual","situation":"Reminding yourself at the end of the month","model":"claude"}
+{"text":"図書館では静かにしなくてはいけません。","label":"correct","register":"polite","situation":"Teaching a child the library rule","model":"claude"}

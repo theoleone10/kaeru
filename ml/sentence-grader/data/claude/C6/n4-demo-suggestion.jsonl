@@ -1,0 +1,6 @@
+{"text":"コーヒーでも飲もうか。","label":"correct","register":"casual","situation":"Suggesting coffee to a friend during a break","model":"claude"}
+{"text":"散歩でもしない？","label":"correct","register":"casual","situation":"Inviting a friend for a walk","model":"claude"}
+{"text":"明日、ランチでもどうですか。","label":"correct","register":"polite","situation":"Inviting a coworker to lunch tomorrow","model":"claude"}
+{"text":"少し休憩でもしましょう。","label":"correct","register":"polite","situation":"Suggesting a short break during work","model":"claude"}
+{"text":"ピザでも頼もうか。","label":"correct","register":"casual","situation":"Suggesting ordering pizza for dinner","model":"claude"}
+{"text":"今度、カラオケにでも行きませんか。","label":"correct","register":"polite","situation":"Inviting a classmate to karaoke sometime","model":"claude"}

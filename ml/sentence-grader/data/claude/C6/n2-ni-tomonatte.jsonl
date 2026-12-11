@@ -1,0 +1,6 @@
+{"text":"値上げに伴う変更です。","label":"correct","register":"polite","situation":"Explaining a new price list to customers","model":"claude"}
+{"text":"台風の接近に伴い、電車が止まった。","label":"correct","register":"written","situation":"Reporting train delays during a typhoon","model":"claude"}
+{"text":"利用者の増加に伴い、バスの本数が増えた。","label":"correct","register":"written","situation":"Writing about changes to local bus service","model":"claude"}
+{"text":"大雪に伴う遅れが出ています。","label":"correct","register":"polite","situation":"A station announcement on a snowy day","model":"claude"}
+{"text":"技術の進歩に伴って、生活が便利になった。","label":"correct","register":"written","situation":"Writing an essay about modern life","model":"claude"}
+{"text":"円安に伴って、輸入品の値段が上がった。","label":"correct","register":"written","situation":"Writing about rising supermarket prices","model":"claude"}

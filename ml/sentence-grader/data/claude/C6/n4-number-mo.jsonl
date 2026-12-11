@@ -1,0 +1,6 @@
+{"text":"昨日は十時間も寝ました。","label":"correct","register":"polite","situation":"Surprised at how long you slept","model":"claude"}
+{"text":"コーヒーを五杯も飲んだ。","label":"correct","register":"casual","situation":"Admitting you drank a lot of coffee","model":"claude"}
+{"text":"このかばんは三万円もしました。","label":"correct","register":"polite","situation":"Saying a bag was very expensive","model":"claude"}
+{"text":"まだ一人も来ていない。","label":"correct","register":"casual","situation":"Waiting for party guests who haven't arrived","model":"claude"}
+{"text":"一度も勝てなかった。","label":"correct","register":"casual","situation":"Complaining about losing every game","model":"claude"}
+{"text":"学校を一日も休まなかった。","label":"correct","register":"casual","situation":"Proud of perfect school attendance","model":"claude"}

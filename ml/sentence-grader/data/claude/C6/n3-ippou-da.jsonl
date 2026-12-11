@@ -1,0 +1,6 @@
+{"text":"体重が増える一方だ。","label":"correct","register":"casual","situation":"Worrying about your weight","model":"claude"}
+{"text":"雨が強くなる一方です。","label":"correct","register":"polite","situation":"Reporting the weather to a coworker","model":"claude"}
+{"text":"この町の人口は減る一方です。","label":"correct","register":"polite","situation":"Talking about your hometown","model":"claude"}
+{"text":"宿題がたまる一方だよ。","label":"correct","register":"casual","situation":"Complaining about homework to a friend","model":"claude"}
+{"text":"英語の力が落ちる一方だ。","label":"correct","register":"casual","situation":"Worrying about forgetting English","model":"claude"}
+{"text":"忙しくて、部屋が散らかる一方です。","label":"correct","register":"polite","situation":"Apologising for a messy room","model":"claude"}

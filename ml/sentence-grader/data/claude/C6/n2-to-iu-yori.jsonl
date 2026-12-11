@@ -1,0 +1,6 @@
+{"text":"雨というより雪だ。","label":"correct","register":"casual","situation":"Looking out at the weather in the morning","model":"claude"}
+{"text":"疲れたというより眠い。","label":"correct","register":"casual","situation":"Telling a friend how you feel after work","model":"claude"}
+{"text":"今日は涼しいというより寒いね。","label":"correct","register":"casual","situation":"Commenting on the weather on the way to school","model":"claude"}
+{"text":"父は厳しいというより、まじめなんです。","label":"correct","register":"polite","situation":"Describing your father to a teacher","model":"claude"}
+{"text":"趣味っていうより、もう仕事だよ。","label":"correct","register":"casual","situation":"Joking about how much you play guitar","model":"claude"}
+{"text":"この部屋は広いというより、何もないだけだ。","label":"correct","register":"casual","situation":"Describing a friend's new apartment","model":"claude"}

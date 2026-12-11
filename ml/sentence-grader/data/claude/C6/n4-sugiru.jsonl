@@ -1,0 +1,6 @@
+{"text":"昨日は飲みすぎた。","label":"correct","register":"casual","situation":"Regretting drinking too much last night","model":"claude"}
+{"text":"このスープは辛すぎます。","label":"correct","register":"polite","situation":"Telling a waiter the soup is too spicy","model":"claude"}
+{"text":"この靴は大きすぎる。","label":"correct","register":"casual","situation":"Trying on shoes that don't fit","model":"claude"}
+{"text":"宿題が多すぎて、遊ぶ時間がありません。","label":"correct","register":"polite","situation":"Complaining about too much homework","model":"claude"}
+{"text":"ゲームをしすぎないでね。","label":"correct","register":"casual","situation":"Parent warning a child about games","model":"claude"}
+{"text":"電車が混みすぎて、乗れなかった。","label":"correct","register":"casual","situation":"Explaining why you were late","model":"claude"}

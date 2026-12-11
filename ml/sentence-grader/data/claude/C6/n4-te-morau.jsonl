@@ -1,0 +1,6 @@
+{"text":"母に起こしてもらった。","label":"correct","register":"casual","situation":"Saying your mother woke you up","model":"claude"}
+{"text":"友だちに来てもらった。","label":"correct","register":"casual","situation":"Saying you had a friend come over to help","model":"claude"}
+{"text":"兄に英語を教えてもらいました。","label":"correct","register":"polite","situation":"Saying your older brother taught you English","model":"claude"}
+{"text":"先生に作文を見ていただきました。","label":"correct","register":"polite","situation":"Saying the teacher looked over your essay","model":"claude"}
+{"text":"店の人に写真を撮ってもらいました。","label":"correct","register":"polite","situation":"Saying a shop clerk took your photo","model":"claude"}
+{"text":"父に時計を直してもらった。","label":"correct","register":"casual","situation":"Saying your father fixed your watch","model":"claude"}

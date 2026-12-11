@@ -1,0 +1,6 @@
+{"text":"僕なりに頑張ったよ。","label":"correct","register":"casual","situation":"Telling a friend you did your best on a test","model":"claude"}
+{"text":"新人なりに工夫してみました。","label":"correct","register":"polite","situation":"A new employee presenting their work to the boss","model":"claude"}
+{"text":"彼には彼なりの考えがあるんだろう。","label":"correct","register":"casual","situation":"Defending a friend's unusual decision","model":"claude"}
+{"text":"私なりの答えです。","label":"correct","register":"polite","situation":"Answering a teacher's difficult question in class","model":"claude"}
+{"text":"下手なりに毎日練習しています。","label":"correct","register":"polite","situation":"Talking modestly about your guitar hobby","model":"claude"}
+{"text":"それなりに楽しかったです。","label":"correct","register":"polite","situation":"Describing a so-so weekend trip to a coworker","model":"claude"}

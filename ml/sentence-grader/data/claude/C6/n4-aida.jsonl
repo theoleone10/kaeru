@@ -1,0 +1,6 @@
+{"text":"授業の間、ずっと眠かった。","label":"correct","register":"casual","situation":"Telling a friend you were sleepy in class","model":"claude"}
+{"text":"会議の間に、雨がやみました。","label":"correct","register":"polite","situation":"Telling a coworker the rain stopped","model":"claude"}
+{"text":"旅行の間、犬を友達に預けた。","label":"correct","register":"casual","situation":"Saying who looked after your dog on holiday","model":"claude"}
+{"text":"電車を待っている間、本を読みました。","label":"correct","register":"polite","situation":"Describing your commute to a teacher","model":"claude"}
+{"text":"シャワーを浴びている間に、電話がありました。","label":"correct","register":"polite","situation":"Explaining why you missed a call","model":"claude"}
+{"text":"母が買い物をしている間に、料理を作った。","label":"correct","register":"casual","situation":"Telling a friend you surprised your mother with dinner","model":"claude"}

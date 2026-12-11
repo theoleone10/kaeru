@@ -1,0 +1,6 @@
+{"text":"医者の注意をよそに、父はまたお酒を飲んでいる。","label":"correct","register":"written","situation":"Complaining father ignores the doctor's advice","model":"claude"}
+{"text":"家族の反対をよそに、兄は大学を辞めた。","label":"correct","register":"written","situation":"Brother quitting university despite family opposition","model":"claude"}
+{"text":"市民の批判をよそに、市は税金を上げた。","label":"correct","register":"written","situation":"City raising taxes despite criticism","model":"claude"}
+{"text":"先生の期待をよそに、彼は試験勉強をしなかった。","label":"correct","register":"written","situation":"Student not studying despite teacher's hopes","model":"claude"}
+{"text":"子どもたちは大人の心配をよそに、雪の中で元気に遊んでいます。","label":"correct","register":"polite","situation":"Children playing in snow despite adults' worry","model":"claude"}
+{"text":"周囲の批判をよそに、社長は計画を進めました。","label":"correct","register":"polite","situation":"President pushing a plan despite criticism","model":"claude"}

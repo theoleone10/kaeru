@@ -1,0 +1,6 @@
+{"text":"外は雨が降っているようです。","label":"correct","register":"polite","situation":"Looking out the window and guessing it's raining","model":"claude"}
+{"text":"母はもう寝たようだ。","label":"correct","register":"written","situation":"Noticing mother's light is off","model":"claude"}
+{"text":"この店は今日休みのようです。","label":"correct","register":"polite","situation":"Seeing a closed shop door","model":"claude"}
+{"text":"手が氷のように冷たいです。","label":"correct","register":"polite","situation":"Complaining about cold hands in winter","model":"claude"}
+{"text":"山田さんは野球が好きなようです。","label":"correct","register":"polite","situation":"Guessing a coworker's hobby from their desk","model":"claude"}
+{"text":"誰か来たようだ。","label":"correct","register":"casual","situation":"Hearing someone at the door","model":"claude"}

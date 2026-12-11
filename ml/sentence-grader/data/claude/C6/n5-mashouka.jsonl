@@ -1,0 +1,6 @@
+{"text":"かさを貸しましょうか。","label":"correct","register":"polite","situation":"Offering your umbrella to a coworker in the rain","model":"claude"}
+{"text":"私が写真をとりましょうか。","label":"correct","register":"polite","situation":"Offering to take a photo for tourists","model":"claude"}
+{"text":"何を飲みましょうか。","label":"correct","register":"polite","situation":"Deciding on drinks with a friend at a cafe","model":"claude"}
+{"text":"電気を消しましょうか。","label":"correct","register":"polite","situation":"Offering to turn off the lights","model":"claude"}
+{"text":"明日はどこへ行きましょうか。","label":"correct","register":"polite","situation":"Planning tomorrow's outing with a travel partner","model":"claude"}
+{"text":"駅まで送りましょうか。","label":"correct","register":"polite","situation":"Offering to drive a guest to the station","model":"claude"}

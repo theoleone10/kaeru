@@ -1,0 +1,6 @@
+{"text":"休みどころか、残業だ。","label":"correct","register":"casual","situation":"Complaining you got overtime instead of a day off","model":"claude"}
+{"text":"楽どころか、大変だ。","label":"correct","register":"casual","situation":"Saying a new part-time job is anything but easy","model":"claude"}
+{"text":"雨はやむどころか、強くなってきました。","label":"correct","register":"polite","situation":"Telling a host the rain is getting heavier","model":"claude"}
+{"text":"旅行どころか、近所の公園にも行けない。","label":"correct","register":"casual","situation":"Saying you are too busy to go anywhere","model":"claude"}
+{"text":"褒められるどころか、部長に叱られた。","label":"correct","register":"casual","situation":"Complaining your extra work was criticised, not praised","model":"claude"}
+{"text":"貯金どころか、毎月赤字です。","label":"correct","register":"polite","situation":"Admitting to a coworker you can't save money","model":"claude"}

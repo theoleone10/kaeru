@@ -1,0 +1,6 @@
+{"text":"傘を持たずに出かけた。","label":"correct","register":"casual","situation":"Regretting leaving the umbrella at home","model":"claude"}
+{"text":"地図を見ずに駅まで行けました。","label":"correct","register":"polite","situation":"Saying you found the station easily","model":"claude"}
+{"text":"誰にも相談せずに決めた。","label":"correct","register":"casual","situation":"Admitting a decision made alone","model":"claude"}
+{"text":"休まずに働きました。","label":"correct","register":"polite","situation":"Describing a busy workday","model":"claude"}
+{"text":"寝ずに勉強した。","label":"correct","register":"casual","situation":"Telling a friend about an all-nighter","model":"claude"}
+{"text":"砂糖を入れずにコーヒーを飲みます。","label":"correct","register":"polite","situation":"Telling a host how you take coffee","model":"claude"}

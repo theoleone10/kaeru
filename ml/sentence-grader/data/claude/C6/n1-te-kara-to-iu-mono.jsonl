@@ -1,0 +1,6 @@
+{"text":"兄は結婚してからというもの、すっかり落ち着いた。","label":"correct","register":"written","situation":"Describing how your brother changed after marriage","model":"claude"}
+{"text":"スマホを買ってからというもの、祖母は毎日写真を送ってくる。","label":"correct","register":"written","situation":"Describing grandmother's new smartphone habit","model":"claude"}
+{"text":"ジョギングを始めてからというもの、風邪をひかなくなりました。","label":"correct","register":"polite","situation":"Telling a coworker about the benefits of jogging","model":"claude"}
+{"text":"父は定年退職してからというもの、毎日庭の手入れをしている。","label":"correct","register":"written","situation":"Describing father's new routine after retiring","model":"claude"}
+{"text":"料理教室に通い始めてからというもの、外食が減った。","label":"correct","register":"written","situation":"Writing about eating out less since cooking classes","model":"claude"}
+{"text":"眼鏡を作ってからというもの、頭痛がなくなりました。","label":"correct","register":"polite","situation":"Telling a doctor your headaches stopped","model":"claude"}

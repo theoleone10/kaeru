@@ -1,0 +1,6 @@
+{"text":"今日、何曜日だっけ？","label":"correct","register":"casual","situation":"Losing track of days during vacation","model":"claude"}
+{"text":"レポートの締め切り、いつだっけ？","label":"correct","register":"casual","situation":"Asking a classmate about a deadline","model":"claude"}
+{"text":"田中さんの誕生日って、来週でしたっけ？","label":"correct","register":"polite","situation":"Checking a coworker's birthday with a colleague","model":"claude"}
+{"text":"この店、前にも来たっけ？","label":"correct","register":"casual","situation":"Entering a restaurant that feels familiar","model":"claude"}
+{"text":"駅までバスで何分でしたっけ？","label":"correct","register":"polite","situation":"Asking a host family about the bus","model":"claude"}
+{"text":"あの映画、誰と見たっけ？","label":"correct","register":"casual","situation":"Trying to remember who you watched a movie with","model":"claude"}

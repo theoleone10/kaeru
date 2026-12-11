@@ -1,0 +1,6 @@
+{"text":"図書館で飲食すべからず。","label":"correct","register":"written","situation":"A notice posted at the library entrance","model":"claude"}
+{"text":"工事中につき、関係者以外立ち入るべからず。","label":"correct","register":"written","situation":"A sign at a construction site","model":"claude"}
+{"text":"睡眠は健康に欠くべからざるものだ。","label":"correct","register":"written","situation":"Writing an essay about healthy habits","model":"claude"}
+{"text":"試験中は携帯電話を使用すべからず。","label":"correct","register":"written","situation":"Exam rules printed on the test paper","model":"claude"}
+{"text":"夜間に騒ぐべからず。","label":"correct","register":"written","situation":"A rule posted in a dormitory","model":"claude"}
+{"text":"展示品に触れるべからず。","label":"correct","register":"written","situation":"A sign next to museum exhibits","model":"claude"}

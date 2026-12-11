@@ -1,0 +1,6 @@
+{"text":"驚きを禁じ得なかった。","label":"correct","register":"written","situation":"Expressing strong surprise at news","model":"claude"}
+{"text":"涙を禁じ得なかった。","label":"correct","register":"written","situation":"Saying you could not hold back tears","model":"claude"}
+{"text":"不公平な判定に、怒りを禁じ得ません。","label":"correct","register":"polite","situation":"Expressing anger at an unfair referee call","model":"claude"}
+{"text":"彼女の見事な演奏には、感動を禁じ得なかった。","label":"correct","register":"written","situation":"Praising a moving piano performance","model":"claude"}
+{"text":"その言い訳には失笑を禁じ得ない。","label":"correct","register":"written","situation":"Reacting to a ridiculous excuse","model":"claude"}
+{"text":"戦争の写真を見て、憤りを禁じ得なかった。","label":"correct","register":"written","situation":"Reacting to war photos in a museum","model":"claude"}

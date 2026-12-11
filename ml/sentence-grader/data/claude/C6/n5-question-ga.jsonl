@@ -1,0 +1,6 @@
+{"text":"だれが窓を開けましたか。","label":"correct","register":"polite","situation":"Asking the class who opened the window","model":"claude"}
+{"text":"どれがいちばん安いですか。","label":"correct","register":"polite","situation":"Asking a clerk which item is cheapest","model":"claude"}
+{"text":"飲み物は何がいい？","label":"correct","register":"casual","situation":"Asking a friend what they want to drink","model":"claude"}
+{"text":"このカレー、だれが作ったの？","label":"correct","register":"casual","situation":"Asking family who made the curry","model":"claude"}
+{"text":"私が払います。","label":"correct","register":"polite","situation":"Answering who will pay the bill","model":"claude"}
+{"text":"どの店がおいしいですか。","label":"correct","register":"polite","situation":"Asking a local which restaurant is good","model":"claude"}

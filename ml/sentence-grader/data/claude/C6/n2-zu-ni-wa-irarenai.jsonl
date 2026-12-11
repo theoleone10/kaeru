@@ -1,0 +1,6 @@
+{"text":"言わずにはいられない。","label":"correct","register":"casual","situation":"Feeling you must speak up about something unfair","model":"claude"}
+{"text":"買わずにはいられない。","label":"correct","register":"casual","situation":"Seeing your favourite snack on sale","model":"claude"}
+{"text":"甘い物を見ると、食べずにはいられない。","label":"correct","register":"casual","situation":"Admitting your sweet tooth to a friend","model":"claude"}
+{"text":"その話を聞いて、怒らずにはいられなかった。","label":"correct","register":"casual","situation":"Telling a friend about an unfair story","model":"claude"}
+{"text":"困っている人を見たら、助けずにはいられません。","label":"correct","register":"polite","situation":"Explaining why you volunteer","model":"claude"}
+{"text":"結果が気になって、聞かないではいられなかった。","label":"correct","register":"casual","situation":"Asking your teacher about exam results early","model":"claude"}

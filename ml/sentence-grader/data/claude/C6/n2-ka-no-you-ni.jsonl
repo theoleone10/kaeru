@@ -1,0 +1,6 @@
+{"text":"春が来たかのようだ。","label":"correct","register":"written","situation":"Commenting on a warm day in midwinter","model":"claude"}
+{"text":"弟は何もなかったかのように笑っていた。","label":"correct","register":"written","situation":"Describing your brother acting normal after breaking a vase","model":"claude"}
+{"text":"部屋は誰も住んでいないかのように静かだった。","label":"correct","register":"written","situation":"Describing a very quiet apartment you visited","model":"claude"}
+{"text":"その猫は言葉がわかるかのように返事をする。","label":"correct","register":"written","situation":"Writing about your cat seeming to answer you","model":"claude"}
+{"text":"まるで見ていたかのように話すんですね。","label":"correct","register":"polite","situation":"Remarking that someone describes an event they didn't see","model":"claude"}
+{"text":"時間が止まったかのようだった。","label":"correct","register":"written","situation":"Describing a frozen moment during a car accident","model":"claude"}

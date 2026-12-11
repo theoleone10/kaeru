@@ -1,0 +1,6 @@
+{"text":"犬と猫がいます。","label":"correct","register":"polite","situation":"Telling a classmate about your pets","model":"claude"}
+{"text":"父と母は元気です。","label":"correct","register":"polite","situation":"Answering a question about your parents","model":"claude"}
+{"text":"りんごとバナナを買った。","label":"correct","register":"casual","situation":"Telling a roommate what fruit you bought","model":"claude"}
+{"text":"紅茶とケーキをください。","label":"correct","register":"polite","situation":"Ordering at a cafe","model":"claude"}
+{"text":"月曜日と水曜日に授業があります。","label":"correct","register":"polite","situation":"Explaining your class schedule","model":"claude"}
+{"text":"日本語と英語を勉強しています。","label":"correct","register":"polite","situation":"Introducing yourself and your studies","model":"claude"}

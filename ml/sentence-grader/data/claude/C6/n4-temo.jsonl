@@ -1,0 +1,6 @@
+{"text":"寒くても毎朝走ります。","label":"correct","register":"polite","situation":"Saying you run every morning even when cold","model":"claude"}
+{"text":"呼んでも返事がない。","label":"correct","register":"casual","situation":"Saying your brother doesn't answer when called","model":"claude"}
+{"text":"日曜日でも会社に行きます。","label":"correct","register":"polite","situation":"Saying you go to work even on Sundays","model":"claude"}
+{"text":"何度聞いても分かりません。","label":"correct","register":"polite","situation":"Saying you can't understand no matter how often you listen","model":"claude"}
+{"text":"安くても、それは買わないよ。","label":"correct","register":"casual","situation":"Telling a friend you won't buy it even if cheap","model":"claude"}
+{"text":"少し高くても、駅に近い部屋がいい。","label":"correct","register":"casual","situation":"Choosing an apartment near the station","model":"claude"}

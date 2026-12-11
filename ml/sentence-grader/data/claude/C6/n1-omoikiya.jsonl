@@ -1,0 +1,6 @@
+{"text":"勝つと思いきや負けた。","label":"correct","register":"written","situation":"Writing about a favourite team's surprise loss","model":"claude"}
+{"text":"高いと思いきや安かった。","label":"correct","register":"written","situation":"Blogging about a surprisingly cheap restaurant","model":"claude"}
+{"text":"晴れると思いきや、雨が降ってきた。","label":"correct","register":"written","situation":"Describing a ruined picnic day","model":"claude"}
+{"text":"兄は寝ていると思いきや、勉強していた。","label":"correct","register":"written","situation":"Surprised to find your brother studying","model":"claude"}
+{"text":"混んでいると思いきや、店はがらがらだった。","label":"correct","register":"written","situation":"Describing an unexpectedly empty shop on a holiday","model":"claude"}
+{"text":"試験は難しいと思いきや、意外に簡単だった。","label":"correct","register":"written","situation":"Blogging about an easier-than-expected driving test","model":"claude"}

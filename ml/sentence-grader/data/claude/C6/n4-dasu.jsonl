@@ -1,0 +1,6 @@
+{"text":"犬が急にほえ出した。","label":"correct","register":"casual","situation":"Saying the dog suddenly started barking","model":"claude"}
+{"text":"バスが急に動き出しました。","label":"correct","register":"polite","situation":"Explaining the bus suddenly started moving","model":"claude"}
+{"text":"子どもたちが急に歌い出しました。","label":"correct","register":"polite","situation":"Describing kids suddenly bursting into song","model":"claude"}
+{"text":"急に風が吹き出した。","label":"correct","register":"casual","situation":"Noticing the wind suddenly picked up","model":"claude"}
+{"text":"先生が急に怒り出しました。","label":"correct","register":"polite","situation":"Telling a parent the teacher suddenly got angry","model":"claude"}
+{"text":"夜中に歯が痛み出した。","label":"correct","register":"casual","situation":"Saying your tooth started hurting at night","model":"claude"}

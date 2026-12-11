@@ -1,0 +1,6 @@
+{"text":"飲み物はジュースにします。","label":"correct","register":"polite","situation":"Choosing a drink at a family restaurant","model":"claude"}
+{"text":"昼ご飯はラーメンにしよう。","label":"correct","register":"casual","situation":"Suggesting ramen for lunch to a friend","model":"claude"}
+{"text":"じゃあ、これにする。","label":"correct","register":"casual","situation":"Finally picking an item while shopping with a friend","model":"claude"}
+{"text":"旅行は来月にしました。","label":"correct","register":"polite","situation":"Telling a coworker you set the trip for next month","model":"claude"}
+{"text":"このかばんにします。","label":"correct","register":"polite","situation":"Telling a shop clerk which bag you'll take","model":"claude"}
+{"text":"プレゼントは花にしたよ。","label":"correct","register":"casual","situation":"Telling your sister what gift you chose for Mom","model":"claude"}

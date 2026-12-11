@@ -1,0 +1,6 @@
+{"text":"兄がゲームをくれた。","label":"correct","register":"casual","situation":"Showing a friend a game from your brother","model":"claude"}
+{"text":"姉が古いかばんをくれた。","label":"correct","register":"casual","situation":"Explaining where your bag came from","model":"claude"}
+{"text":"祖母がセーターをくれました。","label":"correct","register":"polite","situation":"Telling a teacher about a winter present","model":"claude"}
+{"text":"隣の人がみかんをくれました。","label":"correct","register":"polite","situation":"Mentioning a neighbour's gift of oranges","model":"claude"}
+{"text":"友だちがお土産をくれたよ。","label":"correct","register":"casual","situation":"Telling family a friend brought you a souvenir","model":"claude"}
+{"text":"部長がチケットをくださいました。","label":"correct","register":"polite","situation":"Saying your manager gave you concert tickets","model":"claude"}

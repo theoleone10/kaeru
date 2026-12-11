@@ -1,0 +1,6 @@
+{"text":"アニメがきっかけです。","label":"correct","register":"polite","situation":"Explaining what got you into Japanese","model":"claude"}
+{"text":"ある歌がきっかけでした。","label":"correct","register":"polite","situation":"Explaining why you started playing piano","model":"claude"}
+{"text":"引っ越しをきっかけに、自炊を始めた。","label":"correct","register":"casual","situation":"Telling a friend you started cooking for yourself","model":"claude"}
+{"text":"友達の一言がきっかけで、ダイエットを始めました。","label":"correct","register":"polite","situation":"Explaining to a coworker why you started dieting","model":"claude"}
+{"text":"入院をきっかけに、健康に気をつけるようになった。","label":"correct","register":"casual","situation":"Telling a friend how a hospital stay changed you","model":"claude"}
+{"text":"旅行をきっかけに、二人は仲良くなった。","label":"correct","register":"casual","situation":"Describing how two classmates became close","model":"claude"}

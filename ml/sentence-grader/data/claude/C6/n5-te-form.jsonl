@@ -1,0 +1,6 @@
+{"text":"晩ご飯を食べて、お風呂に入ります。","label":"correct","register":"polite","situation":"Describing your evening routine","model":"claude"}
+{"text":"服を着て、出かけた。","label":"correct","register":"casual","situation":"Telling a friend what you did this morning","model":"claude"}
+{"text":"窓を開けて、掃除をしました。","label":"correct","register":"polite","situation":"Reporting how you cleaned the room","model":"claude"}
+{"text":"映画を見て、泣いた。","label":"correct","register":"casual","situation":"Telling a friend about a sad movie","model":"claude"}
+{"text":"今日は早く寝て、明日がんばる。","label":"correct","register":"casual","situation":"Saying your plan the night before an exam","model":"claude"}
+{"text":"めがねをかけて、新聞を読みます。","label":"correct","register":"polite","situation":"Describing your grandfather's morning","model":"claude"}

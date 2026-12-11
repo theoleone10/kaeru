@@ -1,0 +1,6 @@
+{"text":"絵に触ってはいけません。","label":"correct","register":"polite","situation":"A museum rule about the paintings","model":"claude"}
+{"text":"川で泳いではいけない。","label":"correct","register":"casual","situation":"A parent warning a child about the river","model":"claude"}
+{"text":"子どもはお酒を飲んではいけません。","label":"correct","register":"polite","situation":"Explaining a law to a child","model":"claude"}
+{"text":"試験で辞書を使ってはいけません。","label":"correct","register":"polite","situation":"A teacher stating exam rules","model":"claude"}
+{"text":"この池で魚をとってはいけません。","label":"correct","register":"polite","situation":"A park rule about the pond","model":"claude"}
+{"text":"授業中にスマホを使ってはいけません。","label":"correct","register":"polite","situation":"A teacher explaining classroom rules","model":"claude"}

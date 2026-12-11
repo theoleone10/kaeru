@@ -1,0 +1,6 @@
+{"text":"これは私のミスにほかならない。","label":"correct","register":"written","situation":"Taking full responsibility for an error at work","model":"claude"}
+{"text":"失敗は成功への一歩にほかならない。","label":"correct","register":"written","situation":"Writing an essay about learning from failure","model":"claude"}
+{"text":"事故の原因は不注意にほかならない。","label":"correct","register":"written","situation":"Stating the cause of a traffic accident in a report","model":"claude"}
+{"text":"合格できたのは、先生のおかげにほかならない。","label":"correct","register":"written","situation":"Thanking a teacher after passing an exam","model":"claude"}
+{"text":"彼が厳しいのは、君を思うからにほかならない。","label":"correct","register":"written","situation":"Explaining a strict coach really cares","model":"claude"}
+{"text":"この優勝は、チーム全員の努力の結果にほかなりません。","label":"correct","register":"polite","situation":"A captain's speech after winning a tournament","model":"claude"}

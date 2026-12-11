@@ -1,0 +1,6 @@
+{"text":"学生にあるまじき態度だ。","label":"correct","register":"written","situation":"Criticizing a student who insulted a teacher","model":"claude"}
+{"text":"医者にあるまじきミスだ。","label":"correct","register":"written","situation":"Reacting to news of a medical error","model":"claude"}
+{"text":"店員にあるまじき言葉づかいだ。","label":"correct","register":"written","situation":"Complaining about a rude clerk","model":"claude"}
+{"text":"子どもを叩くなど、許すまじき行為だ。","label":"correct","register":"written","situation":"Writing an opinion about child abuse","model":"claude"}
+{"text":"約束を破るとは、親にあるまじきことだ。","label":"correct","register":"written","situation":"Criticizing a parent who broke a promise","model":"claude"}
+{"text":"審判を怒鳴るとは、選手にあるまじき振る舞いだ。","label":"correct","register":"written","situation":"Criticizing a player in a sports column","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"線路に沿って歩いた。","label":"correct","register":"written","situation":"Describing your walk home in a diary","model":"claude"}
+{"text":"予定に沿って進めます。","label":"correct","register":"polite","situation":"Telling your boss how the project will proceed","model":"claude"}
+{"text":"データに基づいた意見を言ってください。","label":"correct","register":"polite","situation":"Asking team members for evidence-based opinions","model":"claude"}
+{"text":"経験に基づいて話します。","label":"correct","register":"polite","situation":"Starting a talk to new students","model":"claude"}
+{"text":"規則に基づいて判断する。","label":"correct","register":"written","situation":"Explaining how a club decides penalties","model":"claude"}
+{"text":"海岸に沿って道が続いている。","label":"correct","register":"written","situation":"Describing the road on a seaside trip","model":"claude"}

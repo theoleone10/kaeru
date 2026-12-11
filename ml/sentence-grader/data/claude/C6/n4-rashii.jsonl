@@ -1,0 +1,6 @@
+{"text":"山田さんは風邪らしいです。","label":"correct","register":"polite","situation":"Passing on why a classmate is absent","model":"claude"}
+{"text":"あの店は安いらしい。","label":"correct","register":"casual","situation":"Sharing what you heard about a shop","model":"claude"}
+{"text":"新しい先生は厳しいらしいです。","label":"correct","register":"polite","situation":"Sharing a rumour about a new teacher","model":"claude"}
+{"text":"駅前に新しいカフェができたらしい。","label":"correct","register":"casual","situation":"Telling a friend news about a new cafe","model":"claude"}
+{"text":"週末は晴れるらしい。","label":"correct","register":"casual","situation":"Passing on the weekend weather","model":"claude"}
+{"text":"鈴木さんは歌が上手らしいよ。","label":"correct","register":"casual","situation":"Gossiping before karaoke","model":"claude"}

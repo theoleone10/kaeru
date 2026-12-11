@@ -1,0 +1,6 @@
+{"text":"ここに座ってください。","label":"correct","register":"polite","situation":"Offering a guest a seat","model":"claude"}
+{"text":"ゆっくり話してください。","label":"correct","register":"polite","situation":"Asking a shop clerk to speak slowly","model":"claude"}
+{"text":"この薬を一日三回飲んでください。","label":"correct","register":"polite","situation":"A pharmacist explaining medicine to a patient","model":"claude"}
+{"text":"宿題は金曜日に出してください。","label":"correct","register":"polite","situation":"A teacher giving a homework deadline","model":"claude"}
+{"text":"好きな色を選んでください。","label":"correct","register":"polite","situation":"A shop clerk asking a customer to pick a color","model":"claude"}
+{"text":"教科書の十ページを開いてください。","label":"correct","register":"polite","situation":"A teacher starting the lesson","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"秋といえば読書だ。","label":"correct","register":"casual","situation":"Saying what autumn makes you think of","model":"claude"}
+{"text":"冬といえば、やっぱり鍋だよね。","label":"correct","register":"casual","situation":"Chatting with a friend about winter food","model":"claude"}
+{"text":"旅行といえば、来月沖縄に行くんだ。","label":"correct","register":"casual","situation":"Picking up a friend's mention of travel","model":"claude"}
+{"text":"山田さんというと、営業部の方ですか。","label":"correct","register":"polite","situation":"Checking which Yamada a coworker means","model":"claude"}
+{"text":"夏の果物といったら、スイカでしょう。","label":"correct","register":"casual","situation":"Naming the first summer fruit that comes to mind","model":"claude"}
+{"text":"京都といえば、お寺ですね。","label":"correct","register":"polite","situation":"Talking with a host family about Kyoto","model":"claude"}

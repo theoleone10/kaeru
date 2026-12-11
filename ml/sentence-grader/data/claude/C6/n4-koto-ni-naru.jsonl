@@ -1,0 +1,6 @@
+{"text":"引っ越すことになった。","label":"correct","register":"casual","situation":"Telling a friend your family is moving","model":"claude"}
+{"text":"入院することになった。","label":"correct","register":"casual","situation":"Telling a friend the doctor wants you in hospital","model":"claude"}
+{"text":"来週、テストをすることになりました。","label":"correct","register":"polite","situation":"Announcing a test was scheduled for next week","model":"claude"}
+{"text":"春から東京で働くことになった。","label":"correct","register":"casual","situation":"Sharing news about your new job placement","model":"claude"}
+{"text":"この学校では制服を着ることになっています。","label":"correct","register":"polite","situation":"Explaining the school uniform rule to a visitor","model":"claude"}
+{"text":"ここではたばこを吸わないことになっています。","label":"correct","register":"polite","situation":"Telling a guest smoking isn't allowed here","model":"claude"}

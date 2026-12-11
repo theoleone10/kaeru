@@ -1,0 +1,6 @@
+{"text":"ただの風邪にすぎない。","label":"correct","register":"written","situation":"Reassuring yourself about a mild illness","model":"claude"}
+{"text":"まだ半分に過ぎない。","label":"correct","register":"written","situation":"Noting progress on a long thesis","model":"claude"}
+{"text":"成功したのは運が良かったにすぎない。","label":"correct","register":"written","situation":"Being modest about winning a contest","model":"claude"}
+{"text":"これは私の意見にすぎません。","label":"correct","register":"polite","situation":"Sharing a personal opinion at a meeting","model":"claude"}
+{"text":"給料が上がったといっても、千円に過ぎません。","label":"correct","register":"polite","situation":"Telling a coworker about a small raise","model":"claude"}
+{"text":"彼の話は作り話に過ぎなかった。","label":"correct","register":"written","situation":"Writing about a classmate's exaggerated story","model":"claude"}

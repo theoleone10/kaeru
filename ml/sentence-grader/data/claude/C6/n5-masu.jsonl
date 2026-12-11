@@ -1,0 +1,6 @@
+{"text":"毎朝コーヒーを飲みます。","label":"correct","register":"polite","situation":"Describing your morning habit","model":"claude"}
+{"text":"明日、東京へ行きます。","label":"correct","register":"polite","situation":"Telling a coworker about tomorrow's trip","model":"claude"}
+{"text":"私は七時に起きます。","label":"correct","register":"polite","situation":"Telling a host family when you wake up","model":"claude"}
+{"text":"週末はよく映画を見ます。","label":"correct","register":"polite","situation":"Talking about your weekend hobby","model":"claude"}
+{"text":"今日は早く帰ります。","label":"correct","register":"polite","situation":"Telling your boss you'll leave early today","model":"claude"}
+{"text":"毎日バスで学校に来ます。","label":"correct","register":"polite","situation":"Explaining how you get to school","model":"claude"}

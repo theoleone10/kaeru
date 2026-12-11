@@ -1,0 +1,6 @@
+{"text":"何か言いたげだね。","label":"correct","register":"casual","situation":"Noticing a friend seems to want to say something","model":"claude"}
+{"text":"妹は得意げな顔をした。","label":"correct","register":"casual","situation":"Describing your sister showing off her test score","model":"claude"}
+{"text":"彼女は悲しげな目をしていた。","label":"correct","register":"written","situation":"Describing a classmate who looked sad","model":"claude"}
+{"text":"父は満足げにうなずいた。","label":"correct","register":"written","situation":"Describing your father approving of your cooking","model":"claude"}
+{"text":"弟は不安げな顔で私を見た。","label":"correct","register":"written","situation":"Describing your brother before his first day of school","model":"claude"}
+{"text":"彼は自信ありげに答えました。","label":"correct","register":"polite","situation":"Telling a teacher how a student answered in class","model":"claude"}

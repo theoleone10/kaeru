@@ -1,0 +1,6 @@
+{"text":"早くしてくれ。","label":"correct","register":"casual","situation":"Telling a slow friend to hurry up","model":"claude"}
+{"text":"塩を取ってくれ。","label":"correct","register":"casual","situation":"Father asking his son for the salt at dinner","model":"claude"}
+{"text":"笑わないでくれ。","label":"correct","register":"casual","situation":"Asking a close friend not to laugh","model":"claude"}
+{"text":"ドアを閉めてくれ。","label":"correct","register":"casual","situation":"Asking a younger brother to shut the door","model":"claude"}
+{"text":"着いたら電話してくれ。","label":"correct","register":"casual","situation":"Telling a friend to call after arriving","model":"claude"}
+{"text":"テレビの音を小さくしてくれ。","label":"correct","register":"casual","situation":"Asking a roommate to turn the TV down","model":"claude"}

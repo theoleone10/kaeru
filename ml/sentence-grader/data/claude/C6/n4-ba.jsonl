@@ -1,0 +1,6 @@
+{"text":"薬を飲めば治りますよ。","label":"correct","register":"polite","situation":"Reassuring a coworker with a cold","model":"claude"}
+{"text":"雨が降れば、中止です。","label":"correct","register":"polite","situation":"Explaining the rule for a school sports day","model":"claude"}
+{"text":"時間があれば、手伝うよ。","label":"correct","register":"casual","situation":"Offering to help a friend move","model":"claude"}
+{"text":"早く寝れば、朝起きられるよ。","label":"correct","register":"casual","situation":"Advising a sibling who keeps oversleeping","model":"claude"}
+{"text":"この本を読めば、分かると思う。","label":"correct","register":"casual","situation":"Recommending a book to a classmate","model":"claude"}
+{"text":"天気がよければ、海に行きたいです。","label":"correct","register":"polite","situation":"Talking about weekend plans with a teacher","model":"claude"}

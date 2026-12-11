@@ -1,0 +1,6 @@
+{"text":"店によって値段が違う。","label":"correct","register":"casual","situation":"Comparing prices while shopping with a friend","model":"claude"}
+{"text":"雪による事故が多い。","label":"correct","register":"casual","situation":"Talking about winter driving","model":"claude"}
+{"text":"天気によって、予定を変えます。","label":"correct","register":"polite","situation":"Explaining a flexible weekend plan","model":"claude"}
+{"text":"台風によって、電車が止まりました。","label":"correct","register":"polite","situation":"Explaining to a teacher why you were late","model":"claude"}
+{"text":"場合によっては、遅れるかもしれません。","label":"correct","register":"polite","situation":"Warning a client about a possible delay","model":"claude"}
+{"text":"インターネットによって、生活が便利になった。","label":"correct","register":"casual","situation":"Talking with a grandparent about modern life","model":"claude"}

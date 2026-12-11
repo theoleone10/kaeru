@@ -1,0 +1,6 @@
+{"text":"先週はとても暇でした。","label":"correct","register":"polite","situation":"Talking about last week","model":"claude"}
+{"text":"子どものころ、野菜が嫌いでした。","label":"correct","register":"polite","situation":"Talking about childhood food dislikes","model":"claude"}
+{"text":"店は静かじゃなかったです。","label":"correct","register":"polite","situation":"Describing a restaurant visit","model":"claude"}
+{"text":"その人は先生ではありませんでした。","label":"correct","register":"polite","situation":"Correcting a misunderstanding","model":"claude"}
+{"text":"旅行はどうでしたか。","label":"correct","register":"polite","situation":"Asking a coworker about a trip","model":"claude"}
+{"text":"父は元気でした。","label":"correct","register":"polite","situation":"Reporting on a visit home","model":"claude"}

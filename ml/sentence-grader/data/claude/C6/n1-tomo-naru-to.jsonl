@@ -1,0 +1,6 @@
+{"text":"夏ともなれば海が混む。","label":"correct","register":"written","situation":"Saying beaches get crowded in summer","model":"claude"}
+{"text":"医者ともなれば忙しい。","label":"correct","register":"written","situation":"Saying doctors are naturally busy","model":"claude"}
+{"text":"中学生ともなると、勉強も難しくなる。","label":"correct","register":"written","situation":"Saying study gets harder in junior high","model":"claude"}
+{"text":"部長ともなると、休みも取りにくいようです。","label":"correct","register":"polite","situation":"Saying department heads struggle to take leave","model":"claude"}
+{"text":"八十歳ともなると、無理はできません。","label":"correct","register":"polite","situation":"An elderly person explaining their limits","model":"claude"}
+{"text":"夜十時ともなると、店はどこも閉まっている。","label":"correct","register":"written","situation":"Saying shops close by ten at night","model":"claude"}

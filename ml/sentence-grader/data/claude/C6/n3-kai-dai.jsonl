@@ -1,0 +1,6 @@
+{"text":"明日は暇かい？","label":"correct","register":"casual","situation":"Grandfather asking a grandson about plans","model":"claude"}
+{"text":"もう帰るのかい？","label":"correct","register":"casual","situation":"Uncle seeing a guest leave early","model":"claude"}
+{"text":"何を探しているんだい？","label":"correct","register":"casual","situation":"Shopkeeper talking to a young customer","model":"claude"}
+{"text":"どうして泣いているんだい？","label":"correct","register":"casual","situation":"Father comforting a crying child","model":"claude"}
+{"text":"宿題はもう終わったかい？","label":"correct","register":"casual","situation":"Father checking on his son","model":"claude"}
+{"text":"誰と旅行に行くんだい？","label":"correct","register":"casual","situation":"Grandfather asking about travel plans","model":"claude"}

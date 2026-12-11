@@ -1,0 +1,6 @@
+{"text":"嘘はつくべきではない。","label":"correct","register":"casual","situation":"Telling a friend lying is wrong","model":"claude"}
+{"text":"若いうちに旅行するべきだ。","label":"correct","register":"casual","situation":"Giving your opinion on travel","model":"claude"}
+{"text":"人には親切にするべきです。","label":"correct","register":"polite","situation":"Explaining a value you learned from parents","model":"claude"}
+{"text":"この映画は一度見るべきだよ。","label":"correct","register":"casual","situation":"Recommending a film to a friend","model":"claude"}
+{"text":"学生が読むべき本を教えてください。","label":"correct","register":"polite","situation":"Asking a librarian for book recommendations","model":"claude"}
+{"text":"電車の中で大声で話すべきではありません。","label":"correct","register":"polite","situation":"Discussing train manners in class","model":"claude"}

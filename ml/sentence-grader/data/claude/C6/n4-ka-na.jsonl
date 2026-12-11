@@ -1,0 +1,6 @@
+{"text":"明日、雪が降るかな。","label":"correct","register":"casual","situation":"Wondering about tomorrow's weather","model":"claude"}
+{"text":"この服、似合うかな。","label":"correct","register":"casual","situation":"Trying on clothes in a shop","model":"claude"}
+{"text":"バス、まだ来ないかな。","label":"correct","register":"casual","situation":"Waiting impatiently at the bus stop","model":"claude"}
+{"text":"あの店、今日開いてるかな。","label":"correct","register":"casual","situation":"Wondering if a shop is open today","model":"claude"}
+{"text":"お母さん、喜んでくれるかな。","label":"correct","register":"casual","situation":"Wondering if mom will like your present","model":"claude"}
+{"text":"どこで昼ご飯を食べようかな。","label":"correct","register":"casual","situation":"Deciding where to eat lunch","model":"claude"}

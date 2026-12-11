@@ -1,0 +1,6 @@
+{"text":"明日、雨だって。","label":"correct","register":"casual","situation":"Passing on the weather forecast to a friend","model":"claude"}
+{"text":"富士山って、何メートル？","label":"correct","register":"casual","situation":"Asking a friend about Mt. Fuji","model":"claude"}
+{"text":"すき焼きって、どんな料理？","label":"correct","register":"casual","situation":"Asking a friend about a Japanese dish","model":"claude"}
+{"text":"パン屋さん、今日休みだって。","label":"correct","register":"casual","situation":"Telling your sister the bakery is closed","model":"claude"}
+{"text":"先生が宿題は来週でいいって。","label":"correct","register":"casual","situation":"Telling a classmate what the teacher said","model":"claude"}
+{"text":"山田さん、会社を辞めるんだって。","label":"correct","register":"casual","situation":"Sharing news about a coworker","model":"claude"}

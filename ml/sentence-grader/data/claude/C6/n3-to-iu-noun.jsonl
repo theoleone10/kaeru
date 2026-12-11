@@ -1,0 +1,6 @@
+{"text":"先生が入院したという話を聞きました。","label":"correct","register":"polite","situation":"Telling a classmate news about your teacher","model":"claude"}
+{"text":"駅前にカフェができるといううわさを聞いた。","label":"correct","register":"casual","situation":"Sharing a rumour about a new cafe","model":"claude"}
+{"text":"明日は雪が降るという予報だ。","label":"correct","register":"casual","situation":"Telling your family about tomorrow's weather","model":"claude"}
+{"text":"ポチという犬がいます。","label":"correct","register":"polite","situation":"Introducing your pet in a class speech","model":"claude"}
+{"text":"会社をやめたいという気持ちがある。","label":"correct","register":"casual","situation":"Confiding in a friend about your job","model":"claude"}
+{"text":"鈴木という人が来たよ。","label":"correct","register":"casual","situation":"Telling your father a visitor came by","model":"claude"}

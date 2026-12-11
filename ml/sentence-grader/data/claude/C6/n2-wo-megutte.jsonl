@@ -1,0 +1,6 @@
+{"text":"順番をめぐってもめた。","label":"correct","register":"written","situation":"Writing about kids arguing over turns","model":"claude"}
+{"text":"土地をめぐる争いだ。","label":"correct","register":"written","situation":"Summarising a news story about a land dispute","model":"claude"}
+{"text":"新しい駅の場所をめぐって、意見が分かれた。","label":"correct","register":"written","situation":"Reporting on a town meeting","model":"claude"}
+{"text":"給料をめぐる問題が起きた。","label":"correct","register":"written","situation":"Describing trouble at a company","model":"claude"}
+{"text":"優勝をめぐって、三つのチームが争っている。","label":"correct","register":"written","situation":"Writing about a close league race","model":"claude"}
+{"text":"校則をめぐって、生徒と先生が話し合いました。","label":"correct","register":"polite","situation":"Reporting a school debate to parents","model":"claude"}

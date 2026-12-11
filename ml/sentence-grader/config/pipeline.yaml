@@ -30,13 +30,28 @@ c3:
   min_chars: 5
   max_chars: 30
 
+c6:                        # r5: learner-style correct answers written by Claude (prompts/C6-learner-correct.md)
+  per_point: 6
+  min_chars: 4
+  max_chars: 30            # N5-N3
+  max_chars_upper: 40      # N2-N1
+  eval_ngram: 2            # reject a sentence whose character-bigram Jaccard with any E1 sentence of its point reaches eval_jaccard
+  eval_jaccard: 0.6
+
 c4:
   batch_size: 100
   pilot_batches: 3         # pilot: 300 corruptions, round-robin over rule_id so every rule is checked
   full_sample_rate: 0.03
 
+target_check:              # 02b_target_check.py (r5): drop Tatoeba positives whose target match is only inside another word
+  enabled: true
+  exempt_points: [n4-dasu, n3-kakeru, n2-nuku, n3-kiru, n4-hajimeru-owaru]  # compound verbs UniDic keeps as one word (飛び出す, 話しかける)
+
 assemble:
-  correct_share: 0.4
+  correct_share: 0.4       # target; r5 pairing keeps every corruption's parent, which can push it higher
+  pair_parents: true       # r5: keep a corruption or junk row only together with its correct parent
+  length_buckets: [8, 12, 16, 24]   # r5: character-length bucket edges
+  min_bucket_correct_share: 0.35    # r5: in every length bucket at least this share is correct
   max_error_type_share: 0.3
   jaccard: 0.9
   ngram: 5

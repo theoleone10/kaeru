@@ -1,0 +1,6 @@
+{"text":"来週はテストがないということです。","label":"correct","register":"polite","situation":"Passing on news from the teacher to classmates","model":"claude"}
+{"text":"田中さんは今日休みだということだ。","label":"correct","register":"casual","situation":"Relaying a message about a coworker's absence","model":"claude"}
+{"text":"つまり、合格ということ？","label":"correct","register":"casual","situation":"Checking whether you passed the exam","model":"claude"}
+{"text":"駅前に新しい店ができるということです。","label":"correct","register":"polite","situation":"Sharing news you heard about your neighbourhood","model":"claude"}
+{"text":"先生によると、授業は三時までということです。","label":"correct","register":"polite","situation":"Telling classmates when class ends today","model":"claude"}
+{"text":"靴がないということは、もう出かけたんだね。","label":"correct","register":"casual","situation":"Noticing your sister's shoes are gone from the entrance","model":"claude"}

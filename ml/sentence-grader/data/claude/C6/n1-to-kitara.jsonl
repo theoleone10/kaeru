@@ -1,0 +1,6 @@
+{"text":"弟ときたら嘘ばかりだ。","label":"correct","register":"casual","situation":"Complaining about a little brother who lies","model":"claude"}
+{"text":"父ときたらまた寝てる。","label":"correct","register":"casual","situation":"Complaining that dad is sleeping again","model":"claude"}
+{"text":"うちの猫ときたら、全然言うことを聞かない。","label":"correct","register":"casual","situation":"Complaining about a disobedient cat","model":"claude"}
+{"text":"夫ときたら、家事を何もしないんです。","label":"correct","register":"polite","situation":"Complaining to a friend about a husband","model":"claude"}
+{"text":"最近の天気ときたら、毎日雨ばかりですね。","label":"correct","register":"polite","situation":"Complaining about the rainy weather","model":"claude"}
+{"text":"このパソコンときたら、すぐ固まって困ります。","label":"correct","register":"polite","situation":"Complaining about a computer that freezes","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"悩んだ末に断った。","label":"correct","register":"written","situation":"Writing about declining a job offer","model":"claude"}
+{"text":"迷った末、赤い靴を買った。","label":"correct","register":"written","situation":"Writing about a long shopping trip","model":"claude"}
+{"text":"何度も失敗した末に、やっと成功した。","label":"correct","register":"written","situation":"Describing a science experiment","model":"claude"}
+{"text":"三時間の議論の末、結論が出た。","label":"correct","register":"written","situation":"Recording a long committee meeting","model":"claude"}
+{"text":"家族と相談した末に、転職を決めました。","label":"correct","register":"polite","situation":"Telling your boss you are quitting","model":"claude"}
+{"text":"苦労の末、店を開くことができました。","label":"correct","register":"polite","situation":"A cafe owner speaking at an opening","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"暇だし、映画でも見る？","label":"correct","register":"casual","situation":"Inviting a friend to watch a movie","model":"claude"}
+{"text":"兄は頭もいいし、スポーツもできる。","label":"correct","register":"casual","situation":"Describing your talented older brother","model":"claude"}
+{"text":"今日は寒いですし、家で本を読みます。","label":"correct","register":"polite","situation":"Explaining your plan to stay in","model":"claude"}
+{"text":"明日は早いし、もう寝ます。","label":"correct","register":"polite","situation":"Excusing yourself early before a busy day","model":"claude"}
+{"text":"この部屋は明るいし、静かだし、気に入った。","label":"correct","register":"casual","situation":"Telling a friend why you chose an apartment","model":"claude"}
+{"text":"眠いし、今日はもう寝る。","label":"correct","register":"casual","situation":"Telling family you are going to bed","model":"claude"}

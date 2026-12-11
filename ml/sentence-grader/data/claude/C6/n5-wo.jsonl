@@ -1,0 +1,6 @@
+{"text":"部屋をそうじしました。","label":"correct","register":"polite","situation":"Telling your host mom what you did","model":"claude"}
+{"text":"夜はいつも音楽を聞く。","label":"correct","register":"casual","situation":"Talking about your evening habit","model":"claude"}
+{"text":"毎晩、日記を書きます。","label":"correct","register":"polite","situation":"Describing a daily habit to a teacher","model":"claude"}
+{"text":"新しいくつを買いました。","label":"correct","register":"polite","situation":"Telling a coworker about shopping","model":"claude"}
+{"text":"昼ご飯にラーメンを食べた。","label":"correct","register":"casual","situation":"Telling a friend what you had for lunch","model":"claude"}
+{"text":"友だちに手紙を送りました。","label":"correct","register":"polite","situation":"Talking about keeping in touch with a friend","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"二人で行きましょう。","label":"correct","register":"polite","situation":"Inviting a friend to go together","model":"claude"}
+{"text":"全部で千円です。","label":"correct","register":"polite","situation":"A cashier telling the total","model":"claude"}
+{"text":"みんなで写真を撮った。","label":"correct","register":"casual","situation":"Talking about a class trip","model":"claude"}
+{"text":"このペンは五本で三百円です。","label":"correct","register":"polite","situation":"Reading a price tag","model":"claude"}
+{"text":"一人で晩ご飯を作りました。","label":"correct","register":"polite","situation":"Saying you cooked dinner alone","model":"claude"}
+{"text":"三人で映画を見た。","label":"correct","register":"casual","situation":"Telling a friend about the weekend","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"量はともかく味はいい。","label":"correct","register":"casual","situation":"Reviewing a small lunch set","model":"claude"}
+{"text":"形はともかくおいしい。","label":"correct","register":"casual","situation":"Tasting cookies your little brother baked","model":"claude"}
+{"text":"値段はともかく、デザインがいいね。","label":"correct","register":"casual","situation":"Looking at a bag with a friend","model":"claude"}
+{"text":"結果はともかく、よく頑張ったね。","label":"correct","register":"casual","situation":"Comforting a friend after a match","model":"claude"}
+{"text":"前置きはさておき、さっそく始めましょう。","label":"correct","register":"polite","situation":"Starting a club presentation","model":"claude"}
+{"text":"天気はともかく、旅行は楽しかったです。","label":"correct","register":"polite","situation":"Telling a coworker about your weekend trip","model":"claude"}

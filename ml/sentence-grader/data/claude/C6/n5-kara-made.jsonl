@@ -1,0 +1,6 @@
+{"text":"仕事は八時からです。","label":"correct","register":"polite","situation":"Telling a friend when your shift starts","model":"claude"}
+{"text":"図書館は何時までですか。","label":"correct","register":"polite","situation":"Asking about the library's closing time","model":"claude"}
+{"text":"駅からバスに乗ります。","label":"correct","register":"polite","situation":"Explaining your commute to a coworker","model":"claude"}
+{"text":"昨日は夜十時まで働いた。","label":"correct","register":"casual","situation":"Complaining to a friend about overtime","model":"claude"}
+{"text":"夏休みは来週までです。","label":"correct","register":"polite","situation":"Telling a teacher when vacation ends","model":"claude"}
+{"text":"東京から大阪までしんかんせんで行きます。","label":"correct","register":"polite","situation":"Describing your travel plan to a host","model":"claude"}

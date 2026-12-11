@@ -1,0 +1,6 @@
+{"text":"立場上、言えません。","label":"correct","register":"polite","situation":"Declining to share confidential company information","model":"claude"}
+{"text":"予算上、無理です。","label":"correct","register":"polite","situation":"Rejecting a costly proposal at a meeting","model":"claude"}
+{"text":"安全上の理由で、この道は通れません。","label":"correct","register":"polite","situation":"Explaining a closed road to a tourist","model":"claude"}
+{"text":"仕事上のミスは誰にでもある。","label":"correct","register":"written","situation":"Comforting a new employee after an error","model":"claude"}
+{"text":"この映画は教育上よくない。","label":"correct","register":"written","situation":"A parent judging a violent film unsuitable for kids","model":"claude"}
+{"text":"都合上、会議は来週になった。","label":"correct","register":"written","situation":"Noting a meeting was moved for scheduling reasons","model":"claude"}

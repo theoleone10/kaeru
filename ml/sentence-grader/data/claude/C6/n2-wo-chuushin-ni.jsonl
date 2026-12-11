@@ -1,0 +1,6 @@
+{"text":"関東を中心に雨が降る。","label":"correct","register":"written","situation":"Reading tomorrow's weather forecast","model":"claude"}
+{"text":"野菜を中心に食べる。","label":"correct","register":"written","situation":"Describing your new diet","model":"claude"}
+{"text":"来週のテストは漢字を中心に出ます。","label":"correct","register":"polite","situation":"Teacher announcing what the test covers","model":"claude"}
+{"text":"このチームは山田さんを中心にまとまっている。","label":"correct","register":"written","situation":"Describing who leads your work team","model":"claude"}
+{"text":"子どもを中心とした料理教室です。","label":"correct","register":"polite","situation":"Introducing a cooking class you run","model":"claude"}
+{"text":"台風の被害は九州を中心に広がった。","label":"correct","register":"written","situation":"Summarising news about a typhoon","model":"claude"}

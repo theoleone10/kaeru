@@ -1,0 +1,6 @@
+{"text":"弟は帰るが早いか、ゲームを始めた。","label":"correct","register":"written","situation":"Describing a younger brother after school","model":"claude"}
+{"text":"猫は餌を見るが早いか、飛びついた。","label":"correct","register":"written","situation":"Describing a hungry cat at dinnertime","model":"claude"}
+{"text":"セールが始まるが早いか、商品は売り切れた。","label":"correct","register":"written","situation":"Writing about a popular shopping sale","model":"claude"}
+{"text":"彼女は電話を切るが早いか、家を飛び出した。","label":"correct","register":"written","situation":"Describing a friend rushing out after a call","model":"claude"}
+{"text":"父は横になるが早いか、いびきをかき始めた。","label":"correct","register":"written","situation":"Describing a tired father after work","model":"claude"}
+{"text":"子どもたちは席に着くが早いか、弁当を食べ始めた。","label":"correct","register":"written","situation":"Describing a school picnic lunch","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"ここから海が見えるよ。","label":"correct","register":"casual","situation":"Showing a friend the view from your room","model":"claude"}
+{"text":"後ろの席だと黒板がよく見えません。","label":"correct","register":"polite","situation":"Asking the teacher to change seats","model":"claude"}
+{"text":"電話の声がよく聞こえない。","label":"correct","register":"casual","situation":"Telling a friend the phone line is bad","model":"claude"}
+{"text":"山の上から町が見えました。","label":"correct","register":"polite","situation":"Describing a hiking trip to a coworker","model":"claude"}
+{"text":"外から子どもの声が聞こえる。","label":"correct","register":"casual","situation":"Noticing children playing outside","model":"claude"}
+{"text":"雨の音が聞こえる。","label":"correct","register":"casual","situation":"Lying in bed on a rainy night","model":"claude"}

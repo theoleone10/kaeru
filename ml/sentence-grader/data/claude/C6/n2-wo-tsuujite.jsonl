@@ -1,0 +1,6 @@
+{"text":"母を通じて知った。","label":"correct","register":"written","situation":"Saying how you heard about a cousin's wedding","model":"claude"}
+{"text":"姉を通して頼んだ。","label":"correct","register":"written","situation":"Explaining how you asked a favour","model":"claude"}
+{"text":"夏休みを通して、毎日プールに通った。","label":"correct","register":"written","situation":"Writing about your summer holidays","model":"claude"}
+{"text":"インターネットを通じて、世界中に友達ができた。","label":"correct","register":"written","situation":"Essay about making friends online","model":"claude"}
+{"text":"部活を通して、仲間の大切さを学びました。","label":"correct","register":"polite","situation":"Job interview answer about school clubs","model":"claude"}
+{"text":"留学を通じて、自分の国のよさに気づいた。","label":"correct","register":"written","situation":"Reflecting on studying abroad","model":"claude"}

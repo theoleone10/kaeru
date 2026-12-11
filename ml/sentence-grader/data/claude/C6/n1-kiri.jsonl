@@ -1,0 +1,6 @@
+{"text":"一人きりで旅行した。","label":"correct","register":"casual","situation":"Telling a friend about a solo trip","model":"claude"}
+{"text":"チャンスはこれっきりだよ。","label":"correct","register":"casual","situation":"Urging a friend to take an opportunity","model":"claude"}
+{"text":"彼女とは卒業式で会ったきりだ。","label":"correct","register":"casual","situation":"Talking about an old classmate","model":"claude"}
+{"text":"兄は部屋に入ったきり、出てこない。","label":"correct","register":"casual","situation":"Complaining about a brother staying in his room","model":"claude"}
+{"text":"母は朝から台所にかかりきりです。","label":"correct","register":"polite","situation":"Explaining a mother is busy cooking","model":"claude"}
+{"text":"先月貸した本が、それっきり戻ってこない。","label":"correct","register":"casual","situation":"Complaining about a book never returned","model":"claude"}

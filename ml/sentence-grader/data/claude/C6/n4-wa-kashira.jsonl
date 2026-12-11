@@ -1,0 +1,6 @@
+{"text":"雨、やむかしら。","label":"correct","register":"casual","situation":"Wondering if the rain will stop","model":"claude"}
+{"text":"このケーキ、おいしいわ。","label":"correct","register":"casual","situation":"Praising a cake at a tea party","model":"claude"}
+{"text":"鍵、どこに置いたかしら。","label":"correct","register":"casual","situation":"Wondering where you left your keys","model":"claude"}
+{"text":"私、先に行くわね。","label":"correct","register":"casual","situation":"Telling a friend you'll go ahead first","model":"claude"}
+{"text":"この部屋、少し寒いわ。","label":"correct","register":"casual","situation":"Commenting that the room is a bit cold","model":"claude"}
+{"text":"田中さん、もう着いたかしら。","label":"correct","register":"casual","situation":"Wondering if a guest has arrived yet","model":"claude"}

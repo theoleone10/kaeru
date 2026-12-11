@@ -1,0 +1,6 @@
+{"text":"明日晴れるとは限らない。","label":"correct","register":"casual","situation":"Warning a friend before planning a picnic","model":"claude"}
+{"text":"先生がいつも正しいとは限りません。","label":"correct","register":"polite","situation":"Saying even teachers can be wrong","model":"claude"}
+{"text":"ネットの情報が本当だとは限らない。","label":"correct","register":"casual","situation":"Telling a sibling not to trust everything online","model":"claude"}
+{"text":"有名な店がおいしいとは限らないよ。","label":"correct","register":"casual","situation":"Choosing a restaurant with a friend","model":"claude"}
+{"text":"日曜日に店が開いているとは限りません。","label":"correct","register":"polite","situation":"Advising a visitor about shops on Sundays","model":"claude"}
+{"text":"新しいパソコンが使いやすいとは限りません。","label":"correct","register":"polite","situation":"Talking with a coworker about buying a computer","model":"claude"}

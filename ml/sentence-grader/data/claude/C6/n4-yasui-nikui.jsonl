@@ -1,0 +1,6 @@
+{"text":"この辞書は使いやすい。","label":"correct","register":"casual","situation":"Recommending a dictionary to a friend","model":"claude"}
+{"text":"この字は読みにくいです。","label":"correct","register":"polite","situation":"Saying some handwriting is hard to read","model":"claude"}
+{"text":"白い服は汚れやすい。","label":"correct","register":"casual","situation":"Saying white clothes get dirty easily","model":"claude"}
+{"text":"この町は静かで住みやすいです。","label":"correct","register":"polite","situation":"Describing your town to a new coworker","model":"claude"}
+{"text":"この肉はかたくて食べにくい。","label":"correct","register":"casual","situation":"Complaining that the meat is tough","model":"claude"}
+{"text":"このかばんは軽くて持ちやすいです。","label":"correct","register":"polite","situation":"Praising a bag while shopping","model":"claude"}

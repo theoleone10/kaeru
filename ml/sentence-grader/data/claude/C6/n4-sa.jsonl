@@ -1,0 +1,6 @@
+{"text":"この箱の大きさを教えてください。","label":"correct","register":"polite","situation":"Asking a shop clerk about a box's size","model":"claude"}
+{"text":"部屋の広さはちょうどいいです。","label":"correct","register":"polite","situation":"Commenting on a new apartment","model":"claude"}
+{"text":"彼の優しさが好きです。","label":"correct","register":"polite","situation":"Saying what you like about your boyfriend","model":"claude"}
+{"text":"スマホの便利さに驚いた。","label":"correct","register":"casual","situation":"Grandparent reacting to their first smartphone","model":"claude"}
+{"text":"暑さで眠れなかった。","label":"correct","register":"casual","situation":"Complaining about a hot night","model":"claude"}
+{"text":"私は寒さに弱いです。","label":"correct","register":"polite","situation":"Explaining why you dislike winter","model":"claude"}

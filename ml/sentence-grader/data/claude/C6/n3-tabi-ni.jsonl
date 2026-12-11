@@ -1,0 +1,6 @@
+{"text":"祖母の家に行くたびに、お菓子をもらいます。","label":"correct","register":"polite","situation":"Talking about visits to your grandmother","model":"claude"}
+{"text":"出張のたびに、ラーメンを食べる。","label":"correct","register":"casual","situation":"Describing your habit on business trips","model":"claude"}
+{"text":"この歌を聞くたびに、泣いてしまいます。","label":"correct","register":"polite","situation":"Talking about a song that always moves you","model":"claude"}
+{"text":"雨が降るたびに、頭が痛くなる。","label":"correct","register":"casual","situation":"Complaining about headaches on rainy days","model":"claude"}
+{"text":"試合のたびに緊張します。","label":"correct","register":"polite","situation":"Telling your coach you always get nervous","model":"claude"}
+{"text":"会議のたびに眠くなる。","label":"correct","register":"casual","situation":"Joking about boring meetings at work","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"二度と嘘はつくまい。","label":"correct","register":"written","situation":"Resolving never to tell a lie again","model":"claude"}
+{"text":"甘い物はもう食べまい。","label":"correct","register":"written","situation":"Vowing to give up sweets in a diary","model":"claude"}
+{"text":"この寒さでは、雪はとけまい。","label":"correct","register":"written","situation":"Predicting the snow won't melt in this cold","model":"claude"}
+{"text":"遅刻するまいと、早く家を出た。","label":"correct","register":"written","situation":"Leaving home early determined not to be late","model":"claude"}
+{"text":"誰も気づくまいと思っていた。","label":"correct","register":"written","situation":"Admitting you thought nobody would notice","model":"claude"}
+{"text":"この程度の雨なら、試合は中止になるまい。","label":"correct","register":"written","situation":"Predicting light rain won't cancel the match","model":"claude"}

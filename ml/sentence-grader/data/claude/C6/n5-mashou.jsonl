@@ -1,0 +1,6 @@
+{"text":"そろそろ帰りましょう。","label":"correct","register":"polite","situation":"Suggesting to friends that it's time to leave","model":"claude"}
+{"text":"明日、図書館で勉強しましょう。","label":"correct","register":"polite","situation":"Proposing a study session to a classmate","model":"claude"}
+{"text":"タクシーに乗りましょう。","label":"correct","register":"polite","situation":"Suggesting a taxi because it's raining","model":"claude"}
+{"text":"じゃ、始めましょう。","label":"correct","register":"polite","situation":"Starting a meeting at work","model":"claude"}
+{"text":"昼ご飯を食べましょう。","label":"correct","register":"polite","situation":"Suggesting lunch to coworkers at noon","model":"claude"}
+{"text":"みんなで歌いましょう。","label":"correct","register":"polite","situation":"Inviting everyone at a party to sing together","model":"claude"}

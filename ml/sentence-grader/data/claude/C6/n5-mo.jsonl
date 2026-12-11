@@ -1,0 +1,6 @@
+{"text":"弟も犬が好きです。","label":"correct","register":"polite","situation":"Saying your younger brother likes dogs too","model":"claude"}
+{"text":"私も行きたい。","label":"correct","register":"casual","situation":"Telling friends you want to join their trip","model":"claude"}
+{"text":"今日も暑いね。","label":"correct","register":"casual","situation":"Complaining to a friend about another hot day","model":"claude"}
+{"text":"肉も魚も食べません。","label":"correct","register":"polite","situation":"Telling a waiter you eat neither meat nor fish","model":"claude"}
+{"text":"この店にもパンがありますか。","label":"correct","register":"polite","situation":"Asking if this shop also sells bread","model":"claude"}
+{"text":"母もコーヒーを飲まない。","label":"correct","register":"casual","situation":"Telling a friend your mother doesn't drink coffee either","model":"claude"}

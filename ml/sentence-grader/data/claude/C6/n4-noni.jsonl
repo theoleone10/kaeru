@@ -1,0 +1,6 @@
+{"text":"春なのに、まだ寒いです。","label":"correct","register":"polite","situation":"Complaining about cold spring weather","model":"claude"}
+{"text":"約束したのに、友だちが来なかった。","label":"correct","register":"casual","situation":"Upset that a friend broke a promise","model":"claude"}
+{"text":"早く起きたのに、バスに遅れました。","label":"correct","register":"polite","situation":"Explaining a missed bus despite waking early","model":"claude"}
+{"text":"休みなのに、会社から電話が来ました。","label":"correct","register":"polite","situation":"Complaining about a work call on a day off","model":"claude"}
+{"text":"料理を作ったのに、誰も食べない。","label":"correct","register":"casual","situation":"Frustrated that nobody eats the dinner you cooked","model":"claude"}
+{"text":"だから言ったのに。","label":"correct","register":"casual","situation":"Telling a friend you warned them","model":"claude"}

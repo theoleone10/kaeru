@@ -1,0 +1,6 @@
+{"text":"無料とあって大盛況だ。","label":"correct","register":"written","situation":"Describing a crowded free event","model":"claude"}
+{"text":"お盆とあって満室だ。","label":"correct","register":"written","situation":"Noting hotels are full during Obon","model":"claude"}
+{"text":"年末とあって、駅は人であふれていた。","label":"correct","register":"written","situation":"Describing a crowded station at year end","model":"claude"}
+{"text":"決勝戦とあって、観客は皆真剣な顔をしていた。","label":"correct","register":"written","situation":"Describing serious fans at a final match","model":"claude"}
+{"text":"久しぶりの晴天とあって、公園は家族連れでにぎわった。","label":"correct","register":"written","situation":"Describing a busy park on a rare sunny day","model":"claude"}
+{"text":"人気の先生の講座とあって、すぐに満席になりました。","label":"correct","register":"polite","situation":"Reporting a popular teacher's class filled quickly","model":"claude"}
