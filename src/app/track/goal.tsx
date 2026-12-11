@@ -7,6 +7,7 @@ import { useApp } from '@/state/AppProvider';
 import { GOAL_MINUTES, newGoalId, repeatLabel, WEEK_ORDER, type TimeGoal } from '@/time/goals';
 import { useTime } from '@/time/TimeProvider';
 import { fontFor, spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 type Repeat = 'day' | 'week' | 'custom';
 const LETTERS = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
@@ -14,6 +15,7 @@ const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Frid
 
 /** Add or edit one time goal: how long, for which activity, and how it repeats. `?id=` edits. */
 export default function GoalForm() {
+  const side = useSidePadding();
   const { colors, settings, updateSettings } = useApp();
   const { activities } = useTime();
   const { id } = useLocalSearchParams<{ id?: string }>();
@@ -63,7 +65,7 @@ export default function GoalForm() {
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={100}>
       <Stack.Screen options={{ title: existing ? 'Edit goal' : 'New goal' }} />
-      <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[styles.content, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         <Section label="Time" style={styles.section}>
           <View style={styles.timeRow}>
             <Input value={hours} onChangeText={setHours} keyboardType="number-pad" selectTextOnFocus maxLength={3} accessibilityLabel="Hours" style={styles.num} />
@@ -112,7 +114,7 @@ export default function GoalForm() {
                       hitSlop={2}
                       style={[styles.day, on ? { backgroundColor: colors.accent, borderColor: colors.accent } : { borderColor: colors.border }]}
                     >
-                      <T variant="small" color={on ? '#FFFFFF' : colors.textMuted} style={{ fontSize: 14, fontWeight: '800' }}>
+                      <T variant="small" color={on ? '#FFFFFF' : colors.textMuted} style={{ fontSize: 14, fontWeight: '800' }} maxScale={1.3}>
                         {LETTERS[d]}
                       </T>
                     </Pressable>

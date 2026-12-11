@@ -9,15 +9,17 @@ import { Mascot } from '@/components/Mascot';
 import { MoreMenu, ProgressCard, SentenceCard } from '@/components/PointProgress';
 import { Button, T } from '@/components/ui';
 import { getPoint } from '@/content/loader';
-import { getPointStats, resetPoint, setSuspended, type PointStats } from '@/db/repo';
+import { resetPoint, setSuspended } from '@/db/repo';
 import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
 import { useModelState } from '@/sentence/model';
 import { getSentenceStatus, type SentenceStatus } from '@/sentence/repo';
 import { pointProgress } from '@/srs/pointProgress';
 import { useApp, useNow } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 export default function GrammarDetail() {
+  const side = useSidePadding();
   const { id } = useLocalSearchParams<{ id: string }>();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
@@ -31,17 +33,14 @@ export default function GrammarDetail() {
   );
   const point = getPoint(id);
   const card = cardsById.get(id);
-  const [stats, setStats] = useState<PointStats | null>(null);
   // A point not learned yet opens as its lesson (read, then quiz) rather than a page with a
   // "learn" button. Decided once, so the lesson stays put when the quiz creates the card.
   const [lessonMode, setLessonMode] = useState(() => !!point && !card);
 
   const now = useNow();
 
-  // Re-read stats whenever this point's card changes (e.g. after a review or reset).
+  // A reset deletes the point's sentences too, so re-read them whenever this point's card changes.
   useEffect(() => {
-    getPointStats(db, id).then(setStats);
-    // A reset deletes the point's sentences too.
     getSentenceStatus(db, id).then(setSentence);
   }, [db, id, card]);
 
@@ -79,14 +78,7 @@ export default function GrammarDetail() {
       },
     ]);
 
-  const progress = card ? pointProgress(card, stats, now) : null;
-  const details = card
-    ? [
-        { label: 'Reviews', value: String(stats?.reviews ?? 0) },
-        { label: 'Memory strength', value: card.stability ? `${card.stability.toFixed(1)} days` : '—' },
-        ...(card.learned_at > 0 ? [{ label: 'Learned', value: formatDay(card.learned_at, now) }] : []),
-      ]
-    : [];
+  const progress = card ? pointProgress(card, now) : null;
   const sentenceOn = !!card && sentencePracticeOn(settings, model.paused);
 
   return (
@@ -109,11 +101,11 @@ export default function GrammarDetail() {
           ),
         }}
       />
-      <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: insets.bottom + spacing.xxl }}>
+      <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: insets.bottom + spacing.xxl }}>
         <LessonContent
           point={point}
           hideEnglish
-          afterHeader={progress ? <ProgressCard progress={progress} details={details} onAddToReviews={addToReviews} /> : <Button label="Learn this now" onPress={() => setLessonMode(true)} />}
+          afterHeader={progress ? <ProgressCard progress={progress} onAddToReviews={addToReviews} /> : <Button label="Learn this now" onPress={() => setLessonMode(true)} />}
           afterExamples={
             sentenceOn ? (
               <SentenceCard
@@ -130,10 +122,4 @@ export default function GrammarDetail() {
       </ScrollView>
     </>
   );
-}
-
-/** "Nov 2", with the year when it isn't this one. */
-function formatDay(ts: number, now: number): string {
-  const d = new Date(ts);
-  return d.toLocaleDateString([], { month: 'short', day: 'numeric', ...(d.getFullYear() !== new Date(now).getFullYear() ? { year: 'numeric' as const } : null) });
 }

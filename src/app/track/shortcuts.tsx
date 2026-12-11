@@ -7,6 +7,7 @@ import { Rule, Section, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { useTime } from '@/time/TimeProvider';
 import { spacing, TAP } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 function timerUrl(action: 'start' | 'stop' | 'toggle', activity?: string): string {
   return Linking.createURL(`timer/${action}`, activity ? { queryParams: { activity } } : undefined);
@@ -44,7 +45,7 @@ function Steps({ steps }: { steps: string[] }) {
   return steps.map((s, i) => (
     <View key={i} style={styles.step}>
       <View style={[styles.num, { backgroundColor: colors.accentSoft }]}>
-        <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false}>
+        <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>
           {i + 1}
         </T>
       </View>
@@ -71,12 +72,13 @@ const STEPS = [
 
 /** How to drive the timer from iOS Shortcuts (or any automation app that can open a URL). */
 export default function ShortcutsHelp() {
+  const side = useSidePadding();
   const { colors } = useApp();
   const { activities } = useTime();
   const visible = activities.filter((a) => !a.archived);
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 14, paddingBottom: spacing.xxl, gap: 28 }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: 14, paddingBottom: spacing.xxl, gap: 28 }}>
       {Platform.OS === 'ios' && (
         <Section label="Shortcuts app">
           <Steps steps={ACTION_STEPS} />

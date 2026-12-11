@@ -31,6 +31,15 @@ export function setSoundEnabled(on: boolean): void {
   enabled = on;
 }
 
+/**
+ * The audio mode for effects: mixes with whatever else is playing and stays quiet when the
+ * phone's silent switch is on. Sentence audio switches away from it while it speaks (see `speech.ts`).
+ */
+export function applyEffectsAudioMode(): void {
+  configured = true;
+  setAudioModeAsync({ playsInSilentMode: false, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false }).catch(() => undefined);
+}
+
 function player(name: SoundName): AudioPlayer {
   let p = players.get(name);
   if (!p) {
@@ -52,10 +61,7 @@ export function playSound(name: SoundName, delayMs = 0): void {
     return;
   }
   try {
-    if (!configured) {
-      configured = true;
-      setAudioModeAsync({ playsInSilentMode: false, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false }).catch(() => undefined);
-    }
+    if (!configured) applyEffectsAudioMode();
     const p = player(name);
     p.seekTo(0).catch(() => undefined);
     p.play();

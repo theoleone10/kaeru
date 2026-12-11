@@ -15,6 +15,7 @@ import { KANA_LESSONS } from '@/kana/data';
 import { passKanaLessons } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 const STEPS = ['level', 'kana', 'account'] as const;
 type Step = (typeof STEPS)[number];
@@ -30,6 +31,7 @@ const KANA_CHOICES: { value: KanaChoice; title: string; detail: string }[] = [
  * Setting up a new account: level, kana, then sign up; other choices live in Settings.
  */
 export default function Setup() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors, updateSettings } = useApp();
@@ -84,7 +86,7 @@ export default function Setup() {
           bottomInset={insets.bottom}
         />
       ) : (
-        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + spacing.xl }]}>
+        <ScrollView contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingBottom: insets.bottom + spacing.xl }]}>
           {step === 'kana' && (
             <>
               <Heading

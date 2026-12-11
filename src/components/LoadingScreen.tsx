@@ -29,7 +29,7 @@ export function LoadingScreen({ ready }: { ready: boolean }) {
       onLayout={() => SplashScreen.hide()}
     >
       <Image source={require('../../assets/splash-icon.png')} style={[styles.frog, { width: frog, height: frog }]} />
-      <Text style={styles.title} accessibilityRole="header">
+      <Text style={styles.title} accessibilityRole="header" maxFontSizeMultiplier={1.2}>
         Kaeru
       </Text>
     </Animated.View>

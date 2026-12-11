@@ -55,6 +55,7 @@ import {
 } from "@/time/model";
 import { useTime } from "@/time/TimeProvider";
 import { spacing, TAP } from "@/theme/colors";
+import { useSidePadding } from "@/theme/layout";
 
 const DAY = 24 * 60 * 60 * 1000;
 /** The history lists this many recent entries; shorter blips are left out. */
@@ -1033,6 +1034,7 @@ function TimeTab({ chart, range }: { chart: Chart; range: RangeState }) {
 
 /** Streak, grammar learned and time this week up top; then Grammar, Decks and Time in tabs. Opened from the streak on Today. */
 export default function Progress() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors, cards, settings } = useApp();
   const { entries, refresh } = useTime();
@@ -1111,7 +1113,7 @@ export default function Progress() {
   return (
     <ScrollView
       style={{ backgroundColor: colors.background }}
-      contentContainerStyle={styles.content}
+      contentContainerStyle={[styles.content, { paddingHorizontal: side }]}
     >
       <View style={styles.row}>
         <View style={{ flex: 1 }}>

@@ -4,6 +4,7 @@ import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View, type S
 import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { fontFor, LIP, radius, spacing, TAP, type Palette } from '../theme/colors';
+import { maxFontScale, tapSlop } from '../theme/textScale';
 import { Icon, type IconName } from './Icon';
 
 type Variant = 'title' | 'heading' | 'body' | 'muted' | 'small' | 'jp';
@@ -43,6 +44,7 @@ export function T({
   numberOfLines,
   adjustsFontSizeToFit,
   jp,
+  maxScale,
 }: {
   children: ReactNode;
   variant?: Variant;
@@ -52,13 +54,24 @@ export function T({
   adjustsFontSizeToFit?: boolean;
   /** Force (or disable) the Japanese font. Default: on when the text contains kana/kanji. */
   jp?: boolean;
+  /**
+   * Most this text grows with the phone's text size setting. Default: by its size (see
+   * `maxFontScale`); pass a lower cap for text in a tight fixed space (chips, badges).
+   */
+  maxScale?: number;
 }) {
   const { colors } = useApp();
   const c = color ?? (variant === 'muted' || variant === 'small' ? colors.textMuted : colors.text);
   const useJp = jp ?? (variant === 'jp' || containsCjk(children));
   const merged = [TEXT[variant], { color: c }, style];
+  const flat = StyleSheet.flatten(merged);
   return (
-    <Text style={[...merged, fontStyle(merged, useJp)]} numberOfLines={numberOfLines} adjustsFontSizeToFit={adjustsFontSizeToFit}>
+    <Text
+      style={[...merged, fontStyle(flat, useJp)]}
+      numberOfLines={numberOfLines}
+      adjustsFontSizeToFit={adjustsFontSizeToFit}
+      maxFontSizeMultiplier={maxScale ?? maxFontScale(flat.fontSize)}
+    >
       {children}
     </Text>
   );
@@ -88,7 +101,7 @@ export function Section({ label, right, children, style }: { label?: string; rig
 export function Stat({ value, label, color }: { value: string; label: string; color?: string }) {
   return (
     <View style={{ flex: 1, gap: 0 }}>
-      <T variant="title" color={color} style={{ fontSize: 26, lineHeight: 32 }} numberOfLines={1} jp={false}>
+      <T variant="title" color={color} style={{ fontSize: 26, lineHeight: 32 }} numberOfLines={1} adjustsFontSizeToFit jp={false}>
         {value}
       </T>
       <T variant="small">{label}</T>
@@ -277,7 +290,7 @@ export function RichText({ text }: { text: string }) {
   return (
     <View style={{ gap: spacing.md }}>
       {text.split(/\n\s*\n/).map((para, i) => (
-        <Text key={i} style={[TEXT.body, { color: colors.text }, fontStyle(TEXT.body, CJK.test(para))]}>
+        <Text key={i} style={[TEXT.body, { color: colors.text }, fontStyle(TEXT.body, CJK.test(para))]} maxFontSizeMultiplier={maxFontScale(TEXT.body.fontSize)}>
           {para.split(/(\*[^*]+\*)/).map((part, j) =>
             part.startsWith('*') && part.endsWith('*') ? (
               <Text key={j} style={[{ fontStyle: 'italic' }, fontStyle({ fontWeight: '800' }, CJK.test(part))]}>
@@ -331,7 +344,7 @@ export function Stepper({ value, display, onChange, min, max, step = 1 }: { valu
       disabled={disabled}
       accessibilityRole="button"
       accessibilityLabel={label === '−' ? 'Decrease' : 'Increase'}
-      hitSlop={4}
+      hitSlop={tapSlop(38)}
       style={({ pressed }) => [styles.stepBtn, { backgroundColor: colors.accentSoft, opacity: disabled ? 0.35 : 1, transform: [{ scale: pressed ? 0.92 : 1 }] }]}
     >
       <Icon name={label === '−' ? 'minus' : 'plus'} size={18} color={colors.accentInk} strokeWidth={2.6} />
@@ -341,7 +354,7 @@ export function Stepper({ value, display, onChange, min, max, step = 1 }: { valu
     <View style={styles.stepper}>
       {btn('−', Math.max(min, value - step), value <= min)}
       {display !== undefined ? (
-        <T variant="body" style={{ minWidth: 56, textAlign: 'center', fontWeight: '800' }}>
+        <T variant="body" style={{ minWidth: 56, textAlign: 'center', fontWeight: '800' }} maxScale={1.4}>
           {display}
         </T>
       ) : (
@@ -356,6 +369,7 @@ export function Stepper({ value, display, onChange, min, max, step = 1 }: { valu
           selectTextOnFocus
           maxLength={String(max).length}
           accessibilityLabel={`Value, ${value}. Tap to type a number`}
+          maxFontSizeMultiplier={1.4}
           style={[TEXT.body, fontStyle({ fontWeight: '800' }, false), styles.stepInput, { color: colors.text, borderBottomColor: 'transparent', fontSize: 18 }]}
         />
       )}

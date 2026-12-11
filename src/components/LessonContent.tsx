@@ -9,6 +9,7 @@ import { stationOf } from '../content/units';
 import { radius, spacing } from '../theme/colors';
 import { ExampleSentence } from './Furigana';
 import { Icon } from './Icon';
+import { SpeakButton } from './SpeakButton';
 import { RichText, T } from './ui';
 
 /** How many examples show before "Show more". */
@@ -315,7 +316,12 @@ export function LessonContent({
           if (!hideEnglish) {
             return (
               <View key={ex.id} style={rowStyle}>
-                <ExampleSentence example={ex} size={20} />
+                <View style={styles.sentenceRow}>
+                  <View style={{ flex: 1 }}>
+                    <ExampleSentence example={ex} size={20} />
+                  </View>
+                  <SpeakButton text={ex.japanese} id={ex.id} />
+                </View>
                 <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
                   {ex.english}
                 </T>
@@ -340,7 +346,12 @@ export function LessonContent({
               accessibilityHint={shown ? undefined : 'Shows the English'}
               style={({ pressed }) => [...rowStyle, { opacity: pressed ? 0.7 : 1 }]}
             >
-              <ExampleSentence example={ex} size={20} />
+              <View style={styles.sentenceRow}>
+                <View style={{ flex: 1 }}>
+                  <ExampleSentence example={ex} size={20} />
+                </View>
+                <SpeakButton text={ex.japanese} id={ex.id} />
+              </View>
               <T variant="small" color={shown ? colors.textMuted : colors.textFaint} style={{ fontSize: 14, lineHeight: 20 }} jp={shown ? undefined : false}>
                 {shown ? ex.english : 'Tap to see the English'}
               </T>
@@ -383,6 +394,8 @@ const styles = StyleSheet.create({
   chip: { minHeight: 34, paddingHorizontal: 12, paddingVertical: 5, borderRadius: radius.sm, justifyContent: 'center', flexShrink: 1 },
   formRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingVertical: 9, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
   row: { paddingVertical: 10, gap: 2 },
+  // The sentence with its speaker button on the right, at the first line's height.
+  sentenceRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm },
   ruled: { borderBottomWidth: StyleSheet.hairlineWidth * 2 },
   pair: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.sm },
   textLink: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
@@ -390,7 +403,7 @@ const styles = StyleSheet.create({
   foldHead: { flexDirection: 'row', alignItems: 'center', minHeight: 52, gap: spacing.sm },
   compare: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 48 },
   related: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.lg },
-  furi: { height: 34, paddingHorizontal: 12, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+  furi: { minHeight: 34, paddingHorizontal: 12, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   labelRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
   englishSwitch: { minHeight: 32, paddingHorizontal: 12, borderRadius: 16, borderWidth: 2, alignItems: 'center', justifyContent: 'center', marginBottom: spacing.xs },
 });

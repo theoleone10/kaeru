@@ -9,16 +9,20 @@ import { Icon } from '@/components/Icon';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { ReminderPrompt } from '@/components/ReminderPrompt';
 import { ReviewSession } from '@/components/ReviewSession';
+import { ShareMilestone } from '@/components/ShareMilestone';
 import { StreakExtended } from '@/components/StreakExtended';
 import { Button, ProgressBar, T } from '@/components/ui';
-import type { GrammarPoint } from '@/content/types';
+import { curriculum } from '@/content/loader';
+import type { GrammarPoint, JlptLevel } from '@/content/types';
 import { useToday } from '@/daily/useToday';
 import { saveQuizResults } from '@/db/repo';
 import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
 import { useModelState } from '@/sentence/model';
+import { completedLevels, newlyCompleted, shareMomentFor } from '@/share/milestones';
 import { buildQuiz, cardsFromQuiz, QUIZ_PER_POINT, type QuizAnswer, type QuizItem } from '@/srs/quiz';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /**
  * Read each point of `batch`, then a short quiz of a few sentences per point. When the quiz
@@ -28,9 +32,10 @@ import { spacing } from '@/theme/colors';
  * The progress bar only shows when there is more than one point to read.
  */
 export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint[]; closeIcon?: 'close' | 'chevronLeft' }) {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
-  const { colors, settings, refresh } = useApp();
+  const { colors, settings, refresh, cards } = useApp();
   const model = useModelState();
   const { streak } = useToday();
 
@@ -40,6 +45,8 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
   const [passed, setPassed] = useState<Map<string, boolean> | null>(null);
   /** Whether today already counted for the streak when the quiz ended. */
   const [metBefore, setMetBefore] = useState<boolean | null>(null);
+  /** JLPT levels already complete when the quiz ended, to spot one this lesson finished. */
+  const [levelsBefore, setLevelsBefore] = useState<JlptLevel[] | null>(null);
   const scroll = useRef<ScrollView>(null);
 
   const close = () => {
@@ -71,6 +78,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
    */
   const finishQuiz = async (answers: QuizAnswer[]) => {
     setMetBefore(streak.goalMetToday);
+    setLevelsBefore(completedLevels(curriculum, cards));
     const seeds = cardsFromQuiz(batch, answers, Date.now());
     await saveQuizResults(db, seeds, answers);
     setPassed(new Map(seeds.map((s) => [s.card.grammar_id, s.passed])));
@@ -92,6 +100,9 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
           bottomInset={insets.bottom}
           emptyState={(_next, summary) => {
             const shaky = batch.filter((p) => passed?.get(p.id) === false);
+            const finishedLevels = levelsBefore ? newlyCompleted(levelsBefore, completedLevels(curriculum, cards)) : [];
+            // A streak milestone is offered only when this lesson is what extended the streak.
+            const share = shareMomentFor(finishedLevels, metBefore === false ? streak : { days: streak.days, goalMetToday: false });
             return (
               <Celebration
                 title="Lesson complete!"
@@ -110,6 +121,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
                 <NextUp from="learn" />
+                <ShareMilestone moment={share} />
                 <ReminderPrompt />
               </Celebration>
             );
@@ -143,10 +155,10 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
         )}
         <FuriganaToggle />
       </View>
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
+      <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
         <LessonContent key={point.id} point={point} kicker="new" />
       </ScrollView>
-      <View style={[styles.footer, { paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
+      <View style={[styles.footer, { paddingHorizontal: side, paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
         {several && <Button label="Back" kind="ghost" onPress={() => go(index - 1)} disabled={index === 0} style={{ flex: 1 }} />}
         <Button label={last ? 'Take the quiz' : 'Next'} onPress={last ? startQuiz : () => go(index + 1)} style={{ flex: 2 }} />
       </View>
