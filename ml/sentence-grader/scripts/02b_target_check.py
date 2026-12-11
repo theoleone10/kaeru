@@ -4,8 +4,11 @@ The app's target match is a regular expression, so らしい matches inside 素�
 言わない. A positive is dropped when every target match starts in the middle of one UniDic token. Kaeru's own
 examples are never dropped. A point is exempt when the check would drop one of its Kaeru examples (UniDic merges
 that point's form into a longer word, as in 一日中 or 汗まみれ), or when config target_check.exempt_points names it
-(compound verbs such as 飛び出す, 話しかける). Dropped rows go to data/target_drops.jsonl; counts per point go to
-reports/target-check-<date>.md. Run after 02_positives and before 03_kana.
+(compound verbs such as 飛び出す, 話しかける). For points in config target_check.whole_token_points (a one-kana form
+such as げ), a match must also start and end on token boundaries, so 口げんか and げろ go too. Dropped rows go to
+data/target_drops.jsonl; counts per point go to reports/target-check-<date>.md. A point the check pushes under
+positives.fill_below gets its shortfall on queue/C3-fill.txt, so C3 writes correct sentences for it.
+Run after 02_positives and before 03_kana.
 """
 import collections
 import datetime
@@ -39,8 +42,12 @@ def token_bounds(tagger, text):
     return out
 
 
-def accidental(spans, bounds):
-    """True when every target match starts strictly inside one token (so it is part of another word)."""
+def accidental(spans, bounds, whole=False):
+    """True when every target match starts strictly inside one token (so it is part of another word).
+    With whole=True, also when a match does not both start and end on a token boundary."""
+    if whole:
+        starts, ends = {s for s, _ in bounds}, {e for _, e in bounds}
+        return bool(spans) and all(a not in starts or z not in ends for a, z in spans)
     return bool(spans) and all(any(s < a and z <= e for s, e in bounds) for a, z in spans)
 
 
@@ -53,10 +60,11 @@ def main():
         return
     tagger = fugashi.Tagger()
     spans = load_target_spans()(pos)
+    whole = set(cfg.get("whole_token_points", []))
     flagged = []
     for r, m in zip(pos, spans):
         b = token_bounds(tagger, m["text"])
-        flagged.append(b is not None and accidental(m["spans"], b))
+        flagged.append(b is not None and accidental(m["spans"], b, r["point_id"] in whole))
     kaeru_hits = collections.Counter(r["point_id"] for r, f in zip(pos, flagged) if f and r["source"] == "kaeru")
     exempt = set(cfg.get("exempt_points", [])) | set(kaeru_hits)
     keep, drops = [], []
@@ -76,6 +84,7 @@ def main():
         "",
         f"Positives {len(pos)}; dropped {len(drops)} whose every target match starts inside another word; kept {len(keep)}.",
         f"Exempt points: {', '.join(sorted(exempt)) or 'none'} (from config: {', '.join(sorted(cfg.get('exempt_points', []))) or 'none'}).",
+        f"Whole-token points: {', '.join(sorted(whole)) or 'none'}.",
         "",
         "| point | before | dropped | after | example dropped |",
         "|---|---|---|---|---|",
@@ -85,8 +94,14 @@ def main():
     reports = ROOT / CONFIG["paths"]["reports"]
     reports.mkdir(parents=True, exist_ok=True)
     (reports / f"target-check-{date}.md").write_text("\n".join(lines), encoding="utf-8")
-    under = sorted(k for k in total if total[k] - dropped[k] < CONFIG["positives"]["fill_below"] <= total[k])
-    print(f"target check: dropped {len(drops)} of {len(pos)} positives; {len(under)} points fell under fill_below: {' '.join(under)}", file=sys.stderr)
+    fill_below = CONFIG["positives"]["fill_below"]
+    under = sorted(k for k in total if total[k] - dropped[k] < fill_below <= total[k])
+    fill_file = ROOT / CONFIG["paths"]["queue"] / "C3-fill.txt"
+    fill = [ln for ln in (fill_file.read_text(encoding="utf-8").splitlines() if fill_file.exists() else []) if ln.strip()]
+    fill = [ln for ln in fill if ln.split()[0] not in under] + [f"{k} {fill_below - (total[k] - dropped[k])}" for k in under]
+    fill_file.parent.mkdir(parents=True, exist_ok=True)
+    fill_file.write_text("".join(ln + "\n" for ln in fill), encoding="utf-8")
+    print(f"target check: dropped {len(drops)} of {len(pos)} positives; {len(under)} points fell under fill_below and went on C3-fill.txt: {' '.join(under)}", file=sys.stderr)
 
 
 if __name__ == "__main__":

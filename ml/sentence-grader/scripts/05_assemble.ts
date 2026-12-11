@@ -114,7 +114,8 @@ const wrong = dedupe(wrongIn.filter((r) => !correctTexts.has(`${r.point_id}\t${r
 // Balance (r5).
 // - Pairing: a corruption or junk row (source_id = a positive's id) is kept only with its correct parent, which then
 //   always stays, in the same split group. 81% of r4's corruptions had no correct parent in train.
-// - Always kept as correct: reviewed rows, every Kaeru example, every C6 learner-style answer, and those parents.
+// - Always kept as correct: reviewed rows, every Kaeru example, every C3 fill sentence (written for points with few
+//   positives) and C6 learner-style answer, and those parents.
 // - No error type over max_error_type_share of the total; the rest of the correct rows fill to about correct_share.
 // - Length: in each length bucket correct rows make up at least min_bucket_correct_share (short rows were mostly wrong).
 const A = config.assemble;
@@ -131,7 +132,7 @@ if (!wrongPool.length) warn('no wrong rows; keeping every correct row, the corre
 const isReviewed = (r: Row) => reviewed.has(`${r.point_id}\t${r.text}`);
 const order = (a: Row, b: Row) => Number(isReviewed(b)) - Number(isReviewed(a)) || (hashKey(`assemble:${a.id}`) < hashKey(`assemble:${b.id}`) ? -1 : 1);
 for (const v of types.values()) v.sort(order);
-const alwaysCorrect = correct.kept.filter((r) => isReviewed(r) || r.source === 'kaeru' || r.id.startsWith('c6:'));
+const alwaysCorrect = correct.kept.filter((r) => isReviewed(r) || r.source === 'kaeru' || r.id.startsWith('c3-') || r.id.startsWith('c6:'));
 const alwaysIds = new Set(alwaysCorrect.map((r) => r.id));
 let total = correct.kept.length + wrongPool.length;
 let keepWrong: Row[] = [];
@@ -199,7 +200,7 @@ Reviewed rows: ${reviewed.size}; relabelled ${relabelled}; dropped ${all.length 
 Dropped as duplicates: correct ${correct.dropped}, wrong ${wrong.dropped}. Label conflicts (wrong text equals a correct one): ${conflicts.length}.
 Downsampled for the mix: correct ${correct.kept.length - keepCorrect.length}, wrong ${wrongPool.length - keepWrong.length}.
 Wrong rows dropped because their correct parent was not available (duplicate or not in positives): ${orphaned.length}.
-Paired: ${keepWrong.filter(hasParent).length} wrong rows with their parent; always-kept correct rows ${mustCorrect.length} (Kaeru ${keepCorrect.filter((r) => r.source === 'kaeru' && !r.id.includes('~')).length}, C6 ${keepCorrect.filter((r) => r.id.startsWith('c6:')).length}).
+Paired: ${keepWrong.filter(hasParent).length} wrong rows with their parent; always-kept correct rows ${mustCorrect.length} (Kaeru ${keepCorrect.filter((r) => r.source === 'kaeru' && !r.id.includes('~')).length}, C3 ${keepCorrect.filter((r) => r.id.startsWith('c3-')).length}, C6 ${keepCorrect.filter((r) => r.id.startsWith('c6:')).length}).
 Correct share ${((keepCorrect.length / (keepCorrect.length + keepWrong.length)) * 100).toFixed(1)}% (target ${A.correct_share * 100}%; the pairing can push it higher).
 Length balance (min correct share ${A.min_bucket_correct_share} per bucket): ${A.length_buckets.map((_, i) => i).concat([A.length_buckets.length]).map((b) => `${bucketName(b)} +${lengthAdded[b]} correct / -${lengthDropped[b]} wrong`).join('; ')}.
 Junk rows: ${junkKept.length} kept of ${junk.length} input (${junkShare} of wrong).

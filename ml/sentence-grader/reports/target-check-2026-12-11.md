@@ -1,11 +1,12 @@
 # Target check 2026-12-11
 
-Positives 186022; dropped 15556 whose every target match starts inside another word; kept 170466.
+Positives 186022; dropped 15558 whose every target match starts inside another word; kept 170464.
 Exempt points: n1-karou, n1-mamire, n2-nuku, n3-kakeru, n3-kiru, n4-dasu, n4-hajimeru-owaru, n4-tagaru, n5-adverbs-ku-ni, n5-chuu (from config: n2-nuku, n3-kakeru, n3-kiru, n4-dasu, n4-hajimeru-owaru).
+Whole-token points: n2-ge.
 
 | point | before | dropped | after | example dropped |
 |---|---|---|---|---|
-| n2-ge | 800 | 783 | 17 | 彼は帽子を持ち上げて私に会釈した。 |
+| n2-ge | 800 | 785 | 15 | 彼は帽子を持ち上げて私に会釈した。 |
 | n4-me-ordinal | 800 | 645 | 155 | 嫌がらせはやめて。 |
 | n2-mai | 688 | 561 | 127 | 彼は文章がうまい。 |
 | n2-eru-uru | 800 | 522 | 278 | トムは10まで数えることができます。 |

@@ -1,6 +1,6 @@
-{"text":"でも、今日は忙しい。","label":"correct","register":"casual","situation":"Turning down an invitation","model":"claude"}
-{"text":"それから、お風呂に入った。","label":"correct","register":"casual","situation":"Describing what you did after dinner","model":"claude"}
-{"text":"そして、駅にも近いです。","label":"correct","register":"polite","situation":"Adding a good point about your new apartment","model":"claude"}
+{"text":"行きたい。でも、今日は忙しい。","label":"correct","register":"casual","situation":"Turning down an invitation","model":"claude"}
+{"text":"ばんごはんを食べた。それから、おふろに入った。","label":"correct","register":"casual","situation":"Describing what you did after dinner","model":"claude"}
+{"text":"新しいアパートはきれいです。そして、駅にも近いです。","label":"correct","register":"polite","situation":"Adding a good point about your new apartment","model":"claude"}
 {"text":"コーヒーとケーキ、それから水をください。","label":"correct","register":"polite","situation":"Ordering at a cafe","model":"claude"}
-{"text":"そして、とても静かな町です。","label":"correct","register":"polite","situation":"Describing your hometown to a classmate","model":"claude"}
-{"text":"でも、台所が少しせまいです。","label":"correct","register":"polite","situation":"Mentioning a downside of a new apartment","model":"claude"}
+{"text":"わたしの町は山の近くにあります。そして、とても静かです。","label":"correct","register":"polite","situation":"Describing your hometown to a classmate","model":"claude"}
+{"text":"アパートは安いです。でも、台所が少しせまいです。","label":"correct","register":"polite","situation":"Mentioning a downside of a new apartment","model":"claude"}

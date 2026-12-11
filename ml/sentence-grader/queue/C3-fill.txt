@@ -109,3 +109,4 @@ n1-tomo-arou 54
 n1-kara-aru 42
 n1-to-kitara 53
 n1-no-itari 55
+n2-ge 45

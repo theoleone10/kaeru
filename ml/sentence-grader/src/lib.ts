@@ -22,7 +22,7 @@ export interface Config {
     pair_parents: boolean; length_buckets: number[]; min_bucket_correct_share: number;
   };
   split: { val_fraction: number };
-  target_check?: { enabled: boolean; exempt_points: string[] };
+  target_check?: { enabled: boolean; exempt_points: string[]; whole_token_points?: string[] };
   junk?: { sample_rate: number; eval_size: number; eval_seed: number };
 }
 

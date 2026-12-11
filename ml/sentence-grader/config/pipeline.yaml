@@ -46,6 +46,7 @@ c4:
 target_check:              # 02b_target_check.py (r5): drop Tatoeba positives whose target match is only inside another word
   enabled: true
   exempt_points: [n4-dasu, n3-kakeru, n2-nuku, n3-kiru, n4-hajimeru-owaru]  # compound verbs UniDic keeps as one word (飛び出す, 話しかける)
+  whole_token_points: [n2-ge]   # one-kana forms: the match must be a whole token, so 口げんか and げろ are not 〜げ
 
 assemble:
   correct_share: 0.4       # target; r5 pairing keeps every corruption's parent, which can push it higher
