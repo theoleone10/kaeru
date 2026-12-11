@@ -1,15 +1,18 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Alert, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useAuth } from '@/auth/AuthProvider';
 import { MIN_PASSWORD, validEmail } from '@/auth/validation';
 import { LegalNote } from '@/components/SignInOptions';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
+import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing, TAP } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 /** Email + password sign-in and sign-up. */
 export default function EmailAuth() {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors } = useApp();
   const { signInWithEmail, signUpWithEmail, sendPasswordReset, finishOnboarding, onboarded } = useAuth();
   const params = useLocalSearchParams<{ mode?: string }>();
@@ -17,12 +20,19 @@ export default function EmailAuth() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
+  const [finished, setFinished] = useState(false);
+
+  // email-auth sits outside the onboarding guards, so it stays on screen. Open the app only once
+  // the guard has re-rendered with onboarded = true; before that '/' is still a protected route.
+  useEffect(() => {
+    if (finished && onboarded) router.replace('/');
+  }, [finished, onboarded]);
 
   const done = async () => {
     const wasOnboarded = onboarded;
     await finishOnboarding();
-    // From account settings: return there. From the welcome screen, finishing onboarding opens the app.
     if (wasOnboarded) router.dismissTo('/settings/account');
+    else setFinished(true);
   };
 
   const submit = async () => {
@@ -64,12 +74,13 @@ export default function EmailAuth() {
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <Stack.Screen options={{ title: mode === 'signin' ? 'Sign in' : 'Create account' }} />
-      <ScrollView contentContainerStyle={{ padding: spacing.xl, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ paddingVertical: spacing.xl, paddingHorizontal: side, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
         <View style={{ gap: spacing.sm }}>
           <T variant="body" style={{ fontSize: 15, fontWeight: '700' }}>Email</T>
           <TextInput
             value={email}
             onChangeText={setEmail}
+            maxFontSizeMultiplier={maxFontScale(17)}
             autoCapitalize="none"
             autoCorrect={false}
             autoComplete="email"
@@ -86,6 +97,7 @@ export default function EmailAuth() {
             value={password}
             onChangeText={setPassword}
             secureTextEntry
+            maxFontSizeMultiplier={maxFontScale(17)}
             autoCapitalize="none"
             autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
             textContentType={mode === 'signin' ? 'password' : 'newPassword'}

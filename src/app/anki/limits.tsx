@@ -10,6 +10,7 @@ import { Button, Rule, Section, Stepper, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { LIMITS } from '@/state/settings';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** One limit: the deck's own value, or the default from Settings until it's changed. */
 function LimitRow({
@@ -47,6 +48,7 @@ function LimitRow({
 
 /** Deck options: its own new-card and review limits per day (like Anki's), and deleting it. */
 export default function DeckOptionsScreen() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors, settings } = useApp();
   const { deck } = useLocalSearchParams<{ deck: string }>();
@@ -135,7 +137,7 @@ export default function DeckOptionsScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <Stack.Screen options={{ title: parts[parts.length - 1] || 'Deck options' }} />
-      <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[styles.content, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         <View style={styles.top}>
           <T variant="small" style={{ flex: 1 }}>
             {parts.length > 1 ? path.replaceAll('::', ' › ') : ''}

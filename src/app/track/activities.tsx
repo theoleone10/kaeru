@@ -9,6 +9,7 @@ import { ACTIVITY_COLORS, type Activity } from '@/time/model';
 import { archiveActivity, ensureActivity, renameActivity, setActivityColor } from '@/time/repo';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 function ActivityRow({ activity }: { activity: Activity }) {
   const db = useSQLiteContext();
@@ -74,6 +75,7 @@ function ActivityRow({ activity }: { activity: Activity }) {
 }
 
 export default function Activities() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors } = useApp();
   const { activities, refresh } = useTime();
@@ -89,7 +91,7 @@ export default function Activities() {
   const shown = activities.filter((a) => !a.archived);
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
       <View>
         {shown.map((a, i) => (
           <View key={a.id}>

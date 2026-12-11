@@ -7,9 +7,11 @@ import { LegalNote, NoAccountLink, SignInOptions } from '@/components/SignInOpti
 import { T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 /** Log in to an existing account: no setup, your settings and progress come from the account. */
 export default function Login() {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors } = useApp();
   const { finishOnboarding, returning } = useAuth();
   const insets = useSafeAreaInsets();
@@ -17,7 +19,7 @@ export default function Login() {
   return (
     <ScrollView
       style={{ backgroundColor: colors.background }}
-      contentContainerStyle={{ flexGrow: 1, padding: spacing.xl, gap: spacing.xxl, paddingTop: returning ? insets.top + 72 : spacing.xl, paddingBottom: insets.bottom + spacing.xl }}
+      contentContainerStyle={{ flexGrow: 1, paddingVertical: spacing.xl, paddingHorizontal: side, gap: spacing.xxl, paddingTop: returning ? insets.top + 72 : spacing.xl, paddingBottom: insets.bottom + spacing.xl }}
     >
       <Stack.Screen options={{ headerShown: !returning }} />
       <View style={{ alignItems: 'center', gap: spacing.md }}>

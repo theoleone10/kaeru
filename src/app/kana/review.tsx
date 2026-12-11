@@ -11,9 +11,11 @@ import { reviewPractice, scorePractice, type KanaAnswer, type KanaQuestion } fro
 import { kanaStats, passedKanaLessons, recordKanaAnswers } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** Twenty questions across every kana learned, weakest first. */
 export default function KanaReview() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
@@ -59,7 +61,7 @@ export default function KanaReview() {
   }
 
   return (
-    <View style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: insets.bottom + spacing.xl }}>
+    <View style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: side, paddingTop: spacing.lg, paddingBottom: insets.bottom + spacing.xl }}>
       {questions && questions.length === 0 && <T variant="muted">Pass a lesson first, then practise here.</T>}
       {questions && questions.length > 0 && <KanaQuiz key={round} questions={questions} onDone={finish} />}
     </View>

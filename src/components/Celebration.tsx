@@ -6,6 +6,7 @@ import { spacing } from '../theme/colors';
 import { Confetti } from './Confetti';
 import { Mascot, type Mood } from './Mascot';
 import { T } from './ui';
+import { READABLE_WIDTH, useSidePadding } from '../theme/layout';
 
 export interface Stat {
   label: string;
@@ -32,13 +33,14 @@ export function Celebration({
   sound?: SoundName;
   children?: ReactNode;
 }) {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors } = useApp();
   const tone = { accent: colors.accentInk, blue: colors.blueText, green: colors.correctText, gold: colors.notice };
   useEffect(() => {
     if (confetti) playSound(sound);
   }, [confetti, sound]);
   return (
-    <View style={{ flex: 1, padding: spacing.xl, gap: 26, justifyContent: 'center' }}>
+    <View style={{ flex: 1, paddingVertical: spacing.xl, paddingHorizontal: side, gap: 26, justifyContent: 'center' }}>
       <View style={{ alignItems: 'center', gap: 14 }}>
         <Mascot size={124} mood={mood} bounce />
         <T variant="title" style={{ textAlign: 'center' }}>

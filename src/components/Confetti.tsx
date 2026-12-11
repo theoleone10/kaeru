@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AccessibilityInfo, Animated, Dimensions, Easing, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Animated, Easing, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useApp } from '../state/AppProvider';
 
 const PIECES = 36;
@@ -10,7 +10,7 @@ export function Confetti() {
   // The palette's colours (indigo, gold, green, blue, flame, coral), so it matches light and dark.
   const palette = [colors.accent, colors.gold, colors.correct, colors.blue, colors.flame, colors.wrong];
   const progress = useState(() => new Animated.Value(0))[0];
-  const { width, height } = Dimensions.get('window');
+  const { width, height } = useWindowDimensions();
   const pieces = useMemo(
     () =>
       Array.from({ length: PIECES }, (_, i) => ({

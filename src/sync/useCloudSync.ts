@@ -8,7 +8,7 @@ import { getKv, readAllForBackup, setKv } from '../db/repo';
 import { useApp } from '../state/AppProvider';
 import { sanitizeSettings } from '../state/settings';
 import { useTime } from '../time/TimeProvider';
-import { ANKI_MEDIA_NOTE, downloadProgress, reconcileAction, restoreFromCloud, uploadProgress, type CloudSnapshot } from './cloud';
+import { ANKI_MEDIA_NOTE, downloadProgress, reconcileAction, restoreFromCloud, shouldClearLink, uploadProgress, type CloudSnapshot } from './cloud';
 
 /**
  * Keeps cloud progress in step for a signed-in user:
@@ -22,6 +22,7 @@ export function useCloudSync() {
   const { refresh: refreshTime } = useTime();
   const userId = user?.id ?? null;
   const linked = useRef<string | null>(null);
+  const prevUserId = useRef<string | null>(null);
 
   const applyRestore = useCallback(
     async (snapshot: CloudSnapshot) => {
@@ -34,8 +35,15 @@ export function useCloudSync() {
   );
 
   useEffect(() => {
+    const prev = prevUserId.current;
+    prevUserId.current = userId;
     if (!userId) {
       linked.current = null;
+      if (shouldClearLink(prev, userId)) {
+        setKv(db, 'meta', 'syncedUserId', null)
+          .then(() => setKv(db, 'meta', 'lastCloudSync', null))
+          .catch((e) => console.warn('Cloud unlink failed', e));
+      }
       return;
     }
     let alive = true;
@@ -49,6 +57,8 @@ export function useCloudSync() {
         const [local, remote] = await Promise.all([readAllForBackup(db), downloadProgress(userId)]);
         if (!alive) return;
         const link = async () => {
+          // Signed out meanwhile: linking now would undo the sign-out's unlink.
+          if (!alive) return;
           await setKv(db, 'meta', 'syncedUserId', userId);
           linked.current = userId;
         };

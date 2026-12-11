@@ -17,11 +17,14 @@ import { gradeCard, type StoredCard } from '../srs/scheduler';
 import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { FONTS, spacing } from '../theme/colors';
+import { maxFontScale } from '../theme/textScale';
 import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
 import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
+import { SpeakButton } from './SpeakButton';
 import { Button, ProgressBar, T } from './ui';
+import { useSidePadding } from '../theme/layout';
 
 interface Current {
   /** Absent in a quiz: quiz answers don't touch the SRS until the quiz is over. */
@@ -93,6 +96,7 @@ export function ReviewSession({
   bottomInset?: number;
   quiz?: { items: QuizItem[]; onComplete: (answers: QuizAnswer[]) => Promise<void> };
 }) {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { settings, colors, lines, refresh } = useApp();
   const [queue, setQueue] = useState<StoredCard[]>([]);
@@ -367,11 +371,17 @@ export function ReviewSession({
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
       {topRow}
-      <ScrollView contentContainerStyle={quizDockStyles.scroll} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[quizDockStyles.scroll, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         {chipRow}
 
         <View style={{ gap: 14, paddingTop: spacing.sm }}>
-          <ClozeSentence example={example} state={result ? (result.correct ? 'correct' : 'wrong') : 'empty'} typed={result ? undefined : input.trim()} size={30} />
+          <View style={styles.sentenceRow}>
+            <View style={{ flex: 1 }}>
+              <ClozeSentence example={example} state={result ? (result.correct ? 'correct' : 'wrong') : 'empty'} typed={result ? undefined : input.trim()} size={30} />
+            </View>
+            {/* Only once answered: hearing it first would give the answer away. */}
+            {result && <SpeakButton text={example.japanese} id={`review-${example.id}`} size={40} />}
+          </View>
           <T variant="body" color={colors.textMuted}>
             {example.english}
           </T>
@@ -441,6 +451,7 @@ export function ReviewSession({
             importantForAutofill="no"
             returnKeyType={result ? 'next' : 'done'}
             placeholder={settings.romajiInput ? 'Kana or romaji' : 'Your answer'}
+            maxFontSizeMultiplier={maxFontScale(22)}
             placeholderTextColor={colors.textFaint}
             style={[
               quizDockStyles.input,
@@ -474,7 +485,8 @@ const styles = StyleSheet.create({
   closeRow: { paddingHorizontal: spacing.sm, paddingTop: spacing.xs },
   close: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   combo: { flexDirection: 'row', alignItems: 'center', gap: 3, minWidth: 36 },
-  levelChip: { height: 24, paddingHorizontal: 9, borderRadius: 999, justifyContent: 'center' },
+  levelChip: { minHeight: 24, paddingHorizontal: 9, borderRadius: 999, justifyContent: 'center' },
+  sentenceRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm },
   hint: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   pointLink: { flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 32 },
 });

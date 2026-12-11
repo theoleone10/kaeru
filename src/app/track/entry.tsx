@@ -10,11 +10,13 @@ import { entryDuration, formatDuration, type TimeEntry } from '@/time/model';
 import { addEntry, deleteEntry, updateEntry } from '@/time/repo';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 const HOUR = 60 * 60 * 1000;
 
 /** Add a past entry (no id) or edit / delete an existing one. */
 export default function EntryEditor() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors } = useApp();
   const { activities, entries, refresh } = useTime();
@@ -62,7 +64,7 @@ export default function EntryEditor() {
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={100}>
       <Stack.Screen options={{ title: existing ? 'Edit entry' : 'Add entry' }} />
-      <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[styles.content, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         <Section label="Activity" style={{ gap: 12 }}>
           <View style={styles.chips} accessibilityRole="radiogroup">
             {visible.map((a) => (

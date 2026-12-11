@@ -304,3 +304,16 @@ export function parentDirUri(fileUri: string): string {
   const idx = clean.lastIndexOf('/');
   return idx >= 0 ? clean.slice(0, idx + 1) : '';
 }
+
+const MODELS_DIR_SEGMENT = 'grader-models/';
+
+/** Return the portion of `uri` from `grader-models/` onward, or `uri` unchanged if absent. */
+export function toRelativeModelPath(uri: string): string {
+  const idx = uri.indexOf(MODELS_DIR_SEGMENT);
+  return idx >= 0 ? uri.slice(idx) : uri;
+}
+
+/** Resolve a stored model path (relative or legacy absolute) against `documentDirectory`. */
+export function resolveModelPath(stored: string, documentDirectory: string): string {
+  return `${documentDirectory}${toRelativeModelPath(stored)}`;
+}

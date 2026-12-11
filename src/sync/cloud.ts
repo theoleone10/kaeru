@@ -83,3 +83,8 @@ export function reconcileAction(local: BackupData, remote: BackupData | null): R
   if (localEmpty) return 'restore';
   return 'ask';
 }
+
+/** True only on a signed-in -> signed-out transition (no-op on app start before a session loads). */
+export function shouldClearLink(prevUserId: string | null, userId: string | null): boolean {
+  return prevUserId !== null && userId === null;
+}

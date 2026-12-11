@@ -20,6 +20,7 @@ import { useCloudSync } from '@/sync/useCloudSync';
 import { useAppTimeTracking } from '@/time/useAppTimeTracking';
 import { TimeProvider } from '@/time/TimeProvider';
 import { FONTS } from '@/theme/colors';
+import { useReviewsWidget } from '@/widget/useReviewsWidget';
 
 // The native splash (plain blue) stays up until the loading screen has drawn over it.
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
@@ -45,6 +46,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
   useCloudSync();
   useAppTimeTracking();
   useMilestoneSounds();
+  useReviewsWidget();
   useEffect(onReady, [onReady]);
   const base = isDark ? DarkTheme : DefaultTheme;
   const theme = {

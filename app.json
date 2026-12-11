@@ -2,12 +2,12 @@
   "expo": {
     "name": "Kaeru",
     "slug": "kaeru",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": false,
+      "supportsTablet": true,
       "bundleIdentifier": "com.theoleone.kaeru",
       "usesAppleSignIn": true,
       "config": {
@@ -68,6 +68,23 @@
         "@react-native-google-signin/google-signin",
         {
           "iosUrlScheme": "com.googleusercontent.apps.547797680841-ulnhb3c7oqafesb9ugutftb34alu3vcq"
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "bundleIdentifier": "com.theoleone.kaeru.ExpoWidgetsTarget",
+          "groupIdentifier": "group.com.theoleone.kaeru",
+          "widgets": [
+            {
+              "name": "ReviewsDue",
+              "displayName": "Reviews due",
+              "description": "Your reviews, your streak and Kaeru, who cheers you on through the day.",
+              "ios": {
+                "supportedFamilies": ["systemSmall", "systemMedium", "accessoryCircular", "accessoryRectangular", "accessoryInline"]
+              }
+            }
+          ]
         }
       ]
     ],
