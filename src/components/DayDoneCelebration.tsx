@@ -3,6 +3,7 @@ import { useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Modal, View } from 'react-native';
 import { getKv, setKv } from '../db/repo';
+import { streakMilestone } from '../share/milestones';
 import { dayKey } from '../stats/dates';
 import { useApp } from '../state/AppProvider';
 import { spacing } from '../theme/colors';
@@ -10,6 +11,7 @@ import { Flame } from './Flame';
 import { Confetti } from './Confetti';
 import { Mascot } from './Mascot';
 import { useGoalPopupOpen } from './popupGate';
+import { ShareMilestone } from './ShareMilestone';
 import { Button, T } from './ui';
 
 const CHEERS = [
@@ -89,6 +91,12 @@ export function DayDoneCelebration({ loaded, allDone, streak }: { loaded: boolea
             </View>
           )}
           <Button label={BUTTONS[Math.floor(cheer / CHEERS.length) % BUTTONS.length]} onPress={close} style={{ alignSelf: 'stretch', marginTop: 6 }} />
+          {/* The whole day's plan is done, so today counts for the streak. */}
+          {streakMilestone({ days: streak, goalMetToday: true }) !== null && (
+            <View style={{ alignSelf: 'stretch', marginTop: -spacing.sm }}>
+              <ShareMilestone moment={{ kind: 'streak', days: streak }} label="Share your streak" kind="ghost" />
+            </View>
+          )}
         </View>
         <Confetti />
       </View>

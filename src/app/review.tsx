@@ -1,9 +1,13 @@
 import { router } from 'expo-router';
+import { useState } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { ReviewSession } from '@/components/ReviewSession';
+import { ShareMilestone } from '@/components/ShareMilestone';
+import { useToday } from '@/daily/useToday';
+import { shareMomentFor } from '@/share/milestones';
 import { useApp } from '@/state/AppProvider';
 
 function formatNext(ts: number | null, held: number): string {
@@ -20,6 +24,12 @@ function formatNext(ts: number | null, held: number): string {
 export default function Review() {
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
+  const { streak, loaded } = useToday();
+  // Whether today already counted for the streak when the session opened: a streak
+  // milestone is offered at the end only if these reviews are what reached it.
+  const [metAtStart, setMetAtStart] = useState<boolean | null>(null);
+  if (loaded && metAtStart === null) setMetAtStart(streak.goalMetToday);
+  const share = shareMomentFor([], metAtStart === false ? streak : { days: streak.days, goalMetToday: false });
 
   return (
     <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: colors.background }}>
@@ -40,6 +50,7 @@ export default function Review() {
               ]}
             >
               <NextUp from="review" />
+              <ShareMilestone moment={share} />
             </Celebration>
           ) : (
             <Celebration title="All caught up" subtitle={formatNext(nextDue, held)} mood="sleep">
