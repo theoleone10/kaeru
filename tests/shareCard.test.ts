@@ -67,8 +67,7 @@ describe('shareLines', () => {
 describe('shareCardContent', () => {
   it('writes the level card with the point count and the App Store link', () => {
     const c = shareCardContent({ kind: 'level', level: 'N4' }, POINTS, cards('a', 'b', 'c', 'd', 'e'));
-    expect(c.headline).toBe('JLPT N4 grammar complete');
-    expect(c.subline).toBe('Every N4 grammar point learned: 3 points.');
+    expect(c.headline).toBe('N4 complete!');
     expect(c.learnedTotal).toBe(5);
     expect(c.pointsTotal).toBe(6);
     expect(c.message).toContain('all 3 JLPT N4 grammar points');
@@ -77,9 +76,7 @@ describe('shareCardContent', () => {
 
   it('writes the streak card', () => {
     const c = shareCardContent({ kind: 'streak', days: 30 }, POINTS, cards('a'));
-    expect(c.kicker).toBe('30日連続！');
-    expect(c.headline).toBe('30-day streak');
-    expect(c.subline).toBe('Japanese grammar 30 days in a row.');
+    expect(c.headline).toBe('30-day streak!');
     expect(c.message).toContain('30 days in a row');
   });
 });

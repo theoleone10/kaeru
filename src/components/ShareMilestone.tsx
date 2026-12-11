@@ -63,7 +63,7 @@ export function ShareMilestone({ moment, label = 'Share your progress', kind = '
             <View
               accessible
               accessibilityRole="image"
-              accessibilityLabel={`${content.headline}. ${content.subline} ${content.learnedTotal} of ${content.pointsTotal} grammar points learned.`}
+              accessibilityLabel={`${content.headline} ${content.learnedTotal} of ${content.pointsTotal} grammar points learned.`}
               style={{ width: SHARE_CARD_WIDTH * scale, height: SHARE_CARD_HEIGHT * scale, borderRadius: 18, overflow: 'hidden', borderWidth: 1, borderColor: colors.border }}
             >
               <View style={{ width: SHARE_CARD_WIDTH, height: SHARE_CARD_HEIGHT, transform: [{ scale }], transformOrigin: 'top left' }}>

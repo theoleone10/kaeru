@@ -47,10 +47,8 @@ export interface ShareLine extends LevelProgress {
 }
 
 export interface ShareCardContent {
-  /** Small line above the headline, in Japanese. */
-  kicker: string;
+  /** The one line of words on the card. */
   headline: string;
-  subline: string;
   /** The five JLPT lines with how far along each one is. */
   lines: ShareLine[];
   learnedTotal: number;
@@ -71,22 +69,15 @@ export function shareLines(points: readonly GrammarPoint[], cards: readonly Stor
   }));
 }
 
-function plural(n: number, one: string, many = `${one}s`): string {
-  return `${n} ${n === 1 ? one : many}`;
-}
-
-/** Words and numbers for the share card. */
+/** Words and numbers for the share card: the picture carries one short line, the share sheet the rest. */
 export function shareCardContent(moment: ShareMoment, points: readonly GrammarPoint[], cards: readonly StoredCard[]): ShareCardContent {
   const lines = shareLines(points, cards);
   const learnedTotal = lines.reduce((s, l) => s + l.learned, 0);
   const pointsTotal = lines.reduce((s, l) => s + l.total, 0);
   if (moment.kind === 'level') {
-    const line = lines.find((l) => l.level === moment.level);
-    const count = line?.total ?? 0;
+    const count = lines.find((l) => l.level === moment.level)?.total ?? 0;
     return {
-      kicker: `${moment.level} 完走！`,
-      headline: `JLPT ${moment.level} grammar complete`,
-      subline: `Every ${moment.level} grammar point learned: ${plural(count, 'point')}.`,
+      headline: `${moment.level} complete!`,
       lines,
       learnedTotal,
       pointsTotal,
@@ -94,9 +85,7 @@ export function shareCardContent(moment: ShareMoment, points: readonly GrammarPo
     };
   }
   return {
-    kicker: `${moment.days}日連続！`,
-    headline: `${moment.days}-day streak`,
-    subline: `Japanese grammar ${plural(moment.days, 'day')} in a row.`,
+    headline: `${moment.days}-day streak!`,
     lines,
     learnedTotal,
     pointsTotal,
