@@ -11,7 +11,7 @@ import { maxFontScale } from '../theme/textScale';
 import { Icon } from './Icon';
 import { Label } from './LessonContent';
 import { SpeakButton } from './SpeakButton';
-import { Button, Pill, ProgressBar, T } from './ui';
+import { Button, Pill, T } from './ui';
 
 /** A white card with a soft border, for the grammar page's progress and sentence. */
 function Card({ label, right, children }: { label: string; right?: ReactNode; children: ReactNode }) {
@@ -27,47 +27,15 @@ function Card({ label, right, children }: { label: string; right?: ReactNode; ch
   );
 }
 
-function DetailRow({ label, value }: { label: string; value: string }) {
+/** One small card for where a point stands: its stage on a New → Mastered track and when it's next reviewed. */
+export function ProgressCard({ progress, onAddToReviews }: { progress: PointProgress; onAddToReviews: () => void }) {
   const { colors } = useApp();
-  return (
-    <View style={styles.detailRow}>
-      <T variant="body" color={colors.textMuted} style={{ fontSize: 15 }} jp={false}>
-        {label}
-      </T>
-      <T variant="body" style={{ fontSize: 15, fontWeight: '700' }} jp={false}>
-        {value}
-      </T>
-    </View>
-  );
-}
-
-/**
- * One card for where a point stands: its stage on a New → Mastered track, when it's next
- * reviewed, recall and accuracy, with the rarer numbers folded under Details.
- */
-export function ProgressCard({
-  progress,
-  details,
-  onAddToReviews,
-}: {
-  progress: PointProgress;
-  details: { label: string; value: string }[];
-  onAddToReviews: () => void;
-}) {
-  const { colors } = useApp();
-  const [open, setOpen] = useState(false);
   const p = progress;
-  const rule = { borderTopWidth: StyleSheet.hairlineWidth * 2, borderTopColor: colors.border };
   return (
     <Card label="Your progress" right={<Pill label={p.badge.label} tone={p.badge.tone} />}>
-      <View style={{ gap: 2 }}>
-        <T variant="heading" color={p.dueNow ? colors.blueText : colors.text} style={{ fontSize: 22, lineHeight: 28 }} jp={false}>
-          {p.head}
-        </T>
-        <T variant="small" style={{ fontSize: 14, lineHeight: 20 }} jp={false}>
-          {p.sub}
-        </T>
-      </View>
+      <T variant="heading" color={p.dueNow ? colors.blueText : colors.text} style={{ fontSize: 22, lineHeight: 28 }} jp={false}>
+        {p.head}
+      </T>
 
       <View style={styles.track} accessible accessibilityLabel={`Stage: ${STAGES[p.stage]}, ${p.stage + 1} of ${STAGES.length}`}>
         {STAGES.map((label, i) => {
@@ -85,52 +53,7 @@ export function ProgressCard({
         })}
       </View>
 
-      <View style={[styles.numbers, rule]}>
-        <View style={{ flex: 1 }}>
-          <T variant="heading" style={{ fontSize: 26, lineHeight: 32 }} jp={false}>
-            {p.recall === null ? '—' : `${p.recall}%`}
-          </T>
-          <T variant="small" style={{ fontSize: 13, lineHeight: 18 }} jp={false}>
-            Recall right now
-          </T>
-          {p.recall !== null && (
-            <View style={{ marginTop: 6 }}>
-              <ProgressBar value={p.recall / 100} height={6} color={colors.blue} />
-            </View>
-          )}
-        </View>
-        <View style={{ flex: 1 }}>
-          <T variant="heading" style={{ fontSize: 26, lineHeight: 32 }} jp={false}>
-            {p.accuracy ? `${p.accuracy.pct}%` : '—'}
-          </T>
-          <T variant="small" style={{ fontSize: 13, lineHeight: 18 }} jp={false}>
-            {p.accuracy ? `Accuracy · ${p.accuracy.correct} of ${p.accuracy.reviews}` : 'Accuracy · no reviews yet'}
-          </T>
-        </View>
-      </View>
-
       {p.paused && <Button label="Add to reviews" kind="secondary" onPress={onAddToReviews} />}
-
-      <Pressable
-        onPress={() => setOpen((o) => !o)}
-        accessibilityRole="button"
-        accessibilityState={{ expanded: open }}
-        style={({ pressed }) => [styles.detailsHead, rule, { opacity: pressed ? 0.6 : 1 }]}
-      >
-        <T variant="body" color={colors.accentInk} style={{ fontSize: 15, fontWeight: '700' }} jp={false}>
-          {open ? 'Hide details' : 'Details'}
-        </T>
-        <View style={{ transform: [{ rotate: open ? '180deg' : '0deg' }] }}>
-          <Icon name="chevronDown" size={18} color={colors.textFaint} strokeWidth={2.6} />
-        </View>
-      </Pressable>
-      {open && (
-        <View style={{ marginTop: -6 }}>
-          {details.map((d) => (
-            <DetailRow key={d.label} label={d.label} value={d.value} />
-          ))}
-        </View>
-      )}
     </Card>
   );
 }
@@ -277,9 +200,6 @@ const styles = StyleSheet.create({
   card: { borderWidth: 2, borderRadius: radius.md, padding: spacing.lg, gap: 14 },
   cardHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
   track: { flexDirection: 'row', gap: spacing.xs },
-  numbers: { flexDirection: 'row', gap: spacing.md, paddingTop: spacing.md },
-  detailsHead: { minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingTop: 10 },
-  detailRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 6 },
   earned: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999 },
   sentenceRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm },
   moreButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
