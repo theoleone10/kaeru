@@ -11,11 +11,13 @@ import { lessonPractice, scorePractice, type KanaAnswer } from '@/kana/practice'
 import { passKanaLessons, recordKanaAnswers } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
 import { radius, spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 type Phase = 'learn' | 'practice' | 'done';
 
 /** One kana lesson: meet the new kana, practise them both ways, pass at 80%. */
 export default function KanaLessonScreen() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
@@ -76,7 +78,7 @@ export default function KanaLessonScreen() {
 
   if (phase === 'practice') {
     return (
-      <View style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: insets.bottom + spacing.xl }}>
+      <View style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: side, paddingTop: spacing.lg, paddingBottom: insets.bottom + spacing.xl }}>
         <Stack.Screen options={{ title }} />
         <KanaQuiz key={round} questions={questions} onDone={finish} />
       </View>
@@ -85,7 +87,7 @@ export default function KanaLessonScreen() {
 
   const shown = lesson.kana[focus];
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.lg, gap: spacing.xl, paddingBottom: insets.bottom + spacing.xl }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.lg, gap: spacing.xl, paddingBottom: insets.bottom + spacing.xl }}>
       <Stack.Screen options={{ title }} />
       <View style={styles.big}>
         <T jp style={{ fontSize: 110, lineHeight: 136, fontWeight: '800' }}>

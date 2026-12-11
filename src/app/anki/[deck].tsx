@@ -27,6 +27,7 @@ import { Button, T } from '@/components/ui';
 import { playSound } from '@/sound/sounds';
 import { useApp } from '@/state/AppProvider';
 import { LIP, radius, spacing } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 /** New cards one tap on "Learn more today" adds. */
 const MORE_NEW = 10;
@@ -78,6 +79,7 @@ function stateKey(s: number | undefined): 'new' | 'learn' | 'review' {
 }
 
 export default function AnkiStudy() {
+  const barSide = useSidePadding(READABLE_WIDTH + 12, 14);
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors, isDark, settings } = useApp();
@@ -338,7 +340,7 @@ export default function AnkiStudy() {
 
       <View style={{ flex: 1 }}>{content ? <AnkiCardView content={content} /> : null}</View>
 
-      <View style={[styles.bar, { paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
+      <View style={[styles.bar, { paddingHorizontal: barSide, paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
         {!showing?.previews ? (
           <Button label="Show answer" onPress={reveal} disabled={!showing} haptic={false} />
         ) : (

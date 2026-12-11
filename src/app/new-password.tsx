@@ -6,9 +6,11 @@ import { MIN_PASSWORD } from '@/auth/validation';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { radius, spacing, TAP } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 /** Reached from a password-reset email link, after the link has signed the user in. */
 export default function NewPassword() {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors } = useApp();
   const { updatePassword } = useAuth();
   const [password, setPassword] = useState('');
@@ -29,7 +31,7 @@ export default function NewPassword() {
   };
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ padding: spacing.xl, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingVertical: spacing.xl, paddingHorizontal: side, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
       <T variant="muted">Choose a new password for your account.</T>
       <TextInput
         value={password}

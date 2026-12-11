@@ -5,12 +5,14 @@ import type { LegalDoc } from '../legal/text';
 import { useApp } from '../state/AppProvider';
 import { spacing } from '../theme/colors';
 import { T } from './ui';
+import { useSidePadding } from '../theme/layout';
 
 export function LegalPage({ doc }: { doc: LegalDoc }) {
+  const side = useSidePadding();
   const { colors } = useApp();
   const insets = useSafeAreaInsets();
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.lg, gap: spacing.xl, paddingBottom: insets.bottom + spacing.xxl }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.lg, gap: spacing.xl, paddingBottom: insets.bottom + spacing.xxl }}>
       <Stack.Screen options={{ title: doc.title }} />
       <T variant="small" color={colors.textFaint}>
         Last updated {doc.updated}

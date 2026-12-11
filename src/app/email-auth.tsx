@@ -7,9 +7,11 @@ import { LegalNote } from '@/components/SignInOptions';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { radius, spacing, TAP } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 /** Email + password sign-in and sign-up. */
 export default function EmailAuth() {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors } = useApp();
   const { signInWithEmail, signUpWithEmail, sendPasswordReset, finishOnboarding, onboarded } = useAuth();
   const params = useLocalSearchParams<{ mode?: string }>();
@@ -71,7 +73,7 @@ export default function EmailAuth() {
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <Stack.Screen options={{ title: mode === 'signin' ? 'Sign in' : 'Create account' }} />
-      <ScrollView contentContainerStyle={{ padding: spacing.xl, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ paddingVertical: spacing.xl, paddingHorizontal: side, gap: spacing.lg }} keyboardShouldPersistTaps="handled">
         <View style={{ gap: spacing.sm }}>
           <T variant="body" style={{ fontSize: 15, fontWeight: '700' }}>Email</T>
           <TextInput

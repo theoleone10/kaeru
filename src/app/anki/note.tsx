@@ -22,6 +22,7 @@ import { Button, Section, T } from '@/components/ui';
 import { getKv, setKv } from '@/db/repo';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 const KINDS: BuiltinKind[] = ['basic', 'reversed', 'vocab'];
 
@@ -32,6 +33,7 @@ type Field = { text: string; raw: boolean };
  * (?note=id). After adding, the fields clear so the next card can go straight in.
  */
 export default function NoteEditor() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors } = useApp();
   const params = useLocalSearchParams<{ deck?: string; note?: string }>();
@@ -138,7 +140,7 @@ export default function NoteEditor() {
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={100}>
       <Stack.Screen options={{ title: editing ? 'Edit card' : 'Add cards' }} />
-      <ScrollView contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[styles.content, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         {editing ? (
           <T variant="small">
             {editing.notetype.name} · {editing.deck.replaceAll('::', ' › ')}

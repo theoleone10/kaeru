@@ -22,6 +22,7 @@ import { Icon } from './Icon';
 import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
 import { Button, ProgressBar, T } from './ui';
+import { useSidePadding } from '../theme/layout';
 
 interface Current {
   /** Absent in a quiz: quiz answers don't touch the SRS until the quiz is over. */
@@ -93,6 +94,7 @@ export function ReviewSession({
   bottomInset?: number;
   quiz?: { items: QuizItem[]; onComplete: (answers: QuizAnswer[]) => Promise<void> };
 }) {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { settings, colors, lines, refresh } = useApp();
   const [queue, setQueue] = useState<StoredCard[]>([]);
@@ -367,7 +369,7 @@ export function ReviewSession({
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior="padding">
       {topRow}
-      <ScrollView contentContainerStyle={quizDockStyles.scroll} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[quizDockStyles.scroll, { paddingHorizontal: side }]} keyboardShouldPersistTaps="handled">
         {chipRow}
 
         <View style={{ gap: 14, paddingTop: spacing.sm }}>

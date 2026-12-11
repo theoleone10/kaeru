@@ -6,10 +6,12 @@ import { cleanDeckPath, createDeck } from '@/anki/notes';
 import { BottomBar, Input } from '@/components/FormControls';
 import { Button, Section, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
+import { useSidePadding } from '@/theme/layout';
 
 
 /** Start an empty deck, then go straight to adding cards to it. */
 export default function NewDeck() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors } = useApp();
   const [name, setName] = useState('');
@@ -25,7 +27,7 @@ export default function NewDeck() {
 
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={100}>
-      <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 14, gap: 22 }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ paddingHorizontal: side, paddingTop: 14, gap: 22 }} keyboardShouldPersistTaps="handled">
         <Section label="Name" style={{ gap: 10 }}>
           <Input
             value={name}

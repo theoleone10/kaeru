@@ -7,6 +7,7 @@ import { Button, IconTile, T } from '@/components/ui';
 import { useAuth } from '@/auth/AuthProvider';
 import { useApp } from '@/state/AppProvider';
 import { spacing, type Palette } from '@/theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
 
 const FEATURES: { icon: IconName; text: string; tone: (c: Palette, dark: boolean) => { color: string; soft: string } }[] = [
   { icon: 'grammar', text: 'Over 400 grammar points from JLPT N5 to N1', tone: (c) => ({ color: c.accentInk, soft: c.accentSoft }) },
@@ -17,6 +18,7 @@ const FEATURES: { icon: IconName; text: string; tone: (c: Palette, dark: boolean
 
 /** First-launch screen: set up a new account, or log in to an existing one. */
 export default function Welcome() {
+  const side = useSidePadding(READABLE_WIDTH, spacing.xl);
   const { colors, isDark } = useApp();
   const { returning } = useAuth();
   const insets = useSafeAreaInsets();
@@ -27,7 +29,7 @@ export default function Welcome() {
   return (
     <ScrollView
       style={{ backgroundColor: colors.background }}
-      contentContainerStyle={[styles.content, { paddingTop: insets.top + 56, paddingBottom: insets.bottom + spacing.xl }]}
+      contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: insets.top + 56, paddingBottom: insets.bottom + spacing.xl }]}
     >
       <View style={{ gap: spacing.md, alignItems: 'flex-start' }}>
         <Mascot size={112} mood="cheer" bounce label="Kaeru the frog, the app mascot" />

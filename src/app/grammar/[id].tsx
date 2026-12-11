@@ -16,8 +16,10 @@ import { getSentenceStatus, type SentenceStatus } from '@/sentence/repo';
 import { pointProgress } from '@/srs/pointProgress';
 import { useApp, useNow } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 export default function GrammarDetail() {
+  const side = useSidePadding();
   const { id } = useLocalSearchParams<{ id: string }>();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
@@ -109,7 +111,7 @@ export default function GrammarDetail() {
           ),
         }}
       />
-      <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: insets.bottom + spacing.xxl }}>
+      <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: insets.bottom + spacing.xxl }}>
         <LessonContent
           point={point}
           hideEnglish

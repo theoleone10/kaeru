@@ -1,8 +1,8 @@
 import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useMemo, useState } from 'react';
-import { Alert, FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Alert, FlatList, Pressable, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
+import { SafeAreaView } from 'react-native-screens/experimental';
 import { toKana } from 'wanakana';
 import { Icon } from '@/components/Icon';
 import { Mascot } from '@/components/Mascot';
@@ -18,6 +18,7 @@ import { sentenceDoneIds } from '@/sentence/repo';
 import { isMastered } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
 import { dark, radius, spacing, TAP, type LineColors } from '@/theme/colors';
+import { isTwoColumn, READABLE_WIDTH, sidePadding, WIDE_WIDTH } from '@/theme/layout';
 
 const UNIT_H = 44;
 const STATION_H = 58;
@@ -94,7 +95,6 @@ function Track({ solid, color, dots, style }: { solid: boolean; color: string; d
 }
 
 export default function GrammarMap() {
-  const insets = useSafeAreaInsets();
   const db = useSQLiteContext();
   const { colors, lines, cardsById, refresh, settings } = useApp();
   const model = useModelState();
@@ -114,6 +114,10 @@ export default function GrammarMap() {
   const [query, setQuery] = useState('');
   const line = lines[level];
   const dots = colors === dark ? colors.textFaint : colors.borderStrong;
+  // On a wide screen the current station sits on the left and the line scrolls on the right.
+  const { width } = useWindowDimensions();
+  const twoColumn = isTwoColumn(width);
+  const side = sidePadding(width, twoColumn ? WIDE_WIDTH : READABLE_WIDTH);
 
   const { rows, current, startIndex, layout } = useMemo(() => {
     const units = unitsFor(level);
@@ -204,8 +208,9 @@ export default function GrammarMap() {
   ) : null;
 
   return (
-    <View style={{ flex: 1, paddingTop: insets.top + spacing.sm, backgroundColor: colors.background }}>
-      <View style={styles.topRow}>
+    // Native safe area for the top edge: on iPad it also clears the tab bar floating at the top.
+    <SafeAreaView edges={{ top: true }} style={{ flex: 1, paddingTop: spacing.sm, backgroundColor: colors.background }}>
+      <View style={[styles.topRow, { paddingHorizontal: side }]}>
         {searching ? (
           <TextInput
             value={query}
@@ -268,7 +273,7 @@ export default function GrammarMap() {
           keyboardDismissMode="on-drag"
           // Each list clears the floating tab bar itself: native tabs only inset the first scroll view.
           contentInsetAdjustmentBehavior="automatic"
-          contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: spacing.xxl }}
+          contentContainerStyle={{ paddingHorizontal: sidePadding(width), paddingBottom: spacing.xxl }}
           ListEmptyComponent={
             <View style={{ alignItems: 'center', gap: spacing.md, marginTop: spacing.xl }}>
               <Mascot size={80} mood={query.trim() ? 'sad' : 'think'} />
@@ -302,9 +307,10 @@ export default function GrammarMap() {
           }}
         />
       ) : (
-        <>
-          <View style={{ paddingHorizontal: 20 }}>{header}</View>
+        <View style={twoColumn ? [styles.columns, { paddingHorizontal: side }] : { flex: 1 }}>
+          <View style={twoColumn ? styles.sideColumn : { paddingHorizontal: side }}>{header}</View>
           <FlatList
+            style={twoColumn ? { flex: 1 } : undefined}
             // A fresh list per line, so switching lines opens at that line's current unit too.
             key={level}
             data={rows}
@@ -312,7 +318,7 @@ export default function GrammarMap() {
             initialScrollIndex={startIndex}
             getItemLayout={(_data, index) => layout[index]}
             contentInsetAdjustmentBehavior="automatic"
-            contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: spacing.xxl }}
+            contentContainerStyle={{ paddingHorizontal: twoColumn ? 0 : side, paddingBottom: spacing.xxl }}
             renderItem={({ item, index }) => {
               if (item.kind === 'unit') {
                 return (
@@ -381,14 +387,16 @@ export default function GrammarMap() {
               );
             }}
           />
-        </>
+        </View>
       )}
-    </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingHorizontal: 20, paddingBottom: 20 },
+  topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingBottom: 20 },
+  columns: { flex: 1, flexDirection: 'row', gap: 48 },
+  sideColumn: { flex: 1, maxWidth: 420 },
   lines: { flex: 1, flexDirection: 'row', gap: 6, alignItems: 'center' },
   linePill: { height: 34, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   searchButton: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },

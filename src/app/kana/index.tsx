@@ -9,9 +9,11 @@ import { HIRAGANA, KANA_LESSONS, KATAKANA, type KanaLesson } from '@/kana/data';
 import { passedKanaLessons, passKanaLessons } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** The kana course: hiragana then katakana, a row at a time, plus practice of everything learned. */
 export default function KanaCourse() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
@@ -100,7 +102,7 @@ export default function KanaCourse() {
   };
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, gap: 20, paddingBottom: insets.bottom + spacing.xl }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, gap: 20, paddingBottom: insets.bottom + spacing.xl }}>
       <T variant="muted" style={{ lineHeight: 23 }}>
         Japanese is written with two sets of kana, 46 sounds each, plus kanji. Hiragana comes first: it’s in every sentence. Katakana writes loanwords and names.
       </T>
