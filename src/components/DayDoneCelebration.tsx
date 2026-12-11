@@ -83,7 +83,7 @@ export function DayDoneCelebration({ loaded, allDone, streak }: { loaded: boolea
             {line.en}
           </T>
           {streak > 1 && (
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, height: 40, paddingHorizontal: spacing.lg, borderRadius: 999, backgroundColor: colors.flameSoft }}>
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 40, paddingHorizontal: spacing.lg, borderRadius: 999, backgroundColor: colors.flameSoft }}>
               <Flame size={20} color={colors.flame} />
               <T variant="body" color={colors.flameText} style={{ fontWeight: '800', fontSize: 15, lineHeight: 20 }}>
                 {`${streak} days in a row`}
