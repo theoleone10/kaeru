@@ -1,0 +1,7 @@
+{"text": "私に演説をしなければならないのですか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Subject of する needs が, not に.", "source_text": "私が演説をしなければならないのですか。", "model": "claude"}
+{"text": "私が演説をしなければならないですのか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ないですのか is broken; should be ないのですか.", "source_text": "私が演説をしなければならないのですか。", "model": "claude"}
+{"text": "もう誰に信じればいいの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "信じる takes を for the person trusted, not に.", "source_text": "もう誰を信じればいいの？", "model": "claude"}
+{"text": "生徒は全部毎週作文を提出しなければいけません。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "全部 is for things; people need 全員.", "source_text": "生徒は全員毎週作文を提出しなければいけません。", "model": "claude"}
+{"text": "生徒は全員毎週作文に提出しなければいけません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The thing submitted takes を, not に.", "source_text": "生徒は全員毎週作文を提出しなければいけません。", "model": "claude"}
+{"text": "一般的にいえば、男は女よりも肉体的な強い。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Adverb needed before 強い; 肉体的に, not 肉体的な.", "source_text": "一般的にいえば、男は女よりも肉体的に強い。", "model": "claude"}
+{"text": "普通的にいえば、男は女よりも肉体的に強い。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "普通的 is not a word; natives say 一般的に or 普通.", "source_text": "一般的にいえば、男は女よりも肉体的に強い。", "model": "claude"}

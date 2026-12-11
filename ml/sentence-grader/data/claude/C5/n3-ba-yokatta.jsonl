@@ -1,0 +1,7 @@
+{"text": "前もって私を言ってくれればよかったのに。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The listener of 言う takes に, not を.", "source_text": "前もって言ってくれればよかったのに。", "model": "claude"}
+{"text": "前もって言いってくれればよかったのに。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "言いって is an invalid て-form; should be 言って.", "source_text": "前もって言ってくれればよかったのに。", "model": "claude"}
+{"text": "トムはその投資をもっと出資しておけばよかったと思った。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "出資する marks the investment target with に, not を.", "source_text": "トムはその投資にもっと出資しておけばよかったと思った。", "model": "claude"}
+{"text": "トムは来年その投資にもっと出資しておけばよかったと思った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ばよかった is regret about the past, not about next year.", "source_text": "トムはその投資にもっと出資しておけばよかったと思った。", "model": "claude"}
+{"text": "私たち明日もっと早く来れば良かったね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Regret form ばよかった cannot refer to tomorrow.", "source_text": "私たちもっと早く来れば良かったね。", "model": "claude"}
+{"text": "社長、私たちもっと早く来れば良かったじゃん。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Slangy じゃん addressed to the company president.", "source_text": "私たちもっと早く来れば良かったね。", "model": "claude"}
+{"text": "もっと早いく彼に注意してやればよかったのに。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb of 早い is 早く, not 早いく.", "source_text": "もっと早く彼に注意してやればよかったのに。", "model": "claude"}

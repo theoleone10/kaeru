@@ -8,5 +8,4 @@
 {"text":"明日早く起きらないかもしれないと思うと、不安でなりません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"起きらない is an invalid negative form of 起きる; should be 起きない.","source_text":"彼は明日早く起きなければならないでしょう。"}
 {"text":"学校でいい成績をとるには、毎日の復習を怠ってなりません。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Confuses 〜てならない with 〜てはならない to express prohibition.","source_text":"学校でいい成績をとるには、一生懸命勉強しなければならない。"}
 {"text":"学校でいい成績をとれるかどうか、少しだけ心配でなりません。","label":"incorrect","error_type":"meaning","register":"polite","note":"少しだけ contradicts the intense, uncontrollable emotion required by 〜てならない.","source_text":"学校でいい成績をとるには、一生懸命勉強しなければならない。"}
-{"text":"その上、ある大学教授と対談することになったんだけどさ、失敗しないか不安でなりません。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes casual spoken なったんだけどさ with formal その上 and 不安でなりません.","source_text":"その上、ある大学教授と対談しなければならない。"}
 {"text":"その上、ある大学教授と長い会話を作ることになり、緊張してならなかった。","label":"incorrect","error_type":"unnatural","register":"written","note":"Grammatical, but 長い会話を作る is an unnatural calque; natives say 対談する.","source_text":"その上、ある大学教授と対談しなければならない。"}

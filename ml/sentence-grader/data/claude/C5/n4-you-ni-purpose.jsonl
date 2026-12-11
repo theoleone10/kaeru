@@ -1,0 +1,8 @@
+{"text": "コップを割るように注意しなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Being careful so you break the cup is contradictory; use 割らない.", "source_text": "コップを割らないように注意しなさい。", "model": "claude"}
+{"text": "コップに割らないように注意しなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 割る needs を, not に.", "source_text": "コップを割らないように注意しなさい。", "model": "claude"}
+{"text": "お客様、コップを割らないように注意しなさい。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Commanding なさい is rude toward a customer.", "source_text": "コップを割らないように注意しなさい。", "model": "claude"}
+{"text": "コップを洗うように台所へ行きなさい。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Deliberate same-subject purpose needs ために or 洗いに, not ように.", "source_text": "コップを割らないように注意しなさい。", "model": "claude"}
+{"text": "彼はいつものように5時でおきた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Clock time takes に, not で.", "source_text": "彼はいつものように5時におきた。", "model": "claude"}
+{"text": "王様を長く生きられますように。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Subject of 生きる needs が, not を.", "source_text": "王様が長く生きられますように。", "model": "claude"}
+{"text": "たくさんな人たちが私に休暇を取るように言った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "たくさん modifies nouns with の, not な.", "source_text": "たくさんの人たちが私に休暇を取るように言った。", "model": "claude"}
+{"text": "トムは疲れているように見た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "見た means 'saw'; 'seemed' needs 見えた.", "source_text": "トムは疲れているように見えた。", "model": "claude"}

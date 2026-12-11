@@ -1,0 +1,7 @@
+{"text": "今では交通機関に発達したため、歩く人が少ないのは遺憾である。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of 発達する needs が, not に.", "source_text": "今では交通機関が発達したため、歩く人が少ないのは遺憾である。", "model": "claude"}
+{"text": "今では交通機関が発達したため、歩く人が少ないのは遺憾であるじゃん。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Formal 遺憾である mixed with slangy じゃん.", "source_text": "今では交通機関が発達したため、歩く人が少ないのは遺憾である。", "model": "claude"}
+{"text": "君が日本に離れるのは残念だ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The place left takes を with 離れる, not に.", "source_text": "君が日本を離れるのは残念だ。", "model": "claude"}
+{"text": "バレンタインにみんなをチョコレートをあげるのはやめよう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Recipient of あげる takes に, not a second を.", "source_text": "バレンタインにみんなにチョコレートをあげるのはやめよう。", "model": "claude"}
+{"text": "バレンタインにみんなにチョコレートを差し上げるのはやめようぜ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble 差し上げる clashes with rough casual ぜ.", "source_text": "バレンタインにみんなにチョコレートをあげるのはやめよう。", "model": "claude"}
+{"text": "心配してくれるのは良いだけどさ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective cannot take だ; should be 良いんだけど.", "source_text": "心配してくれるのは良いんだけどさ。", "model": "claude"}
+{"text": "年月が過ぎるのは早いでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past of 早い is 早かったです, not 早いでした.", "source_text": "年月が過ぎるのは早い。", "model": "claude"}

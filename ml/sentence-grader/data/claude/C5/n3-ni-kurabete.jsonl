@@ -1,0 +1,7 @@
+{"text": "きょねんにくらべて、ことしはゆきをおおいです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "おおい takes が, not を.", "source_text": "きょねんにくらべて、ことしはゆきがおおいです。", "model": "claude"}
+{"text": "私の収入は支出に比べて、500ポンドです。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "に比べて needs a comparison predicate, not a plain amount.", "source_text": "私の収入は支出に比べて、500ポンド足りない。", "model": "claude"}
+{"text": "私の収入は支出に比べて、500ポンド足りらない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "足りる is ichidan; negative is 足りない.", "source_text": "私の収入は支出に比べて、500ポンド足りない。", "model": "claude"}
+{"text": "維持することに比べれば、スポーツカーを持つのことは簡単だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Verb cannot take の before こと: 持つこと.", "source_text": "維持することに比べれば、スポーツカーを持つことは簡単だ。", "model": "claude"}
+{"text": "1年前よりに比べれば価格は大きく落ち込んでいる。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Mixes より with に比べれば; use one.", "source_text": "1年前に比べれば価格は大きく落ち込んでいる。", "model": "claude"}
+{"text": "1年前に比べれば価格は大きく倒れている。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Prices don't 倒れる; natives say 落ち込む or 下がる.", "source_text": "1年前に比べれば価格は大きく落ち込んでいる。", "model": "claude"}
+{"text": "ロンドンはパリに比べると一番大きい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "一番 is superlative; a two-way comparison can't use it.", "source_text": "ロンドンはパリに比べると大きい。", "model": "claude"}

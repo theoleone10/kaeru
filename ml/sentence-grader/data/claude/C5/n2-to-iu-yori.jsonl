@@ -1,0 +1,7 @@
+{"text": "彼は小説家っていうよりもむしろ評論家でございます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual っていう clashes with humble でございます.", "source_text": "彼は小説家というよりもむしろ評論家です。", "model": "claude"}
+{"text": "彼に破滅させたのは彼の病気というよりも、むしろ彼の怠惰である。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The person ruined takes を, not に.", "source_text": "彼を破滅させたのは彼の病気というよりも、むしろ彼の怠惰である。", "model": "claude"}
+{"text": "神道も仏教も、宗教というより日常的な習慣のようなものがなっているからです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Result of なる takes に, not が.", "source_text": "神道も仏教も、宗教というより日常的な習慣のようなものになっているからです。", "model": "claude"}
+{"text": "彼は弟というより背が高い。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Comparing two separate people needs より, not というより.", "source_text": "彼は政治家というよりむしろ学者である。", "model": "claude"}
+{"text": "彼は政治家っていうよりむしろ学者である。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Colloquial っていう clashes with written である.", "source_text": "彼は政治家というよりむしろ学者である。", "model": "claude"}
+{"text": "社会情勢は前進というより後退してある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Intransitive 後退する cannot take てある; needs ている.", "source_text": "社会情勢は前進というより後退している。", "model": "claude"}
+{"text": "社会情勢は去年というより悪くなっている。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Comparison with last year needs より, not というより.", "source_text": "社会情勢は前進というより後退している。", "model": "claude"}

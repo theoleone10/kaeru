@@ -1,0 +1,4 @@
+{"text": "街を変われば人も変わる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 変わる takes が, not を: 街が変われば.", "source_text": "街が変われば人も変わる。", "model": "claude"}
+{"text": "街が変えれば人も変わる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Town changing by itself needs intransitive 変わる, not transitive 変える.", "source_text": "街が変われば人も変わる。", "model": "claude"}
+{"text": "野犬がうちの庭を踏み荒れた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "With object を, use transitive 踏み荒らす; 踏み荒れる doesn't exist.", "source_text": "野犬がうちの庭を踏み荒した。", "model": "claude"}
+{"text": "野犬がうちの庭が踏み荒した。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Transitive 踏み荒らす needs を for the object: 庭を.", "source_text": "野犬がうちの庭を踏み荒した。", "model": "claude"}

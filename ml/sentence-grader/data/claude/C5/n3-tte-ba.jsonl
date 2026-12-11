@@ -1,0 +1,5 @@
+{"text": "大人になってば何になりたい？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs conditional なったら; ってば is insistence, not 'when'.", "source_text": "大人になったら何になりたい？", "model": "claude"}
+{"text": "家帰ってば何しようかな。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs conditional 帰ったら; ってば only expresses insistence.", "source_text": "家帰ったら何しようかな。", "model": "claude"}
+{"text": "夜中になっても戻ってなかってば、この書類トムに渡しといて。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs conditional なかったら; ってば cannot mean 'if'.", "source_text": "夜中になっても戻ってなかったら、この書類トムに渡しといて。", "model": "claude"}
+{"text": "昨日、叔父に会ってば、3日前にロンドンからかえったところだと言っていた。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs 会ったら ('when I met'); ってば is insistence.", "source_text": "昨日、叔父に会ったら、3日前にロンドンからかえったところだと言っていた。", "model": "claude"}
+{"text": "チームきっての名選手がけがしなかってば、うちのチームが簡単に勝っていただろう。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Counterfactual 'if' needs しなかったら, not ってば.", "source_text": "チームきっての名選手がけがしなかったら、うちのチームが簡単に勝っていただろう。", "model": "claude"}

@@ -30,6 +30,8 @@ for (const f of c3Files) {
 }
 
 const c5: Row[] = [];
+// C5 rows Claude wrote carry model: "claude"; older rows (no model field) are Gemini's. Only the report tells them apart.
+const claudeC5 = new Set<string>();
 const c5Dir = p(config.paths.claude + '/C5');
 const c5Files = fs.existsSync(c5Dir) ? fs.readdirSync(c5Dir).filter((f) => f.endsWith('.jsonl')) : [];
 if (!c5Files.length) warn('no C5 outputs (data/claude/C5/*.jsonl) yet; continuing without them');
@@ -38,6 +40,7 @@ for (const f of c5Files) {
   for (const r of readJsonl(path.join(c5Dir, f))) {
     if (r.label !== 'incorrect' || !r.error_type) continue;
     const id = `c5:${pid}:${crypto.createHash('sha1').update(r.text).digest('hex').slice(0, 8)}`;
+    if (r.model === 'claude') claudeC5.add(id);
     c5.push(row({ id, text: r.text, point_id: pid, source: 'claude', source_id: id }, 'incorrect', r.error_type));
   }
 }
@@ -144,7 +147,7 @@ Junk rows: ${junkKept.length} kept of ${junk.length} input (${junkShare} of wron
 
 ${head('level')}\n${tally((r) => r.level)}
 
-${head('source')}\n${tally((r) => (r.id.startsWith('c5:') ? 'gemini-c5' : r.source))}
+${head('source')}\n${tally((r) => (r.id.startsWith('c5:') ? (claudeC5.has(r.id) ? 'claude-c5' : 'gemini-c5') : r.source))}
 
 ${head('error type')}\n${tally((r) => r.error_type ?? '-')}
 ${junkTypeSection}

@@ -1,0 +1,5 @@
+{"text": "英語の辞書を使うのを好きです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "好き takes が, so 使うのが好き, not 使うのを.", "source_text": "英語の辞書を持っていますか？", "model": "claude"}
+{"text": "私の趣味は桜の木を見るのです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "趣味は〜ことです needs こと, not の.", "source_text": "桜の木が見頃です。", "model": "claude"}
+{"text": "自分の考えを話すのが下手くないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "下手 is a な-adjective; negative is 下手じゃない.", "source_text": "自分の考えをしっかりと持ち、行動できる自信がある。", "model": "claude"}
+{"text": "雨の音を聞くのを好きだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "好き takes が: 聞くのが好き, not 聞くのを.", "source_text": "今日は雨の心配はないよ。", "model": "claude"}
+{"text": "赤ちゃんが寝ているのが見ました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "見る takes を: 寝ているのを見ました, not のが.", "source_text": "赤ちゃんの目を覚まさないように、静かにしていなさい。", "model": "claude"}

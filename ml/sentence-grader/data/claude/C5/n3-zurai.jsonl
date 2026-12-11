@@ -1,0 +1,7 @@
+{"text": "かたいなパンは、子どもが食べづらいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective かたい cannot take な before a noun.", "source_text": "かたいパンは、子どもが食べづらいです。", "model": "claude"}
+{"text": "のどが治って、ご飯が食べづらいです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A healed throat cannot be the reason eating is hard.", "source_text": "のどが痛くて、ご飯が食べづらいです。", "model": "claude"}
+{"text": "のどが痛くて、薬が食べづらいです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Medicine is 飲む in Japanese, not 食べる.", "source_text": "のどが痛くて、ご飯が食べづらいです。", "model": "claude"}
+{"text": "足が痛いて、階段が上がりづらいです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "痛いて is an invalid て-form; should be 痛くて.", "source_text": "足が痛くて、階段が上がりづらいです。", "model": "claude"}
+{"text": "風邪に息がしづらい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Cause marker should be で, not に.", "source_text": "風邪で息がしづらい。", "model": "claude"}
+{"text": "長いスカートは、自転車を乗りづらいです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "乗る takes に for the vehicle, not を.", "source_text": "長いスカートは、自転車に乗りづらいです。", "model": "claude"}
+{"text": "暗い道は、一人に歩きづらいです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Alone is 一人で; に is wrong here.", "source_text": "暗い道は、一人で歩きづらいです。", "model": "claude"}

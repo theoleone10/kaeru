@@ -1,0 +1,6 @@
+{"text": "私はこの本に買うのに十分なお金を持っている。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "買う marks the item with を, not に.", "source_text": "私はこの本を買うのに十分なお金を持っている。", "model": "claude"}
+{"text": "この本を読むのに、毎日日本語を勉強しています。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "A general purpose like studying needs ために, not のに.", "source_text": "私はこの本を買うのに十分なお金を持っている。", "model": "claude"}
+{"text": "「もふもふ」はもこもこふわふわしたの動物を表すのに使います。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "No の between a modifying verb and noun: した動物.", "source_text": "「もふもふ」はもこもこふわふわした動物を表すのに使います。", "model": "claude"}
+{"text": "家を建てるのに彼らは2年をかかった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "かかる doesn't take を; say 2年かかった.", "source_text": "家を建てるのに彼らは2年かかった。", "model": "claude"}
+{"text": "泥は陶器に作るのに必要な材料です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "作る marks the product with を, not に.", "source_text": "泥は陶器を作るのに必要な材料です。", "model": "claude"}
+{"text": "泥は陶器を作るのに必要の材料です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "必要 modifies nouns with な: 必要な材料.", "source_text": "泥は陶器を作るのに必要な材料です。", "model": "claude"}

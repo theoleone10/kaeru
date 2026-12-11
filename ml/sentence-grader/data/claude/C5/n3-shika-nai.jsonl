@@ -1,0 +1,8 @@
+{"text": "30分しかなかったので、私達はすべての問題に答えられた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "しか implies too little time, so the result must be negative.", "source_text": "30分しかなかったので、私達はすべての問題には答えられなかった。", "model": "claude"}
+{"text": "30分しかなかったので、私達はすべての問題には答えられないかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "答えられないかった is wrong; past negative is 答えられなかった.", "source_text": "30分しかなかったので、私達はすべての問題には答えられなかった。", "model": "claude"}
+{"text": "若い時は二度とある、青春は一度しかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "二度と requires a negative verb; should be 二度とない.", "source_text": "若い時は二度とない、青春は一度しかない。", "model": "claude"}
+{"text": "若い時は二度とない、青春は一枚しかない。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Wrong counter; 枚 is for flat objects, use 一度.", "source_text": "若い時は二度とない、青春は一度しかない。", "model": "claude"}
+{"text": "私が葉っぱとりんごしかありません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Possession needs 私には, not 私が.", "source_text": "私には葉っぱとりんごしかありません。", "model": "claude"}
+{"text": "若い時は、何度しかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Question word 何度 cannot take しか; should be 一度.", "source_text": "若い時は、一度しかない。", "model": "claude"}
+{"text": "家族写真をこれしかありません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Uses を with ありません; topic should be は.", "source_text": "家族写真はこれしかありません。", "model": "claude"}
+{"text": "トムを尊敬しかない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を; should be トムには尊敬しかない.", "source_text": "トムには尊敬しかない。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text": "10月を祝日ってあったっけ？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Time of existence needs に, not を.", "source_text": "10月に祝日ってあったっけ？", "model": "claude"}
+{"text": "誰の自転車に借りたいんだったっけ？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The thing borrowed is the object of 借りる and needs を.", "source_text": "誰の自転車を借りたいんだったっけ？", "model": "claude"}
+{"text": "車酔いするのほうだっけ？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "A verb modifies ほう directly; するのほう is wrong.", "source_text": "車酔いするほうだっけ？", "model": "claude"}
+{"text": "それをするのが怖いって言いてなかったっけ？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "言いて is not a valid て-form; should be 言って.", "source_text": "それをするのが怖いって言ってなかったっけ？", "model": "claude"}
+{"text": "はじめまして、車酔いするほうだっけ？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っけ implies forgotten shared knowledge, impossible on first meeting.", "source_text": "車酔いするほうだっけ？", "model": "claude"}
+{"text": "お客様、車酔いされるほうだっけ？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Honorific お客様 and される clash with casual だっけ; use でしたっけ.", "source_text": "車酔いするほうだっけ？", "model": "claude"}

@@ -1,0 +1,8 @@
+{"text": "勤務中はタバコの吸い方がいいよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Advice needs ほうがいい, not 方 (way of doing).", "source_text": "勤務中はタバコを吸わない方がいいよ。", "model": "claude"}
+{"text": "彼は生き方を改めて、前と全く同じ生活を続けた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Changing one's way of life contradicts living exactly as before.", "source_text": "彼は生き方を改めた。", "model": "claude"}
+{"text": "このゲームをやり方が理解できない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The object before 方 takes の: このゲームのやり方.", "source_text": "やり方が理解できない。", "model": "claude"}
+{"text": "彼は生き方が改めた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "改める is transitive; 生き方 needs を, not が.", "source_text": "彼は生き方を改めた。", "model": "claude"}
+{"text": "彼の意見はその問題を新しい見方を加える。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The target of 加える takes に; double を.", "source_text": "彼の意見はその問題に新しい見方を加える。", "model": "claude"}
+{"text": "彼の子供っぽいな笑い方が素敵よね。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 子供っぽい takes no な before a noun.", "source_text": "彼の子供っぽい笑い方が素敵よね。", "model": "claude"}
+{"text": "やり方が理解できるない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Wrong negative; should be 理解できない.", "source_text": "やり方が理解できない。", "model": "claude"}
+{"text": "やり方知りてる？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "知りてる is a broken て-form; should be 知ってる.", "source_text": "やり方知ってる？", "model": "claude"}

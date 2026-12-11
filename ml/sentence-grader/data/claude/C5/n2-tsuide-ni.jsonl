@@ -1,7 +1,5 @@
 {"text":"駅の売店で新聞を買うついでに、名古屋の本社へ大事な面接に行ってきた。","label":"incorrect","error_type":"meaning","register":"casual","note":"Reverses main and incidental actions; the job interview is the main purpose.","source_text":"名古屋に行ったついでに、少し足をのばして岐阜まで行ってきた。"}
 {"text":"名古屋に行ったついでに、少し距離を追加して岐阜まで移動してきた。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward phrasing; natives say 少し足をのばして行ってきた, not 距離を追加して移動してきた.","source_text":"名古屋に行ったついでに、少し足をのばして岐阜まで行ってきた。"}
-{"text":"コンビニに行くなら、ついでに牛乳も買いてきて。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"買いて is an invalid て-form of 買う; should be 買って.","source_text":"コンビニに行くなら、ついでに牛乳も買ってきて。"}
-{"text":"コンビニに行くなら、ついでに牛乳が買ってきて。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を or も for the object of 買う.","source_text":"コンビニに行くなら、ついでに牛乳も買ってきて。"}
 {"text":"ついでに、私にもコーヒーを料理してください。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation; natives say コーヒーを淹れる or 作る, not 料理する.","source_text":"ついでに、私にもコーヒーを淹れてください。"}
 {"text":"ついでに、私にもコーヒーを淹れてほしいんですが、ミルクも入れてくれ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ほしいんですが with rough casual command 入れてくれ.","source_text":"ついでに、私にもコーヒーを淹れてください。"}
 {"text":"辞書を引くついでに、ずっと音楽を聴いていた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ついでに for a simultaneous continuous action where ながら is required.","source_text":"辞書を引くついでに、似た言葉も調べた。"}

@@ -1,0 +1,7 @@
+{"text": "彼は事故をあうほどの危険をおかした。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "事故にあう takes に, not を.", "source_text": "彼は事故にあうほどの危険をおかした。", "model": "claude"}
+{"text": "彼は事故にあうほどの小さな危険をおかした。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Extreme-degree ほど contradicts 小さな.", "source_text": "彼は事故にあうほどの危険をおかした。", "model": "claude"}
+{"text": "彼は以前ほど健康だ。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Comparative ほど needs a negative; affirmative needs より.", "source_text": "彼は以前ほど健康でない。", "model": "claude"}
+{"text": "今日は昨日ほど暑いです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "ほど comparison requires negative predicate; use より for affirmative.", "source_text": "今日は昨日ほど暑くはない。", "model": "claude"}
+{"text": "私は彼ほどたくさんのお金が持っていない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "持つ takes を for its object, not が.", "source_text": "私は彼ほどたくさんのお金を持っていない。", "model": "claude"}
+{"text": "予算が足りず、五千円ほど足を出た。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Idiom is 足が出る; を is wrong.", "source_text": "予算が足りず、五千円ほど足が出た。", "model": "claude"}
+{"text": "予算が足りないず、五千円ほど足が出た。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Negative ず attaches to 足り, not 足りない.", "source_text": "予算が足りず、五千円ほど足が出た。", "model": "claude"}

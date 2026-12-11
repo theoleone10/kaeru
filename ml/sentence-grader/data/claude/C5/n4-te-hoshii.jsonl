@@ -1,0 +1,6 @@
+{"text": "フランスへの送金の仕方が教えて欲しいんですが。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 教える needs を; が wrongly follows 欲しい's pattern.", "source_text": "フランスへの送金の仕方を教えて欲しいんですが。", "model": "claude"}
+{"text": "万一彼が来たら、この書類に渡して欲しい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Thing handed over needs を, not に.", "source_text": "万一彼が来たら、この書類を渡して欲しい。", "model": "claude"}
+{"text": "トムは心配事を起こって欲しくなかった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 起こる needs が, not を.", "source_text": "トムは心配事が起こって欲しくなかった。", "model": "claude"}
+{"text": "すぐ良いになって欲しい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 良い can't take に; should be 良くなって.", "source_text": "すぐ良くなって欲しい。", "model": "claude"}
+{"text": "妻は旅行を連れていって欲しいと言った。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Destination 旅行 needs に with 連れていく, not を.", "source_text": "妻は旅行に連れていって欲しいと言った。", "model": "claude"}
+{"text": "妻は旅行に連れていって欲しいとおっしゃった。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Honorific おっしゃる can't be used for one's own wife.", "source_text": "妻は旅行に連れていって欲しいと言った。", "model": "claude"}

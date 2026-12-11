@@ -1,0 +1,6 @@
+{"text": "本のリストが長すぎるようだったら、外国の本に省いてください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 省く needs を or は, not に.", "source_text": "本のリストが長すぎるようだったら、外国の本は省いてください。", "model": "claude"}
+{"text": "本のリストが長すぎるようだったら、外国の本は省いでください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "省いで is a wrong て-form; should be 省いて.", "source_text": "本のリストが長すぎるようだったら、外国の本は省いてください。", "model": "claude"}
+{"text": "子供たちは川崎病に患っているようだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "患う takes を for the illness, not に.", "source_text": "子供たちは川崎病を患っているようだ。", "model": "claude"}
+{"text": "ここに楽しくないようだね。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Topic of the adjective needs は, not location に.", "source_text": "ここは楽しくないようだね。", "model": "claude"}
+{"text": "雪のように白いだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjectives cannot take だ; should be 白い.", "source_text": "雪のように白い。", "model": "claude"}
+{"text": "雪のように黒い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Simile mismatch: snow cannot illustrate blackness.", "source_text": "雪のように白い。", "model": "claude"}

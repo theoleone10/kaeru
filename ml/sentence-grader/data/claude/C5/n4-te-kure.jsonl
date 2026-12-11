@@ -1,0 +1,7 @@
+{"text": "雨を早く止んでくれ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 止む needs が or よ for the rain, not を.", "source_text": "雨が止んでくれればなあ。", "model": "claude"}
+{"text": "雨よ、早いに止んでくれ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb of 早い is 早く, not 早いに.", "source_text": "雨が止んでくれればなあ。", "model": "claude"}
+{"text": "俺の時計が見つけてくれ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 見つける needs を for the watch, not が.", "source_text": "これがあなたの時計を見つけてくれた少年です。", "model": "claude"}
+{"text": "僕が君の時計を見つけてくれ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "てくれ asks the listener to act; the speaker can't be the doer.", "source_text": "これがあなたの時計を見つけてくれた少年です。", "model": "claude"}
+{"text": "田中教授、私の研究を手伝ってくれ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Blunt てくれ is rude to a professor; needs 手伝っていただけませんか.", "source_text": "田中教授は彼の研究を手伝ってくれる人を求めている。", "model": "claude"}
+{"text": "昨日、俺の研究を手伝ってくれ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A request can't be about yesterday; 昨日 contradicts the imperative.", "source_text": "田中教授は彼の研究を手伝ってくれる人を求めている。", "model": "claude"}
+{"text": "ケーキ1切れと引き換えに、オレンジを1個持ちてきてくれ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "持ちて is invalid; the て-form is 持って.", "source_text": "彼はケーキ1切れと引き換えにオレンジ1個を私にくれた。", "model": "claude"}

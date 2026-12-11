@@ -1,0 +1,7 @@
+{"text": "彼は死にかけて、先月お葬式が行われた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "死にかける means nearly died; a funeral contradicts that.", "source_text": "彼は死にかけていた。", "model": "claude"}
+{"text": "彼は死にかけているでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いるでした is not a valid past; should be いました.", "source_text": "彼は死にかけていた。", "model": "claude"}
+{"text": "その男は来週裁判にかけられたでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past かけられた clashes with 来週; should be かけられる.", "source_text": "その男は来週裁判にかけられるでしょう。", "model": "claude"}
+{"text": "ドイツ語を話しかけられた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The language takes で with 話しかける, not を.", "source_text": "ドイツ語で話しかけられた。", "model": "claude"}
+{"text": "彼女は恥ずかしくて、外国人を話しかけられない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "話しかける takes に for the person addressed, not を.", "source_text": "彼女は恥ずかしくて、外国人に話しかけられない。", "model": "claude"}
+{"text": "彼女は母の肩を頭をもたせかけた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The place leaned on takes に, not を; double を.", "source_text": "彼女は母の肩に頭をもたせかけた。", "model": "claude"}
+{"text": "彼は殺人罪に裁判にかけられた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The charge takes で: 殺人罪で裁判にかけられる.", "source_text": "彼は殺人罪で裁判にかけられた。", "model": "claude"}

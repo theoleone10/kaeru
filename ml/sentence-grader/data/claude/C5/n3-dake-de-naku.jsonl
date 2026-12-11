@@ -1,0 +1,7 @@
+{"text": "私たちはパリに行っただけでなく、ローマには行かなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "だけでなく must add a further item, not deny one.", "source_text": "私たちはパリに行っただけでなく、ローマも訪れた。", "model": "claude"}
+{"text": "サメは音だけでなく電気の刺激でも敏感である。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "敏感 takes に for its object, not で.", "source_text": "サメは音だけでなく電気の刺激にも敏感である。", "model": "claude"}
+{"text": "彼の妻だけでなく子供たちもそのパーティーを招待された。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Event invited to takes に, not を, with 招待される.", "source_text": "彼の妻だけでなく子供たちもそのパーティーに招待された。", "model": "claude"}
+{"text": "あなたのお父さんだけでなく私もあなたの計画を反対です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "反対 takes に for what is opposed, not を.", "source_text": "あなたのお父さんだけでなく私もあなたの計画に反対です。", "model": "claude"}
+{"text": "あなたのお父さんだけでなく、私はあなたの計画に反対です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "After だけでなく the added item needs も, not は.", "source_text": "あなたのお父さんだけでなく私もあなたの計画に反対です。", "model": "claude"}
+{"text": "彼は私に助言だけでなく、お金をくれた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Second item after だけでなく needs も; を leaves it incomplete.", "source_text": "彼は私に助言だけでなく、お金もくれた。", "model": "claude"}
+{"text": "彼は私に助言だけでなく、お金もあげた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Giving to the speaker requires くれた, not あげた.", "source_text": "彼は私に助言だけでなく、お金もくれた。", "model": "claude"}

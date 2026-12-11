@@ -1,0 +1,7 @@
+{"text": "枕が合わなくて、新しいのを買ってください。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なくて reason cannot be followed by a request.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "枕が合わなくて、新しい枕を買おう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なくて reason cannot be followed by a volitional.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "枕を使わなくて寝たので、頭がちょっと痛い。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "\"Without using\" needs ないで: 使わないで寝た.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "枕を合わなくて頭がちょっと痛い。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "合う is intransitive; needs 枕が.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "もっと早くに返事が出さなくてごめんなさい。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "出す is transitive; needs 返事を.", "source_text": "もっと早くに返事を出さなくてごめんなさい。", "model": "claude"}
+{"text": "もっと早くに返事を出さなくてありがとう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Thanking someone for your own failure to reply contradicts.", "source_text": "もっと早くに返事を出さなくてごめんなさい。", "model": "claude"}
+{"text": "もっと早いに返事を出さなくてごめんなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective adverb form is 早く, not 早いに.", "source_text": "もっと早くに返事を出さなくてごめんなさい。", "model": "claude"}

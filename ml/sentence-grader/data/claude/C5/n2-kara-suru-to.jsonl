@@ -1,0 +1,6 @@
+{"text": "空の色からすると、明日は雨を降りそうだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を instead of が for 雨 with 降る.", "source_text": "空の色からすると、明日は雨が降りそうだ。", "model": "claude"}
+{"text": "空の色からすると、明日は雨が降るそうだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hearsay 降るそう clashes with inference from the sky; should be 降りそう.", "source_text": "空の色からすると、明日は雨が降りそうだ。", "model": "claude"}
+{"text": "話す方法からすると、関西の人だろう。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "話す方法 is a literal 'method of speaking'; natives say 話し方.", "source_text": "話し方からすると、関西の人だろう。", "model": "claude"}
+{"text": "彼は、挨拶をしなかったからして失礼だ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Uses からして as 'because' after a verb; should be から.", "source_text": "彼は、挨拶のしかたからして失礼だ。", "model": "claude"}
+{"text": "あなたが言っていることからすれば、彼はそこをいなかったことになる。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を instead of に for the location of いる.", "source_text": "あなたが言っていることからすれば、彼はそこにいなかったことになる。", "model": "claude"}
+{"text": "空の色からすると、明日は雨が降ってほしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からすると needs a judgment, not a wish, in the main clause.", "source_text": "空の色からすると、明日は雨が降りそうだ。", "model": "claude"}

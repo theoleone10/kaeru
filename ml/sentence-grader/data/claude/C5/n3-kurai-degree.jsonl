@@ -1,0 +1,6 @@
+{"text": "トムはメアリーをほぼ同じぐらい上手にスキーができます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Comparison partner of 同じ needs と: メアリーと同じ.", "source_text": "トムはメアリーとほぼ同じぐらい上手にスキーができます。", "model": "claude"}
+{"text": "トムはメアリーとほぼ同じぐらい上手なにスキーができます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Adverb form is 上手に; 上手なに is not a form.", "source_text": "トムはメアリーとほぼ同じぐらい上手にスキーができます。", "model": "claude"}
+{"text": "何日ぐらいホテルを滞在しますか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "滞在する takes に for the place: ホテルに滞在する.", "source_text": "何日ぐらい滞在しますか。", "model": "claude"}
+{"text": "正確に三日ぐらい滞在します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "正確に (exactly) contradicts approximate ぐらい.", "source_text": "何日ぐらい滞在しますか。", "model": "claude"}
+{"text": "君はここから東京まで車で行くのにどのくらい時間をかかりましたか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "かかる is intransitive: 時間がかかる.", "source_text": "君はここから東京まで車で行くのにどのくらい時間がかかりましたか。", "model": "claude"}
+{"text": "君はここから東京まで車で行くのにどのくらい時間がかかるましたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ます attaches to the stem: かかりました, not かかるました.", "source_text": "君はここから東京まで車で行くのにどのくらい時間がかかりましたか。", "model": "claude"}

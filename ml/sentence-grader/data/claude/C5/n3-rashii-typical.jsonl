@@ -1,0 +1,7 @@
+{"text": "今日は冬らしい暖かい日ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "冬らしい means typically wintry, contradicting 暖かい.", "source_text": "すばらしい日ですね。", "model": "claude"}
+{"text": "今日はとても春らしくて、暖かいでしたね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "暖かいでした is wrong; past is 暖かかったです.", "source_text": "すばらしい日ですね。", "model": "claude"}
+{"text": "いつも正直な彼が嘘をつくなんて、彼らしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Lying is out of character for an honest man; needs 彼らしくない.", "source_text": "我々は彼を誤解しているらしい。", "model": "claude"}
+{"text": "彼はもう40歳なのに子供らしくて、すぐ怒る。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Childish behaviour in an adult is 子供っぽい; 子供らしい is a positive ideal.", "source_text": "我々は彼を誤解しているらしい。", "model": "claude"}
+{"text": "あのレストランは日本らしい料理が出す。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 出す needs を for the dishes, not が.", "source_text": "あのレストランはすばらしい料理を出す。", "model": "claude"}
+{"text": "幸運にも私は図書館らしい図書館に利用できる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "利用する takes を, not に.", "source_text": "幸運にも私はすばらしい図書館を利用できる。", "model": "claude"}
+{"text": "幸運にも私は、本が一冊もない図書館らしい図書館を利用できる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A library with no books can't be 図書館らしい.", "source_text": "幸運にも私はすばらしい図書館を利用できる。", "model": "claude"}

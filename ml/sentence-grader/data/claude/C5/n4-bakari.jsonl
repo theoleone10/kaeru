@@ -1,0 +1,6 @@
+{"text": "私たちの先生は十年前に大学をでたばかりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Ten years ago is not recent; たばかり needs a recent event.", "source_text": "私たちの先生は大学をでたばかりです。", "model": "claude"}
+{"text": "彼は二十年前に駐日アメリカ大使に命じられたばかりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Twenty years ago contradicts the recency of たばかり.", "source_text": "彼は駐日アメリカ大使に命じられたばかりです。", "model": "claude"}
+{"text": "私は農場から来たばかりの新鮮の卵を買った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "新鮮 is a な-adjective; should be 新鮮な卵.", "source_text": "私は農場から来たばかりの新鮮な卵を買った。", "model": "claude"}
+{"text": "実は私もたったいまに着いたばかりなんですよ。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "たったいま takes no に; いまに means soon.", "source_text": "実は私もたったいま着いたばかりなんですよ。", "model": "claude"}
+{"text": "着いたばっかりでございます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Slangy ばっかり clashes with very formal でございます.", "source_text": "着いたばっかりよ。", "model": "claude"}
+{"text": "もし食事したばかりなら泳がないの方がいいですよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Extra の; should be 泳がない方がいい.", "source_text": "もし食事したばかりなら泳がない方がいいですよ。", "model": "claude"}

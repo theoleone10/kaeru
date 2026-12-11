@@ -1,0 +1,8 @@
+{"text": "若いにつれ、健康にもっと気をつけたほうがいい。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "A fixed state like 若い can't take につれ; 'while young' needs うちに.", "source_text": "歳を重ねるにつれ、健康状態は悪くなった。", "model": "claude"}
+{"text": "歳が重ねるにつれ、健康状態は悪くなった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Transitive 重ねる needs を, not が.", "source_text": "歳を重ねるにつれ、健康状態は悪くなった。", "model": "claude"}
+{"text": "年を取るにつれて、口数を少なくしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "につれて cannot end in a request.", "source_text": "人は年を取るにつれて、口数がすくなくなる。", "model": "claude"}
+{"text": "人は年に取るにつれて、口数がすくなくなる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "年を取る uses を, not に.", "source_text": "人は年を取るにつれて、口数がすくなくなる。", "model": "claude"}
+{"text": "川幅が広くなるにつれて、船が一隻沈んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A one-off sinking is not a gradual change matching につれて.", "source_text": "川幅が広くなるにつれて、水流はいっそう緩やかになった。", "model": "claude"}
+{"text": "川幅が広くなるにつれて、水流はいっそう緩やかくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "緩やか is a な-adjective; should be 緩やかになった.", "source_text": "川幅が広くなるにつれて、水流はいっそう緩やかになった。", "model": "claude"}
+{"text": "老いてくるにつれて自分自身の面倒を見られなくなる人は多いだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "い-adjective 多い cannot take だ.", "source_text": "老いてくるにつれて自分自身の面倒を見られなくなる人は多い。", "model": "claude"}
+{"text": "日が昇るのにつれて、電話が鳴った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A single phone ring is not a gradual change for につれて.", "source_text": "ひがのぼるのにつれてほしはきえていった。", "model": "claude"}

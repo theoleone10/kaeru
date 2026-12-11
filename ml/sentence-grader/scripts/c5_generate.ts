@@ -1,4 +1,6 @@
-// C5 generator: build learner-style wrong sentences via Gemini from unused Tatoeba positives -> data/claude/C5/<point_id>.jsonl
+// C5 generator: build learner-style wrong sentences from unused Tatoeba positives -> data/claude/C5/<point_id>.jsonl
+// Default: one Gemini call per point. --emit-prompts writes each point's filled prompt to queue/C5/<point_id>.md instead,
+// for Claude agents to answer (prompts/C5-agent-brief.md); they write the .jsonl files themselves.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -54,6 +56,7 @@ function argValue(flag: string): string | undefined {
 }
 
 const force = process.argv.includes('--force');
+const emitPrompts = process.argv.includes('--emit-prompts');
 const onlyRaw = argValue('--only');
 const only = onlyRaw ? new Set(onlyRaw.split(',').map((s) => s.trim()).filter(Boolean)) : null;
 const jobsRaw = argValue('--jobs');
@@ -325,6 +328,14 @@ async function main(): Promise<void> {
       }
 
       const prompt = buildPrompt(card, sources);
+      if (emitPrompts) {
+        const qFile = p(`${config.paths.queue}/C5/${card.point_id}.md`);
+        fs.mkdirSync(path.dirname(qFile), { recursive: true });
+        fs.writeFileSync(qFile, prompt);
+        writtenPoints++;
+        console.error(`${card.point_id}: prompt written (${sources.length} sources)`);
+        continue;
+      }
       try {
         const stdout = await callGeminiPro(prompt);
         const rows = parseJsonLines(stdout);

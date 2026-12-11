@@ -1,0 +1,7 @@
+{"text": "ちょっとひどい風邪気味なんです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "気味 means a slight touch; ひどい contradicts it.", "source_text": "ちょっと風邪気味なんです。", "model": "claude"}
+{"text": "きょうが風邪気味だ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Topic should be きょうは; が makes 'today' the one with a cold.", "source_text": "きょうはかぜきみだ。", "model": "claude"}
+{"text": "昨夜、彼は高熱で倒れるほど風邪気味だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "気味 is mild; a collapse-level fever is too strong.", "source_text": "昨夜、彼は風邪気味だった。", "model": "claude"}
+{"text": "昨夜、彼に風邪気味だった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The person with the cold needs は, not に.", "source_text": "昨夜、彼は風邪気味だった。", "model": "claude"}
+{"text": "昨夜、彼は風邪気味をひいた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Mixes 風邪をひく with the state 風邪気味だ.", "source_text": "昨夜、彼は風邪気味だった。", "model": "claude"}
+{"text": "試合の前から、チーム全体を焦り気味だった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The subject チーム全体 needs が, not を.", "source_text": "試合の前から、チーム全体が焦り気味だった。", "model": "claude"}
+{"text": "試合の前から、チーム全体がものすごく焦り気味だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "気味 means slightly; ものすごく contradicts it.", "source_text": "試合の前から、チーム全体が焦り気味だった。", "model": "claude"}

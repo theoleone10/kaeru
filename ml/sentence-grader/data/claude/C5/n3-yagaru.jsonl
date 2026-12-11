@@ -1,0 +1,6 @@
+{"text": "俺は金を隠しやがった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "やがる shows contempt for others, not for one's own action.", "source_text": "金を隠しやがった。", "model": "claude"}
+{"text": "金が隠しやがった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 隠す needs を; money cannot be the doer.", "source_text": "金を隠しやがった。", "model": "claude"}
+{"text": "あいつ、俺にケーキを食いやがった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Possessor needs の: 俺のケーキ, not 俺に.", "source_text": "あいつ、俺のケーキを食いやがった。", "model": "claude"}
+{"text": "人のことに笑いやがって。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "笑う takes its target with を, not に.", "source_text": "人のことを笑いやがって。", "model": "claude"}
+{"text": "勝手にしやがれ、もう存じません。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble polite 存じません clashes with rude しやがれ.", "source_text": "勝手にしやがれ、もう知らない。", "model": "claude"}
+{"text": "勝手にしやがれ、もう知るない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "知るない is invalid; negative is 知らない.", "source_text": "勝手にしやがれ、もう知らない。", "model": "claude"}

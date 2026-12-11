@@ -1,0 +1,8 @@
+{"text": "ホワイト先生はフランス語が教えることができます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 教える before ことができる needs を, not が.", "source_text": "フランス語はグリーン先生ではなくホワイト先生が教えられます。", "model": "claude"}
+{"text": "大学の食堂に昼ご飯を食べることができます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Place of an action takes で, not に.", "source_text": "大学には食堂があります。", "model": "claude"}
+{"text": "よいコーチをこのチームを指導することができます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The coach is the subject; needs が or は, not を.", "source_text": "よいコーチがこのチームを指導している。", "model": "claude"}
+{"text": "大学には食堂があることができます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ことができる needs a volitional action, not ある existence.", "source_text": "大学には食堂があります。", "model": "claude"}
+{"text": "赤字が300万円に達することができた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ことができる implies achievement; a deficit doesn't manage to grow.", "source_text": "赤字が300万円に達した。", "model": "claude"}
+{"text": "トムがやらないのなら僕はがっかりすることができるだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Involuntary feelings like がっかりする can't take ことができる.", "source_text": "トムがやらないのなら僕はがっかりするだろう。", "model": "claude"}
+{"text": "よいのコーチはこのチームを指導することができます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective modifies nouns directly; よいのコーチ is wrong.", "source_text": "よいコーチがこのチームを指導している。", "model": "claude"}
+{"text": "大学の食堂で安いな昼ご飯を食べることができます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective takes no な before a noun: 安い昼ご飯.", "source_text": "大学には食堂があります。", "model": "claude"}

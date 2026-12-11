@@ -9,4 +9,3 @@
 {"text":"いくら家の中だからって、すっぽんぽんに歩き回るのはやめてよ！","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で to mark the state すっぽんぽん.","source_text":"いくら家の中だからって、すっぽんぽんで歩き回るのはやめてよ！"}
 {"text":"いくら家の中だからって、すっぽんぽんで歩き回ってのはやめてよ！","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Cannot attach nominalizer の to て-form 歩き回って; use 歩き回るの.","source_text":"いくら家の中だからって、すっぽんぽんで歩き回るのはやめてよ！"}
 {"text":"彼らは世論が恐いからと言ってその計画を反対したのではない。","label":"incorrect","error_type":"particle","register":"written","note":"反対する requires に, not を, for the thing opposed.","source_text":"彼らは世論が恐いからと言ってその計画に反対したのではない。"}
-{"text":"彼らは世論が恐いからと言って、その計画に反対したわけではありませんが、本当は別の理由があるんだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ではありません with rough casual んだろ in one sentence.","source_text":"彼らは世論が恐いからと言ってその計画に反対したのではない。"}

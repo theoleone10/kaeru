@@ -1,0 +1,8 @@
+{"text": "冷たくなるうちに全部食べて。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Before a change happens needs 冷たくなる前に, not affirmative うちに.", "source_text": "温かいうちに全部食べて。", "model": "claude"}
+{"text": "温かいうちに全部が食べて。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 食べる needs を or nothing, not が.", "source_text": "温かいうちに全部食べて。", "model": "claude"}
+{"text": "泥棒をきっとそのうちに捕まります。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Intransitive 捕まる needs 泥棒は/が, not を.", "source_text": "泥棒はきっとそのうちに捕まります。", "model": "claude"}
+{"text": "忘れるうちに今すぐやりなさい。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs 忘れないうちに or 忘れる前に; 忘れるうちに is wrong.", "source_text": "忘れないうちに今すぐやりなさい。", "model": "claude"}
+{"text": "暗くなるうちに帰ってきなさい。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Needs 暗くならないうちに or 暗くなる前に; affirmative うちに is wrong.", "source_text": "暗くならないうちに帰ってきなさい。", "model": "claude"}
+{"text": "暗いにならないうちに帰ってきなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 暗い can't take に; should be 暗くならない.", "source_text": "暗くならないうちに帰ってきなさい。", "model": "claude"}
+{"text": "暗くならないうちに家を帰ってきなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "帰る takes に or へ for the destination, not を.", "source_text": "暗くならないうちに帰ってきなさい。", "model": "claude"}
+{"text": "近いうちに雨を降らない限り、この町は深刻な水不足になるだろう。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 降る needs 雨が, not を.", "source_text": "近いうちに雨が降らない限り、この町は深刻な水不足になるだろう。", "model": "claude"}

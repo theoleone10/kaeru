@@ -1,0 +1,7 @@
+{"text": "私を結婚してくれませんか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "結婚する takes と for the partner, not を.", "source_text": "私と結婚してくれませんか。", "model": "claude"}
+{"text": "なんで私が起こしてくれないんだよ？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The person woken is the object: 私を, not 私が.", "source_text": "なんで起こしてくれないんだよ？", "model": "claude"}
+{"text": "スウェーデン語に教えてくれないかな？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The subject taught takes を with 教える, not に.", "source_text": "スウェーデン語を教えてくれないかな？", "model": "claude"}
+{"text": "おい、駅にどういったらいいか教えていただけませんか。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rough おい clashes with very polite いただけませんか.", "source_text": "駅にどういったらいいか教えていただけませんか。", "model": "claude"}
+{"text": "駅にどういったらいい教えていただけませんか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Embedded question needs か: どう行ったらいいか.", "source_text": "駅にどういったらいいか教えていただけませんか。", "model": "claude"}
+{"text": "私があなたにこの文の意味を教えてくれませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "くれる needs the listener as giver; 私が makes the speaker the giver.", "source_text": "この文の意味を私に教えてくれませんか。", "model": "claude"}
+{"text": "社長、この文の意味を私に教えてくれない？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Casual くれない？ is too familiar for addressing the company president.", "source_text": "この文の意味を私に教えてくれませんか。", "model": "claude"}

@@ -1,0 +1,7 @@
+{"text": "明日の試験、合格できたらいいのにね、頑張って。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "いいのに implies it won't happen; encouraging needs 合格できるといいね.", "source_text": "僕も日本語ができたらいいのに。", "model": "claude"}
+{"text": "教室でエアコンがあればいいのにな。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Existence with ある marks location with に, not で.", "source_text": "教室にエアコンがあればいいのにな。", "model": "claude"}
+{"text": "毎朝地下鉄をあまり込まなければいいのになあ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "込む is intransitive; subject needs が, not を.", "source_text": "毎朝地下鉄があまり込まなければいいのになあ。", "model": "claude"}
+{"text": "あと何日か、ボストンでいればいいのに。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Location of いる takes に, not で.", "source_text": "あと何日か、ボストンにいればいいのに。", "model": "claude"}
+{"text": "もう少し見栄えがするのシーンがあったらいいのに。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "A verb modifies a noun directly; するの シーン is wrong.", "source_text": "もう少し見栄えのするシーンがあったらいいのに。", "model": "claude"}
+{"text": "僕も日本語が上手なできたらいいのに。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb form needed: 上手に, not 上手な, before a verb.", "source_text": "僕も日本語ができたらいいのに。", "model": "claude"}
+{"text": "あと何日か、ボストンに存在すればいいのに。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "存在する is not used for a person staying somewhere; use いる.", "source_text": "あと何日か、ボストンにいればいいのに。", "model": "claude"}

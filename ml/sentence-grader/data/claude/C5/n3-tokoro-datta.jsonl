@@ -1,0 +1,6 @@
+{"text": "彼女を危うく溺れるところだった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject of 溺れる needs は/が, not を.", "source_text": "彼女は危うく溺れるところだった。", "model": "claude"}
+{"text": "彼女は危うく優勝するところだった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "危うく〜ところだった marks a narrowly avoided danger, not winning.", "source_text": "彼女は危うく溺れるところだった。", "model": "claude"}
+{"text": "とても寒かったので、一行は凍死するところだったが、全員助からなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "ところだった means it nearly happened; everyone dying contradicts that.", "source_text": "とても寒かったので、一行は凍死するところだった。", "model": "claude"}
+{"text": "とても寒かったですので、一行は凍死するところだった。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Polite 寒かったですので clashes with plain ところだった.", "source_text": "とても寒かったので、一行は凍死するところだった。", "model": "claude"}
+{"text": "彼女は出かけるようとしていたところだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Volitional should be 出かけよう, not 出かけるよう.", "source_text": "彼女は出かけようとしていたところだった。", "model": "claude"}
+{"text": "ホーキング博士は、ある1冊の本がほぼ書き終えたところだった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 書き終える needs を, not が.", "source_text": "ホーキング博士は、ある1冊の本をほぼ書き終えたところだった。", "model": "claude"}

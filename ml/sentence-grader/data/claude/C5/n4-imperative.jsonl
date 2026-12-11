@@ -1,0 +1,7 @@
+{"text": "ジムに説得して仲間に加わらせろ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "説得する takes the person with を, not に.", "source_text": "ジムを説得して仲間に加わらせようとした。", "model": "claude"}
+{"text": "俺の青春に返せ！", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Thing returned needs を, not に.", "source_text": "俺の青春を返せ！", "model": "claude"}
+{"text": "先生、下を見ろ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt imperative is rude toward a teacher.", "source_text": "下を見ろ。", "model": "claude"}
+{"text": "下が見ろ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 見る needs を, not が.", "source_text": "下を見ろ。", "model": "claude"}
+{"text": "下を見えろ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "見える is non-volitional and can't be commanded; use 見ろ.", "source_text": "下を見ろ。", "model": "claude"}
+{"text": "お客様、とにかくやめろよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt imperative clashes with addressing a customer as お客様.", "source_text": "とにかくやめろよ。", "model": "claude"}
+{"text": "とにかく昨日やめろよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A command can't refer to a past time like 昨日.", "source_text": "とにかくやめろよ。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text": "泳ぎを上手になりたいなら、毎日練習することだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "上手になる takes が, not を.", "source_text": "泳ぎを身につけるのは簡単なことだ。", "model": "claude"}
+{"text": "泳ぎを身につけたいだったら、毎日練習することだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "たい is an い-adjective; たいだったら is wrong, use たかったら.", "source_text": "泳ぎを身につけるのは簡単なことだ。", "model": "claude"}
+{"text": "泳ぎを身につけたいなら、毎日練習しないことだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Advises not practicing, contradicting the goal of learning to swim.", "source_text": "泳ぎを身につけるのは簡単なことだ。", "model": "claude"}
+{"text": "泳ぎを身につけたいので、私は毎日練習することだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Advice ことだ is for others, not stating one's own plan.", "source_text": "泳ぎを身につけるのは簡単なことだ。", "model": "claude"}
+{"text": "お金を貯めたいなら、稼ぐ以上にお金を使うことだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Advice contradicts goal; should be 使わないことだ.", "source_text": "ジャックの悩みの種は妻が彼の稼ぐ以上にお金を使うことだ。", "model": "claude"}
+{"text": "若いころは、毎年日本に行ったことだ。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Nostalgic past habit needs ものだ, not ことだ.", "source_text": "私が日本に行ったのはそれが初めてのことだ。", "model": "claude"}

@@ -1,0 +1,9 @@
+{"text": "それ、先に言ってくれたらよいかったのに。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past of よい is よかった, not よいかった.", "source_text": "それ、先に言ってくれたらよかったのに。", "model": "claude"}
+{"text": "たとえどんな話をしても、私は母の言うことを信じてくれる。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Speaker doing the favor needs あげる; くれる is toward the speaker.", "source_text": "たとえどんな話をしても、母は私の言うことを信じてくれる。", "model": "claude"}
+{"text": "たとえどんな話をしても、母は私の言うことに信じてくれる。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "信じる takes を: 言うことを信じる.", "source_text": "たとえどんな話をしても、母は私の言うことを信じてくれる。", "model": "claude"}
+{"text": "たとえどんな話をしたも、母は私の言うことを信じてくれる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Concessive form is しても, not したも.", "source_text": "たとえどんな話をしても、母は私の言うことを信じてくれる。", "model": "claude"}
+{"text": "私は母にかわいらしいスカートを作ってくれました。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Speaker as giver needs あげました; くれる only goes toward the speaker.", "source_text": "母は私にかわいらしいスカートを作ってくれました。", "model": "claude"}
+{"text": "母は私にかわいらしいスカートを作ってくださいました。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Honorific くださる for one's own mother is wrong; use くれました.", "source_text": "母は私にかわいらしいスカートを作ってくれました。", "model": "claude"}
+{"text": "私は彼に書き方を教えてくれた。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Speaker as giver needs あげた, not くれた.", "source_text": "彼は私に書き方を教えてくれた。", "model": "claude"}
+{"text": "彼は私を書き方を教えてくれた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Recipient of 教える needs に: 私に教えてくれた.", "source_text": "彼は私に書き方を教えてくれた。", "model": "claude"}
+{"text": "彼は私を10ドルもくれた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Recipient of くれる needs に: 私に10ドルくれた.", "source_text": "彼は私に10ドルもくれた。", "model": "claude"}

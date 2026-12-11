@@ -1,0 +1,8 @@
+{"text": "からしぬきに、おでんをください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Ordering without something needs 抜きで, not 抜きに.", "source_text": "からしぬきで、おでんをください。", "model": "claude"}
+{"text": "今朝に朝食抜きでした。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "今朝 takes no に; it should be 今朝は.", "source_text": "今朝は朝食抜きでした。", "model": "claude"}
+{"text": "今朝は朝食抜きでしたので、お腹がすきでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "すきでした is wrong; should be お腹がすいていました.", "source_text": "今朝は朝食抜きでした。", "model": "claude"}
+{"text": "ミルク抜きのコーヒーしか飲みます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "しか requires a negative verb: 飲みません.", "source_text": "ミルク抜きのコーヒーしか飲みません。", "model": "claude"}
+{"text": "生徒が朝ご飯抜きで学校を行くのはよくあることです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "行く takes に for the destination, not を.", "source_text": "生徒が朝ご飯抜きで学校に行くのはよくあることです。", "model": "claude"}
+{"text": "生徒が朝ご飯抜きで学校に行くのはよくあるのことです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "A verb modifies こと directly; あるのこと is ungrammatical.", "source_text": "生徒が朝ご飯抜きで学校に行くのはよくあることです。", "model": "claude"}
+{"text": "冗談抜きで言っただけだから、気にしないで。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "冗談抜きで means 'seriously', not 'just joking'.", "source_text": "冗談抜きで。", "model": "claude"}
+{"text": "彼抜きでは、この旅行を楽しくない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Adjective 楽しくない cannot take an object with を.", "source_text": "彼抜きでは、この旅行は楽しくない。", "model": "claude"}

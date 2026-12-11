@@ -1,0 +1,8 @@
+{"text": "当店のパンは、職人がひとつひとつバターを込めて焼き上げています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "込めて is for feelings, not physical ingredients like butter.", "source_text": "当店のパンは、職人がひとつひとつ真心を込めて焼き上げています。", "model": "claude"}
+{"text": "当店のパンは、職人をひとつひとつ真心を込めて焼き上げています。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The baker is the subject; needs が, not を.", "source_text": "当店のパンは、職人がひとつひとつ真心を込めて焼き上げています。", "model": "claude"}
+{"text": "平和への願いをこめた絵が、壁で飾られている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Place of display needs に, not で.", "source_text": "平和への願いをこめた絵が、壁に飾られている。", "model": "claude"}
+{"text": "油絵の具をこめた絵が、壁に飾られている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Paint is a material, not a feeling; 込める does not fit.", "source_text": "平和への願いをこめた絵が、壁に飾られている。", "model": "claude"}
+{"text": "彼女は大きな声をこめて美しい歌を歌った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "声 is not a feeling; should be 大きな声で.", "source_text": "彼女は心をこめて美しい歌を歌った。", "model": "claude"}
+{"text": "彼女は心をこめて美しいな歌を歌った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 美しい takes no な before a noun.", "source_text": "彼女は心をこめて美しい歌を歌った。", "model": "claude"}
+{"text": "彼女は心をこめて美しい歌に歌った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "歌を歌う needs を, not に.", "source_text": "彼女は心をこめて美しい歌を歌った。", "model": "claude"}
+{"text": "心を込めて寝なさい。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Putting one's heart into sleeping makes no sense.", "source_text": "心を込めて祈りなさい。", "model": "claude"}

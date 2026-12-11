@@ -1,0 +1,10 @@
+{"text": "台風が多くの木に倒された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Roles reversed: says the typhoon was knocked down by trees.", "source_text": "多くの木が台風で倒された。", "model": "claude"}
+{"text": "多くの木が台風で倒れられた。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Suffering passive of intransitive 倒れる; needs 倒された or 倒れた.", "source_text": "多くの木が台風で倒された。", "model": "claude"}
+{"text": "多いの木が台風で倒された。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "多い takes no の; should be 多くの木.", "source_text": "多くの木が台風で倒された。", "model": "claude"}
+{"text": "町は征服して、彼は追い出された。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Active 征服して makes the town the conqueror; needs 征服されて.", "source_text": "町は征服されて、彼は追い出された。", "model": "claude"}
+{"text": "話の焦点は内容で置かれている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "置く marks the location with に, not で.", "source_text": "話の焦点は内容に置かれている。", "model": "claude"}
+{"text": "価格には郵送料を含まれている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Passive 含まれる takes 郵送料 with が, not を.", "source_text": "価格には郵送料が含まれている。", "model": "claude"}
+{"text": "価格には郵送料が含まされている。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Causative-passive 含まされる used where plain passive 含まれる is needed.", "source_text": "価格には郵送料が含まれている。", "model": "claude"}
+{"text": "彼を世界一の金持ちだと言われている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of passive 言われる takes は/が, not を.", "source_text": "彼は世界一の金持ちだと言われている。", "model": "claude"}
+{"text": "彼は世界一の金持ちだと喋られている。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Rumours use 言われている; 喋られている sounds odd.", "source_text": "彼は世界一の金持ちだと言われている。", "model": "claude"}
+{"text": "武装勢力への牽制のため派遣されたっす。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Formal news wording clashes with slangy っす.", "source_text": "武装勢力への牽制のため派遣された。", "model": "claude"}

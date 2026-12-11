@@ -1,6 +1,5 @@
 {"text":"出席するしないにかかわらず、返事にお願いします。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses に instead of を for the direct object of お願いします.","source_text":"出席するしないにかかわらず、返事をお願いします。"}
 {"text":"出席するしないにかかわらず、返事をお願います。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"お願います is invalid; should be お願いします or 願います.","source_text":"出席するしないにかかわらず、返事をお願いします。"}
-{"text":"いずれにせよ、あなたは好むと好まないにかかわらず、早く出発する必要がありますから、すぐ準備しろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありますから with rough casual imperative しろよ.","source_text":"いずれにせよ、きみはこのむとこのまないにかかわらずはやくしゅっぱつするひつようがある。"}
 {"text":"いずれにせよ、君は好むと好まないにかかわらず、早く出発する必要をある。","label":"incorrect","error_type":"particle","register":"written","note":"Uses を instead of が before ある in 必要がある.","source_text":"いずれにせよ、きみはこのむとこのまないにかかわらずはやくしゅっぱつするひつようがある。"}
 {"text":"女性を問わず、社員を募集します。","label":"incorrect","error_type":"meaning","register":"polite","note":"を問わず requires a range like 性別 or 男女, not single noun 女性.","source_text":"経験の有無を問わず、社員を募集します。"}
 {"text":"経験の有無を問わず、会社で働く新しい社員を手に入れます。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Unnatural collocation; natives say 社員を募集する or 採用する, not 手に入れる.","source_text":"経験の有無を問わず、社員を募集します。"}

@@ -1,0 +1,7 @@
+{"text": "この店は高いっていうか、量が少ないと存じます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Slangy っていうか clashes with humble 存じます.", "source_text": "この店、高いっていうか、量が少ない。", "model": "claude"}
+{"text": "この店、高いっていうか、値段が高い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っていうか should refine the first word, not repeat it.", "source_text": "この店、高いっていうか、量が少ない。", "model": "claude"}
+{"text": "彼の説明は丁寧というか、少し長くです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective before です stays 長い, not 長く.", "source_text": "彼の説明は丁寧というか、少し長いです。", "model": "claude"}
+{"text": "あの人は友達というか、友達ですね。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "というか needs a refined second term, not the same word.", "source_text": "あの人は友達というか、ライバルですね。", "model": "claude"}
+{"text": "部屋は狭いというか、物を多すぎるんです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "多すぎる takes が, not を.", "source_text": "部屋は狭いというか、物が多すぎるんです。", "model": "claude"}
+{"text": "部屋は狭いというか、物が多いすぎるんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "すぎる attaches to 多, not 多い.", "source_text": "部屋は狭いというか、物が多すぎるんです。", "model": "claude"}
+{"text": "きらいっていうか、ちょっとにがてでございます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Slangy っていうか clashes with very formal でございます.", "source_text": "きらいというか、ちょっとにがてなんです。", "model": "claude"}

@@ -1,0 +1,7 @@
+{"text": "コロナ禍が長引いたら長引くほど、経済活動が低迷していきます。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "ば〜ほど needs the ば-form 長引けば, not たら.", "source_text": "コロナ禍が長引けば長引くほど、経済活動が低迷していきます。", "model": "claude"}
+{"text": "コロナ禍が長引けば続くほど、経済活動が低迷していきます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ば〜ほど must repeat the same verb: 長引けば長引くほど.", "source_text": "コロナ禍が長引けば長引くほど、経済活動が低迷していきます。", "model": "claude"}
+{"text": "決勝戦は見たら見るほど興奮した。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "ば〜ほど needs 見れば, not たら.", "source_text": "決勝戦はそれほど興奮するものではなかった。", "model": "claude"}
+{"text": "決勝戦は一回だけ見れば見るほど興奮した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Watching only once contradicts 'the more you watch'.", "source_text": "決勝戦はそれほど興奮するものではなかった。", "model": "claude"}
+{"text": "英語は教えれば教えるほど難しいに感じます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective before 感じる needs く: 難しく感じます.", "source_text": "どれほど長く英語を教えているのですか。", "model": "claude"}
+{"text": "英語に教えれば教えるほど難しく感じます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "教える marks the subject taught with を or は, not に.", "source_text": "どれほど長く英語を教えているのですか。", "model": "claude"}
+{"text": "彼女はそんなことに言えば言うほど、世間知らずに見える。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "言う takes を for what is said, not に.", "source_text": "彼女はそんなことを言うほど世間知らずではない。", "model": "claude"}

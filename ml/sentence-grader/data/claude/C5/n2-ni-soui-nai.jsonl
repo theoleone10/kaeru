@@ -1,0 +1,9 @@
+{"text": "この手紙が書いたのは同じ人物に相違ない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "手紙 cannot be the writer; needs を: この手紙を書いたのは.", "source_text": "この手紙を書いたのは同じ人物に相違ない。", "model": "claude"}
+{"text": "この手紙を書いたのは同じ人物に相違ないじゃん。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Formal written に相違ない clashes with slangy じゃん.", "source_text": "この手紙を書いたのは同じ人物に相違ない。", "model": "claude"}
+{"text": "彼はもしかしたら約束を忘れたに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "もしかしたら (maybe) contradicts the certainty of に相違ない.", "source_text": "彼は約束を忘れたに相違ない。", "model": "claude"}
+{"text": "彼は約束に忘れたに相違ない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "忘れる takes を, not に: 約束を忘れた.", "source_text": "彼は約束を忘れたに相違ない。", "model": "claude"}
+{"text": "私は今、息子の帰りを待っているに相違ない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Speaker can't deduce their own current action; 相違ない is inference.", "source_text": "母親は息子の帰りを待っているに相違ない。", "model": "claude"}
+{"text": "誰かが窓が開けたに相違ない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of transitive 開ける needs を: 窓を開けた.", "source_text": "誰かが窓を開けたに相違ない。", "model": "claude"}
+{"text": "彼が黙っているのは、何か理由をあるに相違ない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "ある takes が, not を: 理由がある.", "source_text": "彼が黙っているのは、何か理由があるに相違ない。", "model": "claude"}
+{"text": "この荷物、ママが送ったやつに相違ありません。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Childish ママ and slangy やつ clash with formal に相違ありません.", "source_text": "この荷物は母が送ったものに相違ありません。", "model": "claude"}
+{"text": "私は明日この荷物を母に送るに相違ありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "相違ない expresses inference, not the speaker's own plan.", "source_text": "この荷物は母が送ったものに相違ありません。", "model": "claude"}

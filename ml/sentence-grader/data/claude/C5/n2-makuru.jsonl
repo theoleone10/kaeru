@@ -1,7 +1,6 @@
 {"text":"週末は友達に遊びまくった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of と for the companion of 遊ぶ.","source_text":"週末は友達と遊びまくった。"}
 {"text":"週末は休みでしたから、友達と遊びまくった。","label":"incorrect","error_type":"register","register":"casual","note":"Mixes polite でしたから with casual plain 遊びまくった in one sentence.","source_text":"週末は友達と遊びまくった。"}
 {"text":"セールで服を一着だけ買いまくってしまった。","label":"incorrect","error_type":"meaning","register":"casual","note":"買いまくる implies buying many items, contradicting 一着だけ.","source_text":"セールで服を買いまくってしまった。"}
-{"text":"セールに服を買いまくってしまった。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of で for the event where clothes were bought.","source_text":"セールで服を買いまくってしまった。"}
 {"text":"当該車両は高速道路において、車線変更しまくっていたことが確認された。","label":"incorrect","error_type":"register","register":"written","note":"Casual 〜まくる clashes with the formal written report style.","source_text":"くるまはしゃせんへんこうしまくっていた。"}
 {"text":"その車は危険のスピードで、車線変更しまくっていた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"危険 is a な-adjective and requires 危険なスピード, not 危険のスピード.","source_text":"くるまはしゃせんへんこうしまくっていた。"}
 {"text":"価格が見もせず買いまくる。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses が instead of を for the direct object of 見る.","source_text":"価格を見もせず買いまくる。"}

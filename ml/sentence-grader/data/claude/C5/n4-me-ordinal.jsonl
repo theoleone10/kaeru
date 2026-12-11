@@ -1,0 +1,6 @@
+{"text": "私は彼に三回目会ったことがある。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Counting experiences needs 三回; 三回目 is an ordinal.", "source_text": "私は3年前に初めて彼に会った。", "model": "claude"}
+{"text": "彼に会うのは今日に三回目だ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Counting up to today uses 今日で, not 今日に.", "source_text": "私は3年前に初めて彼に会った。", "model": "claude"}
+{"text": "私は3年前に一回目に彼に会った。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Meeting someone for the first time is 初めて, not 一回目に.", "source_text": "私は3年前に初めて彼に会った。", "model": "claude"}
+{"text": "その村にはヨーロッパ人が五人目住んでいた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Number of people needs 五人; 五人目 means the fifth person.", "source_text": "ヨーロッパ人たちはその種族を文明化しようと努めた。", "model": "claude"}
+{"text": "資格の勉強に三か月目かかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Duration needs 三か月; 三か月目 is an ordinal.", "source_text": "キャリアアップのために資格取得を目指している。", "model": "claude"}
+{"text": "三つ目の問題を見た目よりずっと難しいんだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Topic of 難しい needs は, not を.", "source_text": "見た目よりずっと難しいんだよ。", "model": "claude"}

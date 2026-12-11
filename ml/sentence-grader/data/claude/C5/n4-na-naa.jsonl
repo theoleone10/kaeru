@@ -1,0 +1,4 @@
+{"text": "先生、いつお戻りになるか、はっきり分からないなあ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Musing なあ addressed to a teacher clashes with honorific お戻りになる.", "source_text": "いつ戻るか、はっきり分からないんだ。", "model": "claude"}
+{"text": "早く彼を戻ってこないかなあ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 戻る takes が, not を.", "source_text": "いつ戻るか、はっきり分からないんだ。", "model": "claude"}
+{"text": "本製品はアルコール含有量の少ないビールであるなあ。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Emotional なあ clashes with formal written である.", "source_text": "ペールエールはアルコール含有量の少ないビールだ。", "model": "claude"}
+{"text": "彼はアルコールの少ないビールが飲みたいなあ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たいなあ voices the speaker's wish; not usable for 彼.", "source_text": "ペールエールはアルコール含有量の少ないビールだ。", "model": "claude"}

@@ -1,0 +1,4 @@
+{"text": "トムは東京向けに出発した。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "向け marks a target audience; heading for a place needs に向けて.", "source_text": "トムは東京に向けて出発した。", "model": "claude"}
+{"text": "ブラウン氏は5月15日にイギリス向きに出発した。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "向き means suited to; heading for a place needs へ向けて.", "source_text": "ブラウン氏は5月15日にイギリスへ向けて出発した。", "model": "claude"}
+{"text": "トムは人と話すのが苦手なので、営業向きだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Being bad with people makes him unsuited; needs 不向き.", "source_text": "トムは東京に向けて出発した。", "model": "claude"}
+{"text": "その舟は、観光客向けを作られたものだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Should be 観光客向けに作られた; を cannot go with passive 作られた here.", "source_text": "その舟は、今晩イギリスに向けて出港することになっている。", "model": "claude"}

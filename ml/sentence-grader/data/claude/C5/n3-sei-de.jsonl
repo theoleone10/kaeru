@@ -1,0 +1,5 @@
+{"text": "トムのせいで最高の週末だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "せいで marks a bad result; a great weekend needs おかげで.", "source_text": "トムのせいでさんざんな週末だった。", "model": "claude"}
+{"text": "冬の冷たい風を何時間もさらされていたせいで肌がカサカサになった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Passive さらされる takes に for the agent, not を.", "source_text": "冬の冷たい風に何時間もさらされていたせいで肌がカサカサになった。", "model": "claude"}
+{"text": "冬の冷たい風に何時間もさらされていたせいで肌がカサカサくなった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "カサカサ is not an い-adjective; should be カサカサになった.", "source_text": "冬の冷たい風に何時間もさらされていたせいで肌がカサカサになった。", "model": "claude"}
+{"text": "合格できたのは私のせいだと思う？", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "せい blames for bad results; passing needs おかげ.", "source_text": "私のせいだと思う？", "model": "claude"}
+{"text": "若いせいで、全然疲れない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "せいで needs a bad result; not getting tired needs おかげで.", "source_text": "若くないせいで疲れる。", "model": "claude"}

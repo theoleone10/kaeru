@@ -1,0 +1,6 @@
+{"text": "この問題に関して、3つの意見を有る。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "有る takes が, not を.", "source_text": "この問題に関して、3つの意見が有る。", "model": "claude"}
+{"text": "この問題に関して、3つの意見が有るです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Plain verb 有る cannot take です; should be あります.", "source_text": "この問題に関して、3つの意見が有る。", "model": "claude"}
+{"text": "彼は中国に関する本がたくさん書いた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 書いた needs を, not が.", "source_text": "彼は中国に関する本をたくさん書いた。", "model": "claude"}
+{"text": "彼は学生に関してとても優しい。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Attitude toward people needs に対して, not に関して.", "source_text": "彼は中国に関する本をたくさん書いた。", "model": "claude"}
+{"text": "この点に関しましては、意見が違うじゃん。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Extra-polite 関しまして clashes with slangy じゃん.", "source_text": "この点に関しては意見が異なっている。", "model": "claude"}
+{"text": "この点に関しては意見を異なっている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 異なる takes が, not を.", "source_text": "この点に関しては意見が異なっている。", "model": "claude"}

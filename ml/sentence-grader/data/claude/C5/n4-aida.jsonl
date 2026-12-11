@@ -1,0 +1,8 @@
+{"text": "ジルは2時間の間に友達と電話で話しているよ！", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "間に is a point within; talking the whole time needs 間 or none.", "source_text": "ジルは2時間以上も友達と電話で話しているよ！", "model": "claude"}
+{"text": "ジルは2時間以上も友達と電話に話しているよ！", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Means of talking needs で: 電話で.", "source_text": "ジルは2時間以上も友達と電話で話しているよ！", "model": "claude"}
+{"text": "彼女は私に兄と間違えた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Person mistaken needs を: 私を兄と間違えた.", "source_text": "彼女は私を兄と間違えた。", "model": "claude"}
+{"text": "あさって、お前時間がありませんか。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rude お前 clashes with a polite ませんか question.", "source_text": "あさって、時間がありませんか。", "model": "claude"}
+{"text": "彼は3週間の間、両社が合併する情報を得た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "One-off event 得た needs 間に, not the whole-time 間.", "source_text": "彼は3週間前に両社が合併する情報を得ていた。", "model": "claude"}
+{"text": "彼は3週間前に両社が合併するの情報を得ていた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Verb modifies a noun directly: 合併する情報, no の.", "source_text": "彼は3週間前に両社が合併する情報を得ていた。", "model": "claude"}
+{"text": "このごろは読書する時間をほとんどない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ない takes が, not を: 時間がない.", "source_text": "このごろは読書する時間がほとんどない。", "model": "claude"}
+{"text": "入学試験が間近に迫っていたでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Double past: use 迫っていました.", "source_text": "入学試験が間近に迫っていた。", "model": "claude"}

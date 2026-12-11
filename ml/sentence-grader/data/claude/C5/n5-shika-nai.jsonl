@@ -1,0 +1,7 @@
+{"text": "その村には店が一つしかあった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "しか needs a negative verb: しかなかった.", "source_text": "その村の生活は苦しかった。", "model": "claude"}
+{"text": "その村には店が一つしかないので、生活はとても便利だった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "しか stresses lack, contradicting very convenient life.", "source_text": "その村の生活は苦しかった。", "model": "claude"}
+{"text": "だから最近ご飯が少ししか食べなかったの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "食べる takes を for food, not が.", "source_text": "だから最近の言動がおかしかったの？", "model": "claude"}
+{"text": "彼は息子にゲームは一時間しかしてもいいと言った。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Positive permission needs だけ; しか requires a negative.", "source_text": "彼は注意が足りないと息子をしかった。", "model": "claude"}
+{"text": "友達を一人しかいなかったので、気がくるいそうなほど悲しかった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "いる takes が for its subject, not を.", "source_text": "気がくるいそうなほど悲しかった。", "model": "claude"}
+{"text": "本当にこれしかいらないなの？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective-like ない takes の directly; ないなの is wrong.", "source_text": "本当にこれが欲しかったものなの？", "model": "claude"}
+{"text": "あなたは昨日三時間しか寝ないでしたか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past negative polite is 寝ませんでした, not 寝ないでした.", "source_text": "あなたは昨日忙しかったですか。", "model": "claude"}

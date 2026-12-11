@@ -1,0 +1,7 @@
+{"text": "社長、何でも好きなものを食べなさい。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "なさい is a command from above; never use it to a boss.", "source_text": "何でも好きなものを食べなさい。", "model": "claude"}
+{"text": "昨日、何でも好きなものを食べなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A command cannot be about a past time like yesterday.", "source_text": "何でも好きなものを食べなさい。", "model": "claude"}
+{"text": "何でも好きだものを食べなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "な-adjective before a noun needs な, not だ.", "source_text": "何でも好きなものを食べなさい。", "model": "claude"}
+{"text": "同じ間違いをしないように気がつけなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The set phrase is 気をつける, with を.", "source_text": "同じ間違いをしないように気をつけなさい。", "model": "claude"}
+{"text": "同じ間違いをしなくように気をつけなさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Negative before ように is しない, not しなく.", "source_text": "同じ間違いをしないように気をつけなさい。", "model": "claude"}
+{"text": "きちんとに座りなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Adverb きちんと takes no に.", "source_text": "きちんと座りなさい。", "model": "claude"}
+{"text": "部屋を入ったらドアを閉めなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "入る takes に for the place entered, not を.", "source_text": "部屋に入ったらドアを閉めなさい。", "model": "claude"}

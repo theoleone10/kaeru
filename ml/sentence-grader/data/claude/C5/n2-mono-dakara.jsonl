@@ -1,0 +1,5 @@
+{"text": "こどもがねつをだしたもんだから、かいしゃをやすみなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんだから cannot be followed by a command; use から.", "source_text": "こどもがねつをだしたもんだから、かいしゃをやすんだ。", "model": "claude"}
+{"text": "こどもがねつをだしたもんだから、かいしゃをおやすみいたしました。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual もんだから clashes with humble いたしました; use ものですから.", "source_text": "こどもがねつをだしたもんだから、かいしゃをやすんだ。", "model": "claude"}
+{"text": "こどもがねつをだしたもんだから、かいしゃにやすんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "会社を休む takes を, not に.", "source_text": "こどもがねつをだしたもんだから、かいしゃをやすんだ。", "model": "claude"}
+{"text": "こどもがねつをでたもんだから、かいしゃをやすんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Intransitive 出る cannot take を; should be 熱を出した.", "source_text": "こどもがねつをだしたもんだから、かいしゃをやすんだ。", "model": "claude"}
+{"text": "このさくぶんはとてもひどいもので、もういちどかきなおしなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もので cannot be followed by a command; use から.", "source_text": "このさくぶんはとてもひどいもので、わたしにはかれがなにをいみしているのかわからない。", "model": "claude"}

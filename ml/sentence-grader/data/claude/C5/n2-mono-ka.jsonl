@@ -1,0 +1,6 @@
+{"text": "とても楽しかったから、またボストンに行くもんか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんか refuses going, contradicting that the trip was fun.", "source_text": "もう、ぼすとんになんかいくもんか。", "model": "claude"}
+{"text": "もう、ボストンをなんか行くもんか。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "行く takes に for a destination, not を.", "source_text": "もう、ぼすとんになんかいくもんか。", "model": "claude"}
+{"text": "あの女が美人なものか、みんなが憧れるのも当然だ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ものか denies her beauty, contradicting that admiring her is natural.", "source_text": "あの女が美人なものか。", "model": "claude"}
+{"text": "あの女を美人なものか。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The subject of 美人だ needs が, not を.", "source_text": "あの女が美人なものか。", "model": "claude"}
+{"text": "子供が6人いるものですか、毎日とても忙しいです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Giving a reason needs ものですから; ものですか is a rhetorical denial.", "source_text": "子供が6人いるものですからね。", "model": "claude"}
+{"text": "スーパーのビニール袋は便利だから、ごみ入れに使うもんか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もんか refuses using them, contradicting that the bags are convenient.", "source_text": "スーパーのビニール袋って、ごみ入れる以外に使い道ないもんかな。", "model": "claude"}

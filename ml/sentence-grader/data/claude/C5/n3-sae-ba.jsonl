@@ -1,0 +1,8 @@
+{"text": "あなたはこのボタンを押しさえすればいけないのです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Mixes さえすればいい with なければいけない.", "source_text": "あなたはこのボタンを押しさえすればいいのです。", "model": "claude"}
+{"text": "あなたはこのボタンに押しさえすればいいのです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "押す takes を, not に.", "source_text": "あなたはこのボタンを押しさえすればいいのです。", "model": "claude"}
+{"text": "昨日その答えに知ってさえいたらなあ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "知る takes を, not に.", "source_text": "昨日その答えを知ってさえいたらなあ。", "model": "claude"}
+{"text": "あなたは役割をしさえすればよい。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "役割 collocates with 果たす, not する.", "source_text": "あなたは役割を果たしさえすればよい。", "model": "claude"}
+{"text": "あなたは役割に果たしさえすればよい。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "果たす takes を, not に.", "source_text": "あなたは役割を果たしさえすればよい。", "model": "claude"}
+{"text": "あなたは役割を果たしさえすればよいが、それだけでは足りない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "さえ〜ば says one thing suffices; 'not enough' contradicts it.", "source_text": "あなたは役割を果たしさえすればよい。", "model": "claude"}
+{"text": "君はここに座っていさえすればならない。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Mixes さえすればいい with なければならない.", "source_text": "君はここに座っていさえすればいい。", "model": "claude"}
+{"text": "君はここに座っていさえすればいいが、ほかの仕事もしなければならない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "さえ〜ば means nothing else is needed; extra duties contradict it.", "source_text": "君はここに座っていさえすればいい。", "model": "claude"}

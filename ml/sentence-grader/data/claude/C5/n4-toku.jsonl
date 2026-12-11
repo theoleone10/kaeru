@@ -1,0 +1,5 @@
+{"text": "やっぱり、昨日やめとく。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "昨日 contradicts non-past とく; should be やめといた.", "source_text": "やっぱり、やめとく。", "model": "claude"}
+{"text": "目に閉じといて。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 閉じる needs を or は, not に.", "source_text": "目は閉じといて。", "model": "claude"}
+{"text": "花瓶でお水を入れといて。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Container you put water into needs に, not で.", "source_text": "花瓶にお水を入れといて。", "model": "claude"}
+{"text": "お湯、沸いといて。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "とく needs transitive 沸かす; intransitive 沸く cannot be requested.", "source_text": "お湯、沸かしといて。", "model": "claude"}
+{"text": "恐れ入りますが、お湯、沸かしといて。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Formal 恐れ入りますが clashes with casual 沸かしといて.", "source_text": "お湯、沸かしといて。", "model": "claude"}

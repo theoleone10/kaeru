@@ -1,0 +1,7 @@
+{"text": "私の姉は昨日花壇の手入れをしたものだった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Nostalgic ものだった needs a past habit, not one event yesterday.", "source_text": "私の姉はよく花壇の手入れをしたものだった。", "model": "claude"}
+{"text": "私の姉は一度だけ花壇の手入れをしたものだった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "一度だけ contradicts habitual 'used to' ものだった.", "source_text": "私の姉はよく花壇の手入れをしたものだった。", "model": "claude"}
+{"text": "私の姉はよく花壇を手入れをしたものだった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Double を; should be 花壇の手入れをした.", "source_text": "私の姉はよく花壇の手入れをしたものだった。", "model": "claude"}
+{"text": "私の姉は若いだったころ、よく花壇の手入れをしたものだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "若いだった is invalid; should be 若かった.", "source_text": "私の姉はよく花壇の手入れをしたものだった。", "model": "claude"}
+{"text": "人生は重い荷が背負って遠い道を行くようなものだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 背負う needs を, not が.", "source_text": "人生は重い荷を背負って遠い道を行くようなものだ。", "model": "claude"}
+{"text": "人生は重い荷を背負いって遠い道を行くようなものだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "背負いって is an invalid て-form; should be 背負って.", "source_text": "人生は重い荷を背負って遠い道を行くようなものだ。", "model": "claude"}
+{"text": "その習慣は後天的だで、先天的なものではない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "後天的だで is invalid; the connective form is 後天的で.", "source_text": "その習慣は後天的で、先天的なものではない。", "model": "claude"}
