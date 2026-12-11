@@ -296,7 +296,7 @@ const styles = StyleSheet.create({
   page: { flexGrow: 1, paddingHorizontal: 20, paddingTop: spacing.xl },
   topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingLeft: spacing.sm, paddingTop: spacing.xs },
   close: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
-  levelChip: { height: 24, paddingHorizontal: 9, borderRadius: 999, justifyContent: 'center' },
+  levelChip: { minHeight: 24, paddingHorizontal: 9, borderRadius: 999, justifyContent: 'center' },
   // Bottom padding leaves room for the frog perched on the tray.
   body: { flexGrow: 1, paddingHorizontal: 20, paddingTop: spacing.lg, paddingBottom: 56, gap: 22 },
   dock: { paddingHorizontal: 16, paddingTop: 18, gap: 4, borderTopLeftRadius: 26, borderTopRightRadius: 26, borderWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: 0 },

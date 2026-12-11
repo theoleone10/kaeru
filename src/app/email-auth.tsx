@@ -7,6 +7,7 @@ import { LegalNote } from '@/components/SignInOptions';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { radius, spacing, TAP } from '@/theme/colors';
+import { maxFontScale } from '@/theme/textScale';
 
 /** Email + password sign-in and sign-up. */
 export default function EmailAuth() {
@@ -77,6 +78,7 @@ export default function EmailAuth() {
           <TextInput
             value={email}
             onChangeText={setEmail}
+            maxFontSizeMultiplier={maxFontScale(17)}
             autoCapitalize="none"
             autoCorrect={false}
             autoComplete="email"
@@ -93,6 +95,7 @@ export default function EmailAuth() {
             value={password}
             onChangeText={setPassword}
             secureTextEntry
+            maxFontSizeMultiplier={maxFontScale(17)}
             autoCapitalize="none"
             autoComplete={mode === 'signin' ? 'current-password' : 'new-password'}
             textContentType={mode === 'signin' ? 'password' : 'newPassword'}

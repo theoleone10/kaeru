@@ -7,8 +7,10 @@ import { timeAgo } from '../sentence/beta';
 import { STAGES, type PointProgress } from '../srs/pointProgress';
 import { useApp } from '../state/AppProvider';
 import { FONTS, radius, spacing } from '../theme/colors';
+import { maxFontScale } from '../theme/textScale';
 import { Icon } from './Icon';
 import { Label } from './LessonContent';
+import { SpeakButton } from './SpeakButton';
 import { Button, Pill, ProgressBar, T } from './ui';
 
 /** A white card with a soft border, for the grammar page's progress and sentence. */
@@ -137,9 +139,15 @@ export function ProgressCard({
 function Highlighted({ text, span }: { text: string; span: [number, number] | null }) {
   const { colors } = useApp();
   const base = { fontSize: 20, lineHeight: 30, color: colors.text, fontFamily: FONTS.jpBold };
-  if (!span) return <Text style={base}>{text}</Text>;
+  const max = maxFontScale(base.fontSize);
+  if (!span)
+    return (
+      <Text style={base} maxFontSizeMultiplier={max}>
+        {text}
+      </Text>
+    );
   return (
-    <Text style={base}>
+    <Text style={base} maxFontSizeMultiplier={max}>
       {text.slice(0, span[0])}
       <Text style={{ color: colors.accentInk, textDecorationLine: 'underline', textDecorationColor: `${colors.accentInk}66` }}>{text.slice(span[0], span[1])}</Text>
       {text.slice(span[1])}
@@ -185,7 +193,12 @@ export function SentenceCard({
     <Card label="Your sentence" right={done ? earned : undefined}>
       {best ? (
         <View style={{ gap: 2 }}>
-          <Highlighted text={best.sentence} span={targetSpan(pointId, best.sentence)} />
+          <View style={styles.sentenceRow}>
+            <View style={{ flex: 1 }}>
+              <Highlighted text={best.sentence} span={targetSpan(pointId, best.sentence)} />
+            </View>
+            <SpeakButton text={best.sentence} id={`sentence-${pointId}-${best.created_at}`} />
+          </View>
           <T variant="small" style={{ fontSize: 13 }} jp={false}>
             {`Checked ${timeAgo(best.created_at, now)}`}
           </T>
@@ -268,6 +281,7 @@ const styles = StyleSheet.create({
   detailsHead: { minHeight: 44, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingTop: 10 },
   detailRow: { flexDirection: 'row', justifyContent: 'space-between', paddingVertical: 6 },
   earned: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999 },
+  sentenceRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm },
   moreButton: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   menu: {
     position: 'absolute',

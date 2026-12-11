@@ -17,6 +17,7 @@ import { saveAttempt, type AttemptSource } from '@/sentence/repo';
 import { playSound } from '@/sound/sounds';
 import { useApp } from '@/state/AppProvider';
 import { FONTS, radius, spacing } from '@/theme/colors';
+import { maxFontScale } from '@/theme/textScale';
 
 /** Shorten a point's meaning to its core gloss for the one-line prompt. */
 function shortMeaning(meaning: string): string {
@@ -254,6 +255,7 @@ export function SentenceWriter({
           importantForAutofill="no"
           returnKeyType={result ? 'next' : 'done'}
           placeholder={settings.romajiInput ? 'Kana or romaji' : 'Your sentence'}
+          maxFontSizeMultiplier={maxFontScale(StyleSheet.flatten(styles.sentenceInput).fontSize)}
           placeholderTextColor={colors.textFaint}
           selectionColor={colors.accentInk}
           style={[

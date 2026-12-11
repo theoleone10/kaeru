@@ -1,7 +1,7 @@
 import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useMemo, useState } from 'react';
-import { Alert, FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { Alert, FlatList, Pressable, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { toKana } from 'wanakana';
 import { Icon } from '@/components/Icon';
@@ -18,10 +18,24 @@ import { sentenceDoneIds } from '@/sentence/repo';
 import { isMastered } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
 import { dark, radius, spacing, TAP, type LineColors } from '@/theme/colors';
+import { grow, maxFontScale, tapSlop, textScale } from '@/theme/textScale';
 
 const UNIT_H = 44;
 const STATION_H = 58;
 const CURRENT_H = 70;
+
+/**
+ * Row heights for the map at the phone's text size: the rows are a fixed height (so the list can
+ * jump to your unit), and grow by however much their two lines of text grow.
+ */
+function mapRowHeights(fontScale: number): { unit: number; station: number; current: number } {
+  const small = grow(18, textScale(fontScale, 13));
+  return {
+    unit: Math.max(UNIT_H, Math.ceil(18 * textScale(fontScale, 13)) + 20),
+    station: STATION_H + grow(24, textScale(fontScale, 17)) + small,
+    current: CURRENT_H + grow(24, textScale(fontScale, 18)) + small,
+  };
+}
 
 const fold = (s: string) => katakanaToHiragana(s.toLowerCase());
 // Japanese side (title + structure) and English side (meaning) are searched separately
@@ -114,6 +128,8 @@ export default function GrammarMap() {
   const [query, setQuery] = useState('');
   const line = lines[level];
   const dots = colors === dark ? colors.textFaint : colors.borderStrong;
+  const { fontScale } = useWindowDimensions();
+  const heights = useMemo(() => mapRowHeights(fontScale), [fontScale]);
 
   const { rows, current, startIndex, layout } = useMemo(() => {
     const units = unitsFor(level);
@@ -139,12 +155,12 @@ export default function GrammarMap() {
     const layout: { length: number; offset: number; index: number }[] = [];
     let offset = 0;
     out.forEach((r, index) => {
-      const length = r.kind === 'unit' ? UNIT_H : r.station === currentStation ? CURRENT_H : STATION_H;
+      const length = r.kind === 'unit' ? heights.unit : r.station === currentStation ? heights.current : heights.station;
       layout.push({ length, offset, index });
       offset += length;
     });
     return { rows: out, current: currentStation, startIndex, layout };
-  }, [level, cardsById]);
+  }, [level, cardsById, heights]);
 
   const results = useMemo(() => {
     const q = fold(query.trim());
@@ -210,6 +226,7 @@ export default function GrammarMap() {
           <TextInput
             value={query}
             onChangeText={setQuery}
+            maxFontSizeMultiplier={maxFontScale(17)}
             autoFocus
             placeholder="Search grammar"
             placeholderTextColor={colors.textFaint}
@@ -231,14 +248,14 @@ export default function GrammarMap() {
                   accessibilityRole="tab"
                   accessibilityLabel={`${l} line`}
                   accessibilityState={{ selected: active }}
-                  hitSlop={{ top: 5, bottom: 5 }}
+                  hitSlop={{ top: tapSlop(34), bottom: tapSlop(34), left: active ? 0 : tapSlop(40), right: active ? 0 : tapSlop(40) }}
                   style={({ pressed }) => [
                     styles.linePill,
                     active ? { backgroundColor: c.line, borderColor: c.line, paddingHorizontal: 14 } : { borderColor: c.line, width: 40 },
                     { opacity: pressed ? 0.7 : 1 },
                   ]}
                 >
-                  <T variant="small" color={active ? '#FFFFFF' : c.ink} style={{ fontWeight: active ? '800' : '700', fontSize: active ? 14 : 13 }} jp={false}>
+                  <T variant="small" color={active ? '#FFFFFF' : c.ink} style={{ fontWeight: active ? '800' : '700', fontSize: active ? 14 : 13 }} jp={false} maxScale={1.3}>
                     {active ? `${l} Line` : l}
                   </T>
                 </Pressable>
@@ -321,7 +338,7 @@ export default function GrammarMap() {
                     accessibilityRole="button"
                     accessibilityLabel={`Unit ${item.unit}`}
                     accessibilityHint="Skip to this unit, or mark it as known"
-                    style={({ pressed }) => [styles.unitRow, { opacity: pressed ? 0.6 : 1 }]}
+                    style={({ pressed }) => [styles.unitRow, { height: heights.unit, opacity: pressed ? 0.6 : 1 }]}
                   >
                     <View style={styles.trackCol}>
                       <Track solid={travelledAt(index + 1)} color={line.line} dots={dots} style={item.first ? { top: '50%', bottom: 0 } : undefined} />
@@ -344,7 +361,7 @@ export default function GrammarMap() {
                   onPress={() => router.push(`/grammar/${station.point.id}`)}
                   accessibilityRole="button"
                   accessibilityLabel={`${stationCode(station)} ${station.point.title}, ${station.point.meaning}, ${status === 'ahead' ? 'not learned yet' : status === 'current' ? 'you are here' : status}`}
-                  style={({ pressed }) => [styles.stationRow, isCurrent && { height: CURRENT_H }, { opacity: pressed ? 0.7 : 1 }]}
+                  style={({ pressed }) => [styles.stationRow, { height: isCurrent ? heights.current : heights.station }, { opacity: pressed ? 0.7 : 1 }]}
                 >
                   <View style={styles.trackCol}>
                     {travelled ? (
@@ -390,12 +407,12 @@ export default function GrammarMap() {
 const styles = StyleSheet.create({
   topRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingHorizontal: 20, paddingBottom: 20 },
   lines: { flex: 1, flexDirection: 'row', gap: 6, alignItems: 'center' },
-  linePill: { height: 34, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+  linePill: { minHeight: 34, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   searchButton: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   search: { flex: 1, minHeight: 46, borderRadius: radius.md, borderWidth: 2, paddingHorizontal: spacing.lg, fontSize: 17 },
-  unitRow: { flexDirection: 'row', alignItems: 'center', gap: 14, height: UNIT_H },
+  unitRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   transfer: { width: 14, height: 14, borderRadius: 7, borderWidth: 3 },
-  stationRow: { flexDirection: 'row', alignItems: 'center', gap: 14, height: STATION_H },
+  stationRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   trackCol: { width: 36, alignSelf: 'stretch', alignItems: 'center', justifyContent: 'center' },
   track: { position: 'absolute', top: 0, bottom: 0, width: 4 },
   dotTrack: { position: 'absolute', top: 0, bottom: 0, justifyContent: 'space-evenly', alignItems: 'center' },

@@ -6,6 +6,7 @@ import { MIN_PASSWORD } from '@/auth/validation';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { radius, spacing, TAP } from '@/theme/colors';
+import { maxFontScale } from '@/theme/textScale';
 
 /** Reached from a password-reset email link, after the link has signed the user in. */
 export default function NewPassword() {
@@ -35,6 +36,7 @@ export default function NewPassword() {
         value={password}
         onChangeText={setPassword}
         secureTextEntry
+        maxFontSizeMultiplier={maxFontScale(17)}
         autoFocus
         autoComplete="new-password"
         textContentType="newPassword"
