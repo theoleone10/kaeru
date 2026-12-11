@@ -237,7 +237,7 @@ const ReviewsDue = (props: ReviewsWidgetProps, environment: WidgetEnvironment) =
                       <Image systemName="flame.fill" size={10} color="#FFFFFF" />
                     </ZStack>
                   ) : today ? (
-                    <Circle modifiers={[strokeBorder({ content: ink, style: { lineWidth: 2, dash: [3, 2.5] } }), frame({ width: 20, height: 20 })]} />
+                    <Circle modifiers={[foregroundStyle(ink), opacity(0.12), strokeBorder({ content: ink, shape: 'circle', style: { lineWidth: 2, dash: [3, 2.5] } }), frame({ width: 20, height: 20 })]} />
                   ) : (
                     <Circle modifiers={[foregroundStyle(ink), opacity(0.15), frame({ width: 20, height: 20 })]} />
                   )}
