@@ -1,0 +1,6 @@
+{"id":"L-n3-wari-ni-0-ok","point_id":"n3-wari-ni","prompt":0,"text":"このホテルは安いわりに、きれいだった。","label":"correct","error_type":null}
+{"id":"L-n3-wari-ni-0-bad","point_id":"n3-wari-ni","prompt":0,"text":"このホテルは安いのわりに、きれいだった。","label":"incorrect","error_type":"connection","note":"い-adjective takes わりに directly; no の."}
+{"id":"L-n3-wari-ni-1-ok","point_id":"n3-wari-ni","prompt":1,"text":"このスマホは大きいわりに、軽い。","label":"correct","error_type":null}
+{"id":"L-n3-wari-ni-1-bad","point_id":"n3-wari-ni","prompt":1,"text":"このスマホは大きいわりに、重い。","label":"incorrect","error_type":"meaning","note":"わりに needs an unexpected result; heavy is expected for something big."}
+{"id":"L-n3-wari-ni-2-ok","point_id":"n3-wari-ni","prompt":2,"text":"この町は都会のわりに静かだ。","label":"correct","error_type":null}
+{"id":"L-n3-wari-ni-2-bad","point_id":"n3-wari-ni","prompt":2,"text":"この町は都会わりに静かだ。","label":"incorrect","error_type":"connection","note":"A noun needs の before わりに."}

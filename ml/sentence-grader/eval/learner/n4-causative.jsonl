@@ -1,0 +1,6 @@
+{"id":"L-n4-causative-0-ok","point_id":"n4-causative","prompt":0,"text":"母は私に野菜を全部食べさせました。","label":"correct","error_type":null}
+{"id":"L-n4-causative-0-bad","point_id":"n4-causative","prompt":0,"text":"母は私に野菜を全部食べらせました。","label":"incorrect","error_type":"ungrammatical","note":"Causative of 食べる is 食べさせる, not 食べらせる."}
+{"id":"L-n4-causative-1-ok","point_id":"n4-causative","prompt":1,"text":"子どもを公園で遊ばせます。","label":"correct","error_type":null}
+{"id":"L-n4-causative-1-bad","point_id":"n4-causative","prompt":1,"text":"子どもを公園で遊ばさせます。","label":"incorrect","error_type":"ungrammatical","note":"う-verbs use 〜かせる style 遊ばせる; さ is only for る-verbs."}
+{"id":"L-n4-causative-2-ok","point_id":"n4-causative","prompt":2,"text":"ちょっと休ませてください。","label":"correct","error_type":null}
+{"id":"L-n4-causative-2-bad","point_id":"n4-causative","prompt":2,"text":"ちょっと休ませますください。","label":"incorrect","error_type":"ungrammatical","note":"Request needs 〜て form: 休ませてください."}

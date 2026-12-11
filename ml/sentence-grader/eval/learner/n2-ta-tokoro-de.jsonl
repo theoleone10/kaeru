@@ -1,0 +1,6 @@
+{"id":"L-n2-ta-tokoro-de-0-ok","point_id":"n2-ta-tokoro-de","prompt":0,"text":"今電話したところで、彼は出ないよ。","label":"correct","error_type":null}
+{"id":"L-n2-ta-tokoro-de-0-bad","point_id":"n2-ta-tokoro-de","prompt":0,"text":"今電話したところで、彼は出るよ。","label":"incorrect","error_type":"meaning","note":"たところで needs a negative or pointless result, not a positive one."}
+{"id":"L-n2-ta-tokoro-de-1-ok","point_id":"n2-ta-tokoro-de","prompt":1,"text":"いくら文句を言ったところで、何も変わらない。","label":"correct","error_type":null}
+{"id":"L-n2-ta-tokoro-de-1-bad","point_id":"n2-ta-tokoro-de","prompt":1,"text":"いくら文句を言いたところで、何も変わらない。","label":"incorrect","error_type":"ungrammatical","note":"言いた is a broken past form of 言う."}
+{"id":"L-n2-ta-tokoro-de-2-ok","point_id":"n2-ta-tokoro-de","prompt":2,"text":"高いかばんを買ったところで、誰も気づかないよ。","label":"correct","error_type":null}
+{"id":"L-n2-ta-tokoro-de-2-bad","point_id":"n2-ta-tokoro-de","prompt":2,"text":"高いかばんが買ったところで、誰も気づかないよ。","label":"incorrect","error_type":"particle","note":"買う object needs を, not が."}

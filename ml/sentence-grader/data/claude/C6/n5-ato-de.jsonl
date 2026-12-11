@@ -1,0 +1,6 @@
+{"text":"仕事の後で、買い物に行きます。","label":"correct","register":"polite","situation":"Talking about evening plans","model":"claude"}
+{"text":"ご飯を食べた後で、歯をみがきます。","label":"correct","register":"polite","situation":"Describing an after-dinner routine","model":"claude"}
+{"text":"宿題は後でやる。","label":"correct","register":"casual","situation":"Putting off homework","model":"claude"}
+{"text":"映画が終わった後で、お茶を飲みました。","label":"correct","register":"polite","situation":"Describing a day out","model":"claude"}
+{"text":"雨がやんだ後で出かけよう。","label":"correct","register":"casual","situation":"Suggesting waiting for the rain to stop","model":"claude"}
+{"text":"後でメールします。","label":"correct","register":"polite","situation":"Ending a phone call with a coworker","model":"claude"}

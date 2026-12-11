@@ -1,0 +1,7 @@
+{"text": "あなたが駅に着くなら、すぐ電話してください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A sequence 'once you arrive' needs 着いたら, not なら.", "source_text": "あなたが来たいというのなら大歓迎です。", "model": "claude"}
+{"text": "あなたを来たいというのなら大歓迎です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The subject of 来たい needs が, not を.", "source_text": "あなたが来たいというのなら大歓迎です。", "model": "claude"}
+{"text": "派手な靴に履いた男の子なら見たよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "履く takes its object with を, not に.", "source_text": "派手な靴を履いた男の子なら見たよ。", "model": "claude"}
+{"text": "派手な靴を履きた男の子なら見たよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "履きた is a wrong past form; should be 履いた.", "source_text": "派手な靴を履いた男の子なら見たよ。", "model": "claude"}
+{"text": "君は家族扶養の責任に忘れてはならない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "忘れる takes its object with を, not に.", "source_text": "君は家族扶養の責任を忘れてはならない。", "model": "claude"}
+{"text": "ともかく明日はそこへいかなければならないだろうです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "だろう cannot take です; should be でしょう.", "source_text": "ともかく明日はそこへいかなければならないだろう。", "model": "claude"}
+{"text": "それぐらいの遅れなら我慢できるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できるます is a broken polite form; should be できます.", "source_text": "それぐらいの遅れなら我慢できる。", "model": "claude"}

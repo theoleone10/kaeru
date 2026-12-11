@@ -1,0 +1,6 @@
+{"text":"父は会社員じゃないです。","label":"correct","register":"polite","situation":"Correcting a classmate about your father's job","model":"claude"}
+{"text":"今日はひまじゃないです。","label":"correct","register":"polite","situation":"Declining a coworker's invitation","model":"claude"}
+{"text":"明日は休みじゃありません。","label":"correct","register":"polite","situation":"Telling a customer the shop is open tomorrow","model":"claude"}
+{"text":"この町は静かじゃありません。","label":"correct","register":"polite","situation":"Describing your busy town to a pen pal","model":"claude"}
+{"text":"肉はあまり好きじゃありません。","label":"correct","register":"polite","situation":"Telling a host about your food preferences","model":"claude"}
+{"text":"あの人は田中さんではありません。","label":"correct","register":"polite","situation":"Correcting a mistaken identity at an office","model":"claude"}

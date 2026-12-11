@@ -1,0 +1,7 @@
+{"text": "ベーコンは脂肪分が多いから、夜は食べなくちゃダメよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Fatty food should be forbidden: needs 食べちゃダメ, not なくちゃ.", "source_text": "ベーコンは脂肪分が多いから、夜は食べちゃダメよ。", "model": "claude"}
+{"text": "ベーコンは脂肪分を多いから、夜は食べちゃダメよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject of 多い takes が, not を.", "source_text": "ベーコンは脂肪分が多いから、夜は食べちゃダメよ。", "model": "claude"}
+{"text": "ベーコンは脂肪分が多いだから、夜は食べちゃダメよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 多い cannot take だ before から.", "source_text": "ベーコンは脂肪分が多いから、夜は食べちゃダメよ。", "model": "claude"}
+{"text": "ベーコンは脂肪分が多いため、夜は食べちゃダメである。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Casual ちゃダメ clashes with written ため and である.", "source_text": "ベーコンは脂肪分が多いから、夜は食べちゃダメよ。", "model": "claude"}
+{"text": "僕の部屋にタバコは吸っちゃダメだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Place of an action takes で, not に.", "source_text": "僕の部屋でタバコは吸っちゃダメだよ。", "model": "claude"}
+{"text": "シチューをかき混ぜるの、忘れなくちゃ駄目よ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Means 'must forget'; needs 忘れちゃ駄目 (don't forget).", "source_text": "シチューをかき混ぜるの、忘れちゃ駄目よ。", "model": "claude"}
+{"text": "一度や二度失敗したくらいで諦めなくちゃだめだよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Says 'must give up'; needs 諦めちゃだめ (don't give up).", "source_text": "一度や二度失敗したくらいで諦めちゃだめだよ。", "model": "claude"}

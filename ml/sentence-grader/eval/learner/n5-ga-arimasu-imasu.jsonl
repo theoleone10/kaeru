@@ -1,0 +1,6 @@
+{"id":"L-n5-ga-arimasu-imasu-0-ok","point_id":"n5-ga-arimasu-imasu","prompt":0,"text":"机にノートがあります。","label":"correct","error_type":null}
+{"id":"L-n5-ga-arimasu-imasu-0-bad","point_id":"n5-ga-arimasu-imasu","prompt":0,"text":"机にノートがいます。","label":"incorrect","error_type":"meaning","note":"Notebooks are inanimate; use あります."}
+{"id":"L-n5-ga-arimasu-imasu-1-ok","point_id":"n5-ga-arimasu-imasu","prompt":1,"text":"公園に犬がいます。","label":"correct","error_type":null}
+{"id":"L-n5-ga-arimasu-imasu-1-bad","point_id":"n5-ga-arimasu-imasu","prompt":1,"text":"公園で犬がいます。","label":"incorrect","error_type":"particle","note":"Existence takes に for the location, not で."}
+{"id":"L-n5-ga-arimasu-imasu-2-ok","point_id":"n5-ga-arimasu-imasu","prompt":2,"text":"駅の近くにコンビニはありますか。","label":"correct","error_type":null}
+{"id":"L-n5-ga-arimasu-imasu-2-bad","point_id":"n5-ga-arimasu-imasu","prompt":2,"text":"駅の近くにコンビニはありますですか。","label":"incorrect","error_type":"connection","note":"ます is already polite; です cannot follow."}

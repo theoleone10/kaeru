@@ -1,0 +1,6 @@
+{"id":"L-n4-you-ni-naru-0-ok","point_id":"n4-you-ni-naru","prompt":0,"text":"日本語が少し話せるようになりました。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-naru-0-bad","point_id":"n4-you-ni-naru","prompt":0,"text":"日本語が少し話せるようになるました。","label":"incorrect","error_type":"ungrammatical","note":"なるました is a broken conjugation; should be なりました."}
+{"id":"L-n4-you-ni-naru-1-ok","point_id":"n4-you-ni-naru","prompt":1,"text":"最近、朝ごはんを食べるようになりました。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-naru-1-bad","point_id":"n4-you-ni-naru","prompt":1,"text":"昨日、朝ごはんを食べるようになりました。","label":"incorrect","error_type":"meaning","note":"ようになる expresses gradual change, not a one-off event yesterday."}
+{"id":"L-n4-you-ni-naru-2-ok","point_id":"n4-you-ni-naru","prompt":2,"text":"最近、お酒を飲まなくなりました。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-naru-2-bad","point_id":"n4-you-ni-naru","prompt":2,"text":"最近、お酒を飲まなくなりまた。","label":"incorrect","error_type":"ungrammatical","note":"なりまた is a broken polite form; should be なりました."}

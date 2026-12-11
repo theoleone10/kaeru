@@ -1,0 +1,6 @@
+{"id":"L-n2-ageku-0-ok","point_id":"n2-ageku","prompt":0,"text":"友達と何時間も言い合ったあげく、結論は出なかった。","label":"correct","error_type":null}
+{"id":"L-n2-ageku-0-bad","point_id":"n2-ageku","prompt":0,"text":"友達と何時間も言い合うあげく、結論は出なかった。","label":"incorrect","error_type":"connection","note":"あげく needs the た-form (言い合った), not the dictionary form."}
+{"id":"L-n2-ageku-1-ok","point_id":"n2-ageku","prompt":1,"text":"二時間も列に並んだあげく、チケットは完売だった。","label":"correct","error_type":null}
+{"id":"L-n2-ageku-1-bad","point_id":"n2-ageku","prompt":1,"text":"二時間も列に並んだあげく、チケットが買えた。","label":"incorrect","error_type":"meaning","note":"あげく implies a bad or disappointing outcome, so a happy result does not fit."}
+{"id":"L-n2-ageku-2-ok","point_id":"n2-ageku","prompt":2,"text":"何人にも聞いたあげく、やっぱり迷った。","label":"correct","error_type":null}
+{"id":"L-n2-ageku-2-bad","point_id":"n2-ageku","prompt":2,"text":"何人にも聞いたあげく、やっと着いた。","label":"incorrect","error_type":"meaning","note":"あげく implies a bad or disappointing outcome, so a happy arrival does not fit."}

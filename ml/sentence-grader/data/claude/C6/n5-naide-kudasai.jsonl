@@ -1,0 +1,6 @@
+{"text":"忘れないでください。","label":"correct","register":"polite","situation":"Reminding a coworker about tomorrow's meeting","model":"claude"}
+{"text":"見ないでください。","label":"correct","register":"polite","situation":"Asking a classmate not to look at your test","model":"claude"}
+{"text":"授業中に話さないでください。","label":"correct","register":"polite","situation":"A teacher asking students to stay quiet","model":"claude"}
+{"text":"図書館で食べないでください。","label":"correct","register":"polite","situation":"Library staff asking a student not to eat","model":"claude"}
+{"text":"ドアを閉めないでください。","label":"correct","register":"polite","situation":"Asking someone to keep the door open","model":"claude"}
+{"text":"ここに車を止めないでください。","label":"correct","register":"polite","situation":"Asking a driver not to park in front of your shop","model":"claude"}

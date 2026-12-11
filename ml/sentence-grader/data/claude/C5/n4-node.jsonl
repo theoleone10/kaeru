@@ -1,0 +1,3 @@
+{"text": "ひどい赤字だったので彼らは店がたたんだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of transitive たたむ needs を, not が.", "source_text": "ひどい赤字だったので彼らは店をたたんだ。", "model": "claude"}
+{"text": "ひどい赤字だったので彼らは店をたたみた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Past of たたむ is たたんだ, not たたみた.", "source_text": "ひどい赤字だったので彼らは店をたたんだ。", "model": "claude"}
+{"text": "ひどいの赤字だったので彼らは店をたたんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "い-adjective ひどい modifies a noun directly, without の.", "source_text": "ひどい赤字だったので彼らは店をたたんだ。", "model": "claude"}

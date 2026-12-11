@@ -1,0 +1,8 @@
+{"text": "科学者たちは真理に求めて歩み続ける。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "求める takes を for its object, not に.", "source_text": "科学者たちは真理を求めて歩み続ける。", "model": "claude"}
+{"text": "彼は最近、お酒を飲み終わった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Quitting a habit is やめた; 飲み終わる means finishing one drink.", "source_text": "彼は最近飲みはじめた。", "model": "claude"}
+{"text": "雲が晴れて陽を差し始めた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 差す needs が for sunlight, not を.", "source_text": "雲が晴れて陽が差し始めた。", "model": "claude"}
+{"text": "雲が出て、陽が差し終わった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "終わる is for finishing an action, not sunlight stopping by itself.", "source_text": "雲が晴れて陽が差し始めた。", "model": "claude"}
+{"text": "雲が晴れるて陽が差し始めた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "晴れるて is an invalid て-form; should be 晴れて.", "source_text": "雲が晴れて陽が差し始めた。", "model": "claude"}
+{"text": "一年ほど前からひそかに茶に習い始めている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The subject learned takes を with 習う, not に.", "source_text": "一年ほど前からひそかに茶を習い始めている。", "model": "claude"}
+{"text": "一年ほど前からひそかに茶を習い始めているでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いるでした is invalid; past polite is いました.", "source_text": "一年ほど前からひそかに茶を習い始めている。", "model": "claude"}
+{"text": "僕は一回だけ歌い続けた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "続ける means continuing; it contradicts 一回だけ.", "source_text": "僕は歌い続けた。", "model": "claude"}

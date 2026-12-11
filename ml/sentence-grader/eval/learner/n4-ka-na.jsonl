@@ -1,0 +1,6 @@
+{"id":"L-n4-ka-na-0-ok","point_id":"n4-ka-na","prompt":0,"text":"明日、天気はいいかな。","label":"correct","error_type":null}
+{"id":"L-n4-ka-na-0-bad","point_id":"n4-ka-na","prompt":0,"text":"明日、天気はいいだかな。","label":"incorrect","error_type":"connection","note":"い-adjectives cannot take だ before かな."}
+{"id":"L-n4-ka-na-1-ok","point_id":"n4-ka-na","prompt":1,"text":"友達、パーティーに来るかな。","label":"correct","error_type":null}
+{"id":"L-n4-ka-na-1-bad","point_id":"n4-ka-na","prompt":1,"text":"友達、パーティーを来るかな。","label":"incorrect","error_type":"particle","note":"The destination of 来る is marked with に, not を."}
+{"id":"L-n4-ka-na-2-ok","point_id":"n4-ka-na","prompt":2,"text":"バス、早く来ないかな。","label":"correct","error_type":null}
+{"id":"L-n4-ka-na-2-bad","point_id":"n4-ka-na","prompt":2,"text":"バス、早く来らないかな。","label":"incorrect","error_type":"ungrammatical","note":"Wrong negative of 来る: 来らない should be 来ない."}

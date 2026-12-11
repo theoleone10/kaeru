@@ -1,0 +1,6 @@
+{"id":"L-n5-deshou-0-ok","point_id":"n5-deshou","prompt":0,"text":"明日は晴れでしょう。","label":"correct","error_type":null}
+{"id":"L-n5-deshou-0-bad","point_id":"n5-deshou","prompt":0,"text":"明日は晴れだでしょう。","label":"incorrect","error_type":"connection","note":"でしょう follows a noun directly; だ cannot be added."}
+{"id":"L-n5-deshou-1-ok","point_id":"n5-deshou","prompt":1,"text":"たぶん山田さんも来るでしょう。","label":"correct","error_type":null}
+{"id":"L-n5-deshou-1-bad","point_id":"n5-deshou","prompt":1,"text":"たぶん山田さんも来るでしょうです。","label":"incorrect","error_type":"connection","note":"です cannot follow でしょう."}
+{"id":"L-n5-deshou-2-ok","point_id":"n5-deshou","prompt":2,"text":"毎日遅くまで大変でしょう。","label":"correct","error_type":null}
+{"id":"L-n5-deshou-2-bad","point_id":"n5-deshou","prompt":2,"text":"毎日遅くまで大変なでしょう。","label":"incorrect","error_type":"ungrammatical","note":"な cannot come before でしょう."}

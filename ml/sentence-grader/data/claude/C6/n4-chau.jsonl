@@ -1,0 +1,6 @@
+{"text":"電車で寝ちゃった。","label":"correct","register":"casual","situation":"Admitting you fell asleep on the train","model":"claude"}
+{"text":"傘をなくしちゃった。","label":"correct","register":"casual","situation":"Telling a friend you lost your umbrella","model":"claude"}
+{"text":"新しい靴、もう汚しちゃった。","label":"correct","register":"casual","situation":"Regretting getting new shoes dirty already","model":"claude"}
+{"text":"この本、一日で読んじゃった。","label":"correct","register":"casual","situation":"Saying you finished a book in one day","model":"claude"}
+{"text":"宿題、先にやっちゃおう。","label":"correct","register":"casual","situation":"Deciding to get homework done first","model":"claude"}
+{"text":"すみません、コップを割っちゃいました。","label":"correct","register":"polite","situation":"Apologizing to a host for breaking a glass","model":"claude"}

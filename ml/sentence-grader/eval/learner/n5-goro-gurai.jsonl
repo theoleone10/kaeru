@@ -1,0 +1,6 @@
+{"id":"L-n5-goro-gurai-0-ok","point_id":"n5-goro-gurai","prompt":0,"text":"十二時ごろ寝ます。","label":"correct","error_type":null}
+{"id":"L-n5-goro-gurai-0-bad","point_id":"n5-goro-gurai","prompt":0,"text":"十二時間ごろ寝ます。","label":"incorrect","error_type":"lookalike","note":"ごろ goes with clock times; lengths of time take ぐらい."}
+{"id":"L-n5-goro-gurai-1-ok","point_id":"n5-goro-gurai","prompt":1,"text":"家から駅まで二十分ぐらいかかります。","label":"correct","error_type":null}
+{"id":"L-n5-goro-gurai-1-bad","point_id":"n5-goro-gurai","prompt":1,"text":"家から駅まで二十分ごろかかります。","label":"incorrect","error_type":"lookalike","note":"Durations take ぐらい, not ごろ."}
+{"id":"L-n5-goro-gurai-2-ok","point_id":"n5-goro-gurai","prompt":2,"text":"一日に三時間ぐらい勉強します。","label":"correct","error_type":null}
+{"id":"L-n5-goro-gurai-2-bad","point_id":"n5-goro-gurai","prompt":2,"text":"一日に三時間ぐらいを勉強します。","label":"incorrect","error_type":"particle","note":"を cannot attach to ぐらい here."}

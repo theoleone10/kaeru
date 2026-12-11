@@ -1,0 +1,5 @@
+{"text": "お受け取りくださって幸いだよ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Humble-honorific くださって clashes with casual 幸いだよ.", "source_text": "お受け取りくださって幸いに存じます。", "model": "claude"}
+{"text": "お受け取りくださって幸いに存じるます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Wrong ます-form; 存じる becomes 存じます.", "source_text": "お受け取りくださって幸いに存じます。", "model": "claude"}
+{"text": "すみませんが私は英語をよくわかりません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "わかる takes が for what is understood, not を.", "source_text": "すみませんが私は英語がよくわかりません。", "model": "claude"}
+{"text": "私は運を良かった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject of 良い needs が, not を.", "source_text": "私は運が良かった。", "model": "claude"}
+{"text": "車は体調が良かった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "体調 is for bodies; a car's condition is 調子.", "source_text": "車は調子が良かった。", "model": "claude"}

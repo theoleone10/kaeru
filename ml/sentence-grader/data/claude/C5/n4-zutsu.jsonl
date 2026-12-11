@@ -1,0 +1,8 @@
+{"text": "それぞれ30ドルずつ払うました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ます attaches to the stem: 払いました.", "source_text": "それぞれ30ドルずつ払いました。", "model": "claude"}
+{"text": "子供達はハロウィーンの夜で1軒ずつ家を訪ねてまわる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Time takes に, not で.", "source_text": "子供達はハロウィーンの夜に1軒ずつ家を訪ねてまわる。", "model": "claude"}
+{"text": "子供達はハロウィーンの夜に1個ずつ家を訪ねてまわる。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Houses are counted with 軒, not 個.", "source_text": "子供達はハロウィーンの夜に1軒ずつ家を訪ねてまわる。", "model": "claude"}
+{"text": "私は彼らのめいめいに鉛筆を3枚ずつ与えた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "Pencils are counted with 本, not 枚.", "source_text": "私は彼らのめいめいに鉛筆を3本ずつ与えた。", "model": "claude"}
+{"text": "そのニュースはあっという間に少しずつ広がりました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "少しずつ (gradually) contradicts あっという間に (instantly).", "source_text": "そのニュースは少しずつ広がりました。", "model": "claude"}
+{"text": "そのニュースを少しずつ広がりました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Intransitive 広がる cannot take を; use は or が.", "source_text": "そのニュースは少しずつ広がりました。", "model": "claude"}
+{"text": "毎日少しずつでも勉強を続けることが大切なだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Sentence-final な-adjective takes だ, not なだ.", "source_text": "毎日少しずつでも勉強を続けることが大切だ。", "model": "claude"}
+{"text": "私はチーズと牛乳が少しずつ買った。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 買う takes を, not が.", "source_text": "私はチーズと牛乳を少しずつ買った。", "model": "claude"}

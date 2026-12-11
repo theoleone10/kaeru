@@ -1,0 +1,6 @@
+{"id":"L-n5-de-total-0-ok","point_id":"n5-de-total","prompt":0,"text":"二つでいくらですか。","label":"correct","error_type":null}
+{"id":"L-n5-de-total-0-bad","point_id":"n5-de-total","prompt":0,"text":"二つにいくらですか。","label":"incorrect","error_type":"lookalike","note":"A total quantity takes で, not に."}
+{"id":"L-n5-de-total-1-ok","point_id":"n5-de-total","prompt":1,"text":"みかんは五つで三百円です。","label":"correct","error_type":null}
+{"id":"L-n5-de-total-1-bad","point_id":"n5-de-total","prompt":1,"text":"みかんは五つと三百円です。","label":"incorrect","error_type":"lookalike","note":"For a total price use で; と only joins items."}
+{"id":"L-n5-de-total-2-ok","point_id":"n5-de-total","prompt":2,"text":"一人で映画を見に行きました。","label":"correct","error_type":null}
+{"id":"L-n5-de-total-2-bad","point_id":"n5-de-total","prompt":2,"text":"一人で映画を見に行きますでした。","label":"incorrect","error_type":"ungrammatical","note":"ますでした is invalid; use 行きました."}

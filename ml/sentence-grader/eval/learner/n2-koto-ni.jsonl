@@ -1,0 +1,6 @@
+{"id":"L-n2-koto-ni-0-ok","point_id":"n2-koto-ni","prompt":0,"text":"残念なことに、コンサートは中止になった。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ni-0-bad","point_id":"n2-koto-ni","prompt":0,"text":"残念ことに、コンサートは中止になった。","label":"incorrect","error_type":"connection","note":"な-adjectives need な before ことに."}
+{"id":"L-n2-koto-ni-1-ok","point_id":"n2-koto-ni","prompt":1,"text":"驚いたことに、弟が自分の部屋を掃除した。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ni-1-bad","point_id":"n2-koto-ni","prompt":1,"text":"驚いたことに、弟を自分の部屋を掃除した。","label":"incorrect","error_type":"particle","note":"Subject of 掃除した should be が, not を."}
+{"id":"L-n2-koto-ni-2-ok","point_id":"n2-koto-ni","prompt":2,"text":"うれしいことに、無料の旅行が当たった。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ni-2-bad","point_id":"n2-koto-ni","prompt":2,"text":"うれしいなことに、無料の旅行が当たった。","label":"incorrect","error_type":"connection","note":"い-adjectives take no な before ことに."}

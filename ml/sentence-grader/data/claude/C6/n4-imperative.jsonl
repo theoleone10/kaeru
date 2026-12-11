@@ -1,0 +1,6 @@
+{"text":"早く起きろ！","label":"correct","register":"casual","situation":"Waking up a younger brother who overslept","model":"claude"}
+{"text":"静かにしろ。","label":"correct","register":"casual","situation":"Telling a noisy friend to be quiet","model":"claude"}
+{"text":"宿題を先にやれよ。","label":"correct","register":"casual","situation":"An older brother telling a sibling to do homework","model":"claude"}
+{"text":"ボールをよく見ろ！","label":"correct","register":"casual","situation":"A coach shouting at a batter","model":"claude"}
+{"text":"駅まで急げ！","label":"correct","register":"casual","situation":"Rushing a friend so you don't miss the train","model":"claude"}
+{"text":"電気を消せ。","label":"correct","register":"casual","situation":"A dad telling his son to turn off the light","model":"claude"}

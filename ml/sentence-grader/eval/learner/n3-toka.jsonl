@@ -1,0 +1,6 @@
+{"id":"L-n3-toka-0-ok","point_id":"n3-toka","prompt":0,"text":"休みの日は、寝るとか、ゲームするとかしてるよ。","label":"correct","error_type":null}
+{"id":"L-n3-toka-0-bad","point_id":"n3-toka","prompt":0,"text":"休みの日は、寝るとか、ゲームするとかしるよ。","label":"incorrect","error_type":"ungrammatical","note":"Ongoing しる is broken; it should be してる."}
+{"id":"L-n3-toka-1-ok","point_id":"n3-toka","prompt":1,"text":"好きな物はすしとか、天ぷらとか。","label":"correct","error_type":null}
+{"id":"L-n3-toka-1-bad","point_id":"n3-toka","prompt":1,"text":"好きな物はすしがとか、天ぷらとか。","label":"incorrect","error_type":"particle","note":"とか follows the noun directly; が cannot sit before it."}
+{"id":"L-n3-toka-2-ok","point_id":"n3-toka","prompt":2,"text":"山田くん、先生に怒られたとか。","label":"correct","error_type":null}
+{"id":"L-n3-toka-2-bad","point_id":"n3-toka","prompt":2,"text":"山田くん、先生を怒られたとか。","label":"incorrect","error_type":"particle","note":"The passive agent takes に, not を."}

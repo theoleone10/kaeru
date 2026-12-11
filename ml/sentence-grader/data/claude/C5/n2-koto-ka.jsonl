@@ -1,0 +1,7 @@
+{"text": "どれほど多くの人がこの曲を愛していることか、教えてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ことか is exclamatory, not an embedded question; use 愛しているか.", "source_text": "どれほど多くの人がこの曲を愛していることか。", "model": "claude"}
+{"text": "どれほど多くの人がこの曲が愛していることか。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Uses が instead of を for the object of 愛している.", "source_text": "どれほど多くの人がこの曲を愛していることか。", "model": "claude"}
+{"text": "あの映画に見て何回泣いたことか。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Uses に instead of を for the object of 見る.", "source_text": "あの映画を見て何回泣いたことか。", "model": "claude"}
+{"text": "あの映画を見て何回も泣いたことか。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "何回も is not a question word; ことか needs 何回.", "source_text": "あの映画を見て何回泣いたことか。", "model": "claude"}
+{"text": "子供に高熱を出した夜、どれほど心配したことか。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Uses に instead of が for the subject 子供.", "source_text": "子供が高熱を出した夜、どれほど心配したことか。", "model": "claude"}
+{"text": "子供が高熱を出した夜、心配したことか。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Missing the question word such as どれほど that ことか requires.", "source_text": "子供が高熱を出した夜、どれほど心配したことか。", "model": "claude"}
+{"text": "子供が高熱を作った夜、どれほど心配したことか。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "高熱を作る is not a collocation; natives say 高熱を出す.", "source_text": "子供が高熱を出した夜、どれほど心配したことか。", "model": "claude"}

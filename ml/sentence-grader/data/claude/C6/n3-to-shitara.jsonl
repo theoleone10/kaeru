@@ -1,0 +1,6 @@
+{"text":"もし一億円あるとしたら、何をする？","label":"correct","register":"casual","situation":"Asking a friend a fun what-if question","model":"claude"}
+{"text":"仮に明日休みだとすれば、どこへ行きますか。","label":"correct","register":"polite","situation":"Asking a coworker about an imaginary day off","model":"claude"}
+{"text":"彼が来ないとすると、四人だね。","label":"correct","register":"casual","situation":"Counting people for a dinner reservation","model":"claude"}
+{"text":"生まれ変わるとしたら、鳥になりたいです。","label":"correct","register":"polite","situation":"Answering a what-if question in class","model":"claude"}
+{"text":"雨だとしたら、中止だね。","label":"correct","register":"casual","situation":"Talking about a picnic if the weather is bad","model":"claude"}
+{"text":"本当だとしたら、大変です。","label":"correct","register":"polite","situation":"Reacting to worrying news you're not sure about","model":"claude"}

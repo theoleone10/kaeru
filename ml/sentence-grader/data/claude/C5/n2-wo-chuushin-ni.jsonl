@@ -1,0 +1,6 @@
+{"text": "授業は、会話だけを中心に進めていきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "だけ contradicts を中心に, which implies other content too.", "source_text": "授業は、会話を中心に進めていきます。", "model": "claude"}
+{"text": "町を中心に、駅が発展した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Center and whole are reversed; the town cannot be the station's center.", "source_text": "駅を中心に、町が発展した。", "model": "claude"}
+{"text": "駅を中心に、町が発展したでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Double past したでした; should be 発展しました.", "source_text": "駅を中心に、町が発展した。", "model": "claude"}
+{"text": "授業は、会話を中心に進めていくます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Dictionary form plus ます; should be 進めていきます.", "source_text": "授業は、会話を中心に進めていきます。", "model": "claude"}
+{"text": "研究を、環境問題を中心に進められている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Passive 進められている needs topic は, not を, for 研究.", "source_text": "研究は、環境問題を中心に進められている。", "model": "claude"}
+{"text": "今月は、売り上げを確認を中心に仕事をします。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Double を; the noun phrase needs 売り上げの確認.", "source_text": "今月は、売り上げの確認を中心に仕事をします。", "model": "claude"}

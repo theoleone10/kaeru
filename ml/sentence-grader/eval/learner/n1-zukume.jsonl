@@ -1,0 +1,6 @@
+{"id":"L-n1-zukume-0-ok","point_id":"n1-zukume","prompt":0,"text":"黒ずくめの客が、店に入ってきた。","label":"correct","error_type":null}
+{"id":"L-n1-zukume-0-bad","point_id":"n1-zukume","prompt":0,"text":"泥ずくめの客が、店に入ってきた。","label":"incorrect","error_type":"meaning","note":"ずくめ is for fixed sets like 黒; dirt takes まみれ."}
+{"id":"L-n1-zukume-1-ok","point_id":"n1-zukume","prompt":1,"text":"今月は、いいニュースずくめだった。","label":"correct","error_type":null}
+{"id":"L-n1-zukume-1-bad","point_id":"n1-zukume","prompt":1,"text":"今月は、いいニュースずくめだったです。","label":"incorrect","error_type":"register","note":"だったです stacks plain だった with です."}
+{"id":"L-n1-zukume-2-ok","point_id":"n1-zukume","prompt":2,"text":"寮はルールずくめだ。","label":"correct","error_type":null}
+{"id":"L-n1-zukume-2-bad","point_id":"n1-zukume","prompt":2,"text":"寮はルールをずくめだ。","label":"incorrect","error_type":"particle","note":"ずくめ attaches directly to the noun, no を."}

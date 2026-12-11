@@ -1,0 +1,6 @@
+{"text":"犯人は彼に違いない。","label":"correct","register":"casual","situation":"Discussing a mystery novel with a friend","model":"claude"}
+{"text":"それは嘘に違いないよ。","label":"correct","register":"casual","situation":"Doubting a classmate's unlikely story","model":"claude"}
+{"text":"道が混んでいるから、バスは遅れるに違いない。","label":"correct","register":"casual","situation":"Waiting at a bus stop in traffic","model":"claude"}
+{"text":"いつも行列だから、あの店はおいしいに違いない。","label":"correct","register":"casual","situation":"Walking past a popular ramen shop","model":"claude"}
+{"text":"彼女は疲れているに違いありません。","label":"correct","register":"polite","situation":"Explaining why a coworker went home early","model":"claude"}
+{"text":"空が暗いから、もうすぐ雨が降るに違いありません。","label":"correct","register":"polite","situation":"Advising a guest to take an umbrella","model":"claude"}

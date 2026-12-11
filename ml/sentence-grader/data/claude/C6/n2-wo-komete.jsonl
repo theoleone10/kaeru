@@ -1,0 +1,6 @@
+{"text":"心をこめて歌います。","label":"correct","register":"polite","situation":"Introducing your song at a school concert","model":"claude"}
+{"text":"思いを込めて書いた。","label":"correct","register":"casual","situation":"Telling a friend about a letter you wrote","model":"claude"}
+{"text":"お礼の気持ちを込めて、クッキーを焼いたよ。","label":"correct","register":"casual","situation":"Giving cookies to a neighbour who helped you","model":"claude"}
+{"text":"祖母は願いを込めて、お守りをくれた。","label":"correct","register":"casual","situation":"Talking about a charm from your grandmother","model":"claude"}
+{"text":"心をこめた料理はおいしい。","label":"correct","register":"casual","situation":"Praising home cooking","model":"claude"}
+{"text":"祖父は愛情を込めて、庭の花を育てています。","label":"correct","register":"polite","situation":"Describing your grandfather's garden to a teacher","model":"claude"}

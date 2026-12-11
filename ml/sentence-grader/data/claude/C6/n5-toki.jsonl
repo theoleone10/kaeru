@@ -1,0 +1,6 @@
+{"text":"雨のとき、バスで行く。","label":"correct","register":"casual","situation":"Telling a friend how you get to school","model":"claude"}
+{"text":"暑いとき、窓を開ける。","label":"correct","register":"casual","situation":"Talking about your room in summer","model":"claude"}
+{"text":"寝るとき、電気を消します。","label":"correct","register":"polite","situation":"Describing your bedtime habit","model":"claude"}
+{"text":"学生のとき、テニスをしていました。","label":"correct","register":"polite","situation":"Telling a coworker about your school days","model":"claude"}
+{"text":"京都に行ったとき、お寺を見た。","label":"correct","register":"casual","situation":"Telling a friend about a past trip","model":"claude"}
+{"text":"道がわからないとき、駅の人に聞きます。","label":"correct","register":"polite","situation":"Explaining what you do when lost","model":"claude"}

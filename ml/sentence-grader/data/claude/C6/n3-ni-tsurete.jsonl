@@ -1,0 +1,6 @@
+{"text":"慣れるにつれて、仕事が楽になった。","label":"correct","register":"casual","situation":"Talking about a new part-time job","model":"claude"}
+{"text":"春が近づくにつれて、暖かくなってきました。","label":"correct","register":"polite","situation":"Writing a seasonal greeting in a letter","model":"claude"}
+{"text":"練習するにつれて、上手になってきたね。","label":"correct","register":"casual","situation":"Praising a friend's piano progress","model":"claude"}
+{"text":"子どもが大きくなるにつれて、お金がかかります。","label":"correct","register":"polite","situation":"A parent talking about family costs","model":"claude"}
+{"text":"山を登るにつれて、空気が冷たくなった。","label":"correct","register":"casual","situation":"Describing a hike to a friend","model":"claude"}
+{"text":"年をとるにつれて、目が悪くなりました。","label":"correct","register":"polite","situation":"An older man explaining why he needs glasses","model":"claude"}

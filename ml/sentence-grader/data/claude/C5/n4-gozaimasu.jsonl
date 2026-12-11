@@ -1,0 +1,7 @@
+{"text": "申し訳ございませんが、ご連絡先を教えてくれる？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Very polite ございません clashes with casual くれる？.", "source_text": "申し訳ございませんが、ご連絡先をお伺いしてもよろしいでしょうか。", "model": "claude"}
+{"text": "おいしい晩御飯がありがとうございました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "What you thank for takes を, not が.", "source_text": "おいしい晩御飯をありがとうございました。", "model": "claude"}
+{"text": "大変ご不自由におかけして申し訳ございません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "おかけする takes ご不自由 with を, not に.", "source_text": "大変ご不自由をおかけして申し訳ございません。", "model": "claude"}
+{"text": "大変ご不自由をおかけるして申し訳ございません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Humble form uses the stem: おかけして, not おかけるして.", "source_text": "大変ご不自由をおかけして申し訳ございません。", "model": "claude"}
+{"text": "お手伝いにいただきありがとうございます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "〜いただき takes no particle here: お手伝いいただき.", "source_text": "お手伝いいただきありがとうございます。", "model": "claude"}
+{"text": "ご協力がいただきありがとうございます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "いただく takes ご協力 with を or none, not が.", "source_text": "ご協力いただきありがとうございます。", "model": "claude"}
+{"text": "ご協力いただきてありがとうございます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いただきて is invalid; use いただき or いただいて.", "source_text": "ご協力いただきありがとうございます。", "model": "claude"}

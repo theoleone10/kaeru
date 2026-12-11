@@ -1,0 +1,6 @@
+{"text": "トムはホワイト氏が理性的な人だと思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Someone else's opinion needs と思っています, not と思います.", "source_text": "ホワイト氏は理性的な人だ。", "model": "claude"}
+{"text": "彼女は自分が太っていると思います。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Third person's belief needs と思っています, not と思います.", "source_text": "彼女は太っているとはいえないまでも大柄な人だ。", "model": "claude"}
+{"text": "座る場所が探してるんだと思う。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 探す needs を, not が.", "source_text": "座る場所を探してるんだ。", "model": "claude"}
+{"text": "過去のことに忘れようと思う。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "忘れる takes a direct object with を or は, not に.", "source_text": "過去のことは忘れよう。", "model": "claude"}
+{"text": "彼が若いの時は働き者だったと思う。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective modifies 時 directly; 若いの時 is wrong.", "source_text": "彼が若い時は働き者だった。", "model": "claude"}
+{"text": "箱は重いでしたが、彼は何とか運んだと思う。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past of 重い is 重かった; 重いでした is invalid.", "source_text": "箱は重かったが、彼は何とか運んだ。", "model": "claude"}

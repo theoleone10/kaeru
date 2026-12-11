@@ -1,0 +1,6 @@
+{"text":"猫は早くご飯をくれとばかりに鳴いた。","label":"correct","register":"written","situation":"Describing a hungry cat meowing","model":"claude"}
+{"text":"母はもう寝なさいとばかりに電気を消した。","label":"correct","register":"written","situation":"Mother switching off the light at bedtime","model":"claude"}
+{"text":"弟は待ってましたとばかりに食べ始めた。","label":"correct","register":"written","situation":"Little brother eagerly starting to eat","model":"claude"}
+{"text":"客はまだかとばかりに何度も時計を見た。","label":"correct","register":"written","situation":"An impatient customer checking the clock","model":"claude"}
+{"text":"相手チームはここぞとばかりに攻めてきた。","label":"correct","register":"written","situation":"The other team seizing a chance to attack","model":"claude"}
+{"text":"彼女はもう知らないとばかりに横を向いた。","label":"correct","register":"written","situation":"A friend turning away in annoyance","model":"claude"}

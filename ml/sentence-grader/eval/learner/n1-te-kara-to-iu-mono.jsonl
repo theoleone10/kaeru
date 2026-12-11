@@ -1,0 +1,6 @@
+{"id":"L-n1-te-kara-to-iu-mono-0-ok","point_id":"n1-te-kara-to-iu-mono","prompt":0,"text":"犬を飼ってからというもの、毎日散歩に行っている。","label":"correct","error_type":null}
+{"id":"L-n1-te-kara-to-iu-mono-0-bad","point_id":"n1-te-kara-to-iu-mono","prompt":0,"text":"犬を飼うからというもの、毎日散歩に行っている。","label":"incorrect","error_type":"connection","note":"からというもの attaches to the て-form, not the dictionary form."}
+{"id":"L-n1-te-kara-to-iu-mono-1-ok","point_id":"n1-te-kara-to-iu-mono","prompt":1,"text":"田舎に引っ越してからというもの、よく眠れる。","label":"correct","error_type":null}
+{"id":"L-n1-te-kara-to-iu-mono-1-bad","point_id":"n1-te-kara-to-iu-mono","prompt":1,"text":"田舎を引っ越してからというもの、よく眠れる。","label":"incorrect","error_type":"particle","note":"引っ越す marks the destination with に, not を."}
+{"id":"L-n1-te-kara-to-iu-mono-2-ok","point_id":"n1-te-kara-to-iu-mono","prompt":2,"text":"友人は新しい仕事を始めてからというもの、いつも忙しそうだ。","label":"correct","error_type":null}
+{"id":"L-n1-te-kara-to-iu-mono-2-bad","point_id":"n1-te-kara-to-iu-mono","prompt":2,"text":"友人は新しい仕事を始めたからというもの、いつも忙しそうだ。","label":"incorrect","error_type":"connection","note":"からというもの attaches to the て-form, not the た-form."}

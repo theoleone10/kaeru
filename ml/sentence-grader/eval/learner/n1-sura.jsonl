@@ -1,0 +1,6 @@
+{"id":"L-n1-sura-0-ok","point_id":"n1-sura","prompt":0,"text":"疲れすぎて、風呂に入ることすらできなかった。","label":"correct","error_type":null}
+{"id":"L-n1-sura-0-bad","point_id":"n1-sura","prompt":0,"text":"疲れすぎて、風呂に入ることすらできた。","label":"incorrect","error_type":"meaning","note":"すら marks an extreme case with a negative; positive できた clashes."}
+{"id":"L-n1-sura-1-ok","point_id":"n1-sura","prompt":1,"text":"有名な医者ですら、病気の原因が分からなかった。","label":"correct","error_type":null}
+{"id":"L-n1-sura-1-bad","point_id":"n1-sura","prompt":1,"text":"有名な医者ですら、病気の原因に分からなかった。","label":"incorrect","error_type":"particle","note":"分かる marks its object with が, not に."}
+{"id":"L-n1-sura-2-ok","point_id":"n1-sura","prompt":2,"text":"隣の町にすら行ったことがない。","label":"correct","error_type":null}
+{"id":"L-n1-sura-2-bad","point_id":"n1-sura","prompt":2,"text":"隣の町すらに行ったことがない。","label":"incorrect","error_type":"connection","note":"Particle goes before すら: にすら, not すらに."}

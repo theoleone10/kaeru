@@ -1,0 +1,6 @@
+{"text": "酒飲まないのにビールを買ってきてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "のに cannot be followed by a request; use けど.", "source_text": "酒飲まないのにビール腹と言われた。", "model": "claude"}
+{"text": "酒をよく飲むのにビール腹と言われた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "No contrast: heavy drinking explains a beer belly, so のに makes no sense.", "source_text": "酒飲まないのにビール腹と言われた。", "model": "claude"}
+{"text": "酒飲まないのにビール腹に言われた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Quoted content takes と: ビール腹と言われた.", "source_text": "酒飲まないのにビール腹と言われた。", "model": "claude"}
+{"text": "酒飲まないのにビール腹と言わられた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Passive of 言う is 言われる, not 言わられる.", "source_text": "酒飲まないのにビール腹と言われた。", "model": "claude"}
+{"text": "畳の上に座るのは苦手なのに、今日は座ってみるつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "のに cannot introduce the speaker's own intention; use けど.", "source_text": "もう畳の上に座るのには慣れました。", "model": "claude"}
+{"text": "警官がそばにいたのに、男は平気で家をしのびこんだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "しのびこむ takes に for the place entered: 家にしのびこむ.", "source_text": "警官は男がしのびこむのに気づいた。", "model": "claude"}

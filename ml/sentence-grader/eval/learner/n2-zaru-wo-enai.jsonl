@@ -1,0 +1,6 @@
+{"id":"L-n2-zaru-wo-enai-0-ok","point_id":"n2-zaru-wo-enai","prompt":0,"text":"台風のため、学校は休校せざるを得ない。","label":"correct","error_type":null}
+{"id":"L-n2-zaru-wo-enai-0-bad","point_id":"n2-zaru-wo-enai","prompt":0,"text":"台風のため、学校は休校せざるを得る。","label":"incorrect","error_type":"ungrammatical","note":"The set phrase is ざるを得ない; ざるを得る is not a word."}
+{"id":"L-n2-zaru-wo-enai-1-ok","point_id":"n2-zaru-wo-enai","prompt":1,"text":"上司に頼まれたので、土曜日も働かざるを得ない。","label":"correct","error_type":null}
+{"id":"L-n2-zaru-wo-enai-1-bad","point_id":"n2-zaru-wo-enai","prompt":1,"text":"上司に頼まれたので、土曜日を働かざるを得ない。","label":"incorrect","error_type":"particle","note":"働く takes に or も for the day; 土曜日を働く is wrong."}
+{"id":"L-n2-zaru-wo-enai-2-ok","point_id":"n2-zaru-wo-enai","prompt":2,"text":"高すぎて、旅行をあきらめざるを得なかった。","label":"correct","error_type":null}
+{"id":"L-n2-zaru-wo-enai-2-bad","point_id":"n2-zaru-wo-enai","prompt":2,"text":"高すぎて、旅行にあきらめざるを得なかった。","label":"incorrect","error_type":"particle","note":"The object of あきらめる must be marked with を, not に."}

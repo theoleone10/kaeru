@@ -1,0 +1,6 @@
+{"id":"L-n4-bakari-0-ok","point_id":"n4-bakari","prompt":0,"text":"先週、日本に来たばかりです。","label":"correct","error_type":null}
+{"id":"L-n4-bakari-0-bad","point_id":"n4-bakari","prompt":0,"text":"先週、日本に来たばかりだです。","label":"incorrect","error_type":"ungrammatical","note":"ばかり cannot be followed by だです."}
+{"id":"L-n4-bakari-1-ok","point_id":"n4-bakari","prompt":1,"text":"昼ご飯を食べたばかりで、まだお腹がいっぱいです。","label":"correct","error_type":null}
+{"id":"L-n4-bakari-1-bad","point_id":"n4-bakari","prompt":1,"text":"昼ご飯を食べたばかりので、まだお腹がいっぱいです。","label":"incorrect","error_type":"connection","note":"The reason form is たばかりなので, not たばかりので."}
+{"id":"L-n4-bakari-2-ok","point_id":"n4-bakari","prompt":2,"text":"買ったばかりの時計を落としました。","label":"correct","error_type":null}
+{"id":"L-n4-bakari-2-bad","point_id":"n4-bakari","prompt":2,"text":"買ったばかりな時計を落としました。","label":"incorrect","error_type":"connection","note":"Before a noun, ばかり takes の: 買ったばかりの時計."}

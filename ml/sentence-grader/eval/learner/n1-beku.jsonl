@@ -1,0 +1,6 @@
+{"id":"L-n1-beku-0-ok","point_id":"n1-beku","prompt":0,"text":"会社は生産を増やすべく、新しい工場を建設した。","label":"correct","error_type":null}
+{"id":"L-n1-beku-0-bad","point_id":"n1-beku","prompt":0,"text":"会社は生産を増やしべく、新しい工場を建設した。","label":"incorrect","error_type":"connection","note":"べく attaches to the dictionary form, not the ます-stem."}
+{"id":"L-n1-beku-1-ok","point_id":"n1-beku","prompt":1,"text":"彼は夢を追うべく、東京に移り住んだ。","label":"correct","error_type":null}
+{"id":"L-n1-beku-1-bad","point_id":"n1-beku","prompt":1,"text":"彼は夢を追うべく、東京を移り住んだ。","label":"incorrect","error_type":"particle","note":"移り住む takes に for the destination."}
+{"id":"L-n1-beku-2-ok","point_id":"n1-beku","prompt":2,"text":"警察は行方不明の子どもを見つけるべく、捜索を始めた。","label":"correct","error_type":null}
+{"id":"L-n1-beku-2-bad","point_id":"n1-beku","prompt":2,"text":"警察は行方不明の子どもを見つけるべく、捜索を始まった。","label":"incorrect","error_type":"ungrammatical","note":"始まった is intransitive; 始めた needed."}

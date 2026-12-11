@@ -1,0 +1,6 @@
+{"text": "あなたにケパと呼ぶことにします。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Person named with 呼ぶ takes を, not に.", "source_text": "あなたをケパと呼ぶことにします。", "model": "claude"}
+{"text": "貴殿をケパと呼ぶことにするぜ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Formal 貴殿 clashes with rough sentence-final ぜ.", "source_text": "あなたをケパと呼ぶことにします。", "model": "claude"}
+{"text": "上司に決められて、基礎から学び直すことにした。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Decided by the boss, so ことになった is needed.", "source_text": "実力不足を痛感し、基礎から学び直すことにした。", "model": "claude"}
+{"text": "最終的に、彼を警察を引き渡すことにした。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Recipient 警察 needs に; double を is wrong.", "source_text": "最終的に、彼を警察に引き渡すことにした。", "model": "claude"}
+{"text": "その問題は昨日解決することにしよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "昨日 contradicts volitional しよう about a future plan.", "source_text": "その問題はあとで解決することにしよう。", "model": "claude"}
+{"text": "その問題はあとで解決することにしようです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Volitional しよう cannot take です; use しましょう.", "source_text": "その問題はあとで解決することにしよう。", "model": "claude"}

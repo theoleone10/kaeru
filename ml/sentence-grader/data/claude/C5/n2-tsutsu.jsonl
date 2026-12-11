@@ -2,5 +2,4 @@
 {"text":"忙しいと言いつつも、兄はいつも助けてくれますが、本当はすごく疲れているだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite くれます with rough casual だろ in one sentence.","source_text":"忙しいと言いつつも、兄はいつも助けてくれる。"}
 {"text":"両親が不安を感じつつも、彼女は一人で留学を決めた。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses つつも across different subjects where のに or にもかかわらず is needed.","source_text":"不安を感じつつも、彼女は一人で留学を決めた。"}
 {"text":"不安を感じつつも、彼女は一人で留学の決定を作った。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Literal translation 決定を作った is unnatural; natives say 留学を決めた.","source_text":"不安を感じつつも、彼女は一人で留学を決めた。"}
-{"text":"景色を楽しみつつ、山道に歩いた。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses に instead of を for the path walked along.","source_text":"景色を楽しみつつ、山道を歩いた。"}
 {"text":"景色を楽しみつつ、山道を歩きたいだったが、雨が降ってきた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"歩きたいだった is ungrammatical; たい conjugates as an い-adjective to 歩きたかった.","source_text":"景色を楽しみつつ、山道を歩いた。"}

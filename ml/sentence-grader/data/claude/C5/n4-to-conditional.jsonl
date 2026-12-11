@@ -1,0 +1,7 @@
+{"text": "私の知らないことがあると、教えてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "と cannot be followed by a request; use たら.", "source_text": "何か私の知らないことを教えて。", "model": "claude"}
+{"text": "時間があると、とことん話し合おうよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "と cannot be followed by a volitional; use なら or たら.", "source_text": "とことん話し合ってわかりあおうよ。", "model": "claude"}
+{"text": "ある航空会社が運賃値下げ計画を発表すると、うちもすぐに追従しましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "と cannot be followed by a suggestion; use たら.", "source_text": "ある航空会社が運賃値下げ計画を発表すると、他社もすぐに追従した。", "model": "claude"}
+{"text": "ある航空会社が運賃値下げ計画に発表すると、他社もすぐに追従した。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "発表する takes its object with を, not に.", "source_text": "ある航空会社が運賃値下げ計画を発表すると、他社もすぐに追従した。", "model": "claude"}
+{"text": "ある航空会社が運賃値下げ計画を発表すると、他社もすぐに追従するでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するでした is not a valid past; should be しました.", "source_text": "ある航空会社が運賃値下げ計画を発表すると、他社もすぐに追従した。", "model": "claude"}
+{"text": "丸太をあかあかと燃え上がった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "燃え上がる is intransitive; 丸太 needs は or が, not を.", "source_text": "丸太はあかあかと燃え上がった。", "model": "claude"}
+{"text": "バレンタインの日は、トムと一緒を過ごすの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "一緒 needs に as an adverb: 一緒に過ごす.", "source_text": "バレンタインの日は、トムと一緒に過ごすの？", "model": "claude"}

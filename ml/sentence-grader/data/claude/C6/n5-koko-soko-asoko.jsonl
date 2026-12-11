@@ -1,0 +1,6 @@
+{"text":"どこへ行く？","label":"correct","register":"casual","situation":"Asking a friend where they're heading","model":"claude"}
+{"text":"ここはどこですか。","label":"correct","register":"polite","situation":"Asking a stranger after getting lost","model":"claude"}
+{"text":"私の家はあそこです。","label":"correct","register":"polite","situation":"Pointing out your house to a visitor","model":"claude"}
+{"text":"あそこの店は安いよ。","label":"correct","register":"casual","situation":"Recommending a shop to a friend","model":"claude"}
+{"text":"ここで少し待ってください。","label":"correct","register":"polite","situation":"Asking a guest to wait at the entrance","model":"claude"}
+{"text":"そこにかばんを置いてください。","label":"correct","register":"polite","situation":"Telling a visitor where to put their bag","model":"claude"}

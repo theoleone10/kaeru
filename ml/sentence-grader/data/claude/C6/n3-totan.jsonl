@@ -1,0 +1,6 @@
+{"text":"座ったとたん、眠くなった。","label":"correct","register":"casual","situation":"Telling a friend you got sleepy on the bus","model":"claude"}
+{"text":"外に出たとたん、強い風が吹いた。","label":"correct","register":"casual","situation":"Describing the windy weather to a friend","model":"claude"}
+{"text":"電気を消したとたん、子どもが泣き出しました。","label":"correct","register":"polite","situation":"Telling a neighbour about bedtime with your child","model":"claude"}
+{"text":"駅に着いたとたん、電車が出てしまいました。","label":"correct","register":"polite","situation":"Explaining to your boss why you are late","model":"claude"}
+{"text":"一口食べたとたん、顔が赤くなりました。","label":"correct","register":"polite","situation":"Describing trying very spicy food","model":"claude"}
+{"text":"箱を開けたとたん、いいにおいがした。","label":"correct","register":"casual","situation":"Opening a gift box of cookies from a friend","model":"claude"}

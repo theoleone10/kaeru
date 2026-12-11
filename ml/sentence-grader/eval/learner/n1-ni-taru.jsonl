@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-taru-0-ok","point_id":"n1-ni-taru","prompt":0,"text":"このレポートには信頼に足るデータがある。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taru-0-bad","point_id":"n1-ni-taru","prompt":0,"text":"このレポートには信頼しに足るデータがある。","label":"incorrect","error_type":"connection","note":"に足る attaches to a noun or dictionary verb, not the ます-stem."}
+{"id":"L-n1-ni-taru-1-ok","point_id":"n1-ni-taru","prompt":1,"text":"相手チームは恐れるに足りない。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taru-1-bad","point_id":"n1-ni-taru","prompt":1,"text":"相手チームは恐れるに足りないだ。","label":"incorrect","error_type":"connection","note":"Plain negative 足りない cannot be followed by だ."}
+{"id":"L-n1-ni-taru-2-ok","point_id":"n1-ni-taru","prompt":2,"text":"そんな苦情は取るに足りない問題だ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-taru-2-bad","point_id":"n1-ni-taru","prompt":2,"text":"そんな苦情は取るに足りない問題のだ。","label":"incorrect","error_type":"ungrammatical","note":"のだ cannot directly follow a noun like 問題."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-tagaru-0-ok","point_id":"n4-tagaru","prompt":0,"text":"弟はサッカーをしたがっています。","label":"correct","error_type":null}
+{"id":"L-n4-tagaru-0-bad","point_id":"n4-tagaru","prompt":0,"text":"私はサッカーをしたがっています。","label":"incorrect","error_type":"meaning","note":"たがる describes another person's wish; for yourself use したい."}
+{"id":"L-n4-tagaru-1-ok","point_id":"n4-tagaru","prompt":1,"text":"うちの子は猫を飼いたがっています。","label":"correct","error_type":null}
+{"id":"L-n4-tagaru-1-bad","point_id":"n4-tagaru","prompt":1,"text":"うちの子は猫を飼いたがっているです。","label":"incorrect","error_type":"register","note":"ている cannot be followed by plain です; use います."}
+{"id":"L-n4-tagaru-2-ok","point_id":"n4-tagaru","prompt":2,"text":"うちの猫は寒がっているようです。","label":"correct","error_type":null}
+{"id":"L-n4-tagaru-2-bad","point_id":"n4-tagaru","prompt":2,"text":"うちの猫は寒がるいるようです。","label":"incorrect","error_type":"ungrammatical","note":"寒がるいる is broken; should be 寒がっている."}

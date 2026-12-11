@@ -1,0 +1,6 @@
+{"id":"L-n2-koto-kara-0-ok","point_id":"n2-koto-kara","prompt":0,"text":"桜の木が多いことから、この通りは桜通りと呼ばれている。","label":"correct","error_type":null}
+{"id":"L-n2-koto-kara-0-bad","point_id":"n2-koto-kara","prompt":0,"text":"桜の木を多いことから、この通りは桜通りと呼ばれている。","label":"incorrect","error_type":"particle","note":"The subject of 多い takes が, not を."}
+{"id":"L-n2-koto-kara-1-ok","point_id":"n2-koto-kara","prompt":1,"text":"彼の靴がぬれていることから、雨の中を歩いたと思われる。","label":"correct","error_type":null}
+{"id":"L-n2-koto-kara-1-bad","point_id":"n2-koto-kara","prompt":1,"text":"彼の靴をぬれていることから、雨の中を歩いたと思われる。","label":"incorrect","error_type":"particle","note":"The subject of ぬれている is marked with が, not を."}
+{"id":"L-n2-koto-kara-2-ok","point_id":"n2-koto-kara","prompt":2,"text":"猫の形をしていることから、この島は猫島と呼ばれる。","label":"correct","error_type":null}
+{"id":"L-n2-koto-kara-2-bad","point_id":"n2-koto-kara","prompt":2,"text":"猫の形をしていることから、この島を猫島と呼ばれる。","label":"incorrect","error_type":"particle","note":"The subject of the passive 呼ばれる takes が or は, not を."}

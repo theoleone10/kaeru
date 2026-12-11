@@ -1,0 +1,6 @@
+{"id":"L-n4-temo-0-ok","point_id":"n4-temo","prompt":0,"text":"たとえ雨でも、私は行きます。","label":"correct","error_type":null}
+{"id":"L-n4-temo-0-bad","point_id":"n4-temo","prompt":0,"text":"たとえ雨ても、私は行きます。","label":"incorrect","error_type":"connection","note":"Nouns take でも; 雨ても is wrong."}
+{"id":"L-n4-temo-1-ok","point_id":"n4-temo","prompt":1,"text":"何を飲んでも、私は太りません。","label":"correct","error_type":null}
+{"id":"L-n4-temo-1-bad","point_id":"n4-temo","prompt":1,"text":"何が飲んでも、私は太りません。","label":"incorrect","error_type":"particle","note":"The object of 飲む is marked with を, not が."}
+{"id":"L-n4-temo-2-ok","point_id":"n4-temo","prompt":2,"text":"高くても、そのバッグがほしいです。","label":"correct","error_type":null}
+{"id":"L-n4-temo-2-bad","point_id":"n4-temo","prompt":2,"text":"高いでも、そのバッグがほしいです。","label":"incorrect","error_type":"connection","note":"い-adjectives take くても; 高いでも is wrong."}

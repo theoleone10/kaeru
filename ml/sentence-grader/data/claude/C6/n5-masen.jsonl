@@ -1,0 +1,6 @@
+{"text":"私は肉を食べません。","label":"correct","register":"polite","situation":"Telling a host you don't eat meat","model":"claude"}
+{"text":"あしたは学校へ行きません。","label":"correct","register":"polite","situation":"Telling a teacher you'll be absent tomorrow","model":"claude"}
+{"text":"父はたばこを吸いません。","label":"correct","register":"polite","situation":"Saying your father doesn't smoke","model":"claude"}
+{"text":"このバスは駅に止まりません。","label":"correct","register":"polite","situation":"Warning a tourist about a bus route","model":"claude"}
+{"text":"朝はテレビを見ません。","label":"correct","register":"polite","situation":"Describing your morning habits","model":"claude"}
+{"text":"いいえ、わかりません。","label":"correct","register":"polite","situation":"Answering that you don't understand a question","model":"claude"}

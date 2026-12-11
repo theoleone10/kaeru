@@ -1,0 +1,7 @@
+{"text": "どうかあなたの写真に撮らせてください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 撮る needs を, not に.", "source_text": "どうかあなたの写真を撮らせてください。", "model": "claude"}
+{"text": "どうかお前の写真を撮らせてください。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rude お前 clashes with a polite pleading request.", "source_text": "どうかあなたの写真を撮らせてください。", "model": "claude"}
+{"text": "どうかあなたの写真を撮らせていただきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "どうか needs a request; いただきます announces instead of asking.", "source_text": "どうかあなたの写真を撮らせてください。", "model": "claude"}
+{"text": "傷を見せさせてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "見せさせて means 'let me make someone show'; use 見せて.", "source_text": "傷を見せてください。", "model": "claude"}
+{"text": "痛いの傷を見せてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective modifies nouns directly: 痛い傷, not 痛いの傷.", "source_text": "傷を見せてください。", "model": "claude"}
+{"text": "時刻表に見せてください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Thing shown needs を, not に.", "source_text": "時刻表を見せてください。", "model": "claude"}
+{"text": "処方箋が見せてください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 見せる needs を, not が.", "source_text": "処方箋を見せてください。", "model": "claude"}

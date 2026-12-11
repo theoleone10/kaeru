@@ -1,0 +1,6 @@
+{"id":"L-n3-kakeru-0-ok","point_id":"n3-kakeru","prompt":0,"text":"机の上に飲みかけのコーヒーがある。","label":"correct","error_type":null}
+{"id":"L-n3-kakeru-0-bad","point_id":"n3-kakeru","prompt":0,"text":"机の上に飲みかけるのコーヒーがある。","label":"incorrect","error_type":"connection","note":"飲みかけの takes the noun directly; 飲みかけるの is wrong."}
+{"id":"L-n3-kakeru-1-ok","point_id":"n3-kakeru","prompt":1,"text":"その本は読みかけのままだ。","label":"correct","error_type":null}
+{"id":"L-n3-kakeru-1-bad","point_id":"n3-kakeru","prompt":1,"text":"その本は読みかけがままだ。","label":"incorrect","error_type":"particle","note":"Noun modifier before まま needs の, not が."}
+{"id":"L-n3-kakeru-2-ok","point_id":"n3-kakeru","prompt":2,"text":"授業中に眠りかけた。","label":"correct","error_type":null}
+{"id":"L-n3-kakeru-2-bad","point_id":"n3-kakeru","prompt":2,"text":"授業中を眠りかけた。","label":"incorrect","error_type":"particle","note":"Time of an event takes に, not を."}

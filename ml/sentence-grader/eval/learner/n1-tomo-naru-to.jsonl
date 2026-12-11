@@ -1,0 +1,6 @@
+{"id":"L-n1-tomo-naru-to-0-ok","point_id":"n1-tomo-naru-to","prompt":0,"text":"社長ともなると、休みの日はめったにない。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-naru-to-0-bad","point_id":"n1-tomo-naru-to","prompt":0,"text":"社長だともなると、休みの日はめったにない。","label":"incorrect","error_type":"connection","note":"Noun takes ともなると directly; だ cannot come between."}
+{"id":"L-n1-tomo-naru-to-1-ok","point_id":"n1-tomo-naru-to","prompt":1,"text":"八月ともなれば、この海岸は観光客でいっぱいだ。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-naru-to-1-bad","point_id":"n1-tomo-naru-to","prompt":1,"text":"八月ともなれば、この海岸は観光客をいっぱいだ。","label":"incorrect","error_type":"particle","note":"いっぱいだ needs で (full of), not を."}
+{"id":"L-n1-tomo-naru-to-2-ok","point_id":"n1-tomo-naru-to","prompt":2,"text":"高校三年ともなると、本気で勉強する。","label":"correct","error_type":null}
+{"id":"L-n1-tomo-naru-to-2-bad","point_id":"n1-tomo-naru-to","prompt":2,"text":"高校三年ともなると、本気を勉強する。","label":"incorrect","error_type":"particle","note":"勉強する takes 本気で (manner), not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-te-wa-ikemasen-0-ok","point_id":"n5-te-wa-ikemasen","prompt":0,"text":"ここで食べてはいけません。","label":"correct","error_type":null}
+{"id":"L-n5-te-wa-ikemasen-0-bad","point_id":"n5-te-wa-ikemasen","prompt":0,"text":"ここで食べってはいけません。","label":"incorrect","error_type":"connection","note":"る-verbs add て directly; 食べって has an extra っ."}
+{"id":"L-n5-te-wa-ikemasen-1-ok","point_id":"n5-te-wa-ikemasen","prompt":1,"text":"館内で写真を撮ってはいけません。","label":"correct","error_type":null}
+{"id":"L-n5-te-wa-ikemasen-1-bad","point_id":"n5-te-wa-ikemasen","prompt":1,"text":"館内で写真を撮ってはいけませんです。","label":"incorrect","error_type":"connection","note":"です cannot follow ません."}
+{"id":"L-n5-te-wa-ikemasen-2-ok","point_id":"n5-te-wa-ikemasen","prompt":2,"text":"授業中、ゲームをしてはいけません。","label":"correct","error_type":null}
+{"id":"L-n5-te-wa-ikemasen-2-bad","point_id":"n5-te-wa-ikemasen","prompt":2,"text":"授業中、ゲームにしてはいけません。","label":"incorrect","error_type":"particle","note":"The thing you play takes を, not に."}

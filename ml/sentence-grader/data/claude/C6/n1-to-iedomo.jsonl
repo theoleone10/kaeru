@@ -1,0 +1,6 @@
+{"text":"夏とはいえ寒いです。","label":"correct","register":"polite","situation":"Commenting on a cold summer day","model":"claude"}
+{"text":"安いとはいえ買わない。","label":"correct","register":"written","situation":"Refusing to buy something even though it is cheap","model":"claude"}
+{"text":"新人といえども、責任は同じだ。","label":"correct","register":"written","situation":"Saying new employees have the same responsibility","model":"claude"}
+{"text":"いかに忙しいといえども、食事は抜くべきではない。","label":"correct","register":"written","situation":"Advising not to skip meals however busy","model":"claude"}
+{"text":"冗談とはいえ、言い過ぎでした。","label":"correct","register":"polite","situation":"Apologizing for a joke that went too far","model":"claude"}
+{"text":"日曜日とはいえ、店は意外に空いていた。","label":"correct","register":"written","situation":"Noting a shop was empty despite Sunday","model":"claude"}

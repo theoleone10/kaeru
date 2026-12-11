@@ -1,0 +1,6 @@
+{"text":"兄は医者です。","label":"correct","register":"polite","situation":"Telling a classmate your brother's job","model":"claude"}
+{"text":"母は料理が上手だ。","label":"correct","register":"casual","situation":"Bragging to a friend about your mom","model":"claude"}
+{"text":"この映画はおもしろいよ。","label":"correct","register":"casual","situation":"Recommending a movie to a friend","model":"claude"}
+{"text":"私の部屋は二階です。","label":"correct","register":"polite","situation":"Showing a guest around your house","model":"claude"}
+{"text":"山田さんは毎朝走ります。","label":"correct","register":"polite","situation":"Talking about a coworker's habit","model":"claude"}
+{"text":"東京の夏はとても暑いです。","label":"correct","register":"polite","situation":"Describing the weather to a visitor","model":"claude"}

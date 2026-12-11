@@ -1,0 +1,5 @@
+{"text": "頭痛がさえなければいくのだが。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "さえ replaces が; 頭痛がさえ keeps the particle wrongly.", "source_text": "頭痛さえなければいくのだが。", "model": "claude"}
+{"text": "頭痛さえあればいくのだが。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Says having a headache is the only thing needed to go; nonsensical.", "source_text": "頭痛さえなければいくのだが。", "model": "claude"}
+{"text": "頭痛さえなければいきますのだが。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "のだ cannot follow polite ます; should be いくのだが.", "source_text": "頭痛さえなければいくのだが。", "model": "claude"}
+{"text": "彼女は私にちらっとさえ見なかった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "見る takes を for the person looked at, not に.", "source_text": "彼女は私をちらっとさえ見なかった。", "model": "claude"}
+{"text": "彼女は私をちらっとさえ見た。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Minimal-extreme ちらっとさえ needs a negative; affirmative makes no sense.", "source_text": "彼女は私をちらっとさえ見なかった。", "model": "claude"}

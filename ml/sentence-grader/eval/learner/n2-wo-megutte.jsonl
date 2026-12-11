@@ -1,0 +1,6 @@
+{"id":"L-n2-wo-megutte-0-ok","point_id":"n2-wo-megutte","prompt":0,"text":"兄弟が父の家をめぐって争っている。","label":"correct","error_type":null}
+{"id":"L-n2-wo-megutte-0-bad","point_id":"n2-wo-megutte","prompt":0,"text":"兄弟を父の家をめぐって争っている。","label":"incorrect","error_type":"particle","note":"The subject of 争っている must be marked with が; を cannot mark it."}
+{"id":"L-n2-wo-megutte-1-ok","point_id":"n2-wo-megutte","prompt":1,"text":"新しい税金をめぐって、激しい議論が続いている。","label":"correct","error_type":null}
+{"id":"L-n2-wo-megutte-1-bad","point_id":"n2-wo-megutte","prompt":1,"text":"新しい税金をめぐる、激しい議論が続いている。","label":"incorrect","error_type":"connection","note":"をめぐる is a noun modifier; before a comma, をめぐって is needed."}
+{"id":"L-n2-wo-megutte-2-ok","point_id":"n2-wo-megutte","prompt":2,"text":"いくつかの都市が五輪の開催をめぐって競った。","label":"correct","error_type":null}
+{"id":"L-n2-wo-megutte-2-bad","point_id":"n2-wo-megutte","prompt":2,"text":"いくつかの都市が五輪の開催をめぐって競いた。","label":"incorrect","error_type":"ungrammatical","note":"競う has the past 競った; 競いた is not a valid form."}

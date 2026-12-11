@@ -1,0 +1,6 @@
+{"text":"ピアノが弾けます。","label":"correct","register":"polite","situation":"Introducing your skills at a club","model":"claude"}
+{"text":"辛い物が食べられない。","label":"correct","register":"casual","situation":"Telling a friend about food you can't eat","model":"claude"}
+{"text":"妹はまだ自転車に乗れない。","label":"correct","register":"casual","situation":"Talking about your little sister","model":"claude"}
+{"text":"日曜日なら会えます。","label":"correct","register":"polite","situation":"Suggesting a day to meet","model":"claude"}
+{"text":"車の運転ができますか。","label":"correct","register":"polite","situation":"Asking a coworker if they can drive","model":"claude"}
+{"text":"明日、早く起きられる？","label":"correct","register":"casual","situation":"Checking if a friend can wake early","model":"claude"}

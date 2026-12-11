@@ -1,0 +1,6 @@
+{"text":"今日は昼ご飯抜きで働いた。","label":"correct","register":"casual","situation":"Complaining to a friend about a busy day","model":"claude"}
+{"text":"先生抜きでは何も決められない。","label":"correct","register":"casual","situation":"Club members waiting for their advisor","model":"claude"}
+{"text":"砂糖抜きのコーヒーが好きだ。","label":"correct","register":"casual","situation":"Telling a roommate how you take coffee","model":"claude"}
+{"text":"堅い話は抜きにして、楽しく飲もう。","label":"correct","register":"casual","situation":"Starting a party with coworkers","model":"claude"}
+{"text":"氷抜きでください。","label":"correct","register":"polite","situation":"Ordering a drink at a fast food shop","model":"claude"}
+{"text":"部長抜きで会議を始めましょう。","label":"correct","register":"polite","situation":"Starting a meeting while the manager is late","model":"claude"}

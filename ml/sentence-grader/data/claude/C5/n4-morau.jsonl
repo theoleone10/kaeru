@@ -1,0 +1,3 @@
+{"text": "私はその若者が荷物を運んでもらった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The giver of the favor takes に with もらう, not が.", "source_text": "私はその若者に荷物を運んでもらった。", "model": "claude"}
+{"text": "私はその若者を荷物を運んでもらった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Double を; the person doing the favor needs に.", "source_text": "私はその若者に荷物を運んでもらった。", "model": "claude"}
+{"text": "私はその若者に財布を盗んでもらった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "もらう implies a favor; theft needs the passive 盗まれた.", "source_text": "私はその若者に荷物を運んでもらった。", "model": "claude"}

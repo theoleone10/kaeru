@@ -1,0 +1,6 @@
+{"id":"L-n3-to-shitara-0-ok","point_id":"n3-to-shitara","prompt":0,"text":"どこにでも住めるとしたら、どこに住む？","label":"correct","error_type":null}
+{"id":"L-n3-to-shitara-0-bad","point_id":"n3-to-shitara","prompt":0,"text":"どこにでも住めるのとしたら、どこに住む？","label":"incorrect","error_type":"connection","note":"としたら attaches directly to the clause; no の."}
+{"id":"L-n3-to-shitara-1-ok","point_id":"n3-to-shitara","prompt":1,"text":"一週間休みがあるとしたら、何をする？","label":"correct","error_type":null}
+{"id":"L-n3-to-shitara-1-bad","point_id":"n3-to-shitara","prompt":1,"text":"一週間休みがあるとしたら、何がする？","label":"incorrect","error_type":"particle","note":"Object of する needs を, not が."}
+{"id":"L-n3-to-shitara-2-ok","point_id":"n3-to-shitara","prompt":2,"text":"その話が本当だとすれば、店は閉まるだろう。","label":"correct","error_type":null}
+{"id":"L-n3-to-shitara-2-bad","point_id":"n3-to-shitara","prompt":2,"text":"その話が本当だとすれば、店は閉まるだろです。","label":"incorrect","error_type":"ungrammatical","note":"だろ cannot be followed by です."}

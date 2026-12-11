@@ -1,0 +1,7 @@
+{"text": "いつでも都合のいいときに来てくれて構わないでください。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "構わないでください means 'leave me alone'; needs 構いません.", "source_text": "いつでも都合のいいときに来てくれてかまいません。", "model": "claude"}
+{"text": "いつでも都合のいいときに来てくれてかまいませんじゃん。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Polite かまいません mixed with slangy じゃん.", "source_text": "いつでも都合のいいときに来てくれてかまいません。", "model": "claude"}
+{"text": "いつでも都合がいいなときに来てくれてかまいません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いい is an い-adjective; いいな時 should be いい時.", "source_text": "いつでも都合のいいときに来てくれてかまいません。", "model": "claude"}
+{"text": "必ず九時に来てくれてかまいません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "必ず demands an obligation; てかまわない only gives permission.", "source_text": "いつでも都合のいいときに来てくれてかまいません。", "model": "claude"}
+{"text": "彼が何をしようと構わないので、絶対にやめてほしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Says you don't mind, then demands he stop; contradictory.", "source_text": "彼が何をしようと構わない。", "model": "claude"}
+{"text": "出世払いを構わないよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Noun + 構わない needs で: 出世払いで構わない.", "source_text": "出世払いで構わないよ。", "model": "claude"}
+{"text": "あなたが彼を言いつけたって私はちっともかまわない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "言いつける marks the person told with に, not を.", "source_text": "あなたが彼に言いつけたって私はちっともかまわない。", "model": "claude"}

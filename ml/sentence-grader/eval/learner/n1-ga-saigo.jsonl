@@ -1,0 +1,6 @@
+{"id":"L-n1-ga-saigo-0-ok","point_id":"n1-ga-saigo","prompt":0,"text":"姉は電話で話し出したが最後、何時間も終わらない。","label":"correct","error_type":null}
+{"id":"L-n1-ga-saigo-0-bad","point_id":"n1-ga-saigo","prompt":0,"text":"姉は電話で話し出すが最後、何時間も終わらない。","label":"incorrect","error_type":"connection","note":"が最後 attaches to the た-form, not the dictionary form."}
+{"id":"L-n1-ga-saigo-1-ok","point_id":"n1-ga-saigo","prompt":1,"text":"こたつに入ったら最後、出られない。","label":"correct","error_type":null}
+{"id":"L-n1-ga-saigo-1-bad","point_id":"n1-ga-saigo","prompt":1,"text":"こたつに入ったら最後、出られる。","label":"incorrect","error_type":"meaning","note":"ら最後 implies no way back; 出られる contradicts that."}
+{"id":"L-n1-ga-saigo-2-ok","point_id":"n1-ga-saigo","prompt":2,"text":"この電車を逃したが最後、朝まで次はない。","label":"correct","error_type":null}
+{"id":"L-n1-ga-saigo-2-bad","point_id":"n1-ga-saigo","prompt":2,"text":"この電車が逃したが最後、朝まで次はない。","label":"incorrect","error_type":"particle","note":"Object of 逃す takes を; が is wrong here."}

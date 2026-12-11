@@ -1,0 +1,6 @@
+{"text":"テニスができますか。","label":"correct","register":"polite","situation":"Asking a new coworker if they play tennis","model":"claude"}
+{"text":"姉は料理ができます。","label":"correct","register":"polite","situation":"Saying your older sister can cook","model":"claude"}
+{"text":"妹はピアノをひくことができます。","label":"correct","register":"polite","situation":"Telling a teacher your little sister plays piano","model":"claude"}
+{"text":"ここで写真をとることができますか。","label":"correct","register":"polite","situation":"Asking museum staff if photos are allowed","model":"claude"}
+{"text":"田中さんは中国語を読むことができます。","label":"correct","register":"polite","situation":"Describing a coworker's language skills","model":"claude"}
+{"text":"兄は速く走ることができる。","label":"correct","register":"written","situation":"Writing in a diary about your older brother","model":"claude"}

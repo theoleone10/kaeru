@@ -1,0 +1,6 @@
+{"text":"来てくれてありがとう。","label":"correct","register":"casual","situation":"Thanking a friend for coming to your party","model":"claude"}
+{"text":"晴れてよかったね。","label":"correct","register":"casual","situation":"Glad the weather is sunny on a picnic","model":"claude"}
+{"text":"待たせてごめんね。","label":"correct","register":"casual","situation":"Apologizing to a friend for keeping them waiting","model":"claude"}
+{"text":"この学校に入ってよかったです。","label":"correct","register":"polite","situation":"Saying you are glad you entered this school","model":"claude"}
+{"text":"本を貸してくださってありがとうございます。","label":"correct","register":"polite","situation":"Thanking a teacher for lending you a book","model":"claude"}
+{"text":"昨日は電話できなくてごめん。","label":"correct","register":"casual","situation":"Apologizing to a friend for not calling yesterday","model":"claude"}

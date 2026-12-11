@@ -1,0 +1,6 @@
+{"text":"今日は早く寝る。","label":"correct","register":"casual","situation":"Telling your roommate you'll go to bed early","model":"claude"}
+{"text":"明日、図書館に行く？","label":"correct","register":"casual","situation":"Asking a classmate about tomorrow's plans","model":"claude"}
+{"text":"夜は家で映画を見る。","label":"correct","register":"casual","situation":"Telling a friend your plan for tonight","model":"claude"}
+{"text":"毎朝、駅まで歩く。","label":"correct","register":"casual","situation":"Describing your morning routine to a friend","model":"claude"}
+{"text":"昼ごはん、何を食べる？","label":"correct","register":"casual","situation":"Asking a friend what they want for lunch","model":"claude"}
+{"text":"土曜日は部屋をそうじする。","label":"correct","register":"casual","situation":"Telling your sibling your Saturday chore","model":"claude"}

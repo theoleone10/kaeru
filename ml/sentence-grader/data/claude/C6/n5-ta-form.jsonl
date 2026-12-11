@@ -1,0 +1,6 @@
+{"text":"宿題、もう終わった？","label":"correct","register":"casual","situation":"Asking your little brother about his homework","model":"claude"}
+{"text":"昨日は雨が降った。","label":"correct","register":"casual","situation":"Mentioning yesterday's weather to a friend","model":"claude"}
+{"text":"駅まで歩いた。","label":"correct","register":"casual","situation":"Saying how you got to the station","model":"claude"}
+{"text":"新しいくつを買ったよ。","label":"correct","register":"casual","situation":"Showing a friend your new shoes","model":"claude"}
+{"text":"今朝はパンを食べなかった。","label":"correct","register":"casual","situation":"Saying you skipped breakfast this morning","model":"claude"}
+{"text":"夜、友だちと電話で話した。","label":"correct","register":"casual","situation":"Telling your sister what you did last night","model":"claude"}

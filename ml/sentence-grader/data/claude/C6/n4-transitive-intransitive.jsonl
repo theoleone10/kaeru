@@ -1,0 +1,6 @@
+{"text":"電気を消してください。","label":"correct","register":"polite","situation":"Asking someone to turn off the light","model":"claude"}
+{"text":"テレビが急に消えた。","label":"correct","register":"casual","situation":"Saying the TV suddenly went off by itself","model":"claude"}
+{"text":"店は十時に閉まります。","label":"correct","register":"polite","situation":"Telling a customer when the shop closes","model":"claude"}
+{"text":"コップを落としてしまった。","label":"correct","register":"casual","situation":"Saying you dropped a glass","model":"claude"}
+{"text":"弟がおもちゃを壊した。","label":"correct","register":"casual","situation":"Telling your mother your brother broke a toy","model":"claude"}
+{"text":"会議を三時に始めましょう。","label":"correct","register":"polite","situation":"Proposing a start time for a work meeting","model":"claude"}

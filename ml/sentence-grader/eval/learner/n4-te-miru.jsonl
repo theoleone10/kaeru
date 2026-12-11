@@ -1,0 +1,6 @@
+{"id":"L-n4-te-miru-0-ok","point_id":"n4-te-miru","prompt":0,"text":"ちょっと着てみてもいいですか。","label":"correct","error_type":null}
+{"id":"L-n4-te-miru-0-bad","point_id":"n4-te-miru","prompt":0,"text":"ちょっと着ってみてもいいですか。","label":"incorrect","error_type":"ungrammatical","note":"Wrong て-form of 着る: 着って should be 着て."}
+{"id":"L-n4-te-miru-1-ok","point_id":"n4-te-miru","prompt":1,"text":"いつか北海道の山に登ってみたいです。","label":"correct","error_type":null}
+{"id":"L-n4-te-miru-1-bad","point_id":"n4-te-miru","prompt":1,"text":"いつか北海道の山に登りてみたいです。","label":"incorrect","error_type":"ungrammatical","note":"登る て-form is 登って; 登りて is wrong."}
+{"id":"L-n4-te-miru-2-ok","point_id":"n4-te-miru","prompt":2,"text":"先週の土曜日、駅前のラーメン屋に行ってみました。","label":"correct","error_type":null}
+{"id":"L-n4-te-miru-2-bad","point_id":"n4-te-miru","prompt":2,"text":"先週の土曜日、駅前のラーメン屋を行ってみました。","label":"incorrect","error_type":"particle","note":"Destination of 行く is marked with に, not を."}

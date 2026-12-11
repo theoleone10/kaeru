@@ -1,0 +1,6 @@
+{"text":"ここで食べてもいい？","label":"correct","register":"casual","situation":"Asking a friend if eating here is OK","model":"claude"}
+{"text":"テレビを見てもいい？","label":"correct","register":"casual","situation":"A child asking a parent for TV time","model":"claude"}
+{"text":"明日、休んでもいいですか。","label":"correct","register":"polite","situation":"Asking your boss for a day off","model":"claude"}
+{"text":"テストは辞書を使ってもいいです。","label":"correct","register":"polite","situation":"A teacher explaining test rules","model":"claude"}
+{"text":"この傘、借りてもいいですか。","label":"correct","register":"polite","situation":"Asking an office coworker to borrow an umbrella","model":"claude"}
+{"text":"先にお風呂に入ってもいい？","label":"correct","register":"casual","situation":"Asking a family member about the bath","model":"claude"}

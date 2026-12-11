@@ -1,0 +1,6 @@
+{"text":"トイレがどこか教えてください。","label":"correct","register":"polite","situation":"Asking a shop clerk where the restroom is","model":"claude"}
+{"text":"誰が来るか知らない。","label":"correct","register":"casual","situation":"Saying you don't know who is coming","model":"claude"}
+{"text":"何を買ったか忘れた。","label":"correct","register":"casual","situation":"Forgetting what you bought at the store","model":"claude"}
+{"text":"バスが何時に来るかわかりますか。","label":"correct","register":"polite","situation":"Asking someone when the bus comes","model":"claude"}
+{"text":"どの電車に乗ればいいか教えてください。","label":"correct","register":"polite","situation":"Asking station staff which train to take","model":"claude"}
+{"text":"彼女の誕生日がいつか知っていますか。","label":"correct","register":"polite","situation":"Asking a friend when a classmate's birthday is","model":"claude"}

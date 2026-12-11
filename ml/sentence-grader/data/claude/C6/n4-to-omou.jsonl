@@ -1,0 +1,6 @@
+{"text":"明日は寒いと思う。","label":"correct","register":"casual","situation":"Guessing about tomorrow's weather with a friend","model":"claude"}
+{"text":"弟はもう寝たと思う。","label":"correct","register":"casual","situation":"Guessing your little brother is already asleep","model":"claude"}
+{"text":"このバスは遅れると思います。","label":"correct","register":"polite","situation":"Saying you think the bus will be late","model":"claude"}
+{"text":"あの人は留学生だと思う。","label":"correct","register":"casual","situation":"Guessing someone is an exchange student","model":"claude"}
+{"text":"この問題は簡単だと思います。","label":"correct","register":"polite","situation":"Giving your opinion on a test question","model":"claude"}
+{"text":"日本語の勉強は楽しいと思います。","label":"correct","register":"polite","situation":"Saying you find studying Japanese fun","model":"claude"}

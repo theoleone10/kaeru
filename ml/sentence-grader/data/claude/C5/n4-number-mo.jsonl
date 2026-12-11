@@ -1,0 +1,5 @@
+{"text": "家には食べるものが一つも残っている。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "一つも requires a negative verb; affirmative 残っている is wrong.", "source_text": "家には食べるものが何も残ってない。", "model": "claude"}
+{"text": "家には食べるものを一つも残ってない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 残る needs が, not を.", "source_text": "家には食べるものが何も残ってない。", "model": "claude"}
+{"text": "家には食べるものが一つも残らないでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Negative polite past is 残りませんでした, not 残らないでした.", "source_text": "家には食べるものが何も残ってない。", "model": "claude"}
+{"text": "この村は地図に一回も載ってるんだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "一回も needs a negative; affirmative 載ってる contradicts it.", "source_text": "地図にも載ってないんだ。", "model": "claude"}
+{"text": "この村は地図で一回も載ってないんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "載る takes に for where something appears, not で.", "source_text": "地図にも載ってないんだ。", "model": "claude"}

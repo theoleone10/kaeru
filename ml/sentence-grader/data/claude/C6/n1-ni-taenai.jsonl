@@ -1,0 +1,6 @@
+{"text":"その番組は見るに堪えない内容だった。","label":"correct","register":"written","situation":"Criticising a cruel TV programme","model":"claude"}
+{"text":"読むに堪えない文章だ。","label":"correct","register":"written","situation":"Reacting to a badly written online article","model":"claude"}
+{"text":"隣の夫婦げんかは聞くに堪えない。","label":"correct","register":"written","situation":"Complaining about neighbours' loud arguments","model":"claude"}
+{"text":"先生のご恩には感謝に堪えません。","label":"correct","register":"polite","situation":"Thanking a former teacher in a formal letter","model":"claude"}
+{"text":"合格の知らせを受け、喜びに堪えません。","label":"correct","register":"polite","situation":"Formal speech after hearing you passed an exam","model":"claude"}
+{"text":"大人の鑑賞に堪える映画だ。","label":"correct","register":"written","situation":"Reviewing an animated film that adults can enjoy","model":"claude"}

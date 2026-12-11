@@ -1,0 +1,6 @@
+{"text":"母と話した。","label":"correct","register":"casual","situation":"Telling a friend you talked with your mom","model":"claude"}
+{"text":"誰と行くの？","label":"correct","register":"casual","situation":"Asking a friend who they are going with","model":"claude"}
+{"text":"昨日、弟とけんかした。","label":"correct","register":"casual","situation":"Complaining to a friend about your brother","model":"claude"}
+{"text":"姉と買い物に行きました。","label":"correct","register":"polite","situation":"Telling a teacher about your weekend","model":"claude"}
+{"text":"週末、家族と旅行しました。","label":"correct","register":"polite","situation":"Telling a coworker about a family trip","model":"claude"}
+{"text":"同じクラスの人と昼ご飯を食べます。","label":"correct","register":"polite","situation":"Describing your lunch habits at school","model":"claude"}

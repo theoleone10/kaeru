@@ -1,0 +1,6 @@
+{"id":"L-n1-to-bakari-ni-0-ok","point_id":"n1-to-bakari-ni","prompt":0,"text":"犬は早く行こうとばかりに、リードをくわえてきた。","label":"correct","error_type":null}
+{"id":"L-n1-to-bakari-ni-0-bad","point_id":"n1-to-bakari-ni","prompt":0,"text":"犬は早く行こうだとばかりに、リードをくわえてきた。","label":"incorrect","error_type":"connection","note":"とばかりに attaches directly to the quoted form, without だ."}
+{"id":"L-n1-to-bakari-ni-1-ok","point_id":"n1-to-bakari-ni","prompt":1,"text":"部長は遅いぞとばかりに、腕時計を見た。","label":"correct","error_type":null}
+{"id":"L-n1-to-bakari-ni-1-bad","point_id":"n1-to-bakari-ni","prompt":1,"text":"部長は遅いぞとばかりに、腕時計が見た。","label":"incorrect","error_type":"particle","note":"Object of 見る takes を; が is wrong here."}
+{"id":"L-n1-to-bakari-ni-2-ok","point_id":"n1-to-bakari-ni","prompt":2,"text":"選手はここぞとばかりに攻め込んだ。","label":"correct","error_type":null}
+{"id":"L-n1-to-bakari-ni-2-bad","point_id":"n1-to-bakari-ni","prompt":2,"text":"選手はここぞとばかりに攻め込みた。","label":"incorrect","error_type":"ungrammatical","note":"攻め込む past tense is 攻め込んだ; 攻め込みた is broken."}

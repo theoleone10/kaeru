@@ -1,0 +1,6 @@
+{"text": "彼がこそその仕事にうってつけの人物だ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "こそ replaces が; 彼がこそ is wrong, should be 彼こそ.", "source_text": "彼こそその仕事にうってつけの人物だ。", "model": "claude"}
+{"text": "彼こそその仕事をうってつけの人物だ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "うってつけ takes に for what someone suits, not を.", "source_text": "彼こそその仕事にうってつけの人物だ。", "model": "claude"}
+{"text": "あなたがたこそわたしが言ったの証人です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Needs 言ったこと before の証人; 言ったの証人 is broken.", "source_text": "あなたがたこそわたしが言ったことの証人です。", "model": "claude"}
+{"text": "実力不足が感じる時こそ、地道な努力を続けることが大切だ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "感じる is transitive; 実力不足を感じる, not が.", "source_text": "実力不足を感じる時こそ、地道な努力を続けることが大切だ。", "model": "claude"}
+{"text": "今年をこそボストンへ行きたい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Keeps を before こそ; should be 今年こそ.", "source_text": "ボストンへようこそ。", "model": "claude"}
+{"text": "このサイトは子供こそ使えるほど簡単です。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Means 'even a child'; needs でさえ or でも, not こそ.", "source_text": "タトエバ・プロジェクトのサイトへようこそ。", "model": "claude"}

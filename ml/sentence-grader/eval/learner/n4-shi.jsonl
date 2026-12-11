@@ -1,0 +1,6 @@
+{"id":"L-n4-shi-0-ok","point_id":"n4-shi","prompt":0,"text":"駅に近いし、静かだし、この部屋が好きです。","label":"correct","error_type":null}
+{"id":"L-n4-shi-0-bad","point_id":"n4-shi","prompt":0,"text":"駅を近いし、静かだし、この部屋が好きです。","label":"incorrect","error_type":"particle","note":"近い takes に (駅に近い), not を."}
+{"id":"L-n4-shi-1-ok","point_id":"n4-shi","prompt":1,"text":"彼は親切だし、頭もいいです。","label":"correct","error_type":null}
+{"id":"L-n4-shi-1-bad","point_id":"n4-shi","prompt":1,"text":"彼は親切し、頭もいいです。","label":"incorrect","error_type":"connection","note":"na-adjective needs だし: 親切だし."}
+{"id":"L-n4-shi-2-ok","point_id":"n4-shi","prompt":2,"text":"雨だし、寒いし、今日は家にいます。","label":"correct","error_type":null}
+{"id":"L-n4-shi-2-bad","point_id":"n4-shi","prompt":2,"text":"雨だし、寒いし、今日は家にいるます。","label":"incorrect","error_type":"ungrammatical","note":"いるます is a broken conjugation; should be います."}

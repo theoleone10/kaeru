@@ -1,0 +1,6 @@
+{"id":"L-n5-to-with-0-ok","point_id":"n5-to-with","prompt":0,"text":"友だちとアニメを見ました。","label":"correct","error_type":null}
+{"id":"L-n5-to-with-0-bad","point_id":"n5-to-with","prompt":0,"text":"友だちとアニメと見ました。","label":"incorrect","error_type":"ungrammatical","note":"Extra と after the object; the object needs を."}
+{"id":"L-n5-to-with-1-ok","point_id":"n5-to-with","prompt":1,"text":"家族と旅行します。","label":"correct","error_type":null}
+{"id":"L-n5-to-with-1-bad","point_id":"n5-to-with","prompt":1,"text":"家族とで旅行します。","label":"incorrect","error_type":"ungrammatical","note":"とで is not valid after the companion."}
+{"id":"L-n5-to-with-2-ok","point_id":"n5-to-with","prompt":2,"text":"毎週、姉と電話します。","label":"correct","error_type":null}
+{"id":"L-n5-to-with-2-bad","point_id":"n5-to-with","prompt":2,"text":"毎週、姉と電話するます。","label":"incorrect","error_type":"ungrammatical","note":"ます attaches to the stem 電話し, not 電話する."}

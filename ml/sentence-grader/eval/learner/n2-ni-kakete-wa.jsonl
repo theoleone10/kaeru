@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-kakete-wa-0-ok","point_id":"n2-ni-kakete-wa","prompt":0,"text":"歌にかけては、クラスで友達が一番だ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kakete-wa-0-bad","point_id":"n2-ni-kakete-wa","prompt":0,"text":"歌にかけては、クラスで友達が一番下手だ。","label":"incorrect","error_type":"meaning","note":"にかけては praises ability; it cannot introduce a negative evaluation."}
+{"id":"L-n2-ni-kakete-wa-1-ok","point_id":"n2-ni-kakete-wa","prompt":1,"text":"人の名前を覚えるのにかけては、自信がある。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kakete-wa-1-bad","point_id":"n2-ni-kakete-wa","prompt":1,"text":"人の名前を覚えるのにかけては、自信にある。","label":"incorrect","error_type":"particle","note":"自信がある, not 自信にある."}
+{"id":"L-n2-ni-kakete-wa-2-ok","point_id":"n2-ni-kakete-wa","prompt":2,"text":"釣りにかけては、祖父は名人だ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kakete-wa-2-bad","point_id":"n2-ni-kakete-wa","prompt":2,"text":"釣りにかけては、祖父は名人だです。","label":"incorrect","error_type":"register","note":"名人だです stacks plain だ with です."}

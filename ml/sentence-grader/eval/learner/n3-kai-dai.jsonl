@@ -1,0 +1,6 @@
+{"id":"L-n3-kai-dai-0-ok","point_id":"n3-kai-dai","prompt":0,"text":"学校は楽しいかい？","label":"correct","error_type":null}
+{"id":"L-n3-kai-dai-0-bad","point_id":"n3-kai-dai","prompt":0,"text":"学校は楽しいだい？","label":"incorrect","error_type":"lookalike","note":"Yes/no questions use かい; だい is for question words."}
+{"id":"L-n3-kai-dai-1-ok","point_id":"n3-kai-dai","prompt":1,"text":"どこへ行くんだい？","label":"correct","error_type":null}
+{"id":"L-n3-kai-dai-1-bad","point_id":"n3-kai-dai","prompt":1,"text":"どこへ行きますだい？","label":"incorrect","error_type":"connection","note":"だい attaches to plain form, not ます form."}
+{"id":"L-n3-kai-dai-2-ok","point_id":"n3-kai-dai","prompt":2,"text":"どうしたんだい？","label":"correct","error_type":null}
+{"id":"L-n3-kai-dai-2-bad","point_id":"n3-kai-dai","prompt":2,"text":"どうしたんですだい？","label":"incorrect","error_type":"register","note":"ですだい mixes polite です with casual だい."}

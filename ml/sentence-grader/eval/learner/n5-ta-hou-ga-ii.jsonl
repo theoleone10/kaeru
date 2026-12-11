@@ -1,0 +1,6 @@
+{"id":"L-n5-ta-hou-ga-ii-0-ok","point_id":"n5-ta-hou-ga-ii","prompt":0,"text":"薬を飲んで、休んだほうがいいですよ。","label":"correct","error_type":null}
+{"id":"L-n5-ta-hou-ga-ii-0-bad","point_id":"n5-ta-hou-ga-ii","prompt":0,"text":"薬を飲んで、休んだほうがいいだよ。","label":"incorrect","error_type":"register","note":"いい takes no だ; this also mixes polite and plain."}
+{"id":"L-n5-ta-hou-ga-ii-1-ok","point_id":"n5-ta-hou-ga-ii","prompt":1,"text":"傘を持ったほうがいいですよ。","label":"correct","error_type":null}
+{"id":"L-n5-ta-hou-ga-ii-1-bad","point_id":"n5-ta-hou-ga-ii","prompt":1,"text":"傘を持つたほうがいいですよ。","label":"incorrect","error_type":"ungrammatical","note":"ほうがいい follows the past form 持った, not 持つた."}
+{"id":"L-n5-ta-hou-ga-ii-2-ok","point_id":"n5-ta-hou-ga-ii","prompt":2,"text":"あまり頑張らないほうがいいです。","label":"correct","error_type":null}
+{"id":"L-n5-ta-hou-ga-ii-2-bad","point_id":"n5-ta-hou-ga-ii","prompt":2,"text":"あまり頑張らなかったほうがいいです。","label":"incorrect","error_type":"connection","note":"Advice not to do uses ないほうがいい, not the past negative."}

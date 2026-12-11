@@ -1,0 +1,6 @@
+{"id":"L-n3-zurai-0-ok","point_id":"n3-zurai","prompt":0,"text":"このペンは書きづらい。","label":"correct","error_type":null}
+{"id":"L-n3-zurai-0-bad","point_id":"n3-zurai","prompt":0,"text":"このペンは書くづらい。","label":"incorrect","error_type":"connection","note":"づらい attaches to the verb stem 書き, not 書く."}
+{"id":"L-n3-zurai-1-ok","point_id":"n3-zurai","prompt":1,"text":"先生に個人的なことは聞きづらい。","label":"correct","error_type":null}
+{"id":"L-n3-zurai-1-bad","point_id":"n3-zurai","prompt":1,"text":"先生を個人的なことは聞きづらい。","label":"incorrect","error_type":"particle","note":"Person asked takes に, not を."}
+{"id":"L-n3-zurai-2-ok","point_id":"n3-zurai","prompt":2,"text":"足が痛くて、歩きづらい。","label":"correct","error_type":null}
+{"id":"L-n3-zurai-2-bad","point_id":"n3-zurai","prompt":2,"text":"足が痛いて、歩きづらい。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective 痛い needs て-form 痛くて."}

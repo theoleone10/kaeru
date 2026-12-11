@@ -1,0 +1,6 @@
+{"id":"L-n2-wo-komete-0-ok","point_id":"n2-wo-komete","prompt":0,"text":"母に愛を込めて、晩ご飯を作りました。","label":"correct","error_type":null}
+{"id":"L-n2-wo-komete-0-bad","point_id":"n2-wo-komete","prompt":0,"text":"母を愛を込めて、晩ご飯を作りました。","label":"incorrect","error_type":"particle","note":"The recipient of 作る is marked に, not を."}
+{"id":"L-n2-wo-komete-1-ok","point_id":"n2-wo-komete","prompt":1,"text":"卒業式で、生徒たちは心を込めて歌った。","label":"correct","error_type":null}
+{"id":"L-n2-wo-komete-1-bad","point_id":"n2-wo-komete","prompt":1,"text":"卒業式で、生徒たちは心を込めて歌いた。","label":"incorrect","error_type":"ungrammatical","note":"歌いた is a broken past form of 歌う."}
+{"id":"L-n2-wo-komete-2-ok","point_id":"n2-wo-komete","prompt":2,"text":"感謝をこめて、先生にプレゼントを作った。","label":"correct","error_type":null}
+{"id":"L-n2-wo-komete-2-bad","point_id":"n2-wo-komete","prompt":2,"text":"毛糸をこめて、先生にプレゼントを作った。","label":"incorrect","error_type":"meaning","note":"をこめて needs a feeling; materials take で."}

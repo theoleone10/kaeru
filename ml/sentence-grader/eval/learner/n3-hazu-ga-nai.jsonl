@@ -1,0 +1,6 @@
+{"id":"L-n3-hazu-ga-nai-0-ok","point_id":"n3-hazu-ga-nai","prompt":0,"text":"彼は慎重だから、会議を忘れるはずがない。","label":"correct","error_type":null}
+{"id":"L-n3-hazu-ga-nai-0-bad","point_id":"n3-hazu-ga-nai","prompt":0,"text":"彼は慎重だから、会議が忘れるはずがない。","label":"incorrect","error_type":"particle","note":"忘れる takes を for its object, not が."}
+{"id":"L-n3-hazu-ga-nai-1-ok","point_id":"n3-hazu-ga-nai","prompt":1,"text":"安い時計が本物の金のはずがない。","label":"correct","error_type":null}
+{"id":"L-n3-hazu-ga-nai-1-bad","point_id":"n3-hazu-ga-nai","prompt":1,"text":"安い時計が本物の金はずがない。","label":"incorrect","error_type":"connection","note":"Noun before はず needs の: 金のはず."}
+{"id":"L-n3-hazu-ga-nai-2-ok","point_id":"n3-hazu-ga-nai","prompt":2,"text":"土曜日に店が閉まっているはずがない。","label":"correct","error_type":null}
+{"id":"L-n3-hazu-ga-nai-2-bad","point_id":"n3-hazu-ga-nai","prompt":2,"text":"土曜日に店が閉まっているはずがないでした。","label":"incorrect","error_type":"ungrammatical","note":"ないでした is not valid; plain ない cannot take でした."}

@@ -1,0 +1,6 @@
+{"text":"いつもどおりでいいよ。","label":"correct","register":"casual","situation":"Telling a friend to just act as usual","model":"claude"}
+{"text":"予定どおりに着きました。","label":"correct","register":"polite","situation":"Reporting to your boss that you arrived on time","model":"claude"}
+{"text":"言われたとおりにやってみた。","label":"correct","register":"casual","situation":"Saying you followed a friend's advice","model":"claude"}
+{"text":"地図のとおりに行けば大丈夫だよ。","label":"correct","register":"casual","situation":"Giving a friend directions to your house","model":"claude"}
+{"text":"天気予報のとおり、雪が降りました。","label":"correct","register":"polite","situation":"Commenting on the snow to a neighbour","model":"claude"}
+{"text":"母に教わったとおりにカレーを作りました。","label":"correct","register":"polite","situation":"Explaining how you made dinner","model":"claude"}

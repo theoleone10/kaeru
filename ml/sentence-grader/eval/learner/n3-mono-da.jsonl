@@ -1,0 +1,6 @@
+{"id":"L-n3-mono-da-0-ok","point_id":"n3-mono-da","prompt":0,"text":"学生の頃は、よく夜まで遊んだものだ。","label":"correct","error_type":null}
+{"id":"L-n3-mono-da-0-bad","point_id":"n3-mono-da","prompt":0,"text":"学生の頃は、よく夜まで遊ぶたものだ。","label":"incorrect","error_type":"ungrammatical","note":"遊ぶた is a broken past form; should be 遊んだ."}
+{"id":"L-n3-mono-da-1-ok","point_id":"n3-mono-da","prompt":1,"text":"初めて会う人には、あいさつをするものだ。","label":"correct","error_type":null}
+{"id":"L-n3-mono-da-1-bad","point_id":"n3-mono-da","prompt":1,"text":"初めて会う人には、あいさつがするものだ。","label":"incorrect","error_type":"particle","note":"Object of する here needs を, not が."}
+{"id":"L-n3-mono-da-2-ok","point_id":"n3-mono-da","prompt":2,"text":"子どもが育つのは早いものだ。","label":"correct","error_type":null}
+{"id":"L-n3-mono-da-2-bad","point_id":"n3-mono-da","prompt":2,"text":"子どもが育つのは早いなものだ。","label":"incorrect","error_type":"connection","note":"い-adjective cannot take な before もの."}

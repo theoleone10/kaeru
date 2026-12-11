@@ -1,0 +1,6 @@
+{"id":"L-n4-ga-suru-0-ok","point_id":"n4-ga-suru","prompt":0,"text":"台所からカレーのにおいがします。","label":"correct","error_type":null}
+{"id":"L-n4-ga-suru-0-bad","point_id":"n4-ga-suru","prompt":0,"text":"台所からカレーのにおいがするです。","label":"incorrect","error_type":"connection","note":"Plain するです is wrong; polite form is します."}
+{"id":"L-n4-ga-suru-1-ok","point_id":"n4-ga-suru","prompt":1,"text":"さっき、外で変な声がしました。","label":"correct","error_type":null}
+{"id":"L-n4-ga-suru-1-bad","point_id":"n4-ga-suru","prompt":1,"text":"さっき、外で変な声がしたました。","label":"incorrect","error_type":"ungrammatical","note":"したました is a broken conjugation; should be しました."}
+{"id":"L-n4-ga-suru-2-ok","point_id":"n4-ga-suru","prompt":2,"text":"今日は、いいことがある気がします。","label":"correct","error_type":null}
+{"id":"L-n4-ga-suru-2-bad","point_id":"n4-ga-suru","prompt":2,"text":"今日は、いいことがあるな気がします。","label":"incorrect","error_type":"connection","note":"気がする follows the plain verb directly, with no な."}

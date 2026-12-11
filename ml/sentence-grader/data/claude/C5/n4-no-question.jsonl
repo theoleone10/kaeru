@@ -1,0 +1,7 @@
+{"text": "恐れ入りますが、この辺で茶色い財布を見なかったの？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Formal 恐れ入りますが clashes with casual question の？.", "source_text": "この辺で茶色い財布を見ませんでしたか。", "model": "claude"}
+{"text": "恐縮ですが、あの花は何なの？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Formal 恐縮ですが clashes with casual 何なの？.", "source_text": "あの花は何ですか。", "model": "claude"}
+{"text": "この辺で茶色い財布が見なかったの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 見る needs を, not が.", "source_text": "この辺で茶色い財布を見ませんでしたか。", "model": "claude"}
+{"text": "彼の両親はその婚約を賛成なの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "賛成 takes に for what is supported, not を.", "source_text": "彼の両親はその婚約に賛成だ。", "model": "claude"}
+{"text": "バラやユリなどの花が買ったの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Thing bought is the object and needs を, not が.", "source_text": "私はバラやユリなどの花を買った。", "model": "claude"}
+{"text": "この辺で茶色いな財布を見なかったの？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective modifies a noun directly; 茶色いな is wrong.", "source_text": "この辺で茶色い財布を見ませんでしたか。", "model": "claude"}
+{"text": "お父さん、毎日とてもの忙しいの？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "とても is an adverb; とてもの before an adjective is wrong.", "source_text": "私の父は毎日とても忙しい。", "model": "claude"}

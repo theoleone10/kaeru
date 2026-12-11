@@ -1,0 +1,6 @@
+{"id":"L-n2-nai-koto-ni-wa-0-ok","point_id":"n2-nai-koto-ni-wa","prompt":0,"text":"着てみないことには、サイズが合うかわからない。","label":"correct","error_type":null}
+{"id":"L-n2-nai-koto-ni-wa-0-bad","point_id":"n2-nai-koto-ni-wa","prompt":0,"text":"着てみないことには、サイズが合うかわかる。","label":"incorrect","error_type":"meaning","note":"ないことには must be followed by a negative or impossible statement."}
+{"id":"L-n2-nai-koto-ni-wa-1-ok","point_id":"n2-nai-koto-ni-wa","prompt":1,"text":"主催者が来ないことには、パーティーは始まらない。","label":"correct","error_type":null}
+{"id":"L-n2-nai-koto-ni-wa-1-bad","point_id":"n2-nai-koto-ni-wa","prompt":1,"text":"主催者を来ないことには、パーティーは始まらない。","label":"incorrect","error_type":"particle","note":"The subject of 来る is marked with が, not を."}
+{"id":"L-n2-nai-koto-ni-wa-2-ok","point_id":"n2-nai-koto-ni-wa","prompt":2,"text":"お金を貯めないことには、海外旅行はできない。","label":"correct","error_type":null}
+{"id":"L-n2-nai-koto-ni-wa-2-bad","point_id":"n2-nai-koto-ni-wa","prompt":2,"text":"お金を貯めるないことには、海外旅行はできない。","label":"incorrect","error_type":"connection","note":"ないことには attaches to the ない-form (貯めない), not 貯めるない."}

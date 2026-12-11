@@ -1,0 +1,6 @@
+{"text":"今日は学校に行かない。","label":"correct","register":"casual","situation":"Telling a sibling you're skipping school today","model":"claude"}
+{"text":"私は肉を食べない。","label":"correct","register":"casual","situation":"Telling a friend you don't eat meat","model":"claude"}
+{"text":"昨日はテレビを見なかった。","label":"correct","register":"casual","situation":"Telling a friend you missed last night's show","model":"claude"}
+{"text":"雨だから、出かけない。","label":"correct","register":"casual","situation":"Telling family you're staying in because of rain","model":"claude"}
+{"text":"今夜はおふろに入らない。","label":"correct","register":"casual","situation":"Telling family you'll skip your bath tonight","model":"claude"}
+{"text":"週末は誰にも会わなかった。","label":"correct","register":"casual","situation":"Telling a friend you had a quiet weekend","model":"claude"}

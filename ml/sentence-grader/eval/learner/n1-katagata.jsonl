@@ -1,0 +1,6 @@
+{"id":"L-n1-katagata-0-ok","point_id":"n1-katagata","prompt":0,"text":"ご挨拶かたがた、取引先を訪問しました。","label":"correct","error_type":null}
+{"id":"L-n1-katagata-0-bad","point_id":"n1-katagata","prompt":0,"text":"ご挨拶するかたがた、取引先を訪問しました。","label":"incorrect","error_type":"connection","note":"かたがた attaches directly to a noun, not to a verb."}
+{"id":"L-n1-katagata-1-ok","point_id":"n1-katagata","prompt":1,"text":"ご報告かたがた、お礼を申し上げます。","label":"correct","error_type":null}
+{"id":"L-n1-katagata-1-bad","point_id":"n1-katagata","prompt":1,"text":"ご報告かたがた、お礼が申し上げます。","label":"incorrect","error_type":"particle","note":"Object of 申し上げる takes を; が is wrong here."}
+{"id":"L-n1-katagata-2-ok","point_id":"n1-katagata","prompt":2,"text":"同僚のお見舞いかたがた、病院に立ち寄った。","label":"correct","error_type":null}
+{"id":"L-n1-katagata-2-bad","point_id":"n1-katagata","prompt":2,"text":"同僚をお見舞うかたがた、病院に立ち寄った。","label":"incorrect","error_type":"connection","note":"かたがた attaches to a noun like お見舞い, not a verb."}

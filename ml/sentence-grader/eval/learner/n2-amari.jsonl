@@ -1,0 +1,6 @@
+{"id":"L-n2-amari-0-ok","point_id":"n2-amari","prompt":0,"text":"うれしさのあまり、飛び跳ねた。","label":"correct","error_type":null}
+{"id":"L-n2-amari-0-bad","point_id":"n2-amari","prompt":0,"text":"うれしさのあまり、飛び跳ねるた。","label":"incorrect","error_type":"ungrammatical","note":"飛び跳ねるた is a broken past form."}
+{"id":"L-n2-amari-1-ok","point_id":"n2-amari","prompt":1,"text":"心配のあまり、何も食べられなかった。","label":"correct","error_type":null}
+{"id":"L-n2-amari-1-bad","point_id":"n2-amari","prompt":1,"text":"心配あまり、何も食べられなかった。","label":"incorrect","error_type":"connection","note":"Noun needs の before あまり."}
+{"id":"L-n2-amari-2-ok","point_id":"n2-amari","prompt":2,"text":"驚きのあまり、カップを落とした。","label":"correct","error_type":null}
+{"id":"L-n2-amari-2-bad","point_id":"n2-amari","prompt":2,"text":"驚きのあまり、カップが落とした。","label":"incorrect","error_type":"particle","note":"落とす is transitive; object takes を."}

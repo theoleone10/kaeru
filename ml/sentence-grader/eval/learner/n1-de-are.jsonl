@@ -1,0 +1,6 @@
+{"id":"L-n1-de-are-0-ok","point_id":"n1-de-are","prompt":0,"text":"お客様が誰であれ、丁寧に接するべきだ。","label":"correct","error_type":null}
+{"id":"L-n1-de-are-0-bad","point_id":"n1-de-are","prompt":0,"text":"お客様が誰だであれ、丁寧に接するべきだ。","label":"incorrect","error_type":"connection","note":"であれ attaches directly to a question word or noun, without だ."}
+{"id":"L-n1-de-are-1-ok","point_id":"n1-de-are","prompt":1,"text":"平日であれ週末であれ、その店はいつも混んでいる。","label":"correct","error_type":null}
+{"id":"L-n1-de-are-1-bad","point_id":"n1-de-are","prompt":1,"text":"平日であれ週末であれ、その店をいつも混んでいる。","label":"incorrect","error_type":"particle","note":"混む is intransitive; the subject takes は, not を."}
+{"id":"L-n1-de-are-2-ok","point_id":"n1-de-are","prompt":2,"text":"勝者が誰であれ、いい試合になるだろう。","label":"correct","error_type":null}
+{"id":"L-n1-de-are-2-bad","point_id":"n1-de-are","prompt":2,"text":"勝者が勝つであれ、いい試合になるだろう。","label":"incorrect","error_type":"connection","note":"であれ attaches to a noun or question word, not directly to a verb."}

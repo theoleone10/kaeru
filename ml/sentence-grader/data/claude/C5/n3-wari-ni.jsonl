@@ -1,0 +1,5 @@
+{"text": "石炭を石油のわりに使いました。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Confuses わりに with かわりに; substitution needs 石油の代わりに.", "source_text": "石炭を石油の代わりに使いました。", "model": "claude"}
+{"text": "我が家ではバターのわりにマーガリンを使うんです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Confuses わりに with かわりに; replacing butter needs バターのかわりに.", "source_text": "我が家ではバターのかわりにマーガリンを使うんです。", "model": "claude"}
+{"text": "このマーガリンは安いわりに、味もあまりよくないんです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "わりに needs a result against expectation; cheap and not tasty is expected.", "source_text": "我が家ではバターのかわりにマーガリンを使うんです。", "model": "claude"}
+{"text": "このマーガリンは値段のわりに、おいしいでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past polite of おいしい is おいしかったです, not おいしいでした.", "source_text": "我が家ではバターのかわりにマーガリンを使うんです。", "model": "claude"}
+{"text": "休暇が短いわりに、あまり休めなかった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Short holiday and little rest is expected, so わりに doesn't fit.", "source_text": "休暇も終わりに近付いた。", "model": "claude"}

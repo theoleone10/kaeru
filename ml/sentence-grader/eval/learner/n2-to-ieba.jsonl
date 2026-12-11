@@ -1,0 +1,6 @@
+{"id":"L-n2-to-ieba-0-ok","point_id":"n2-to-ieba","prompt":0,"text":"夏といえば、やっぱりかき氷です。","label":"correct","error_type":null}
+{"id":"L-n2-to-ieba-0-bad","point_id":"n2-to-ieba","prompt":0,"text":"夏といえば、やっぱりかき氷だです。","label":"incorrect","error_type":"register","note":"だです stacks plain だ with です."}
+{"id":"L-n2-to-ieba-1-ok","point_id":"n2-to-ieba","prompt":1,"text":"京都といえば、去年お寺に行ったよ。","label":"correct","error_type":null}
+{"id":"L-n2-to-ieba-1-bad","point_id":"n2-to-ieba","prompt":1,"text":"京都といえば、去年お寺を行ったよ。","label":"incorrect","error_type":"particle","note":"Destination of 行く takes に or へ, not を."}
+{"id":"L-n2-to-ieba-2-ok","point_id":"n2-to-ieba","prompt":2,"text":"北海道というと、みんなまず雪を思い浮かべる。","label":"correct","error_type":null}
+{"id":"L-n2-to-ieba-2-bad","point_id":"n2-to-ieba","prompt":2,"text":"北海道というと、みんなまず雪を思い浮かべるない。","label":"incorrect","error_type":"ungrammatical","note":"思い浮かべるない is a broken negative."}

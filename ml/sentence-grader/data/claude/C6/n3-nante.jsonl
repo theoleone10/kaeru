@@ -1,0 +1,6 @@
+{"text":"野菜なんて嫌いだ。","label":"correct","register":"casual","situation":"A child refusing vegetables at dinner","model":"claude"}
+{"text":"四月に雪なんて、信じられない！","label":"correct","register":"casual","situation":"Reacting to snow in spring","model":"claude"}
+{"text":"テストなんて、なければいいのに。","label":"correct","register":"casual","situation":"Complaining about exams to a classmate","model":"claude"}
+{"text":"僕なんて、全然だめだよ。","label":"correct","register":"casual","situation":"Modestly answering a friend's compliment on your guitar","model":"claude"}
+{"text":"彼女が結婚するなんて、知らなかった。","label":"correct","register":"casual","situation":"Hearing surprising news about a coworker","model":"claude"}
+{"text":"一人で富士山に登ったなんて、すごいね。","label":"correct","register":"casual","situation":"Praising a friend's solo climb","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n2-te-naranai-0-ok","point_id":"n2-te-naranai","prompt":0,"text":"試験の結果が心配でならない。","label":"correct","error_type":null}
+{"id":"L-n2-te-naranai-0-bad","point_id":"n2-te-naranai","prompt":0,"text":"試験の結果を心配でならない。","label":"incorrect","error_type":"particle","note":"心配 is a state with が as subject; を cannot mark it before でならない."}
+{"id":"L-n2-te-naranai-1-ok","point_id":"n2-te-naranai","prompt":1,"text":"誰かに見られている気がしてならない。","label":"correct","error_type":null}
+{"id":"L-n2-te-naranai-1-bad","point_id":"n2-te-naranai","prompt":1,"text":"誰かに見られている気がしてはならない。","label":"incorrect","error_type":"lookalike","note":"てはならない means 'must not'; the feeling meaning needs てならない."}
+{"id":"L-n2-te-naranai-2-ok","point_id":"n2-te-naranai","prompt":2,"text":"親友が引っ越すのが悲しくてならない。","label":"correct","error_type":null}
+{"id":"L-n2-te-naranai-2-bad","point_id":"n2-te-naranai","prompt":2,"text":"親友が引っ越すのが悲しいでならない。","label":"incorrect","error_type":"connection","note":"い-adjectives use くてならない; でならない is for な-adjectives and nouns."}

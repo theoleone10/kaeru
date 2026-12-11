@@ -1,0 +1,6 @@
+{"text":"このゲームのやり方を教えて。","label":"correct","register":"casual","situation":"Asking a friend how to play a game","model":"claude"}
+{"text":"カレーの作り方を教えてください。","label":"correct","register":"polite","situation":"Asking a host family how to make curry","model":"claude"}
+{"text":"泳ぎ方を習いました。","label":"correct","register":"polite","situation":"Saying you learned how to swim","model":"claude"}
+{"text":"この漢字の読み方がわからない。","label":"correct","register":"casual","situation":"Not knowing how to read a kanji","model":"claude"}
+{"text":"切符の買い方を駅員さんに聞きました。","label":"correct","register":"polite","situation":"Saying you asked station staff how to buy tickets","model":"claude"}
+{"text":"母の話し方は優しい。","label":"correct","register":"casual","situation":"Describing how your mother speaks","model":"claude"}

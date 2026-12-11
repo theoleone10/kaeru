@@ -1,0 +1,6 @@
+{"id":"L-n4-you-to-omou-0-ok","point_id":"n4-you-to-omou","prompt":0,"text":"今夜はスパゲッティを作ろうと思います。","label":"correct","error_type":null}
+{"id":"L-n4-you-to-omou-0-bad","point_id":"n4-you-to-omou","prompt":0,"text":"今夜はスパゲッティを作りましょうと思います。","label":"incorrect","error_type":"connection","note":"Polite volitional ましょう cannot go before と思います; use 作ろう."}
+{"id":"L-n4-you-to-omou-1-ok","point_id":"n4-you-to-omou","prompt":1,"text":"ボーナスで新しいカメラを買おうと思っています。","label":"correct","error_type":null}
+{"id":"L-n4-you-to-omou-1-bad","point_id":"n4-you-to-omou","prompt":1,"text":"ボーナスで新しいカメラを買いおうと思っています。","label":"incorrect","error_type":"connection","note":"買う volitional is 買おう; stem + おう is wrong."}
+{"id":"L-n4-you-to-omou-2-ok","point_id":"n4-you-to-omou","prompt":2,"text":"来年から毎朝走ろうと思います。","label":"correct","error_type":null}
+{"id":"L-n4-you-to-omou-2-bad","point_id":"n4-you-to-omou","prompt":2,"text":"来年から毎朝走ろうと思うです。","label":"incorrect","error_type":"register","note":"思うです mixes plain 思う with です; needs 思います or 思うんです."}

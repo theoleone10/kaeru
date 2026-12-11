@@ -1,0 +1,6 @@
+{"id":"L-n2-koto-wa-nai-0-ok","point_id":"n2-koto-wa-nai","prompt":0,"text":"面接は、心配することはないよ。","label":"correct","error_type":null}
+{"id":"L-n2-koto-wa-nai-0-bad","point_id":"n2-koto-wa-nai","prompt":0,"text":"面接は、心配するのことはないよ。","label":"incorrect","error_type":"connection","note":"ことはない follows the dictionary form directly; の cannot be inserted."}
+{"id":"L-n2-koto-wa-nai-1-ok","point_id":"n2-koto-wa-nai","prompt":1,"text":"謝ることはありませんよ。","label":"correct","error_type":null}
+{"id":"L-n2-koto-wa-nai-1-bad","point_id":"n2-koto-wa-nai","prompt":1,"text":"謝ることはありませんだよ。","label":"incorrect","error_type":"register","note":"ありません is already polite; adding だよ is an incorrect stacked ending."}
+{"id":"L-n2-koto-wa-nai-2-ok","point_id":"n2-koto-wa-nai","prompt":2,"text":"何も持ってくることはないよ。","label":"correct","error_type":null}
+{"id":"L-n2-koto-wa-nai-2-bad","point_id":"n2-koto-wa-nai","prompt":2,"text":"何も持ってきることはないよ。","label":"incorrect","error_type":"ungrammatical","note":"来る has the te-form 来て, so 持ってきる is not a valid form."}

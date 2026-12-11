@@ -1,0 +1,6 @@
+{"text":"泣いたところで仕方がない。","label":"correct","register":"casual","situation":"Comforting yourself after losing a match","model":"claude"}
+{"text":"考えたところで無駄だ。","label":"correct","register":"casual","situation":"Telling a friend to stop worrying","model":"claude"}
+{"text":"今さら後悔したところで、もう遅い。","label":"correct","register":"casual","situation":"Regretting not buying concert tickets","model":"claude"}
+{"text":"文句を言ったところで、給料は上がりませんよ。","label":"correct","register":"polite","situation":"Talking with a coworker about low pay","model":"claude"}
+{"text":"今から勉強したところで、合格は無理だろう。","label":"correct","register":"casual","situation":"Worrying the night before an exam","model":"claude"}
+{"text":"一日休んだところで、問題はありません。","label":"correct","register":"polite","situation":"Telling a sick coworker to take a day off","model":"claude"}

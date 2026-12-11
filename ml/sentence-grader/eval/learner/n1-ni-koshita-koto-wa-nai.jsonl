@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-koshita-koto-wa-nai-0-ok","point_id":"n1-ni-koshita-koto-wa-nai","prompt":0,"text":"面接には早く着くに越したことはない。","label":"correct","error_type":null}
+{"id":"L-n1-ni-koshita-koto-wa-nai-0-bad","point_id":"n1-ni-koshita-koto-wa-nai","prompt":0,"text":"面接には早く着くだに越したことはない。","label":"incorrect","error_type":"connection","note":"に越したことはない attaches directly to the plain form, without だ."}
+{"id":"L-n1-ni-koshita-koto-wa-nai-1-ok","point_id":"n1-ni-koshita-koto-wa-nai","prompt":1,"text":"災害に備えて、電池は持っておくに越したことはない。","label":"correct","error_type":null}
+{"id":"L-n1-ni-koshita-koto-wa-nai-1-bad","point_id":"n1-ni-koshita-koto-wa-nai","prompt":1,"text":"災害を備えて、電池は持っておくに越したことはない。","label":"incorrect","error_type":"particle","note":"備える takes に for what you prepare against, not を."}
+{"id":"L-n1-ni-koshita-koto-wa-nai-2-ok","point_id":"n1-ni-koshita-koto-wa-nai","prompt":2,"text":"ホテルの部屋は静かに越したことはない。","label":"correct","error_type":null}
+{"id":"L-n1-ni-koshita-koto-wa-nai-2-bad","point_id":"n1-ni-koshita-koto-wa-nai","prompt":2,"text":"ホテルの部屋は静かだに越したことはない。","label":"incorrect","error_type":"connection","note":"After a な-adjective, drop だ: 静かに越したことはない."}

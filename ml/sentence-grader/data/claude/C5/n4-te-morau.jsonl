@@ -1,0 +1,5 @@
+{"text": "もしある期間家を離れる場合は郵便の配達が止めてもらう。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 止める needs を, not が.", "source_text": "もしある期間家を離れる場合は郵便の配達を止めてもらう。", "model": "claude"}
+{"text": "このお皿を洗いのを手伝ってもらえますか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Nominalizer の attaches to dictionary form 洗う, not 洗い.", "source_text": "このお皿を洗うのを手伝ってもらえますか。", "model": "claude"}
+{"text": "留守の間に泥棒に家に入ってもらった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Unwanted act needs passive 入られた; てもらう implies a favor.", "source_text": "留守の間私の代理をしていただけますか。", "model": "claude"}
+{"text": "部長、留守の間、私の代理をしてもらえる？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual もらえる? to a boss; needs していただけますか.", "source_text": "留守の間私の代理をしていただけますか。", "model": "claude"}
+{"text": "あなたが片棒をかついでもらいたい。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Doer of てもらう takes に, not が.", "source_text": "あなたに片棒をかついでもらいたい。", "model": "claude"}

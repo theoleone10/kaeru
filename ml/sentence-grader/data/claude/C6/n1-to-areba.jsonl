@@ -1,0 +1,6 @@
+{"text":"急用とあれば行きます。","label":"correct","register":"polite","situation":"Agreeing to come if it is urgent","model":"claude"}
+{"text":"必要とあれば貸します。","label":"correct","register":"polite","situation":"Offering to lend something if needed","model":"claude"}
+{"text":"家族を守るためとあれば、どんな仕事もします。","label":"correct","register":"polite","situation":"Saying you would do any job for your family","model":"claude"}
+{"text":"恩師の頼みとあれば、喜んで引き受けます。","label":"correct","register":"polite","situation":"Accepting a request from a former teacher","model":"claude"}
+{"text":"試験に出るとあれば、覚えるしかない。","label":"correct","register":"written","situation":"Deciding to memorize something because it is on the exam","model":"claude"}
+{"text":"お客様のご要望とあれば、休日でも対応いたします。","label":"correct","register":"polite","situation":"Shop staff promising weekend service for customers","model":"claude"}

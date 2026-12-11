@@ -1,0 +1,6 @@
+{"id":"L-n1-beku-mo-nai-0-ok","point_id":"n1-beku-mo-nai","prompt":0,"text":"初心者の私には、チャンピオンに勝つなど望むべくもない。","label":"correct","error_type":null}
+{"id":"L-n1-beku-mo-nai-0-bad","point_id":"n1-beku-mo-nai","prompt":0,"text":"初心者の私には、チャンピオンに勝つなど望まないべくもない。","label":"incorrect","error_type":"connection","note":"べくもない attaches to the dictionary form, not the ない-form."}
+{"id":"L-n1-beku-mo-nai-1-ok","point_id":"n1-beku-mo-nai","prompt":1,"text":"子どもの頃は、親の苦労など知るべくもなかった。","label":"correct","error_type":null}
+{"id":"L-n1-beku-mo-nai-1-bad","point_id":"n1-beku-mo-nai","prompt":1,"text":"子どもの頃は、親の苦労など知らべくもなかった。","label":"incorrect","error_type":"connection","note":"べくもない attaches to the dictionary form 知る, not 知ら."}
+{"id":"L-n1-beku-mo-nai-2-ok","point_id":"n1-beku-mo-nai","prompt":2,"text":"手作りのかばんは、安い偽物とは比べるべくもない。","label":"correct","error_type":null}
+{"id":"L-n1-beku-mo-nai-2-bad","point_id":"n1-beku-mo-nai","prompt":2,"text":"手作りのかばんは、安い偽物とは比べすべくもない。","label":"incorrect","error_type":"ungrammatical","note":"Dictionary form 比べる is needed; 比べす is broken."}

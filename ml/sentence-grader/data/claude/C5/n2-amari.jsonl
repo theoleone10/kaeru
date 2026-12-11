@@ -1,0 +1,7 @@
+{"text": "この道はあまり車が通るんだ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Adverb あまり (not much) needs a negative predicate here.", "source_text": "この道はあまり車が通らないんだ。", "model": "claude"}
+{"text": "新任の上司は部下をあまり打ち解けてない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "打ち解ける takes と, not を.", "source_text": "新任の上司は部下とあまり打ち解けてない。", "model": "claude"}
+{"text": "怪物は激怒のあまり、うなろうと思った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "あまり needs an involuntary result, not an intention.", "source_text": "怪物は激怒のあまりうなった。", "model": "claude"}
+{"text": "怪物は激怒のあまり、少しだけうなった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "あまり implies an extreme result; 少しだけ contradicts it.", "source_text": "怪物は激怒のあまりうなった。", "model": "claude"}
+{"text": "私がお手伝いできることはあまりあると思います。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "あまり meaning 'not much' requires ない, not ある.", "source_text": "私がお手伝いできることはあまりないと思います。", "model": "claude"}
+{"text": "私がお手伝いできることはあまりねえと思います。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rough slang ねえ clashes with polite 思います.", "source_text": "私がお手伝いできることはあまりないと思います。", "model": "claude"}
+{"text": "あまり出かけたかった。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Adverb あまり needs a negative; affirmative たかった is wrong.", "source_text": "あまり出かけたくなかった。", "model": "claude"}

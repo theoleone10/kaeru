@@ -1,0 +1,6 @@
+{"text":"男女を問わず、人気がある。","label":"correct","register":"written","situation":"Describing a singer popular with men and women","model":"claude"}
+{"text":"結果にかかわらず、連絡します。","label":"correct","register":"polite","situation":"An interviewer promising to contact the applicant","model":"claude"}
+{"text":"昼夜を問わず、工事が続いている。","label":"correct","register":"written","situation":"Complaining about construction day and night","model":"claude"}
+{"text":"曜日にかかわらず、店は十時に開きます。","label":"correct","register":"polite","situation":"Explaining a shop's opening hours","model":"claude"}
+{"text":"金額にかかわらず、送料は無料です。","label":"correct","register":"polite","situation":"An online shop explaining free shipping","model":"claude"}
+{"text":"学年にかかわらず、誰でも入部できます。","label":"correct","register":"polite","situation":"Inviting students of any year to join a club","model":"claude"}

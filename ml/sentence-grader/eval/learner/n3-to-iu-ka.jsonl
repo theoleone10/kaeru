@@ -1,0 +1,6 @@
+{"id":"L-n3-to-iu-ka-0-ok","point_id":"n3-to-iu-ka","prompt":0,"text":"彼女は友だちというか、姉のような人です。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-ka-0-bad","point_id":"n3-to-iu-ka","prompt":0,"text":"彼女は友だちというか、姉のような人だです。","label":"incorrect","error_type":"register","note":"だです stacks casual and polite copulas."}
+{"id":"L-n3-to-iu-ka-1-ok","point_id":"n3-to-iu-ka","prompt":1,"text":"面白くないというか、わかりにくい映画でした。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-ka-1-bad","point_id":"n3-to-iu-ka","prompt":1,"text":"面白くないというか、わかりにくいの映画でした。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective cannot take の before a noun."}
+{"id":"L-n3-to-iu-ka-2-ok","point_id":"n3-to-iu-ka","prompt":2,"text":"っていうか、お腹すいたね。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-ka-2-bad","point_id":"n3-to-iu-ka","prompt":2,"text":"っていうか、お腹をすいたね。","label":"incorrect","error_type":"particle","note":"お腹 is the subject of すく; it takes が (or nothing), not を."}

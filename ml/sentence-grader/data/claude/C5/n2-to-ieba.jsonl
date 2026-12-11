@@ -1,0 +1,7 @@
+{"text": "彼はどちらかと言えば世界で一番背が高い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hedging どちらかと言えば contradicts the extreme superlative 世界で一番.", "source_text": "彼はどちらかと言えば背が高い。", "model": "claude"}
+{"text": "彼は背が高いと言えば、むしろ太っている。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Means rather than tall; needs というより, not と言えば.", "source_text": "彼はどちらかと言えば背が高い。", "model": "claude"}
+{"text": "彼はどちらかと言えば背を高い。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Adjective 高い takes が for its subject, not を.", "source_text": "彼はどちらかと言えば背が高い。", "model": "claude"}
+{"text": "どっちかっていうと、今度の週末は絶対に家にいたいかな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Mild preference どっちかっていうと clashes with emphatic 絶対に.", "source_text": "どっちかっていうと、今度の週末は家にいたいかな。", "model": "claude"}
+{"text": "どっちかっていうと、今度の週末は家にいたいでございます。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Slangy どっちかっていうと mixed with humble でございます.", "source_text": "どっちかっていうと、今度の週末は家にいたいかな。", "model": "claude"}
+{"text": "私は何と言ったらいいかわかりませんだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "わかりませんだった is invalid; should be わかりませんでした.", "source_text": "私は何と言ったらいいかわからなかった。", "model": "claude"}
+{"text": "トムに何と言えばいいのか分かりない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "分かりない is a broken negative; should be 分からない.", "source_text": "トムに何と言えばいいのか分からない。", "model": "claude"}

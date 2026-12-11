@@ -1,0 +1,6 @@
+{"text":"拭くそばから汚れる。","label":"correct","register":"casual","situation":"Complaining about a kitchen table that never stays clean","model":"claude"}
+{"text":"直すそばから壊れる。","label":"correct","register":"casual","situation":"Grumbling about an old bicycle that keeps breaking","model":"claude"}
+{"text":"洗濯するそばから、子どもが服を汚す。","label":"correct","register":"written","situation":"A parent writing about endless laundry","model":"claude"}
+{"text":"雪かきをするそばから、雪が積もっていく。","label":"correct","register":"written","situation":"Describing shovelling snow during a heavy snowfall","model":"claude"}
+{"text":"注意するそばから、弟はまた同じことをします。","label":"correct","register":"polite","situation":"Telling a teacher your brother never listens","model":"claude"}
+{"text":"書類を整理するそばから、新しい書類が届く。","label":"correct","register":"written","situation":"Complaining about endless paperwork at the office","model":"claude"}

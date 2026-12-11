@@ -1,0 +1,6 @@
+{"id":"L-n1-nari-ni-0-ok","point_id":"n1-nari-ni","prompt":0,"text":"結果は悪くても、私なりに頑張った。","label":"correct","error_type":null}
+{"id":"L-n1-nari-ni-0-bad","point_id":"n1-nari-ni","prompt":0,"text":"結果は悪くても、私だなりに頑張った。","label":"incorrect","error_type":"connection","note":"なりに attaches directly to the noun, without だ."}
+{"id":"L-n1-nari-ni-1-ok","point_id":"n1-nari-ni","prompt":1,"text":"小さな町には小さな町なりの魅力がある。","label":"correct","error_type":null}
+{"id":"L-n1-nari-ni-1-bad","point_id":"n1-nari-ni","prompt":1,"text":"小さな町には小さな町だなりの魅力がある。","label":"incorrect","error_type":"connection","note":"なりの attaches directly to the noun, without だ."}
+{"id":"L-n1-nari-ni-2-ok","point_id":"n1-nari-ni","prompt":2,"text":"十代の若者にも、彼らなりの悩みがある。","label":"correct","error_type":null}
+{"id":"L-n1-nari-ni-2-bad","point_id":"n1-nari-ni","prompt":2,"text":"十代の若者にも、彼らなりの悩みにある。","label":"incorrect","error_type":"particle","note":"ある with a thing that exists takes が, not に."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-kureru-0-ok","point_id":"n4-kureru","prompt":0,"text":"父が私に新しい自転車をくれました。","label":"correct","error_type":null}
+{"id":"L-n4-kureru-0-bad","point_id":"n4-kureru","prompt":0,"text":"私が父に新しい自転車をくれました。","label":"incorrect","error_type":"meaning","note":"With くれる the speaker is the receiver and cannot be the giver."}
+{"id":"L-n4-kureru-1-ok","point_id":"n4-kureru","prompt":1,"text":"誕生日に、友達が手袋をくれました。","label":"correct","error_type":null}
+{"id":"L-n4-kureru-1-bad","point_id":"n4-kureru","prompt":1,"text":"誕生日に、友達を手袋をくれました。","label":"incorrect","error_type":"particle","note":"The giver is the subject, marked with が, not を."}
+{"id":"L-n4-kureru-2-ok","point_id":"n4-kureru","prompt":2,"text":"先生が私にこの辞書をくださいました。","label":"correct","error_type":null}
+{"id":"L-n4-kureru-2-bad","point_id":"n4-kureru","prompt":2,"text":"先生が私にこの辞書をくださいましたです。","label":"incorrect","error_type":"register","note":"ましたです stacks polite endings and is wrong."}

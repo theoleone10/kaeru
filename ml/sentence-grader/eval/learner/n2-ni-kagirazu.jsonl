@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-kagirazu-0-ok","point_id":"n2-ni-kagirazu","prompt":0,"text":"東京に限らず、日本の多くの都市は観光客でいっぱいだ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kagirazu-0-bad","point_id":"n2-ni-kagirazu","prompt":0,"text":"東京に限り、日本の多くの都市は観光客でいっぱいだ。","label":"incorrect","error_type":"lookalike","note":"に限り means only; に限らず (not only) is needed for this meaning."}
+{"id":"L-n2-ni-kagirazu-1-ok","point_id":"n2-ni-kagirazu","prompt":1,"text":"忙しい日に限って、プリンターが壊れる。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kagirazu-1-bad","point_id":"n2-ni-kagirazu","prompt":1,"text":"忙しいの日に限って、プリンターが壊れる。","label":"incorrect","error_type":"connection","note":"い-adjectives connect to a noun directly; の cannot be inserted."}
+{"id":"L-n2-ni-kagirazu-2-ok","point_id":"n2-ni-kagirazu","prompt":2,"text":"寒い夜は、熱いラーメンに限る。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kagirazu-2-bad","point_id":"n2-ni-kagirazu","prompt":2,"text":"寒い夜は、熱いラーメンに限りる。","label":"incorrect","error_type":"ungrammatical","note":"限る is a verb that cannot take the る-verb ending 限りる."}

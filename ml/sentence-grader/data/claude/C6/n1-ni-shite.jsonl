@@ -1,0 +1,6 @@
+{"text":"三度目にして合格した。","label":"correct","register":"written","situation":"Writing that you passed on the third try","model":"claude"}
+{"text":"わずか十歳にして全国大会で優勝した。","label":"correct","register":"written","situation":"Describing a young champion in a school newsletter","model":"claude"}
+{"text":"祖母は七十歳にして、パソコンを習い始めた。","label":"correct","register":"written","situation":"Writing about grandmother learning computers late in life","model":"claude"}
+{"text":"この味は、ベテランの職人にして初めて出せるものだ。","label":"correct","register":"written","situation":"Praising flavour only a veteran craftsman can achieve","model":"claude"}
+{"text":"結婚十年目にして初めて二人で旅行しました。","label":"correct","register":"polite","situation":"Telling a coworker about your first trip as a couple","model":"claude"}
+{"text":"彼女は母親にして社長でもある。","label":"correct","register":"written","situation":"Describing a woman who is both mother and CEO","model":"claude"}

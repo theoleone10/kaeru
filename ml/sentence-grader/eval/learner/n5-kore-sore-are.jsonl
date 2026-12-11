@@ -1,0 +1,6 @@
+{"id":"L-n5-kore-sore-are-0-ok","point_id":"n5-kore-sore-are","prompt":0,"text":"これは私の傘です。","label":"correct","error_type":null}
+{"id":"L-n5-kore-sore-are-0-bad","point_id":"n5-kore-sore-are","prompt":0,"text":"これの私の傘です。","label":"incorrect","error_type":"particle","note":"The topic of the sentence needs は, not の."}
+{"id":"L-n5-kore-sore-are-1-ok","point_id":"n5-kore-sore-are","prompt":1,"text":"あれは何の建物ですか。","label":"correct","error_type":null}
+{"id":"L-n5-kore-sore-are-1-bad","point_id":"n5-kore-sore-are","prompt":1,"text":"あれは何の建物だですか。","label":"incorrect","error_type":"connection","note":"だです cannot stack before か."}
+{"id":"L-n5-kore-sore-are-2-ok","point_id":"n5-kore-sore-are","prompt":2,"text":"どれがあなたのかさですか。","label":"correct","error_type":null}
+{"id":"L-n5-kore-sore-are-2-bad","point_id":"n5-kore-sore-are","prompt":2,"text":"どれがあなたのかさがですか。","label":"incorrect","error_type":"particle","note":"が cannot appear before です."}

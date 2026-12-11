@@ -1,0 +1,6 @@
+{"text":"賛成しかねます。","label":"correct","register":"polite","situation":"Politely disagreeing with a proposal at a meeting","model":"claude"}
+{"text":"私には判断しかねます。","label":"correct","register":"polite","situation":"Telling a customer you can't decide on refunds","model":"claude"}
+{"text":"申し訳ありませんが、ご希望には応じかねます。","label":"correct","register":"polite","situation":"Declining a customer's special request at a hotel","model":"claude"}
+{"text":"どちらの大学にするか決めかねています。","label":"correct","register":"polite","situation":"Telling a teacher you can't choose between universities","model":"claude"}
+{"text":"電話でのご予約は受け付けかねます。","label":"correct","register":"polite","situation":"A restaurant explaining it takes no phone bookings","model":"claude"}
+{"text":"彼の意見には、どうも納得しかねる。","label":"correct","register":"written","situation":"Writing that you can't accept a colleague's view","model":"claude"}

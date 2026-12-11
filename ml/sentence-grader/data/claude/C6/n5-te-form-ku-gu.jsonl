@@ -1,0 +1,6 @@
+{"text":"海で泳いで、疲れました。","label":"correct","register":"polite","situation":"Saying you swam at the beach and got tired","model":"claude"}
+{"text":"駅に着いて、電話した。","label":"correct","register":"casual","situation":"Telling a friend you called after reaching the station","model":"claude"}
+{"text":"パンを焼いて、食べた。","label":"correct","register":"casual","situation":"Describing your quick breakfast to a sibling","model":"claude"}
+{"text":"靴を脱いで、部屋に入りました。","label":"correct","register":"polite","situation":"Describing entering a Japanese room","model":"claude"}
+{"text":"一日中働いて、とても疲れました。","label":"correct","register":"polite","situation":"Telling a coworker about a long workday","model":"claude"}
+{"text":"先生の話を聞いて、メモを書きました。","label":"correct","register":"polite","situation":"Explaining what you did in class","model":"claude"}

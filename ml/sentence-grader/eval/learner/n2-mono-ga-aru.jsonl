@@ -1,0 +1,6 @@
+{"id":"L-n2-mono-ga-aru-0-ok","point_id":"n2-mono-ga-aru","prompt":0,"text":"この古い歌には、心を打つものがある。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ga-aru-0-bad","point_id":"n2-mono-ga-aru","prompt":0,"text":"この古い歌には、心が打つものがある。","label":"incorrect","error_type":"particle","note":"The object of 打つ is marked with を, not が."}
+{"id":"L-n2-mono-ga-aru-1-ok","point_id":"n2-mono-ga-aru","prompt":1,"text":"弟の覚えの速さには、驚くものがある。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ga-aru-1-bad","point_id":"n2-mono-ga-aru","prompt":1,"text":"弟の覚えの速さを、驚くものがある。","label":"incorrect","error_type":"particle","note":"The 〜には marker cannot be replaced by を here; 驚く needs には or に."}
+{"id":"L-n2-mono-ga-aru-2-ok","point_id":"n2-mono-ga-aru","prompt":2,"text":"故郷を離れるのは、寂しいものがある。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ga-aru-2-bad","point_id":"n2-mono-ga-aru","prompt":2,"text":"故郷を離れるのは、安いものがある。","label":"incorrect","error_type":"meaning","note":"ものがある expresses a feeling of impression; 安い does not fit leaving home."}

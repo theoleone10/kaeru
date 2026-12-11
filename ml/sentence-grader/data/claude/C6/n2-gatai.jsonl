@@ -1,0 +1,6 @@
+{"text":"その条件は受け入れがたいです。","label":"correct","register":"polite","situation":"Refusing unfair terms in a business meeting","model":"claude"}
+{"text":"この暑さは耐えがたい。","label":"correct","register":"written","situation":"Writing about an unbearable summer heatwave","model":"claude"}
+{"text":"どちらの案も捨てがたい。","label":"correct","register":"written","situation":"Struggling to choose between two good proposals","model":"claude"}
+{"text":"彼の説明は理解しがたい。","label":"correct","register":"written","situation":"Saying a colleague's excuse makes no sense","model":"claude"}
+{"text":"あの先生は近寄りがたい雰囲気がある。","label":"correct","register":"written","situation":"Describing a strict teacher students avoid","model":"claude"}
+{"text":"この計画が成功したとは言いがたい。","label":"correct","register":"written","situation":"Evaluating a school festival plan in a report","model":"claude"}

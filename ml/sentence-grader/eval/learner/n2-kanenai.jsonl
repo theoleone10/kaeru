@@ -1,0 +1,6 @@
+{"id":"L-n2-kanenai-0-ok","point_id":"n2-kanenai","prompt":0,"text":"疲れているときに運転すると、事故を起こしかねないよ。","label":"correct","error_type":null}
+{"id":"L-n2-kanenai-0-bad","point_id":"n2-kanenai","prompt":0,"text":"疲れているときに運転すると、事故を起こすかねないよ。","label":"incorrect","error_type":"connection","note":"かねない attaches to the ます-stem, not the dictionary form."}
+{"id":"L-n2-kanenai-1-ok","point_id":"n2-kanenai","prompt":1,"text":"寝ないと、試験に落ちかねない。","label":"correct","error_type":null}
+{"id":"L-n2-kanenai-1-bad","point_id":"n2-kanenai","prompt":1,"text":"寝ないと、試験に合格しかねない。","label":"incorrect","error_type":"meaning","note":"かねない expresses a bad possibility; it cannot be used for passing an exam."}
+{"id":"L-n2-kanenai-2-ok","point_id":"n2-kanenai","prompt":2,"text":"田中さんなら、会議を忘れかねない。","label":"correct","error_type":null}
+{"id":"L-n2-kanenai-2-bad","point_id":"n2-kanenai","prompt":2,"text":"田中さんなら、会議に忘れかねない。","label":"incorrect","error_type":"particle","note":"忘れる takes を for the object, not に."}

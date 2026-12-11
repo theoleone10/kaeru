@@ -1,0 +1,6 @@
+{"id":"L-n4-te-ageru-0-ok","point_id":"n4-te-ageru","prompt":0,"text":"観光客に駅への行き方を教えてあげました。","label":"correct","error_type":null}
+{"id":"L-n4-te-ageru-0-bad","point_id":"n4-te-ageru","prompt":0,"text":"観光客を駅への行き方を教えてあげました。","label":"incorrect","error_type":"particle","note":"The person helped is marked with に, not を."}
+{"id":"L-n4-te-ageru-1-ok","point_id":"n4-te-ageru","prompt":1,"text":"弟に本を読んであげました。","label":"correct","error_type":null}
+{"id":"L-n4-te-ageru-1-bad","point_id":"n4-te-ageru","prompt":1,"text":"弟に本を読むであげました。","label":"incorrect","error_type":"ungrammatical","note":"て-form of 読む is 読んで; 読むで is wrong."}
+{"id":"L-n4-te-ageru-2-ok","point_id":"n4-te-ageru","prompt":2,"text":"祖母のかばんを持ってあげました。","label":"correct","error_type":null}
+{"id":"L-n4-te-ageru-2-bad","point_id":"n4-te-ageru","prompt":2,"text":"祖母のかばんが持ってあげました。","label":"incorrect","error_type":"particle","note":"The object of 持つ is marked with を, not が."}

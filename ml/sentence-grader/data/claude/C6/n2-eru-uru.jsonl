@@ -1,0 +1,6 @@
+{"text":"十分ありうる話だ。","label":"correct","register":"written","situation":"Judging a rumour quite possible","model":"claude"}
+{"text":"それもあり得ますね。","label":"correct","register":"polite","situation":"Agreeing with a coworker's guess about a delay","model":"claude"}
+{"text":"そういうミスは誰にでも起こりうる。","label":"correct","register":"written","situation":"Reassuring a colleague after a work error","model":"claude"}
+{"text":"言葉では表しえない喜びだった。","label":"correct","register":"written","situation":"Writing about the joy of a sibling's wedding","model":"claude"}
+{"text":"予想しえない事故が起きた。","label":"correct","register":"written","situation":"Reporting an unexpected accident at a factory","model":"claude"}
+{"text":"今の技術なら、実現し得る計画です。","label":"correct","register":"polite","situation":"Explaining at a meeting that a plan is feasible","model":"claude"}

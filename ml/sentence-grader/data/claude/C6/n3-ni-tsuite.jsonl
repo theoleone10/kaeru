@@ -1,0 +1,6 @@
+{"text":"旅行について話そう。","label":"correct","register":"casual","situation":"Suggesting holiday plans to a friend","model":"claude"}
+{"text":"将来について考えています。","label":"correct","register":"polite","situation":"Talking to a teacher about career plans","model":"claude"}
+{"text":"日本の料理についての本を買いました。","label":"correct","register":"polite","situation":"Telling a classmate about a new cookbook","model":"claude"}
+{"text":"この映画について、どう思う？","label":"correct","register":"casual","situation":"Asking a friend's opinion after a movie","model":"claude"}
+{"text":"家族について作文を書きます。","label":"correct","register":"polite","situation":"Explaining tonight's homework","model":"claude"}
+{"text":"テストについて何か聞いた？","label":"correct","register":"casual","situation":"Asking a classmate for exam news","model":"claude"}

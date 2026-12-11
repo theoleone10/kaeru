@@ -1,0 +1,6 @@
+{"text":"一人でピザを食べ切った。","label":"correct","register":"casual","situation":"Bragging about finishing a whole pizza","model":"claude"}
+{"text":"今月の給料をもう使い切った。","label":"correct","register":"casual","situation":"Complaining about money to a friend","model":"claude"}
+{"text":"疲れ切って、すぐ寝ました。","label":"correct","register":"polite","situation":"Describing the night after a long trip","model":"claude"}
+{"text":"こんなに多い宿題、一日でやり切れないよ。","label":"correct","register":"casual","situation":"Complaining about weekend homework","model":"claude"}
+{"text":"牛乳を全部飲み切ってください。","label":"correct","register":"polite","situation":"Asking a roommate to finish the milk","model":"claude"}
+{"text":"山の上まで登り切りました。","label":"correct","register":"polite","situation":"Reporting a hiking trip to your teacher","model":"claude"}

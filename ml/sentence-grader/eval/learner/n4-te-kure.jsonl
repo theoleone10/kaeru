@@ -1,0 +1,6 @@
+{"id":"L-n4-te-kure-0-ok","point_id":"n4-te-kure","prompt":0,"text":"ちょっと手を貸してくれ。","label":"correct","error_type":null}
+{"id":"L-n4-te-kure-0-bad","point_id":"n4-te-kure","prompt":0,"text":"ちょっと手を貸してくれください。","label":"incorrect","error_type":"connection","note":"くれ and ください cannot be combined."}
+{"id":"L-n4-te-kure-1-ok","point_id":"n4-te-kure","prompt":1,"text":"気にしないでくれ。","label":"correct","error_type":null}
+{"id":"L-n4-te-kure-1-bad","point_id":"n4-te-kure","prompt":1,"text":"気にしないくれ。","label":"incorrect","error_type":"connection","note":"The negative request needs ないで: 気にしないでくれ."}
+{"id":"L-n4-te-kure-2-ok","point_id":"n4-te-kure","prompt":2,"text":"その本を貸してくれ。","label":"correct","error_type":null}
+{"id":"L-n4-te-kure-2-bad","point_id":"n4-te-kure","prompt":2,"text":"その本に貸してくれ。","label":"incorrect","error_type":"particle","note":"The thing lent is marked with を, not に."}

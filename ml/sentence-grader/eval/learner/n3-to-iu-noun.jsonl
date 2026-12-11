@@ -1,0 +1,6 @@
+{"id":"L-n3-to-iu-noun-0-ok","point_id":"n3-to-iu-noun","prompt":0,"text":"駅前の店が閉まるといううわさを聞きました。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-noun-0-bad","point_id":"n3-to-iu-noun","prompt":0,"text":"駅前の店が閉まるといううわさが聞きました。","label":"incorrect","error_type":"particle","note":"聞く takes を for what is heard, not が."}
+{"id":"L-n3-to-iu-noun-1-ok","point_id":"n3-to-iu-noun","prompt":1,"text":"「走れメロス」という本を読んでみてください。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-noun-1-bad","point_id":"n3-to-iu-noun","prompt":1,"text":"「走れメロス」というの本を読んでみてください。","label":"incorrect","error_type":"connection","note":"という connects directly to the noun; no の."}
+{"id":"L-n3-to-iu-noun-2-ok","point_id":"n3-to-iu-noun","prompt":2,"text":"外国で暮らしたいという気持ちが強いです。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-noun-2-bad","point_id":"n3-to-iu-noun","prompt":2,"text":"外国で暮らしたいのという気持ちが強いです。","label":"incorrect","error_type":"ungrammatical","note":"のという is not allowed after a verb or adjective clause here."}

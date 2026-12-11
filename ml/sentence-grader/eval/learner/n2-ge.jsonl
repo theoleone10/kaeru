@@ -1,0 +1,6 @@
+{"id":"L-n2-ge-0-ok","point_id":"n2-ge","prompt":0,"text":"公園に、寂しげな子どもがいた。","label":"correct","error_type":null}
+{"id":"L-n2-ge-0-bad","point_id":"n2-ge","prompt":0,"text":"公園に、寂しいげな子どもがいた。","label":"incorrect","error_type":"connection","note":"げ attaches to the adjective stem, 寂し, not 寂しい."}
+{"id":"L-n2-ge-1-ok","point_id":"n2-ge","prompt":1,"text":"新しい生徒は、初日、不安げだった。","label":"correct","error_type":null}
+{"id":"L-n2-ge-1-bad","point_id":"n2-ge","prompt":1,"text":"新しい生徒は、初日、不安げあった。","label":"incorrect","error_type":"ungrammatical","note":"不安げだった, not 不安げあった."}
+{"id":"L-n2-ge-2-ok","point_id":"n2-ge","prompt":2,"text":"老夫婦がベンチで楽しげに話していた。","label":"correct","error_type":null}
+{"id":"L-n2-ge-2-bad","point_id":"n2-ge","prompt":2,"text":"老夫婦がベンチで楽しげに話しいた。","label":"incorrect","error_type":"ungrammatical","note":"話していた, not 話しいた."}

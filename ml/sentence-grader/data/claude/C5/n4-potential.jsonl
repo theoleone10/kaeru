@@ -1,0 +1,4 @@
+{"text": "トムとメアリーは二人ともクラリネットに吹けない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The instrument takes を or が with 吹ける, not に.", "source_text": "トムとメアリーは二人ともクラリネットを吹けない。", "model": "claude"}
+{"text": "トムとメアリーは二人ともクラリネットを上手いに吹けない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb of 上手い is 上手く; 上手いに is ungrammatical.", "source_text": "トムとメアリーは二人ともクラリネットを吹けない。", "model": "claude"}
+{"text": "このホテルの部屋は壁が薄くて、隣の声がよく聞けます。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Sound naturally reaching you is 聞こえます, not ability 聞けます.", "source_text": "2年前に建てられたホテルです。", "model": "claude"}
+{"text": "メガネがないと、新聞の字がよく見られません。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Eyesight needs 見えません; 見られません is opportunity or ability.", "source_text": "うちの家内を見かけませんでしたか？", "model": "claude"}

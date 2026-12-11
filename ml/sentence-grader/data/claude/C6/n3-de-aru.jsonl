@@ -1,0 +1,6 @@
+{"text":"平和は何より大切である。","label":"correct","register":"written","situation":"Writing an essay about peace","model":"claude"}
+{"text":"これは事実ではない。","label":"correct","register":"written","situation":"Denying a rumour in a written report","model":"claude"}
+{"text":"水は生きるために必要である。","label":"correct","register":"written","situation":"Writing a science report about water","model":"claude"}
+{"text":"富士山は日本で一番高い山である。","label":"correct","register":"written","situation":"Writing a report about Japanese geography","model":"claude"}
+{"text":"この町は静かであり、住みやすい。","label":"correct","register":"written","situation":"Describing your town in a school essay","model":"claude"}
+{"text":"環境を守ることは私たちの責任である。","label":"correct","register":"written","situation":"Concluding an essay on the environment","model":"claude"}

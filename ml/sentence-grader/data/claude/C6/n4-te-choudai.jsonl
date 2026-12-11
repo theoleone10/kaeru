@@ -1,0 +1,6 @@
+{"text":"塩を取ってちょうだい。","label":"correct","register":"casual","situation":"Asking family to pass the salt","model":"claude"}
+{"text":"ゲームはもうやめてちょうだい。","label":"correct","register":"casual","situation":"Telling a child to stop playing games","model":"claude"}
+{"text":"その紙、一枚ちょうだい。","label":"correct","register":"casual","situation":"Asking a sibling for a sheet of paper","model":"claude"}
+{"text":"部屋を片付けてちょうだいね。","label":"correct","register":"casual","situation":"Grandmother asking a grandchild to tidy up","model":"claude"}
+{"text":"電気を消してちょうだい。","label":"correct","register":"casual","situation":"Asking a child to turn off the light","model":"claude"}
+{"text":"明日は六時に起こしてちょうだい。","label":"correct","register":"casual","situation":"Asking family for an early wake-up call","model":"claude"}

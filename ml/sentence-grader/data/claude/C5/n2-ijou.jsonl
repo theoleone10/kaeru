@@ -3,7 +3,6 @@
 {"text":"彼は私たちを1時間待たせた以上、謝ろうともしなかった。","label":"incorrect","error_type":"meaning","register":"casual","note":"以上 requires a fitting logical consequence, contradicting his refusal to apologize.","source_text":"彼は私たちを1時間以上も待たせた。"}
 {"text":"彼は私たちを1時間以上も待たせましたので、とても腹が立ったよ。","label":"incorrect","error_type":"register","register":"casual","note":"Clashes polite 待たせましたので with casual 腹が立ったよ in one sentence.","source_text":"彼は私たちを1時間以上も待たせた。"}
 {"text":"学生達の中で来たいと思う者はもうこれ以上はいないに思う。","label":"incorrect","error_type":"particle","register":"written","note":"Uses particle に instead of quoting particle と before 思う.","source_text":"学生達の中で来たいと思う者はもうこれ以上はいないと思う。"}
-{"text":"教育とはただ学校に行くだけではなく、それ以上のことを意味しますが、その意義はとても大きいのだ。","label":"incorrect","error_type":"register","register":"written","note":"Mixes polite 意味します with plain written のだ in one sentence.","source_text":"教育とはただ学校に行くだけではなくそれ以上のことを意味する。"}
 {"text":"教育とはただ学校に行くだけではなくそれ以上のことに意味する。","label":"incorrect","error_type":"particle","register":"written","note":"Uses に instead of を; transitive 意味する requires を.","source_text":"教育とはただ学校に行くだけではなくそれ以上のことを意味する。"}
 {"text":"上司は、私を30分以上も引き留めった。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"引き留めった is invalid past tense; ichidan 引き留める conjugates to 引き留めた.","source_text":"上司は、私を30分以上も引き留めた。"}
 {"text":"上司に30分引き留められた以上、終電に乗り遅れてしまった。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 以上 instead of せいで for an unwanted accidental past cause.","source_text":"上司は、私を30分以上も引き留めた。"}

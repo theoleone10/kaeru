@@ -1,0 +1,5 @@
+{"text": "この空模様ではよい天気になるそうだ。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Judging from the sky needs appearance なりそうだ, not hearsay なるそうだ.", "source_text": "この空模様ではよい天気になりそうだ。", "model": "claude"}
+{"text": "見て、トムは寒いそうだよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "見て signals what you see; use appearance 寒そう, not hearsay.", "source_text": "トムは寒そうだよ。", "model": "claude"}
+{"text": "彼は今にも学校に遅刻するそうだ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "今にも needs appearance 遅刻しそうだ, not hearsay するそうだ.", "source_text": "彼は学校に遅刻しそうだ。", "model": "claude"}
+{"text": "お庭の方にも縁台を並べれば、かなり座席数を確保できるそうだなーと思いました。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Own impression with と思いました needs appearance できそう, not hearsay.", "source_text": "お庭の方にも縁台を並べれば、かなり座席数を確保できそうだなーと思いました。", "model": "claude"}
+{"text": "彼の失敗は性格と関係があるそうだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Hearsay そうだ has no past form; say 関係があったそうだ.", "source_text": "彼の失敗は性格と関係がありそうだ。", "model": "claude"}

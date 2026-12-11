@@ -1,0 +1,6 @@
+{"text":"家で昼ご飯を食べます。","label":"correct","register":"polite","situation":"Talking about lunch plans","model":"claude"}
+{"text":"デパートでくつを買った。","label":"correct","register":"casual","situation":"Showing a friend new shoes","model":"claude"}
+{"text":"プールで泳ぎました。","label":"correct","register":"polite","situation":"Talking about the weekend","model":"claude"}
+{"text":"毎朝、公園で走っています。","label":"correct","register":"polite","situation":"Describing an exercise habit","model":"claude"}
+{"text":"どこで会いましょうか。","label":"correct","register":"polite","situation":"Planning to meet a friend","model":"claude"}
+{"text":"教室で友だちと話した。","label":"correct","register":"casual","situation":"Describing break time at school","model":"claude"}

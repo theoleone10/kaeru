@@ -1,0 +1,6 @@
+{"id":"L-n4-sugiru-0-ok","point_id":"n4-sugiru","prompt":0,"text":"昨日はケーキを食べすぎました。","label":"correct","error_type":null}
+{"id":"L-n4-sugiru-0-bad","point_id":"n4-sugiru","prompt":0,"text":"昨日はケーキを食べるすぎました。","label":"incorrect","error_type":"connection","note":"すぎる attaches to the ます-stem 食べ, not the dictionary form."}
+{"id":"L-n4-sugiru-1-ok","point_id":"n4-sugiru","prompt":1,"text":"このバッグは高すぎるので、買いません。","label":"correct","error_type":null}
+{"id":"L-n4-sugiru-1-bad","point_id":"n4-sugiru","prompt":1,"text":"このバッグは高いすぎるので、買いません。","label":"incorrect","error_type":"connection","note":"い-adjectives drop い before すぎる: 高すぎる."}
+{"id":"L-n4-sugiru-2-ok","point_id":"n4-sugiru","prompt":2,"text":"コーヒーを飲みすぎないでください。","label":"correct","error_type":null}
+{"id":"L-n4-sugiru-2-bad","point_id":"n4-sugiru","prompt":2,"text":"コーヒーを飲みすぎないください。","label":"incorrect","error_type":"ungrammatical","note":"Negative request needs ないで + ください."}

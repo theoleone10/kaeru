@@ -1,0 +1,6 @@
+{"text":"寒い上に風も強い。","label":"correct","register":"written","situation":"Complaining about the weather on a walk","model":"claude"}
+{"text":"実物を見た上で決めます。","label":"correct","register":"polite","situation":"Telling a shop clerk you'll decide after seeing it","model":"claude"}
+{"text":"両親と相談した上で、決めます。","label":"correct","register":"polite","situation":"Answering a job offer politely","model":"claude"}
+{"text":"この服は高い上に、サイズも合わない。","label":"correct","register":"written","situation":"Explaining why you won't buy a jacket","model":"claude"}
+{"text":"引き受けた上は、最後までやります。","label":"correct","register":"polite","situation":"Promising your boss to finish a project","model":"claude"}
+{"text":"外国語を学ぶ上で、毎日の練習は大切だ。","label":"correct","register":"written","situation":"Writing advice for language learners","model":"claude"}

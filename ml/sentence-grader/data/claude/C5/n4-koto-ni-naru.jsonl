@@ -1,0 +1,6 @@
+{"text": "国債の償還は、国民の平均所得の減少に意味することになるでしょう。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "意味する takes its object with を, not に.", "source_text": "国債の償還は、国民の平均所得の減少を意味することになるでしょう。", "model": "claude"}
+{"text": "ハムレットにもう1回読めば、私は3回読んだことになります。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "読む takes を for the book, not に.", "source_text": "ハムレットをもう1回読めば、私は3回読んだことになります。", "model": "claude"}
+{"text": "ハムレットをもう1回読むれば、私は3回読んだことになります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Conditional of 読む is 読めば, not 読むれば.", "source_text": "ハムレットをもう1回読めば、私は3回読んだことになります。", "model": "claude"}
+{"text": "私は自分で決めて、1週間の休暇を取ることになった。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Own decision needs ことにした; ことになった implies others decided.", "source_text": "1週間の休暇を取っても良い事になった。", "model": "claude"}
+{"text": "1週間の休暇に取っても良い事になった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "休暇を取る takes を, not に.", "source_text": "1週間の休暇を取っても良い事になった。", "model": "claude"}
+{"text": "1週間の休暇を取りても良い事になった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "て-form of 取る is 取って, not 取りて.", "source_text": "1週間の休暇を取っても良い事になった。", "model": "claude"}

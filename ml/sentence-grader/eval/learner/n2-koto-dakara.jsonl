@@ -1,0 +1,6 @@
+{"id":"L-n2-koto-dakara-0-ok","point_id":"n2-koto-dakara","prompt":0,"text":"いつも時間を守る彼のことだから、もう着いているだろう。","label":"correct","error_type":null}
+{"id":"L-n2-koto-dakara-0-bad","point_id":"n2-koto-dakara","prompt":0,"text":"いつも時間を守る駅のことだから、もう着いているだろう。","label":"incorrect","error_type":"meaning","note":"のことだから is about a person whose habits you know; a station has none."}
+{"id":"L-n2-koto-dakara-1-ok","point_id":"n2-koto-dakara","prompt":1,"text":"忘れっぽい父のことだから、また眼鏡をなくすだろう。","label":"correct","error_type":null}
+{"id":"L-n2-koto-dakara-1-bad","point_id":"n2-koto-dakara","prompt":1,"text":"忘れっぽいの父のことだから、また眼鏡をなくすだろう。","label":"incorrect","error_type":"connection","note":"An い-adjective modifies a noun directly; の cannot be inserted."}
+{"id":"L-n2-koto-dakara-2-ok","point_id":"n2-koto-dakara","prompt":2,"text":"優しい祖母のことだから、きっと私を許してくれる。","label":"correct","error_type":null}
+{"id":"L-n2-koto-dakara-2-bad","point_id":"n2-koto-dakara","prompt":2,"text":"優しい祖母のことだから、きっと私が許してくれる。","label":"incorrect","error_type":"particle","note":"許してくれる has the grandmother as subject and the speaker as object marked with を."}

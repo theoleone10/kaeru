@@ -1,0 +1,7 @@
+{"text": "私の息子は落語家をなろうとしたんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "なる takes に, not を: 落語家になる.", "source_text": "私の息子は落語家になろうとしたんだ。", "model": "claude"}
+{"text": "来年、私は落語家になろうとします。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "A future plan needs ようと思います, not ようとします.", "source_text": "私の息子は落語家になろうとしたんだ。", "model": "claude"}
+{"text": "タイピストはその誤りに消そうとした。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "消す takes its object with を, not に.", "source_text": "タイピストはその誤りを消そうとした。", "model": "claude"}
+{"text": "彼女は事実が隠そうとした。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Transitive 隠す needs を for the facts, not が.", "source_text": "彼女は事実を隠そうとした。", "model": "claude"}
+{"text": "その船は三日前に出帆しようとしている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "'About to' ようとしている can't refer to three days ago.", "source_text": "その船はまさに出帆しようとしている。", "model": "claude"}
+{"text": "その船はまさに出帆しようとしているでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ているでした is invalid; past polite is ていました.", "source_text": "その船はまさに出帆しようとしている。", "model": "claude"}
+{"text": "彼女はその新しいドレスを着ようとしたら、とても似合っていた。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Finding it suits her needs 着てみたら; ようとしたら is before wearing.", "source_text": "彼女は事実を隠そうとした。", "model": "claude"}

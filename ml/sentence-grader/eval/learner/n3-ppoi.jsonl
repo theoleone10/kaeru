@@ -1,0 +1,6 @@
+{"id":"L-n3-ppoi-0-ok","point_id":"n3-ppoi","prompt":0,"text":"この上着は青っぽい色だ。","label":"correct","error_type":null}
+{"id":"L-n3-ppoi-0-bad","point_id":"n3-ppoi","prompt":0,"text":"この上着は青っぽいな色だ。","label":"incorrect","error_type":"connection","note":"っぽい is an い-adjective; it cannot take な before a noun."}
+{"id":"L-n3-ppoi-1-ok","point_id":"n3-ppoi","prompt":1,"text":"あいつは飽きっぽいよね。","label":"correct","error_type":null}
+{"id":"L-n3-ppoi-1-bad","point_id":"n3-ppoi","prompt":1,"text":"あいつは飽きるっぽいよね。","label":"incorrect","error_type":"connection","note":"っぽい attaches to the verb stem 飽き, not the dictionary form."}
+{"id":"L-n3-ppoi-2-ok","point_id":"n3-ppoi","prompt":2,"text":"彼の服は大人っぽいね。","label":"correct","error_type":null}
+{"id":"L-n3-ppoi-2-bad","point_id":"n3-ppoi","prompt":2,"text":"彼の服は大人っぽいますね。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective っぽい cannot take ます."}

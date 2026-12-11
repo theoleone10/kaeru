@@ -1,0 +1,6 @@
+{"id":"L-n1-to-wa-0-ok","point_id":"n1-to-wa","prompt":0,"text":"物静かな同級生が有名な歌手になるとは。","label":"correct","error_type":null}
+{"id":"L-n1-to-wa-0-bad","point_id":"n1-to-wa","prompt":0,"text":"物静かな同級生を有名な歌手になるとは。","label":"incorrect","error_type":"particle","note":"同級生 is the subject of なる and takes が, not を."}
+{"id":"L-n1-to-wa-1-ok","point_id":"n1-to-wa","prompt":1,"text":"テストがこんなに簡単だとは思わなかった。","label":"correct","error_type":null}
+{"id":"L-n1-to-wa-1-bad","point_id":"n1-to-wa","prompt":1,"text":"テストがこんなに簡単だとは思わないかった。","label":"incorrect","error_type":"ungrammatical","note":"Negative past is 思わなかった; 思わないかった is broken."}
+{"id":"L-n1-to-wa-2-ok","point_id":"n1-to-wa","prompt":2,"text":"ロックコンサートで先生に会うとは！","label":"correct","error_type":null}
+{"id":"L-n1-to-wa-2-bad","point_id":"n1-to-wa","prompt":2,"text":"ロックコンサートで先生を会うとは！","label":"incorrect","error_type":"particle","note":"会う takes the person with に (or と), not を."}

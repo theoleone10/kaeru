@@ -1,0 +1,6 @@
+{"text":"日本の大学に入るために、毎日勉強しています。","label":"correct","register":"polite","situation":"Explaining why you study every day","model":"claude"}
+{"text":"旅行のために、新しいかばんを買いました。","label":"correct","register":"polite","situation":"Showing a coworker your new travel bag","model":"claude"}
+{"text":"子どものために早く帰る。","label":"correct","register":"casual","situation":"Telling a friend why you leave work early","model":"claude"}
+{"text":"何のために働くの？","label":"correct","register":"casual","situation":"Asking a friend about their reason for working","model":"claude"}
+{"text":"写真を撮るために、朝早く山に登った。","label":"correct","register":"casual","situation":"Describing a sunrise photo trip","model":"claude"}
+{"text":"車を買うために、アルバイトをしています。","label":"correct","register":"polite","situation":"Explaining why you have a part-time job","model":"claude"}

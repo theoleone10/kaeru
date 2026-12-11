@@ -1,0 +1,6 @@
+{"id":"L-n5-ga-suki-0-ok","point_id":"n5-ga-suki","prompt":0,"text":"私はすしが好きです。","label":"correct","error_type":null}
+{"id":"L-n5-ga-suki-0-bad","point_id":"n5-ga-suki","prompt":0,"text":"私はすしが好きだです。","label":"incorrect","error_type":"connection","note":"だ and です stacked; 好きです alone is correct."}
+{"id":"L-n5-ga-suki-1-ok","point_id":"n5-ga-suki","prompt":1,"text":"兄は料理が上手です。","label":"correct","error_type":null}
+{"id":"L-n5-ga-suki-1-bad","point_id":"n5-ga-suki","prompt":1,"text":"兄は料理が上手くです。","label":"incorrect","error_type":"ungrammatical","note":"上手 is a な-adjective; 上手くです is not valid."}
+{"id":"L-n5-ga-suki-2-ok","point_id":"n5-ga-suki","prompt":2,"text":"あなたは英語がわかりますか。","label":"correct","error_type":null}
+{"id":"L-n5-ga-suki-2-bad","point_id":"n5-ga-suki","prompt":2,"text":"あなたは英語がわかるますか。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem わかり, not わかる."}

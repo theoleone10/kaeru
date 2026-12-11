@@ -1,0 +1,6 @@
+{"text":"嫌なことは早く忘れることだ。","label":"correct","register":"casual","situation":"Cheering up a friend after a bad day","model":"claude"}
+{"text":"道に迷ったら、人に聞くことです。","label":"correct","register":"polite","situation":"Giving travel advice to a new student","model":"claude"}
+{"text":"試験の前の日は、よく寝ることです。","label":"correct","register":"polite","situation":"Teacher advising students before an exam","model":"claude"}
+{"text":"痩せたいなら、夜遅く食べないことだ。","label":"correct","register":"casual","situation":"Giving diet advice to your brother","model":"claude"}
+{"text":"人の話は最後まで聞くことだ。","label":"correct","register":"casual","situation":"Advising a younger coworker","model":"claude"}
+{"text":"会話が上手になりたいなら、たくさん話すことです。","label":"correct","register":"polite","situation":"Advising a classmate on speaking practice","model":"claude"}

@@ -1,0 +1,2 @@
+{"text": "どうぞ窓を開けてくださいぞ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rough ぞ cannot follow polite request ください.", "source_text": "どうぞ窓を開けてください。", "model": "claude"}
+{"text": "どうぞ傘にお入りくださいぜ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual masculine ぜ clashes with honorific お入りください.", "source_text": "どうぞ傘にお入りください。", "model": "claude"}

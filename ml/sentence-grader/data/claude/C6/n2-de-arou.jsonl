@@ -1,0 +1,6 @@
+{"text":"明日は雨であろう。","label":"correct","register":"written","situation":"Writing a weather prediction in a diary","model":"claude"}
+{"text":"彼は来ないであろう。","label":"correct","register":"written","situation":"Writing that a guest probably won't attend","model":"claude"}
+{"text":"多くの人がこの決定に反対するであろう。","label":"correct","register":"written","situation":"Predicting opposition to a school rule change in an essay","model":"claude"}
+{"text":"この町は十年後も静かであろう。","label":"correct","register":"written","situation":"Writing about the future of your hometown","model":"claude"}
+{"text":"物価は今後も上がるであろう。","label":"correct","register":"written","situation":"Predicting rising prices in a report","model":"claude"}
+{"text":"それは容易ではないであろう。","label":"correct","register":"written","situation":"Judging a plan difficult in a written report","model":"claude"}

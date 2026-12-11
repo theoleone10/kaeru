@@ -1,0 +1,6 @@
+{"text": "法を常に公平であるとは限らない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of 公平である needs が, not を.", "source_text": "法が常に公平であるとは限らない。", "model": "claude"}
+{"text": "長年抱いていた夢を必ずしも叶うとは限らない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 叶う takes が, not を.", "source_text": "長年抱いていた夢が必ずしも叶うとは限らない。", "model": "claude"}
+{"text": "富は幸福がもたらすとは限らない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of もたらす needs を, not が.", "source_text": "富は幸福をもたらすとは限らない。", "model": "claude"}
+{"text": "雨が降るとは限らないから、傘を持っていこうよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Reason contradicts conclusion; meant 降らないとも限らない.", "source_text": "欲しいものがいつも手に入るとは限らないよ。", "model": "claude"}
+{"text": "人間は一度も動物より賢いとは限らない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "一度も needs full negation; clashes with partial とは限らない.", "source_text": "人間はいつも動物より賢いとは限らない。", "model": "claude"}
+{"text": "科学が人生のすべての問題を解決なさってきたとは限りません。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Honorific なさる cannot be used for science.", "source_text": "科学が人生のすべての問題を解決してきたとは限りません。", "model": "claude"}

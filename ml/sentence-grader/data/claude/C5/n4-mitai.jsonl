@@ -1,0 +1,7 @@
+{"text": "ところでさ、トムはまだ君と付き合いたいみたいでございます。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Casual ところでさ clashes with ultra-polite でございます.", "source_text": "ところでさ、トムはまだ君と付き合いたいみたいだよ。", "model": "claude"}
+{"text": "ところでさ、トムはまだ君を付き合いたいみたいだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "付き合う takes と, not を.", "source_text": "ところでさ、トムはまだ君と付き合いたいみたいだよ。", "model": "claude"}
+{"text": "子供と言えど、子供みたいに拗ねる時もある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Concession 'though a child' makes no sense with 'like a child'.", "source_text": "大人と言えど、子供みたいに拗ねる時もある。", "model": "claude"}
+{"text": "大人と言えど、子供みたいに拗ねるの時もある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "A verb modifies 時 directly; の is wrong.", "source_text": "大人と言えど、子供みたいに拗ねる時もある。", "model": "claude"}
+{"text": "子供みたいなことがするんなら、そのように扱われるってことだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "する takes を for the act, not が.", "source_text": "子供みたいなことをするんなら、そのように扱われるってことだよ。", "model": "claude"}
+{"text": "子供みたいなことをするんなら、そのように扱いられるってことだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Wrong passive; 扱う becomes 扱われる.", "source_text": "子供みたいなことをするんなら、そのように扱われるってことだよ。", "model": "claude"}
+{"text": "トムはこの国を住みたいみたいだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "住む takes に for the place, not を.", "source_text": "トムはこの国に住みたいんだ。", "model": "claude"}

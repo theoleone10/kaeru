@@ -1,0 +1,5 @@
+{"text": "高橋さんはあなたと一緒に行くことに同意なさったさ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific なさった clashes with offhand casual さ.", "source_text": "高橋さんは君と一緒に、行くことに同意した。", "model": "claude"}
+{"text": "高橋さんは君と一緒に行きることに同意したさ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "行く is godan; 行きる is not a valid form.", "source_text": "高橋さんは君と一緒に、行くことに同意した。", "model": "claude"}
+{"text": "いつ出発するのかさ、教えて下さい。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual filler さ clashes with polite 教えて下さい.", "source_text": "いつ出発するのか教えて下さい。", "model": "claude"}
+{"text": "彼はおじいさんを似ているさ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "似る takes に, not を.", "source_text": "彼は彼のおじいさんに似ている。", "model": "claude"}
+{"text": "王さんは中国に出身さ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Origin needs 中国の出身, not に.", "source_text": "王さんは中国の出身です。", "model": "claude"}

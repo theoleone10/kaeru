@@ -4,7 +4,6 @@
 {"text":"部屋を片づけないことには、お客さんを呼びられません。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"呼びられません is an invalid potential conjugation of 呼ぶ; should be 呼べません.","source_text":"部屋を片づけないことには、お客さんを呼べません。"}
 {"text":"検査をしないことには、医者は薬を出しました。","label":"incorrect","error_type":"lookalike","register":"polite","note":"Uses ないことには instead of ないで or ずに for acting without testing.","source_text":"検査をしないことには、病名はわかりません。"}
 {"text":"検査を取らないことには、病名はわかりません。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 検査を取る is an unnatural collocation; use 検査をする or 受ける.","source_text":"検査をしないことには、病名はわかりません。"}
-{"text":"お金がないことには、何をできない。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of も; negative polarity requires 何もできない.","source_text":"お金がないことには、何もできない。"}
 {"text":"お金がないことには、幸せになれる。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses ないことには where なくても is needed to express 'even without'.","source_text":"お金がないことには、何もできない。"}
 {"text":"起きることをしてくれないことには、布団が片づけられない。","label":"incorrect","error_type":"unnatural","register":"casual","note":"Awkward nominalization 起きることをする; natives simply say 起きてくれない.","source_text":"起きてくれないことには、布団が片づけられない。"}
 {"text":"起きてくれないことには、布団が片づけるられない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"片づけるられない is an invalid potential conjugation; should be 片づけられない.","source_text":"起きてくれないことには、布団が片づけられない。"}

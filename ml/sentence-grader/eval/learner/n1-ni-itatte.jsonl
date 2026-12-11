@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-itatte-0-ok","point_id":"n1-ni-itatte","prompt":0,"text":"問題が一面に載るに至って、会社はやっと謝った。","label":"correct","error_type":null}
+{"id":"L-n1-ni-itatte-0-bad","point_id":"n1-ni-itatte","prompt":0,"text":"問題が一面に載ったに至って、会社はやっと謝った。","label":"incorrect","error_type":"connection","note":"に至って takes the dictionary form, not the た-form."}
+{"id":"L-n1-ni-itatte-1-ok","point_id":"n1-ni-itatte","prompt":1,"text":"この店は、食べ物から家具に至るまで売っている。","label":"correct","error_type":null}
+{"id":"L-n1-ni-itatte-1-bad","point_id":"n1-ni-itatte","prompt":1,"text":"この店は、食べ物から家具に至るまでが売っている。","label":"incorrect","error_type":"particle","note":"売る needs を for its object, not が."}
+{"id":"L-n1-ni-itatte-2-ok","point_id":"n1-ni-itatte","prompt":2,"text":"うちはみんなスポーツ好きで、祖母に至っては毎朝走っている。","label":"correct","error_type":null}
+{"id":"L-n1-ni-itatte-2-bad","point_id":"n1-ni-itatte","prompt":2,"text":"うちはみんなスポーツ好きで、祖母に至っては毎朝走ってある。","label":"incorrect","error_type":"ungrammatical","note":"走ってある is wrong for an ongoing habit; 走っている."}

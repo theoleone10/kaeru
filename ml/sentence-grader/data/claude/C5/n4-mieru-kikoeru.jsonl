@@ -1,0 +1,8 @@
+{"text": "見慣れない青い鳥を屋根の上にみえる。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "What is seen with 見える takes が, not を.", "source_text": "見慣れない青い鳥が屋根の上にみえる。", "model": "claude"}
+{"text": "ごめん、君の言ったことをよく聞こえなかった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "What is heard with 聞こえる takes が, not を.", "source_text": "ごめん、君の言ったことよく聞こえなかった。", "model": "claude"}
+{"text": "見慣れないの青い鳥が屋根の上にみえる。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Negative verbs modify nouns directly: 見慣れない青い鳥.", "source_text": "見慣れない青い鳥が屋根の上にみえる。", "model": "claude"}
+{"text": "屋根の上の青い鳥を見えてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "見える is non-volitional; a request needs 見てください.", "source_text": "見慣れない青い鳥が屋根の上にみえる。", "model": "claude"}
+{"text": "この映画館では昔の映画が見える。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Being able to watch films there needs 見られる, not 見える.", "source_text": "微粒子は肉眼ではほとんど見えない。", "model": "claude"}
+{"text": "このアプリで日本のラジオが聞こえる。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Being able to listen via an app needs 聞ける, not 聞こえる.", "source_text": "ごめん、君の言ったことよく聞こえなかった。", "model": "claude"}
+{"text": "ごめん、君のおっしゃったことがよく聞こえなかった。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific おっしゃった clashes with casual ごめん and 君.", "source_text": "ごめん、君の言ったことよく聞こえなかった。", "model": "claude"}
+{"text": "トムをとても年老いているように見えた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The person who looks old takes は/が, not を.", "source_text": "トムはとても年老いているように見えた。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n4-nai-to-ikenai-0-ok","point_id":"n4-nai-to-ikenai","prompt":0,"text":"そろそろ家に帰らないといけません。","label":"correct","error_type":null}
+{"id":"L-n4-nai-to-ikenai-0-bad","point_id":"n4-nai-to-ikenai","prompt":0,"text":"そろそろ家に帰らないといけませんです。","label":"incorrect","error_type":"register","note":"ません plus です stacks polite endings and is wrong."}
+{"id":"L-n4-nai-to-ikenai-1-ok","point_id":"n4-nai-to-ikenai","prompt":1,"text":"毎日、薬を飲まなきゃ。","label":"correct","error_type":null}
+{"id":"L-n4-nai-to-ikenai-1-bad","point_id":"n4-nai-to-ikenai","prompt":1,"text":"毎日、薬を飲むなきゃ。","label":"incorrect","error_type":"connection","note":"なきゃ attaches to the ない-stem: 飲まなきゃ."}
+{"id":"L-n4-nai-to-ikenai-2-ok","point_id":"n4-nai-to-ikenai","prompt":2,"text":"明日までに、レポートを出さなくちゃいけない。","label":"correct","error_type":null}
+{"id":"L-n4-nai-to-ikenai-2-bad","point_id":"n4-nai-to-ikenai","prompt":2,"text":"明日までに、レポートが出さなくちゃいけない。","label":"incorrect","error_type":"particle","note":"The object of 出す is marked with を, not が."}

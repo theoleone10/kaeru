@@ -1,0 +1,6 @@
+{"id":"L-n4-te-shimau-0-ok","point_id":"n4-te-shimau","prompt":0,"text":"傘をバスの中に忘れてしまいました。","label":"correct","error_type":null}
+{"id":"L-n4-te-shimau-0-bad","point_id":"n4-te-shimau","prompt":0,"text":"傘をバスの中に忘れでしまいました。","label":"incorrect","error_type":"connection","note":"忘れる takes て, not で, before しまう."}
+{"id":"L-n4-te-shimau-1-ok","point_id":"n4-te-shimau","prompt":1,"text":"朝のうちに、部屋の掃除を全部してしまいました。","label":"correct","error_type":null}
+{"id":"L-n4-te-shimau-1-bad","point_id":"n4-te-shimau","prompt":1,"text":"朝のうちに、部屋の掃除を全部してしまうでした。","label":"incorrect","error_type":"connection","note":"Past needs しまいました; しまうでした is wrong."}
+{"id":"L-n4-te-shimau-2-ok","point_id":"n4-te-shimau","prompt":2,"text":"寝坊して、遅れてしまいました。","label":"correct","error_type":null}
+{"id":"L-n4-te-shimau-2-bad","point_id":"n4-te-shimau","prompt":2,"text":"寝坊して、遅れてしまいましたです。","label":"incorrect","error_type":"register","note":"ましたです stacks polite endings and is wrong."}

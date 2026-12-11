@@ -1,0 +1,6 @@
+{"text":"母は今、電話中です。","label":"correct","register":"polite","situation":"Answering a visitor at the door","model":"claude"}
+{"text":"夏休み中に京都へ行きました。","label":"correct","register":"polite","situation":"Talking about summer vacation","model":"claude"}
+{"text":"昨日は一日中寝ていた。","label":"correct","register":"casual","situation":"Telling a friend about a lazy day","model":"claude"}
+{"text":"授業中に寝てはいけません。","label":"correct","register":"polite","situation":"A teacher warning the class","model":"claude"}
+{"text":"このレポートは今日中に出してください。","label":"correct","register":"polite","situation":"A boss giving a deadline","model":"claude"}
+{"text":"家中を掃除した。","label":"correct","register":"casual","situation":"Saying you cleaned the whole house","model":"claude"}

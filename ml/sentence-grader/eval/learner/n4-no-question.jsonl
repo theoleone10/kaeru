@@ -1,0 +1,6 @@
+{"id":"L-n4-no-question-0-ok","point_id":"n4-no-question","prompt":0,"text":"何かあったの？","label":"correct","error_type":null}
+{"id":"L-n4-no-question-0-bad","point_id":"n4-no-question","prompt":0,"text":"何かあったなの？","label":"incorrect","error_type":"connection","note":"After a verb, の attaches directly; なの is only for nouns and な-adjectives."}
+{"id":"L-n4-no-question-1-ok","point_id":"n4-no-question","prompt":1,"text":"パーティーには行かないの？","label":"correct","error_type":null}
+{"id":"L-n4-no-question-1-bad","point_id":"n4-no-question","prompt":1,"text":"パーティーには行かないますの？","label":"incorrect","error_type":"ungrammatical","note":"ないます is a broken form; casual の follows 行かない."}
+{"id":"L-n4-no-question-2-ok","point_id":"n4-no-question","prompt":2,"text":"頭が痛いの。","label":"correct","error_type":null}
+{"id":"L-n4-no-question-2-bad","point_id":"n4-no-question","prompt":2,"text":"頭が痛いなの。","label":"incorrect","error_type":"connection","note":"い-adjective takes の directly, not なの."}

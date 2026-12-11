@@ -1,0 +1,6 @@
+{"text":"あ、雪が降ってる！","label":"correct","register":"casual","situation":"Noticing snow outside the window","model":"claude"}
+{"text":"私が電話します。","label":"correct","register":"polite","situation":"Volunteering to call the restaurant","model":"claude"}
+{"text":"今日は風が強いね。","label":"correct","register":"casual","situation":"Walking outside with a friend on a windy day","model":"claude"}
+{"text":"兄はせが高いです。","label":"correct","register":"polite","situation":"Describing your older brother","model":"claude"}
+{"text":"窓が開いています。","label":"correct","register":"polite","situation":"Pointing out an open window to a teacher","model":"claude"}
+{"text":"だれがこのケーキを作りましたか。","label":"correct","register":"polite","situation":"Asking who made the cake at a party","model":"claude"}

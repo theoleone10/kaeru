@@ -1,0 +1,7 @@
+{"text": "宇宙の利用は、日本の参加に関する限りでは、非軍事的目的を限定されるべきである。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Passive 限定される needs に for the limit: 目的に限定される.", "source_text": "宇宙の利用は、日本の参加に関する限りでは、非軍事的目的に限定されるべきである。", "model": "claude"}
+{"text": "トムは疲れるべきだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "べき needs a controllable action; getting tired is involuntary.", "source_text": "トムは待つべきだ。", "model": "claude"}
+{"text": "トムは静かな待つべきだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb form of 静か is 静かに, not 静かな.", "source_text": "トムは待つべきだ。", "model": "claude"}
+{"text": "適切なときに適切な措置に講ずるべきです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "講ずる takes を: 措置を講ずる.", "source_text": "適切なときに適切な措置を講ずるべきです。", "model": "claude"}
+{"text": "適切なときに適切の措置を講ずるべきです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "適切 is a な-adjective; 適切の措置 is wrong.", "source_text": "適切なときに適切な措置を講ずるべきです。", "model": "claude"}
+{"text": "適切なときに適切な措置を講ずるべきじゃん。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Stiff 措置を講ずる clashes with slangy じゃん.", "source_text": "適切なときに適切な措置を講ずるべきです。", "model": "claude"}
+{"text": "あなたは御両親の期待を応えるべきだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "応える takes に: 期待に応える.", "source_text": "あなたは御両親の期待に応えるべきだ。", "model": "claude"}

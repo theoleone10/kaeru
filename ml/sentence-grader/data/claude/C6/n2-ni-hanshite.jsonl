@@ -1,0 +1,6 @@
+{"text":"その服装は校則に反する。","label":"correct","register":"written","situation":"Pointing out clothing breaks school rules","model":"claude"}
+{"text":"約束に反して、彼は来なかった。","label":"correct","register":"written","situation":"Writing that a friend broke his promise to come","model":"claude"}
+{"text":"天気予報に反して、一日中晴れた。","label":"correct","register":"written","situation":"Noting sunny weather despite a rainy forecast","model":"claude"}
+{"text":"期待に反して、映画はつまらなかった。","label":"correct","register":"written","situation":"Reviewing a disappointing movie","model":"claude"}
+{"text":"本人の希望に反して、彼は転勤になった。","label":"correct","register":"written","situation":"Reporting a coworker transferred against his wishes","model":"claude"}
+{"text":"会社の規則に反することはできません。","label":"correct","register":"polite","situation":"Declining a customer's request that breaks company rules","model":"claude"}

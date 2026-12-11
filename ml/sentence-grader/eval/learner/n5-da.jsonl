@@ -1,0 +1,6 @@
+{"id":"L-n5-da-0-ok","point_id":"n5-da","prompt":0,"text":"明日は学校が休みだ。","label":"correct","error_type":null}
+{"id":"L-n5-da-0-bad","point_id":"n5-da","prompt":0,"text":"明日は学校が休みなだ。","label":"incorrect","error_type":"ungrammatical","note":"な and だ cannot be stacked after a noun."}
+{"id":"L-n5-da-1-ok","point_id":"n5-da","prompt":1,"text":"昨日の夜は雨だったよ。","label":"correct","error_type":null}
+{"id":"L-n5-da-1-bad","point_id":"n5-da","prompt":1,"text":"昨日の夜は雨だったです。","label":"incorrect","error_type":"register","note":"Plain だった cannot take です."}
+{"id":"L-n5-da-2-ok","point_id":"n5-da","prompt":2,"text":"田中さんは先生じゃないよ。","label":"correct","error_type":null}
+{"id":"L-n5-da-2-bad","point_id":"n5-da","prompt":2,"text":"田中さんは先生じゃないだよ。","label":"incorrect","error_type":"connection","note":"じゃない is already complete; だ cannot follow it."}

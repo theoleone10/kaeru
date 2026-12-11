@@ -1,0 +1,6 @@
+{"id":"L-n5-yori-0-ok","point_id":"n5-yori","prompt":0,"text":"この町は私の町より大きいです。","label":"correct","error_type":null}
+{"id":"L-n5-yori-0-bad","point_id":"n5-yori","prompt":0,"text":"この町は私の町をより大きいです。","label":"incorrect","error_type":"particle","note":"より directly follows the noun; を cannot come before it."}
+{"id":"L-n5-yori-1-ok","point_id":"n5-yori","prompt":1,"text":"今日は昨日より雨が多いです。","label":"correct","error_type":null}
+{"id":"L-n5-yori-1-bad","point_id":"n5-yori","prompt":1,"text":"今日は昨日より雨が多くです。","label":"incorrect","error_type":"connection","note":"い-adjective before です stays 多い, not 多く."}
+{"id":"L-n5-yori-2-ok","point_id":"n5-yori","prompt":2,"text":"姉は私より年上です。","label":"correct","error_type":null}
+{"id":"L-n5-yori-2-bad","point_id":"n5-yori","prompt":2,"text":"姉は私より年上だです。","label":"incorrect","error_type":"connection","note":"Nouns take です or だ, never both stacked."}

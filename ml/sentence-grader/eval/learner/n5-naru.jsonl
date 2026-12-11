@@ -1,0 +1,6 @@
+{"id":"L-n5-naru-0-ok","point_id":"n5-naru","prompt":0,"text":"だんだん暑くなりました。","label":"correct","error_type":null}
+{"id":"L-n5-naru-0-bad","point_id":"n5-naru","prompt":0,"text":"だんだん暑いになりました。","label":"incorrect","error_type":"connection","note":"An い-adjective needs く before なる, not い plus に."}
+{"id":"L-n5-naru-1-ok","point_id":"n5-naru","prompt":1,"text":"私は看護師になりたいです。","label":"correct","error_type":null}
+{"id":"L-n5-naru-1-bad","point_id":"n5-naru","prompt":1,"text":"私は看護師になるたいです。","label":"incorrect","error_type":"connection","note":"たい attaches to the stem なり, not the dictionary form."}
+{"id":"L-n5-naru-2-ok","point_id":"n5-naru","prompt":2,"text":"やっと春になりました。","label":"correct","error_type":null}
+{"id":"L-n5-naru-2-bad","point_id":"n5-naru","prompt":2,"text":"やっと春になれました。","label":"incorrect","error_type":"unnatural","note":"春になれました is not how to say spring came; use になりました."}

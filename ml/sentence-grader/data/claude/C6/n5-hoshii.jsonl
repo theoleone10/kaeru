@@ -1,0 +1,6 @@
+{"text":"水がほしい。","label":"correct","register":"casual","situation":"Feeling thirsty after a walk with a friend","model":"claude"}
+{"text":"もっと時間がほしい。","label":"correct","register":"casual","situation":"Complaining about a busy week to a friend","model":"claude"}
+{"text":"赤いくつがほしいです。","label":"correct","register":"polite","situation":"Telling a shop clerk what you're looking for","model":"claude"}
+{"text":"今は車はほしくないです。","label":"correct","register":"polite","situation":"Answering a coworker's question about cars","model":"claude"}
+{"text":"子どものころ、犬がほしかった。","label":"correct","register":"casual","situation":"Remembering childhood wishes with a friend","model":"claude"}
+{"text":"どんなかばんがほしいですか。","label":"correct","register":"polite","situation":"Asking a customer about the bag they want","model":"claude"}

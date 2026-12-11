@@ -1,0 +1,4 @@
+{"text": "私は人を言葉より行いで判断されます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific される used for the speaker's own action.", "source_text": "人は言葉より行いで判断される。", "model": "claude"}
+{"text": "部長は人を言葉より行いを判断されます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Means of judging needs で; 行いを makes a double を.", "source_text": "人は言葉より行いで判断される。", "model": "claude"}
+{"text": "私は大抵、午後になるとコーヒーを飲まれます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific 飲まれる cannot describe the speaker's own habit.", "source_text": "大抵、午後になると睡魔に襲われるんだよな。", "model": "claude"}
+{"text": "私は最近、洗練された製品ばかり選ばれます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific 選ばれる used for oneself; should be 選びます.", "source_text": "最近は洗練された製品が多くて選ぶのに迷う。", "model": "claude"}

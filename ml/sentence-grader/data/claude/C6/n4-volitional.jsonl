@@ -1,0 +1,6 @@
+{"text":"写真を撮ろう！","label":"correct","register":"casual","situation":"Suggesting a photo with friends on a trip","model":"claude"}
+{"text":"駅まで送ろうか？","label":"correct","register":"casual","situation":"Offering to drive a friend to the station","model":"claude"}
+{"text":"一緒に昼ご飯を食べよう。","label":"correct","register":"casual","situation":"Inviting a classmate to lunch","model":"claude"}
+{"text":"週末、海に行こうよ。","label":"correct","register":"casual","situation":"Suggesting a weekend trip to the beach","model":"claude"}
+{"text":"よし、明日から毎日走ろう。","label":"correct","register":"casual","situation":"Deciding to start running every day","model":"claude"}
+{"text":"そろそろ出かけようか。","label":"correct","register":"casual","situation":"Suggesting to family that it's time to leave","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"山田先生はやさしいです。","label":"correct","register":"polite","situation":"Describing your teacher to a parent","model":"claude"}
+{"text":"佐藤さん、おはようございます。","label":"correct","register":"polite","situation":"Greeting a coworker in the morning","model":"claude"}
+{"text":"太郎くん、元気？","label":"correct","register":"casual","situation":"Greeting a younger boy you know","model":"claude"}
+{"text":"ゆみちゃん、これあげる。","label":"correct","register":"casual","situation":"Giving a little girl a present","model":"claude"}
+{"text":"木村さんはどこですか。","label":"correct","register":"polite","situation":"Asking where a coworker is","model":"claude"}
+{"text":"田中先生、質問があります。","label":"correct","register":"polite","situation":"Raising your hand to ask a teacher something","model":"claude"}

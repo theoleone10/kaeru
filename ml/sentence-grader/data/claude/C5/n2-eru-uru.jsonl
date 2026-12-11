@@ -4,7 +4,6 @@
 {"text":"白いに塗られているので、この家が実際よりも大きく見えることはあり得る。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"白いに is ungrammatical; い-adjective 白い must conjugate as 白く before a verb.","source_text":"白く塗られているので、この家は実際よりも大きく見える。"}
 {"text":"彼は吠える犬を激しく蹴てしまったので、訴えられることはあり得る。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"蹴て is an invalid て-form of godan 蹴る; should be 蹴って.","source_text":"彼は吠える犬を激しく蹴った。"}
 {"text":"吠える犬に襲われた彼は、仕方なく犬を激しく蹴り得なかった。","label":"incorrect","error_type":"lookalike","register":"written","note":"Confuses 〜得なかった with 〜ざるを得なかった, contradicting 仕方なく.","source_text":"彼は吠える犬を激しく蹴った。"}
-{"text":"緊張して気の利いたことが言えなくなるのは、誰にでも起こり得ますが、やっぱり悔しいよな。","label":"incorrect","error_type":"register","register":"polite","note":"Mixes formal polite 起こり得ますが with rough casual よな in one sentence.","source_text":"気の利いたことが言いたいけれどいえないなあ。"}
 {"text":"緊張すると、頭の良い言葉を口から出すことができない事態は起こり得る。","label":"incorrect","error_type":"unnatural","register":"written","note":"Unnatural collocation 頭の良い言葉を口から出す; natives say 気の利いたことを言う.","source_text":"気の利いたことが言いたいけれどいえないなあ。"}
 {"text":"私は車を買い得るだけのお金がある。","label":"incorrect","error_type":"lookalike","register":"casual","note":"Uses 買い得る for affordability where the potential form 買える is required.","source_text":"私は車を買えるだけのお金がある。"}
 {"text":"私には車を買えるだけの資金があり、大きな車も上手に運転し得る。","label":"incorrect","error_type":"meaning","register":"written","note":"〜得る expresses logical possibility, not personal skill like driving well.","source_text":"私は車を買えるだけのお金がある。"}

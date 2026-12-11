@@ -1,0 +1,6 @@
+{"text":"父は寝たら最後、何をしても起きない。","label":"correct","register":"casual","situation":"Complaining about a father who sleeps deeply","model":"claude"}
+{"text":"彼女に貸したが最後、本は戻ってこない。","label":"correct","register":"casual","situation":"Warning a friend about lending books","model":"claude"}
+{"text":"このお菓子は開けたら最後、全部食べてしまう。","label":"correct","register":"casual","situation":"Talking about a favorite snack","model":"claude"}
+{"text":"一度嘘をついたら最後、信用は取り戻せません。","label":"correct","register":"polite","situation":"Giving advice about honesty at work","model":"claude"}
+{"text":"弟は漫画を読み始めたが最後、呼んでも返事をしない。","label":"correct","register":"casual","situation":"Complaining about a brother absorbed in comics","model":"claude"}
+{"text":"あの店に入ったが最後、何か買わずには出られない。","label":"correct","register":"casual","situation":"Talking about a tempting shop","model":"claude"}

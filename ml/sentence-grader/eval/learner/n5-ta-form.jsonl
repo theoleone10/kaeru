@@ -1,0 +1,6 @@
+{"id":"L-n5-ta-form-0-ok","point_id":"n5-ta-form","prompt":0,"text":"昨日、アクション映画を見た。","label":"correct","error_type":null}
+{"id":"L-n5-ta-form-0-bad","point_id":"n5-ta-form","prompt":0,"text":"明日、アクション映画を見た。","label":"incorrect","error_type":"meaning","note":"The past form cannot describe tomorrow."}
+{"id":"L-n5-ta-form-1-ok","point_id":"n5-ta-form","prompt":1,"text":"もう朝ご飯食べた？","label":"correct","error_type":null}
+{"id":"L-n5-ta-form-1-bad","point_id":"n5-ta-form","prompt":1,"text":"もう朝ご飯食べるた？","label":"incorrect","error_type":"ungrammatical","note":"食べる becomes 食べた; 食べるた is wrong."}
+{"id":"L-n5-ta-form-2-ok","point_id":"n5-ta-form","prompt":2,"text":"先週、友だちと海に行った。","label":"correct","error_type":null}
+{"id":"L-n5-ta-form-2-bad","point_id":"n5-ta-form","prompt":2,"text":"来週、友だちと海に行った。","label":"incorrect","error_type":"meaning","note":"The past form cannot describe next week."}

@@ -1,0 +1,6 @@
+{"text":"昔のままですね。","label":"correct","register":"polite","situation":"Visiting your old hometown with a teacher","model":"claude"}
+{"text":"立ったままご飯を食べた。","label":"correct","register":"casual","situation":"Telling a friend you ate standing up","model":"claude"}
+{"text":"そのまま置いてください。","label":"correct","register":"polite","situation":"Asking a delivery person to leave the box","model":"claude"}
+{"text":"めがねをかけたままお風呂に入った。","label":"correct","register":"casual","situation":"Laughing about forgetting to take off glasses","model":"claude"}
+{"text":"帽子をかぶったまま写真をとりました。","label":"correct","register":"polite","situation":"Describing how you took your ID photo","model":"claude"}
+{"text":"このお茶は冷たいまま飲みます。","label":"correct","register":"polite","situation":"Explaining how to drink a summer tea","model":"claude"}

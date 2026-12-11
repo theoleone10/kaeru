@@ -1,0 +1,6 @@
+{"text":"母によれば、雨らしい。","label":"correct","register":"casual","situation":"Passing on the weather news to a sibling","model":"claude"}
+{"text":"彼によると、無理らしい。","label":"correct","register":"casual","situation":"Reporting a friend's answer about a favor","model":"claude"}
+{"text":"新聞によると、物価が上がるそうです。","label":"correct","register":"polite","situation":"Chatting with a coworker about prices","model":"claude"}
+{"text":"友達の話によると、あの映画は面白いらしい。","label":"correct","register":"casual","situation":"Suggesting a movie to watch this weekend","model":"claude"}
+{"text":"調査によると、若い人は本をあまり読まないそうです。","label":"correct","register":"polite","situation":"Presenting survey results in class","model":"claude"}
+{"text":"ラジオによれば、電車が止まっているそうです。","label":"correct","register":"polite","situation":"Telling a boss why you might be late","model":"claude"}

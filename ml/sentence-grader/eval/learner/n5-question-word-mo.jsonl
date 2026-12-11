@@ -1,0 +1,6 @@
+{"id":"L-n5-question-word-mo-0-ok","point_id":"n5-question-word-mo","prompt":0,"text":"朝ご飯は何も食べませんでした。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-mo-0-bad","point_id":"n5-question-word-mo","prompt":0,"text":"朝ご飯は何も食べました。","label":"incorrect","error_type":"connection","note":"何も needs a negative verb."}
+{"id":"L-n5-question-word-mo-1-ok","point_id":"n5-question-word-mo","prompt":1,"text":"店にだれもいません。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-mo-1-bad","point_id":"n5-question-word-mo","prompt":1,"text":"店にだれもがいません。","label":"incorrect","error_type":"ungrammatical","note":"だれもが means everyone; だれも needs a negative verb."}
+{"id":"L-n5-question-word-mo-2-ok","point_id":"n5-question-word-mo","prompt":2,"text":"午後はだれにも電話しませんでした。","label":"correct","error_type":null}
+{"id":"L-n5-question-word-mo-2-bad","point_id":"n5-question-word-mo","prompt":2,"text":"午後はだれにも電話しました。","label":"incorrect","error_type":"connection","note":"だれにも needs a negative verb."}

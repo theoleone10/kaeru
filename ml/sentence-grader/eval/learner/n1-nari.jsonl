@@ -1,0 +1,6 @@
+{"id":"L-n1-nari-0-ok","point_id":"n1-nari","prompt":0,"text":"兄は家に帰るなり、冷蔵庫へ走った。","label":"correct","error_type":null}
+{"id":"L-n1-nari-0-bad","point_id":"n1-nari","prompt":0,"text":"私は家に帰るなり、冷蔵庫へ走った。","label":"incorrect","error_type":"meaning","note":"なり describes another person's reaction, not the speaker's own action."}
+{"id":"L-n1-nari-1-ok","point_id":"n1-nari","prompt":1,"text":"客は店に入るなり、大声で叫び出した。","label":"correct","error_type":null}
+{"id":"L-n1-nari-1-bad","point_id":"n1-nari","prompt":1,"text":"客は店を入るなり、大声で叫び出した。","label":"incorrect","error_type":"particle","note":"入る takes the destination with に, not を."}
+{"id":"L-n1-nari-2-ok","point_id":"n1-nari","prompt":2,"text":"友達は私の髪型を見るなり、笑い出した。","label":"correct","error_type":null}
+{"id":"L-n1-nari-2-bad","point_id":"n1-nari","prompt":2,"text":"友達は私の髪型を見るなり、笑い出そう。","label":"incorrect","error_type":"meaning","note":"なり reports what actually happened next; volition cannot follow."}

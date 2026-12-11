@@ -1,0 +1,6 @@
+{"text":"休業を余儀なくされた。","label":"correct","register":"written","situation":"Reporting a shop was forced to close temporarily","model":"claude"}
+{"text":"大雪のため、試合は延期を余儀なくされた。","label":"correct","register":"written","situation":"Reporting a game postponed by snow","model":"claude"}
+{"text":"赤字により、その店は閉店を余儀なくされた。","label":"correct","register":"written","situation":"Reporting a shop closed due to losses","model":"claude"}
+{"text":"事故の影響で、電車は運休を余儀なくされました。","label":"correct","register":"polite","situation":"Explaining train cancellations after an accident","model":"claude"}
+{"text":"円高により、計画の変更を余儀なくされました。","label":"correct","register":"polite","situation":"Explaining a forced change of business plans","model":"claude"}
+{"text":"工事のため、住民は一時的な避難を余儀なくされた。","label":"correct","register":"written","situation":"Reporting residents forced to evacuate during construction","model":"claude"}

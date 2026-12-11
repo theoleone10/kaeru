@@ -1,0 +1,6 @@
+{"id":"L-n3-beki-0-ok","point_id":"n3-beki","prompt":0,"text":"日本に来たら、京都には行くべきです。","label":"correct","error_type":null}
+{"id":"L-n3-beki-0-bad","point_id":"n3-beki","prompt":0,"text":"日本に来たら、京都には行くべきだです。","label":"incorrect","error_type":"connection","note":"Stacked endings: べきだ cannot be followed by です."}
+{"id":"L-n3-beki-1-ok","point_id":"n3-beki","prompt":1,"text":"もっとお金を貯めておくべきだった。","label":"correct","error_type":null}
+{"id":"L-n3-beki-1-bad","point_id":"n3-beki","prompt":1,"text":"もっとお金を貯めておくべきがった。","label":"incorrect","error_type":"ungrammatical","note":"Past is べきだった; べきがった is not a form."}
+{"id":"L-n3-beki-2-ok","point_id":"n3-beki","prompt":2,"text":"電車の中で大きな声で話すべきではない。","label":"correct","error_type":null}
+{"id":"L-n3-beki-2-bad","point_id":"n3-beki","prompt":2,"text":"電車の中が大きな声で話すべきではない。","label":"incorrect","error_type":"particle","note":"Place of action needs で or に, not が."}

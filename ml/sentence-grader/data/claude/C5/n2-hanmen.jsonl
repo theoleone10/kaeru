@@ -1,0 +1,5 @@
+{"text": "父は厳しい反面、とても怖いです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "反面 needs contrasting traits; strict and scary point the same way.", "source_text": "父は厳しい一方で、とても家族思いです。", "model": "claude"}
+{"text": "父は厳しい反面、家族を思いやりがあります。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "思いやりがある takes に for its target, not を.", "source_text": "父は厳しい一方で、とても家族思いです。", "model": "claude"}
+{"text": "その双子の姉は明るい反面、妹はおとなしい。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "反面 contrasts sides of one subject; two people need 一方.", "source_text": "その双子はよく似ているので一方を他方と区別するのはほとんど不可能だ。", "model": "claude"}
+{"text": "その双子はよく似ている反面、性格は全然違うだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Verb 違う cannot take だ; should end 違う.", "source_text": "その双子はよく似ているので一方を他方と区別するのはほとんど不可能だ。", "model": "claude"}
+{"text": "兄はそのことを知っている反面、弟は知らない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "反面 cannot contrast two different people; use 一方.", "source_text": "一方は知っているが他方は知らない。", "model": "claude"}

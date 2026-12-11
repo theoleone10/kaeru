@@ -1,0 +1,7 @@
+{"text": "だれが私のハンドバッグに持っていったのかしら。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 持つ needs を, not に.", "source_text": "だれが私のハンドバッグを持っていったのかしら。", "model": "claude"}
+{"text": "これから温度が下がってきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Past てきた describes change up to now; clashes with これから.", "source_text": "朝から温度が下がってきた。", "model": "claude"}
+{"text": "朝から今まで温度が下がっていく。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Change up to now needs てきた; ていく points to the future.", "source_text": "朝から温度が下がってきた。", "model": "claude"}
+{"text": "朝から温度を下がってきた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 下がる takes が, not を.", "source_text": "朝から温度が下がってきた。", "model": "claude"}
+{"text": "犬は尻尾を振りながら、飼い主をついて行った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ついて行く takes the person followed with に, not を.", "source_text": "犬は尻尾を振りながら、飼い主について行った。", "model": "claude"}
+{"text": "犬は尻尾を振るながら、飼い主について行った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ながら attaches to the ます-stem: 振りながら.", "source_text": "犬は尻尾を振りながら、飼い主について行った。", "model": "claude"}
+{"text": "入院してるトムのお見舞いを行ってきたんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Purpose of going takes に: お見舞いに行く, not を.", "source_text": "入院してるトムのお見舞いに行ってきたんだ。", "model": "claude"}

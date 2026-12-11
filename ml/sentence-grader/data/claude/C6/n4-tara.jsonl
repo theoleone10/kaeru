@@ -1,0 +1,6 @@
+{"text":"宿題が終わったら、遊ぼう。","label":"correct","register":"casual","situation":"Making after-homework plans with a sibling","model":"claude"}
+{"text":"暇だったら、手伝って。","label":"correct","register":"casual","situation":"Asking a roommate for help","model":"claude"}
+{"text":"寒かったら、窓を閉めてください。","label":"correct","register":"polite","situation":"Telling a guest they can close the window","model":"claude"}
+{"text":"お金があったら、旅行したいです。","label":"correct","register":"polite","situation":"Talking about a dream trip","model":"claude"}
+{"text":"家に帰ったら、手紙が来ていました。","label":"correct","register":"polite","situation":"Finding a letter when you got home","model":"claude"}
+{"text":"疲れたら休んでね。","label":"correct","register":"casual","situation":"Telling a friend to rest during a hike","model":"claude"}

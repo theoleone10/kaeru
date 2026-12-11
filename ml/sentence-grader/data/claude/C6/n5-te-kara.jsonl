@@ -1,0 +1,6 @@
+{"text":"歯をみがいてから寝ます。","label":"correct","register":"polite","situation":"Describing your bedtime routine","model":"claude"}
+{"text":"電話してから行くね。","label":"correct","register":"casual","situation":"Telling a friend you will call first","model":"claude"}
+{"text":"着替えてから出かけよう。","label":"correct","register":"casual","situation":"Suggesting to a sibling to change clothes first","model":"claude"}
+{"text":"シャワーを浴びてから、朝ご飯を食べます。","label":"correct","register":"polite","situation":"Explaining your morning order of things","model":"claude"}
+{"text":"授業が終わってから、図書館に行きました。","label":"correct","register":"polite","situation":"Telling a teacher what you did after class","model":"claude"}
+{"text":"大学に入ってから、テニスを始めました。","label":"correct","register":"polite","situation":"Talking about when you started a hobby","model":"claude"}

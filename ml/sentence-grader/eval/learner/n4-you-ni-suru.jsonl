@@ -1,0 +1,6 @@
+{"id":"L-n4-you-ni-suru-0-ok","point_id":"n4-you-ni-suru","prompt":0,"text":"毎食、サラダを食べるようにしています。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-suru-0-bad","point_id":"n4-you-ni-suru","prompt":0,"text":"毎食、サラダを食べたようにしています。","label":"incorrect","error_type":"connection","note":"The verb before ようにする must be in dictionary/ない form, not past."}
+{"id":"L-n4-you-ni-suru-1-ok","point_id":"n4-you-ni-suru","prompt":1,"text":"寝る前は、お茶を飲まないようにしています。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-suru-1-bad","point_id":"n4-you-ni-suru","prompt":1,"text":"寝る前は、お茶を飲まなくようにしています。","label":"incorrect","error_type":"ungrammatical","note":"Negative before ようにする is ない-form 飲まない, not 飲まなく."}
+{"id":"L-n4-you-ni-suru-2-ok","point_id":"n4-you-ni-suru","prompt":2,"text":"皆さん、遅れないようにしてください。","label":"correct","error_type":null}
+{"id":"L-n4-you-ni-suru-2-bad","point_id":"n4-you-ni-suru","prompt":2,"text":"皆さん、遅れないようにしてくださいです。","label":"incorrect","error_type":"ungrammatical","note":"ください cannot be followed by です."}

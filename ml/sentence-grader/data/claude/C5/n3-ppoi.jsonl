@@ -1,0 +1,7 @@
+{"text": "今晩は少し部屋が熱っぽいのです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "熱っぽい means feverish for people; a hot room is 暑い.", "source_text": "今晩は少し熱っぽいのです。", "model": "claude"}
+{"text": "今晩は少し温度っぽいのです。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "温度っぽい is not a word; natives say 熱っぽい.", "source_text": "今晩は少し熱っぽいのです。", "model": "claude"}
+{"text": "私は彼女に黒っぽい目が好きだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Possessor needs の: 彼女の目, not 彼女に.", "source_text": "私は彼女の黒っぽい目が好きだ。", "model": "claude"}
+{"text": "私は彼女の黒っぽい目が好きかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "好き is a な-adjective; past is 好きだった.", "source_text": "私は彼女の黒っぽい目が好きだ。", "model": "claude"}
+{"text": "肌を脂っぽいのです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Subject of an adjective takes が, not を.", "source_text": "肌が脂っぽいのです。", "model": "claude"}
+{"text": "今日起きたら喉にいがらっぽかったです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Subject of いがらっぽい needs が, not に.", "source_text": "今日起きたら喉がいがらっぽかったです。", "model": "claude"}
+{"text": "今日起きるたら喉がいがらっぽかったです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "たら attaches to the た-form: 起きたら, not 起きるたら.", "source_text": "今日起きたら喉がいがらっぽかったです。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"もう寝なければいけません。","label":"correct","register":"polite","situation":"Saying goodnight because it's late","model":"claude"}
+{"text":"早く帰らなければなりません。","label":"correct","register":"polite","situation":"Excusing yourself from a party early","model":"claude"}
+{"text":"八時に家を出なければなりません。","label":"correct","register":"polite","situation":"Explaining your morning schedule","model":"claude"}
+{"text":"犬の散歩をしなければなりません。","label":"correct","register":"polite","situation":"Explaining why you must go home","model":"claude"}
+{"text":"病院へ行かなければなりません。","label":"correct","register":"polite","situation":"Telling your boss you need to see a doctor","model":"claude"}
+{"text":"明日、レポートを出さなければいけません。","label":"correct","register":"polite","situation":"Telling a friend about a deadline","model":"claude"}

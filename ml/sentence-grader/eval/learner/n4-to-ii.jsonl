@@ -1,0 +1,6 @@
+{"id":"L-n4-to-ii-0-ok","point_id":"n4-to-ii","prompt":0,"text":"明日はいい天気になるといいね。","label":"correct","error_type":null}
+{"id":"L-n4-to-ii-0-bad","point_id":"n4-to-ii","prompt":0,"text":"明日はいい天気になったといいね。","label":"incorrect","error_type":"connection","note":"The hope needs the non-past: なるといい, not past なった."}
+{"id":"L-n4-to-ii-1-ok","point_id":"n4-to-ii","prompt":1,"text":"友達が試験に受かるといいですね。","label":"correct","error_type":null}
+{"id":"L-n4-to-ii-1-bad","point_id":"n4-to-ii","prompt":1,"text":"友達が試験を受かるといいですね。","label":"incorrect","error_type":"particle","note":"受かる takes に for the exam, not を."}
+{"id":"L-n4-to-ii-2-ok","point_id":"n4-to-ii","prompt":2,"text":"何時までに行けばいいですか。","label":"correct","error_type":null}
+{"id":"L-n4-to-ii-2-bad","point_id":"n4-to-ii","prompt":2,"text":"何時までに行くばいいですか。","label":"incorrect","error_type":"connection","note":"行く ば-form is 行けば; 行くば is wrong."}

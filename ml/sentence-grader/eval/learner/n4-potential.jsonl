@@ -1,0 +1,6 @@
+{"id":"L-n4-potential-0-ok","point_id":"n4-potential","prompt":0,"text":"私は少し泳げます。","label":"correct","error_type":null}
+{"id":"L-n4-potential-0-bad","point_id":"n4-potential","prompt":0,"text":"私は少し泳げれます。","label":"incorrect","error_type":"connection","note":"泳げる is already potential; adding れ doubles it."}
+{"id":"L-n4-potential-1-ok","point_id":"n4-potential","prompt":1,"text":"私は納豆が食べられません。","label":"correct","error_type":null}
+{"id":"L-n4-potential-1-bad","point_id":"n4-potential","prompt":1,"text":"私は納豆が食べられないません。","label":"incorrect","error_type":"ungrammatical","note":"Broken ending: られない and ません cannot be combined."}
+{"id":"L-n4-potential-2-ok","point_id":"n4-potential","prompt":2,"text":"土曜日に私の家へ来られますか。","label":"correct","error_type":null}
+{"id":"L-n4-potential-2-bad","point_id":"n4-potential","prompt":2,"text":"土曜日に私の家へ来るられますか。","label":"incorrect","error_type":"connection","note":"Potential attaches to the stem 来; 来る cannot take られ."}

@@ -1,0 +1,6 @@
+{"id":"L-n1-te-yamanai-0-ok","point_id":"n1-te-yamanai","prompt":0,"text":"あなたのご成功を祈ってやみません。","label":"correct","error_type":null}
+{"id":"L-n1-te-yamanai-0-bad","point_id":"n1-te-yamanai","prompt":0,"text":"あなたのご成功を祈るてやみません。","label":"incorrect","error_type":"connection","note":"てやみません needs the て-form 祈って, not the dictionary form plus て."}
+{"id":"L-n1-te-yamanai-1-ok","point_id":"n1-te-yamanai","prompt":1,"text":"チームの勝利を心から願ってやまない。","label":"correct","error_type":null}
+{"id":"L-n1-te-yamanai-1-bad","point_id":"n1-te-yamanai","prompt":1,"text":"チームの勝利が心から願ってやまない。","label":"incorrect","error_type":"particle","note":"The thing hoped for is the object, marked with を."}
+{"id":"L-n1-te-yamanai-2-ok","point_id":"n1-te-yamanai","prompt":2,"text":"彼は生涯、故郷を愛してやまなかった。","label":"correct","error_type":null}
+{"id":"L-n1-te-yamanai-2-bad","point_id":"n1-te-yamanai","prompt":2,"text":"彼は生涯、故郷を愛してやまないだった。","label":"incorrect","error_type":"ungrammatical","note":"Past tense is やまなかった; ないだった is broken."}

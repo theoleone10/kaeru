@@ -1,0 +1,6 @@
+{"text":"散歩がてら、郵便局に行った。","label":"correct","register":"casual","situation":"Mentioning a quick errand on a walk","model":"claude"}
+{"text":"花見がてら、公園でお弁当を食べた。","label":"correct","register":"casual","situation":"Telling a friend about a spring weekend","model":"claude"}
+{"text":"駅まで送りがてら、買い物をしてきた。","label":"correct","register":"casual","situation":"Explaining an errand after driving a guest","model":"claude"}
+{"text":"京都見物がてら、友だちに会いに行きます。","label":"correct","register":"polite","situation":"Telling a coworker about weekend travel plans","model":"claude"}
+{"text":"気分転換がてら、カフェで勉強しました。","label":"correct","register":"polite","situation":"Describing a study break to a teacher","model":"claude"}
+{"text":"買い物がてら、図書館に本を返してくる。","label":"correct","register":"casual","situation":"Telling family about going out","model":"claude"}

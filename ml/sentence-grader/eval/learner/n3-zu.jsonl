@@ -1,0 +1,6 @@
+{"id":"L-n3-zu-0-ok","point_id":"n3-zu","prompt":0,"text":"男は代金を払わず、店を出ていった。","label":"correct","error_type":null}
+{"id":"L-n3-zu-0-bad","point_id":"n3-zu","prompt":0,"text":"男は代金を払わなず、店を出ていった。","label":"incorrect","error_type":"connection","note":"ず attaches directly to the ない-stem 払わ; なず is wrong."}
+{"id":"L-n3-zu-1-ok","point_id":"n3-zu","prompt":1,"text":"一晩中、寝ずに勉強した。","label":"correct","error_type":null}
+{"id":"L-n3-zu-1-bad","point_id":"n3-zu","prompt":1,"text":"一晩中、寝ずで勉強した。","label":"incorrect","error_type":"particle","note":"ずに is the fixed form; ずで is wrong."}
+{"id":"L-n3-zu-2-ok","point_id":"n3-zu","prompt":2,"text":"朝ごはんを食べず、仕事に行った。","label":"correct","error_type":null}
+{"id":"L-n3-zu-2-bad","point_id":"n3-zu","prompt":2,"text":"朝ごはんを食べずだ、仕事に行った。","label":"incorrect","error_type":"ungrammatical","note":"ず cannot be followed by だ mid-sentence."}

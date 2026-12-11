@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-nu-bu-mu-0-ok","point_id":"n5-te-form-nu-bu-mu","prompt":0,"text":"雑誌を読んで、寝ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-nu-bu-mu-0-bad","point_id":"n5-te-form-nu-bu-mu","prompt":0,"text":"雑誌を読みんで、寝ました。","label":"incorrect","error_type":"connection","note":"んで replaces み; 読みんで keeps the stem ending."}
+{"id":"L-n5-te-form-nu-bu-mu-1-ok","point_id":"n5-te-form-nu-bu-mu","prompt":1,"text":"ジュースを飲んで、休みました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-nu-bu-mu-1-bad","point_id":"n5-te-form-nu-bu-mu","prompt":1,"text":"ジュースが飲んで、休みました。","label":"incorrect","error_type":"particle","note":"The object of 飲む takes を, not が."}
+{"id":"L-n5-te-form-nu-bu-mu-2-ok","point_id":"n5-te-form-nu-bu-mu","prompt":2,"text":"友だちと遊んで、帰りました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-nu-bu-mu-2-bad","point_id":"n5-te-form-nu-bu-mu","prompt":2,"text":"友だちと遊びんで、帰りました。","label":"incorrect","error_type":"connection","note":"んで replaces び; 遊びんで keeps the stem ending."}

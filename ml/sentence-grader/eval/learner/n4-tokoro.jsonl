@@ -1,0 +1,6 @@
+{"id":"L-n4-tokoro-0-ok","point_id":"n4-tokoro","prompt":0,"text":"これから家を出るところです。","label":"correct","error_type":null}
+{"id":"L-n4-tokoro-0-bad","point_id":"n4-tokoro","prompt":0,"text":"これから家を出たところです。","label":"incorrect","error_type":"meaning","note":"出たところ means just left; これから needs 出るところ."}
+{"id":"L-n4-tokoro-1-ok","point_id":"n4-tokoro","prompt":1,"text":"今、宿題をしているところです。","label":"correct","error_type":null}
+{"id":"L-n4-tokoro-1-bad","point_id":"n4-tokoro","prompt":1,"text":"今、宿題をしているのところです。","label":"incorrect","error_type":"connection","note":"ているところ takes no の."}
+{"id":"L-n4-tokoro-2-ok","point_id":"n4-tokoro","prompt":2,"text":"たった今、空港に着いたところです。","label":"correct","error_type":null}
+{"id":"L-n4-tokoro-2-bad","point_id":"n4-tokoro","prompt":2,"text":"たった今、空港に着くところです。","label":"incorrect","error_type":"meaning","note":"たった今 (just now) needs 着いたところ, not about to arrive."}

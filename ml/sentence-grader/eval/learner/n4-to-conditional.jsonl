@@ -1,0 +1,6 @@
+{"id":"L-n4-to-conditional-0-ok","point_id":"n4-to-conditional","prompt":0,"text":"このボタンを押すと、お湯が出ます。","label":"correct","error_type":null}
+{"id":"L-n4-to-conditional-0-bad","point_id":"n4-to-conditional","prompt":0,"text":"このボタンを押したと、お湯が出ます。","label":"incorrect","error_type":"connection","note":"Past form cannot precede と for a general result; use 押すと."}
+{"id":"L-n4-to-conditional-1-ok","point_id":"n4-to-conditional","prompt":1,"text":"この道をまっすぐ行くと、駅があります。","label":"correct","error_type":null}
+{"id":"L-n4-to-conditional-1-bad","point_id":"n4-to-conditional","prompt":1,"text":"この道をまっすぐ行くと、駅にあります。","label":"incorrect","error_type":"particle","note":"The thing that exists is marked by が, not に."}
+{"id":"L-n4-to-conditional-2-ok","point_id":"n4-to-conditional","prompt":2,"text":"ビールを飲むと、すぐ顔が赤くなります。","label":"correct","error_type":null}
+{"id":"L-n4-to-conditional-2-bad","point_id":"n4-to-conditional","prompt":2,"text":"ビールを飲むと、すぐ顔を赤くなります。","label":"incorrect","error_type":"particle","note":"The subject of なる is marked by が, not を."}

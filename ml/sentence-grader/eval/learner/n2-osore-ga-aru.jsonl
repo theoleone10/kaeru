@@ -1,0 +1,6 @@
+{"id":"L-n2-osore-ga-aru-0-ok","point_id":"n2-osore-ga-aru","prompt":0,"text":"大雪で、電車が止まるおそれがあります。","label":"correct","error_type":null}
+{"id":"L-n2-osore-ga-aru-0-bad","point_id":"n2-osore-ga-aru","prompt":0,"text":"大雪で、電車が止まるのおそれがあります。","label":"incorrect","error_type":"connection","note":"After a verb, おそれがある follows directly; の is only used after a noun."}
+{"id":"L-n2-osore-ga-aru-1-ok","point_id":"n2-osore-ga-aru","prompt":1,"text":"ドアに鍵をかけないと、泥棒に入られるおそれがあります。","label":"correct","error_type":null}
+{"id":"L-n2-osore-ga-aru-1-bad","point_id":"n2-osore-ga-aru","prompt":1,"text":"ドアを鍵をかけないと、泥棒に入られるおそれがあります。","label":"incorrect","error_type":"particle","note":"The door takes に with 鍵をかける; ドアを makes a doubled を."}
+{"id":"L-n2-osore-ga-aru-2-ok","point_id":"n2-osore-ga-aru","prompt":2,"text":"大きな地震が、この地域を襲うおそれがあります。","label":"correct","error_type":null}
+{"id":"L-n2-osore-ga-aru-2-bad","point_id":"n2-osore-ga-aru","prompt":2,"text":"大きな幸運が、この地域を訪れるおそれがあります。","label":"incorrect","error_type":"meaning","note":"おそれがある expresses a risk of something bad, not good luck."}

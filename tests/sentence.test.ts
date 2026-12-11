@@ -166,6 +166,18 @@ describe('precheck', () => {
     expect(rejected).toEqual([]);
   });
 
+  it('lets a sentence-conjunction point take a linked pair, and only that', () => {
+    const id = 'n5-conjunctions';
+    expect(precheck(id, '私の部屋は広いです。でも、ちょっと寒いです。')).toBeNull();
+    expect(precheck(id, '「京都は古い町です。」そして、お寺が多いです。')).toBeNull();
+    expect(precheck(id, 'でも、ちょっと狭いです。')).toBeNull();
+    expect(precheck(id, '部屋は広いです。窓も大きいです。でも、寒いです。')).toBe('multiple');
+    expect(precheck(id, '部屋は広いです。窓が大きいです。でも、寒い。')).toBe('multiple');
+    expect(precheck(id, '部屋は広いです。とても、でも寒いです。')).toBe('multiple');
+    expect(precheck(id, '。でも、ちょっと寒いです。')).toBe('multiple');
+    expect(precheck('n3-tte', '彼、来ないって。でも、明日は来るって。')).toBe('multiple');
+  });
+
   it('allows closing quotes and brackets after the last full stop', () => {
     expect(precheck(point.id, '「彼、会社を辞めるんだって。」')).not.toBe('multiple');
   });

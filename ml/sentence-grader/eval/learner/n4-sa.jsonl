@@ -1,0 +1,6 @@
+{"id":"L-n4-sa-0-ok","point_id":"n4-sa","prompt":0,"text":"この塔の高さは何メートルですか。","label":"correct","error_type":null}
+{"id":"L-n4-sa-0-bad","point_id":"n4-sa","prompt":0,"text":"この塔の高いさは何メートルですか。","label":"incorrect","error_type":"connection","note":"い-adjectives drop い before さ: 高さ."}
+{"id":"L-n4-sa-1-ok","point_id":"n4-sa","prompt":1,"text":"夏の暑さにまだ慣れません。","label":"correct","error_type":null}
+{"id":"L-n4-sa-1-bad","point_id":"n4-sa","prompt":1,"text":"夏の暑さをまだ慣れません。","label":"incorrect","error_type":"particle","note":"慣れる takes に, not を."}
+{"id":"L-n4-sa-2-ok","point_id":"n4-sa","prompt":2,"text":"その便利さに驚きました。","label":"correct","error_type":null}
+{"id":"L-n4-sa-2-bad","point_id":"n4-sa","prompt":2,"text":"その便利なさに驚きました。","label":"incorrect","error_type":"connection","note":"な-adjective takes さ directly: 便利さ, not 便利なさ."}

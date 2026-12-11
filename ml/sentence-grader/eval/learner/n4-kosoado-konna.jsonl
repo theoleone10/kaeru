@@ -1,0 +1,6 @@
+{"id":"L-n4-kosoado-konna-0-ok","point_id":"n4-kosoado-konna","prompt":0,"text":"どんな料理が好きですか。","label":"correct","error_type":null}
+{"id":"L-n4-kosoado-konna-0-bad","point_id":"n4-kosoado-konna","prompt":0,"text":"どんなの料理が好きですか。","label":"incorrect","error_type":"connection","note":"どんな attaches directly to the noun; どんなの cannot precede 料理."}
+{"id":"L-n4-kosoado-konna-1-ok","point_id":"n4-kosoado-konna","prompt":1,"text":"ずっとこんなかばんがほしかったです。","label":"correct","error_type":null}
+{"id":"L-n4-kosoado-konna-1-bad","point_id":"n4-kosoado-konna","prompt":1,"text":"ずっとこんながほしかったです。","label":"incorrect","error_type":"connection","note":"こんな needs a noun after it; it cannot stand alone."}
+{"id":"L-n4-kosoado-konna-2-ok","point_id":"n4-kosoado-konna","prompt":2,"text":"あんな先生になりたいです。","label":"correct","error_type":null}
+{"id":"L-n4-kosoado-konna-2-bad","point_id":"n4-kosoado-konna","prompt":2,"text":"あんなに先生になりたいです。","label":"incorrect","error_type":"lookalike","note":"あんなに modifies verbs or adjectives; before a noun it must be あんな."}

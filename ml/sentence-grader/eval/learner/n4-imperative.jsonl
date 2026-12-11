@@ -1,0 +1,6 @@
+{"id":"L-n4-imperative-0-ok","point_id":"n4-imperative","prompt":0,"text":"もっと速く走れ！","label":"correct","error_type":null}
+{"id":"L-n4-imperative-0-bad","point_id":"n4-imperative","prompt":0,"text":"もっと速く走るろ！","label":"incorrect","error_type":"ungrammatical","note":"う-verb imperative is 走れ; ろ is only for る-verbs."}
+{"id":"L-n4-imperative-1-ok","point_id":"n4-imperative","prompt":1,"text":"そこで止まれ！","label":"correct","error_type":null}
+{"id":"L-n4-imperative-1-bad","point_id":"n4-imperative","prompt":1,"text":"そこで止まるれ！","label":"incorrect","error_type":"ungrammatical","note":"止まる imperative is 止まれ, not 止まるれ."}
+{"id":"L-n4-imperative-2-ok","point_id":"n4-imperative","prompt":2,"text":"先生は「静かにしろ」と言いました。","label":"correct","error_type":null}
+{"id":"L-n4-imperative-2-bad","point_id":"n4-imperative","prompt":2,"text":"先生は「静かにするろ」と言いました。","label":"incorrect","error_type":"ungrammatical","note":"する imperative is しろ, not するろ."}

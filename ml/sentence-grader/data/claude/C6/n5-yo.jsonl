@@ -1,0 +1,6 @@
+{"text":"もう七時だよ。","label":"correct","register":"casual","situation":"Waking up a sleepy sibling","model":"claude"}
+{"text":"このパン、安いよ。","label":"correct","register":"casual","situation":"Pointing out a bargain to a friend","model":"claude"}
+{"text":"財布が落ちましたよ。","label":"correct","register":"polite","situation":"Telling a stranger they dropped their wallet","model":"claude"}
+{"text":"先生は今日休みですよ。","label":"correct","register":"polite","situation":"Telling a classmate the teacher is absent","model":"claude"}
+{"text":"駅まで歩いて十分ですよ。","label":"correct","register":"polite","situation":"Telling a tourist how far the station is","model":"claude"}
+{"text":"その電車はこの駅に止まらないよ。","label":"correct","register":"casual","situation":"Warning a friend about the express train","model":"claude"}

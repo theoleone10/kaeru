@@ -1,0 +1,7 @@
+{"text": "彼女は故郷が少しだけ恋しくてたまらなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "てたまらない is always intense; 少しだけ contradicts it.", "source_text": "彼女は故郷が恋しくてたまらなかった。", "model": "claude"}
+{"text": "このうれしい知らせを家族に少し知らせたくてたまらない。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A mild 少し clashes with the unbearable feeling of てたまらない.", "source_text": "このうれしい知らせを家族に知らせたくてたまらない。", "model": "claude"}
+{"text": "彼は早く娘を会いたくてしかたなかった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "会う marks the person met with に, not を.", "source_text": "彼は早く娘に会いたくてしかたなかった。", "model": "claude"}
+{"text": "このうれしい知らせを家族を知らせたくてたまらない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Recipient of 知らせる takes に; two を objects is wrong.", "source_text": "このうれしい知らせを家族に知らせたくてたまらない。", "model": "claude"}
+{"text": "さっきから腹を鳴ってしょうがない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "鳴る is intransitive; 腹 needs が, not を.", "source_text": "さっきから腹が鳴ってしょうがない。", "model": "claude"}
+{"text": "このうれしいの知らせを家族に知らせたくてたまらない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "い-adjectives modify nouns directly; うれしいの知らせ is wrong.", "source_text": "このうれしい知らせを家族に知らせたくてたまらない。", "model": "claude"}
+{"text": "彼は早いに娘に会いたくてしかたなかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Adverb of 早い is 早く, not 早いに.", "source_text": "彼は早く娘に会いたくてしかたなかった。", "model": "claude"}

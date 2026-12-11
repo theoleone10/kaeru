@@ -1,0 +1,6 @@
+{"text": "彼女は勉学に熱中しているし、性格もいいだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective いい cannot take だ.", "source_text": "彼女は勉学に熱中している。", "model": "claude"}
+{"text": "トムはいつも彼女のあら探しをするし、それから謝る。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "し lists reasons, not steps; sequence needs して、それから.", "source_text": "トムはいつも彼女のあら探しをする。", "model": "claude"}
+{"text": "トムはいつも彼女のあら探しをするし、文句を言うしする。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Confuses し with たり…たりする; し takes no final する.", "source_text": "トムはいつも彼女のあら探しをする。", "model": "claude"}
+{"text": "車を運転していた人は酒を飲んでいたし、とても安全だった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "し lists points in one direction; drinking and being safe conflict.", "source_text": "車を運転していた人は酒を飲んでいた。", "model": "claude"}
+{"text": "車を運転していた人は酒を飲んでいたし、スピードが出していた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 出す needs を: スピードを出していた.", "source_text": "車を運転していた人は酒を飲んでいた。", "model": "claude"}
+{"text": "陪審員は有罪の評決を出したし、それから家に帰った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "し is not for a sequence of actions; use 出して.", "source_text": "陪審員は有罪の評決を出した。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"渋滞のせいで遅れた。","label":"correct","register":"casual","situation":"Explaining to a friend why you're late","model":"claude"}
+{"text":"雪のせいで、電車が止まりました。","label":"correct","register":"polite","situation":"Reporting train trouble to your teacher","model":"claude"}
+{"text":"食べすぎたせいで、お腹が痛い。","label":"correct","register":"casual","situation":"Complaining after a big dinner","model":"claude"}
+{"text":"寒さのせいか、体がだるいです。","label":"correct","register":"polite","situation":"Guessing why you feel tired in winter","model":"claude"}
+{"text":"風のせいで傘が壊れた。","label":"correct","register":"casual","situation":"Telling a friend why your umbrella is broken","model":"claude"}
+{"text":"寝不足のせいで、頭が痛いです。","label":"correct","register":"polite","situation":"Explaining a headache to the school nurse","model":"claude"}

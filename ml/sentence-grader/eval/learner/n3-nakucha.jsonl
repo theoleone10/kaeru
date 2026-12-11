@@ -1,0 +1,6 @@
+{"id":"L-n3-nakucha-0-ok","point_id":"n3-nakucha","prompt":0,"text":"もう家に帰らなきゃ。","label":"correct","error_type":null}
+{"id":"L-n3-nakucha-0-bad","point_id":"n3-nakucha","prompt":0,"text":"もう家に帰るなきゃ。","label":"incorrect","error_type":"connection","note":"なきゃ attaches to the ない-stem 帰ら, not 帰る."}
+{"id":"L-n3-nakucha-1-ok","point_id":"n3-nakucha","prompt":1,"text":"帰りに卵を買わなくちゃ。","label":"correct","error_type":null}
+{"id":"L-n3-nakucha-1-bad","point_id":"n3-nakucha","prompt":1,"text":"帰りに卵を買うなくちゃ。","label":"incorrect","error_type":"connection","note":"なくちゃ attaches to the ない-stem 買わ, not 買う."}
+{"id":"L-n3-nakucha-2-ok","point_id":"n3-nakucha","prompt":2,"text":"今夜はレポートを終わらせなきゃ。","label":"correct","error_type":null}
+{"id":"L-n3-nakucha-2-bad","point_id":"n3-nakucha","prompt":2,"text":"今夜はレポートが終わらせなきゃ。","label":"incorrect","error_type":"particle","note":"Object of 終わらせる needs を, not が."}

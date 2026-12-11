@@ -1,0 +1,6 @@
+{"id":"L-n3-muki-muke-0-ok","point_id":"n3-muki-muke","prompt":0,"text":"この山は初心者向きだ。","label":"correct","error_type":null}
+{"id":"L-n3-muki-muke-0-bad","point_id":"n3-muki-muke","prompt":0,"text":"この山は初心者に向きだ。","label":"incorrect","error_type":"particle","note":"向き attaches directly to the noun; に is wrong."}
+{"id":"L-n3-muki-muke-1-ok","point_id":"n3-muki-muke","prompt":1,"text":"これは若い女性向けの雑誌です。","label":"correct","error_type":null}
+{"id":"L-n3-muki-muke-1-bad","point_id":"n3-muki-muke","prompt":1,"text":"これは若い女性向けな雑誌です。","label":"incorrect","error_type":"connection","note":"向け takes の before a noun, not な."}
+{"id":"L-n3-muki-muke-2-ok","point_id":"n3-muki-muke","prompt":2,"text":"このメニューは外国人旅行者向けです。","label":"correct","error_type":null}
+{"id":"L-n3-muki-muke-2-bad","point_id":"n3-muki-muke","prompt":2,"text":"このメニューは外国人旅行者向けだです。","label":"incorrect","error_type":"connection","note":"Stacked endings: だ cannot precede です."}

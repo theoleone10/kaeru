@@ -1,0 +1,6 @@
+{"id":"L-n3-to-iu-koto-0-ok","point_id":"n3-to-iu-koto","prompt":0,"text":"電車は少し遅れるということです。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-koto-0-bad","point_id":"n3-to-iu-koto","prompt":0,"text":"電車は少し遅れるのということです。","label":"incorrect","error_type":"connection","note":"ということ attaches directly to the plain form, not after の."}
+{"id":"L-n3-to-iu-koto-1-ok","point_id":"n3-to-iu-koto","prompt":1,"text":"電気が消えているということは、閉店したということだ。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-koto-1-bad","point_id":"n3-to-iu-koto","prompt":1,"text":"電気が消えているということは、閉店したということだです。","label":"incorrect","error_type":"register","note":"だです stacks casual and polite copulas."}
+{"id":"L-n3-to-iu-koto-2-ok","point_id":"n3-to-iu-koto","prompt":2,"text":"つまり、旅行は中止ということですか。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-koto-2-bad","point_id":"n3-to-iu-koto","prompt":2,"text":"つまり、旅行は中止ということますか。","label":"incorrect","error_type":"ungrammatical","note":"ます cannot follow ということ; it needs です."}

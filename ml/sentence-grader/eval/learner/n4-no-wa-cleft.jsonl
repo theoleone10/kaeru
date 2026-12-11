@@ -1,0 +1,6 @@
+{"id":"L-n4-no-wa-cleft-0-ok","point_id":"n4-no-wa-cleft","prompt":0,"text":"一番好きなのは、カレーです。","label":"correct","error_type":null}
+{"id":"L-n4-no-wa-cleft-0-bad","point_id":"n4-no-wa-cleft","prompt":0,"text":"一番好きのは、カレーです。","label":"incorrect","error_type":"connection","note":"な-adjective needs な before の: 好きなのは."}
+{"id":"L-n4-no-wa-cleft-1-ok","point_id":"n4-no-wa-cleft","prompt":1,"text":"昨日うちに来たのは山田さんです。","label":"correct","error_type":null}
+{"id":"L-n4-no-wa-cleft-1-bad","point_id":"n4-no-wa-cleft","prompt":1,"text":"昨日うちに来るのは山田さんです。","label":"incorrect","error_type":"meaning","note":"Yesterday needs the past 来た inside the cleft."}
+{"id":"L-n4-no-wa-cleft-2-ok","point_id":"n4-no-wa-cleft","prompt":2,"text":"一番大事なのは、健康です。","label":"correct","error_type":null}
+{"id":"L-n4-no-wa-cleft-2-bad","point_id":"n4-no-wa-cleft","prompt":2,"text":"一番大事なのは、健康をです。","label":"incorrect","error_type":"particle","note":"Focus before です takes no を."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-bakari-ka-0-ok","point_id":"n2-bakari-ka","prompt":0,"text":"バスに乗り遅れたばかりか、雨まで降ってきた。","label":"correct","error_type":null}
+{"id":"L-n2-bakari-ka-0-bad","point_id":"n2-bakari-ka","prompt":0,"text":"バスに乗り遅れただばかりか、雨まで降ってきた。","label":"incorrect","error_type":"connection","note":"だ cannot be placed between a past verb and ばかりか."}
+{"id":"L-n2-bakari-ka-1-ok","point_id":"n2-bakari-ka","prompt":1,"text":"隣の人は手伝ってくれたばかりか、夕飯まで作ってくれた。","label":"correct","error_type":null}
+{"id":"L-n2-bakari-ka-1-bad","point_id":"n2-bakari-ka","prompt":1,"text":"隣の人は手伝ってくれたばかりか、夕飯まで作ってくれなかった。","label":"incorrect","error_type":"meaning","note":"ばかりか adds something further; the second part cannot negate the first."}
+{"id":"L-n2-bakari-ka-2-ok","point_id":"n2-bakari-ka","prompt":2,"text":"この携帯は高いばかりか、壊れやすい。","label":"correct","error_type":null}
+{"id":"L-n2-bakari-ka-2-bad","point_id":"n2-bakari-ka","prompt":2,"text":"この携帯は高いばかりか、壊れやすいだ。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective 壊れやすい cannot be followed by だ."}

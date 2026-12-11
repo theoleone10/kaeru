@@ -1,0 +1,6 @@
+{"text": "しかし、私は、自分を彼らにお任せにならなかった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Honorific お〜になる used for the speaker's own action.", "source_text": "しかし、イエスは、御自身を彼らにお任せにならなかった。", "model": "claude"}
+{"text": "私からお母様によろしくお伝えになります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Uses honorific お伝えになる for the speaker's own action; needs humble form.", "source_text": "お母様によろしくお伝えください。", "model": "claude"}
+{"text": "今度東京にお行きになる折にはお立ち寄りください。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "行く has a special honorific いらっしゃる; お行きになる is wrong.", "source_text": "今度東京においでの折にはお立ち寄りください。", "model": "claude"}
+{"text": "お母様をよろしくお伝えください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The person regards go to takes に, not を.", "source_text": "お母様によろしくお伝えください。", "model": "claude"}
+{"text": "閉まる扉をご注意ください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "注意する marks its target with に, not を.", "source_text": "閉まる扉にご注意ください。", "model": "claude"}
+{"text": "閉まる扉をお見ください。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "見る uses the special form ご覧ください, not お見ください.", "source_text": "閉まる扉にご注意ください。", "model": "claude"}

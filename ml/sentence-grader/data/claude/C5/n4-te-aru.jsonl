@@ -1,0 +1,6 @@
+{"text": "その2語の用法の区別は辞書に載ってある。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "載る is intransitive; needs 載っている.", "source_text": "その2語の用法の区別は明瞭である。", "model": "claude"}
+{"text": "その2語の用法の区別は辞書を書いてある。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Place written needs に: 辞書に書いてある.", "source_text": "その2語の用法の区別は明瞭である。", "model": "claude"}
+{"text": "彼はよく働き、今も事務所で書類を書いてある。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "An ongoing action by him needs 書いている.", "source_text": "彼はよく働き、そして正直である。", "model": "claude"}
+{"text": "彼はよく働き、そして正直なと履歴書に書いてある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Before と, な-adjective needs だ: 正直だと.", "source_text": "彼はよく働き、そして正直である。", "model": "claude"}
+{"text": "それから、電気が消えてあることを確認するために再度見直した。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "消える is intransitive; needs 消してある or 消えている.", "source_text": "それから、それが適切であることを確認するために再度見直した。", "model": "claude"}
+{"text": "それから、レポートが直してあることを確認するのために再度見直した。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Verb + ために takes no の: 確認するために.", "source_text": "それから、それが適切であることを確認するために再度見直した。", "model": "claude"}

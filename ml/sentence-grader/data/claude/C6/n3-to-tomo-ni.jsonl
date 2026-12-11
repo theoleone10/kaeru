@@ -1,0 +1,6 @@
+{"text":"妻とともに来日した。","label":"correct","register":"written","situation":"Writing that you came to Japan with your wife","model":"claude"}
+{"text":"父とともに店を始めました。","label":"correct","register":"polite","situation":"Explaining you opened a shop with your father","model":"claude"}
+{"text":"人口が増えるとともに、町が大きくなった。","label":"correct","register":"written","situation":"Writing about a town growing with its population","model":"claude"}
+{"text":"卒業とともに、東京へ引っ越しました。","label":"correct","register":"polite","situation":"Telling an interviewer you moved to Tokyo after graduating","model":"claude"}
+{"text":"寒くなるとともに、風邪をひく人が増えた。","label":"correct","register":"written","situation":"Writing that more people catch colds as it gets colder","model":"claude"}
+{"text":"皆さんとともに頑張りたいと思います。","label":"correct","register":"polite","situation":"Greeting new coworkers in a short speech","model":"claude"}

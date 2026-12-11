@@ -1,0 +1,4 @@
+{"text": "彼は私をドアを開けてくれるように頼みました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The person asked takes に with 頼む, not を.", "source_text": "彼は私にドアを開けてくれるように頼みました。", "model": "claude"}
+{"text": "彼は私に背が高くなるように頼みました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ように頼む needs an action the listener controls, not growing taller.", "source_text": "彼は私にドアを開けてくれるように頼みました。", "model": "claude"}
+{"text": "彼は私にドアを開けてくれるように頼むました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "頼むました is an invalid polite form; should be 頼みました.", "source_text": "彼は私にドアを開けてくれるように頼みました。", "model": "claude"}
+{"text": "管理人は私をその小屋に入らないように言った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The person told takes に with 言う, not を.", "source_text": "その小屋には誰も住んでないように見えた。", "model": "claude"}

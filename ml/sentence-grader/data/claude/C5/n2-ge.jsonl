@@ -1,0 +1,7 @@
+{"text": "彼は王様げに「チケットを買ってあげよう」と言った。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Nouns can't take げ; needs 王様のように.", "source_text": "あなたのためにコンサートのチケットを買ってあげよう。", "model": "claude"}
+{"text": "私は泳げなくて、とても悲しげだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "げ can't describe the speaker's own feelings; use 悲しい.", "source_text": "泳げたらいいな。", "model": "claude"}
+{"text": "犬を見ると猫は速げに逃げ出した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "げ marks inferred feelings; visible speed needs 速く.", "source_text": "犬を見ると猫は逃げ出した。", "model": "claude"}
+{"text": "犬に見ると猫は不安げに逃げ出した。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "見る takes を for the object, not に.", "source_text": "犬を見ると猫は逃げ出した。", "model": "claude"}
+{"text": "彼はひざをついて、今にも泣きげな顔で祈りを捧げた。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "About to cry needs 泣きそう, not げ.", "source_text": "彼はひざをついて故人の霊に祈りを捧げた。", "model": "claude"}
+{"text": "彼は悲しげにひざをつきて、故人の霊に祈りを捧げた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "つきて is an invalid て-form; should be ついて.", "source_text": "彼はひざをついて故人の霊に祈りを捧げた。", "model": "claude"}
+{"text": "男の子を楽しげに石を投げる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The thrower needs が, not を.", "source_text": "男の子が石を投げる。", "model": "claude"}

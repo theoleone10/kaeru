@@ -1,0 +1,6 @@
+{"text": "この主要道路のお陰で、交通事故で多くの人が亡くなった。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Tragic result needs せいで, not おかげで.", "source_text": "この主要道路のお陰でずいぶん時間が節約できる。", "model": "claude"}
+{"text": "おかげさまで風邪をひきました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "おかげさまで introduces good news, not catching a cold.", "source_text": "おかげさまで元気です。", "model": "claude"}
+{"text": "困難に切り抜けられたのは母のおかげだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "切り抜ける takes を: 困難を切り抜ける.", "source_text": "困難を切り抜けられたのは母のおかげだ。", "model": "claude"}
+{"text": "困難を切り抜けるられたのは母のおかげだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Potential of 切り抜ける is 切り抜けられる, not 切り抜けるられる.", "source_text": "困難を切り抜けられたのは母のおかげだ。", "model": "claude"}
+{"text": "今日の私をあるのは父のお陰です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "ある takes が, not を: 今日の私がある.", "source_text": "今日の私があるのは父のお陰です。", "model": "claude"}
+{"text": "私が困難に乗り越えられたのは、あなたのおかげだと心から感謝しています。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "乗り越える takes を: 困難を乗り越える.", "source_text": "私が困難を乗り越えられたのは、あなたのおかげだと心から感謝しています。", "model": "claude"}

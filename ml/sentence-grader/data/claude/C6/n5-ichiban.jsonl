@@ -1,0 +1,6 @@
+{"text":"冬が一番好き。","label":"correct","register":"casual","situation":"Telling a friend your favorite season","model":"claude"}
+{"text":"これが一番安いです。","label":"correct","register":"polite","situation":"A shop clerk pointing out the cheapest item","model":"claude"}
+{"text":"弟は家族で一番よく食べる。","label":"correct","register":"casual","situation":"Joking with a friend about your little brother","model":"claude"}
+{"text":"この中でどれが一番おいしいですか。","label":"correct","register":"polite","situation":"Asking a bakery clerk for a recommendation","model":"claude"}
+{"text":"クラスで山田さんが一番歌が上手です。","label":"correct","register":"polite","situation":"Talking about your classmates' singing","model":"claude"}
+{"text":"家族で母が一番早く起きます。","label":"correct","register":"polite","situation":"Describing your family's mornings to a teacher","model":"claude"}

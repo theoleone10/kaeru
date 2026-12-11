@@ -1,0 +1,7 @@
+{"text": "それが本当かどうか分かってみよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Non-volitional 分かる cannot be tried with てみる.", "source_text": "それが本当かどうか聞いてみよう。", "model": "claude"}
+{"text": "何が買ったか、聞いてみろよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 買う needs を, not が.", "source_text": "何を買ったか、聞いてみろよ。", "model": "claude"}
+{"text": "彼を電話してみよう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "電話する marks the person called with に, not を.", "source_text": "彼に電話してみよう。", "model": "claude"}
+{"text": "昨日、彼に電話してみよう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past time 昨日 clashes with volitional みよう.", "source_text": "彼に電話してみよう。", "model": "claude"}
+{"text": "社長、どうかもう一度やらせてみろ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Blunt command みろ addressed to the company president with どうか.", "source_text": "どうかもう一度やらせてみてください。", "model": "claude"}
+{"text": "ドアを開けて中を入ってみた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "入る marks the destination with に, not を.", "source_text": "ドアを開けて中に入ってみた。", "model": "claude"}
+{"text": "ドアを開けて中に入ってみたが、人が多くて入れなかった。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Attempt that failed needs 入ろうとした; 入ってみた means actually entered.", "source_text": "ドアを開けて中に入ってみた。", "model": "claude"}

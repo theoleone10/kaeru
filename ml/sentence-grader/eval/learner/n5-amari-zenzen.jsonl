@@ -1,0 +1,6 @@
+{"id":"L-n5-amari-zenzen-0-ok","point_id":"n5-amari-zenzen","prompt":0,"text":"このかばんはあまり高くないです。","label":"correct","error_type":null}
+{"id":"L-n5-amari-zenzen-0-bad","point_id":"n5-amari-zenzen","prompt":0,"text":"このかばんはあまり高いです。","label":"incorrect","error_type":"connection","note":"あまり needs a negative predicate."}
+{"id":"L-n5-amari-zenzen-1-ok","point_id":"n5-amari-zenzen","prompt":1,"text":"先生の話が全然わかりません。","label":"correct","error_type":null}
+{"id":"L-n5-amari-zenzen-1-bad","point_id":"n5-amari-zenzen","prompt":1,"text":"先生の話を全然わかりません。","label":"incorrect","error_type":"particle","note":"わかる takes が, not を."}
+{"id":"L-n5-amari-zenzen-2-ok","point_id":"n5-amari-zenzen","prompt":2,"text":"パンはあまり食べません。","label":"correct","error_type":null}
+{"id":"L-n5-amari-zenzen-2-bad","point_id":"n5-amari-zenzen","prompt":2,"text":"パンはあまり食べます。","label":"incorrect","error_type":"connection","note":"あまり needs a negative verb."}

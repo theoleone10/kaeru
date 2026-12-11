@@ -1,0 +1,6 @@
+{"id":"L-n4-te-hoshii-0-ok","point_id":"n4-te-hoshii","prompt":0,"text":"土曜日のパーティーに、友達に来てほしいです。","label":"correct","error_type":null}
+{"id":"L-n4-te-hoshii-0-bad","point_id":"n4-te-hoshii","prompt":0,"text":"土曜日のパーティーに、友達に来てほしいでした。","label":"incorrect","error_type":"connection","note":"Past needs ほしかったです; ほしいでした is wrong."}
+{"id":"L-n4-te-hoshii-1-ok","point_id":"n4-te-hoshii","prompt":1,"text":"早く暖かくなってほしいです。","label":"correct","error_type":null}
+{"id":"L-n4-te-hoshii-1-bad","point_id":"n4-te-hoshii","prompt":1,"text":"早く暖かくなってほしいます。","label":"incorrect","error_type":"ungrammatical","note":"ほしい is an adjective and cannot take ます."}
+{"id":"L-n4-te-hoshii-2-ok","point_id":"n4-te-hoshii","prompt":2,"text":"秘密を誰にも言わないでほしいです。","label":"correct","error_type":null}
+{"id":"L-n4-te-hoshii-2-bad","point_id":"n4-te-hoshii","prompt":2,"text":"秘密を誰にも言わなくてほしいです。","label":"incorrect","error_type":"connection","note":"Negative request needs ないでほしい, not なくてほしい."}

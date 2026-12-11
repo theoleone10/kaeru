@@ -1,0 +1,6 @@
+{"id":"L-n3-temo-kamawanai-0-ok","point_id":"n3-temo-kamawanai","prompt":0,"text":"この電話を使っても構いませんよ。","label":"correct","error_type":null}
+{"id":"L-n3-temo-kamawanai-0-bad","point_id":"n3-temo-kamawanai","prompt":0,"text":"この電話を使うても構いませんよ。","label":"incorrect","error_type":"ungrammatical","note":"使う cannot form 使うても; て-form is 使って."}
+{"id":"L-n3-temo-kamawanai-1-ok","point_id":"n3-temo-kamawanai","prompt":1,"text":"カードで払っても構いませんか。","label":"correct","error_type":null}
+{"id":"L-n3-temo-kamawanai-1-bad","point_id":"n3-temo-kamawanai","prompt":1,"text":"カードを払っても構いませんか。","label":"incorrect","error_type":"particle","note":"Means of payment takes で, not を."}
+{"id":"L-n3-temo-kamawanai-2-ok","point_id":"n3-temo-kamawanai","prompt":2,"text":"今日中に終わらなくても構いません。","label":"correct","error_type":null}
+{"id":"L-n3-temo-kamawanai-2-bad","point_id":"n3-temo-kamawanai","prompt":2,"text":"今日中に終わらないても構いません。","label":"incorrect","error_type":"connection","note":"Negative て-form is なくても, not ないても."}

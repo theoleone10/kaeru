@@ -1,4 +1,3 @@
-{"text":"私たちはこの料理には最優良品のワインのみ使っており、安いワインも同時に混ぜている。","label":"incorrect","error_type":"meaning","register":"written","note":"のみ means only, contradicting also mixing in cheap wine at the same time.","source_text":"わたしたちはわいんはさいゆうりょうひんのみつかっている。"}
 {"text":"私たちは、ワインについては最優良品のみを使うことを実行しています。","label":"incorrect","error_type":"unnatural","register":"polite","note":"Grammatical, but 使うことを実行する is unnatural; natives simply say 使っている.","source_text":"わたしたちはわいんはさいゆうりょうひんのみつかっている。"}
 {"text":"薬を医者の指示によってのみ使用されるべきです。","label":"incorrect","error_type":"particle","register":"polite","note":"Uses を instead of は or が for the subject of passive 使用される.","source_text":"くすりはいしゃのしじによってのみしようされるべきです。"}
 {"text":"薬は医者の指示によってのみ使用されるべきですが、勝手に飲んじゃダメだろ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes formal polite べきですが with rough casual 飲んじゃダメだろ in one sentence.","source_text":"くすりはいしゃのしじによってのみしようされるべきです。"}

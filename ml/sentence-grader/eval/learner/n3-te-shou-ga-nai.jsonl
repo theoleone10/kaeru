@@ -1,0 +1,6 @@
+{"id":"L-n3-te-shou-ga-nai-0-ok","point_id":"n3-te-shou-ga-nai","prompt":0,"text":"今日はとても寒くてたまらない。","label":"correct","error_type":null}
+{"id":"L-n3-te-shou-ga-nai-0-bad","point_id":"n3-te-shou-ga-nai","prompt":0,"text":"今日はとても寒いてたまらない。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective needs 寒くて; 寒いて is wrong."}
+{"id":"L-n3-te-shou-ga-nai-1-ok","point_id":"n3-te-shou-ga-nai","prompt":1,"text":"ラーメンが食べたくてしょうがない。","label":"correct","error_type":null}
+{"id":"L-n3-te-shou-ga-nai-1-bad","point_id":"n3-te-shou-ga-nai","prompt":1,"text":"ラーメンが食べたいてしょうがない。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective 食べたい needs くて, not いて."}
+{"id":"L-n3-te-shou-ga-nai-2-ok","point_id":"n3-te-shou-ga-nai","prompt":2,"text":"明日が不安でたまらない。","label":"correct","error_type":null}
+{"id":"L-n3-te-shou-ga-nai-2-bad","point_id":"n3-te-shou-ga-nai","prompt":2,"text":"明日が不安でたまりない。","label":"incorrect","error_type":"ungrammatical","note":"The form is たまらない; たまりない is broken."}

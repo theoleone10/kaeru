@@ -1,0 +1,6 @@
+{"text":"パンを焼くいいにおいがする。","label":"correct","register":"casual","situation":"Smelling bread baking near a bakery","model":"claude"}
+{"text":"外で猫の声がする。","label":"correct","register":"casual","situation":"Hearing a cat outside at night","model":"claude"}
+{"text":"このお茶は少し甘い味がする。","label":"correct","register":"casual","situation":"Tasting a new tea","model":"claude"}
+{"text":"ドアをたたく音がしました。","label":"correct","register":"polite","situation":"Saying someone knocked on the door","model":"claude"}
+{"text":"明日は雨が降るような気がする。","label":"correct","register":"casual","situation":"Having a hunch it will rain tomorrow","model":"claude"}
+{"text":"どこかで会ったような気がします。","label":"correct","register":"polite","situation":"Feeling you've met someone before","model":"claude"}

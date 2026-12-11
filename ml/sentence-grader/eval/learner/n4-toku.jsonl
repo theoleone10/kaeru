@@ -1,0 +1,6 @@
+{"id":"L-n4-toku-0-ok","point_id":"n4-toku","prompt":0,"text":"飲み物は冷蔵庫に入れとくね。","label":"correct","error_type":null}
+{"id":"L-n4-toku-0-bad","point_id":"n4-toku","prompt":0,"text":"飲み物を冷蔵庫を入れとくね。","label":"incorrect","error_type":"particle","note":"The destination 冷蔵庫 is marked with に, not を."}
+{"id":"L-n4-toku-1-ok","point_id":"n4-toku","prompt":1,"text":"映画の券は昨日、買っといたよ。","label":"correct","error_type":null}
+{"id":"L-n4-toku-1-bad","point_id":"n4-toku","prompt":1,"text":"映画の券は昨日、買ってといたよ。","label":"incorrect","error_type":"connection","note":"とく replaces ておく; て cannot stay before it."}
+{"id":"L-n4-toku-2-ok","point_id":"n4-toku","prompt":2,"text":"来週までに、この本読んどいて。","label":"correct","error_type":null}
+{"id":"L-n4-toku-2-bad","point_id":"n4-toku","prompt":2,"text":"来週までに、この本読んといて。","label":"incorrect","error_type":"connection","note":"After ん the contraction is どく, so 読んどいて."}

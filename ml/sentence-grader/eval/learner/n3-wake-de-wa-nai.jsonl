@@ -1,0 +1,6 @@
+{"id":"L-n3-wake-de-wa-nai-0-ok","point_id":"n3-wake-de-wa-nai","prompt":0,"text":"スポーツが嫌いなわけではありません。","label":"correct","error_type":null}
+{"id":"L-n3-wake-de-wa-nai-0-bad","point_id":"n3-wake-de-wa-nai","prompt":0,"text":"スポーツが嫌いのわけではありません。","label":"incorrect","error_type":"connection","note":"な-adjective takes な before わけ, not の."}
+{"id":"L-n3-wake-de-wa-nai-1-ok","point_id":"n3-wake-de-wa-nai","prompt":1,"text":"全員が宿題を嫌うわけではない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-de-wa-nai-1-bad","point_id":"n3-wake-de-wa-nai","prompt":1,"text":"全員が宿題が嫌うわけではない。","label":"incorrect","error_type":"particle","note":"Object of 嫌う takes を, not が."}
+{"id":"L-n3-wake-de-wa-nai-2-ok","point_id":"n3-wake-de-wa-nai","prompt":2,"text":"怒っているわけじゃなくて、疲れただけです。","label":"correct","error_type":null}
+{"id":"L-n3-wake-de-wa-nai-2-bad","point_id":"n3-wake-de-wa-nai","prompt":2,"text":"怒っているわけじゃなくで、疲れただけです。","label":"incorrect","error_type":"ungrammatical","note":"Te-form of ない is なくて, not なくで."}

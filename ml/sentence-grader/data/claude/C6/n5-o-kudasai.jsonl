@@ -1,0 +1,6 @@
+{"text":"お茶をください。","label":"correct","register":"polite","situation":"Ordering tea at a restaurant","model":"claude"}
+{"text":"みかんを五つください。","label":"correct","register":"polite","situation":"Buying oranges at a fruit stand","model":"claude"}
+{"text":"この青いペンをください。","label":"correct","register":"polite","situation":"Buying a pen at a stationery shop","model":"claude"}
+{"text":"切手を二枚ください。","label":"correct","register":"polite","situation":"Buying stamps at the post office","model":"claude"}
+{"text":"メニューをください。","label":"correct","register":"polite","situation":"Asking a waiter for the menu","model":"claude"}
+{"text":"東京までの切符をください。","label":"correct","register":"polite","situation":"Buying a train ticket at the counter","model":"claude"}

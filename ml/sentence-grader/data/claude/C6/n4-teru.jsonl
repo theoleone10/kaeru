@@ -1,0 +1,6 @@
+{"text":"弟はもう寝てるよ。","label":"correct","register":"casual","situation":"Telling a caller your little brother is asleep","model":"claude"}
+{"text":"何読んでるの？","label":"correct","register":"casual","situation":"Asking a friend what they are reading","model":"claude"}
+{"text":"駅の前で待ってるね。","label":"correct","register":"casual","situation":"Telling a friend where you will wait","model":"claude"}
+{"text":"宿題、まだやってない。","label":"correct","register":"casual","situation":"Admitting you haven't done your homework yet","model":"claude"}
+{"text":"この店、日曜も開いてる？","label":"correct","register":"casual","situation":"Asking a friend if a shop is open Sundays","model":"claude"}
+{"text":"姉は銀行で働いてる。","label":"correct","register":"casual","situation":"Telling a friend where your older sister works","model":"claude"}

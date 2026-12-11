@@ -1,0 +1,6 @@
+{"id":"L-n5-ga-but-0-ok","point_id":"n5-ga-but","prompt":0,"text":"あの店は高いですが、サービスがいいです。","label":"correct","error_type":null}
+{"id":"L-n5-ga-but-0-bad","point_id":"n5-ga-but","prompt":0,"text":"あの店は高いですが、サービスがいいだ。","label":"incorrect","error_type":"register","note":"Polite ですが clause then plain だ ending, and いい takes no だ."}
+{"id":"L-n5-ga-but-1-ok","point_id":"n5-ga-but","prompt":1,"text":"日本語は難しいですが、楽しいです。","label":"correct","error_type":null}
+{"id":"L-n5-ga-but-1-bad","point_id":"n5-ga-but","prompt":1,"text":"日本語は難しくですが、楽しいです。","label":"incorrect","error_type":"connection","note":"難しい plus です keeps い; 難しくです is wrong."}
+{"id":"L-n5-ga-but-2-ok","point_id":"n5-ga-but","prompt":2,"text":"あのう、すみませんが、駅はどちらですか。","label":"correct","error_type":null}
+{"id":"L-n5-ga-but-2-bad","point_id":"n5-ga-but","prompt":2,"text":"あのう、すみませんですが、駅はどちらですか。","label":"incorrect","error_type":"connection","note":"です cannot follow ません."}

@@ -1,0 +1,6 @@
+{"id":"L-n3-to-shitemo-0-ok","point_id":"n3-to-shitemo","prompt":0,"text":"宝くじが当たったとしても、仕事は続ける。","label":"correct","error_type":null}
+{"id":"L-n3-to-shitemo-0-bad","point_id":"n3-to-shitemo","prompt":0,"text":"宝くじを当たったとしても、仕事は続ける。","label":"incorrect","error_type":"particle","note":"Subject of 当たる takes が, not を."}
+{"id":"L-n3-to-shitemo-1-ok","point_id":"n3-to-shitemo","prompt":1,"text":"雪が降ったとしても、学校へ行く。","label":"correct","error_type":null}
+{"id":"L-n3-to-shitemo-1-bad","point_id":"n3-to-shitemo","prompt":1,"text":"雪が降るたとしても、学校へ行く。","label":"incorrect","error_type":"ungrammatical","note":"降るた is a broken past; should be 降った."}
+{"id":"L-n3-to-shitemo-2-ok","point_id":"n3-to-shitemo","prompt":2,"text":"今出たとしても、電車に間に合わない。","label":"correct","error_type":null}
+{"id":"L-n3-to-shitemo-2-bad","point_id":"n3-to-shitemo","prompt":2,"text":"今出たとしても、電車を間に合わない。","label":"incorrect","error_type":"particle","note":"間に合う takes に, not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n4-teru-0-ok","point_id":"n4-teru","prompt":0,"text":"ねえ、今何やってる？","label":"correct","error_type":null}
+{"id":"L-n4-teru-0-bad","point_id":"n4-teru","prompt":0,"text":"ねえ、今何やっでる？","label":"incorrect","error_type":"connection","note":"After って the contraction is てる, not でる."}
+{"id":"L-n4-teru-1-ok","point_id":"n4-teru","prompt":1,"text":"兄は大阪に住んでるよ。","label":"correct","error_type":null}
+{"id":"L-n4-teru-1-bad","point_id":"n4-teru","prompt":1,"text":"兄は大阪を住んでるよ。","label":"incorrect","error_type":"particle","note":"The place of 住む is marked with に, not を."}
+{"id":"L-n4-teru-2-ok","point_id":"n4-teru","prompt":2,"text":"まだ食べてないよ。","label":"correct","error_type":null}
+{"id":"L-n4-teru-2-bad","point_id":"n4-teru","prompt":2,"text":"まだ食べてるないよ。","label":"incorrect","error_type":"ungrammatical","note":"てる and ない are wrongly combined; the casual negative is てない."}

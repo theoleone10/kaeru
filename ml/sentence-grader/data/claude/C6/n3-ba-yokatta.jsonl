@@ -1,0 +1,6 @@
+{"text":"早く寝ればよかった。","label":"correct","register":"casual","situation":"Feeling sleepy in the morning","model":"claude"}
+{"text":"朝ごはんを食べればよかったです。","label":"correct","register":"polite","situation":"Feeling hungry during a morning class","model":"claude"}
+{"text":"あのケーキ、買えばよかったなあ。","label":"correct","register":"casual","situation":"Regretting not buying a cake at the shop","model":"claude"}
+{"text":"昨日、飲みすぎなければよかった。","label":"correct","register":"casual","situation":"Having a headache after a party","model":"claude"}
+{"text":"もっと早く予約すればよかったです。","label":"correct","register":"polite","situation":"Finding the hotel is fully booked","model":"claude"}
+{"text":"先生に聞けばよかったです。","label":"correct","register":"polite","situation":"Getting a homework question wrong","model":"claude"}

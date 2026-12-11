@@ -1,0 +1,4 @@
+{"text": "今夜トムから絶対電話をあるわ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ある marks its subject with が, not を.", "source_text": "今夜トムから絶対電話があるわ。", "model": "claude"}
+{"text": "車の走る音がうるさいくてかなわないわ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "て-form of うるさい is うるさくて, not うるさいくて.", "source_text": "車の走る音がうるさくてかなわない。", "model": "claude"}
+{"text": "火事の原因にだいたいわかっているわ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "What is known takes は or が with わかる, not に.", "source_text": "火事の原因はだいたいわかっている。", "model": "claude"}
+{"text": "食事が終わった後、ゆっくりコーヒーに飲みながら話をするわ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "飲む takes を for its object, not に.", "source_text": "食事が終わった後、ゆっくりコーヒーを飲みながら話をしよう。", "model": "claude"}

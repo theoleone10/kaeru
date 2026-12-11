@@ -1,0 +1,6 @@
+{"text":"歌にかけては、姉が一番だ。","label":"correct","register":"casual","situation":"Bragging that your sister sings best in the family","model":"claude"}
+{"text":"父は釣りにかけてはプロ並みだ。","label":"correct","register":"casual","situation":"Praising your father's fishing skills","model":"claude"}
+{"text":"ゲームにかけては、弟が一番うまい。","label":"correct","register":"casual","situation":"Saying your little brother is the best gamer","model":"claude"}
+{"text":"記憶力にかけては、自信があります。","label":"correct","register":"polite","situation":"Describing your strength in a job interview","model":"claude"}
+{"text":"字のきれいさにかけては、彼女がクラスで一番です。","label":"correct","register":"polite","situation":"Praising a classmate's beautiful handwriting","model":"claude"}
+{"text":"漢字にかけては、彼にかなう人はいない。","label":"correct","register":"casual","situation":"Saying nobody beats a friend at kanji","model":"claude"}

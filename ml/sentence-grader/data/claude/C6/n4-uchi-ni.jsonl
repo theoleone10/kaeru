@@ -1,0 +1,6 @@
+{"text":"明るいうちに帰ろう。","label":"correct","register":"casual","situation":"Suggesting going home while it's still light","model":"claude"}
+{"text":"冷たいうちに飲んでね。","label":"correct","register":"casual","situation":"Offering a friend a cold drink","model":"claude"}
+{"text":"雨が降らないうちに買い物に行こう。","label":"correct","register":"casual","situation":"Suggesting shopping before the rain starts","model":"claude"}
+{"text":"日本にいるうちに京都に行きたいです。","label":"correct","register":"polite","situation":"Saying you want to visit Kyoto while in Japan","model":"claude"}
+{"text":"元気なうちに、祖母と旅行したい。","label":"correct","register":"casual","situation":"Wanting to travel with grandma while she's healthy","model":"claude"}
+{"text":"安いうちに、切符を買っておこう。","label":"correct","register":"casual","situation":"Deciding to buy tickets before prices go up","model":"claude"}

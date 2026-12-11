@@ -1,0 +1,6 @@
+{"id":"L-n1-mamire-0-ok","point_id":"n1-mamire","prompt":0,"text":"夏の暑い中を走って、服が汗まみれになった。","label":"correct","error_type":null}
+{"id":"L-n1-mamire-0-bad","point_id":"n1-mamire","prompt":0,"text":"夏の暑い中を走って、服が間違いまみれになった。","label":"incorrect","error_type":"meaning","note":"まみれ goes with messy substances, not abstract things like mistakes."}
+{"id":"L-n1-mamire-1-ok","point_id":"n1-mamire","prompt":1,"text":"犬は泥まみれになっていた。","label":"correct","error_type":null}
+{"id":"L-n1-mamire-1-bad","point_id":"n1-mamire","prompt":1,"text":"犬が泥まみれでなっていた。","label":"incorrect","error_type":"particle","note":"Change of state needs になって, not でなって."}
+{"id":"L-n1-mamire-2-ok","point_id":"n1-mamire","prompt":2,"text":"屋根裏の古い箱は、ほこりまみれだった。","label":"correct","error_type":null}
+{"id":"L-n1-mamire-2-bad","point_id":"n1-mamire","prompt":2,"text":"屋根裏の古い箱は、ほこりまみれなだった。","label":"incorrect","error_type":"connection","note":"まみれ takes だ directly, not なだ."}

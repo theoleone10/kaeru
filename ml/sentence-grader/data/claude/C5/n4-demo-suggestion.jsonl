@@ -1,0 +1,7 @@
+{"text": "誰でもたまには間違いがする。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "間違いをする needs を, not が.", "source_text": "誰でもたまには間違いをする。", "model": "claude"}
+{"text": "初めから何でも知っている人をいません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Existence verb いる takes が/は, not を.", "source_text": "初めから何でも知っている人などいません。", "model": "claude"}
+{"text": "初めから何でも知らない人などいません。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "\"Knows nothing\" needs 何も with negative, not 何でも.", "source_text": "初めから何でも知っている人などいません。", "model": "claude"}
+{"text": "そんなことが言うなんて気でも狂ったのか。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 言う needs を, not が.", "source_text": "そんなことを言うなんて気でも狂ったのか。", "model": "claude"}
+{"text": "そんなことをおっしゃるなんて気でも狂ったのか。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific おっしゃる clashes with rude 気でも狂ったのか.", "source_text": "そんなことを言うなんて気でも狂ったのか。", "model": "claude"}
+{"text": "神様はどこにでもいないよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "\"Nowhere\" needs どこにもいない; どこにでも takes positive verbs.", "source_text": "神様はどこにでもいるよ。", "model": "claude"}
+{"text": "神様はどこにでもあるよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Animate 神様 needs いる, not ある.", "source_text": "神様はどこにでもいるよ。", "model": "claude"}

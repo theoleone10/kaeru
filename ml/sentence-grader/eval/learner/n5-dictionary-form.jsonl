@@ -1,0 +1,6 @@
+{"id":"L-n5-dictionary-form-0-ok","point_id":"n5-dictionary-form","prompt":0,"text":"毎晩、十一時に寝る。","label":"correct","error_type":null}
+{"id":"L-n5-dictionary-form-0-bad","point_id":"n5-dictionary-form","prompt":0,"text":"毎晩、十一時に寝るです。","label":"incorrect","error_type":"connection","note":"The plain form 寝る does not take です."}
+{"id":"L-n5-dictionary-form-1-ok","point_id":"n5-dictionary-form","prompt":1,"text":"今度の週末、どこに行く？","label":"correct","error_type":null}
+{"id":"L-n5-dictionary-form-1-bad","point_id":"n5-dictionary-form","prompt":1,"text":"今度の週末、どこに行きる？","label":"incorrect","error_type":"ungrammatical","note":"The dictionary form of 行く is 行く, not 行きる."}
+{"id":"L-n5-dictionary-form-2-ok","point_id":"n5-dictionary-form","prompt":2,"text":"あさって、姉が来るよ。","label":"correct","error_type":null}
+{"id":"L-n5-dictionary-form-2-bad","point_id":"n5-dictionary-form","prompt":2,"text":"あさって、姉を来るよ。","label":"incorrect","error_type":"particle","note":"The person who comes is the subject, so が, not を."}

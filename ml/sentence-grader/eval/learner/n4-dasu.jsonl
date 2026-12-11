@@ -1,0 +1,6 @@
+{"id":"L-n4-dasu-0-ok","point_id":"n4-dasu","prompt":0,"text":"突然雨が降り出しました。","label":"correct","error_type":null}
+{"id":"L-n4-dasu-0-bad","point_id":"n4-dasu","prompt":0,"text":"突然雨を降り出しました。","label":"incorrect","error_type":"particle","note":"The subject of 降る is marked by が, not を."}
+{"id":"L-n4-dasu-1-ok","point_id":"n4-dasu","prompt":1,"text":"赤ちゃんが突然、大声で泣き出した。","label":"correct","error_type":null}
+{"id":"L-n4-dasu-1-bad","point_id":"n4-dasu","prompt":1,"text":"赤ちゃんが突然、大声で泣き出したです。","label":"incorrect","error_type":"register","note":"Plain past た cannot be followed by です."}
+{"id":"L-n4-dasu-2-ok","point_id":"n4-dasu","prompt":2,"text":"道で犬が突然走り出しました。","label":"correct","error_type":null}
+{"id":"L-n4-dasu-2-bad","point_id":"n4-dasu","prompt":2,"text":"道で犬が突然走り出すました。","label":"incorrect","error_type":"connection","note":"ました attaches to 出し, not 出す."}

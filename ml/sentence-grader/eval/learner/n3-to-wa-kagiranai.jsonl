@@ -1,0 +1,6 @@
+{"id":"L-n3-to-wa-kagiranai-0-ok","point_id":"n3-to-wa-kagiranai","prompt":0,"text":"有名な映画がおもしろいとは限らない。","label":"correct","error_type":null}
+{"id":"L-n3-to-wa-kagiranai-0-bad","point_id":"n3-to-wa-kagiranai","prompt":0,"text":"有名な映画がおもしろいだとは限らない。","label":"incorrect","error_type":"connection","note":"い-adjectives do not take だ before とは限らない."}
+{"id":"L-n3-to-wa-kagiranai-1-ok","point_id":"n3-to-wa-kagiranai","prompt":1,"text":"スポーツが上手でも、教えられるとは限らない。","label":"correct","error_type":null}
+{"id":"L-n3-to-wa-kagiranai-1-bad","point_id":"n3-to-wa-kagiranai","prompt":1,"text":"スポーツが上手でも、教えらるとは限らない。","label":"incorrect","error_type":"ungrammatical","note":"Potential of 教える is 教えられる; 教えらる is broken."}
+{"id":"L-n3-to-wa-kagiranai-2-ok","point_id":"n3-to-wa-kagiranai","prompt":2,"text":"日本でも電車がいつも時間どおりとは限らない。","label":"correct","error_type":null}
+{"id":"L-n3-to-wa-kagiranai-2-bad","point_id":"n3-to-wa-kagiranai","prompt":2,"text":"日本でも電車がいつも時間どおりのとは限らない。","label":"incorrect","error_type":"particle","note":"Extra の after 時間どおり is wrong before とは."}

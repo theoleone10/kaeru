@@ -1,0 +1,6 @@
+{"text":"薬を飲んで、すぐ寝た。","label":"correct","register":"casual","situation":"Telling a friend what you did when sick","model":"claude"}
+{"text":"子どもと遊んで、疲れた。","label":"correct","register":"casual","situation":"Saying playing with the kids wore you out","model":"claude"}
+{"text":"友だちを呼んで、パーティーをしました。","label":"correct","register":"polite","situation":"Describing a party at your place","model":"claude"}
+{"text":"一日休んで、元気になりました。","label":"correct","register":"polite","situation":"Telling your boss you recovered after a day off","model":"claude"}
+{"text":"列に並んで、パンを買った。","label":"correct","register":"casual","situation":"Talking about a popular bakery","model":"claude"}
+{"text":"雑誌を読んで、電車を待ちました。","label":"correct","register":"polite","situation":"Describing waiting at the platform","model":"claude"}

@@ -1,0 +1,8 @@
+{"text": "明日になってはじめてその事故のことを聞くつもりです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "てはじめて can't express plans or intentions.", "source_text": "昨日になってはじめてその事故のことを聞きました。", "model": "claude"}
+{"text": "昨日になってはじめてその事故のことに聞きました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "聞く takes を, not に.", "source_text": "昨日になってはじめてその事故のことを聞きました。", "model": "claude"}
+{"text": "昨日になってはじめてその事故のことを聞いたです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Plain past verb plus です is ungrammatical; use 聞きました.", "source_text": "昨日になってはじめてその事故のことを聞きました。", "model": "claude"}
+{"text": "9時になってはじめて彼を帰ってきた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The one returning is the subject; を is wrong.", "source_text": "9時になってはじめて彼は帰ってきた。", "model": "claude"}
+{"text": "先日生まれて初めて、また魚釣りに行った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "また (again) contradicts 生まれて初めて.", "source_text": "先日生まれて初めて魚釣りに行った。", "model": "claude"}
+{"text": "クニ子は生まれて初めて、いつものようにたくさんお酒を飲んだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "いつものように contradicts first-time 生まれて初めて.", "source_text": "クニ子は生まれて初めて、そんなにたくさんお酒を飲んだ。", "model": "claude"}
+{"text": "クニ子は生まれて初めて、そんなにたくさんお酒に飲んだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "飲む takes を, not に.", "source_text": "クニ子は生まれて初めて、そんなにたくさんお酒を飲んだ。", "model": "claude"}
+{"text": "クニ子は生まれて初めて、そんなにたくさんお酒を食べた。", "label": "incorrect", "error_type": "unnatural", "register": "written", "note": "お酒 is drunk (飲む), not eaten (食べる).", "source_text": "クニ子は生まれて初めて、そんなにたくさんお酒を飲んだ。", "model": "claude"}

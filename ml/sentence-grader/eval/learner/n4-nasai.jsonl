@@ -1,0 +1,6 @@
+{"id":"L-n4-nasai-0-ok","point_id":"n4-nasai","prompt":0,"text":"もう遅いから、早く寝なさい。","label":"correct","error_type":null}
+{"id":"L-n4-nasai-0-bad","point_id":"n4-nasai","prompt":0,"text":"もう遅いから、早く寝るなさい。","label":"incorrect","error_type":"connection","note":"なさい attaches to the ます-stem 寝, not the dictionary form."}
+{"id":"L-n4-nasai-1-ok","point_id":"n4-nasai","prompt":1,"text":"食べる前に、手を洗いなさい。","label":"correct","error_type":null}
+{"id":"L-n4-nasai-1-bad","point_id":"n4-nasai","prompt":1,"text":"食べる前に、手に洗いなさい。","label":"incorrect","error_type":"particle","note":"洗う takes the object particle を, not に."}
+{"id":"L-n4-nasai-2-ok","point_id":"n4-nasai","prompt":2,"text":"正しいものを一つ選びなさい。","label":"correct","error_type":null}
+{"id":"L-n4-nasai-2-bad","point_id":"n4-nasai","prompt":2,"text":"正しいものを一つ選びなさいます。","label":"incorrect","error_type":"register","note":"なさい is an imperative; it cannot take ます."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-kono-sono-ano-0-ok","point_id":"n5-kono-sono-ano","prompt":0,"text":"このかばんは高いです。","label":"correct","error_type":null}
+{"id":"L-n5-kono-sono-ano-0-bad","point_id":"n5-kono-sono-ano","prompt":0,"text":"このは高いです。","label":"incorrect","error_type":"connection","note":"この needs a noun after it; without one use これ."}
+{"id":"L-n5-kono-sono-ano-1-ok","point_id":"n5-kono-sono-ano","prompt":1,"text":"あの女の人はだれですか。","label":"correct","error_type":null}
+{"id":"L-n5-kono-sono-ano-1-bad","point_id":"n5-kono-sono-ano","prompt":1,"text":"あの女の人をだれですか。","label":"incorrect","error_type":"particle","note":"を cannot mark the topic of a です question."}
+{"id":"L-n5-kono-sono-ano-2-ok","point_id":"n5-kono-sono-ano","prompt":2,"text":"どのレストランが安いですか。","label":"correct","error_type":null}
+{"id":"L-n5-kono-sono-ano-2-bad","point_id":"n5-kono-sono-ano","prompt":2,"text":"どのレストランに安いですか。","label":"incorrect","error_type":"particle","note":"に cannot mark the subject of 安い; が is needed."}

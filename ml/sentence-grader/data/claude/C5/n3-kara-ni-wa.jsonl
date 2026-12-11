@@ -1,0 +1,9 @@
+{"text": "一度決めたからには、後悔した。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からには needs resolve or duty, not a past fact.", "source_text": "一度決めたからには、後悔しないつもりだ。", "model": "claude"}
+{"text": "代表に選ばれたからには、全力に戦います。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Should be 全力で戦う; に is wrong.", "source_text": "代表に選ばれたからには、全力で戦います。", "model": "claude"}
+{"text": "代表に選ばれたからには、少し嬉しかったです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "からには can't end in a past feeling; needs resolve.", "source_text": "代表に選ばれたからには、全力で戦います。", "model": "claude"}
+{"text": "社会人になったからには、時間を守るなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Wrong negative stem; should be 守らなければ.", "source_text": "社会人になったからには、時間を守らなければならない。", "model": "claude"}
+{"text": "社会人になったからには、毎朝電車が混んでいる。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "からには cannot be followed by a neutral fact.", "source_text": "社会人になったからには、時間を守らなければならない。", "model": "claude"}
+{"text": "約束が破ったからには、罰を受けるつもりだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "約束 is the object of 破る; needs を, not が.", "source_text": "約束を破ったからには、罰を受けるつもりだ。", "model": "claude"}
+{"text": "約束を破ったからには、罰を受けた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "からには needs resolve, not a simple past result.", "source_text": "約束を破ったからには、罰を受けるつもりだ。", "model": "claude"}
+{"text": "しあいをでるからには、かちたいです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "試合に出る takes に; を出る means leaving.", "source_text": "しあいにでるからには、かちたいです。", "model": "claude"}
+{"text": "しあいにでるからには、かちたいます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "たい is an adjective; polite form is たいです, not たいます.", "source_text": "しあいにでるからには、かちたいです。", "model": "claude"}

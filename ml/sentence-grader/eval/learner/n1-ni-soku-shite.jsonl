@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-soku-shite-0-ok","point_id":"n1-ni-soku-shite","prompt":0,"text":"高齢者のニーズに即した計画が必要だ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-soku-shite-0-bad","point_id":"n1-ni-soku-shite","prompt":0,"text":"高齢者のニーズだに即した計画が必要だ。","label":"incorrect","error_type":"connection","note":"に即した attaches directly to the noun, without だ."}
+{"id":"L-n1-ni-soku-shite-1-ok","point_id":"n1-ni-soku-shite","prompt":1,"text":"教師は生徒のレベルに即して教えるべきだ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-soku-shite-1-bad","point_id":"n1-ni-soku-shite","prompt":1,"text":"教師は生徒のレベルに即して教えるべくだ。","label":"incorrect","error_type":"ungrammatical","note":"べきだ is correct; べくだ is a broken form."}
+{"id":"L-n1-ni-soku-shite-2-ok","point_id":"n1-ni-soku-shite","prompt":2,"text":"学校は時代に即して校則を変えた。","label":"correct","error_type":null}
+{"id":"L-n1-ni-soku-shite-2-bad","point_id":"n1-ni-soku-shite","prompt":2,"text":"学校は時代に即して校則が変えた。","label":"incorrect","error_type":"particle","note":"Object of 変える takes を; が is wrong here."}

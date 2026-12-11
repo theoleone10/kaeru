@@ -1,0 +1,6 @@
+{"id":"L-n4-wa-kashira-0-ok","point_id":"n4-wa-kashira","prompt":0,"text":"明日、いいお天気になるかしら。","label":"correct","error_type":null}
+{"id":"L-n4-wa-kashira-0-bad","point_id":"n4-wa-kashira","prompt":0,"text":"明日、いいお天気になるだかしら。","label":"incorrect","error_type":"connection","note":"だ cannot appear between a plain verb and かしら."}
+{"id":"L-n4-wa-kashira-1-ok","point_id":"n4-wa-kashira","prompt":1,"text":"このドレス、私に似合うかしら。","label":"correct","error_type":null}
+{"id":"L-n4-wa-kashira-1-bad","point_id":"n4-wa-kashira","prompt":1,"text":"このドレス、私を似合うかしら。","label":"incorrect","error_type":"particle","note":"似合う takes に for the person, not を."}
+{"id":"L-n4-wa-kashira-2-ok","point_id":"n4-wa-kashira","prompt":2,"text":"そろそろ家に帰るわ。","label":"correct","error_type":null}
+{"id":"L-n4-wa-kashira-2-bad","point_id":"n4-wa-kashira","prompt":2,"text":"そろそろ家に帰るだわ。","label":"incorrect","error_type":"connection","note":"だ cannot follow a plain verb before わ."}

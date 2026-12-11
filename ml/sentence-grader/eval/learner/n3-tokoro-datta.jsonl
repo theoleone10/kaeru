@@ -1,0 +1,6 @@
+{"id":"L-n3-tokoro-datta-0-ok","point_id":"n3-tokoro-datta","prompt":0,"text":"友達の誕生日を忘れるところだった。","label":"correct","error_type":null}
+{"id":"L-n3-tokoro-datta-0-bad","point_id":"n3-tokoro-datta","prompt":0,"text":"友達の誕生日を忘れるのところだった。","label":"incorrect","error_type":"connection","note":"ところだった attaches directly to the dictionary form; no の."}
+{"id":"L-n3-tokoro-datta-1-ok","point_id":"n3-tokoro-datta","prompt":1,"text":"間違えた電車に乗るところだった。","label":"correct","error_type":null}
+{"id":"L-n3-tokoro-datta-1-bad","point_id":"n3-tokoro-datta","prompt":1,"text":"間違えた電車に乗るところだったです。","label":"incorrect","error_type":"ungrammatical","note":"ところだった cannot be followed by です."}
+{"id":"L-n3-tokoro-datta-2-ok","point_id":"n3-tokoro-datta","prompt":2,"text":"携帯を川に落とすところだった。","label":"correct","error_type":null}
+{"id":"L-n3-tokoro-datta-2-bad","point_id":"n3-tokoro-datta","prompt":2,"text":"携帯が川に落とすところだった。","label":"incorrect","error_type":"particle","note":"Object of 落とす needs を, not が."}

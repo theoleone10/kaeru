@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-oujite-0-ok","point_id":"n2-ni-oujite","prompt":0,"text":"値段はサイズに応じて変わる。","label":"correct","error_type":null}
+{"id":"L-n2-ni-oujite-0-bad","point_id":"n2-ni-oujite","prompt":0,"text":"値段をサイズに応じて変わる。","label":"incorrect","error_type":"particle","note":"The topic or subject of 変わる must be は or が, not を."}
+{"id":"L-n2-ni-oujite-1-ok","point_id":"n2-ni-oujite","prompt":1,"text":"先生は生徒のレベルに応じた宿題を出す。","label":"correct","error_type":null}
+{"id":"L-n2-ni-oujite-1-bad","point_id":"n2-ni-oujite","prompt":1,"text":"先生は生徒の名前に応じた宿題を出す。","label":"incorrect","error_type":"meaning","note":"に応じた needs a factor that varies in a relevant way, such as level; a name does not fit."}
+{"id":"L-n2-ni-oujite-2-ok","point_id":"n2-ni-oujite","prompt":2,"text":"天気に応じて、服を選ぶ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-oujite-2-bad","point_id":"n2-ni-oujite","prompt":2,"text":"天気に応じて、服を選びる。","label":"incorrect","error_type":"ungrammatical","note":"選ぶ is a u-verb; 選びる is not a valid form."}

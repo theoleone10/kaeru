@@ -1,0 +1,6 @@
+{"text":"感動のあまり、涙が出た。","label":"correct","register":"written","situation":"Describing crying at a moving concert","model":"claude"}
+{"text":"驚きのあまり、言葉が出ませんでした。","label":"correct","register":"polite","situation":"Telling a colleague how surprised you were by news","model":"claude"}
+{"text":"彼は勝ちたいと思うあまり、ルールを破った。","label":"correct","register":"written","situation":"Describing a player who broke rules to win","model":"claude"}
+{"text":"怒りのあまり、手が震えた。","label":"correct","register":"written","situation":"Describing how angry you felt at an unfair remark","model":"claude"}
+{"text":"うれしさのあまり、大声を出してしまった。","label":"correct","register":"written","situation":"Describing shouting with joy at exam results","model":"claude"}
+{"text":"恐怖のあまり、足が動かなかった。","label":"correct","register":"written","situation":"Describing freezing in fear during an earthquake","model":"claude"}

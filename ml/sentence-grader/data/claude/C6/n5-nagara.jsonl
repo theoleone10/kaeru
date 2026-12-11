@@ -1,0 +1,6 @@
+{"text":"ラジオを聞きながら走ります。","label":"correct","register":"polite","situation":"Describing how you go jogging","model":"claude"}
+{"text":"コーヒーを飲みながら新聞を読みます。","label":"correct","register":"polite","situation":"Describing your morning at home","model":"claude"}
+{"text":"笑いながら話しました。","label":"correct","register":"polite","situation":"Describing how a friend told a funny story","model":"claude"}
+{"text":"地図を見ながら歩いた。","label":"correct","register":"casual","situation":"Telling a friend how you found the hotel","model":"claude"}
+{"text":"歌いながら料理をする。","label":"correct","register":"casual","situation":"Telling a friend about your cooking habit","model":"claude"}
+{"text":"メモを取りながら聞いてください。","label":"correct","register":"polite","situation":"A teacher telling students to take notes while listening","model":"claude"}

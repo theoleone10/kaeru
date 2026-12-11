@@ -1,0 +1,6 @@
+{"text":"悩んだあげく、断った。","label":"correct","register":"casual","situation":"Saying you turned down an offer after much worrying","model":"claude"}
+{"text":"一時間並んだあげく、売り切れだった。","label":"correct","register":"casual","situation":"Complaining that food sold out after a long queue","model":"claude"}
+{"text":"さんざん考えたあげく、留学をあきらめました。","label":"correct","register":"polite","situation":"Telling a teacher you gave up studying abroad","model":"claude"}
+{"text":"道に迷ったあげく、電車に乗り遅れた。","label":"correct","register":"casual","situation":"Explaining why you missed the train on a trip","model":"claude"}
+{"text":"何度も修理したあげく、結局新しいのを買った。","label":"correct","register":"casual","situation":"Talking about finally replacing a broken washing machine","model":"claude"}
+{"text":"兄は夜遅くまで遊んだあげく、風邪をひいた。","label":"correct","register":"written","situation":"Describing your brother catching a cold after partying","model":"claude"}

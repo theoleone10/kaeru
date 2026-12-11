@@ -1,0 +1,6 @@
+{"id":"L-n4-tara-0-ok","point_id":"n4-tara","prompt":0,"text":"駅に着いたら、私に電話してね。","label":"correct","error_type":null}
+{"id":"L-n4-tara-0-bad","point_id":"n4-tara","prompt":0,"text":"駅に着くたら、私に電話してね。","label":"incorrect","error_type":"connection","note":"たら attaches to the た-form: 着いたら, not 着くたら."}
+{"id":"L-n4-tara-1-ok","point_id":"n4-tara","prompt":1,"text":"明日、雨だったら、家にいます。","label":"correct","error_type":null}
+{"id":"L-n4-tara-1-bad","point_id":"n4-tara","prompt":1,"text":"明日、雨たら、家にいます。","label":"incorrect","error_type":"connection","note":"Nouns need だったら; 雨たら is wrong."}
+{"id":"L-n4-tara-2-ok","point_id":"n4-tara","prompt":2,"text":"もし百万円もらったら、何をしますか。","label":"correct","error_type":null}
+{"id":"L-n4-tara-2-bad","point_id":"n4-tara","prompt":2,"text":"もし百万円もらったら、何がしますか。","label":"incorrect","error_type":"particle","note":"する takes を for its object; 何がします is wrong."}

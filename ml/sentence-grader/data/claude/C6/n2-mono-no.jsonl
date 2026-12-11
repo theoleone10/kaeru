@@ -1,0 +1,6 @@
+{"text":"安いものの、すぐ壊れる。","label":"correct","register":"written","situation":"Reviewing a cheap umbrella that breaks easily","model":"claude"}
+{"text":"早く寝たものの、なかなか眠れなかった。","label":"correct","register":"written","situation":"Writing in a diary about a sleepless night","model":"claude"}
+{"text":"薬を飲んだものの、熱は下がらない。","label":"correct","register":"written","situation":"Reporting that medicine hasn't brought a fever down","model":"claude"}
+{"text":"地図を見たものの、道がわからなかった。","label":"correct","register":"written","situation":"Describing getting lost despite checking a map","model":"claude"}
+{"text":"大学は卒業したものの、仕事が見つからない。","label":"correct","register":"written","situation":"Writing about struggling to find work after graduating","model":"claude"}
+{"text":"服を買ったものの、一度も着ていない。","label":"correct","register":"written","situation":"Admitting you never wore clothes you bought","model":"claude"}

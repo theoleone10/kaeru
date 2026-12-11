@@ -1,0 +1,6 @@
+{"id":"L-n4-morau-0-ok","point_id":"n4-morau","prompt":0,"text":"友達にきれいなペンをもらいました。","label":"correct","error_type":null}
+{"id":"L-n4-morau-0-bad","point_id":"n4-morau","prompt":0,"text":"友達にきれいなペンがもらいました。","label":"incorrect","error_type":"particle","note":"The thing received is marked with を, not が."}
+{"id":"L-n4-morau-1-ok","point_id":"n4-morau","prompt":1,"text":"誕生日にお兄さんから何をもらいましたか。","label":"correct","error_type":null}
+{"id":"L-n4-morau-1-bad","point_id":"n4-morau","prompt":1,"text":"誕生日にお兄さんから何をもらうましたか。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem もらい, not もらう."}
+{"id":"L-n4-morau-2-ok","point_id":"n4-morau","prompt":2,"text":"ボーナスを会社からもらいました。","label":"correct","error_type":null}
+{"id":"L-n4-morau-2-bad","point_id":"n4-morau","prompt":2,"text":"ボーナスを会社からもらいましたです。","label":"incorrect","error_type":"register","note":"ましたです stacks polite endings and is wrong."}

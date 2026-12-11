@@ -1,0 +1,6 @@
+{"id":"L-n5-ichiban-0-ok","point_id":"n5-ichiban","prompt":0,"text":"日本で一番高い山は富士山です。","label":"correct","error_type":null}
+{"id":"L-n5-ichiban-0-bad","point_id":"n5-ichiban","prompt":0,"text":"日本に一番高い山は富士山です。","label":"incorrect","error_type":"particle","note":"The range in a superlative is marked with で, not に."}
+{"id":"L-n5-ichiban-1-ok","point_id":"n5-ichiban","prompt":1,"text":"果物では何が一番好きですか。","label":"correct","error_type":null}
+{"id":"L-n5-ichiban-1-bad","point_id":"n5-ichiban","prompt":1,"text":"果物では何は一番好きですか。","label":"incorrect","error_type":"particle","note":"Question words take が, not は."}
+{"id":"L-n5-ichiban-2-ok","point_id":"n5-ichiban","prompt":2,"text":"家族で私が一番背が高いです。","label":"correct","error_type":null}
+{"id":"L-n5-ichiban-2-bad","point_id":"n5-ichiban","prompt":2,"text":"家族で私が一番背が高いくです。","label":"incorrect","error_type":"ungrammatical","note":"高い plus です needs no extra く."}

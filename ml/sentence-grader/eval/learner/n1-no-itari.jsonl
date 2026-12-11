@@ -1,0 +1,6 @@
+{"id":"L-n1-no-itari-0-ok","point_id":"n1-no-itari","prompt":0,"text":"本日お招きいただき、光栄の至りです。","label":"correct","error_type":null}
+{"id":"L-n1-no-itari-0-bad","point_id":"n1-no-itari","prompt":0,"text":"本日お招きいただき、迷惑の至りです。","label":"incorrect","error_type":"meaning","note":"の至り expresses honour or gratitude; 迷惑 is the wrong kind of word for a speech."}
+{"id":"L-n1-no-itari-1-ok","point_id":"n1-no-itari","prompt":1,"text":"多大なご迷惑をおかけし、恐縮の至りでございます。","label":"correct","error_type":null}
+{"id":"L-n1-no-itari-1-bad","point_id":"n1-no-itari","prompt":1,"text":"多大なご迷惑をおかけし、恐縮するの至りでございます。","label":"incorrect","error_type":"connection","note":"の至り attaches to a noun like 恐縮, not a verb."}
+{"id":"L-n1-no-itari-2-ok","point_id":"n1-no-itari","prompt":2,"text":"若気の至りで、髪を緑に染めてしまった。","label":"correct","error_type":null}
+{"id":"L-n1-no-itari-2-bad","point_id":"n1-no-itari","prompt":2,"text":"若気の至りで、髪が緑に染めてしまった。","label":"incorrect","error_type":"particle","note":"Object of 染める takes を; が is wrong here."}

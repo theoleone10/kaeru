@@ -1,0 +1,7 @@
+{"text": "パソコンが故障させてしまった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "故障させる is transitive; パソコン needs を, not が.", "source_text": "パソコンを故障させてしまった。", "model": "claude"}
+{"text": "私はついに課題が終わらせた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "終わらせる is transitive; 課題 needs を, not が.", "source_text": "私はついに課題を終わらせた。", "model": "claude"}
+{"text": "彼を伝言を英語で理解させるのに苦労した。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "With another を object, the causee takes に: 彼に.", "source_text": "彼に伝言を英語で理解させるのに苦労した。", "model": "claude"}
+{"text": "彼らは力を合わせて敵を戦った。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "戦う takes と for the opponent, not を.", "source_text": "彼らは力を合わせて敵と戦った。", "model": "claude"}
+{"text": "パソコンを病気にさせてしまった。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Literal 'make it sick'; natives say 故障させる for a PC.", "source_text": "パソコンを故障させてしまった。", "model": "claude"}
+{"text": "私はついに課題を終わらせたです。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Plain past 終わらせた plus です; should be 終わらせました.", "source_text": "私はついに課題を終わらせた。", "model": "claude"}
+{"text": "彼らは力を合わせて敵と戦いた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "戦いた is a wrong past form; should be 戦った.", "source_text": "彼らは力を合わせて敵と戦った。", "model": "claude"}

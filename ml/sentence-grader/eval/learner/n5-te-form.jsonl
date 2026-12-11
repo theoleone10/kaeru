@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-0-ok","point_id":"n5-te-form","prompt":0,"text":"今朝は早く起きて、顔を洗いました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-0-bad","point_id":"n5-te-form","prompt":0,"text":"今朝は早く起きるて、顔を洗いました。","label":"incorrect","error_type":"connection","note":"る-verbs drop る and add て; 起きるて is wrong."}
+{"id":"L-n5-te-form-1-ok","point_id":"n5-te-form","prompt":1,"text":"朝ご飯を食べて、学校へ行きました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-1-bad","point_id":"n5-te-form","prompt":1,"text":"朝ご飯を食べくて、学校へ行きました。","label":"incorrect","error_type":"ungrammatical","note":"食べる becomes 食べて; くて is the い-adjective ending."}
+{"id":"L-n5-te-form-2-ok","point_id":"n5-te-form","prompt":2,"text":"ニュースを見て、すぐ寝ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-2-bad","point_id":"n5-te-form","prompt":2,"text":"ニュースを見りて、すぐ寝ました。","label":"incorrect","error_type":"ungrammatical","note":"見る becomes 見て; 見りて is not a verb form."}

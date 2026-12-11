@@ -1,0 +1,6 @@
+{"text":"尊敬に足る先輩です。","label":"correct","register":"polite","situation":"Describing a senior colleague you admire","model":"claude"}
+{"text":"満足に足る結果です。","label":"correct","register":"polite","situation":"Reporting satisfying sales figures to the boss","model":"claude"}
+{"text":"彼が合格したのは驚くに足りない。","label":"correct","register":"written","situation":"Saying a hardworking student's success is no surprise","model":"claude"}
+{"text":"信用に足る情報かどうか確かめたい。","label":"correct","register":"written","situation":"Checking a rumour found online","model":"claude"}
+{"text":"取るに足りないことで喧嘩してしまった。","label":"correct","register":"written","situation":"Regretting a silly argument with a friend","model":"claude"}
+{"text":"今度の相手は恐れるに足りない。","label":"correct","register":"written","situation":"A team captain talking about the next opponent","model":"claude"}

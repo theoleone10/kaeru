@@ -1,0 +1,6 @@
+{"text":"妹にしたら不満だろう。","label":"correct","register":"casual","situation":"Guessing how your sister feels about a decision","model":"claude"}
+{"text":"父にすれば寂しいだろう。","label":"correct","register":"casual","situation":"Thinking about your father after you move out","model":"claude"}
+{"text":"母にしてみれば、心配なのは当然だ。","label":"correct","register":"casual","situation":"Explaining why your mother worries about you","model":"claude"}
+{"text":"先生にすれば、つらい決断だったと思います。","label":"correct","register":"polite","situation":"Talking about a teacher cancelling the school trip","model":"claude"}
+{"text":"お客さんにしてみれば、待つのはいやですよね。","label":"correct","register":"polite","situation":"Discussing long lines with a coworker","model":"claude"}
+{"text":"祖父にしてみれば、スマホの操作は面倒なのでしょう。","label":"correct","register":"polite","situation":"Explaining why grandpa avoids his smartphone","model":"claude"}

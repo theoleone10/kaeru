@@ -1,0 +1,6 @@
+{"text":"父は私に対して厳しい。","label":"correct","register":"casual","situation":"Complaining to a friend about your father","model":"claude"}
+{"text":"動物に対して優しいね。","label":"correct","register":"casual","situation":"Watching a friend play with a stray cat","model":"claude"}
+{"text":"お客様に対して、丁寧に話してください。","label":"correct","register":"polite","situation":"Training a new part-time worker","model":"claude"}
+{"text":"兄が明るいのに対して、弟は静かです。","label":"correct","register":"polite","situation":"Describing two brothers to a teacher","model":"claude"}
+{"text":"メールに対する返事がまだ来ません。","label":"correct","register":"polite","situation":"Telling a coworker you are waiting for a reply","model":"claude"}
+{"text":"目上の人に対して、その言い方は失礼だよ。","label":"correct","register":"casual","situation":"Warning a younger sibling about rude speech","model":"claude"}

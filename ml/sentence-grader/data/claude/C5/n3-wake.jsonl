@@ -1,0 +1,5 @@
+{"text": "つまり、全員を賛成したということになるわけである。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of 賛成する needs が, not を: 全員が賛成した.", "source_text": "つまり、全員が賛成したということになるわけである。", "model": "claude"}
+{"text": "交通の便が良いため、たぶん観光客が多いわけである。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "わけだ states a logical conclusion; たぶん turns it into a guess.", "source_text": "交通の便が良いため、観光客が多いわけである。", "model": "claude"}
+{"text": "交通の便が良いなため、観光客が多いわけである。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "い-adjective takes ため directly: 良いため, not 良いなため.", "source_text": "交通の便が良いため、観光客が多いわけである。", "model": "claude"}
+{"text": "これらの中を選ぶわけですか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Choosing from a set needs から: これらの中から選ぶ.", "source_text": "これらの中から選ぶわけですか。", "model": "claude"}
+{"text": "交通の便を良いため、観光客が多いわけである。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of い-adjective 良い needs が: 交通の便が良い.", "source_text": "交通の便が良いため、観光客が多いわけである。", "model": "claude"}

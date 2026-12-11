@@ -1,0 +1,6 @@
+{"text":"それにしても、寒いね。","label":"correct","register":"casual","situation":"Waiting outside for a friend in winter","model":"claude"}
+{"text":"行くにしても、明日だね。","label":"correct","register":"casual","situation":"Discussing when to visit a new shop","model":"claude"}
+{"text":"肉にしても魚にしても、新鮮なものがいいです。","label":"correct","register":"polite","situation":"Talking about shopping for dinner","model":"claude"}
+{"text":"疲れていたにしても、あの態度はよくないと思います。","label":"correct","register":"polite","situation":"Commenting on a coworker's rude reply","model":"claude"}
+{"text":"買うにしても、値段を確認してからにしましょう。","label":"correct","register":"polite","situation":"Shopping for a new TV with a spouse","model":"claude"}
+{"text":"コーヒーにしても紅茶にしても、砂糖はいらない。","label":"correct","register":"casual","situation":"Answering a friend offering drinks","model":"claude"}

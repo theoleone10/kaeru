@@ -1,0 +1,6 @@
+{"text":"手がインクまみれだ。","label":"correct","register":"casual","situation":"After a broken pen leaked in class","model":"claude"}
+{"text":"犬が泥まみれで帰ってきた。","label":"correct","register":"casual","situation":"Telling family the dog came back dirty","model":"claude"}
+{"text":"息子の口はチョコレートまみれです。","label":"correct","register":"polite","situation":"Talking about a child eating sweets","model":"claude"}
+{"text":"掃除をしたら、ほこりまみれになった。","label":"correct","register":"casual","situation":"Cleaning out an old storage room","model":"claude"}
+{"text":"練習の後、ユニフォームが汗まみれだ。","label":"correct","register":"casual","situation":"After soccer practice on a hot day","model":"claude"}
+{"text":"雪の上で転んで、全身雪まみれになりました。","label":"correct","register":"polite","situation":"Describing a fall while skiing","model":"claude"}

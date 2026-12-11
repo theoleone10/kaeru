@@ -1,0 +1,6 @@
+{"id":"L-n4-na-naa-0-ok","point_id":"n4-na-naa","prompt":0,"text":"新しい車、うらやましいなあ。","label":"correct","error_type":null}
+{"id":"L-n4-na-naa-0-bad","point_id":"n4-na-naa","prompt":0,"text":"新しい車、うらやましいだなあ。","label":"incorrect","error_type":"connection","note":"い-adjectives cannot take だ before なあ."}
+{"id":"L-n4-na-naa-1-ok","point_id":"n4-na-naa","prompt":1,"text":"夏休みに日本へ行きたいなあ。","label":"correct","error_type":null}
+{"id":"L-n4-na-naa-1-bad","point_id":"n4-na-naa","prompt":1,"text":"夏休みに日本へ行くたいなあ。","label":"incorrect","error_type":"connection","note":"たい attaches to the stem 行き, not 行く."}
+{"id":"L-n4-na-naa-2-ok","point_id":"n4-na-naa","prompt":2,"text":"今日は暑いなあ。","label":"correct","error_type":null}
+{"id":"L-n4-na-naa-2-bad","point_id":"n4-na-naa","prompt":2,"text":"今日は暑くなあ。","label":"incorrect","error_type":"ungrammatical","note":"Adjective is in the く-form; なあ needs plain 暑い."}

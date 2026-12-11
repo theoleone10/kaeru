@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-shite-mo-0-ok","point_id":"n3-ni-shite-mo","prompt":0,"text":"忙しいにしても、朝ごはんは食べたほうがいい。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-mo-0-bad","point_id":"n3-ni-shite-mo","prompt":0,"text":"忙しいだにしても、朝ごはんは食べたほうがいい。","label":"incorrect","error_type":"connection","note":"にしても attaches directly to an い-adjective; no だ."}
+{"id":"L-n3-ni-shite-mo-1-ok","point_id":"n3-ni-shite-mo","prompt":1,"text":"バスにしても電車にしても、一時間かかる。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-mo-1-bad","point_id":"n3-ni-shite-mo","prompt":1,"text":"バスにしても電車にしても、一時間にかかる。","label":"incorrect","error_type":"particle","note":"Duration takes no に before かかる here."}
+{"id":"L-n3-ni-shite-mo-2-ok","point_id":"n3-ni-shite-mo","prompt":2,"text":"小さいにしても、プレゼントはうれしい。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-mo-2-bad","point_id":"n3-ni-shite-mo","prompt":2,"text":"小さいにしても、プレゼントはうれしいだ。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective うれしい cannot take だ."}

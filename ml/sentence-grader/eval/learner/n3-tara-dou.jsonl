@@ -1,0 +1,6 @@
+{"id":"L-n3-tara-dou-0-ok","point_id":"n3-tara-dou","prompt":0,"text":"頭が痛いなら、薬を飲んだらどう？","label":"correct","error_type":null}
+{"id":"L-n3-tara-dou-0-bad","point_id":"n3-tara-dou","prompt":0,"text":"頭が痛いなら、薬を飲むだらどう？","label":"incorrect","error_type":"connection","note":"たらどう attaches to the past 飲んだ; 飲むだ is wrong."}
+{"id":"L-n3-tara-dou-1-ok","point_id":"n3-tara-dou","prompt":1,"text":"寂しいなら、クラブに入ったらどう？","label":"correct","error_type":null}
+{"id":"L-n3-tara-dou-1-bad","point_id":"n3-tara-dou","prompt":1,"text":"寂しいなら、クラブを入ったらどう？","label":"incorrect","error_type":"particle","note":"入る takes に for the thing joined, not を."}
+{"id":"L-n3-tara-dou-2-ok","point_id":"n3-tara-dou","prompt":2,"text":"疲れているなら、一日休んだらどうですか。","label":"correct","error_type":null}
+{"id":"L-n3-tara-dou-2-bad","point_id":"n3-tara-dou","prompt":2,"text":"疲れているなら、一日休んだらどうますか。","label":"incorrect","error_type":"ungrammatical","note":"どうますか is broken; it should be どうですか."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-tari-0-ok","point_id":"n5-tari","prompt":0,"text":"週末は買い物をしたり、映画を見たりします。","label":"correct","error_type":null}
+{"id":"L-n5-tari-0-bad","point_id":"n5-tari","prompt":0,"text":"週末は買い物をしたり、映画を見たりです。","label":"incorrect","error_type":"connection","note":"たり must end with します, not です."}
+{"id":"L-n5-tari-1-ok","point_id":"n5-tari","prompt":1,"text":"旅行で、山に登ったり、温泉に入ったりしました。","label":"correct","error_type":null}
+{"id":"L-n5-tari-1-bad","point_id":"n5-tari","prompt":1,"text":"旅行で、山に登ったり、温泉に入るたりしました。","label":"incorrect","error_type":"ungrammatical","note":"たり attaches to the past form 入った, not 入る."}
+{"id":"L-n5-tari-2-ok","point_id":"n5-tari","prompt":2,"text":"夏は泳いだり、旅行したりしたいです。","label":"correct","error_type":null}
+{"id":"L-n5-tari-2-bad","point_id":"n5-tari","prompt":2,"text":"夏は泳ぐり、旅行したりしたいです。","label":"incorrect","error_type":"ungrammatical","note":"たり attaches to the past form 泳いだ, not 泳ぐ."}

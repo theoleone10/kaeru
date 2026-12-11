@@ -1,0 +1,6 @@
+{"id":"L-n5-no-nominalizer-0-ok","point_id":"n5-no-nominalizer","prompt":0,"text":"私は歌うのが好きです。","label":"correct","error_type":null}
+{"id":"L-n5-no-nominalizer-0-bad","point_id":"n5-no-nominalizer","prompt":0,"text":"私は歌いますのが好きです。","label":"incorrect","error_type":"connection","note":"の follows the plain form 歌う, not ます form."}
+{"id":"L-n5-no-nominalizer-1-ok","point_id":"n5-no-nominalizer","prompt":1,"text":"姉は料理するのが上手です。","label":"correct","error_type":null}
+{"id":"L-n5-no-nominalizer-1-bad","point_id":"n5-no-nominalizer","prompt":1,"text":"姉は料理するのを上手です。","label":"incorrect","error_type":"particle","note":"上手 takes が for what you are good at, not を."}
+{"id":"L-n5-no-nominalizer-2-ok","point_id":"n5-no-nominalizer","prompt":2,"text":"朝は早く起きるのが難しいです。","label":"correct","error_type":null}
+{"id":"L-n5-no-nominalizer-2-bad","point_id":"n5-no-nominalizer","prompt":2,"text":"朝は早く起きますのが難しいです。","label":"incorrect","error_type":"connection","note":"の follows the plain form 起きる, not ます form."}

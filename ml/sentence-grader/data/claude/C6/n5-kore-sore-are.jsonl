@@ -1,0 +1,6 @@
+{"text":"これはいくらですか。","label":"correct","register":"polite","situation":"Asking a shop clerk the price of an item","model":"claude"}
+{"text":"それは私のかさです。","label":"correct","register":"polite","situation":"Telling a classmate the umbrella they hold is yours","model":"claude"}
+{"text":"あれは何？","label":"correct","register":"casual","situation":"Asking a friend about something far away","model":"claude"}
+{"text":"これ、おいしいね。","label":"correct","register":"casual","situation":"Telling a friend the food you're eating is good","model":"claude"}
+{"text":"あれが駅ですか。","label":"correct","register":"polite","situation":"Pointing at a distant building and asking if it's the station","model":"claude"}
+{"text":"どれがいちばん安いですか。","label":"correct","register":"polite","situation":"Asking a clerk which of several items is cheapest","model":"claude"}

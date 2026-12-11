@@ -1,0 +1,7 @@
+{"text": "昨日君は彼女に会えるでしょう。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past 昨日 clashes with the non-past 会える.", "source_text": "明日君は彼女に会えるでしょう。", "model": "claude"}
+{"text": "明日君は彼女を会えるでしょう。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "会う marks the person with に, not を.", "source_text": "明日君は彼女に会えるでしょう。", "model": "claude"}
+{"text": "明朝8時までには彼らは学校を行ってしまっているでしょう。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "行く marks the destination with に, not を.", "source_text": "明朝8時までには彼らは学校に行ってしまっているでしょう。", "model": "claude"}
+{"text": "さあ、みんなで学校に行くでしょう。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Urging 'let's go' needs 行きましょう, not でしょう.", "source_text": "明朝8時までには彼らは学校に行ってしまっているでしょう。", "model": "claude"}
+{"text": "失礼ですが、お名前とご連絡先を教えてもよろしいでしょうか？", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "教えても asks to tell them; should be 教えていただいても.", "source_text": "失礼ですが、お名前とご連絡先を伺ってもよろしいでしょうか？", "model": "claude"}
+{"text": "失礼だけど、お名前とご連絡先を伺ってもよろしいでしょうか？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual だけど clashes with the very polite request.", "source_text": "失礼ですが、お名前とご連絡先を伺ってもよろしいでしょうか？", "model": "claude"}
+{"text": "今日って、トムは家でいないんでしょう？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "いる marks location with に, not で.", "source_text": "今日って、トムは家にいないんでしょう？", "model": "claude"}

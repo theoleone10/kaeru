@@ -1,0 +1,6 @@
+{"id":"L-n4-hajimeru-owaru-0-ok","point_id":"n4-hajimeru-owaru","prompt":0,"text":"先月、日本語を習い始めました。","label":"correct","error_type":null}
+{"id":"L-n4-hajimeru-owaru-0-bad","point_id":"n4-hajimeru-owaru","prompt":0,"text":"先月、日本語を習い始めますでした。","label":"incorrect","error_type":"connection","note":"Past of polite 始めます is 始めました; 始めますでした is wrong."}
+{"id":"L-n4-hajimeru-owaru-1-ok","point_id":"n4-hajimeru-owaru","prompt":1,"text":"その本、もう読み終わった？","label":"correct","error_type":null}
+{"id":"L-n4-hajimeru-owaru-1-bad","point_id":"n4-hajimeru-owaru","prompt":1,"text":"その本、もう読み終えった？","label":"incorrect","error_type":"ungrammatical","note":"終える is an え-ending verb; the past is 終えた, not 終えった."}
+{"id":"L-n4-hajimeru-owaru-2-ok","point_id":"n4-hajimeru-owaru","prompt":2,"text":"昨日は一時間ぐらい歩き続けました。","label":"correct","error_type":null}
+{"id":"L-n4-hajimeru-owaru-2-bad","point_id":"n4-hajimeru-owaru","prompt":2,"text":"昨日は一時間ぐらい歩き続けるました。","label":"incorrect","error_type":"connection","note":"ました attaches to 続け, not 続ける."}

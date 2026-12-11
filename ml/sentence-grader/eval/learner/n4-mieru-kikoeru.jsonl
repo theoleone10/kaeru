@@ -1,0 +1,6 @@
+{"id":"L-n4-mieru-kikoeru-0-ok","point_id":"n4-mieru-kikoeru","prompt":0,"text":"窓から海が見えます。","label":"correct","error_type":null}
+{"id":"L-n4-mieru-kikoeru-0-bad","point_id":"n4-mieru-kikoeru","prompt":0,"text":"窓から海を見えます。","label":"incorrect","error_type":"particle","note":"The thing seen with 見える is marked by が, not を."}
+{"id":"L-n4-mieru-kikoeru-1-ok","point_id":"n4-mieru-kikoeru","prompt":1,"text":"後ろの席だと、声が聞こえません。","label":"correct","error_type":null}
+{"id":"L-n4-mieru-kikoeru-1-bad","point_id":"n4-mieru-kikoeru","prompt":1,"text":"後ろの席だと、声が聞こえられません。","label":"incorrect","error_type":"connection","note":"聞こえる is already potential in sense; 聞こえられる is not a word."}
+{"id":"L-n4-mieru-kikoeru-2-ok","point_id":"n4-mieru-kikoeru","prompt":2,"text":"外で鳥の声が聞こえます。","label":"correct","error_type":null}
+{"id":"L-n4-mieru-kikoeru-2-bad","point_id":"n4-mieru-kikoeru","prompt":2,"text":"外で鳥の声が聞こえますだ。","label":"incorrect","error_type":"register","note":"だ cannot follow polite ます."}

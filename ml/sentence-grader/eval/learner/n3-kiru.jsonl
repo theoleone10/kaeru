@@ -1,0 +1,6 @@
+{"id":"L-n3-kiru-0-ok","point_id":"n3-kiru","prompt":0,"text":"今月のデータを使い切った。","label":"correct","error_type":null}
+{"id":"L-n3-kiru-0-bad","point_id":"n3-kiru","prompt":0,"text":"今月のデータが使い切った。","label":"incorrect","error_type":"particle","note":"Object of 使い切る needs を, not が."}
+{"id":"L-n3-kiru-1-ok","point_id":"n3-kiru","prompt":1,"text":"宿題が多すぎて、一日では終わりきれない。","label":"correct","error_type":null}
+{"id":"L-n3-kiru-1-bad","point_id":"n3-kiru","prompt":1,"text":"宿題が多すぎて、一日では終わりきるない。","label":"incorrect","error_type":"ungrammatical","note":"Negative potential is きれない; きるない is broken."}
+{"id":"L-n3-kiru-2-ok","point_id":"n3-kiru","prompt":2,"text":"最後まで泳ぎ切った。","label":"correct","error_type":null}
+{"id":"L-n3-kiru-2-bad","point_id":"n3-kiru","prompt":2,"text":"最後までを泳ぎ切った。","label":"incorrect","error_type":"particle","note":"まで cannot be followed by を here."}

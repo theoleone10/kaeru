@@ -1,0 +1,6 @@
+{"text":"風邪をひかないように、コートを着ます。","label":"correct","register":"polite","situation":"Explaining why you wear a coat","model":"claude"}
+{"text":"よく見えるように、前に座りました。","label":"correct","register":"polite","situation":"Explaining your seat choice in class","model":"claude"}
+{"text":"明日晴れますように。","label":"correct","register":"polite","situation":"Wishing for good weather before a trip","model":"claude"}
+{"text":"遅れないように、早く家を出た。","label":"correct","register":"casual","situation":"Telling a friend why you left early","model":"claude"}
+{"text":"子どもにも分かるように、ゆっくり話してください。","label":"correct","register":"polite","situation":"Asking a guide to speak slowly","model":"claude"}
+{"text":"風邪が治りますように。","label":"correct","register":"polite","situation":"Wishing a sick friend well","model":"claude"}

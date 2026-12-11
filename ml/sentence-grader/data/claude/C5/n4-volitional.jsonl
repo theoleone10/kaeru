@@ -1,0 +1,9 @@
+{"text": "部長、明日の晩までに集まろう。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual volitional to a boss; should be 集まりましょう.", "source_text": "明日の晩までに集まろう。", "model": "claude"}
+{"text": "先生、たまには気分を変えて外食をしよう。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual volitional to a teacher; should be しましょう.", "source_text": "たまには気分を変えて外食をしよう。", "model": "claude"}
+{"text": "昨日の晩までに集まろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Volitional proposes a future action; 昨日 is past.", "source_text": "明日の晩までに集まろう。", "model": "claude"}
+{"text": "明日の晩までに晴れよう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "晴れる is not a volitional action; nobody can decide it.", "source_text": "明日の晩までに集まろう。", "model": "claude"}
+{"text": "明日の晩までに駅を集まろう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Gathering place takes に or で, not を.", "source_text": "明日の晩までに集まろう。", "model": "claude"}
+{"text": "たまには気分が変えて外食をしよう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 変える takes 気分 with を, not が.", "source_text": "たまには気分を変えて外食をしよう。", "model": "claude"}
+{"text": "たまには気分を変えるて外食をしよう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "変えるて is an invalid て-form; should be 変えて.", "source_text": "たまには気分を変えて外食をしよう。", "model": "claude"}
+{"text": "あの木を隠れようよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "隠れる takes the hiding place with に, not を.", "source_text": "隠れようよ。", "model": "claude"}
+{"text": "早いに隠れようよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb of 早い is 早く; 早いに is invalid.", "source_text": "隠れようよ。", "model": "claude"}

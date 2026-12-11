@@ -1,0 +1,6 @@
+{"id":"L-n1-zujimai-0-ok","point_id":"n1-zujimai","prompt":0,"text":"結局、今年は桜を見ずじまいだった。","label":"correct","error_type":null}
+{"id":"L-n1-zujimai-0-bad","point_id":"n1-zujimai","prompt":0,"text":"結局、今年は桜を見ないずじまいだった。","label":"incorrect","error_type":"connection","note":"ずじまい attaches to the ない-stem 見, not 見ない."}
+{"id":"L-n1-zujimai-1-ok","point_id":"n1-zujimai","prompt":1,"text":"納豆を食べずじまいで日本を去った。","label":"correct","error_type":null}
+{"id":"L-n1-zujimai-1-bad","point_id":"n1-zujimai","prompt":1,"text":"納豆が食べずじまいで日本を去った。","label":"incorrect","error_type":"particle","note":"The object of 食べる takes を; が is wrong here."}
+{"id":"L-n1-zujimai-2-ok","point_id":"n1-zujimai","prompt":2,"text":"誰が花を送ってくれたか、結局わからずじまいだった。","label":"correct","error_type":null}
+{"id":"L-n1-zujimai-2-bad","point_id":"n1-zujimai","prompt":2,"text":"誰が花を送ってくれたか、結局わかりずじまいだった。","label":"incorrect","error_type":"connection","note":"ずじまい attaches to the ない-stem わから, not わかり."}

@@ -1,0 +1,6 @@
+{"text":"すみません、初めてなもので。","label":"correct","register":"polite","situation":"Apologising for being slow on your first day","model":"claude"}
+{"text":"急いでいたもんだから、傘を忘れちゃった。","label":"correct","register":"casual","situation":"Explaining to a friend why you have no umbrella","model":"claude"}
+{"text":"熱があったものですから、休みました。","label":"correct","register":"polite","situation":"Explaining an absence to a teacher","model":"claude"}
+{"text":"子どもが泣くもんだから、全然眠れなかった。","label":"correct","register":"casual","situation":"Telling a friend why you're tired this morning","model":"claude"}
+{"text":"道に迷ったもので、時間がかかりました。","label":"correct","register":"polite","situation":"Apologising to a host for arriving late","model":"claude"}
+{"text":"寒かったものだから、コートを着てきたんだ。","label":"correct","register":"casual","situation":"Explaining why you wore a heavy coat","model":"claude"}

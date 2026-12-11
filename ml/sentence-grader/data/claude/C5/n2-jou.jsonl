@@ -1,0 +1,4 @@
+{"text": "トムは仕事上の女性と付き合い始めた。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "仕事上 can't describe a person; natives say 職場の女性.", "source_text": "トムは年上の女性と付き合い始めた。", "model": "claude"}
+{"text": "彼女は若そうに見えるが、実際上はあなたより年上です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "実際上 means 'in practical terms', not 'in fact'; use 実際は.", "source_text": "彼女は若そうに見えるが、実際はあなたより年上です。", "model": "claude"}
+{"text": "発展途上国の人口増加は統計上的に急速だ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "上的に is not Japanese; use 統計上 or 統計的に.", "source_text": "発展途上国の人口増加は急速だ。", "model": "claude"}
+{"text": "フォーチューン誌上位500社は新しい法律上、最も打撃を受けました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "法律上 means 'legally speaking', not 'because of the law'.", "source_text": "フォーチューン誌上位500社は新しい法律で最も打撃を受けました。", "model": "claude"}

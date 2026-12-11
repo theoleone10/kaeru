@@ -1,0 +1,6 @@
+{"text":"高いから、買わない。","label":"correct","register":"casual","situation":"Putting back an expensive shirt while shopping with a friend","model":"claude"}
+{"text":"ねつがあったからです。","label":"correct","register":"polite","situation":"Explaining to a teacher why you were absent","model":"claude"}
+{"text":"明日早いから、もう寝る。","label":"correct","register":"casual","situation":"Saying goodnight early to your roommate","model":"claude"}
+{"text":"寒いから、窓を閉めて。","label":"correct","register":"casual","situation":"Asking your brother to close the window","model":"claude"}
+{"text":"時間がありませんから、いそぎましょう。","label":"correct","register":"polite","situation":"Hurrying a coworker to catch the train","model":"claude"}
+{"text":"おなかがいたいですから、今日は休みます。","label":"correct","register":"polite","situation":"Calling in sick to your part-time job","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n5-mashou-0-ok","point_id":"n5-mashou","prompt":0,"text":"お茶を飲んで、休みましょう。","label":"correct","error_type":null}
+{"id":"L-n5-mashou-0-bad","point_id":"n5-mashou","prompt":0,"text":"お茶を飲んで、休んましょう。","label":"incorrect","error_type":"ungrammatical","note":"ましょう attaches to the stem 休み, not 休ん."}
+{"id":"L-n5-mashou-1-ok","point_id":"n5-mashou","prompt":1,"text":"はい、ぜひ行きましょう。","label":"correct","error_type":null}
+{"id":"L-n5-mashou-1-bad","point_id":"n5-mashou","prompt":1,"text":"はい、ぜひ行くましょう。","label":"incorrect","error_type":"connection","note":"ましょう attaches to the stem 行き, not the dictionary form."}
+{"id":"L-n5-mashou-2-ok","point_id":"n5-mashou","prompt":2,"text":"駅の前で会いましょう。","label":"correct","error_type":null}
+{"id":"L-n5-mashou-2-bad","point_id":"n5-mashou","prompt":2,"text":"駅の前を会いましょう。","label":"incorrect","error_type":"particle","note":"Meeting place takes で, not を."}

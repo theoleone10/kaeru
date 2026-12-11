@@ -1,0 +1,6 @@
+{"text":"残念でならない。","label":"correct","register":"written","situation":"Writing about a cancelled school festival","model":"claude"}
+{"text":"悔しくてならなかった。","label":"correct","register":"written","situation":"Diary entry after losing a tennis final","model":"claude"}
+{"text":"母の病気が心配でならない。","label":"correct","register":"written","situation":"Writing about your mother being sick","model":"claude"}
+{"text":"合格の知らせがうれしくてなりません。","label":"correct","register":"polite","situation":"Telling your teacher you passed the exam","model":"claude"}
+{"text":"故郷が懐かしくてならない。","label":"correct","register":"written","situation":"Essay about living far from your hometown","model":"claude"}
+{"text":"何か忘れている気がしてなりません。","label":"correct","register":"polite","situation":"Telling a colleague you feel uneasy before a trip","model":"claude"}

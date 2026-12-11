@@ -1,0 +1,6 @@
+{"id":"L-n2-hanmen-0-ok","point_id":"n2-hanmen","prompt":0,"text":"都会の生活は便利な反面、うるさい。","label":"correct","error_type":null}
+{"id":"L-n2-hanmen-0-bad","point_id":"n2-hanmen","prompt":0,"text":"都会の生活は便利の反面、うるさい。","label":"incorrect","error_type":"connection","note":"な-adjectives take な before 反面, not の."}
+{"id":"L-n2-hanmen-1-ok","point_id":"n2-hanmen","prompt":1,"text":"今の仕事は面白い反面、とても疲れる。","label":"correct","error_type":null}
+{"id":"L-n2-hanmen-1-bad","point_id":"n2-hanmen","prompt":1,"text":"今の仕事は面白い反面、とても楽しい。","label":"incorrect","error_type":"meaning","note":"反面 needs two contrasting sides; interesting and fun do not contrast."}
+{"id":"L-n2-hanmen-2-ok","point_id":"n2-hanmen","prompt":2,"text":"姉はスポーツが好きな一方、私は読書のほうが好きだ。","label":"correct","error_type":null}
+{"id":"L-n2-hanmen-2-bad","point_id":"n2-hanmen","prompt":2,"text":"姉をスポーツが好きな一方、私は読書のほうが好きだ。","label":"incorrect","error_type":"particle","note":"The subject 姉 must take は or が, not を."}

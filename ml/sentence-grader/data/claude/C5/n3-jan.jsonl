@@ -1,0 +1,7 @@
+{"text": "お金が必要なら、働くばいいじゃん。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Broken ば-conditional; 働く becomes 働けば.", "source_text": "お金が必要なら、働けばいいじゃん。", "model": "claude"}
+{"text": "お金が必要であるならば、労働すればいいじゃん。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Stiff written 必要であるならば and 労働する clash with casual じゃん.", "source_text": "お金が必要なら、働けばいいじゃん。", "model": "claude"}
+{"text": "俺が寄ったとき、お前、家をいなかったじゃん。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を instead of に for the location of いる.", "source_text": "俺が寄ったとき、お前、家にいなかったじゃん。", "model": "claude"}
+{"text": "俺が寄ったとき、お前、どこにいたじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん seeks agreement; it cannot end an open どこ question.", "source_text": "俺が寄ったとき、お前、家にいなかったじゃん。", "model": "claude"}
+{"text": "お前の成績を俺よりいいじゃん。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を instead of は/が for the subject of いい.", "source_text": "お前の成績は俺よりいいじゃん。", "model": "claude"}
+{"text": "あのあかいなせーたー、よくにあってるじゃん。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective あかい takes no な before a noun.", "source_text": "あのあかいせーたー、よくにあってるじゃん。", "model": "claude"}
+{"text": "あのあかいせーたー、どこでかったじゃん。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "じゃん cannot form a question asking for unknown information like どこ.", "source_text": "あのあかいせーたー、よくにあってるじゃん。", "model": "claude"}

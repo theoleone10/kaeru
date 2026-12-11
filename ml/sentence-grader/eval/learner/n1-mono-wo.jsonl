@@ -1,0 +1,6 @@
+{"id":"L-n1-mono-wo-0-ok","point_id":"n1-mono-wo","prompt":0,"text":"一言聞けば貸したものを。","label":"correct","error_type":null}
+{"id":"L-n1-mono-wo-0-bad","point_id":"n1-mono-wo","prompt":0,"text":"一言聞けば貸したのものを。","label":"incorrect","error_type":"connection","note":"ものを attaches directly to the plain form, without の."}
+{"id":"L-n1-mono-wo-1-ok","point_id":"n1-mono-wo","prompt":1,"text":"彼がすぐ謝れば彼女は許したものを。","label":"correct","error_type":null}
+{"id":"L-n1-mono-wo-1-bad","point_id":"n1-mono-wo","prompt":1,"text":"彼がすぐ謝れば彼女は許しものを。","label":"incorrect","error_type":"connection","note":"ものを attaches to the plain past 許した, not the ます-stem."}
+{"id":"L-n1-mono-wo-2-ok","point_id":"n1-mono-wo","prompt":2,"text":"天気を調べれば濡れずに済んだものを。","label":"correct","error_type":null}
+{"id":"L-n1-mono-wo-2-bad","point_id":"n1-mono-wo","prompt":2,"text":"天気を調べれば濡れずに済むだものを。","label":"incorrect","error_type":"ungrammatical","note":"済む cannot take だ before ものを; 済んだ is correct."}

@@ -1,0 +1,6 @@
+{"text":"夏はかき氷に限るね。","label":"correct","register":"casual","situation":"Saying shaved ice is the best in summer","model":"claude"}
+{"text":"先着十名に限り、半額です。","label":"correct","register":"polite","situation":"A shop sign offering half price to the first ten","model":"claude"}
+{"text":"疲れた時は早く寝るに限る。","label":"correct","register":"casual","situation":"Sharing your best way to recover from tiredness","model":"claude"}
+{"text":"テストの日に限って、寝坊してしまう。","label":"correct","register":"casual","situation":"Complaining you always oversleep on exam days","model":"claude"}
+{"text":"野菜に限らず、果物も値上がりした。","label":"correct","register":"casual","situation":"Talking about rising prices at the supermarket","model":"claude"}
+{"text":"この店は週末に限らず、いつも混んでいます。","label":"correct","register":"polite","situation":"Telling a visitor a popular cafe is always busy","model":"claude"}

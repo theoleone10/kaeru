@@ -1,0 +1,6 @@
+{"text": "昨夜ドアが開けっぱなしにしていましたか？", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Transitive 開けっぱなしにする needs ドアを, not が.", "source_text": "昨夜ドアを開けっぱなしにしていましたか？", "model": "claude"}
+{"text": "昨夜ドアを開けっぱなしにしていますか？", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past time 昨夜 clashes with present ていますか.", "source_text": "昨夜ドアを開けっぱなしにしていましたか？", "model": "claude"}
+{"text": "トムは一秒だけテレビをつけっぱなしにしていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "っぱなし means left on for long; 一秒だけ contradicts it.", "source_text": "トムは一晩中テレビをつけっぱなしにしていた。", "model": "claude"}
+{"text": "トムは一晩中テレビにつけっぱなしにしていた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of つける needs を, not に.", "source_text": "トムは一晩中テレビをつけっぱなしにしていた。", "model": "claude"}
+{"text": "彼はエンジンがかけっぱなしにしておいた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Transitive かけっぱなしにする needs エンジンを, not が.", "source_text": "彼はエンジンをかけっぱなしにしておいた。", "model": "claude"}
+{"text": "彼はエンジンをかけっぱなしにしておきた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Past of おく is おいた, not おきた.", "source_text": "彼はエンジンをかけっぱなしにしておいた。", "model": "claude"}

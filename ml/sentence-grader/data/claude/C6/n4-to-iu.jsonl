@@ -1,0 +1,6 @@
+{"text":"兄はもう寝ると言った。","label":"correct","register":"casual","situation":"Reporting that your brother said he's going to bed","model":"claude"}
+{"text":"姉は行かないと言った。","label":"correct","register":"casual","situation":"Reporting that your sister said she won't go","model":"claude"}
+{"text":"母は今日遅くなると言っていました。","label":"correct","register":"polite","situation":"Passing on that your mother will be late today","model":"claude"}
+{"text":"先生は宿題はないと言いました。","label":"correct","register":"polite","situation":"Telling a classmate there is no homework","model":"claude"}
+{"text":"山田という人から電話がありました。","label":"correct","register":"polite","situation":"Telling a coworker someone named Yamada called","model":"claude"}
+{"text":"さくらという店でご飯を食べた。","label":"correct","register":"casual","situation":"Saying you ate at a restaurant called Sakura","model":"claude"}

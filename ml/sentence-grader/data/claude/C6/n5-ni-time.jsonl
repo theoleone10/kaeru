@@ -1,0 +1,6 @@
+{"text":"六時に家を出ます。","label":"correct","register":"polite","situation":"Telling a coworker when you leave home","model":"claude"}
+{"text":"八月に海へ行った。","label":"correct","register":"casual","situation":"Telling a friend about your summer beach trip","model":"claude"}
+{"text":"土曜日に買い物をします。","label":"correct","register":"polite","situation":"Describing your weekend plans to a teacher","model":"claude"}
+{"text":"十二時に昼ご飯を食べよう。","label":"correct","register":"casual","situation":"Suggesting a lunch time to a classmate","model":"claude"}
+{"text":"会議は三時に終わりました。","label":"correct","register":"polite","situation":"Reporting when the meeting ended","model":"claude"}
+{"text":"夜十時に寝る。","label":"correct","register":"casual","situation":"Telling a friend what time you go to bed","model":"claude"}

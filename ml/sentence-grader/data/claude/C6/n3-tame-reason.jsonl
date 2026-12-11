@@ -1,0 +1,6 @@
+{"text":"雪のため、休校です。","label":"correct","register":"polite","situation":"Announcing that school is closed for snow","model":"claude"}
+{"text":"病気のため、欠席します。","label":"correct","register":"polite","situation":"Telling the teacher you will miss class","model":"claude"}
+{"text":"体調が悪いため、早退しました。","label":"correct","register":"polite","situation":"Reporting to your manager that you left early","model":"claude"}
+{"text":"電車が遅れたため、遅刻しました。","label":"correct","register":"polite","situation":"Apologising to a teacher for being late","model":"claude"}
+{"text":"雨が降ったため、試合は中止になった。","label":"correct","register":"written","situation":"Writing a club report about a cancelled game","model":"claude"}
+{"text":"値段が高いため、あまり売れなかった。","label":"correct","register":"written","situation":"Writing about why a product sold poorly","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n4-ageru-0-ok","point_id":"n4-ageru","prompt":0,"text":"友達に誕生日の花束をあげました。","label":"correct","error_type":null}
+{"id":"L-n4-ageru-0-bad","point_id":"n4-ageru","prompt":0,"text":"友達を誕生日の花束をあげました。","label":"incorrect","error_type":"particle","note":"The receiver of あげる is marked with に, not を."}
+{"id":"L-n4-ageru-1-ok","point_id":"n4-ageru","prompt":1,"text":"佐藤さんは同僚に花をあげました。","label":"correct","error_type":null}
+{"id":"L-n4-ageru-1-bad","point_id":"n4-ageru","prompt":1,"text":"佐藤さんは私に花をあげました。","label":"incorrect","error_type":"lookalike","note":"When someone gives to the speaker, くれる is required, not あげる."}
+{"id":"L-n4-ageru-2-ok","point_id":"n4-ageru","prompt":2,"text":"この本、いらないからあげるよ。","label":"correct","error_type":null}
+{"id":"L-n4-ageru-2-bad","point_id":"n4-ageru","prompt":2,"text":"この本、いらないからあげるますよ。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem あげ, not あげる."}

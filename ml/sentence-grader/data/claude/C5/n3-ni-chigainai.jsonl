@@ -1,0 +1,7 @@
+{"text": "もしかしたら道の途中で鍵を落としたに違いない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Uncertain もしかしたら clashes with the certainty of に違いない.", "source_text": "道の途中で鍵を落としたに違いない。", "model": "claude"}
+{"text": "道の途中で鍵が落としたに違いない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 落とす needs を for the key, not が.", "source_text": "道の途中で鍵を落としたに違いない。", "model": "claude"}
+{"text": "まさか道の途中で鍵を落としたに違いない。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "まさか needs a denial like はずがない, not に違いない.", "source_text": "道の途中で鍵を落としたに違いない。", "model": "claude"}
+{"text": "この近くのどこかに違いないかもしれない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Stacks certain に違いない with uncertain かもしれない.", "source_text": "この近くのどこかに違いない。", "model": "claude"}
+{"text": "そんなことをするとは彼は頭をおかしいに違いない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "頭がおかしい needs が; adjectives don't take を.", "source_text": "そんなことをするとは彼は頭がおかしいに違いない。", "model": "claude"}
+{"text": "この事の根本では何かあるに違いない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Existence ある marks location with に, not で.", "source_text": "この事の根本には何かあるに違いない。", "model": "claude"}
+{"text": "あんなふうな話すとは彼はばかに違いない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ふうな cannot modify a verb; should be ふうに.", "source_text": "あんなふうに話すとは彼はばかに違いない。", "model": "claude"}

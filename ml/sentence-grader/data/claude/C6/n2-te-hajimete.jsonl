@@ -1,0 +1,6 @@
+{"text":"やってはじめて分かる。","label":"correct","register":"casual","situation":"Telling a friend to just try it","model":"claude"}
+{"text":"自分で料理してはじめて、大変さがわかった。","label":"correct","register":"casual","situation":"Talking about living alone for the first time","model":"claude"}
+{"text":"日本に住んではじめて、文化の違いに気づいた。","label":"correct","register":"casual","situation":"Telling a friend about life in Japan","model":"claude"}
+{"text":"実際に使ってみてはじめて、便利さがわかりました。","label":"correct","register":"polite","situation":"Reviewing a new kitchen gadget","model":"claude"}
+{"text":"説明を聞いてはじめて、意味が分かりました。","label":"correct","register":"polite","situation":"Thanking a teacher after class","model":"claude"}
+{"text":"アルバイトをしてはじめて、お金のありがたみを知りました。","label":"correct","register":"polite","situation":"Writing about your first part-time job","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n3-gimi-0-ok","point_id":"n3-gimi","prompt":0,"text":"風邪気味なので、早く寝ます。","label":"correct","error_type":null}
+{"id":"L-n3-gimi-0-bad","point_id":"n3-gimi","prompt":0,"text":"風邪が気味なので、早く寝ます。","label":"incorrect","error_type":"particle","note":"気味 attaches directly to the noun; が is wrong."}
+{"id":"L-n3-gimi-1-ok","point_id":"n3-gimi","prompt":1,"text":"先週から疲れ気味だ。","label":"correct","error_type":null}
+{"id":"L-n3-gimi-1-bad","point_id":"n3-gimi","prompt":1,"text":"先週から疲れる気味だ。","label":"incorrect","error_type":"connection","note":"気味 attaches to the verb stem 疲れ, not the dictionary form."}
+{"id":"L-n3-gimi-2-ok","point_id":"n3-gimi","prompt":2,"text":"最近、ストレス気味です。","label":"correct","error_type":null}
+{"id":"L-n3-gimi-2-bad","point_id":"n3-gimi","prompt":2,"text":"最近、ストレスの気味です。","label":"incorrect","error_type":"particle","note":"気味 attaches directly to the noun; の is wrong."}

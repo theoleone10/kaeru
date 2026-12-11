@@ -1,0 +1,7 @@
+{"text": "どのバスを乗ればいいのか分からなかったんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "乗る takes に for the vehicle, not を.", "source_text": "どのバスに乗ればいいのか分からなかったんだ。", "model": "claude"}
+{"text": "どのバスに乗ればいいのか分かりなかったんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Negative past of 分かる is 分からなかった.", "source_text": "どのバスに乗ればいいのか分からなかったんだ。", "model": "claude"}
+{"text": "明るい新年を迎えられるといいなです。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual な cannot be followed by です; say といいですね.", "source_text": "明るい新年を迎えられるといいな。", "model": "claude"}
+{"text": "去年、明るい新年を迎えられるといいな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "といい expresses hope for the future, not about last year.", "source_text": "明るい新年を迎えられるといいな。", "model": "claude"}
+{"text": "英語の試験さえがなければいいのに。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "さえ replaces が; さえが is wrong.", "source_text": "英語の試験さえなければいいのに。", "model": "claude"}
+{"text": "昨日の英語の試験さえなければいいのに。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Regret about the past needs なければよかったのに.", "source_text": "英語の試験さえなければいいのに。", "model": "claude"}
+{"text": "昨日いくら払えばいいの？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Past situation needs 払えばよかったの, not ばいい.", "source_text": "いくら払えばいいの？", "model": "claude"}

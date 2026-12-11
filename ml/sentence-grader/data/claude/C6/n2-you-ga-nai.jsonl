@@ -1,0 +1,6 @@
+{"text":"防ぎようがなかった。","label":"correct","register":"casual","situation":"Talking about an accident nobody could prevent","model":"claude"}
+{"text":"比べようがない。","label":"correct","register":"casual","situation":"Saying two very different jobs can't be compared","model":"claude"}
+{"text":"名前も知らないから、探しようがない。","label":"correct","register":"casual","situation":"Trying to find someone you met once","model":"claude"}
+{"text":"材料がないから、作りようがありません。","label":"correct","register":"polite","situation":"Explaining to a guest why you can't cook a dish","model":"claude"}
+{"text":"終わったことは、変えようがないよ。","label":"correct","register":"casual","situation":"Comforting a friend after a bad test","model":"claude"}
+{"text":"何とも言いようがありません。","label":"correct","register":"polite","situation":"Reacting to shocking news at work","model":"claude"}

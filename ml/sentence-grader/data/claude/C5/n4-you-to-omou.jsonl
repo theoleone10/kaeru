@@ -1,0 +1,8 @@
+{"text": "昨日ここに泊まろうと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A present plan with と思う cannot refer to 昨日.", "source_text": "ここに泊まろうと思う。", "model": "claude"}
+{"text": "ここを泊まろうと思う。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "泊まる takes に for the place, not を.", "source_text": "ここに泊まろうと思う。", "model": "claude"}
+{"text": "疲れたので、兄はもう床に入ろうと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Someone else's plan needs と思っている, not と思う.", "source_text": "疲れたのでもう床に入ろうと思う。", "model": "claude"}
+{"text": "疲れたのでもう床で入ろうと思う。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "入る takes に for the destination, not で.", "source_text": "疲れたのでもう床に入ろうと思う。", "model": "claude"}
+{"text": "誰もがマリガンが勝とうと思っている。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Prediction needs 勝つだろう; volitional 勝とう expresses one's own intention.", "source_text": "誰もがマリガンが勝つだろうと思っている。", "model": "claude"}
+{"text": "このネクタイはスーツに合おうと思う。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A tie cannot intend; opinion needs 合うと思う.", "source_text": "このネクタイはスーツに合うと思う。", "model": "claude"}
+{"text": "あなたは自分で眠ろうと思えば眠ることができるますか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "できるます is wrong; polite form is できます.", "source_text": "あなたは自分で眠ろうと思えば眠ることができますか。", "model": "claude"}
+{"text": "あなたは自分で眠ろうと思えば眠ることをできますか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "できる takes が: 眠ることができる, not を.", "source_text": "あなたは自分で眠ろうと思えば眠ることができますか。", "model": "claude"}

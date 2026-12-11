@@ -1,0 +1,5 @@
+{"text": "今日は早くお帰りしたいのですが。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Going home is purely personal; humble お〜する doesn't fit.", "source_text": "前払いでお願いしたいのですが。", "model": "claude"}
+{"text": "前払いでお願いしたいなのですが。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "たい adjective takes のです directly, without な.", "source_text": "前払いでお願いしたいのですが。", "model": "claude"}
+{"text": "お客様が早急なお返事をお待ちしております。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble お待ちする used for the customer's own action.", "source_text": "早急なお返事をお待ちしております。", "model": "claude"}
+{"text": "早急なお返事にお待ちしております。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 待つ takes を, not に.", "source_text": "早急なお返事をお待ちしております。", "model": "claude"}
+{"text": "お客様、7ドルをお出ししてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble お出しする asks the customer to act humbly; use お出しください.", "source_text": "7ドルお願いします。", "model": "claude"}

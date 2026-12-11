@@ -1,0 +1,6 @@
+{"text":"静かにしなさい。","label":"correct","register":"casual","situation":"A teacher calming a noisy class","model":"claude"}
+{"text":"部屋を片づけなさい。","label":"correct","register":"casual","situation":"A father looking at a messy room","model":"claude"}
+{"text":"先に宿題をしなさい。","label":"correct","register":"casual","situation":"A parent stopping a child from playing games","model":"claude"}
+{"text":"答えはひらがなで書きなさい。","label":"correct","register":"written","situation":"Instructions on a Japanese quiz","model":"claude"}
+{"text":"次の文を読んで、質問に答えなさい。","label":"correct","register":"written","situation":"Instructions on a reading test","model":"claude"}
+{"text":"もっと大きい声で話しなさい。","label":"correct","register":"casual","situation":"A teacher during a class presentation","model":"claude"}
