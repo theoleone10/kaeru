@@ -1,0 +1,8 @@
+{"text": "そのコーヒーは私が飲めるほど熱かった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Degree ほど needs an extreme result; 'drinkable' contradicts 'hot'.", "source_text": "そのコーヒーは私が飲めないほど熱かった。", "model": "claude"}
+{"text": "そのコーヒーを私が飲めないほど熱かった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The topic コーヒー needs は, not を.", "source_text": "そのコーヒーは私が飲めないほど熱かった。", "model": "claude"}
+{"text": "半時間ほどすごいの土砂降りだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective すごい modifies a noun directly; の is wrong.", "source_text": "半時間ほどすごい土砂降りだった。", "model": "claude"}
+{"text": "トムは私ほどハゲている。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "ほど comparison needs a negative; use より for a positive.", "source_text": "トムは私ほどハゲてない。", "model": "claude"}
+{"text": "トムは私ほどハゲてないから、トムのほうが髪が少ない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradiction: not as bald as me means Tom has more hair.", "source_text": "トムは私ほどハゲてない。", "model": "claude"}
+{"text": "彼は私ほど利口です。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "ほど comparison needs a negative; use より for a positive.", "source_text": "彼は私ほど利口ではない。", "model": "claude"}
+{"text": "彼は私ほど利口ではないが、私より頭がいい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Contradiction: less clever than me yet smarter than me.", "source_text": "彼は私ほど利口ではない。", "model": "claude"}
+{"text": "彼は私ほど利口くない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "利口 is a な-adjective; negative is 利口ではない.", "source_text": "彼は私ほど利口ではない。", "model": "claude"}

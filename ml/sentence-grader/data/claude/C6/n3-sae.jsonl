@@ -1,0 +1,6 @@
+{"text":"ひらがなさえ読めない。","label":"correct","register":"casual","situation":"Saying your little brother can't even read hiragana yet","model":"claude"}
+{"text":"親にさえ話していません。","label":"correct","register":"polite","situation":"Admitting you haven't even told your parents a secret","model":"claude"}
+{"text":"熱があって、おかゆさえ食べられなかった。","label":"correct","register":"casual","situation":"Telling a friend how sick you were yesterday","model":"claude"}
+{"text":"日本人でさえこの漢字は読めない。","label":"correct","register":"casual","situation":"Complaining about a very difficult kanji","model":"claude"}
+{"text":"隣の人の顔さえ知りません。","label":"correct","register":"polite","situation":"Saying you don't even know your neighbour's face","model":"claude"}
+{"text":"犬でさえ自分の名前がわかるよ。","label":"correct","register":"casual","situation":"Teasing a friend who forgot your name","model":"claude"}

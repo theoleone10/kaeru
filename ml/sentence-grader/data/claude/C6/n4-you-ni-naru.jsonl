@@ -1,0 +1,6 @@
+{"text":"漢字が少し読めるようになりました。","label":"correct","register":"polite","situation":"Telling a teacher about reading progress","model":"claude"}
+{"text":"自転車に乗れるようになった。","label":"correct","register":"casual","situation":"A child proudly reporting a new skill","model":"claude"}
+{"text":"弟は野菜を食べるようになった。","label":"correct","register":"casual","situation":"Saying a little brother now eats vegetables","model":"claude"}
+{"text":"最近、本をよく読むようになりました。","label":"correct","register":"polite","situation":"Describing a new reading habit","model":"claude"}
+{"text":"肉を食べなくなった。","label":"correct","register":"casual","situation":"Saying you stopped eating meat","model":"claude"}
+{"text":"泳げるようになったよ。","label":"correct","register":"casual","situation":"Telling a friend about swimming lessons","model":"claude"}

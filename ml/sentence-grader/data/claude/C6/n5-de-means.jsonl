@@ -1,0 +1,6 @@
+{"text":"毎朝自転車で駅まで行きます。","label":"correct","register":"polite","situation":"Explaining your commute","model":"claude"}
+{"text":"ペンで名前を書いてください。","label":"correct","register":"polite","situation":"A clerk explaining a form","model":"claude"}
+{"text":"メールで送りました。","label":"correct","register":"polite","situation":"Telling a coworker about a file","model":"claude"}
+{"text":"英語で話そう。","label":"correct","register":"casual","situation":"Suggesting a language to a friend","model":"claude"}
+{"text":"タクシーで帰った。","label":"correct","register":"casual","situation":"Saying how you got home last night","model":"claude"}
+{"text":"ナイフでパンを切ります。","label":"correct","register":"polite","situation":"Explaining a recipe step","model":"claude"}

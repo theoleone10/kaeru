@@ -1,0 +1,6 @@
+{"id":"L-n2-te-koso-0-ok","point_id":"n2-te-koso","prompt":0,"text":"外国で暮らしてこそ、言葉は身につく。","label":"correct","error_type":null}
+{"id":"L-n2-te-koso-0-bad","point_id":"n2-te-koso","prompt":0,"text":"外国で暮らすてこそ、言葉は身につく。","label":"incorrect","error_type":"connection","note":"てこそ needs the te-form (暮らして), not 暮らすて."}
+{"id":"L-n2-te-koso-1-ok","point_id":"n2-te-koso","prompt":1,"text":"みんなで練習してこそ、チームは強くなる。","label":"correct","error_type":null}
+{"id":"L-n2-te-koso-1-bad","point_id":"n2-te-koso","prompt":1,"text":"みんなで練習してこそ、チームは強くならない。","label":"incorrect","error_type":"meaning","note":"てこそ stresses what makes something real; the conclusion cannot be negative."}
+{"id":"L-n2-te-koso-2-ok","point_id":"n2-te-koso","prompt":2,"text":"実際に行ってこそ、その国がわかる。","label":"correct","error_type":null}
+{"id":"L-n2-te-koso-2-bad","point_id":"n2-te-koso","prompt":2,"text":"実際に行ってこそ、その国にわかる。","label":"incorrect","error_type":"particle","note":"わかる takes が for what is understood, not に."}

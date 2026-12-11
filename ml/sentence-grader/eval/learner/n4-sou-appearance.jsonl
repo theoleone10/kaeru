@@ -1,0 +1,6 @@
+{"id":"L-n4-sou-appearance-0-ok","point_id":"n4-sou-appearance","prompt":0,"text":"あのケーキ、とてもおいしそうです。","label":"correct","error_type":null}
+{"id":"L-n4-sou-appearance-0-bad","point_id":"n4-sou-appearance","prompt":0,"text":"あのケーキ、とてもおいしくそうです。","label":"incorrect","error_type":"connection","note":"い-adjective drops い before そう: おいしそう."}
+{"id":"L-n4-sou-appearance-1-ok","point_id":"n4-sou-appearance","prompt":1,"text":"今にも雨が降りそうです。","label":"correct","error_type":null}
+{"id":"L-n4-sou-appearance-1-bad","point_id":"n4-sou-appearance","prompt":1,"text":"今にも雨を降りそうです。","label":"incorrect","error_type":"particle","note":"Rain is the subject of 降る: 雨が, not 雨を."}
+{"id":"L-n4-sou-appearance-2-ok","point_id":"n4-sou-appearance","prompt":2,"text":"久しぶりに会った友達は、元気そうでした。","label":"correct","error_type":null}
+{"id":"L-n4-sou-appearance-2-bad","point_id":"n4-sou-appearance","prompt":2,"text":"久しぶりに会った友達は、元気なそうでした。","label":"incorrect","error_type":"connection","note":"な-adjective attaches to そう without な."}

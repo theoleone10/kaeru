@@ -1,0 +1,7 @@
+{"text": "習字の授業で手が少しだけ墨だらけになった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "少しだけ contradicts だらけ, which means covered all over.", "source_text": "習字の授業で手が墨だらけになった。", "model": "claude"}
+{"text": "習字の授業で手を墨だらけになった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive なる needs が for 手, not を.", "source_text": "習字の授業で手が墨だらけになった。", "model": "claude"}
+{"text": "ラグビーの試合後、私の体はちょっとだけあざだらけだった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ちょっとだけ contradicts だらけ, which means covered with many.", "source_text": "ラグビーの試合後、私の体は全身あざだらけだった。", "model": "claude"}
+{"text": "ラグビーの試合をしたの後、私の体は全身あざだらけだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "したの後 is wrong; should be した後 or 試合の後.", "source_text": "ラグビーの試合後、私の体は全身あざだらけだった。", "model": "claude"}
+{"text": "トムはメアリーにアザだらけになるまで殴った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "殴る takes the victim with を, not に.", "source_text": "トムはメアリーをアザだらけになるまで殴った。", "model": "claude"}
+{"text": "トムはメアリーをアザだらけになるまで殴りった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "殴りった is an invalid past form; should be 殴った.", "source_text": "トムはメアリーをアザだらけになるまで殴った。", "model": "claude"}
+{"text": "これ昨日半分寝るながら打ったから誤字だらけだな。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "ながら attaches to the ます-stem: 寝ながら, not 寝るながら.", "source_text": "これ昨日半分寝ながら打ったから誤字だらけだな。", "model": "claude"}

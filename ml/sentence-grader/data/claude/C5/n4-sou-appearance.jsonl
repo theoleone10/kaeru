@@ -1,0 +1,3 @@
+{"text": "田中さんによると、この料理はまずそうです。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "によると reports hearsay; needs まずいそう, not appearance まずそう.", "source_text": "この料理はまずそうです。", "model": "claude"}
+{"text": "この料理は赤そうです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Color is obvious at a glance; just say 赤いです.", "source_text": "この料理はまずそうです。", "model": "claude"}
+{"text": "あの女の子をなんて悲しそうなんだろう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject needs は, not を.", "source_text": "あの女の子はなんて悲しそうなんだろう。", "model": "claude"}

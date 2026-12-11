@@ -1,0 +1,6 @@
+{"id":"L-n5-tsumori-0-ok","point_id":"n5-tsumori","prompt":0,"text":"来年は車を買うつもりです。","label":"correct","error_type":null}
+{"id":"L-n5-tsumori-0-bad","point_id":"n5-tsumori","prompt":0,"text":"来年は車を買いますつもりです。","label":"incorrect","error_type":"connection","note":"つもり follows the dictionary form 買う, not ます form."}
+{"id":"L-n5-tsumori-1-ok","point_id":"n5-tsumori","prompt":1,"text":"夏休みに北海道へ行くつもりです。","label":"correct","error_type":null}
+{"id":"L-n5-tsumori-1-bad","point_id":"n5-tsumori","prompt":1,"text":"夏休みに北海道へ行ったつもりです。","label":"incorrect","error_type":"meaning","note":"行ったつもり means thought one had gone; a future plan needs 行くつもり."}
+{"id":"L-n5-tsumori-2-ok","point_id":"n5-tsumori","prompt":2,"text":"今年はお酒を飲まないつもりです。","label":"correct","error_type":null}
+{"id":"L-n5-tsumori-2-bad","point_id":"n5-tsumori","prompt":2,"text":"今年はお酒を飲むないつもりです。","label":"incorrect","error_type":"ungrammatical","note":"ない attaches to 飲ま, not the dictionary form 飲む."}

@@ -1,0 +1,6 @@
+{"text":"結局、富士山には登らずじまいだった。","label":"correct","register":"casual","situation":"Regretting never climbing Mount Fuji while living in Japan","model":"claude"}
+{"text":"卒業式の日、先生にお礼を言わずじまいでした。","label":"correct","register":"polite","situation":"Regretting not thanking a teacher at graduation","model":"claude"}
+{"text":"留学中、京都へは行かずじまいでした。","label":"correct","register":"polite","situation":"Telling a friend you never visited Kyoto while studying abroad","model":"claude"}
+{"text":"謝れずじまいだった。","label":"correct","register":"casual","situation":"Regretting never apologising to an old friend","model":"claude"}
+{"text":"告白せずじまいだった。","label":"correct","register":"casual","situation":"Admitting you never confessed your feelings before graduating","model":"claude"}
+{"text":"人気の店のケーキは、食べずじまいに終わった。","label":"correct","register":"written","situation":"Writing that you never tried a famous shop's cake","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n5-ni-iku-0-ok","point_id":"n5-ni-iku","prompt":0,"text":"明日、映画を見に行きます。","label":"correct","error_type":null}
+{"id":"L-n5-ni-iku-0-bad","point_id":"n5-ni-iku","prompt":0,"text":"明日、映画を見るに行きます。","label":"incorrect","error_type":"connection","note":"Purpose に attaches to the stem 見, not the dictionary form."}
+{"id":"L-n5-ni-iku-1-ok","point_id":"n5-ni-iku","prompt":1,"text":"昨日は図書館に本を借りに行きました。","label":"correct","error_type":null}
+{"id":"L-n5-ni-iku-1-bad","point_id":"n5-ni-iku","prompt":1,"text":"明日は図書館に本を借りに行きました。","label":"incorrect","error_type":"meaning","note":"The past 行きました cannot go with 明日."}
+{"id":"L-n5-ni-iku-2-ok","point_id":"n5-ni-iku","prompt":2,"text":"昼ご飯を食べに帰ります。","label":"correct","error_type":null}
+{"id":"L-n5-ni-iku-2-bad","point_id":"n5-ni-iku","prompt":2,"text":"昼ご飯の食べに帰ります。","label":"incorrect","error_type":"particle","note":"The object of 食べる needs を, not の."}

@@ -1,0 +1,9 @@
+{"text": "必ず恐れるな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "必ず can't pair with a prohibition; use 決して.", "source_text": "恐れるな。", "model": "claude"}
+{"text": "失敗が恐れるな。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "恐れる takes を: 失敗を恐れるな.", "source_text": "恐れるな。", "model": "claude"}
+{"text": "彼をそれを独りでさせるな。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Causee of させる with an object needs に, not a second を.", "source_text": "彼にそれを独りでさせるな。", "model": "claude"}
+{"text": "ぜひ彼の前でそのことを口にするな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ぜひ urges doing something; it can't go with a prohibition.", "source_text": "彼の前でそのことを口にするな。", "model": "claude"}
+{"text": "部長、彼の前でそのことを口にするな。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt prohibitive な is rude toward one's manager.", "source_text": "彼の前でそのことを口にするな。", "model": "claude"}
+{"text": "彼の前でそのことに口にするな。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "口にする takes を: そのことを.", "source_text": "彼の前でそのことを口にするな。", "model": "claude"}
+{"text": "そんなに速いに歩くな。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb of 速い is 速く, not 速いに.", "source_text": "そんなに速く歩くな。", "model": "claude"}
+{"text": "お客様、そんなに速く歩くな。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt prohibition clashes with addressing a customer.", "source_text": "そんなに速く歩くな。", "model": "claude"}
+{"text": "昨日そんなに速く歩くな。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A prohibition can't apply to a past time like 昨日.", "source_text": "そんなに速く歩くな。", "model": "claude"}

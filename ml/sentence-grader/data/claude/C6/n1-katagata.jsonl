@@ -1,0 +1,6 @@
+{"text":"出張かたがた、昔の友人を訪ねた。","label":"correct","register":"written","situation":"Writing about a business trip","model":"claude"}
+{"text":"先日のお礼かたがた、ご連絡いたしました。","label":"correct","register":"polite","situation":"Emailing a client after a dinner","model":"claude"}
+{"text":"就職のご報告かたがた、先生のお宅に伺った。","label":"correct","register":"written","situation":"Visiting a former teacher after getting a job","model":"claude"}
+{"text":"ご挨拶かたがた、新しい名刺をお持ちしました。","label":"correct","register":"polite","situation":"Visiting a client after a promotion","model":"claude"}
+{"text":"お詫びかたがた、ご説明に参りました。","label":"correct","register":"polite","situation":"Apologizing to a customer in person","model":"claude"}
+{"text":"散歩かたがた、近くの神社にお参りした。","label":"correct","register":"written","situation":"Describing a morning walk in a diary","model":"claude"}

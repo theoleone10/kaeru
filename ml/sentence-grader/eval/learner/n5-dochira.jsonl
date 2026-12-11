@@ -1,0 +1,6 @@
+{"id":"L-n5-dochira-0-ok","point_id":"n5-dochira","prompt":0,"text":"りんごとみかんと、どちらが好きですか。","label":"correct","error_type":null}
+{"id":"L-n5-dochira-0-bad","point_id":"n5-dochira","prompt":0,"text":"りんごとみかんと、どちらは好きですか。","label":"incorrect","error_type":"particle","note":"Question words take が, not は."}
+{"id":"L-n5-dochira-1-ok","point_id":"n5-dochira","prompt":1,"text":"車と電車と、どちらが安いですか。","label":"correct","error_type":null}
+{"id":"L-n5-dochira-1-bad","point_id":"n5-dochira","prompt":1,"text":"車と電車と、どちらが安いなですか。","label":"incorrect","error_type":"ungrammatical","note":"い-adjectives never take な before です."}
+{"id":"L-n5-dochira-2-ok","point_id":"n5-dochira","prompt":2,"text":"お茶とコーヒー、どちらがいいですか。","label":"correct","error_type":null}
+{"id":"L-n5-dochira-2-bad","point_id":"n5-dochira","prompt":2,"text":"お茶とコーヒー、どちらをいいですか。","label":"incorrect","error_type":"particle","note":"いい takes が for its subject, not を."}

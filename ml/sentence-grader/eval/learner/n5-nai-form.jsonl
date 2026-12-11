@@ -1,0 +1,6 @@
+{"id":"L-n5-nai-form-0-ok","point_id":"n5-nai-form","prompt":0,"text":"今日は何も飲まない。","label":"correct","error_type":null}
+{"id":"L-n5-nai-form-0-bad","point_id":"n5-nai-form","prompt":0,"text":"今日は何も飲みない。","label":"incorrect","error_type":"connection","note":"ない attaches to 飲ま, not the stem 飲み."}
+{"id":"L-n5-nai-form-1-ok","point_id":"n5-nai-form","prompt":1,"text":"今、時間がない。","label":"correct","error_type":null}
+{"id":"L-n5-nai-form-1-bad","point_id":"n5-nai-form","prompt":1,"text":"今、時間がありない。","label":"incorrect","error_type":"ungrammatical","note":"The negative of ある is ない, not ありない."}
+{"id":"L-n5-nai-form-2-ok","point_id":"n5-nai-form","prompt":2,"text":"姉は今日は来ない。","label":"correct","error_type":null}
+{"id":"L-n5-nai-form-2-bad","point_id":"n5-nai-form","prompt":2,"text":"姉は今日は来ないだ。","label":"incorrect","error_type":"connection","note":"ない is already complete; だ cannot follow it."}

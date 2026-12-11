@@ -1,0 +1,10 @@
+{"text": "人の皮膚を温度の変化に対して非常に敏感である。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Topic needs は, not を.", "source_text": "人の皮膚は温度の変化に対して非常に敏感である。", "model": "claude"}
+{"text": "人の皮膚は温度の変化に対して非常な敏感である。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Adverb 非常に needed before adjective 敏感, not 非常な.", "source_text": "人の皮膚は温度の変化に対して非常に敏感である。", "model": "claude"}
+{"text": "その経験で彼女は民主党に対して好感が抱くようになった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "抱く takes を: 好感を抱く.", "source_text": "その経験で彼女は民主党に対して好感を抱くようになった。", "model": "claude"}
+{"text": "その経験で彼女は民主党に対して入るようになった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "に対して is not for joining; should be 民主党に入る.", "source_text": "その経験で彼女は民主党に対して好感を抱くようになった。", "model": "claude"}
+{"text": "ご協力に対し、前もってお礼を言うよ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Formal ご協力に対し clashes with casual 言うよ.", "source_text": "ご協力に対し、前もってお礼を申し上げます。", "model": "claude"}
+{"text": "ご協力に対し、前もってお礼を申し上げります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "申し上げる conjugates 申し上げます, not 申し上げります.", "source_text": "ご協力に対し、前もってお礼を申し上げます。", "model": "claude"}
+{"text": "彼は働く婦人たちに対してとても理解のある態度にとっている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "態度をとる needs を, not に.", "source_text": "彼は働く婦人たちに対してとても理解のある態度をとっている。", "model": "claude"}
+{"text": "彼は働く婦人たちに対して毎日会いに行っている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Simple destination of going takes に, not に対して.", "source_text": "彼は働く婦人たちに対してとても理解のある態度をとっている。", "model": "claude"}
+{"text": "彼女は動物園に対して遊びに行った。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Simple direction uses に: 動物園に遊びに行った.", "source_text": "彼女は動物に対して優しい。", "model": "claude"}
+{"text": "彼女は動物に対して背が高い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Height is not an attitude directed at animals.", "source_text": "彼女は動物に対して優しい。", "model": "claude"}

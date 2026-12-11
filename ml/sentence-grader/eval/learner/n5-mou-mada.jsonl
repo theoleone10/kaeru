@@ -1,0 +1,6 @@
+{"id":"L-n5-mou-mada-0-ok","point_id":"n5-mou-mada","prompt":0,"text":"もうお弁当を食べました。","label":"correct","error_type":null}
+{"id":"L-n5-mou-mada-0-bad","point_id":"n5-mou-mada","prompt":0,"text":"まだお弁当を食べました。","label":"incorrect","error_type":"lookalike","note":"まだ cannot go with a completed past action; もう is needed."}
+{"id":"L-n5-mou-mada-1-ok","point_id":"n5-mou-mada","prompt":1,"text":"まだ食べていません。","label":"correct","error_type":null}
+{"id":"L-n5-mou-mada-1-bad","point_id":"n5-mou-mada","prompt":1,"text":"まだ食べているません。","label":"incorrect","error_type":"ungrammatical","note":"The negative of 食べている is 食べていません."}
+{"id":"L-n5-mou-mada-2-ok","point_id":"n5-mou-mada","prompt":2,"text":"まだ雨が降っています。","label":"correct","error_type":null}
+{"id":"L-n5-mou-mada-2-bad","point_id":"n5-mou-mada","prompt":2,"text":"まだ雨を降っています。","label":"incorrect","error_type":"particle","note":"降る takes が for rain, not を."}

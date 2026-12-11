@@ -1,0 +1,6 @@
+{"text":"合格すべく努力した。","label":"correct","register":"written","situation":"Writing about studying for an entrance exam","model":"claude"}
+{"text":"痩せるべく、毎朝走っている。","label":"correct","register":"written","situation":"Writing in a diary about a diet","model":"claude"}
+{"text":"始発に乗るべく、五時に起きた。","label":"correct","register":"written","situation":"Describing an early start on a trip","model":"claude"}
+{"text":"留学すべく、お金を貯めています。","label":"correct","register":"polite","situation":"Explaining savings plans in a job interview","model":"claude"}
+{"text":"問題を解決すべく、全力を尽くします。","label":"correct","register":"polite","situation":"A manager promising to fix a problem at work","model":"claude"}
+{"text":"新しい店を開くべく、準備を進めている。","label":"correct","register":"written","situation":"A news blurb about a local bakery owner","model":"claude"}

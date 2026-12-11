@@ -1,0 +1,6 @@
+{"id":"L-n3-tsutsu-aru-0-ok","point_id":"n3-tsutsu-aru","prompt":0,"text":"在宅勤務をする人が増えつつある。","label":"correct","error_type":null}
+{"id":"L-n3-tsutsu-aru-0-bad","point_id":"n3-tsutsu-aru","prompt":0,"text":"在宅勤務をする人が増えるつつある。","label":"incorrect","error_type":"connection","note":"つつある attaches to the verb stem 増え, not 増える."}
+{"id":"L-n3-tsutsu-aru-1-ok","point_id":"n3-tsutsu-aru","prompt":1,"text":"この町の空気はきれいになりつつある。","label":"correct","error_type":null}
+{"id":"L-n3-tsutsu-aru-1-bad","point_id":"n3-tsutsu-aru","prompt":1,"text":"この町の空気はきれいつつある。","label":"incorrect","error_type":"ungrammatical","note":"Change needs なり: きれいになりつつある."}
+{"id":"L-n3-tsutsu-aru-2-ok","point_id":"n3-tsutsu-aru","prompt":2,"text":"古い習慣が消えつつある。","label":"correct","error_type":null}
+{"id":"L-n3-tsutsu-aru-2-bad","point_id":"n3-tsutsu-aru","prompt":2,"text":"古い習慣を消えつつある。","label":"incorrect","error_type":"particle","note":"消える is intransitive; its subject takes が, not を."}

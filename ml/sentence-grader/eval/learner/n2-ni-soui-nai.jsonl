@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-soui-nai-0-ok","point_id":"n2-ni-soui-nai","prompt":0,"text":"出火元は台所に相違ない。","label":"correct","error_type":null}
+{"id":"L-n2-ni-soui-nai-0-bad","point_id":"n2-ni-soui-nai","prompt":0,"text":"出火元は台所に相違ないじゃん。","label":"incorrect","error_type":"register","note":"に相違ない is formal; じゃん is casual slang."}
+{"id":"L-n2-ni-soui-nai-1-ok","point_id":"n2-ni-soui-nai","prompt":1,"text":"この絵は有名な画家の作品に相違ありません。","label":"correct","error_type":null}
+{"id":"L-n2-ni-soui-nai-1-bad","point_id":"n2-ni-soui-nai","prompt":1,"text":"この絵は有名な画家の作品なに相違ありません。","label":"incorrect","error_type":"connection","note":"Noun takes に相違ありません directly, no な."}
+{"id":"L-n2-ni-soui-nai-2-ok","point_id":"n2-ni-soui-nai","prompt":2,"text":"この手紙は同じ人からのものに相違ない。","label":"correct","error_type":null}
+{"id":"L-n2-ni-soui-nai-2-bad","point_id":"n2-ni-soui-nai","prompt":2,"text":"この手紙を同じ人からのものに相違ない。","label":"incorrect","error_type":"particle","note":"Topic は cannot become を in a に相違ない sentence."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-nuki-de-0-ok","point_id":"n2-nuki-de","prompt":0,"text":"たまねぎ抜きでお願いします。","label":"correct","error_type":null}
+{"id":"L-n2-nuki-de-0-bad","point_id":"n2-nuki-de","prompt":0,"text":"たまねぎを抜きでお願いします。","label":"incorrect","error_type":"particle","note":"Noun attaches directly to 抜きで; を is wrong."}
+{"id":"L-n2-nuki-de-1-ok","point_id":"n2-nuki-de","prompt":1,"text":"昼ご飯抜きで、午後ずっと働いた。","label":"correct","error_type":null}
+{"id":"L-n2-nuki-de-1-bad","point_id":"n2-nuki-de","prompt":1,"text":"昼ご飯食べ抜きで、午後ずっと働いた。","label":"incorrect","error_type":"connection","note":"抜き attaches to a noun, not a verb stem."}
+{"id":"L-n2-nuki-de-2-ok","point_id":"n2-nuki-de","prompt":2,"text":"親友抜きのピクニックは、つまらないだろう。","label":"correct","error_type":null}
+{"id":"L-n2-nuki-de-2-bad","point_id":"n2-nuki-de","prompt":2,"text":"親友抜きのピクニックは、つまらなくだろう。","label":"incorrect","error_type":"ungrammatical","note":"つまらなくだろう is a broken form; つまらないだろう."}

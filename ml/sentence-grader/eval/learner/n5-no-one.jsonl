@@ -1,0 +1,6 @@
+{"id":"L-n5-no-one-0-ok","point_id":"n5-no-one","prompt":0,"text":"小さいのをください。","label":"correct","error_type":null}
+{"id":"L-n5-no-one-0-bad","point_id":"n5-no-one","prompt":0,"text":"小さいののをください。","label":"incorrect","error_type":"ungrammatical","note":"Doubled の; one の stands in for the noun."}
+{"id":"L-n5-no-one-1-ok","point_id":"n5-no-one","prompt":1,"text":"安いのはありますか。","label":"correct","error_type":null}
+{"id":"L-n5-no-one-1-bad","point_id":"n5-no-one","prompt":1,"text":"安いなのはありますか。","label":"incorrect","error_type":"connection","note":"い-adjective takes の directly, not なの."}
+{"id":"L-n5-no-one-2-ok","point_id":"n5-no-one","prompt":2,"text":"このかさは私のです。","label":"correct","error_type":null}
+{"id":"L-n5-no-one-2-bad","point_id":"n5-no-one","prompt":2,"text":"このかさを私のです。","label":"incorrect","error_type":"particle","note":"を cannot mark the topic of です."}

@@ -1,0 +1,6 @@
+{"text":"荷物は明日届くはずです。","label":"correct","register":"polite","situation":"Telling a customer the package arrives tomorrow","model":"claude"}
+{"text":"鍵はかばんの中にあるはずだ。","label":"correct","register":"casual","situation":"Searching for your keys","model":"claude"}
+{"text":"彼はもう寝たはずだ。","label":"correct","register":"casual","situation":"Reasoning that a roommate is already asleep","model":"claude"}
+{"text":"答えは三のはずです。","label":"correct","register":"polite","situation":"Checking a math answer with a classmate","model":"claude"}
+{"text":"その映画はおもしろいはずだよ。","label":"correct","register":"casual","situation":"Recommending a movie by a favorite director","model":"claude"}
+{"text":"姉はもう駅に着いたはずです。","label":"correct","register":"polite","situation":"Assuming your sister has reached the station","model":"claude"}

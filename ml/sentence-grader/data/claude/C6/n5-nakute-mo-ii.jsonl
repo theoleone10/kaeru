@@ -1,0 +1,6 @@
+{"text":"全部食べなくてもいいよ。","label":"correct","register":"casual","situation":"Telling a child they can leave some food","model":"claude"}
+{"text":"名前を書かなくてもいいですか。","label":"correct","register":"polite","situation":"Asking staff if a form needs your name","model":"claude"}
+{"text":"明日は早く起きなくていい。","label":"correct","register":"casual","situation":"Telling yourself tomorrow is a day off","model":"claude"}
+{"text":"電話しなくていいよ。","label":"correct","register":"casual","situation":"Telling a friend they needn't call you","model":"claude"}
+{"text":"もう待たなくていいよ。","label":"correct","register":"casual","situation":"Telling a friend to go ahead without you","model":"claude"}
+{"text":"コートは着なくてもいいですよ。","label":"correct","register":"polite","situation":"Telling a guest it's warm enough without a coat","model":"claude"}

@@ -1,0 +1,7 @@
+{"text": "部長、私にもミルクをちょうだい。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "ちょうだい is too familiar for one's boss; use ください.", "source_text": "私にもミルクをちょうだい。", "model": "claude"}
+{"text": "はやいねてちょうだいね。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Adverb form needed: はやく寝て, not はやい寝て.", "source_text": "はやくねてちょうだいね。", "model": "claude"}
+{"text": "ママ、お菓子が買うお金ちょうだい？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Object of 買う needs を (or none): お菓子を買うお金.", "source_text": "ママ、お菓子買うお金ちょうだい？", "model": "claude"}
+{"text": "おとなしいしていてちょうだいね、すぐに戻ってくるから。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Before する use adverb おとなしく, not おとなしい.", "source_text": "おとなしくしていてちょうだいね、すぐに戻ってくるから。", "model": "claude"}
+{"text": "おとなしくしていてちょうだいね、すぐに戻ってまいりますから。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble まいります clashes with warm casual ちょうだいね.", "source_text": "おとなしくしていてちょうだいね、すぐに戻ってくるから。", "model": "claude"}
+{"text": "このひもで切るナイフをちょうだい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The string is what gets cut: ひもを切るナイフ.", "source_text": "このひもを切るナイフをちょうだい。", "model": "claude"}
+{"text": "先生、このひもを切るナイフをちょうだい。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "ちょうだい is too familiar toward a teacher; use ください.", "source_text": "このひもを切るナイフをちょうだい。", "model": "claude"}

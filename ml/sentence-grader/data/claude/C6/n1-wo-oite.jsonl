@@ -1,0 +1,6 @@
+{"text":"この役を演じられるのは、彼女をおいてほかにいない。","label":"correct","register":"written","situation":"Praising the only actor for a role","model":"claude"}
+{"text":"料理を頼むなら、田中さんをおいてほかにいません。","label":"correct","register":"polite","situation":"Recommending a colleague for cooking","model":"claude"}
+{"text":"桜を見るなら、吉野をおいてほかにない。","label":"correct","register":"written","situation":"Recommending the best place for cherry blossoms","model":"claude"}
+{"text":"私が尊敬する人は、祖父をおいてほかにいません。","label":"correct","register":"polite","situation":"Saying grandfather is the person you respect","model":"claude"}
+{"text":"適任者は彼をおいてほかにいない。","label":"correct","register":"written","situation":"Saying he is the only right person","model":"claude"}
+{"text":"うまいそばなら、この店をおいてほかにない。","label":"correct","register":"written","situation":"Recommending the best soba shop","model":"claude"}

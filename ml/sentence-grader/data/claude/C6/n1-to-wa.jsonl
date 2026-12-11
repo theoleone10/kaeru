@@ -1,0 +1,6 @@
+{"text":"まさか雪が降るとは。","label":"correct","register":"written","situation":"Surprised that it snowed","model":"claude"}
+{"text":"こんなに簡単だとは！","label":"correct","register":"casual","situation":"Surprised a task was so easy","model":"claude"}
+{"text":"彼が優勝するとは思わなかった。","label":"correct","register":"casual","situation":"Surprised a classmate won the contest","model":"claude"}
+{"text":"あの店が閉店するとは驚きました。","label":"correct","register":"polite","situation":"Surprised a favorite shop is closing","model":"claude"}
+{"text":"試験が全部選択式だとは知らなかった。","label":"correct","register":"casual","situation":"Surprised the exam was all multiple choice","model":"claude"}
+{"text":"息子が料理を作ってくれるとは、うれしい驚きです。","label":"correct","register":"polite","situation":"Happily surprised a son cooked dinner","model":"claude"}

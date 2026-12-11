@@ -1,0 +1,6 @@
+{"text":"迷うようでは勝てない。","label":"correct","register":"casual","situation":"Coach warning a player about hesitating","model":"claude"}
+{"text":"嘘をつくようでは困る。","label":"correct","register":"casual","situation":"Parent scolding a child for lying","model":"claude"}
+{"text":"朝起きられないようでは、社会人になれないよ。","label":"correct","register":"casual","situation":"Telling your little brother to get up on time","model":"claude"}
+{"text":"こんなミスをするようでは、仕事を任せられない。","label":"correct","register":"casual","situation":"Boss criticising a careless employee","model":"claude"}
+{"text":"人の話を聞かないようでは、いいリーダーになれません。","label":"correct","register":"polite","situation":"Teacher advising the class captain","model":"claude"}
+{"text":"すぐあきらめるようじゃ、何もできないよ。","label":"correct","register":"casual","situation":"Telling a friend not to give up so easily","model":"claude"}

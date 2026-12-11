@@ -1,0 +1,6 @@
+{"text": "実は私もたったいま着いてばかりなんですよ。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "\"Just arrived\" needs たばかり; てばかり means \"always doing\".", "source_text": "実は私もたったいま着いたばかりなんですよ。", "model": "claude"}
+{"text": "私が買ってばかりの車を君に見せるよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "\"Just bought\" needs 買ったばかり, not てばかり.", "source_text": "私が買ったばかりの車を君に見せるよ。", "model": "claude"}
+{"text": "結婚式で彼女の父は一度泣いてばかりだった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "一度 (once) contradicts てばかり, which means doing it constantly.", "source_text": "結婚式で彼女の父はただ泣いてばかりだった。", "model": "claude"}
+{"text": "彼はたまに遊んでばかりいる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "たまに (occasionally) contradicts てばかりいる (always doing).", "source_text": "彼は一日中遊んでばかりいる。", "model": "claude"}
+{"text": "彼は一日中で遊んでばかりいる。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "一日中 takes no particle here; で is wrong.", "source_text": "彼は一日中遊んでばかりいる。", "model": "claude"}
+{"text": "彼は一日中遊んでばかりいるです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Verb いる cannot take です; should be いるんです or います.", "source_text": "彼は一日中遊んでばかりいる。", "model": "claude"}

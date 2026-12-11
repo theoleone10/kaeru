@@ -1,0 +1,6 @@
+{"text":"今、起きたところ。","label":"correct","register":"casual","situation":"Telling a friend on the phone you just woke up","model":"claude"}
+{"text":"今から寝るところ。","label":"correct","register":"casual","situation":"Texting a friend you're about to go to bed","model":"claude"}
+{"text":"これから晩ご飯を作るところです。","label":"correct","register":"polite","situation":"Saying you are about to cook dinner","model":"claude"}
+{"text":"ちょうど会議が終わったところです。","label":"correct","register":"polite","situation":"Telling a caller the meeting just ended","model":"claude"}
+{"text":"今、電車に乗るところだよ。","label":"correct","register":"casual","situation":"Telling a friend you're about to board the train","model":"claude"}
+{"text":"今、メールを書いているところです。","label":"correct","register":"polite","situation":"Telling your boss you're in the middle of an email","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"夏にもかかわらず寒い。","label":"correct","register":"written","situation":"Writing in a diary about unusual weather","model":"claude"}
+{"text":"休日にもかかわらず、彼は出勤した。","label":"correct","register":"written","situation":"Noting a colleague worked on a day off","model":"claude"}
+{"text":"薬を飲んだにもかかわらず、熱が下がらない。","label":"correct","register":"written","situation":"Writing about a fever that won't go down","model":"claude"}
+{"text":"安いにもかかわらず、味はとてもいいです。","label":"correct","register":"polite","situation":"Recommending a cheap but tasty restaurant","model":"claude"}
+{"text":"何度も練習したにもかかわらず、うまくいかなかった。","label":"correct","register":"written","situation":"Reflecting on a failed piano recital","model":"claude"}
+{"text":"平日にもかかわらず、店は満員でした。","label":"correct","register":"polite","situation":"Reporting how busy a shop was on a weekday","model":"claude"}

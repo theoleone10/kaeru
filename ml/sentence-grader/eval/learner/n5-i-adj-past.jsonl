@@ -1,0 +1,6 @@
+{"id":"L-n5-i-adj-past-0-ok","point_id":"n5-i-adj-past","prompt":0,"text":"旅行は面白かったです。","label":"correct","error_type":null}
+{"id":"L-n5-i-adj-past-0-bad","point_id":"n5-i-adj-past","prompt":0,"text":"旅行は面白いかったです。","label":"incorrect","error_type":"connection","note":"Past of 面白い is 面白かった, not 面白いかった."}
+{"id":"L-n5-i-adj-past-1-ok","point_id":"n5-i-adj-past","prompt":1,"text":"昨日はとても寒かったです。","label":"correct","error_type":null}
+{"id":"L-n5-i-adj-past-1-bad","point_id":"n5-i-adj-past","prompt":1,"text":"昨日はとても寒かったでした。","label":"incorrect","error_type":"ungrammatical","note":"かったです already marks past; でした cannot follow."}
+{"id":"L-n5-i-adj-past-2-ok","point_id":"n5-i-adj-past","prompt":2,"text":"テストは難しくありませんでした。","label":"correct","error_type":null}
+{"id":"L-n5-i-adj-past-2-bad","point_id":"n5-i-adj-past","prompt":2,"text":"テストは難しくありませんでしたです。","label":"incorrect","error_type":"connection","note":"でした already ends the sentence; extra です is wrong."}

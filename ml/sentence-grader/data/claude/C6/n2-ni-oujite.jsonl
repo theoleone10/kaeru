@@ -1,0 +1,6 @@
+{"text":"量に応じて値段が違う。","label":"correct","register":"written","situation":"Explaining prices at a bulk food shop","model":"claude"}
+{"text":"人数に応じて部屋を用意します。","label":"correct","register":"polite","situation":"A hotel clerk explaining room arrangements","model":"claude"}
+{"text":"成績に応じて奨学金が出ます。","label":"correct","register":"polite","situation":"Explaining a university scholarship","model":"claude"}
+{"text":"予算に応じたプランをご紹介します。","label":"correct","register":"polite","situation":"A travel agent talking to a customer","model":"claude"}
+{"text":"体調に応じて運動の量を決める。","label":"correct","register":"written","situation":"Writing about your exercise habits","model":"claude"}
+{"text":"能力に応じて仕事を任せる。","label":"correct","register":"written","situation":"A manager describing how tasks are assigned","model":"claude"}

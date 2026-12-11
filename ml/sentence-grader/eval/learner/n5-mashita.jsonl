@@ -1,0 +1,6 @@
+{"id":"L-n5-mashita-0-ok","point_id":"n5-mashita","prompt":0,"text":"昨日は買い物をしました。","label":"correct","error_type":null}
+{"id":"L-n5-mashita-0-bad","point_id":"n5-mashita","prompt":0,"text":"昨日は買い物をしませんました。","label":"incorrect","error_type":"connection","note":"Negative past is ませんでした, not ませんました."}
+{"id":"L-n5-mashita-1-ok","point_id":"n5-mashita","prompt":1,"text":"今朝はパンを食べませんでした。","label":"correct","error_type":null}
+{"id":"L-n5-mashita-1-bad","point_id":"n5-mashita","prompt":1,"text":"今朝はパンを食べませんでしたです。","label":"incorrect","error_type":"ungrammatical","note":"でした already ends the sentence; extra です is wrong."}
+{"id":"L-n5-mashita-2-ok","point_id":"n5-mashita","prompt":2,"text":"先週、大阪へ行きました。","label":"correct","error_type":null}
+{"id":"L-n5-mashita-2-bad","point_id":"n5-mashita","prompt":2,"text":"先週、大阪を行きました。","label":"incorrect","error_type":"particle","note":"The destination of 行く takes へ or に, not を."}

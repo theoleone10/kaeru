@@ -1,0 +1,6 @@
+{"id":"L-n4-mama-0-ok","point_id":"n4-mama","prompt":0,"text":"靴のまま上がらないでください。","label":"correct","error_type":null}
+{"id":"L-n4-mama-0-bad","point_id":"n4-mama","prompt":0,"text":"靴まま上がらないでください。","label":"incorrect","error_type":"connection","note":"Noun needs の before まま."}
+{"id":"L-n4-mama-1-ok","point_id":"n4-mama","prompt":1,"text":"電気をつけたまま寝ました。","label":"correct","error_type":null}
+{"id":"L-n4-mama-1-bad","point_id":"n4-mama","prompt":1,"text":"電気をつけるまま寝ました。","label":"incorrect","error_type":"connection","note":"まま attaches to た-form, not dictionary form."}
+{"id":"L-n4-mama-2-ok","point_id":"n4-mama","prompt":2,"text":"この店は十年前のままです。","label":"correct","error_type":null}
+{"id":"L-n4-mama-2-bad","point_id":"n4-mama","prompt":2,"text":"この店は十年前のままだです。","label":"incorrect","error_type":"register","note":"だです is a stacked copula."}

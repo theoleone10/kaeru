@@ -1,0 +1,6 @@
+{"text":"姉にひきかえ、私は朝が弱い。","label":"correct","register":"written","situation":"Comparing yourself with your early-rising sister","model":"claude"}
+{"text":"昨日にひきかえ、今日は寒いですね。","label":"correct","register":"polite","situation":"Commenting on the sudden cold weather","model":"claude"}
+{"text":"前の店にひきかえ、この店は店員が親切だ。","label":"correct","register":"written","situation":"Comparing a rude shop with a friendly one","model":"claude"}
+{"text":"夫が几帳面なのにひきかえ、私は大ざっぱだ。","label":"correct","register":"written","situation":"Contrasting your tidy husband with yourself","model":"claude"}
+{"text":"都会にひきかえ、田舎は夜が静かだ。","label":"correct","register":"written","situation":"Writing about moving from the city to the countryside","model":"claude"}
+{"text":"先月の忙しさにひきかえ、今月は暇です。","label":"correct","register":"polite","situation":"Telling a colleague work has become quiet","model":"claude"}

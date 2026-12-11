@@ -1,0 +1,6 @@
+{"text":"肉ばかりか、魚も値上がりした。","label":"correct","register":"written","situation":"Noting that food prices rose across the board","model":"claude"}
+{"text":"この店は安いばかりか、味もいい。","label":"correct","register":"written","situation":"Recommending a cheap and tasty restaurant","model":"claude"}
+{"text":"弟は宿題をしないばかりか、うそまでついた。","label":"correct","register":"written","situation":"Complaining about your little brother's behaviour","model":"claude"}
+{"text":"財布ばかりか、パスポートもなくしました。","label":"correct","register":"polite","situation":"Reporting lost items at a police box while travelling","model":"claude"}
+{"text":"彼は勉強ばかりでなく、スポーツもできる。","label":"correct","register":"written","situation":"Praising a classmate who is good at everything","model":"claude"}
+{"text":"その映画を見て、妹ばかりか母まで泣いていた。","label":"correct","register":"written","situation":"Describing how moving a family movie night was","model":"claude"}

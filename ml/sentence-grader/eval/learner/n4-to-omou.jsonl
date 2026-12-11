@@ -1,0 +1,6 @@
+{"id":"L-n4-to-omou-0-ok","point_id":"n4-to-omou","prompt":0,"text":"明日は晴れると思います。","label":"correct","error_type":null}
+{"id":"L-n4-to-omou-0-bad","point_id":"n4-to-omou","prompt":0,"text":"明日は晴れますと思います。","label":"incorrect","error_type":"connection","note":"Polite ます form cannot appear before と思います; use plain 晴れる."}
+{"id":"L-n4-to-omou-1-ok","point_id":"n4-to-omou","prompt":1,"text":"あの映画は悪くないと思います。","label":"correct","error_type":null}
+{"id":"L-n4-to-omou-1-bad","point_id":"n4-to-omou","prompt":1,"text":"あの映画は悪くないだと思います。","label":"incorrect","error_type":"connection","note":"い-adjective ない cannot take だ before と思います."}
+{"id":"L-n4-to-omou-2-ok","point_id":"n4-to-omou","prompt":2,"text":"田中さんは今日来ないと思います。","label":"correct","error_type":null}
+{"id":"L-n4-to-omou-2-bad","point_id":"n4-to-omou","prompt":2,"text":"田中さんは今日来ないを思います。","label":"incorrect","error_type":"particle","note":"The quoted thought is marked by と, not を."}

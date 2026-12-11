@@ -1,4 +1,3 @@
-{"text":"いずれにせよ、君は好むと好まないにかかわらず早く出発する必要がありますが、さっさと準備しろよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite ありますが and formal いずれにせよ with rough casual imperative しろよ.","source_text":"いずれにせよ、君は好むと好まないにかかわらず早く出発する必要がある。"}
 {"text":"いずれにせよ、君は好むと好まないにかかわらず早く出発した必要がある。","label":"incorrect","error_type":"ungrammatical","register":"written","note":"必要がある requires dictionary form 出発する, not past tense 出発した.","source_text":"いずれにせよ、君は好むと好まないにかかわらず早く出発する必要がある。"}
 {"text":"冗談にしろ、恐怖からにしろ、決してうそが言うな。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses subject particle が instead of object particle を before transitive verb 言う.","source_text":"冗談にしろ、恐怖からにしろ、決してうそを言うな。"}
 {"text":"冗談にしろ、恐怖からにしろ、決して本当のことを言ってください。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"決して requires a negative verb, not affirmative 言ってください.","source_text":"冗談にしろ、恐怖からにしろ、決してうそを言うな。"}

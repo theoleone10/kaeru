@@ -1,0 +1,6 @@
+{"id":"L-n3-tte-0-ok","point_id":"n3-tte","prompt":0,"text":"山田が、今日は行けないって。","label":"correct","error_type":null}
+{"id":"L-n3-tte-0-bad","point_id":"n3-tte","prompt":0,"text":"山田が、今日は行けるないって。","label":"incorrect","error_type":"connection","note":"Negative potential is 行けない; 行けるない is broken."}
+{"id":"L-n3-tte-1-ok","point_id":"n3-tte","prompt":1,"text":"ラーメンって、おいしい？","label":"correct","error_type":null}
+{"id":"L-n3-tte-1-bad","point_id":"n3-tte","prompt":1,"text":"ラーメンって、おいしいだ？","label":"incorrect","error_type":"connection","note":"い-adjective cannot take だ in plain style."}
+{"id":"L-n3-tte-2-ok","point_id":"n3-tte","prompt":2,"text":"明日は雨だって。","label":"correct","error_type":null}
+{"id":"L-n3-tte-2-bad","point_id":"n3-tte","prompt":2,"text":"明日は雨だってです。","label":"incorrect","error_type":"register","note":"Casual って cannot be followed by です."}

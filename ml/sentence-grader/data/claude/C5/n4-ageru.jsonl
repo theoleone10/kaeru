@@ -1,0 +1,5 @@
+{"text": "彼女は私に本をあげました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Giving to the speaker needs くれました, not あげました.", "source_text": "彼は彼女に本をあげました。", "model": "claude"}
+{"text": "彼は彼女から本をあげました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Recipient of あげる takes に, not から.", "source_text": "彼は彼女に本をあげました。", "model": "claude"}
+{"text": "先生、この本、欲しかったらあげるよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Casual あげるよ to a teacher; さしあげます is needed.", "source_text": "この本、誰か欲しい人にあげるよ。", "model": "claude"}
+{"text": "この本、誰か欲しい人をあげるよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Recipient takes に; を makes the person the gift.", "source_text": "この本、誰か欲しい人にあげるよ。", "model": "claude"}
+{"text": "部長、このお土産をやります。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "やる is for animals or inferiors; rude toward a boss.", "source_text": "どうせ英語をやるのなら徹底的にやれ。", "model": "claude"}

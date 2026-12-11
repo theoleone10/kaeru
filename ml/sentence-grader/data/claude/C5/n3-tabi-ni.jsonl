@@ -1,0 +1,6 @@
+{"text": "来週この町に来るたびに、寒暖計で気温を調べます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "たびに needs repeated events, not one visit next week.", "source_text": "この町の気候は非常に温和で、真夏でも寒暖計が30度にあがることはめったにない。", "model": "claude"}
+{"text": "1時間のたびに寒暖計を見たが、30度にあがることはめったになかった。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Regular time intervals need ごとに, not のたびに.", "source_text": "この町の気候は非常に温和で、真夏でも寒暖計が30度にあがることはめったにない。", "model": "claude"}
+{"text": "彼は箱を運ぶとき、10分のたびに休んだ。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Fixed intervals need 10分ごとに, not のたびに.", "source_text": "彼は一度に6個の箱を運んだ。", "model": "claude"}
+{"text": "彼は引っ越しのたびに、6個の箱が運んだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Boxes are the object and need を, not が.", "source_text": "彼は一度に6個の箱を運んだ。", "model": "claude"}
+{"text": "テストのたびに、教師が一部の生徒をひいきするのはよくないなことだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "よくない is an い-adjective; よくないな is wrong.", "source_text": "教師が一部の生徒を過度にひいきするのはよくないことだ。", "model": "claude"}
+{"text": "彼女は会議のたびに、落ち着いた態度を終始した。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "終始する takes に here: 態度に終始した.", "source_text": "彼女は落ち着いた態度に終始した。", "model": "claude"}

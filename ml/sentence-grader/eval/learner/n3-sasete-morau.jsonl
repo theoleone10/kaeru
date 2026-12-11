@@ -1,0 +1,6 @@
+{"id":"L-n3-sasete-morau-0-ok","point_id":"n3-sasete-morau","prompt":0,"text":"会議で私の案を説明させていただきます。","label":"correct","error_type":null}
+{"id":"L-n3-sasete-morau-0-bad","point_id":"n3-sasete-morau","prompt":0,"text":"会議で私の案が説明させていただきます。","label":"incorrect","error_type":"particle","note":"The speaker is the subject; 私の案を is object, not が."}
+{"id":"L-n3-sasete-morau-1-ok","point_id":"n3-sasete-morau","prompt":1,"text":"写真を撮らせていただけませんか。","label":"correct","error_type":null}
+{"id":"L-n3-sasete-morau-1-bad","point_id":"n3-sasete-morau","prompt":1,"text":"写真を撮るせていただけませんか。","label":"incorrect","error_type":"connection","note":"Causative needs 撮らせて, not 撮るせて."}
+{"id":"L-n3-sasete-morau-2-ok","point_id":"n3-sasete-morau","prompt":2,"text":"明日まで考えさせていただけませんか。","label":"correct","error_type":null}
+{"id":"L-n3-sasete-morau-2-bad","point_id":"n3-sasete-morau","prompt":2,"text":"明日まで考えさせていただけるませんか。","label":"incorrect","error_type":"ungrammatical","note":"Negative polite is いただけませんか; けるません is broken."}

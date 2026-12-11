@@ -1,0 +1,6 @@
+{"text":"安いからといって、たくさん買うのはよくない。","label":"correct","register":"written","situation":"Advising against buying too much at a sale","model":"claude"}
+{"text":"子どもだからといって、何でも許されるわけではない。","label":"correct","register":"written","situation":"Telling a child bad behaviour isn't excused","model":"claude"}
+{"text":"眠いからって、授業をサボるなよ。","label":"correct","register":"casual","situation":"Telling a friend not to skip class","model":"claude"}
+{"text":"一回失敗したからといって、あきらめないでください。","label":"correct","register":"polite","situation":"Encouraging a student after a failed test","model":"claude"}
+{"text":"有名だからといって、おいしいとは限らない。","label":"correct","register":"written","situation":"Reviewing a famous but disappointing restaurant","model":"claude"}
+{"text":"好きだからって、食べすぎちゃだめだよ。","label":"correct","register":"casual","situation":"Telling a sibling not to overeat sweets","model":"claude"}

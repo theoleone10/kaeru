@@ -1,0 +1,8 @@
+{"text": "条件を自由に調整できる装置は実験者にとって作られた。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Action done for someone needs のために, not にとって.", "source_text": "条件を自由に調整できる装置は実験者にとって有用である。", "model": "claude"}
+{"text": "病気中の彼女は我々にとって勇気を見せてくれた。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "An action done for us needs 我々のために, not にとって.", "source_text": "病気中の彼女の勇気は我々にとって励みになる。", "model": "claude"}
+{"text": "私にとっては毎日英語を話しています。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "にとって needs an evaluation, not a habitual action.", "source_text": "英語を話す事は私にとってはとても難しいです。", "model": "claude"}
+{"text": "こんなの、俺にとっては簡単でございます。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Rough こんなの and 俺 clash with humble でございます.", "source_text": "こんなの、俺にとっては簡単さ。", "model": "claude"}
+{"text": "英語を話す事は私にとってはとても難しいだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 難しい cannot take だ.", "source_text": "英語を話す事は私にとってはとても難しいです。", "model": "claude"}
+{"text": "それは僕にとってはあまり重要くない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "重要 is a な-adjective; negative is 重要ではない, not 重要くない.", "source_text": "それは僕にとってはあまり重要ではない。", "model": "claude"}
+{"text": "それを僕にとってはあまり重要ではない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The topic needs は, not を, before a な-adjective predicate.", "source_text": "それは僕にとってはあまり重要ではない。", "model": "claude"}
+{"text": "病気中の彼女の勇気は我々にとって励みがなる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "なる needs に for the result: 励みになる.", "source_text": "病気中の彼女の勇気は我々にとって励みになる。", "model": "claude"}

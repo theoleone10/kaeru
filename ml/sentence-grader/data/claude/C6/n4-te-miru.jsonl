@@ -1,0 +1,6 @@
+{"text":"これ、食べてみて。","label":"correct","register":"casual","situation":"Offering a friend a snack to taste","model":"claude"}
+{"text":"日本の料理を作ってみました。","label":"correct","register":"polite","situation":"Saying you tried cooking Japanese food","model":"claude"}
+{"text":"一度着物を着てみたいです。","label":"correct","register":"polite","situation":"Saying you want to try wearing a kimono","model":"claude"}
+{"text":"新しいアプリを使ってみた。","label":"correct","register":"casual","situation":"Telling a friend you tried a new app","model":"claude"}
+{"text":"来年、一人で旅行してみたい。","label":"correct","register":"casual","situation":"Saying you want to try traveling alone next year","model":"claude"}
+{"text":"このゲーム、やってみる？","label":"correct","register":"casual","situation":"Inviting a friend to try a new game","model":"claude"}

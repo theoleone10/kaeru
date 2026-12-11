@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-shite-0-ok","point_id":"n1-ni-shite","prompt":0,"text":"彼女は八十歳にして初めて文学賞を受賞した。","label":"correct","error_type":null}
+{"id":"L-n1-ni-shite-0-bad","point_id":"n1-ni-shite","prompt":0,"text":"彼女は八十歳にしては初めて文学賞を受賞した。","label":"incorrect","error_type":"lookalike","note":"にしては means for a ...; with 初めて the sense is にして."}
+{"id":"L-n1-ni-shite-1-ok","point_id":"n1-ni-shite","prompt":1,"text":"この料理は、一流の料理人にして初めて作れるものだ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-shite-1-bad","point_id":"n1-ni-shite","prompt":1,"text":"この料理は、一流の料理人にして初めて作れないものだ。","label":"incorrect","error_type":"meaning","note":"にして初めて states a condition for success; the negative contradicts it."}
+{"id":"L-n1-ni-shite-2-ok","point_id":"n1-ni-shite","prompt":2,"text":"家は一瞬にして燃え落ちた。","label":"correct","error_type":null}
+{"id":"L-n1-ni-shite-2-bad","point_id":"n1-ni-shite","prompt":2,"text":"家を一瞬にして燃え落ちた。","label":"incorrect","error_type":"particle","note":"燃え落ちる is intransitive; the subject takes は, not を."}

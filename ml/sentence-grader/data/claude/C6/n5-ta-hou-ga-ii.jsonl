@@ -1,0 +1,6 @@
+{"text":"夜は一人で歩かないほうがいい。","label":"correct","register":"casual","situation":"Warning a friend about a dark street","model":"claude"}
+{"text":"早く帰ったほうがいい。","label":"correct","register":"casual","situation":"Telling a tired friend to go home","model":"claude"}
+{"text":"先生に聞いたほうがいいですよ。","label":"correct","register":"polite","situation":"Advising a classmate confused about homework","model":"claude"}
+{"text":"甘いものは食べないほうがいいです。","label":"correct","register":"polite","situation":"Advising someone trying to stay healthy","model":"claude"}
+{"text":"コートを着たほうがいい。","label":"correct","register":"casual","situation":"Telling your brother it's cold outside","model":"claude"}
+{"text":"少し休んだほうがいいです。","label":"correct","register":"polite","situation":"Advising a coworker who looks tired","model":"claude"}

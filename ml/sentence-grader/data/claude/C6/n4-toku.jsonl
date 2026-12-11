@@ -1,0 +1,6 @@
+{"text":"牛乳、買っとくよ。","label":"correct","register":"casual","situation":"Offering to buy milk for later","model":"claude"}
+{"text":"この本、読んどいて。","label":"correct","register":"casual","situation":"Asking a friend to read a book beforehand","model":"claude"}
+{"text":"部屋、掃除しといた。","label":"correct","register":"casual","situation":"Telling your mother you cleaned your room","model":"claude"}
+{"text":"窓は開けといていいよ。","label":"correct","register":"casual","situation":"Telling a roommate to leave the window open","model":"claude"}
+{"text":"先生にメールしとくね。","label":"correct","register":"casual","situation":"Offering to email the teacher ahead of time","model":"claude"}
+{"text":"ケーキ、冷蔵庫に入れといたよ。","label":"correct","register":"casual","situation":"Telling family the cake is in the fridge","model":"claude"}

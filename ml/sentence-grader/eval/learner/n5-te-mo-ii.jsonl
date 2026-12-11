@@ -1,0 +1,6 @@
+{"id":"L-n5-te-mo-ii-0-ok","point_id":"n5-te-mo-ii","prompt":0,"text":"この席に座ってもいいですか。","label":"correct","error_type":null}
+{"id":"L-n5-te-mo-ii-0-bad","point_id":"n5-te-mo-ii","prompt":0,"text":"この席に座りてもいいですか。","label":"incorrect","error_type":"connection","note":"て-form of 座る is 座って; 座りて is wrong."}
+{"id":"L-n5-te-mo-ii-1-ok","point_id":"n5-te-mo-ii","prompt":1,"text":"中で写真を撮ってもいいですか。","label":"correct","error_type":null}
+{"id":"L-n5-te-mo-ii-1-bad","point_id":"n5-te-mo-ii","prompt":1,"text":"中で写真に撮ってもいいですか。","label":"incorrect","error_type":"particle","note":"The thing you photograph takes を, not に."}
+{"id":"L-n5-te-mo-ii-2-ok","point_id":"n5-te-mo-ii","prompt":2,"text":"今日は先に帰ってもいいですよ。","label":"correct","error_type":null}
+{"id":"L-n5-te-mo-ii-2-bad","point_id":"n5-te-mo-ii","prompt":2,"text":"今日は先に帰ってもいいなですよ。","label":"incorrect","error_type":"ungrammatical","note":"いい is an い-adjective and takes no な."}

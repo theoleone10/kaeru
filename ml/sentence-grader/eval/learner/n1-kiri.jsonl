@@ -1,0 +1,6 @@
+{"id":"L-n1-kiri-0-ok","point_id":"n1-kiri","prompt":0,"text":"友達は一年前に本を借りたきり、返してくれない。","label":"correct","error_type":null}
+{"id":"L-n1-kiri-0-bad","point_id":"n1-kiri","prompt":0,"text":"友達は一年前に本を借りるきり、返してくれない。","label":"incorrect","error_type":"connection","note":"Meaning \"since, and never again\" needs the た-form: 借りたきり."}
+{"id":"L-n1-kiri-1-ok","point_id":"n1-kiri","prompt":1,"text":"週末は恋人と二人きりで過ごしたい。","label":"correct","error_type":null}
+{"id":"L-n1-kiri-1-bad","point_id":"n1-kiri","prompt":1,"text":"週末は恋人を二人きりで過ごしたい。","label":"incorrect","error_type":"particle","note":"With the partner, と is needed; を is wrong."}
+{"id":"L-n1-kiri-2-ok","point_id":"n1-kiri","prompt":2,"text":"彼にお金を貸すのは、これっきりだ。","label":"correct","error_type":null}
+{"id":"L-n1-kiri-2-bad","point_id":"n1-kiri","prompt":2,"text":"彼にお金を貸すのは、これっきりのだ。","label":"incorrect","error_type":"ungrammatical","note":"のだ cannot follow これっきり directly."}

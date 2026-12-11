@@ -1,0 +1,6 @@
+{"id":"L-n1-to-areba-0-ok","point_id":"n1-to-areba","prompt":0,"text":"家族のためとあれば、何時間でも働く。","label":"correct","error_type":null}
+{"id":"L-n1-to-areba-0-bad","point_id":"n1-to-areba","prompt":0,"text":"家族のためとあれば、何時間でも働くる。","label":"incorrect","error_type":"ungrammatical","note":"働く cannot take る; 働くる is a broken form."}
+{"id":"L-n1-to-areba-1-ok","point_id":"n1-to-areba","prompt":1,"text":"無料のコンサートとあれば、喜んで何時間でも並ぶ。","label":"correct","error_type":null}
+{"id":"L-n1-to-areba-1-bad","point_id":"n1-to-areba","prompt":1,"text":"無料のコンサートがとあれば、喜んで何時間でも並ぶ。","label":"incorrect","error_type":"particle","note":"とあれば attaches directly to the noun; が cannot come between."}
+{"id":"L-n1-to-areba-2-ok","point_id":"n1-to-areba","prompt":2,"text":"必要とあれば、日曜日も出社します。","label":"correct","error_type":null}
+{"id":"L-n1-to-areba-2-bad","point_id":"n1-to-areba","prompt":2,"text":"必要とあれば、日曜日を出社します。","label":"incorrect","error_type":"particle","note":"出社する takes the day with に or も, not を."}

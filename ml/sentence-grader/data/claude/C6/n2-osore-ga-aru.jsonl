@@ -1,0 +1,6 @@
+{"text":"停電のおそれがある。","label":"correct","register":"written","situation":"Writing a warning before a big storm","model":"claude"}
+{"text":"電車が遅れるおそれがあります。","label":"correct","register":"polite","situation":"Warning a client about snow delays","model":"claude"}
+{"text":"この薬は眠くなるおそれがあります。","label":"correct","register":"polite","situation":"A pharmacist explaining side effects","model":"claude"}
+{"text":"寝不足は病気の原因になるおそれがある。","label":"correct","register":"written","situation":"Writing a health column about sleep","model":"claude"}
+{"text":"個人情報が漏れる恐れがある。","label":"correct","register":"written","situation":"Warning about a suspicious email","model":"claude"}
+{"text":"火事のおそれがあるので、ここは禁煙です。","label":"correct","register":"polite","situation":"Telling a visitor not to smoke in a warehouse","model":"claude"}

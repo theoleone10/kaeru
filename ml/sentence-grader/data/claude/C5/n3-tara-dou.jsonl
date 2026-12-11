@@ -1,0 +1,7 @@
+{"text": "議題を変えってみたらどうだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "変える is ichidan; て-form is 変えて, not 変えって.", "source_text": "議題を変えてみたらどうだろう。", "model": "claude"}
+{"text": "議題をどう変えたらどうだろう。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Asking how needs どう変えたらいいだろう, not たらどう.", "source_text": "議題を変えてみたらどうだろう。", "model": "claude"}
+{"text": "昨日ご自分で作ってみたらどうですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A suggestion cannot refer to a past time like yesterday.", "source_text": "ご自分で作ってみたらどうですか。", "model": "claude"}
+{"text": "社長、ご自分で作ってみたらどうですか。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "たらどうですか is too pushy toward a superior like a company president.", "source_text": "ご自分で作ってみたらどうですか。", "model": "claude"}
+{"text": "ご自分に作ってみたらどうですか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "'By yourself' is 自分で, not 自分に.", "source_text": "ご自分で作ってみたらどうですか。", "model": "claude"}
+{"text": "帰る途中にアンダーソン氏にちょっと訪ねたらどうですか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "訪ねる takes the person with を, not に.", "source_text": "帰る途中にアンダーソン氏をちょっと訪ねたらどうですか。", "model": "claude"}
+{"text": "昨日、帰る途中にアンダーソン氏をちょっと訪ねたらどうですか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Suggesting an action for yesterday is impossible; needs past regret form.", "source_text": "帰る途中にアンダーソン氏をちょっと訪ねたらどうですか。", "model": "claude"}

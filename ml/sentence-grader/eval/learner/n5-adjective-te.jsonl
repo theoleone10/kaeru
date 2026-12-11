@@ -1,0 +1,6 @@
+{"id":"L-n5-adjective-te-0-ok","point_id":"n5-adjective-te","prompt":0,"text":"このレストランは広くてきれいです。","label":"correct","error_type":null}
+{"id":"L-n5-adjective-te-0-bad","point_id":"n5-adjective-te","prompt":0,"text":"このレストランは広いできれいです。","label":"incorrect","error_type":"connection","note":"い-adjectives link with くて, not い plus で."}
+{"id":"L-n5-adjective-te-1-ok","point_id":"n5-adjective-te","prompt":1,"text":"私の部屋は狭くて暗いです。","label":"correct","error_type":null}
+{"id":"L-n5-adjective-te-1-bad","point_id":"n5-adjective-te","prompt":1,"text":"私の部屋を狭くて暗いです。","label":"incorrect","error_type":"particle","note":"The topic 部屋 takes は or が, not を."}
+{"id":"L-n5-adjective-te-2-ok","point_id":"n5-adjective-te","prompt":2,"text":"友だちは親切で面白い人です。","label":"correct","error_type":null}
+{"id":"L-n5-adjective-te-2-bad","point_id":"n5-adjective-te","prompt":2,"text":"友だちは親切くて面白い人です。","label":"incorrect","error_type":"connection","note":"な-adjectives link with で, not くて."}

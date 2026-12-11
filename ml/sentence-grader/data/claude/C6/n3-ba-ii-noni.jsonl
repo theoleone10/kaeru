@@ -1,0 +1,6 @@
+{"text":"雨がやめばいいのに。","label":"correct","register":"casual","situation":"Looking out the window before a picnic","model":"claude"}
+{"text":"早く言ってくれればいいのに。","label":"correct","register":"casual","situation":"Friend mentions a problem too late","model":"claude"}
+{"text":"家から駅が近ければいいのにと思います。","label":"correct","register":"polite","situation":"Telling a coworker about your long commute","model":"claude"}
+{"text":"兄も一緒に来ればいいのに。","label":"correct","register":"casual","situation":"Wishing your brother would join the family trip","model":"claude"}
+{"text":"このかばん、もう少し安ければいいのにと思います。","label":"correct","register":"polite","situation":"Talking about an expensive bag in a shop","model":"claude"}
+{"text":"週末が三日あればいいのに。","label":"correct","register":"casual","situation":"Wishing for a longer weekend on Sunday night","model":"claude"}

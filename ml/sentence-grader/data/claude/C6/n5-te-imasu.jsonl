@@ -1,0 +1,6 @@
+{"text":"今、ご飯を食べています。","label":"correct","register":"polite","situation":"Answering a phone call during dinner","model":"claude"}
+{"text":"今なに見てる？","label":"correct","register":"casual","situation":"Asking your brother what he is watching","model":"claude"}
+{"text":"弟はまだ寝てる。","label":"correct","register":"casual","situation":"Telling mom your brother is still asleep","model":"claude"}
+{"text":"母は台所で料理をしています。","label":"correct","register":"polite","situation":"Telling a visitor where your mother is","model":"claude"}
+{"text":"八時ごろはお風呂に入っていました。","label":"correct","register":"polite","situation":"Explaining why you missed a call last night","model":"claude"}
+{"text":"今、図書館で勉強しています。","label":"correct","register":"polite","situation":"Texting a classmate where you are","model":"claude"}

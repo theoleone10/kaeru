@@ -1,0 +1,6 @@
+{"text": "僕に君のノートを貸してあげてよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A favour to the speaker needs 貸してくれ, not あげて.", "source_text": "僕のノートを貸してあげるよ。", "model": "claude"}
+{"text": "先生、僕のノートを貸してあげますよ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "てあげる toward a teacher sounds condescending; use お貸ししましょうか.", "source_text": "僕のノートを貸してあげるよ。", "model": "claude"}
+{"text": "ジェーンは新しく入った女の子を親切にいろいろしてやった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The person helped takes に, not を.", "source_text": "ジェーンは新しく入った女の子に親切にいろいろしてやった。", "model": "claude"}
+{"text": "ジェーンは新しく入った女の子に親切なにいろいろしてやった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Adverb of 親切 is 親切に, not 親切なに.", "source_text": "ジェーンは新しく入った女の子に親切にいろいろしてやった。", "model": "claude"}
+{"text": "大きいなったら教えてあげるね。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective + なる needs 大きくなったら.", "source_text": "大きくなったら教えてあげるね。", "model": "claude"}
+{"text": "大きくなったら教えて差し上げるね。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble 差し上げる clashes with casual ね to a child.", "source_text": "大きくなったら教えてあげるね。", "model": "claude"}

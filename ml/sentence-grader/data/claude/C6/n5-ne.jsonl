@@ -1,0 +1,6 @@
+{"text":"この本、おもしろいね。","label":"correct","register":"casual","situation":"Agreeing with a friend about a book you both read","model":"claude"}
+{"text":"林さんは歌が上手ですね。","label":"correct","register":"polite","situation":"Complimenting a coworker after karaoke","model":"claude"}
+{"text":"この服、高いね。","label":"correct","register":"casual","situation":"Looking at price tags with a friend","model":"claude"}
+{"text":"駅まで遠いですね。","label":"correct","register":"polite","situation":"Walking to the station with a tired colleague","model":"claude"}
+{"text":"この部屋は明るいですね。","label":"correct","register":"polite","situation":"Commenting while viewing an apartment with an agent","model":"claude"}
+{"text":"あの店、いつも人が多いね。","label":"correct","register":"casual","situation":"Walking past a busy shop with a friend","model":"claude"}

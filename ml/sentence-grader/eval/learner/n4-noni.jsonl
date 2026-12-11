@@ -1,0 +1,6 @@
+{"id":"L-n4-noni-0-ok","point_id":"n4-noni","prompt":0,"text":"薬を飲んだのに、全然よくなりません。","label":"correct","error_type":null}
+{"id":"L-n4-noni-0-bad","point_id":"n4-noni","prompt":0,"text":"薬を飲んだなのに、全然よくなりません。","label":"incorrect","error_type":"connection","note":"Verb plain past takes のに directly; だ+なのに is wrong."}
+{"id":"L-n4-noni-1-ok","point_id":"n4-noni","prompt":1,"text":"日曜日なのに、仕事です。","label":"correct","error_type":null}
+{"id":"L-n4-noni-1-bad","point_id":"n4-noni","prompt":1,"text":"日曜日のに、仕事です。","label":"incorrect","error_type":"connection","note":"Noun needs な before のに: 日曜日なのに."}
+{"id":"L-n4-noni-2-ok","point_id":"n4-noni","prompt":2,"text":"友達は約束したのに、来ませんでした。","label":"correct","error_type":null}
+{"id":"L-n4-noni-2-bad","point_id":"n4-noni","prompt":2,"text":"友達は約束したのに、来ないでした。","label":"incorrect","error_type":"ungrammatical","note":"ないでした is not a valid polite past; 来ませんでした / 来なかったです."}

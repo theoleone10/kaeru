@@ -1,0 +1,6 @@
+{"text": "ずっと黙っていらっしゃるけど、何かあった？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific いらっしゃる clashes with casual 何かあった？.", "source_text": "ずっと黙っているけど、何かあった？", "model": "claude"}
+{"text": "一生懸命走ったけど、列車を乗り遅れた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "乗り遅れる takes に, not を.", "source_text": "一生懸命走ったけど、列車に乗り遅れた。", "model": "claude"}
+{"text": "夜は涼しいけど、日中は暑いだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 暑い cannot take だ before よ.", "source_text": "夜は涼しいけど、日中は暑いよ。", "model": "claude"}
+{"text": "トムは今、満19歳だけど、数え年だと19歳です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "けど sets up a contrast, but both ages are the same.", "source_text": "トムは今、満19歳だけど、数え年だと20歳です。", "model": "claude"}
+{"text": "車を買いたいけど、買うお金をないんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ない takes が for what is lacking, not を.", "source_text": "車を買いたいけど、買うお金がないんだ。", "model": "claude"}
+{"text": "買うお金がないけど、車を買えないんだ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Cause and result need から, not contrastive けど.", "source_text": "車を買いたいけど、買うお金がないんだ。", "model": "claude"}

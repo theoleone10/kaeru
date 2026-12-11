@@ -1,0 +1,6 @@
+{"id":"L-n2-nagara-although-0-ok","point_id":"n2-nagara-although","prompt":0,"text":"古いながらも、住みやすい部屋だ。","label":"correct","error_type":null}
+{"id":"L-n2-nagara-although-0-bad","point_id":"n2-nagara-although","prompt":0,"text":"古いながらも、汚い部屋だ。","label":"incorrect","error_type":"meaning","note":"ながらも needs a contrast between old and good, not old and dirty."}
+{"id":"L-n2-nagara-although-1-ok","point_id":"n2-nagara-although","prompt":1,"text":"残念ながら、パーティーには行けません。","label":"correct","error_type":null}
+{"id":"L-n2-nagara-although-1-bad","point_id":"n2-nagara-although","prompt":1,"text":"残念だながら、パーティーには行けません。","label":"incorrect","error_type":"connection","note":"な-adjective stems take ながら directly; だ cannot be inserted."}
+{"id":"L-n2-nagara-although-2-ok","point_id":"n2-nagara-although","prompt":2,"text":"友達は答えを知っていながら、教えてくれなかった。","label":"correct","error_type":null}
+{"id":"L-n2-nagara-although-2-bad","point_id":"n2-nagara-although","prompt":2,"text":"友達は答えを知っていながら、教えてくれた。","label":"incorrect","error_type":"meaning","note":"ながら (although) needs a contrast; knowing and then telling does not contrast."}

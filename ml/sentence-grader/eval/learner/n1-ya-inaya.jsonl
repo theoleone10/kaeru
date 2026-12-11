@@ -1,0 +1,6 @@
+{"id":"L-n1-ya-inaya-0-ok","point_id":"n1-ya-inaya","prompt":0,"text":"犬は飼い主を見るや否や、吠え始めた。","label":"correct","error_type":null}
+{"id":"L-n1-ya-inaya-0-bad","point_id":"n1-ya-inaya","prompt":0,"text":"犬は飼い主を見たや否や、吠え始めた。","label":"incorrect","error_type":"connection","note":"や否や attaches to the dictionary form, not the た-form."}
+{"id":"L-n1-ya-inaya-1-ok","point_id":"n1-ya-inaya","prompt":1,"text":"男は会議が終わるや否や、部屋を出て行った。","label":"correct","error_type":null}
+{"id":"L-n1-ya-inaya-1-bad","point_id":"n1-ya-inaya","prompt":1,"text":"男は会議が終わるや否や、部屋を出て行こう。","label":"incorrect","error_type":"meaning","note":"や否や describes an actual sequence, not an intention."}
+{"id":"L-n1-ya-inaya-2-ok","point_id":"n1-ya-inaya","prompt":2,"text":"父は横になるや否や、眠ってしまった。","label":"correct","error_type":null}
+{"id":"L-n1-ya-inaya-2-bad","point_id":"n1-ya-inaya","prompt":2,"text":"父は横にならや否や、眠ってしまった。","label":"incorrect","error_type":"connection","note":"や否や attaches to the dictionary form, not the ない-stem."}

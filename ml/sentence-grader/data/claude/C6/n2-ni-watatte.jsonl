@@ -1,0 +1,6 @@
+{"text":"二時間にわたって話し合った。","label":"correct","register":"written","situation":"Recording a long club meeting in minutes","model":"claude"}
+{"text":"大雨は四日にわたって降り続いた。","label":"correct","register":"written","situation":"Writing about the rainy season","model":"claude"}
+{"text":"広い範囲にわたって停電した。","label":"correct","register":"written","situation":"Reporting a blackout after a storm","model":"claude"}
+{"text":"半年にわたる工事がやっと終わった。","label":"correct","register":"written","situation":"Noting the station renovation is finished","model":"claude"}
+{"text":"父は二十年にわたってこの会社で働いてきました。","label":"correct","register":"polite","situation":"Introducing your father's career at his retirement party","model":"claude"}
+{"text":"この本は十五年にわたる研究の成果です。","label":"correct","register":"polite","situation":"Introducing a professor's new book","model":"claude"}

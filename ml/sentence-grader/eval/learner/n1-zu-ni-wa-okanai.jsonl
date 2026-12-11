@@ -1,0 +1,6 @@
+{"id":"L-n1-zu-ni-wa-okanai-0-ok","point_id":"n1-zu-ni-wa-okanai","prompt":0,"text":"この小説は読む人を泣かせずにはおかない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-okanai-0-bad","point_id":"n1-zu-ni-wa-okanai","prompt":0,"text":"この小説は読む人を泣かせないずにはおかない。","label":"incorrect","error_type":"connection","note":"ずに attaches to the ない-stem; ないずに is doubled negation."}
+{"id":"L-n1-zu-ni-wa-okanai-1-ok","point_id":"n1-zu-ni-wa-okanai","prompt":1,"text":"刑事は真実を突き止めずにはおかない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-okanai-1-bad","point_id":"n1-zu-ni-wa-okanai","prompt":1,"text":"刑事は真実が突き止めずにはおかない。","label":"incorrect","error_type":"particle","note":"Object of 突き止める needs を; が is wrong here."}
+{"id":"L-n1-zu-ni-wa-okanai-2-ok","point_id":"n1-zu-ni-wa-okanai","prompt":2,"text":"新しい法律は議論を呼ばずにはおかない。","label":"correct","error_type":null}
+{"id":"L-n1-zu-ni-wa-okanai-2-bad","point_id":"n1-zu-ni-wa-okanai","prompt":2,"text":"新しい法律は議論を呼びずにはおかない。","label":"incorrect","error_type":"connection","note":"ずに attaches to the ない-stem 呼ば, not the ます-stem 呼び."}

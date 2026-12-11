@@ -1,0 +1,6 @@
+{"text":"読むのに三日かかった。","label":"correct","register":"casual","situation":"Telling a friend about a long novel","model":"claude"}
+{"text":"直すのに一週間かかる。","label":"correct","register":"casual","situation":"Reporting the bike shop's repair time","model":"claude"}
+{"text":"このなべはスープを作るのに使います。","label":"correct","register":"polite","situation":"Showing a guest around your kitchen","model":"claude"}
+{"text":"このかばんは旅行するのに便利です。","label":"correct","register":"polite","situation":"A shop clerk recommending a bag","model":"claude"}
+{"text":"ケーキを焼くのに卵が三つ必要だ。","label":"correct","register":"casual","situation":"Checking a recipe before shopping","model":"claude"}
+{"text":"パスポートを作るのに写真が必要です。","label":"correct","register":"polite","situation":"Explaining what to bring to the office","model":"claude"}

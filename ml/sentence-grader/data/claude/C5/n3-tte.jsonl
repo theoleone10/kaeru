@@ -1,0 +1,5 @@
+{"text": "トムって、私をキスしてくれるものだと思ってた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "キスする marks the person kissed with に, not を.", "source_text": "トムは私にキスしてくれるものだと思ってた。", "model": "claude"}
+{"text": "おばあちゃんが肉じゃがを作ってくれたいって。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "くれたい is not a valid form; say 作ってくれるって.", "source_text": "おばあちゃんが、肉じゃがを作ってくれました。", "model": "claude"}
+{"text": "以上から、肉じゃがって料理の起源は明治時代だと考えられる。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Casual って in academic writing; should be という.", "source_text": "おばあちゃんが、肉じゃがを作ってくれました。", "model": "claude"}
+{"text": "トムがフランス語に習ってるんだって。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "習う marks what is learned with を, not に.", "source_text": "フランス語を習ってるんだ。", "model": "claude"}
+{"text": "本研究では、フランス語って言語の歴史について述べる。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Casual って doesn't belong in formal academic writing.", "source_text": "フランス語を習ってるんだ。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"午後は暑くなるでしょう。","label":"correct","register":"polite","situation":"Giving a weather forecast","model":"claude"}
+{"text":"このかばん、高いでしょう？","label":"correct","register":"polite","situation":"Asking a friend to guess a price","model":"claude"}
+{"text":"山田さんはたぶん知らないでしょう。","label":"correct","register":"polite","situation":"Guessing about a coworker","model":"claude"}
+{"text":"たぶん大丈夫でしょう。","label":"correct","register":"polite","situation":"Reassuring someone about a test","model":"claude"}
+{"text":"その店は休みでしょう。","label":"correct","register":"polite","situation":"Guessing the shop is closed today","model":"claude"}
+{"text":"子どもたちは疲れたでしょう。","label":"correct","register":"polite","situation":"Talking after a long school trip","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n3-to-iu-no-wa-0-ok","point_id":"n3-to-iu-no-wa","prompt":0,"text":"「割り勘」というのは、お金を分けて払うことです。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-no-wa-0-bad","point_id":"n3-to-iu-no-wa","prompt":0,"text":"「割り勘」というのは、お金を分けて払うです。","label":"incorrect","error_type":"ungrammatical","note":"A definition needs のこと or という意味; verb + です is wrong."}
+{"id":"L-n3-to-iu-no-wa-1-ok","point_id":"n3-to-iu-no-wa","prompt":1,"text":"「お盆」というのは、どんな行事ですか。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-no-wa-1-bad","point_id":"n3-to-iu-no-wa","prompt":1,"text":"「お盆」というのは、どんな行事ますか。","label":"incorrect","error_type":"ungrammatical","note":"ます cannot follow a noun; it should be です."}
+{"id":"L-n3-to-iu-no-wa-2-ok","point_id":"n3-to-iu-no-wa","prompt":2,"text":"店が閉まっていたというのは、店長が病気だったからです。","label":"correct","error_type":null}
+{"id":"L-n3-to-iu-no-wa-2-bad","point_id":"n3-to-iu-no-wa","prompt":2,"text":"店が閉まっていたというのは、店長が病気だったからだです。","label":"incorrect","error_type":"register","note":"だです is a stacked copula."}

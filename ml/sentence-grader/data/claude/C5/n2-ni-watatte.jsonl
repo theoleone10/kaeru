@@ -1,0 +1,9 @@
+{"text": "祖父は四十年前にわたり、同じ店で働いた。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "四十年前 is a single point in time; にわたり needs a span.", "source_text": "祖父は四十年にわたり、同じ店で働いた。", "model": "claude"}
+{"text": "祖父は四十年にわたり、同じ店に働いた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "働く takes で for the workplace, not に.", "source_text": "祖父は四十年にわたり、同じ店で働いた。", "model": "claude"}
+{"text": "この祭りは、テレビにわたって全国に紹介されます。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Means 'via TV'; needs を通じて, not にわたって.", "source_text": "この祭りは、一週間にわたって行われます。", "model": "claude"}
+{"text": "この祭りは、一瞬にわたって行われます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "一瞬 is a moment, not a range にわたって can span.", "source_text": "この祭りは、一週間にわたって行われます。", "model": "claude"}
+{"text": "この祭りは、一週間にわたって行わります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "行わります is not a valid form; should be 行われます.", "source_text": "この祭りは、一週間にわたって行われます。", "model": "claude"}
+{"text": "生徒の年齢は18歳にわたっている。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "A single age is not a range; にわたる needs から〜まで span.", "source_text": "生徒の年齢は18歳から25歳にわたっている。", "model": "claude"}
+{"text": "生徒の年齢を18歳から25歳にわたっている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Topic should be marked with は, not を.", "source_text": "生徒の年齢は18歳から25歳にわたっている。", "model": "claude"}
+{"text": "夏の間、全国にわたり猛暑を続いた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 続く takes が, not を.", "source_text": "夏の間、全国にわたり猛暑が続いた。", "model": "claude"}
+{"text": "夏の間、全国にわたり猛暑が続きった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "続きった is an invalid past form; should be 続いた.", "source_text": "夏の間、全国にわたり猛暑が続いた。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"母に部屋を掃除させられた。","label":"correct","register":"casual","situation":"Complaining that mom made you clean your room","model":"claude"}
+{"text":"先生に作文を読まされました。","label":"correct","register":"polite","situation":"Saying the teacher made you read your essay aloud","model":"claude"}
+{"text":"部長に残業させられました。","label":"correct","register":"polite","situation":"Telling a coworker the manager made you work overtime","model":"claude"}
+{"text":"重い荷物を持たされた。","label":"correct","register":"casual","situation":"Grumbling about being made to carry heavy bags","model":"claude"}
+{"text":"父に皿を洗わされた。","label":"correct","register":"casual","situation":"Telling a friend dad made you wash the dishes","model":"claude"}
+{"text":"歌いたくないのに、カラオケで歌わされました。","label":"correct","register":"polite","situation":"Saying you were forced to sing at karaoke","model":"claude"}

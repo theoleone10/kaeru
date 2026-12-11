@@ -1,0 +1,8 @@
+{"text": "必ずしも私が迷惑をかけたわけがありません。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "必ずしも needs わけではない, not わけがない.", "source_text": "ご迷惑をおかけして申し訳ありません。", "model": "claude"}
+{"text": "ただ今満室ですので、もしかしたら部屋が空いているわけがありません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "もしかしたら (maybe) clashes with わけがない's strong denial.", "source_text": "申し訳ありませんが、ただ今満室になっています。", "model": "claude"}
+{"text": "ただ今満室ですから、部屋を空いているわけがありません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "空く is intransitive; 部屋が空いている, not を.", "source_text": "申し訳ありませんが、ただ今満室になっています。", "model": "claude"}
+{"text": "あんなに忙しいだったから、返事が早いわけがない。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "忙しいだった is wrong; past of 忙しい is 忙しかった.", "source_text": "お返事が遅くなってしまい申し訳ありません。", "model": "claude"}
+{"text": "申し訳ないけど、できないわけがないです。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Double negative means 'I surely can', contradicting the apologetic refusal.", "source_text": "申し訳ないけど、できません。", "model": "claude"}
+{"text": "こんなに字を汚い私が、書道の先生になれるわけがない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "汚い is an adjective; needs 字が汚い, not を.", "source_text": "字が汚くて申し訳ありません。", "model": "claude"}
+{"text": "字が汚いな私が、書道の先生になれるわけがありません。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective 汚い takes no な before a noun.", "source_text": "字が汚くて申し訳ありません。", "model": "claude"}
+{"text": "お客様にご迷惑をおかけするわけないじゃん。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Humble ご迷惑をおかけする mixed with slangy じゃん.", "source_text": "ご迷惑をおかけして申し訳ありません。", "model": "claude"}

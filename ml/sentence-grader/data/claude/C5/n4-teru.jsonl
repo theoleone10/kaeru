@@ -1,0 +1,8 @@
+{"text": "日焼け止めに塗ったのにめっちゃ焼けてる。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "塗る takes を for what is applied, not に.", "source_text": "日焼け止め塗ったのにめっちゃ焼けてる。", "model": "claude"}
+{"text": "ここに待ってる方がいいよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Place of waiting needs で, not に.", "source_text": "ここで待ってる方がいいよ。", "model": "claude"}
+{"text": "ここで待ってるの方がいいよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "No の between a verb and 方.", "source_text": "ここで待ってる方がいいよ。", "model": "claude"}
+{"text": "何も言ってないのに、息子が自分の部屋に掃除してて驚いたよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "掃除する takes を: 部屋を掃除する.", "source_text": "何も言ってないのに、息子が自分の部屋を掃除してて驚いたよ。", "model": "claude"}
+{"text": "何も申し上げてないのに、息子が自分の部屋を掃除してて驚いたよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble 申し上げる toward one's own son, in casual speech.", "source_text": "何も言ってないのに、息子が自分の部屋を掃除してて驚いたよ。", "model": "claude"}
+{"text": "あそこに歩いてる女の子は私の娘です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Path of walking takes を, not に.", "source_text": "あそこを歩いてる女の子は私の娘です。", "model": "claude"}
+{"text": "あそこを歩いてる女の子は私の娘さんです。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Honorific さん used for one's own daughter.", "source_text": "あそこを歩いてる女の子は私の娘です。", "model": "claude"}
+{"text": "あそこを歩いてるの女の子は私の娘です。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "No の between a verb clause and its noun.", "source_text": "あそこを歩いてる女の子は私の娘です。", "model": "claude"}

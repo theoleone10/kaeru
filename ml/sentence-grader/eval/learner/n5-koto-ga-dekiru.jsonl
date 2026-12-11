@@ -1,0 +1,6 @@
+{"id":"L-n5-koto-ga-dekiru-0-ok","point_id":"n5-koto-ga-dekiru","prompt":0,"text":"私は英語を話すことができます。","label":"correct","error_type":null}
+{"id":"L-n5-koto-ga-dekiru-0-bad","point_id":"n5-koto-ga-dekiru","prompt":0,"text":"私は英語を話しますことができます。","label":"incorrect","error_type":"connection","note":"ことができる follows the dictionary form 話す, not ます form."}
+{"id":"L-n5-koto-ga-dekiru-1-ok","point_id":"n5-koto-ga-dekiru","prompt":1,"text":"ひらがなを書くことができますか。","label":"correct","error_type":null}
+{"id":"L-n5-koto-ga-dekiru-1-bad","point_id":"n5-koto-ga-dekiru","prompt":1,"text":"ひらがなを書きことができますか。","label":"incorrect","error_type":"connection","note":"ことができる follows the dictionary form 書く, not the stem."}
+{"id":"L-n5-koto-ga-dekiru-2-ok","point_id":"n5-koto-ga-dekiru","prompt":2,"text":"この川では泳ぐことができません。","label":"correct","error_type":null}
+{"id":"L-n5-koto-ga-dekiru-2-bad","point_id":"n5-koto-ga-dekiru","prompt":2,"text":"この川では泳ぐことをできません。","label":"incorrect","error_type":"particle","note":"ことができる uses が, not を."}

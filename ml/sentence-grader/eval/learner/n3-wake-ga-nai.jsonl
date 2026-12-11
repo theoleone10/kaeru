@@ -1,0 +1,6 @@
+{"id":"L-n3-wake-ga-nai-0-ok","point_id":"n3-wake-ga-nai","prompt":0,"text":"明日までに終わるわけがありません。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ga-nai-0-bad","point_id":"n3-wake-ga-nai","prompt":0,"text":"明日までに終わるわけがありませんです。","label":"incorrect","error_type":"register","note":"ありませんです stacks polite endings."}
+{"id":"L-n3-wake-ga-nai-1-ok","point_id":"n3-wake-ga-nai","prompt":1,"text":"あの正直な友だちが盗むわけがない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ga-nai-1-bad","point_id":"n3-wake-ga-nai","prompt":1,"text":"あの正直な友だちが盗むわけがないだ。","label":"incorrect","error_type":"connection","note":"ない cannot take だ."}
+{"id":"L-n3-wake-ga-nai-2-ok","point_id":"n3-wake-ga-nai","prompt":2,"text":"小さい子どもがあんな重い箱を持てるわけがない。","label":"correct","error_type":null}
+{"id":"L-n3-wake-ga-nai-2-bad","point_id":"n3-wake-ga-nai","prompt":2,"text":"小さい子どもがあんな重いな箱を持てるわけがない。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective 重い cannot take な before a noun."}

@@ -1,0 +1,4 @@
+{"text": "昨日だけ、なにかしらのキノコ類を食べるようにしてる。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ようにしてる is an ongoing habit; 昨日だけ contradicts it.", "source_text": "毎日なにかしらのキノコ類を食べるようにしてる。", "model": "claude"}
+{"text": "毎日なにかしらのキノコ類を召し上がるようにしてる。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific 召し上がる used for the speaker's own action.", "source_text": "毎日なにかしらのキノコ類を食べるようにしてる。", "model": "claude"}
+{"text": "その犬を逃げないようにしなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject of 逃げる needs が, not を.", "source_text": "その犬が逃げないようにしなさい。", "model": "claude"}
+{"text": "その犬が年を取らないようにしなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ようにする needs something controllable; aging cannot be prevented.", "source_text": "その犬が逃げないようにしなさい。", "model": "claude"}

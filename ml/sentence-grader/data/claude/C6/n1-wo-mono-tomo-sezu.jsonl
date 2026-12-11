@@ -1,0 +1,6 @@
+{"text":"彼は高熱をものともせず、試合に出た。","label":"correct","register":"written","situation":"Praising a player who played with a fever","model":"claude"}
+{"text":"登山隊は吹雪をものともせずに進んだ。","label":"correct","register":"written","situation":"Describing climbers pushing through a blizzard","model":"claude"}
+{"text":"祖母は足の痛みをものともせず、毎日散歩しています。","label":"correct","register":"polite","situation":"Admiring grandmother's daily walks","model":"claude"}
+{"text":"その選手は年齢をものともせず、記録を更新した。","label":"correct","register":"written","situation":"Praising a veteran athlete's new record","model":"claude"}
+{"text":"子どもたちは寒さをものともせず、外で遊んでいる。","label":"correct","register":"written","situation":"Watching children play outside in the cold","model":"claude"}
+{"text":"店主は不景気をものともせず、新しい店を開いた。","label":"correct","register":"written","situation":"Admiring a shop owner opening a new store","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n1-to-atte-0-ok","point_id":"n1-to-atte","prompt":0,"text":"今年初めての雪とあって、スキー場は混んでいた。","label":"correct","error_type":null}
+{"id":"L-n1-to-atte-0-bad","point_id":"n1-to-atte","prompt":0,"text":"今年初めての雪とあって、スキー場を混んでいた。","label":"incorrect","error_type":"particle","note":"混む is intransitive; を is wrong for the subject."}
+{"id":"L-n1-to-atte-1-ok","point_id":"n1-to-atte","prompt":1,"text":"人気俳優が出るとあって、映画館は満員だった。","label":"correct","error_type":null}
+{"id":"L-n1-to-atte-1-bad","point_id":"n1-to-atte","prompt":1,"text":"人気俳優が出るのとあって、映画館は満員だった。","label":"incorrect","error_type":"connection","note":"とあって attaches directly to the plain form, without の."}
+{"id":"L-n1-to-atte-2-ok","point_id":"n1-to-atte","prompt":2,"text":"初めての面接とあって、彼女は眠れなかった。","label":"correct","error_type":null}
+{"id":"L-n1-to-atte-2-bad","point_id":"n1-to-atte","prompt":2,"text":"初めての面接とあって、彼女は眠れるなかった。","label":"incorrect","error_type":"ungrammatical","note":"Negative past of 眠れる is 眠れなかった; 眠れるなかった is broken."}

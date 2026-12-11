@@ -1,0 +1,6 @@
+{"id":"L-n4-aida-0-ok","point_id":"n4-aida","prompt":0,"text":"夏休みの間、ずっと北海道にいました。","label":"correct","error_type":null}
+{"id":"L-n4-aida-0-bad","point_id":"n4-aida","prompt":0,"text":"夏休み間、ずっと北海道にいました。","label":"incorrect","error_type":"connection","note":"Noun needs の before 間: 夏休みの間."}
+{"id":"L-n4-aida-1-ok","point_id":"n4-aida","prompt":1,"text":"赤ちゃんが寝ている間に、料理をしました。","label":"correct","error_type":null}
+{"id":"L-n4-aida-1-bad","point_id":"n4-aida","prompt":1,"text":"赤ちゃんが寝ている間で、料理をしました。","label":"incorrect","error_type":"particle","note":"Time frame takes に (間に), not で."}
+{"id":"L-n4-aida-2-ok","point_id":"n4-aida","prompt":2,"text":"電車に乗っている間、ずっと音楽を聞いていました。","label":"correct","error_type":null}
+{"id":"L-n4-aida-2-bad","point_id":"n4-aida","prompt":2,"text":"電車に乗っている間に、ずっと音楽を聞いていました。","label":"incorrect","error_type":"unnatural","note":"間に marks one moment, so it clashes with ずっと (the whole time)."}

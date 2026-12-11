@@ -1,0 +1,6 @@
+{"text":"祖父から孫に至るまで、家族全員が集まった。","label":"correct","register":"written","situation":"Describing a big family reunion","model":"claude"}
+{"text":"前菜からデザートに至るまで、どれもおいしかったです。","label":"correct","register":"polite","situation":"Praising every dish at a restaurant dinner","model":"claude"}
+{"text":"家賃から電気代に至るまで、細かく記録している。","label":"correct","register":"written","situation":"Explaining how carefully you track household spending","model":"claude"}
+{"text":"父に至っては、料理を一度もしたことがない。","label":"correct","register":"written","situation":"Complaining that nobody at home cooks, especially father","model":"claude"}
+{"text":"熱が四十度になるに至って、やっと病院へ行った。","label":"correct","register":"written","situation":"Admitting you waited too long to see a doctor","model":"claude"}
+{"text":"会社が倒産するに至っても、社長は謝らなかった。","label":"correct","register":"written","situation":"Criticising a company president who never apologised","model":"claude"}

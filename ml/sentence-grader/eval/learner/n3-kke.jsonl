@@ -1,0 +1,6 @@
+{"id":"L-n3-kke-0-ok","point_id":"n3-kke","prompt":0,"text":"パーティーって何時だっけ？","label":"correct","error_type":null}
+{"id":"L-n3-kke-0-bad","point_id":"n3-kke","prompt":0,"text":"パーティーって何時だっけです？","label":"incorrect","error_type":"register","note":"だっけ is casual and cannot take です."}
+{"id":"L-n3-kke-1-ok","point_id":"n3-kke","prompt":1,"text":"お名前は何でしたっけ？","label":"correct","error_type":null}
+{"id":"L-n3-kke-1-bad","point_id":"n3-kke","prompt":1,"text":"お名前を何でしたっけ？","label":"incorrect","error_type":"particle","note":"Topic お名前 needs は; を is wrong with copula."}
+{"id":"L-n3-kke-2-ok","point_id":"n3-kke","prompt":2,"text":"子どものころ、よく川で遊んだっけ。","label":"correct","error_type":null}
+{"id":"L-n3-kke-2-bad","point_id":"n3-kke","prompt":2,"text":"子どものころ、よく川で遊んだだっけ。","label":"incorrect","error_type":"connection","note":"Past tense た already ends the verb; extra だ is wrong."}

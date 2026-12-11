@@ -1,0 +1,6 @@
+{"text":"知らないってば。","label":"correct","register":"casual","situation":"Insisting to your brother you don't know","model":"claude"}
+{"text":"もう食べたってば！","label":"correct","register":"casual","situation":"Telling your mother again that you already ate","model":"claude"}
+{"text":"早く起きてってば！","label":"correct","register":"casual","situation":"Trying again to wake up your sister","model":"claude"}
+{"text":"一人で行けるってば。","label":"correct","register":"casual","situation":"Insisting to a worried parent you can go alone","model":"claude"}
+{"text":"健太ったら、また遅刻してる。","label":"correct","register":"casual","situation":"Complaining that a friend is late again","model":"claude"}
+{"text":"お母さんったら、また同じ話してる。","label":"correct","register":"casual","situation":"Sighing about your mother repeating a story","model":"claude"}

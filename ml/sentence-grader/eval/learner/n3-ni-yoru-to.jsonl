@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-yoru-to-0-ok","point_id":"n3-ni-yoru-to","prompt":0,"text":"天気予報によると、週末は晴れるそうです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yoru-to-0-bad","point_id":"n3-ni-yoru-to","prompt":0,"text":"天気予報によると、週末は晴れです。","label":"incorrect","error_type":"unnatural","note":"によると needs a reported ending like そうです; plain statement sounds unfinished."}
+{"id":"L-n3-ni-yoru-to-1-ok","point_id":"n3-ni-yoru-to","prompt":1,"text":"友だちの話によると、あの店は安いらしいです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yoru-to-1-bad","point_id":"n3-ni-yoru-to","prompt":1,"text":"友だちの話によると、あの店は安いだらしいです。","label":"incorrect","error_type":"connection","note":"らしい attaches to 安い directly, with no だ."}
+{"id":"L-n3-ni-yoru-to-2-ok","point_id":"n3-ni-yoru-to","prompt":2,"text":"ニュースによると、祭りは中止になったそうです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yoru-to-2-bad","point_id":"n3-ni-yoru-to","prompt":2,"text":"ニュースによると、祭りは中止になったそうでした。","label":"incorrect","error_type":"ungrammatical","note":"Reported そうです has no past form そうでした."}

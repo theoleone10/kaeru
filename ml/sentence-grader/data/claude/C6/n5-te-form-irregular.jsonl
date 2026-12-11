@@ -1,0 +1,6 @@
+{"text":"買い物に行って、パンを買った。","label":"correct","register":"casual","situation":"Telling family what you did this afternoon","model":"claude"}
+{"text":"散歩して、家に帰ります。","label":"correct","register":"polite","situation":"Describing your evening plans","model":"claude"}
+{"text":"友だちが来て、いっしょに遊んだ。","label":"correct","register":"casual","situation":"Telling your mother about your day","model":"claude"}
+{"text":"郵便局に行って、手紙を出しました。","label":"correct","register":"polite","situation":"Reporting an errand to your boss","model":"claude"}
+{"text":"料理して、みんなで食べた。","label":"correct","register":"casual","situation":"Talking about a party at a friend's place","model":"claude"}
+{"text":"明日は早く来てください。","label":"correct","register":"polite","situation":"A teacher asking a student to come early","model":"claude"}

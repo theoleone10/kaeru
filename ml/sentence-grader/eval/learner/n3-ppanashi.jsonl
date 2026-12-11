@@ -1,0 +1,6 @@
+{"id":"L-n3-ppanashi-0-ok","point_id":"n3-ppanashi","prompt":0,"text":"テレビをつけっぱなしで寝た。","label":"correct","error_type":null}
+{"id":"L-n3-ppanashi-0-bad","point_id":"n3-ppanashi","prompt":0,"text":"テレビをつけてっぱなしで寝た。","label":"incorrect","error_type":"connection","note":"っぱなし attaches to the verb stem, not the て-form."}
+{"id":"L-n3-ppanashi-1-ok","point_id":"n3-ppanashi","prompt":1,"text":"ドアを開けっぱなしにしないで。","label":"correct","error_type":null}
+{"id":"L-n3-ppanashi-1-bad","point_id":"n3-ppanashi","prompt":1,"text":"ドアが開けっぱなしにしないで。","label":"incorrect","error_type":"particle","note":"Object of 開ける needs を, not が."}
+{"id":"L-n3-ppanashi-2-ok","point_id":"n3-ppanashi","prompt":2,"text":"今日は一日中、座りっぱなしだった。","label":"correct","error_type":null}
+{"id":"L-n3-ppanashi-2-bad","point_id":"n3-ppanashi","prompt":2,"text":"今日は一日中、座りっぱなしでだった。","label":"incorrect","error_type":"ungrammatical","note":"で cannot be inserted before だった."}

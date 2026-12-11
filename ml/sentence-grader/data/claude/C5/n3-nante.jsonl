@@ -1,0 +1,8 @@
+{"text": "なんて彼はそんな事を言ったの？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Confuses なんて with なんで (why).", "source_text": "そんな事を言うなんて彼はどうかしてるに違いない。", "model": "claude"}
+{"text": "そんな事に言うなんて彼はどうかしてるに違いない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "言う takes を for what is said, not に.", "source_text": "そんな事を言うなんて彼はどうかしてるに違いない。", "model": "claude"}
+{"text": "あなたが女性だなんて知っていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なんて expresses surprise, which clashes with already knowing.", "source_text": "あなたが女性だなんて知らなかった。", "model": "claude"}
+{"text": "この世に怖いものなんてある。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Dismissive なんて here needs a negative like ない.", "source_text": "この世に怖いものなんてない。", "model": "claude"}
+{"text": "この世を怖いものなんてない。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Existence location needs に, not を.", "source_text": "この世に怖いものなんてない。", "model": "claude"}
+{"text": "本研究により、この世に怖いものなんてないことが明らかになった。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Emotional casual なんて doesn't belong in academic writing.", "source_text": "この世に怖いものなんてない。", "model": "claude"}
+{"text": "なんて少しきれいな鳥なんだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Exclamatory なんて clashes with the hedge 少し.", "source_text": "なんてきれいな鳥なんだろう。", "model": "claude"}
+{"text": "なんてきれい鳥なんだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "な-adjective きれい needs な before a noun.", "source_text": "なんてきれいな鳥なんだろう。", "model": "claude"}

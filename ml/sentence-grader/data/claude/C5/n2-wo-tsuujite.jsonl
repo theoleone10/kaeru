@@ -1,0 +1,8 @@
+{"text": "トムとは公園を通じて知り合ったのよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "を通じて needs a go-between, not a meeting place; use 公園で.", "source_text": "トムとは友達を通じて知り合ったのよ。", "model": "claude"}
+{"text": "野球を通して足をけがしてしまいました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "を通して marks a medium of learning, not a cause of injury; use 野球で.", "source_text": "野球を通してたくさんのことを学べます。", "model": "claude"}
+{"text": "貨幣を銀行制度を通じて流通する。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "流通する is intransitive; 貨幣 needs は or が, not を.", "source_text": "貨幣は銀行制度を通じて流通する。", "model": "claude"}
+{"text": "トムを友達を通じて知り合ったのよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "知り合う takes と for the person, not を.", "source_text": "トムとは友達を通じて知り合ったのよ。", "model": "claude"}
+{"text": "野球を通してたくさんのことに学べます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "学ぶ takes the thing learned with を, not に.", "source_text": "野球を通してたくさんのことを学べます。", "model": "claude"}
+{"text": "野球を通してたくさんのことを学べれます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "学べれます doubles the potential; should be 学べます.", "source_text": "野球を通してたくさんのことを学べます。", "model": "claude"}
+{"text": "貨幣は銀行制度を通じて流通しる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "流通しる is a broken form of 流通する.", "source_text": "貨幣は銀行制度を通じて流通する。", "model": "claude"}
+{"text": "先生を通じて大学の先輩を紹介してもらったです。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Plain past もらった plus です; should be もらいました.", "source_text": "先生を通じて大学の先輩を紹介してもらいました。", "model": "claude"}

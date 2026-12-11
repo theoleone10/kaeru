@@ -1,0 +1,6 @@
+{"text": "面接の最中に、緊張して声を出なくなった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 出る takes が, not を.", "source_text": "面接の最中に、緊張して声が出なくなった。", "model": "claude"}
+{"text": "勉強している最中に、弟が部屋を入ってきた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Entering a room takes に, not を.", "source_text": "勉強している最中に、弟が部屋に入ってきた。", "model": "claude"}
+{"text": "勉強している最中に、弟が部屋に入ってくった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past of 来る is きた, not くった.", "source_text": "勉強している最中に、弟が部屋に入ってきた。", "model": "claude"}
+{"text": "その問題は委員会にとって討議されている最中だった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Passive agent needs によって, not にとって.", "source_text": "その問題は委員会によって討議されている最中だった。", "model": "claude"}
+{"text": "会社員の最中に、友達からメールが来ました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "最中 needs an ongoing activity, not a status like 会社員.", "source_text": "仕事の最中に、友達からメールが来ました。", "model": "claude"}
+{"text": "今、お腹がすいている最中なので、後で電話します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "最中 is for activities, not states like being hungry.", "source_text": "いま、しょくじのさいちゅうなので、あとででんわします。", "model": "claude"}

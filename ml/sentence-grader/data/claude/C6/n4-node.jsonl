@@ -1,0 +1,6 @@
+{"text":"風邪をひいたので、今日は休みます。","label":"correct","register":"polite","situation":"Calling in sick to work","model":"claude"}
+{"text":"眠いので、もう寝るね。","label":"correct","register":"casual","situation":"Telling a roommate you're going to bed","model":"claude"}
+{"text":"暑いので、窓を開けた。","label":"correct","register":"casual","situation":"Explaining why the window is open","model":"claude"}
+{"text":"明日はテストなので、早く寝ます。","label":"correct","register":"polite","situation":"Explaining an early night before an exam","model":"claude"}
+{"text":"この図書館は静かなので、よく勉強できる。","label":"correct","register":"casual","situation":"Saying why you like studying at the library","model":"claude"}
+{"text":"お金がないので、新しい服は買いません。","label":"correct","register":"polite","situation":"Explaining why you're skipping clothes shopping","model":"claude"}

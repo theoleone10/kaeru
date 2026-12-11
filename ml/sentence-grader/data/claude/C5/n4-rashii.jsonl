@@ -1,0 +1,6 @@
+{"text": "観光客達はその素晴らしい風景をうっとりしたらしい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "うっとりする takes に, not を.", "source_text": "観光客達はその素晴らしい風景にうっとりした。", "model": "claude"}
+{"text": "観光客達はその素晴らしいな風景にうっとりしたらしい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 素晴らしい takes no な before a noun.", "source_text": "観光客達はその素晴らしい風景にうっとりした。", "model": "claude"}
+{"text": "今聞いてみたら、音が素晴らしいらしいね。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hearsay らしい clashes with having just heard it directly.", "source_text": "音が素晴らしいね。", "model": "claude"}
+{"text": "彼女に素晴らしい字を書くらしい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The writer needs は or が, not に.", "source_text": "彼女は素晴らしい字を書く。", "model": "claude"}
+{"text": "今ここから見ているが、この丘からの眺めはすばらしいらしい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Hearsay らしい clashes with seeing the view directly.", "source_text": "この丘からの眺めはすばらしい。", "model": "claude"}
+{"text": "彼はすばらしいの選手らしいですね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective modifies a noun directly; の is wrong.", "source_text": "彼はすばらしい選手ですね。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"約束は守るものです。","label":"correct","register":"polite","situation":"Telling a child that promises should be kept","model":"claude"}
+{"text":"嘘はつくもんじゃない。","label":"correct","register":"casual","situation":"Telling a younger brother not to lie","model":"claude"}
+{"text":"学生の頃は、よく友達と夜まで話したものだ。","label":"correct","register":"casual","situation":"Remembering long talks with friends as a student","model":"claude"}
+{"text":"子どもは早く大きくなるものですね。","label":"correct","register":"polite","situation":"Chatting with a neighbor about growing kids","model":"claude"}
+{"text":"人の物を勝手に使うものではありません。","label":"correct","register":"polite","situation":"A teacher warning students about borrowing without asking","model":"claude"}
+{"text":"お金はすぐなくなるものだね。","label":"correct","register":"casual","situation":"Complaining to a friend after payday shopping","model":"claude"}

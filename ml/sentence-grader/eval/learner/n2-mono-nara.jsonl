@@ -1,0 +1,6 @@
+{"id":"L-n2-mono-nara-0-ok","point_id":"n2-mono-nara","prompt":0,"text":"できるものなら、仕事を辞めて世界を旅したい。","label":"correct","error_type":null}
+{"id":"L-n2-mono-nara-0-bad","point_id":"n2-mono-nara","prompt":0,"text":"できるものなら、仕事に辞めて世界を旅したい。","label":"incorrect","error_type":"particle","note":"辞める takes を for the thing quit, not に."}
+{"id":"L-n2-mono-nara-1-ok","point_id":"n2-mono-nara","prompt":1,"text":"妹の携帯に触ろうものなら、ひどく怒られる。","label":"correct","error_type":null}
+{"id":"L-n2-mono-nara-1-bad","point_id":"n2-mono-nara","prompt":1,"text":"妹の携帯に触ろうだものなら、ひどく怒られる。","label":"incorrect","error_type":"connection","note":"ものなら attaches to the volitional 触ろう directly; だ cannot be inserted."}
+{"id":"L-n2-mono-nara-2-ok","point_id":"n2-mono-nara","prompt":2,"text":"過去に戻れるものなら、高校生活をやり直したい。","label":"correct","error_type":null}
+{"id":"L-n2-mono-nara-2-bad","point_id":"n2-mono-nara","prompt":2,"text":"過去に戻ったものなら、高校生活をやり直したい。","label":"incorrect","error_type":"connection","note":"ものなら needs the potential or volitional form, not the past form."}

@@ -1,0 +1,6 @@
+{"id":"L-n1-kara-aru-0-ok","point_id":"n1-kara-aru","prompt":0,"text":"漁師は三十キロからある魚を釣り上げた。","label":"correct","error_type":null}
+{"id":"L-n1-kara-aru-0-bad","point_id":"n1-kara-aru","prompt":0,"text":"漁師は三十キロからある魚が釣り上げた。","label":"incorrect","error_type":"particle","note":"Object of 釣り上げる takes を; が is wrong here."}
+{"id":"L-n1-kara-aru-1-ok","point_id":"n1-kara-aru","prompt":1,"text":"有名な画家の絵は一千万円からする。","label":"correct","error_type":null}
+{"id":"L-n1-kara-aru-1-bad","point_id":"n1-kara-aru","prompt":1,"text":"有名な画家の絵は一千万円からある。","label":"incorrect","error_type":"lookalike","note":"Prices take からする; からある is for size, weight or length."}
+{"id":"L-n1-kara-aru-2-ok","point_id":"n1-kara-aru","prompt":2,"text":"お祭りには五万人からの人が来た。","label":"correct","error_type":null}
+{"id":"L-n1-kara-aru-2-bad","point_id":"n1-kara-aru","prompt":2,"text":"お祭りには五万人からある人が来た。","label":"incorrect","error_type":"lookalike","note":"For a crowd, からの is used; からある is for size or weight."}

@@ -1,0 +1,6 @@
+{"text":"傘をお貸しします。","label":"correct","register":"polite","situation":"Offering a customer an umbrella","model":"claude"}
+{"text":"駅までお送りします。","label":"correct","register":"polite","situation":"Offering to take a guest to the station","model":"claude"}
+{"text":"明日またお電話します。","label":"correct","register":"polite","situation":"Promising a client to call again tomorrow","model":"claude"}
+{"text":"先生に旅行の写真をお見せしました。","label":"correct","register":"polite","situation":"Saying you showed the teacher your trip photos","model":"claude"}
+{"text":"使い方をご説明いたします。","label":"correct","register":"polite","situation":"A clerk offering to explain how something works","model":"claude"}
+{"text":"結果は後でお知らせします。","label":"correct","register":"polite","situation":"Telling an applicant you'll share the results later","model":"claude"}

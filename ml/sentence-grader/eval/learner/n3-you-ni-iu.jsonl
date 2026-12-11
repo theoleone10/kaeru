@@ -1,0 +1,6 @@
+{"id":"L-n3-you-ni-iu-0-ok","point_id":"n3-you-ni-iu","prompt":0,"text":"医者に甘い物を食べないように言われました。","label":"correct","error_type":null}
+{"id":"L-n3-you-ni-iu-0-bad","point_id":"n3-you-ni-iu","prompt":0,"text":"医者が甘い物を食べないように言われました。","label":"incorrect","error_type":"particle","note":"The person who gave the instruction needs に in the passive, not が."}
+{"id":"L-n3-you-ni-iu-1-ok","point_id":"n3-you-ni-iu","prompt":1,"text":"部長に電話するように伝えてください。","label":"correct","error_type":null}
+{"id":"L-n3-you-ni-iu-1-bad","point_id":"n3-you-ni-iu","prompt":1,"text":"部長に電話しますように伝えてください。","label":"incorrect","error_type":"connection","note":"ように attaches to plain form, not ます form."}
+{"id":"L-n3-you-ni-iu-2-ok","point_id":"n3-you-ni-iu","prompt":2,"text":"先生は明日辞書を持ってくるように言いました。","label":"correct","error_type":null}
+{"id":"L-n3-you-ni-iu-2-bad","point_id":"n3-you-ni-iu","prompt":2,"text":"先生は明日辞書を持ってくるように言うました。","label":"incorrect","error_type":"ungrammatical","note":"言う has no form 言うました; past polite is 言いました."}

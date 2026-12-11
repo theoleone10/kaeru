@@ -1,0 +1,6 @@
+{"text":"このペン、あげるよ。","label":"correct","register":"casual","situation":"Giving a classmate a spare pen","model":"claude"}
+{"text":"弟にゲームをあげた。","label":"correct","register":"casual","situation":"Telling a friend what you did with an old game","model":"claude"}
+{"text":"毎朝、犬にえさをやる。","label":"correct","register":"casual","situation":"Describing your morning routine","model":"claude"}
+{"text":"母にハンカチをあげました。","label":"correct","register":"polite","situation":"Telling a teacher about a Mother's Day gift","model":"claude"}
+{"text":"友達に旅行のお土産をあげました。","label":"correct","register":"polite","situation":"Talking about souvenirs after a trip","model":"claude"}
+{"text":"山田さんは林さんにチョコレートをあげました。","label":"correct","register":"polite","situation":"Describing a Valentine's Day gift between classmates","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"妹はお菓子ばかり食べる。","label":"correct","register":"casual","situation":"Complaining about your sister's eating habits","model":"claude"}
+{"text":"最近、仕事ばかりです。","label":"correct","register":"polite","situation":"Telling a neighbour you have no free time","model":"claude"}
+{"text":"父は休みの日、寝てばかりいる。","label":"correct","register":"casual","situation":"Describing your dad on weekends","model":"claude"}
+{"text":"彼はいつも文句ばかり言っています。","label":"correct","register":"polite","situation":"Talking about a difficult coworker","model":"claude"}
+{"text":"夏休みはテレビばかり見ていました。","label":"correct","register":"polite","situation":"Admitting how you spent summer vacation","model":"claude"}
+{"text":"スマホばかり見ないで、早く寝なさい。","label":"correct","register":"casual","situation":"Parent scolding a child at night","model":"claude"}

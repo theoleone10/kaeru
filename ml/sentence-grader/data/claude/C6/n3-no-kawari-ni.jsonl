@@ -1,0 +1,6 @@
+{"text":"兄の代わりに来ました。","label":"correct","register":"polite","situation":"Picking up a package for your brother","model":"claude"}
+{"text":"バスの代わりに歩いた。","label":"correct","register":"casual","situation":"Telling a friend how you got home","model":"claude"}
+{"text":"パンの代わりにご飯を食べた。","label":"correct","register":"casual","situation":"Talking about this morning's breakfast","model":"claude"}
+{"text":"ゲームを貸す代わりに、宿題を手伝ってね。","label":"correct","register":"casual","situation":"Making a deal with a classmate","model":"claude"}
+{"text":"今日休む代わりに、土曜日に働きます。","label":"correct","register":"polite","situation":"Asking a manager for a day off","model":"claude"}
+{"text":"先生の代わりに、私がプリントを配りました。","label":"correct","register":"polite","situation":"Reporting to the teacher after class","model":"claude"}

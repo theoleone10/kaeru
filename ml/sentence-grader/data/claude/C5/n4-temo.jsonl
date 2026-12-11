@@ -1,0 +1,4 @@
+{"text": "どうしてもいい考えが浮かんだんだよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "どうしても here needs a negative; an idea arriving contradicts it.", "source_text": "どうしてもいい考えが浮かばないんだよ。", "model": "claude"}
+{"text": "どうしてもいい考えを浮かばないんだよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を with intransitive 浮かぶ; should be が.", "source_text": "どうしてもいい考えが浮かばないんだよ。", "model": "claude"}
+{"text": "どうしてもフランス語を勉強したくんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "したくんだ is wrong; should be したいんだ.", "source_text": "どうしてもフランス語を勉強したいんだ。", "model": "claude"}
+{"text": "いかなる状況でも部屋に離れてはならない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "離れる takes を for the place left, not に.", "source_text": "いかなる状況でも部屋を離れてはならない。", "model": "claude"}

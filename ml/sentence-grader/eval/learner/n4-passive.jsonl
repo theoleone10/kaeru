@@ -1,0 +1,6 @@
+{"id":"L-n4-passive-0-ok","point_id":"n4-passive","prompt":0,"text":"私は先生に名前を呼ばれました。","label":"correct","error_type":null}
+{"id":"L-n4-passive-0-bad","point_id":"n4-passive","prompt":0,"text":"私は先生が名前を呼ばれました。","label":"incorrect","error_type":"particle","note":"The doer in a passive takes に, not が."}
+{"id":"L-n4-passive-1-ok","point_id":"n4-passive","prompt":1,"text":"電車で隣の人に足を踏まれました。","label":"correct","error_type":null}
+{"id":"L-n4-passive-1-bad","point_id":"n4-passive","prompt":1,"text":"電車で隣の人に足を踏まられました。","label":"incorrect","error_type":"ungrammatical","note":"Passive of 踏む is 踏まれる, not 踏まられる."}
+{"id":"L-n4-passive-2-ok","point_id":"n4-passive","prompt":2,"text":"帰り道で雨に降られました。","label":"correct","error_type":null}
+{"id":"L-n4-passive-2-bad","point_id":"n4-passive","prompt":2,"text":"帰り道で雨が降られました。","label":"incorrect","error_type":"particle","note":"The affected person's passive 雨に降られる needs に, not が."}

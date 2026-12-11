@@ -1,0 +1,6 @@
+{"id":"L-n5-de-place-0-ok","point_id":"n5-de-place","prompt":0,"text":"学校で日本語を勉強します。","label":"correct","error_type":null}
+{"id":"L-n5-de-place-0-bad","point_id":"n5-de-place","prompt":0,"text":"学校で日本語が勉強します。","label":"incorrect","error_type":"particle","note":"勉強する takes an object with を, not が."}
+{"id":"L-n5-de-place-1-ok","point_id":"n5-de-place","prompt":1,"text":"食堂でお昼ご飯を食べます。","label":"correct","error_type":null}
+{"id":"L-n5-de-place-1-bad","point_id":"n5-de-place","prompt":1,"text":"食堂でお昼ご飯を食べんます。","label":"incorrect","error_type":"ungrammatical","note":"Broken conjugation; 食べます is correct."}
+{"id":"L-n5-de-place-2-ok","point_id":"n5-de-place","prompt":2,"text":"パン屋でパンを買います。","label":"correct","error_type":null}
+{"id":"L-n5-de-place-2-bad","point_id":"n5-de-place","prompt":2,"text":"パン屋でパンを買いますだ。","label":"incorrect","error_type":"register","note":"Plain だ cannot follow polite ます."}

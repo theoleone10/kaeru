@@ -1,0 +1,6 @@
+{"text":"古いながらも、きれいな家だ。","label":"correct","register":"written","situation":"Describing an old but tidy house","model":"claude"}
+{"text":"彼は若いながら、しっかりしている。","label":"correct","register":"written","situation":"Praising a young new employee","model":"claude"}
+{"text":"体に悪いと知りながら、つい食べてしまう。","label":"correct","register":"written","situation":"Admitting you eat junk food despite knowing better","model":"claude"}
+{"text":"近くに住んでいながら、一度も会ったことがない。","label":"correct","register":"written","situation":"Saying you've never met a neighbour living nearby","model":"claude"}
+{"text":"残念ながら、花火大会は中止です。","label":"correct","register":"polite","situation":"Announcing the fireworks festival is cancelled","model":"claude"}
+{"text":"安いながらも、おいしい店だ。","label":"correct","register":"written","situation":"Recommending a cheap but tasty restaurant","model":"claude"}

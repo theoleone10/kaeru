@@ -1,0 +1,6 @@
+{"id":"L-n3-koto-da-0-ok","point_id":"n3-koto-da","prompt":0,"text":"日本語を上手にしたいなら、本をたくさん読むことだ。","label":"correct","error_type":null}
+{"id":"L-n3-koto-da-0-bad","point_id":"n3-koto-da","prompt":0,"text":"日本語を上手にしたいなら、本をたくさん読むのことだ。","label":"incorrect","error_type":"connection","note":"Verb plus ことだ attaches directly; のことだ is wrong."}
+{"id":"L-n3-koto-da-1-ok","point_id":"n3-koto-da","prompt":1,"text":"よく眠れないなら、寝る前にスマホを見ないことだ。","label":"correct","error_type":null}
+{"id":"L-n3-koto-da-1-bad","point_id":"n3-koto-da","prompt":1,"text":"よく眠れないなら、寝る前にスマホに見ないことだ。","label":"incorrect","error_type":"particle","note":"Object of 見る needs を, not に."}
+{"id":"L-n3-koto-da-2-ok","point_id":"n3-koto-da","prompt":2,"text":"衝動買いをしたくないなら、お店に行かないことだ。","label":"correct","error_type":null}
+{"id":"L-n3-koto-da-2-bad","point_id":"n3-koto-da","prompt":2,"text":"衝動買いをしたくないなら、お店に行かないことだです。","label":"incorrect","error_type":"connection","note":"Stacked endings: ことだ cannot be followed by です."}

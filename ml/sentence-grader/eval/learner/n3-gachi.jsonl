@@ -1,0 +1,6 @@
+{"id":"L-n3-gachi-0-ok","point_id":"n3-gachi","prompt":0,"text":"週末は、つい夜更かししがちだ。","label":"correct","error_type":null}
+{"id":"L-n3-gachi-0-bad","point_id":"n3-gachi","prompt":0,"text":"週末は、つい夜更かしするがちだ。","label":"incorrect","error_type":"connection","note":"がち attaches to the verb stem, not the dictionary form."}
+{"id":"L-n3-gachi-1-ok","point_id":"n3-gachi","prompt":1,"text":"忙しいと、物を忘れがちだ。","label":"correct","error_type":null}
+{"id":"L-n3-gachi-1-bad","point_id":"n3-gachi","prompt":1,"text":"忙しいと、物に忘れがちだ。","label":"incorrect","error_type":"particle","note":"Object of 忘れる needs を, not に."}
+{"id":"L-n3-gachi-2-ok","point_id":"n3-gachi","prompt":2,"text":"今週は曇りがちだ。","label":"correct","error_type":null}
+{"id":"L-n3-gachi-2-bad","point_id":"n3-gachi","prompt":2,"text":"今週は曇りがちだったです。","label":"incorrect","error_type":"ungrammatical","note":"Plain だった cannot be followed by です."}

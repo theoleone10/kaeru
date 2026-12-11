@@ -1,0 +1,6 @@
+{"text":"肉が嫌いなわけじゃない。","label":"correct","register":"casual","situation":"Explaining to a friend why you ordered fish","model":"claude"}
+{"text":"全部わかったわけじゃない。","label":"correct","register":"casual","situation":"Admitting you only partly understood a lesson","model":"claude"}
+{"text":"毎日暇なわけではありません。","label":"correct","register":"polite","situation":"Correcting a coworker who thinks you're always free","model":"claude"}
+{"text":"怒っているわけではないんです。","label":"correct","register":"polite","situation":"Reassuring a colleague after a short reply","model":"claude"}
+{"text":"お金がないわけじゃないけど、買わない。","label":"correct","register":"casual","situation":"Explaining why you're skipping an expensive phone","model":"claude"}
+{"text":"料理が下手なわけではありませんが、時間がありません。","label":"correct","register":"polite","situation":"Explaining why you often eat out","model":"claude"}

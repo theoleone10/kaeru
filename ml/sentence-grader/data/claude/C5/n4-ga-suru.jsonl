@@ -1,0 +1,6 @@
+{"text": "それは甘いな味がした。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective 甘い modifies a noun directly, without な.", "source_text": "それは甘い味がした。", "model": "claude"}
+{"text": "このスープはニンニクが味がする。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Source of the taste needs の: ニンニクの味, not ニンニクが.", "source_text": "このスープはニンニクの味がする。", "model": "claude"}
+{"text": "この薬はひどい色がする。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がする is for smell, taste, sound or feeling, not color.", "source_text": "この薬はひどい味がする。", "model": "claude"}
+{"text": "この薬はひどいの味がする。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective ひどい modifies 味 directly, without の.", "source_text": "この薬はひどい味がする。", "model": "claude"}
+{"text": "部屋の中はきれいな景色がしていた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がする can't describe a visual sight like 景色.", "source_text": "部屋の中は良い香りがしていた。", "model": "claude"}
+{"text": "このスープはニンニクの味がするです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Plain verb する can't take です; should be 味がします.", "source_text": "このスープはニンニクの味がする。", "model": "claude"}

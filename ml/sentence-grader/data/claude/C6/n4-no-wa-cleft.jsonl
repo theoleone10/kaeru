@@ -1,0 +1,6 @@
+{"text":"窓を開けたのは弟だよ。","label":"correct","register":"casual","situation":"Telling mom who opened the window","model":"claude"}
+{"text":"彼に会ったのは先週です。","label":"correct","register":"polite","situation":"Answering when you last saw a coworker","model":"claude"}
+{"text":"私が行きたいのは京都です。","label":"correct","register":"polite","situation":"Choosing a destination for a school trip","model":"claude"}
+{"text":"昨日休んだのは熱があったからです。","label":"correct","register":"polite","situation":"Explaining your absence to a teacher","model":"claude"}
+{"text":"旅行で一番楽しかったのは温泉です。","label":"correct","register":"polite","situation":"Talking about your trip highlights","model":"claude"}
+{"text":"必要なのはお金じゃなくて時間だ。","label":"correct","register":"casual","situation":"Telling a friend what you really lack","model":"claude"}

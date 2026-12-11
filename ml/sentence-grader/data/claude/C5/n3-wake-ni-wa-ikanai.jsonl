@@ -1,0 +1,8 @@
+{"text": "大切な会議ではないので、休むわけにはいきません。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "An unimportant meeting gives no reason one cannot skip it.", "source_text": "大切な会議なので、休むわけにはいきません。", "model": "claude"}
+{"text": "大切な会議なので、会社に休むわけにはいきません。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Taking time off work is 会社を休む, not に.", "source_text": "大切な会議なので、休むわけにはいきません。", "model": "claude"}
+{"text": "大切な会議の日に、雨が降るわけにはいきません。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Rain is not volitional; needs わけがない or はずがない.", "source_text": "大切な会議なので、休むわけにはいきません。", "model": "claude"}
+{"text": "公平に言うば彼女の文才を認めないわけにいかない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Conditional of 言う is 言えば, not 言うば.", "source_text": "公平に言えば彼女の文才を認めないわけにいかない。", "model": "claude"}
+{"text": "公平に言えば彼女の文才に認めないわけにいかない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "認める takes を for its object, not に.", "source_text": "公平に言えば彼女の文才を認めないわけにいかない。", "model": "claude"}
+{"text": "要らないゴミだから、本当に捨てるわけにはいかないよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Useless trash gives no reason one cannot throw it away.", "source_text": "本当に捨てるわけにはいかないよ。", "model": "claude"}
+{"text": "彼は私がそこへ行くのが許すわけにはいかなかった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Object of 許す needs を, not が.", "source_text": "彼は私がそこへ行くのを許すわけにはいかなかった。", "model": "claude"}
+{"text": "あなた様にそんなこと、させるわけにはいかねえよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific あなた様 clashes with rough いかねえ.", "source_text": "お前にそんなこと、させるわけにはいかないよ。", "model": "claude"}

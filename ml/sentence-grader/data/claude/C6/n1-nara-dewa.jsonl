@@ -1,0 +1,6 @@
+{"text":"北海道ならではの味ですね。","label":"correct","register":"polite","situation":"Praising local food while travelling in Hokkaido","model":"claude"}
+{"text":"プロならではの技です。","label":"correct","register":"polite","situation":"Admiring a professional chef's knife skills","model":"claude"}
+{"text":"母ならではの優しさだ。","label":"correct","register":"written","situation":"Writing about mother's kindness in a diary","model":"claude"}
+{"text":"旅行の楽しみは、その土地ならではの料理です。","label":"correct","register":"polite","situation":"Explaining what you enjoy most about travelling","model":"claude"}
+{"text":"手紙には手紙ならではの良さがある。","label":"correct","register":"written","situation":"Writing an essay about handwritten letters","model":"claude"}
+{"text":"地元の人ならではの情報を教えてもらいました。","label":"correct","register":"polite","situation":"Telling a coworker a local gave you travel tips","model":"claude"}

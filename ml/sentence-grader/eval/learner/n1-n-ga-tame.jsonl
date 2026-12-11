@@ -1,0 +1,6 @@
+{"id":"L-n1-n-ga-tame-0-ok","point_id":"n1-n-ga-tame","prompt":0,"text":"金メダルを取らんがため、選手は昼も夜も練習した。","label":"correct","error_type":null}
+{"id":"L-n1-n-ga-tame-0-bad","point_id":"n1-n-ga-tame","prompt":0,"text":"金メダルを取るんがため、選手は昼も夜も練習した。","label":"incorrect","error_type":"connection","note":"んがため attaches to the ない-stem 取ら, not the dictionary form."}
+{"id":"L-n1-n-ga-tame-1-ok","point_id":"n1-n-ga-tame","prompt":1,"text":"理論を証明せんがため、彼女はすべてを賭けた。","label":"correct","error_type":null}
+{"id":"L-n1-n-ga-tame-1-bad","point_id":"n1-n-ga-tame","prompt":1,"text":"理論を証明しんがため、彼女はすべてを賭けた。","label":"incorrect","error_type":"connection","note":"する becomes せんがため, not しんがため."}
+{"id":"L-n1-n-ga-tame-2-ok","point_id":"n1-n-ga-tame","prompt":2,"text":"家族を養わんがため、彼は三つの仕事を掛け持ちした。","label":"correct","error_type":null}
+{"id":"L-n1-n-ga-tame-2-bad","point_id":"n1-n-ga-tame","prompt":2,"text":"家族に養わんがため、彼は三つの仕事を掛け持ちした。","label":"incorrect","error_type":"particle","note":"Object of 養う is marked with を, not に."}

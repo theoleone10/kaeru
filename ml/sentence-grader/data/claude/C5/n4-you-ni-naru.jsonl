@@ -1,0 +1,6 @@
+{"text": "昨日、図書館に行かなくなった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "なくなる marks a gradual change, not one day's event.", "source_text": "最近めっきり図書館に行かなくなった。", "model": "claude"}
+{"text": "最近めっきり図書館を行かなくなった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Destination of 行く takes に, not を.", "source_text": "最近めっきり図書館に行かなくなった。", "model": "claude"}
+{"text": "今年になってやっとこれらの記録がみんなに利用するようになった。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Becoming available needs potential 利用できる, not plain 利用する.", "source_text": "今年になってやっとこれらの記録がみんなに利用できるようになった。", "model": "claude"}
+{"text": "彼女は赤ん坊を出来てからはあまり外出しなくなった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "出来る takes が, not を.", "source_text": "彼女は赤ん坊が出来てからはあまり外出しなくなった。", "model": "claude"}
+{"text": "赤ん坊のために、あまり外出しないようになってください。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Requests for effort need ようにしてください, not ようになって.", "source_text": "彼女は赤ん坊が出来てからはあまり外出しなくなった。", "model": "claude"}
+{"text": "満腹ゲージのドラムスティックが3本以下になったとダッシュできなくなります。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Conditional と follows dictionary form なる, not past なった.", "source_text": "満腹ゲージのドラムスティックが3本以下になるとダッシュできなくなります。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"彼にしては早いね。","label":"correct","register":"casual","situation":"A usually late friend arrives early","model":"claude"}
+{"text":"プロにしては下手だね。","label":"correct","register":"casual","situation":"Watching a professional player miss easy shots","model":"claude"}
+{"text":"この値段にしては、いい部屋ですね。","label":"correct","register":"polite","situation":"Checking into a cheap hotel","model":"claude"}
+{"text":"雨の日にしては、お客さんが多いですね。","label":"correct","register":"polite","situation":"A shop worker talking to the manager","model":"claude"}
+{"text":"子どもが描いたにしては、上手な絵だ。","label":"correct","register":"casual","situation":"Looking at drawings at a school event","model":"claude"}
+{"text":"日曜日にしては、公園が静かですね。","label":"correct","register":"polite","situation":"Walking in the park on a weekend","model":"claude"}

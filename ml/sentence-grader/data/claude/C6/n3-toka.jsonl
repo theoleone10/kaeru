@@ -1,0 +1,6 @@
+{"text":"お茶とか飲む？","label":"correct","register":"casual","situation":"Offering a friend a drink at home","model":"claude"}
+{"text":"果物とか買ってきて。","label":"correct","register":"casual","situation":"Asking a family member to pick up some fruit","model":"claude"}
+{"text":"週末は掃除とか洗濯とかしてる。","label":"correct","register":"casual","situation":"Telling a friend what you do on weekends","model":"claude"}
+{"text":"夏休みは海とか山とかに行きたいな。","label":"correct","register":"casual","situation":"Talking about summer vacation plans","model":"claude"}
+{"text":"雨の日は本を読むとか、ゲームをするとかしてる。","label":"correct","register":"casual","situation":"Saying what you do on rainy days","model":"claude"}
+{"text":"山田さん、来月結婚するとか。","label":"correct","register":"casual","situation":"Passing on gossip about a coworker","model":"claude"}

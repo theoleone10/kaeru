@@ -1,0 +1,6 @@
+{"text":"この地図は見づらい。","label":"correct","register":"casual","situation":"Complaining about a tourist map","model":"claude"}
+{"text":"先生には聞きづらいです。","label":"correct","register":"polite","situation":"Telling a senior student you're shy to ask","model":"claude"}
+{"text":"人が多くて話しづらいね。","label":"correct","register":"casual","situation":"Chatting with a friend in a crowded cafe","model":"claude"}
+{"text":"歯が痛くて食べづらいです。","label":"correct","register":"polite","situation":"Explaining to a host why you're eating slowly","model":"claude"}
+{"text":"友達にお金を貸してとは言いづらい。","label":"correct","register":"casual","situation":"Telling your sibling you can't ask a friend for money","model":"claude"}
+{"text":"この椅子は座りづらい。","label":"correct","register":"casual","situation":"Complaining about a chair at a cafe","model":"claude"}

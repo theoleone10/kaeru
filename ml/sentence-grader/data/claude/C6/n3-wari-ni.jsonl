@@ -1,0 +1,6 @@
+{"text":"安いわりにおいしい。","label":"correct","register":"casual","situation":"Praising a cheap lunch spot to a friend","model":"claude"}
+{"text":"初めてのわりに上手ですね。","label":"correct","register":"polite","situation":"Complimenting someone trying tennis for the first time","model":"claude"}
+{"text":"有名なわりに客が少ない。","label":"correct","register":"casual","situation":"Noticing a famous temple is quiet today","model":"claude"}
+{"text":"このかばんは小さいわりに重い。","label":"correct","register":"casual","situation":"Picking up a friend's bag","model":"claude"}
+{"text":"弟はよく食べるわりにやせている。","label":"correct","register":"casual","situation":"Talking about your younger brother's appetite","model":"claude"}
+{"text":"この部屋は駅から近いわりに静かです。","label":"correct","register":"polite","situation":"Telling a real estate agent you like an apartment","model":"claude"}

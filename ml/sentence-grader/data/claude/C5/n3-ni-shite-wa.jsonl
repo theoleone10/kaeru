@@ -1,0 +1,4 @@
+{"text": "十月にしては暑いだね。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective cannot take だ; should be 暑いね.", "source_text": "十月にしては暑いですね。", "model": "claude"}
+{"text": "十月にしては暑いでしたね。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Past of 暑いです is 暑かったです, not 暑いでした.", "source_text": "十月にしては暑いですね。", "model": "claude"}
+{"text": "7月にしては今日は暑い。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A hot July day matches expectations; にしては needs a contrast.", "source_text": "7月にしては今日はすずしい。", "model": "claude"}
+{"text": "7月にしては今日をすずしい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を with adjective すずしい; should be は.", "source_text": "7月にしては今日はすずしい。", "model": "claude"}

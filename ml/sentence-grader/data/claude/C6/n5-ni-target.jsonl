@@ -1,0 +1,6 @@
+{"text":"姉にメールを書きました。","label":"correct","register":"polite","situation":"Saying you wrote an email to your older sister","model":"claude"}
+{"text":"友だちに傘を貸した。","label":"correct","register":"casual","situation":"Telling a classmate you lent your umbrella to a friend","model":"claude"}
+{"text":"店の人に道を聞きました。","label":"correct","register":"polite","situation":"Explaining how you found the way when lost","model":"claude"}
+{"text":"明日、田中さんに会います。","label":"correct","register":"polite","situation":"Telling your boss about tomorrow's meeting with a client","model":"claude"}
+{"text":"あとで母に電話するね。","label":"correct","register":"casual","situation":"Telling your partner you'll call your mother later","model":"claude"}
+{"text":"妹にお菓子をあげた。","label":"correct","register":"casual","situation":"Saying you gave your little sister some sweets","model":"claude"}

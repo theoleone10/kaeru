@@ -1,0 +1,8 @@
+{"text": "雨を止んだとたんに地面がこおり始めた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "止む is intransitive; needs 雨が.", "source_text": "雨が止んだとたんに地面がこおり始めた。", "model": "claude"}
+{"text": "雨が止んだとたんに、散歩に行こう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とたん cannot introduce a planned volitional action.", "source_text": "雨が止んだとたんに地面がこおり始めた。", "model": "claude"}
+{"text": "彼女がお風呂を入ったとたんに郵便屋さんが小包みをもってドアをノックした。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "入る takes に: お風呂に入る.", "source_text": "彼女がお風呂に入ったとたんに郵便屋さんが小包みをもってドアをノックした。", "model": "claude"}
+{"text": "空港に着いたとたん、彼に電話するつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "とたん cannot introduce one's own intended action.", "source_text": "空港に着いたとたん、「帰ってこられてうれしい」と彼は言った。", "model": "claude"}
+{"text": "彼女は私に見たとたんに笑い出しました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "見る takes を for its object: 私を見た.", "source_text": "彼女は私を見たとたんに笑い出しました。", "model": "claude"}
+{"text": "彼女は私を見たとたんに笑い出すました。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ます attaches to stem: 笑い出しました.", "source_text": "彼女は私を見たとたんに笑い出しました。", "model": "claude"}
+{"text": "彼が帰宅した途端に、手を洗いなさい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "途端 cannot be followed by a command.", "source_text": "彼が帰宅した途端に雨が降った。", "model": "claude"}
+{"text": "彼が帰宅した途端に雨が降りた。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past of 降る is 降った, not 降りた.", "source_text": "彼が帰宅した途端に雨が降った。", "model": "claude"}

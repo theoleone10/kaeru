@@ -1,0 +1,8 @@
+{"text": "私達は時間を大切にしがちだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がち marks undesirable tendencies, not a good habit like valuing time.", "source_text": "私達は時間を浪費しがちだ。", "model": "claude"}
+{"text": "私達は時間に浪費しがちだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "浪費する takes its object with を, not に.", "source_text": "私達は時間を浪費しがちだ。", "model": "claude"}
+{"text": "今日は風邪がちで、頭がちょっと痛い。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "A slight cold right now is 風邪気味, not がち.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "枕が合わないくて、頭が痛くなりがちだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "合わないくて is invalid; the て-form is 合わなくて.", "source_text": "枕が合わなくて頭がちょっと痛い。", "model": "claude"}
+{"text": "私の手荷物はいつもちゃんと届きがちだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がち is for undesirable tendencies, not arriving safely.", "source_text": "私の手荷物がちゃんと届くのかどうかが知りたい。", "model": "claude"}
+{"text": "あいつ、最近英語が上手くなりがちだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "がち can't describe a positive change like improving at English.", "source_text": "あいつ、英語がちょっと上手くなってた。", "model": "claude"}
+{"text": "あいつ、最近授業に休みがちだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "休む takes the class with を: 授業を休みがち.", "source_text": "あいつ、英語がちょっと上手くなってた。", "model": "claude"}
+{"text": "この電車は朝いつも時間どおりに着きがちだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Arriving on time is positive; がち needs an undesirable tendency.", "source_text": "電車が通り過ぎる時、運転士の姿がちらりとトムの目に入った。", "model": "claude"}

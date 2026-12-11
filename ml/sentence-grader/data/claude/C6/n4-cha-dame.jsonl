@@ -1,0 +1,6 @@
+{"text":"ここで写真を撮っちゃだめ。","label":"correct","register":"casual","situation":"Telling a friend photos aren't allowed here","model":"claude"}
+{"text":"廊下を走っちゃだめだよ。","label":"correct","register":"casual","situation":"Warning a child not to run in the hallway","model":"claude"}
+{"text":"そのボタンを押しちゃだめ。","label":"correct","register":"casual","situation":"Stopping a sibling from pressing a button","model":"claude"}
+{"text":"夜遅くまでゲームしちゃいけないよ。","label":"correct","register":"casual","situation":"Telling a kid not to play games late","model":"claude"}
+{"text":"教室でガムをかんじゃいけません。","label":"correct","register":"polite","situation":"A teacher reminding students not to chew gum","model":"claude"}
+{"text":"まだ開けちゃだめ！","label":"correct","register":"casual","situation":"Telling someone not to open a present yet","model":"claude"}

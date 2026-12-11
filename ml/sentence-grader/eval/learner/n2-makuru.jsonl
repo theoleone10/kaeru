@@ -1,0 +1,6 @@
+{"id":"L-n2-makuru-0-ok","point_id":"n2-makuru","prompt":0,"text":"旅行でたくさん食べまくった。","label":"correct","error_type":null}
+{"id":"L-n2-makuru-0-bad","point_id":"n2-makuru","prompt":0,"text":"旅行でたくさん食べるまくった。","label":"incorrect","error_type":"connection","note":"まくる attaches to the verb stem 食べ, not 食べる."}
+{"id":"L-n2-makuru-1-ok","point_id":"n2-makuru","prompt":1,"text":"週末はずっとゲームしまくった。","label":"correct","error_type":null}
+{"id":"L-n2-makuru-1-bad","point_id":"n2-makuru","prompt":1,"text":"週末はずっとゲームしまくっただ。","label":"incorrect","error_type":"ungrammatical","note":"Past た cannot be followed by だ."}
+{"id":"L-n2-makuru-2-ok","point_id":"n2-makuru","prompt":2,"text":"祭りで踊りまくった。","label":"correct","error_type":null}
+{"id":"L-n2-makuru-2-bad","point_id":"n2-makuru","prompt":2,"text":"祭りが踊りまくった。","label":"incorrect","error_type":"particle","note":"Place of an action takes で, not が."}

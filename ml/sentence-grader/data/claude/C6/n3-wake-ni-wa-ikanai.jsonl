@@ -1,0 +1,6 @@
+{"text":"負けるわけにはいかない。","label":"correct","register":"casual","situation":"Psyching yourself up before a final match","model":"claude"}
+{"text":"友達を置いて帰るわけにはいかない。","label":"correct","register":"casual","situation":"Staying with a friend who missed the last train","model":"claude"}
+{"text":"仕事中にお酒を飲むわけにはいきません。","label":"correct","register":"polite","situation":"Declining a drink offered during work","model":"claude"}
+{"text":"お客さんを待たせるわけにはいきません。","label":"correct","register":"polite","situation":"Hurrying to the shop counter at work","model":"claude"}
+{"text":"借りたお金を返さないわけにはいかない。","label":"correct","register":"casual","situation":"Saying you must repay money to your brother","model":"claude"}
+{"text":"今日は店長がいないから、早く帰るわけにはいかない。","label":"correct","register":"casual","situation":"Telling a friend you can't leave work early","model":"claude"}

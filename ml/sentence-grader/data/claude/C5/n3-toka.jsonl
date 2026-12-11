@@ -1,0 +1,7 @@
+{"text": "マジで、パソコンをトムにあげようとか思っていらっしゃいますか？", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Slang マジで and とか clash with honorific いらっしゃいます.", "source_text": "マジで、パソコンをトムにあげようとか思ってる？", "model": "claude"}
+{"text": "マジで、パソコンにトムをあげようとか思ってる？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Swapped に and を: gives Tom to the computer.", "source_text": "マジで、パソコンをトムにあげようとか思ってる？", "model": "claude"}
+{"text": "なんとか平均点に超えてひと安心。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "超える takes を, not に.", "source_text": "なんとか平均点を超えてひと安心。", "model": "claude"}
+{"text": "ちょっと辛いことをあったくらいで死にたいとか言うなよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ある takes が, not を.", "source_text": "ちょっと辛いことがあったくらいで死にたいとか言うなよ。", "model": "claude"}
+{"text": "ちょっと辛いのことがあったくらいで死にたいとか言うなよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective modifies nouns directly: 辛いこと.", "source_text": "ちょっと辛いことがあったくらいで死にたいとか言うなよ。", "model": "claude"}
+{"text": "プロが教えるここだけの話とか言うけど、普通にネットにございました。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Casual とか言うけど and 普通に clash with humble ございました.", "source_text": "プロが教えるここだけの話とか言うけど、普通にネットにあった。", "model": "claude"}
+{"text": "プロが教えるここだけの話とか言うので、普通にネットにあった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "ので gives a cause; the claim and reality contrast, needing けど.", "source_text": "プロが教えるここだけの話とか言うけど、普通にネットにあった。", "model": "claude"}

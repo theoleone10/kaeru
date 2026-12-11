@@ -1,0 +1,6 @@
+{"text":"昨日に比べて暖かいね。","label":"correct","register":"casual","situation":"Commenting on the weather to a friend","model":"claude"}
+{"text":"先週に比べて忙しい。","label":"correct","register":"casual","situation":"Complaining about work this week","model":"claude"}
+{"text":"昔に比べると、物価が高くなりました。","label":"correct","register":"polite","situation":"Talking with an older neighbor about prices","model":"claude"}
+{"text":"父に比べて、母はよく話します。","label":"correct","register":"polite","situation":"Describing your parents to a host family","model":"claude"}
+{"text":"電車に比べて、バスは時間がかかる。","label":"correct","register":"casual","situation":"Choosing how to get to the city","model":"claude"}
+{"text":"前の部屋に比べると、ここは広いですね。","label":"correct","register":"polite","situation":"Viewing a new apartment","model":"claude"}

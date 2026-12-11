@@ -1,0 +1,6 @@
+{"text":"君らしくないね。","label":"correct","register":"casual","situation":"A friend makes an unusual careless mistake","model":"claude"}
+{"text":"子どもらしい絵だね。","label":"correct","register":"casual","situation":"Looking at a nephew's drawing","model":"claude"}
+{"text":"秋らしい色の服ですね。","label":"correct","register":"polite","situation":"Complimenting a coworker's outfit","model":"claude"}
+{"text":"日本らしいお土産を探しています。","label":"correct","register":"polite","situation":"Asking a shop clerk for souvenir ideas","model":"claude"}
+{"text":"自分らしさを大切にしたい。","label":"correct","register":"casual","situation":"Talking with a friend about the future","model":"claude"}
+{"text":"田中さんらしい答えですね。","label":"correct","register":"polite","situation":"Reacting to a colleague's typical honest answer","model":"claude"}

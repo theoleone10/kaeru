@@ -1,0 +1,6 @@
+{"text":"明日は晴れてほしいな。","label":"correct","register":"casual","situation":"Hoping for good weather before a picnic","model":"claude"}
+{"text":"父にたばこをやめてほしいです。","label":"correct","register":"polite","situation":"Talking about your father's health","model":"claude"}
+{"text":"友だちに引っ越しを手伝ってほしいです。","label":"correct","register":"polite","situation":"Planning a move","model":"claude"}
+{"text":"この本を読んでほしい。","label":"correct","register":"casual","situation":"Recommending a favourite book","model":"claude"}
+{"text":"夫にもっと早く帰ってきてほしいです。","label":"correct","register":"polite","situation":"Wishing your husband came home earlier","model":"claude"}
+{"text":"もう少しゆっくり話してほしい。","label":"correct","register":"casual","situation":"Asking a fast-talking friend to slow down","model":"claude"}

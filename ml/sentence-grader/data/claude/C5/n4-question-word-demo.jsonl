@@ -1,0 +1,8 @@
+{"text": "いつでも事務所をいらしてください。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Destination of いらっしゃる takes に, not を.", "source_text": "いつでも事務所にいらしてください。", "model": "claude"}
+{"text": "いつでも事務所にいらしてくれよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific いらして clashes with blunt くれよ.", "source_text": "いつでも事務所にいらしてください。", "model": "claude"}
+{"text": "いつでも事務所にいらっしゃりてください。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "いらっしゃりて is invalid; the て-form is いらっしゃって.", "source_text": "いつでも事務所にいらしてください。", "model": "claude"}
+{"text": "いつでも明日の三時に事務所にいらしてください。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "いつでも 'any time' contradicts a fixed time like tomorrow at three.", "source_text": "いつでも事務所にいらしてください。", "model": "claude"}
+{"text": "今日は事務所に誰でも来なかった。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "'Nobody came' needs 誰も with a negative, not 誰でも.", "source_text": "いつでも事務所にいらしてください。", "model": "claude"}
+{"text": "今朝は忙しくて、何でも食べなかった。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "'Ate nothing' needs 何も with a negative, not 何でも.", "source_text": "中でも私はリンゴが好きだ。", "model": "claude"}
+{"text": "5番線のどの列車でもいいから、それを乗りなさい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "乗る takes the vehicle with に, not を.", "source_text": "5番線のどの列車でもいいから乗りなさい。", "model": "claude"}
+{"text": "この家をどんな火事でも燃えない。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Intransitive 燃える needs は/が, not を.", "source_text": "この家は火事でも燃えない。", "model": "claude"}

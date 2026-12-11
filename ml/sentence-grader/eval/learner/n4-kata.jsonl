@@ -1,0 +1,6 @@
+{"id":"L-n4-kata-0-ok","point_id":"n4-kata","prompt":0,"text":"このコピー機の使い方を見せてください。","label":"correct","error_type":null}
+{"id":"L-n4-kata-0-bad","point_id":"n4-kata","prompt":0,"text":"このコピー機の使い方が見せてください。","label":"incorrect","error_type":"particle","note":"見せてください needs an object particle を, not が."}
+{"id":"L-n4-kata-1-ok","point_id":"n4-kata","prompt":1,"text":"この漢字の書き方を知りません。","label":"correct","error_type":null}
+{"id":"L-n4-kata-1-bad","point_id":"n4-kata","prompt":1,"text":"この漢字を書き方を知りません。","label":"incorrect","error_type":"particle","note":"The object of 〜方 takes の: 漢字の書き方."}
+{"id":"L-n4-kata-2-ok","point_id":"n4-kata","prompt":2,"text":"駅への行き方を教えてください。","label":"correct","error_type":null}
+{"id":"L-n4-kata-2-bad","point_id":"n4-kata","prompt":2,"text":"駅へ行き方を教えてください。","label":"incorrect","error_type":"connection","note":"Before 行き方 the place needs の: 駅への行き方."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-wa-topic-0-ok","point_id":"n5-wa-topic","prompt":0,"text":"私は店員です。","label":"correct","error_type":null}
+{"id":"L-n5-wa-topic-0-bad","point_id":"n5-wa-topic","prompt":0,"text":"私は店員ですは。","label":"incorrect","error_type":"connection","note":"は cannot follow the closing です."}
+{"id":"L-n5-wa-topic-1-ok","point_id":"n5-wa-topic","prompt":1,"text":"母は病院で働きます。","label":"correct","error_type":null}
+{"id":"L-n5-wa-topic-1-bad","point_id":"n5-wa-topic","prompt":1,"text":"母は病院を働きます。","label":"incorrect","error_type":"particle","note":"働く marks the workplace with で, not を."}
+{"id":"L-n5-wa-topic-2-ok","point_id":"n5-wa-topic","prompt":2,"text":"今日は天気がいいです。","label":"correct","error_type":null}
+{"id":"L-n5-wa-topic-2-bad","point_id":"n5-wa-topic","prompt":2,"text":"今日はは天気がいいです。","label":"incorrect","error_type":"ungrammatical","note":"Doubled は; one topic marker only."}

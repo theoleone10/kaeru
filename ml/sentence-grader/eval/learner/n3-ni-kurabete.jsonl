@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-kurabete-0-ok","point_id":"n3-ni-kurabete","prompt":0,"text":"去年の夏に比べて、今年の夏は暑いです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kurabete-0-bad","point_id":"n3-ni-kurabete","prompt":0,"text":"去年の夏に比べるて、今年の夏は暑いです。","label":"incorrect","error_type":"ungrammatical","note":"Te-form of 比べる is 比べて; 比べるて is broken."}
+{"id":"L-n3-ni-kurabete-1-ok","point_id":"n3-ni-kurabete","prompt":1,"text":"大都市に比べて、私の町は静かです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kurabete-1-bad","point_id":"n3-ni-kurabete","prompt":1,"text":"大都市に比べて、私の町は静かだです。","label":"incorrect","error_type":"register","note":"だです stacks casual and polite copulas."}
+{"id":"L-n3-ni-kurabete-2-ok","point_id":"n3-ni-kurabete","prompt":2,"text":"十年前に比べて、今は忙しいです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kurabete-2-bad","point_id":"n3-ni-kurabete","prompt":2,"text":"十年前に比べて、今を忙しいです。","label":"incorrect","error_type":"particle","note":"Topic of the adjective needs は or が, not を."}

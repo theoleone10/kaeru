@@ -1,0 +1,6 @@
+{"text":"諦めざるを得ない。","label":"correct","register":"written","situation":"Giving up on concert tickets that sold out","model":"claude"}
+{"text":"今回は断らざるを得ません。","label":"correct","register":"polite","situation":"Declining a client's request politely","model":"claude"}
+{"text":"熱があるので、休まざるを得ない。","label":"correct","register":"written","situation":"Explaining why you're missing class","model":"claude"}
+{"text":"電車が止まって、タクシーで帰らざるを得なかった。","label":"correct","register":"written","situation":"Describing a train strike evening","model":"claude"}
+{"text":"予算が足りないので、計画を変更せざるを得ません。","label":"correct","register":"polite","situation":"Telling the team the event plan must change","model":"claude"}
+{"text":"彼の意見が正しいと言わざるを得ない。","label":"correct","register":"written","situation":"Reluctantly admitting a rival was right","model":"claude"}

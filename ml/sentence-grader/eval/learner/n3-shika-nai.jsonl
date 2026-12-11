@@ -1,0 +1,6 @@
+{"id":"L-n3-shika-nai-0-ok","point_id":"n3-shika-nai","prompt":0,"text":"終バスがないから、歩いて帰るしかない。","label":"correct","error_type":null}
+{"id":"L-n3-shika-nai-0-bad","point_id":"n3-shika-nai","prompt":0,"text":"終バスがないから、歩いて帰らないしかない。","label":"incorrect","error_type":"connection","note":"しかない attaches to dictionary form, not ない-form."}
+{"id":"L-n3-shika-nai-1-ok","point_id":"n3-shika-nai","prompt":1,"text":"雨がやむまで待つしかない。","label":"correct","error_type":null}
+{"id":"L-n3-shika-nai-1-bad","point_id":"n3-shika-nai","prompt":1,"text":"雨がやむまでを待つしかない。","label":"incorrect","error_type":"particle","note":"まで cannot take を before the verb 待つ."}
+{"id":"L-n3-shika-nai-2-ok","point_id":"n3-shika-nai","prompt":2,"text":"新しいのを買うしかありませんね。","label":"correct","error_type":null}
+{"id":"L-n3-shika-nai-2-bad","point_id":"n3-shika-nai","prompt":2,"text":"新しいのを買うしかありますね。","label":"incorrect","error_type":"ungrammatical","note":"しか requires a negative: ありません."}

@@ -1,0 +1,6 @@
+{"id":"L-n3-rashii-typical-0-ok","point_id":"n3-rashii-typical","prompt":0,"text":"今日はやっと秋らしくなった。","label":"correct","error_type":null}
+{"id":"L-n3-rashii-typical-0-bad","point_id":"n3-rashii-typical","prompt":0,"text":"今日はやっと秋のらしくなった。","label":"incorrect","error_type":"connection","note":"No の between noun and らしい: 秋らしい."}
+{"id":"L-n3-rashii-typical-1-ok","point_id":"n3-rashii-typical","prompt":1,"text":"失礼なことを言うのは、あなたらしくないよ。","label":"correct","error_type":null}
+{"id":"L-n3-rashii-typical-1-bad","point_id":"n3-rashii-typical","prompt":1,"text":"失礼なことを言うのは、あなたらしいないよ。","label":"incorrect","error_type":"ungrammatical","note":"Negative is らしくない; らしいない is broken."}
+{"id":"L-n3-rashii-typical-2-ok","point_id":"n3-rashii-typical","prompt":2,"text":"お兄ちゃんらしくしなさい。","label":"correct","error_type":null}
+{"id":"L-n3-rashii-typical-2-bad","point_id":"n3-rashii-typical","prompt":2,"text":"お兄ちゃんにらしくしなさい。","label":"incorrect","error_type":"particle","note":"Noun attaches directly to らしく; に is wrong."}

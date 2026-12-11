@@ -1,0 +1,6 @@
+{"text":"少し遅れても構いません。","label":"correct","register":"polite","situation":"Telling a guest it's fine to arrive late","model":"claude"}
+{"text":"鉛筆で書いても構いません。","label":"correct","register":"polite","situation":"A teacher explaining test rules","model":"claude"}
+{"text":"私は床で寝ても構わない。","label":"correct","register":"casual","situation":"Offering a friend the bed when staying over","model":"claude"}
+{"text":"傘を返さなくても構わないよ。","label":"correct","register":"casual","situation":"Telling a friend to keep your old umbrella","model":"claude"}
+{"text":"支払いはカードでも構いません。","label":"correct","register":"polite","situation":"A shop clerk explaining payment options","model":"claude"}
+{"text":"窓を開けても構いませんか。","label":"correct","register":"polite","situation":"Asking a fellow passenger about opening a window","model":"claude"}

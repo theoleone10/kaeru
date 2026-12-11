@@ -1,0 +1,6 @@
+{"text":"今日は暑くない。","label":"correct","register":"casual","situation":"Telling a friend the weather is fine today","model":"claude"}
+{"text":"駅は遠くないですよ。","label":"correct","register":"polite","situation":"Reassuring a visitor about the walk to the station","model":"claude"}
+{"text":"この本はおもしろいです。","label":"correct","register":"polite","situation":"Recommending a book to a classmate","model":"claude"}
+{"text":"公園に大きい犬がいた。","label":"correct","register":"casual","situation":"Telling your sister what you saw on a walk","model":"claude"}
+{"text":"赤いシャツを買いました。","label":"correct","register":"polite","situation":"Telling a coworker about your shopping","model":"claude"}
+{"text":"この店のラーメンは高くありません。","label":"correct","register":"polite","situation":"Recommending a cheap ramen shop","model":"claude"}

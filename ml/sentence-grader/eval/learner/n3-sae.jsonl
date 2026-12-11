@@ -1,0 +1,6 @@
+{"id":"L-n3-sae-0-ok","point_id":"n3-sae","prompt":0,"text":"忙しくて、昼ご飯を食べる時間さえありませんでした。","label":"correct","error_type":null}
+{"id":"L-n3-sae-0-bad","point_id":"n3-sae","prompt":0,"text":"忙しくて、昼ご飯を食べる時間をさえありませんでした。","label":"incorrect","error_type":"particle","note":"を cannot come before さえ with ある; it should be 時間さえ."}
+{"id":"L-n3-sae-1-ok","point_id":"n3-sae","prompt":1,"text":"先生でさえ、答えを知りませんでした。","label":"correct","error_type":null}
+{"id":"L-n3-sae-1-bad","point_id":"n3-sae","prompt":1,"text":"先生がでさえ、答えを知りませんでした。","label":"incorrect","error_type":"particle","note":"でさえ attaches directly to the noun; が cannot precede it."}
+{"id":"L-n3-sae-2-ok","point_id":"n3-sae","prompt":2,"text":"友だちはご飯さえ炊けません。","label":"correct","error_type":null}
+{"id":"L-n3-sae-2-bad","point_id":"n3-sae","prompt":2,"text":"友だちはご飯さえ炊けるません。","label":"incorrect","error_type":"ungrammatical","note":"Negative potential is 炊けません; 炊けるません is broken."}

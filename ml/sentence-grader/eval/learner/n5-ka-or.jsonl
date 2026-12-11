@@ -1,0 +1,6 @@
+{"id":"L-n5-ka-or-0-ok","point_id":"n5-ka-or","prompt":0,"text":"お茶かジュースを飲みます。","label":"correct","error_type":null}
+{"id":"L-n5-ka-or-0-bad","point_id":"n5-ka-or","prompt":0,"text":"お茶かジュースか飲みます。","label":"incorrect","error_type":"particle","note":"The last noun needs を, not another か."}
+{"id":"L-n5-ka-or-1-ok","point_id":"n5-ka-or","prompt":1,"text":"土曜日か日曜日に行きます。","label":"correct","error_type":null}
+{"id":"L-n5-ka-or-1-bad","point_id":"n5-ka-or","prompt":1,"text":"土曜日か日曜日へ行きます。","label":"incorrect","error_type":"lookalike","note":"A day of the week takes に, not へ."}
+{"id":"L-n5-ka-or-2-ok","point_id":"n5-ka-or","prompt":2,"text":"夏は北海道か沖縄に行きたいです。","label":"correct","error_type":null}
+{"id":"L-n5-ka-or-2-bad","point_id":"n5-ka-or","prompt":2,"text":"夏は北海道か沖縄に行くたいです。","label":"incorrect","error_type":"connection","note":"たい attaches to the stem 行き, not 行く."}

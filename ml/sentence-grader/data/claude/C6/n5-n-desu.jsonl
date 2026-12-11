@@ -1,0 +1,6 @@
+{"text":"どこへ行くんですか。","label":"correct","register":"polite","situation":"Asking a neighbor where they're going with a big bag","model":"claude"}
+{"text":"明日、国へ帰るんです。","label":"correct","register":"polite","situation":"Explaining to a coworker why you're packing","model":"claude"}
+{"text":"魚が好きじゃないんです。","label":"correct","register":"polite","situation":"Explaining why you didn't order the fish","model":"claude"}
+{"text":"昨日、かぜをひいたんです。","label":"correct","register":"polite","situation":"Explaining to a teacher why you were absent","model":"claude"}
+{"text":"今日は休みなんです。","label":"correct","register":"polite","situation":"Explaining why you're home on a weekday","model":"claude"}
+{"text":"どうして来なかったんですか。","label":"correct","register":"polite","situation":"Asking a classmate why they missed the party","model":"claude"}

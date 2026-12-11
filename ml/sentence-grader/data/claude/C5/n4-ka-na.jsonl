@@ -1,0 +1,4 @@
+{"text": "まだその辺をいるのかな？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を instead of に for the location of いる.", "source_text": "まだその辺にいるのかな？", "model": "claude"}
+{"text": "まだその辺でいるのかな？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses で instead of に for where someone is.", "source_text": "まだその辺にいるのかな？", "model": "claude"}
+{"text": "7月の上旬は、海に行くは早いかな？", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Verb needs nominalizer の before は: 行くのは.", "source_text": "7月の上旬は、海に行くのは早いかな？", "model": "claude"}
+{"text": "7月の上旬は、海に行きますのは早いかな？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Polite ます inside a casual かな sentence; use plain 行く.", "source_text": "7月の上旬は、海に行くのは早いかな？", "model": "claude"}

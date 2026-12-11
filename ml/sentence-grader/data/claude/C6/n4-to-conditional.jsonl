@@ -1,0 +1,6 @@
+{"text":"右に曲がると駅です。","label":"correct","register":"polite","situation":"Giving a tourist simple directions","model":"claude"}
+{"text":"お酒を飲むと眠くなる。","label":"correct","register":"casual","situation":"Saying alcohol always makes you sleepy","model":"claude"}
+{"text":"お金を入れると、切符が出ます。","label":"correct","register":"polite","situation":"Explaining how a ticket machine works","model":"claude"}
+{"text":"父は家に帰ると、すぐテレビをつけます。","label":"correct","register":"polite","situation":"Describing your father's habit after work","model":"claude"}
+{"text":"うちの猫は名前を呼ぶと来ます。","label":"correct","register":"polite","situation":"Saying your cat comes when you call it","model":"claude"}
+{"text":"二に三を足すと五になります。","label":"correct","register":"polite","situation":"Explaining simple math to a child","model":"claude"}

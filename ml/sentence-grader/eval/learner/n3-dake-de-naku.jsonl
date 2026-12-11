@@ -1,0 +1,6 @@
+{"id":"L-n3-dake-de-naku-0-ok","point_id":"n3-dake-de-naku","prompt":0,"text":"友だちはギターだけでなく、ピアノも弾けます。","label":"correct","error_type":null}
+{"id":"L-n3-dake-de-naku-0-bad","point_id":"n3-dake-de-naku","prompt":0,"text":"友だちはギターだけでなく、ピアノも弾けるます。","label":"incorrect","error_type":"ungrammatical","note":"Polite potential is 弾けます; 弾けるます is broken."}
+{"id":"L-n3-dake-de-naku-1-ok","point_id":"n3-dake-de-naku","prompt":1,"text":"このカフェは安いだけでなく、静かです。","label":"correct","error_type":null}
+{"id":"L-n3-dake-de-naku-1-bad","point_id":"n3-dake-de-naku","prompt":1,"text":"このカフェは安いなだけでなく、静かです。","label":"incorrect","error_type":"connection","note":"い-adjective takes no な before だけでなく."}
+{"id":"L-n3-dake-de-naku-2-ok","point_id":"n3-dake-de-naku","prompt":2,"text":"このお祭りは地元の人だけでなく、観光客にも人気です。","label":"correct","error_type":null}
+{"id":"L-n3-dake-de-naku-2-bad","point_id":"n3-dake-de-naku","prompt":2,"text":"このお祭りを地元の人だけでなく、観光客にも人気です。","label":"incorrect","error_type":"particle","note":"Topic of 人気です needs は, not を."}

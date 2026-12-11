@@ -1,0 +1,6 @@
+{"text": "彼女は給料をもらうとすぐに半分だけ使い切ってしまった。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "使い切る means using all of it; 半分だけ contradicts that.", "source_text": "彼女は給料をもらうとすぐに使い切ってしまった。", "model": "claude"}
+{"text": "彼女は給料にもらうとすぐに使い切ってしまった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "もらう marks the thing received with を, not に.", "source_text": "彼女は給料をもらうとすぐに使い切ってしまった。", "model": "claude"}
+{"text": "この部屋は広いので、50人は入り切れない。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A spacious room contradicts not fitting everyone; needs 狭いので.", "source_text": "この部屋に50人は入り切れない。", "model": "claude"}
+{"text": "私は思い切って彼女を話しかけてみた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "話しかける marks the person with に, not を.", "source_text": "私は思い切って彼女に話しかけてみた。", "model": "claude"}
+{"text": "私は思い切って彼女に話しかけてみった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "みった is invalid; the past of みる is みた.", "source_text": "私は思い切って彼女に話しかけてみた。", "model": "claude"}
+{"text": "ケーキが大きすぎて、一人で食べ切れた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Too big implies failure; should be 食べ切れなかった.", "source_text": "ケーキを7つに切り分けてくれました。", "model": "claude"}

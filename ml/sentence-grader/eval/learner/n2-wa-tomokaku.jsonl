@@ -1,0 +1,6 @@
+{"id":"L-n2-wa-tomokaku-0-ok","point_id":"n2-wa-tomokaku","prompt":0,"text":"見た目はともかく、この車は丈夫だ。","label":"correct","error_type":null}
+{"id":"L-n2-wa-tomokaku-0-bad","point_id":"n2-wa-tomokaku","prompt":0,"text":"見た目はともかく、この車は丈夫だです。","label":"incorrect","error_type":"register","note":"丈夫だです stacks plain だ with です."}
+{"id":"L-n2-wa-tomokaku-1-ok","point_id":"n2-wa-tomokaku","prompt":1,"text":"値段はさておき、デザインはすばらしい。","label":"correct","error_type":null}
+{"id":"L-n2-wa-tomokaku-1-bad","point_id":"n2-wa-tomokaku","prompt":1,"text":"値段はさておき、デザインはすばらしだ。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective すばらしい cannot take だ like this."}
+{"id":"L-n2-wa-tomokaku-2-ok","point_id":"n2-wa-tomokaku","prompt":2,"text":"世間話はさておき、本題に移りましょう。","label":"correct","error_type":null}
+{"id":"L-n2-wa-tomokaku-2-bad","point_id":"n2-wa-tomokaku","prompt":2,"text":"世間話はさておき、本題を移りましょう。","label":"incorrect","error_type":"particle","note":"移る takes に for the destination."}

@@ -1,0 +1,7 @@
+{"text": "彼らはしきりにそのニュースが聞きたがっていた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "たがる takes を for its object, not が.", "source_text": "彼らはしきりにそのニュースを聞きたがっていた。", "model": "claude"}
+{"text": "ジョージはその困難な仕事を引き受けるのが嫌がっている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "嫌がる takes を, unlike 嫌だ which takes が.", "source_text": "ジョージはその困難な仕事を引き受けるのを嫌がっている。", "model": "claude"}
+{"text": "赤ん坊は母乳が欲しがる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "欲しがる takes を, not が.", "source_text": "赤ん坊は母乳を欲しがる。", "model": "claude"}
+{"text": "私は制服を着るのを嫌がります。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "がる describes others' feelings; for oneself say 嫌です.", "source_text": "一部の学生は制服を着るのを嫌がります。", "model": "claude"}
+{"text": "あなたがいなくなると私が寂しがるでしょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "寂しがる is for others; for oneself say 寂しくなる.", "source_text": "あなたがいなくなると友人が寂しがるでしょう。", "model": "claude"}
+{"text": "あなたがいなくなると友人を寂しがるでしょう。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The person feeling lonely takes が, not を.", "source_text": "あなたがいなくなると友人が寂しがるでしょう。", "model": "claude"}
+{"text": "彼は私のようなになりたがっている。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Before なる use ように, not ような.", "source_text": "彼は私のようになりたがっている。", "model": "claude"}

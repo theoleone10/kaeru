@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-motte-0-ok","point_id":"n1-wo-motte","prompt":0,"text":"当店は今月末をもって、閉店いたします。","label":"correct","error_type":null}
+{"id":"L-n1-wo-motte-0-bad","point_id":"n1-wo-motte","prompt":0,"text":"当店は今月末をもって、閉店するぜ。","label":"incorrect","error_type":"register","note":"をもって is formal; ぜ is rough casual."}
+{"id":"L-n1-wo-motte-1-ok","point_id":"n1-wo-motte","prompt":1,"text":"当選者にはメールをもってお知らせします。","label":"correct","error_type":null}
+{"id":"L-n1-wo-motte-1-bad","point_id":"n1-wo-motte","prompt":1,"text":"当選者はメールをもってお知らせします。","label":"incorrect","error_type":"particle","note":"Recipient of お知らせします needs に; は makes winners the notifier."}
+{"id":"L-n1-wo-motte-2-ok","point_id":"n1-wo-motte","prompt":2,"text":"彼は経験をもって、海の危険を学んだ。","label":"correct","error_type":null}
+{"id":"L-n1-wo-motte-2-bad","point_id":"n1-wo-motte","prompt":2,"text":"彼は経験をもって、海の危険を学ぶだ。","label":"incorrect","error_type":"ungrammatical","note":"学ぶだ is a broken form; 学んだ."}

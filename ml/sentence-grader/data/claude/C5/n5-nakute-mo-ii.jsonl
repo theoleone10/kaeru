@@ -1,0 +1,6 @@
+{"text": "来週はボストンに行かなくてもならないよ。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Mixes なくてもいい with なくてはならない; neither meaning works.", "source_text": "来週はボストンに行かなくてもいいよ。", "model": "claude"}
+{"text": "来週はボストンで行かなくてもいいよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Destination of 行く needs に or へ, not で.", "source_text": "来週はボストンに行かなくてもいいよ。", "model": "claude"}
+{"text": "社長、来週はボストンに行かなくてもいいよ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Casual いいよ is too familiar toward the company president.", "source_text": "来週はボストンに行かなくてもいいよ。", "model": "claude"}
+{"text": "そんなに大きいな声で叫ばなくていいよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "大きい is an い-adjective; use 大きい声 or 大きな声.", "source_text": "叫ばなくていいよ。", "model": "claude"}
+{"text": "私としては、彼が来ても来なくても関係ありないです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "ありない is not a word; use 関係ありません or 関係ないです.", "source_text": "私としては、彼が来ても来なくても関係ない。", "model": "claude"}
+{"text": "もう、そんなこと心配しなくてもいけないの。", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Mixes なくてもいい with なくてはいけない; contradictory.", "source_text": "もう、そんなこと心配しなくていいの。", "model": "claude"}

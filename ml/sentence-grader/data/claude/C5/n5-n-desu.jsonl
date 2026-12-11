@@ -1,0 +1,7 @@
+{"text": "心当たりをないんです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "ない takes が or は, not を.", "source_text": "心当たりはないよ。", "model": "claude"}
+{"text": "トムは何を考えるているんですか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "て-form of 考える is 考えて, not 考えるて.", "source_text": "トムは何考えたのかな。", "model": "claude"}
+{"text": "トムは何に考えているんですか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "考える takes を for its object, not に.", "source_text": "トムは何考えたのかな。", "model": "claude"}
+{"text": "仕事でいつもネクタイに締めなければならないんです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "ネクタイを締める takes を, not に.", "source_text": "商売柄いつもネクタイを締めなければならない。", "model": "claude"}
+{"text": "仕事でいつもネクタイを締めるなければならないんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Negative stem is 締め; 締めるなければ is wrong.", "source_text": "商売柄いつもネクタイを締めなければならない。", "model": "claude"}
+{"text": "私たちのオフィスには、つまらないな仕事はほとんどないんです。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective つまらない takes no な before a noun.", "source_text": "私たちのオフィスにはマンネリの仕事はほとんどない。", "model": "claude"}
+{"text": "お客様、心当たりはないんだよ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Addresses a customer with blunt casual んだよ; needs ないんです.", "source_text": "心当たりはないよ。", "model": "claude"}

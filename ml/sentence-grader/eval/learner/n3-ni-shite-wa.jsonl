@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-shite-wa-0-ok","point_id":"n3-ni-shite-wa","prompt":0,"text":"五月にしては寒い。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-wa-0-bad","point_id":"n3-ni-shite-wa","prompt":0,"text":"五月だにしては寒い。","label":"incorrect","error_type":"connection","note":"にしては attaches directly to the noun; no だ."}
+{"id":"L-n3-ni-shite-wa-1-ok","point_id":"n3-ni-shite-wa","prompt":1,"text":"七歳の子にしては、絵が上手だ。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-wa-1-bad","point_id":"n3-ni-shite-wa","prompt":1,"text":"七歳の子にしては、絵を上手だ。","label":"incorrect","error_type":"particle","note":"上手だ takes が for what is good, not を."}
+{"id":"L-n3-ni-shite-wa-2-ok","point_id":"n3-ni-shite-wa","prompt":2,"text":"金曜の夜にしては、この店は静かだ。","label":"correct","error_type":null}
+{"id":"L-n3-ni-shite-wa-2-bad","point_id":"n3-ni-shite-wa","prompt":2,"text":"金曜の夜にしては、この店は騒がしい。","label":"incorrect","error_type":"meaning","note":"にしては needs a result against expectation; noisy on Friday night is expected."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-dokoro-ka-0-ok","point_id":"n2-dokoro-ka","prompt":0,"text":"やせるどころか、三キロも太った。","label":"correct","error_type":null}
+{"id":"L-n2-dokoro-ka-0-bad","point_id":"n2-dokoro-ka","prompt":0,"text":"やせるどころか、三キロもやせた。","label":"incorrect","error_type":"meaning","note":"どころか needs the opposite result; losing weight and losing weight is not contrast."}
+{"id":"L-n2-dokoro-ka-1-ok","point_id":"n2-dokoro-ka","prompt":1,"text":"料理どころか、ご飯も炊けない。","label":"correct","error_type":null}
+{"id":"L-n2-dokoro-ka-1-bad","point_id":"n2-dokoro-ka","prompt":1,"text":"料理どころか、ご飯も炊ける。","label":"incorrect","error_type":"meaning","note":"どころか needs the second part to go further in the negative direction."}
+{"id":"L-n2-dokoro-ka-2-ok","point_id":"n2-dokoro-ka","prompt":2,"text":"兄は謝るどころか、笑い出した。","label":"correct","error_type":null}
+{"id":"L-n2-dokoro-ka-2-bad","point_id":"n2-dokoro-ka","prompt":2,"text":"兄は謝りどころか、笑い出した。","label":"incorrect","error_type":"connection","note":"どころか follows the plain form (謝る), not the ます-stem."}

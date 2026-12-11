@@ -1,0 +1,8 @@
+{"text": "あじはともかく、ねだんもやすい。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "も implies taste is also good, contradicting setting it aside.", "source_text": "あじはともかく、ねだんがやすい。", "model": "claude"}
+{"text": "あじはともかく、ねだんがやすいだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective やすい cannot take だ.", "source_text": "あじはともかく、ねだんがやすい。", "model": "claude"}
+{"text": "デザインはともかく、使いやすさを一番大切だ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Subject of 大切だ needs が, not を.", "source_text": "デザインはともかく、使いやすさが一番大切だ。", "model": "claude"}
+{"text": "見た目はともかくとして、この料理は栄養をある。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "ある takes が, not を: 栄養がある.", "source_text": "見た目はともかくとして、この料理は栄養がある。", "model": "claude"}
+{"text": "結果はさておき、お前の意図はよかったです。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Rude お前 clashes with polite です.", "source_text": "結果はさておき、あなたの意図はよかった。", "model": "claude"}
+{"text": "費用はさておきその建築にはかなりの時間がかかりだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "だろう follows the plain form かかる, not the stem かかり.", "source_text": "費用はさておきその建築にはかなりの時間がかかるだろう。", "model": "claude"}
+{"text": "費用はさておきその建築にはかなりの時間をかかるだろう。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "かかる takes が for time, not を.", "source_text": "費用はさておきその建築にはかなりの時間がかかるだろう。", "model": "claude"}
+{"text": "それはさておき、他に必要なものはいないか。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "いる is for living things; objects need ない.", "source_text": "それはさておき、他に必要なものはないか。", "model": "claude"}

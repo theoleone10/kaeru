@@ -1,0 +1,6 @@
+{"text":"熱に加えて咳も出る。","label":"correct","register":"casual","situation":"Telling a friend about your cold symptoms","model":"claude"}
+{"text":"米に加えて水も買った。","label":"correct","register":"casual","situation":"Telling family what you bought at the store","model":"claude"}
+{"text":"彼は英語はもちろん、フランス語も話せる。","label":"correct","register":"casual","situation":"Describing a classmate's language skills","model":"claude"}
+{"text":"週末はもちろん、平日も混んでいます。","label":"correct","register":"polite","situation":"Describing a popular restaurant to a coworker","model":"claude"}
+{"text":"姉は料理はもちろん、掃除も得意です。","label":"correct","register":"polite","situation":"Talking about your older sister's skills","model":"claude"}
+{"text":"交通費に加えて、昼食代も出ます。","label":"correct","register":"polite","situation":"Explaining the benefits of a part-time job","model":"claude"}

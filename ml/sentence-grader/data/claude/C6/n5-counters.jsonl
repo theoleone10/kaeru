@@ -1,0 +1,6 @@
+{"text":"ノートを二冊買いました。","label":"correct","register":"polite","situation":"Shopping for school supplies","model":"claude"}
+{"text":"家に猫が二匹います。","label":"correct","register":"polite","situation":"Talking about your pets","model":"claude"}
+{"text":"コーヒーを二杯飲んだ。","label":"correct","register":"casual","situation":"Saying how much coffee you drank","model":"claude"}
+{"text":"兄弟が三人います。","label":"correct","register":"polite","situation":"Introducing your family","model":"claude"}
+{"text":"えんぴつを一本貸して。","label":"correct","register":"casual","situation":"Borrowing a pencil from a classmate","model":"claude"}
+{"text":"駐車場に車が四台あります。","label":"correct","register":"polite","situation":"Describing the parking lot","model":"claude"}

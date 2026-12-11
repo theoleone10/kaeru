@@ -1,0 +1,8 @@
+{"text": "飛行機を時間どおりくるだろうか。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を with intransitive くる; should be は.", "source_text": "飛行機は時間どおりくるだろうか。", "model": "claude"}
+{"text": "飛行機は時間どおり遅れるだろうか。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "時間どおり means on time, contradicting 遅れる.", "source_text": "飛行機は時間どおりくるだろうか。", "model": "claude"}
+{"text": "彼は私を言うとおりにした。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を for the speaker of 言う; should be が.", "source_text": "彼は私が言うとおりにした。", "model": "claude"}
+{"text": "彼は私が言うとおりにしった。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "しった is not a verb form; past of する is した.", "source_text": "彼は私が言うとおりにした。", "model": "claude"}
+{"text": "流れが整理すると下記の通りです。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Uses が; 整理する needs を for its object.", "source_text": "流れを整理すると下記の通りです。", "model": "claude"}
+{"text": "流れを整理すると下記の通りだぜ。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Formal 下記 clashes with rough casual だぜ.", "source_text": "流れを整理すると下記の通りです。", "model": "claude"}
+{"text": "天気予報どおり、予想外の雨が降ってきた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "どおり means as forecast, contradicting 予想外.", "source_text": "天気予報どおり雨が降ってきた。", "model": "claude"}
+{"text": "天気予報どおり雨を降ってきた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Uses を with intransitive 降る; should be が.", "source_text": "天気予報どおり雨が降ってきた。", "model": "claude"}

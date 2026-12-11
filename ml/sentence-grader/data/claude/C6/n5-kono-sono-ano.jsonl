@@ -1,0 +1,6 @@
+{"text":"その時計、いいね。","label":"correct","register":"casual","situation":"Complimenting a friend's watch","model":"claude"}
+{"text":"どのバスに乗りますか。","label":"correct","register":"polite","situation":"Asking a coworker which bus to take","model":"claude"}
+{"text":"あのビルは銀行です。","label":"correct","register":"polite","situation":"Pointing out a building to a tourist","model":"claude"}
+{"text":"このりんごはいくらですか。","label":"correct","register":"polite","situation":"Asking a fruit seller for a price","model":"claude"}
+{"text":"この映画はおもしろかった。","label":"correct","register":"casual","situation":"Talking with a friend after a movie","model":"claude"}
+{"text":"あの店はいつも人が多いです。","label":"correct","register":"polite","situation":"Commenting on a popular restaurant","model":"claude"}

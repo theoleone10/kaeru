@@ -1,0 +1,4 @@
+{"text": "自分から進んでスリリングなテレビゲームに熱中させられた。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Causative-passive clashes with acting voluntarily (自分から進んで).", "source_text": "スリリングなテレビゲームに熱中させられた。", "model": "claude"}
+{"text": "スリリングなテレビゲームを熱中させられた。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "熱中する takes に, not を.", "source_text": "スリリングなテレビゲームに熱中させられた。", "model": "claude"}
+{"text": "真夜中の電話には、びっくりさせられたり不愉快な思いがさせられる。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "思いをする needs を, not が.", "source_text": "真夜中の電話には、びっくりさせられたり不愉快な思いをさせられる。", "model": "claude"}
+{"text": "真夜中の電話には、びっくりさせられたり不愉快の思いをさせられる。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "な-adjective 不愉快 needs な before a noun, not の.", "source_text": "真夜中の電話には、びっくりさせられたり不愉快な思いをさせられる。", "model": "claude"}

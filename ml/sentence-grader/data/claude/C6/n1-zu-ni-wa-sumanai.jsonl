@@ -1,0 +1,6 @@
+{"text":"謝らずには済まない。","label":"correct","register":"written","situation":"Admitting an apology can't be avoided after a mistake","model":"claude"}
+{"text":"説明せずには済まない。","label":"correct","register":"written","situation":"Realising you owe people an explanation","model":"claude"}
+{"text":"上司に報告せずには済まないだろう。","label":"correct","register":"written","situation":"Thinking the boss must be told about a problem","model":"claude"}
+{"text":"お世話になった先生だから、挨拶に行かずには済まない。","label":"correct","register":"written","situation":"Feeling obliged to visit a teacher who helped you","model":"claude"}
+{"text":"結婚式に招待されたら、お祝いを贈らずには済まないでしょう。","label":"correct","register":"polite","situation":"Explaining wedding gift etiquette to a coworker","model":"claude"}
+{"text":"チームに迷惑をかけた以上、事情を話さずには済まない。","label":"correct","register":"written","situation":"Deciding to explain yourself after letting the team down","model":"claude"}

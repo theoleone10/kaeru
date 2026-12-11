@@ -1,0 +1,6 @@
+{"id":"L-n1-to-mo-naku-0-ok","point_id":"n1-to-mo-naku","prompt":0,"text":"ラジオを聞くともなく聞きながら、料理をした。","label":"correct","error_type":null}
+{"id":"L-n1-to-mo-naku-0-bad","point_id":"n1-to-mo-naku","prompt":0,"text":"ラジオを聞いたともなく聞きながら、料理をした。","label":"incorrect","error_type":"connection","note":"ともなく attaches to the dictionary form, not the た-form."}
+{"id":"L-n1-to-mo-naku-1-ok","point_id":"n1-to-mo-naku","prompt":1,"text":"どこからともなくカレーのにおいが漂ってきた。","label":"correct","error_type":null}
+{"id":"L-n1-to-mo-naku-1-bad","point_id":"n1-to-mo-naku","prompt":1,"text":"どこからともなくカレーのにおいを漂ってきた。","label":"incorrect","error_type":"particle","note":"漂う is intransitive; the subject takes が, not を."}
+{"id":"L-n1-to-mo-naku-2-ok","point_id":"n1-to-mo-naku","prompt":2,"text":"誰からともなく歌い出した。","label":"correct","error_type":null}
+{"id":"L-n1-to-mo-naku-2-bad","point_id":"n1-to-mo-naku","prompt":2,"text":"誰からともなく歌い出しだ。","label":"incorrect","error_type":"ungrammatical","note":"Past tense is 歌い出した; 歌い出しだ is broken."}

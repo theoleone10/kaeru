@@ -1,0 +1,6 @@
+{"text": "彼は日本文化のよさが認めています。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 認める takes を, not が.", "source_text": "彼は日本文化のよさを認めています。", "model": "claude"}
+{"text": "彼は日本への旅行を楽しさにしています。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Set phrase is 楽しみにする; さ form is wrong here.", "source_text": "彼は日本文化のよさを認めています。", "model": "claude"}
+{"text": "その湖の美しさはとても言葉では言い表せないかった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Negative past is 言い表せなかった, not ないかった.", "source_text": "その湖の美しさはとても言葉では言い表せなかった。", "model": "claude"}
+{"text": "彼女は美しさに鼻にかけている。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "鼻にかける takes を for what one boasts of.", "source_text": "彼女は美しさを鼻にかけている。", "model": "claude"}
+{"text": "彼の傲慢さが頭を来るよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Idiom is 頭に来る; を is wrong.", "source_text": "彼の傲慢さは頭に来るよ。", "model": "claude"}
+{"text": "彼の傲慢さは頭に参りますよ。", "label": "incorrect", "error_type": "unnatural", "register": "polite", "note": "Idiom 頭に来る can't use humble 参る.", "source_text": "彼の傲慢さは頭に来るよ。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n1-ga-hayai-ka-0-ok","point_id":"n1-ga-hayai-ka","prompt":0,"text":"ドアが開くが早いか、猫が飛び出した。","label":"correct","error_type":null}
+{"id":"L-n1-ga-hayai-ka-0-bad","point_id":"n1-ga-hayai-ka","prompt":0,"text":"ドアが開きが早いか、猫が飛び出した。","label":"incorrect","error_type":"connection","note":"が早いか follows the dictionary or た-form, not the ます-stem."}
+{"id":"L-n1-ga-hayai-ka-1-ok","point_id":"n1-ga-hayai-ka","prompt":1,"text":"発売が始まるが早いか、チケットは売り切れた。","label":"correct","error_type":null}
+{"id":"L-n1-ga-hayai-ka-1-bad","point_id":"n1-ga-hayai-ka","prompt":1,"text":"発売が始まるが早いか、チケットを売り切れた。","label":"incorrect","error_type":"particle","note":"売り切れる is intransitive; the subject takes は/が."}
+{"id":"L-n1-ga-hayai-ka-2-ok","point_id":"n1-ga-hayai-ka","prompt":2,"text":"先生が出て行くが早いか、生徒たちはおしゃべりを始めた。","label":"correct","error_type":null}
+{"id":"L-n1-ga-hayai-ka-2-bad","point_id":"n1-ga-hayai-ka","prompt":2,"text":"先生が出て行くが早いか、生徒たちはおしゃべりを始めたい。","label":"incorrect","error_type":"meaning","note":"が早いか describes an actual sequence, not a wish."}

@@ -1,0 +1,6 @@
+{"text":"弟のくせに生意気だ。","label":"correct","register":"casual","situation":"Annoyed at a younger brother's attitude","model":"claude"}
+{"text":"お金がないくせに、また服を買ったの？","label":"correct","register":"casual","situation":"Criticising a friend's shopping","model":"claude"}
+{"text":"自分だって遅れたくせに、文句言うなよ。","label":"correct","register":"casual","situation":"Arguing with a late friend","model":"claude"}
+{"text":"何も知らないくせに、偉そうに言うな。","label":"correct","register":"casual","situation":"Getting angry at a know-it-all","model":"claude"}
+{"text":"甘いものが好きなくせに、いらないって言うの？","label":"correct","register":"casual","situation":"Teasing a friend who refuses cake","model":"claude"}
+{"text":"自分は掃除しないくせに、うるさいな。","label":"correct","register":"casual","situation":"Roommate complains about a messy kitchen","model":"claude"}

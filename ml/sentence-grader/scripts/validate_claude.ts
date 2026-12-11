@@ -1,10 +1,10 @@
-// Validates Claude/Gemini C3/C4/C5 outputs (spec 7.5.1). Bad lines move to data/claude/rejects.jsonl and the file keeps only good lines.
+// Validates Claude/Gemini C3/C4/C5/C6 outputs (spec 7.5.1). Bad lines move to data/claude/rejects.jsonl and the file keeps only good lines.
 // A queue item gets queue/<task>/<id>.done only when its file is complete and clean; otherwise the marker is removed (back in the queue).
 import fs from 'node:fs';
 import path from 'node:path';
 import { curriculum } from '../../../src/content/loader';
 import { normalizeSentence, precheck } from '../../../src/sentence/precheck';
-import { config, p, readJsonl, warn, levelOf } from '../src/lib';
+import { config, p, readJsonl, warn, levelOf, grams, jaccard } from '../src/lib';
 
 const claudeDir = p(config.paths.claude);
 const rejectsFile = path.join(claudeDir, 'rejects.jsonl');
@@ -16,7 +16,7 @@ let rejectCount = 0;
 const onlyArg = process.argv.indexOf('--only');
 const only = onlyArg >= 0 ? new Set((process.argv[onlyArg + 1] ?? '').split(',')) : null;
 const want = (f: string) => !only || only.has(path.basename(f, '.jsonl'));
-// --task C3|C4|C5 limits validation to the listed task(s)
+// --task C3|C4|C5|C6 limits validation to the listed task(s)
 const taskArg = process.argv.indexOf('--task');
 const tasks = taskArg >= 0 ? new Set((process.argv[taskArg + 1] ?? '').toUpperCase().split(',').filter(Boolean)) : null;
 const runTask = (t: string) => !tasks || tasks.has(t);
@@ -55,7 +55,7 @@ function knownKanji(level: string): Set<string> {
 
 // ---------- shared positives for C3/C5 dedupe ----------
 const posText = new Map<string, Set<string>>();
-if (runTask('C3') || runTask('C5')) {
+if (runTask('C3') || runTask('C5') || runTask('C6')) {
   const positives = fs.existsSync(p(config.paths.data + '/positives.jsonl')) ? readJsonl(p(config.paths.data + '/positives.jsonl')) : [];
   if (!positives.length) warn('data/positives.jsonl missing; duplicate check against positives skipped');
   for (const x of positives) (posText.get(x.point_id) ?? posText.set(x.point_id, new Set()).get(x.point_id)!).add(x.text);
@@ -176,6 +176,55 @@ if (runTask('C5')) {
     }
     if (bad) fs.writeFileSync(path.join(c5Dir, f), good.map((l) => l + '\n').join(''));
     console.error(`C5 ${pid}: ${good.length} ok, ${bad} rejected`);
+  }
+}
+// ---------- C6 (r5): learner-style correct answers ----------
+if (runTask('C6')) {
+  const c6 = config.c6;
+  // The held-out learner eval (E1) must not leak into training: exact copies and close paraphrases are rejected.
+  const evalDir = p('eval/learner');
+  const evalGrams = new Map<string, Set<string>[]>();
+  for (const f of fs.existsSync(evalDir) ? fs.readdirSync(evalDir).filter((x) => x.endsWith('.jsonl')) : []) {
+    for (const r of readJsonl<{ point_id: string; text: string }>(path.join(evalDir, f))) {
+      (evalGrams.get(r.point_id) ?? evalGrams.set(r.point_id, []).get(r.point_id)!).push(grams(normalizeSentence(r.text), c6.eval_ngram));
+    }
+  }
+  const c6Dir = path.join(claudeDir, 'C6');
+  const c6Files = fs.existsSync(c6Dir) ? fs.readdirSync(c6Dir).filter((f) => f.endsWith('.jsonl') && want(f)).sort() : [];
+  if (!c6Files.length && !only) warn('no C6 outputs in data/claude/C6 yet');
+  for (const f of c6Files) {
+    const pid = path.basename(f, '.jsonl');
+    const max = ['N2', 'N1'].includes(levelOf(pid)) ? c6.max_chars_upper : c6.max_chars;
+    const good: string[] = [];
+    const seen = new Set<string>();
+    let bad = 0;
+    for (const { line, obj } of parse(path.join(c6Dir, f))) {
+      const why = (() => {
+        if (!obj || typeof obj !== 'object') return 'not a JSON object';
+        if (typeof obj.text !== 'string') return 'text must be a string';
+        const text = normalizeSentence(obj.text);
+        const len = [...text].length;
+        if (len < c6.min_chars || len > max) return `text must be ${c6.min_chars}-${max} characters, got ${len}`;
+        if (obj.label !== 'correct') return 'label must be correct';
+        if (!REGISTERS.includes(obj.register)) return `register must be one of ${REGISTERS.join('|')}`;
+        if (typeof obj.situation !== 'string' || words(obj.situation) > 12) return 'situation must be a string of at most 12 words';
+        const pc = precheck(pid, text);
+        if (pc) return `precheck: ${pc}`;
+        if (seen.has(text) || posText.get(pid)?.has(text)) return 'duplicate';
+        const g = grams(text, c6.eval_ngram);
+        if ((evalGrams.get(pid) ?? []).some((e) => jaccard(g, e) >= c6.eval_jaccard)) return 'too close to a held-out eval sentence; write a different one';
+        seen.add(text);
+        return null;
+      })();
+      if (why) { bad++; reject('C6', pid, line, why); continue; }
+      good.push(line);
+      const unknown = new Set((obj.text.match(kanjiRe) ?? []).filter((k: string) => !knownKanji(levelOf(pid)).has(k)));
+      if (unknown.size > 2) warn(`${pid}: kanji beyond ${levelOf(pid)} lessons (${[...unknown].join('')}) in ${obj.text}`);
+    }
+    if (bad) fs.writeFileSync(path.join(c6Dir, f), good.map((l) => l + '\n').join(''));
+    const ok = !bad && good.length >= c6.per_point;
+    done('C6', pid, ok);
+    console.error(`C6 ${pid}: ${good.length} ok, ${bad} rejected${good.length < c6.per_point ? `, short: ${good.length}/${c6.per_point}` : ''}${ok ? ', done' : ''}`);
   }
 }
 if (rejectCount) console.error(`${rejectCount} lines rejected (data/claude/rejects.jsonl); their items are back in the queue`);

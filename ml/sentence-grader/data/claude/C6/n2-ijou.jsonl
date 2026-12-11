@@ -1,0 +1,6 @@
+{"text":"引き受けた以上、最後までやります。","label":"correct","register":"polite","situation":"Promising your boss to finish a project you accepted","model":"claude"}
+{"text":"試合に出る以上、勝ちたい。","label":"correct","register":"written","situation":"Stating your goal before a tennis match","model":"claude"}
+{"text":"社会人である以上、遅刻は許されない。","label":"correct","register":"written","situation":"Reminding yourself to be punctual at a new job","model":"claude"}
+{"text":"日本に住む以上、日本語を学ぶべきだ。","label":"correct","register":"written","situation":"Writing an opinion about living abroad","model":"claude"}
+{"text":"ペットを飼う以上、毎日世話をしなければならない。","label":"correct","register":"written","situation":"Telling your child what owning a dog means","model":"claude"}
+{"text":"選ばれた以上、頑張ります。","label":"correct","register":"polite","situation":"Accepting the role of class representative","model":"claude"}

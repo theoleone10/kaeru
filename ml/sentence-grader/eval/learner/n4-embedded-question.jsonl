@@ -1,0 +1,6 @@
+{"id":"L-n4-embedded-question-0-ok","point_id":"n4-embedded-question","prompt":0,"text":"トイレはどこにあるか知っていますか。","label":"correct","error_type":null}
+{"id":"L-n4-embedded-question-0-bad","point_id":"n4-embedded-question","prompt":0,"text":"トイレはどこにありますか知っていますか。","label":"incorrect","error_type":"connection","note":"Inside an embedded question use the plain form: どこにあるか."}
+{"id":"L-n4-embedded-question-1-ok","point_id":"n4-embedded-question","prompt":1,"text":"会議は何時に終わるか教えてください。","label":"correct","error_type":null}
+{"id":"L-n4-embedded-question-1-bad","point_id":"n4-embedded-question","prompt":1,"text":"会議は何時を終わるか教えてください。","label":"incorrect","error_type":"particle","note":"Time takes に: 何時に終わる."}
+{"id":"L-n4-embedded-question-2-ok","point_id":"n4-embedded-question","prompt":2,"text":"あの人が何を考えているか、全然分かりません。","label":"correct","error_type":null}
+{"id":"L-n4-embedded-question-2-bad","point_id":"n4-embedded-question","prompt":2,"text":"あの人が何を考えているだか、全然分かりません。","label":"incorrect","error_type":"ungrammatical","note":"Embedded question uses か, not だか, after a verb."}

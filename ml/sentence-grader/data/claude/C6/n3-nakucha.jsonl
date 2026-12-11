@@ -1,0 +1,6 @@
+{"text":"早く寝なきゃ。","label":"correct","register":"casual","situation":"Saying goodnight before an early morning","model":"claude"}
+{"text":"母に電話しなくちゃ。","label":"correct","register":"casual","situation":"Remembering to call your mother","model":"claude"}
+{"text":"明日までにレポートを出さなきゃ。","label":"correct","register":"casual","situation":"Worrying about a report deadline","model":"claude"}
+{"text":"牛乳を買って帰らなくちゃ。","label":"correct","register":"casual","situation":"Remembering groceries on the way home","model":"claude"}
+{"text":"雨だから傘を持っていかなきゃ。","label":"correct","register":"casual","situation":"Getting ready to leave on a rainy day","model":"claude"}
+{"text":"部屋を片付けなくちゃいけないんだ。","label":"correct","register":"casual","situation":"Turning down a friend's invitation","model":"claude"}

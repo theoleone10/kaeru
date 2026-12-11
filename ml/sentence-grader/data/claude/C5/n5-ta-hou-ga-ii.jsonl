@@ -1,0 +1,4 @@
+{"text": "タバコとお酒にやめた方がいいよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "やめる takes を or topic は, not に.", "source_text": "タバコとお酒はやめた方がいいよ。", "model": "claude"}
+{"text": "昨日タバコとお酒はやめた方がいいよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Advice can't target yesterday; past regret needs やめた方がよかった.", "source_text": "タバコとお酒はやめた方がいいよ。", "model": "claude"}
+{"text": "タバコとお酒は体に悪いだから、やめた方がいいよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective takes から directly: 悪いから, not 悪いだから.", "source_text": "タバコとお酒はやめた方がいいよ。", "model": "claude"}
+{"text": "ジャックは私の手紙を返事を書いた方がいい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Reply to a letter is 手紙に返事を書く; double を is wrong.", "source_text": "ジャックはどうしても私の手紙に返事を書こうとしない。", "model": "claude"}

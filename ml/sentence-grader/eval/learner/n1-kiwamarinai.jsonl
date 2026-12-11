@@ -1,0 +1,6 @@
+{"id":"L-n1-kiwamarinai-0-ok","point_id":"n1-kiwamarinai","prompt":0,"text":"凍った道を運転するのは危険極まりない。","label":"correct","error_type":null}
+{"id":"L-n1-kiwamarinai-0-bad","point_id":"n1-kiwamarinai","prompt":0,"text":"凍った道を運転するのは危ない極まりない。","label":"incorrect","error_type":"connection","note":"極まりない attaches to a noun or な-adjective stem, not an い-adjective."}
+{"id":"L-n1-kiwamarinai-1-ok","point_id":"n1-kiwamarinai","prompt":1,"text":"夜中の電話は迷惑極まりない。","label":"correct","error_type":null}
+{"id":"L-n1-kiwamarinai-1-bad","point_id":"n1-kiwamarinai","prompt":1,"text":"夜中の電話は迷惑が極まりない。","label":"incorrect","error_type":"particle","note":"極まりない joins directly to the noun stem; が breaks the compound."}
+{"id":"L-n1-kiwamarinai-2-ok","point_id":"n1-kiwamarinai","prompt":2,"text":"その会社の対応は無責任極まりない。","label":"correct","error_type":null}
+{"id":"L-n1-kiwamarinai-2-bad","point_id":"n1-kiwamarinai","prompt":2,"text":"その会社の対応は無責任な極まりない。","label":"incorrect","error_type":"connection","note":"極まりない attaches directly to the stem, without な."}

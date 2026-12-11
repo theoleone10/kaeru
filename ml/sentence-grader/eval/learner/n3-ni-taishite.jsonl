@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-taishite-0-ok","point_id":"n3-ni-taishite","prompt":0,"text":"店員はお客様に対して丁寧に話すべきです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-taishite-0-bad","point_id":"n3-ni-taishite","prompt":0,"text":"店員はお客様に対して丁寧な話すべきです。","label":"incorrect","error_type":"ungrammatical","note":"Adverb 丁寧に is needed before a verb; 丁寧な cannot modify 話す."}
+{"id":"L-n3-ni-taishite-1-ok","point_id":"n3-ni-taishite","prompt":1,"text":"新しい校則に対して反対する人が多いです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-taishite-1-bad","point_id":"n3-ni-taishite","prompt":1,"text":"新しい校則に対して反対する人を多いです。","label":"incorrect","error_type":"particle","note":"多い takes が for what is many, not を."}
+{"id":"L-n3-ni-taishite-2-ok","point_id":"n3-ni-taishite","prompt":2,"text":"私は早く起きるのに対して、友だちは遅く起きます。","label":"correct","error_type":null}
+{"id":"L-n3-ni-taishite-2-bad","point_id":"n3-ni-taishite","prompt":2,"text":"私は早く起きるに対して、友だちは遅く起きます。","label":"incorrect","error_type":"connection","note":"Contrast use needs の before に対して after a verb."}

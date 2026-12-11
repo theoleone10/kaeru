@@ -1,0 +1,6 @@
+{"text":"何を飲まれますか。","label":"correct","register":"polite","situation":"Asking a guest what they would like to drink","model":"claude"}
+{"text":"いつ戻られますか。","label":"correct","register":"polite","situation":"Asking a manager when they will return","model":"claude"}
+{"text":"社長は明日、大阪へ行かれます。","label":"correct","register":"polite","situation":"Telling a client about the president's schedule","model":"claude"}
+{"text":"先生は週末、よく山に登られます。","label":"correct","register":"polite","situation":"Describing a teacher's hobby","model":"claude"}
+{"text":"部長は来週、休みを取られるそうです。","label":"correct","register":"polite","situation":"Telling a coworker about the manager's vacation","model":"claude"}
+{"text":"これから校長先生が話されます。","label":"correct","register":"polite","situation":"Introducing the principal at a school ceremony","model":"claude"}

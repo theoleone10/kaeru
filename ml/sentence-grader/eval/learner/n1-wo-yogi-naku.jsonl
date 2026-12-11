@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-yogi-naku-0-ok","point_id":"n1-wo-yogi-naku","prompt":0,"text":"大雪のため、その路線は運休を余儀なくされた。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yogi-naku-0-bad","point_id":"n1-wo-yogi-naku","prompt":0,"text":"大雪のため、その路線は運休するを余儀なくされた。","label":"incorrect","error_type":"connection","note":"を余儀なくされる takes a noun, not a verb like 運休する."}
+{"id":"L-n1-wo-yogi-naku-1-ok","point_id":"n1-wo-yogi-naku","prompt":1,"text":"不況のため、工場は閉鎖を余儀なくされた。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yogi-naku-1-bad","point_id":"n1-wo-yogi-naku","prompt":1,"text":"不況のため、工場を閉鎖を余儀なくされた。","label":"incorrect","error_type":"particle","note":"The subject of the passive takes は; を is wrong here."}
+{"id":"L-n1-wo-yogi-naku-2-ok","point_id":"n1-wo-yogi-naku","prompt":2,"text":"けがのため、選手は引退を余儀なくされた。","label":"correct","error_type":null}
+{"id":"L-n1-wo-yogi-naku-2-bad","point_id":"n1-wo-yogi-naku","prompt":2,"text":"けがのため、選手は引退を余儀なくした。","label":"incorrect","error_type":"ungrammatical","note":"余儀なくされる is passive; 余儀なくした is not a valid form."}

@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-mo-kakawarazu-0-ok","point_id":"n2-ni-mo-kakawarazu","prompt":0,"text":"大雪にもかかわらず、電車は時間どおりに走った。","label":"correct","error_type":null}
+{"id":"L-n2-ni-mo-kakawarazu-0-bad","point_id":"n2-ni-mo-kakawarazu","prompt":0,"text":"大雪にもかかわらず、電車は時間どおりに走らなかった。","label":"incorrect","error_type":"meaning","note":"にもかかわらず needs an unexpected result; stopping in heavy snow is expected."}
+{"id":"L-n2-ni-mo-kakawarazu-1-ok","point_id":"n2-ni-mo-kakawarazu","prompt":1,"text":"休みだったにもかかわらず、父は仕事に行った。","label":"correct","error_type":null}
+{"id":"L-n2-ni-mo-kakawarazu-1-bad","point_id":"n2-ni-mo-kakawarazu","prompt":1,"text":"休みなにもかかわらず、父は仕事に行った。","label":"incorrect","error_type":"connection","note":"With a noun, use 休みにもかかわらず or 休みであるにもかかわらず, not な."}
+{"id":"L-n2-ni-mo-kakawarazu-2-ok","point_id":"n2-ni-mo-kakawarazu","prompt":2,"text":"注意されたにもかかわらず、友達は嵐の中に出かけた。","label":"correct","error_type":null}
+{"id":"L-n2-ni-mo-kakawarazu-2-bad","point_id":"n2-ni-mo-kakawarazu","prompt":2,"text":"注意されたにもかかわらず、友達は嵐の中に出かけなかった。","label":"incorrect","error_type":"meaning","note":"にもかかわらず needs an unexpected contrast; not going out after a warning is expected."}

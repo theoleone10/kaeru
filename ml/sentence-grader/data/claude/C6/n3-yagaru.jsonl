@@ -1,0 +1,6 @@
+{"text":"笑いやがって！","label":"correct","register":"casual","situation":"Getting angry at someone mocking you","model":"claude"}
+{"text":"あいつ、また遅刻しやがった。","label":"correct","register":"casual","situation":"Grumbling about a teammate who is always late","model":"claude"}
+{"text":"人の話をちゃんと聞きやがれ！","label":"correct","register":"casual","situation":"Yelling at a rude guy who keeps interrupting","model":"claude"}
+{"text":"隣の犬、また夜中に吠えやがって。","label":"correct","register":"casual","situation":"Complaining about a neighbour's noisy dog","model":"claude"}
+{"text":"弟のやつ、俺のケーキを食べやがった。","label":"correct","register":"casual","situation":"Finding your brother ate your cake","model":"claude"}
+{"text":"兄貴のやつ、勝手に俺の服を着やがって。","label":"correct","register":"casual","situation":"Complaining that your older brother borrowed your clothes","model":"claude"}

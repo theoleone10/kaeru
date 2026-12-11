@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-irregular-0-ok","point_id":"n5-te-form-irregular","prompt":0,"text":"昨日、京都に行って、お寺を見ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-irregular-0-bad","point_id":"n5-te-form-irregular","prompt":0,"text":"昨日、京都に行きって、お寺を見ました。","label":"incorrect","error_type":"connection","note":"行く becomes 行って; 行きって keeps the stem ending."}
+{"id":"L-n5-te-form-irregular-1-ok","point_id":"n5-te-form-irregular","prompt":1,"text":"宿題をして、すぐテレビを見ました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-irregular-1-bad","point_id":"n5-te-form-irregular","prompt":1,"text":"宿題をしって、すぐテレビを見ました。","label":"incorrect","error_type":"ungrammatical","note":"する becomes して; しって is wrong."}
+{"id":"L-n5-te-form-irregular-2-ok","point_id":"n5-te-form-irregular","prompt":2,"text":"姉が来て、一緒にお茶を飲みました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-irregular-2-bad","point_id":"n5-te-form-irregular","prompt":2,"text":"姉が来って、一緒にお茶を飲みました。","label":"incorrect","error_type":"connection","note":"来る becomes 来て; 来って is wrong."}

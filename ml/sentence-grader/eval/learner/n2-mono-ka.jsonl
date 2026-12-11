@@ -1,0 +1,6 @@
+{"id":"L-n2-mono-ka-0-ok","point_id":"n2-mono-ka","prompt":0,"text":"あの失礼な店には、もう行くもんか。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ka-0-bad","point_id":"n2-mono-ka","prompt":0,"text":"あの失礼な店には、もう行くのもんか。","label":"incorrect","error_type":"connection","note":"もんか attaches directly to plain form, no の."}
+{"id":"L-n2-mono-ka-1-ok","point_id":"n2-mono-ka","prompt":1,"text":"ライバルになんか、負けるもんか。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ka-1-bad","point_id":"n2-mono-ka","prompt":1,"text":"ライバルをなんか、負けるもんか。","label":"incorrect","error_type":"particle","note":"負ける takes に; を is wrong."}
+{"id":"L-n2-mono-ka-2-ok","point_id":"n2-mono-ka","prompt":2,"text":"あいつの言い訳なんか、信じるものか。","label":"correct","error_type":null}
+{"id":"L-n2-mono-ka-2-bad","point_id":"n2-mono-ka","prompt":2,"text":"あいつの言い訳なんか、信じますものか。","label":"incorrect","error_type":"connection","note":"ものか follows plain form; polite is ものですか."}

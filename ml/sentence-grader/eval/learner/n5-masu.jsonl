@@ -1,0 +1,6 @@
+{"id":"L-n5-masu-0-ok","point_id":"n5-masu","prompt":0,"text":"今夜は十一時に寝ます。","label":"correct","error_type":null}
+{"id":"L-n5-masu-0-bad","point_id":"n5-masu","prompt":0,"text":"今夜は十一時で寝ます。","label":"incorrect","error_type":"lookalike","note":"A clock time takes に, not で."}
+{"id":"L-n5-masu-1-ok","point_id":"n5-masu","prompt":1,"text":"明日は学校へ行きます。","label":"correct","error_type":null}
+{"id":"L-n5-masu-1-bad","point_id":"n5-masu","prompt":1,"text":"明日は学校へ行きますだ。","label":"incorrect","error_type":"register","note":"Plain だ cannot follow polite ます."}
+{"id":"L-n5-masu-2-ok","point_id":"n5-masu","prompt":2,"text":"毎日六時に帰ります。","label":"correct","error_type":null}
+{"id":"L-n5-masu-2-bad","point_id":"n5-masu","prompt":2,"text":"毎日六時に帰ます。","label":"incorrect","error_type":"ungrammatical","note":"帰る is a う-verb: 帰ります, not 帰ます."}

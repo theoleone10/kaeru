@@ -1,0 +1,7 @@
+{"text": "私は彼を報復するつもりだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "報復する takes the target with に, not を.", "source_text": "私は彼に報復するつもりだ。", "model": "claude"}
+{"text": "彼女は試験を合格するつもりで、一生懸命に勉強した。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "合格する takes the exam with に: 試験に合格する.", "source_text": "彼女は試験に失敗しないように、一生懸命に勉強した。", "model": "claude"}
+{"text": "トムは明日、電車が遅れないつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "つもり is one's own intention; trains being late isn't Tom's act.", "source_text": "トムはめったに遅刻しない。", "model": "claude"}
+{"text": "トムは来年、背が高くなるつもりだ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Growing taller isn't controllable; つもり needs a volitional act.", "source_text": "トムはめったに遅刻しない。", "model": "claude"}
+{"text": "部長、今回は会議に出ないつもりだよ。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual だよ to one's manager clashes; needs つもりです.", "source_text": "今回はしないよ。", "model": "claude"}
+{"text": "今回は映画を見るに行かないつもりだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Purpose with 行く uses the stem: 見に行く, not 見るに.", "source_text": "今回はしないよ。", "model": "claude"}
+{"text": "今回は雨が降らないつもりだよ。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Rain has no intention; つもり needs a person's volitional act.", "source_text": "今回はしないよ。", "model": "claude"}

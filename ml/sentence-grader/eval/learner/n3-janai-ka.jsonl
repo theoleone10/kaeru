@@ -1,0 +1,6 @@
+{"id":"L-n3-janai-ka-0-ok","point_id":"n3-janai-ka","prompt":0,"text":"だから言ったじゃないですか。","label":"correct","error_type":null}
+{"id":"L-n3-janai-ka-0-bad","point_id":"n3-janai-ka","prompt":0,"text":"だから言ったじゃないかですか。","label":"incorrect","error_type":"ungrammatical","note":"じゃないか cannot be followed by ですか."}
+{"id":"L-n3-janai-ka-1-ok","point_id":"n3-janai-ka","prompt":1,"text":"そのコート、よく似合うんじゃない？","label":"correct","error_type":null}
+{"id":"L-n3-janai-ka-1-bad","point_id":"n3-janai-ka","prompt":1,"text":"そのコート、よく似合うんだじゃない？","label":"incorrect","error_type":"connection","note":"じゃない attaches to んだ-less plain form; んだじゃない is wrong."}
+{"id":"L-n3-janai-ka-2-ok","point_id":"n3-janai-ka","prompt":2,"text":"東京の電車は混んでるじゃないですか。","label":"correct","error_type":null}
+{"id":"L-n3-janai-ka-2-bad","point_id":"n3-janai-ka","prompt":2,"text":"東京の電車を混んでるじゃないですか。","label":"incorrect","error_type":"particle","note":"Topic of the adjective-like state needs は or が, not を."}

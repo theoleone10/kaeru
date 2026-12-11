@@ -1,0 +1,7 @@
+{"text": "相手のことがわかるために質問をする。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "Non-volitional わかる needs ように, not ために.", "source_text": "相手のことを知るために質問をする。", "model": "claude"}
+{"text": "我々は自由になれるために戦う。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "A potential verb needs ように, not ために.", "source_text": "我々は自由の為に戦う。", "model": "claude"}
+{"text": "この道路は工事が終わったため通行止めだ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Finished construction is no reason for the road to be closed.", "source_text": "この道路は工事中のため通行止めだ。", "model": "claude"}
+{"text": "この道路を工事中のため通行止めだ。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The topic needs は; を has no verb to attach to.", "source_text": "この道路は工事中のため通行止めだ。", "model": "claude"}
+{"text": "相手のことに知るために質問をする。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "知る takes its object with を, not に.", "source_text": "相手のことを知るために質問をする。", "model": "claude"}
+{"text": "我々を自由の為に戦う。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The subject of 戦う needs は, not を.", "source_text": "我々は自由の為に戦う。", "model": "claude"}
+{"text": "あなたにお礼を言うために電話するでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "するでした is not a valid past; should be しました.", "source_text": "あなたにお礼を言うために電話した。", "model": "claude"}

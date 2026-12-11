@@ -1,0 +1,6 @@
+{"text": "その歌を聞くと、子供を急に泣き出した。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The child is the subject of 泣き出す; needs が, not を.", "source_text": "その歌を聞くといつも子供の頃を思い出す。", "model": "claude"}
+{"text": "その歌をみんなで一緒に歌い出しましょう。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "出す (sudden start) cannot be used in an invitation; use 歌いましょう.", "source_text": "その歌を聞くといつも子供の頃を思い出す。", "model": "claude"}
+{"text": "この写真を見て、来年から写真を習い出すことにしたの。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "A planned, deliberate start needs 習い始める, not 出す.", "source_text": "この写真を見るといつも昔のことを思い出すの。", "model": "claude"}
+{"text": "この絵を見るたら、妹は必ず泣き出す。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "見るたら is not a form; should be 見たら or 見ると.", "source_text": "この絵を見ると必ず亡き母を思い出す。", "model": "claude"}
+{"text": "外へ出ると、急に雨を降り出した。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Rain is the subject of 降り出す; needs が, not を.", "source_text": "私は彼を案内して外へ連れ出した。", "model": "claude"}
+{"text": "来週から毎日図書館で勉強し出します。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A scheduled start needs 勉強し始めます; 出す means sudden start.", "source_text": "そんなにたくさんの本の代金を払うことはできないことを突然思い出した。", "model": "claude"}

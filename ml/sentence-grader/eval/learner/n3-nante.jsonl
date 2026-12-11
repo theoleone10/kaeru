@@ -1,0 +1,6 @@
+{"id":"L-n3-nante-0-ok","point_id":"n3-nante","prompt":0,"text":"私が賞をもらえるなんて、信じられない。","label":"correct","error_type":null}
+{"id":"L-n3-nante-0-bad","point_id":"n3-nante","prompt":0,"text":"私が賞をもらえるなんてで、信じられない。","label":"incorrect","error_type":"ungrammatical","note":"なんて cannot be followed by で here."}
+{"id":"L-n3-nante-1-ok","point_id":"n3-nante","prompt":1,"text":"月曜日なんて、大嫌い。","label":"correct","error_type":null}
+{"id":"L-n3-nante-1-bad","point_id":"n3-nante","prompt":1,"text":"月曜日がなんて、大嫌い。","label":"incorrect","error_type":"particle","note":"なんて attaches directly to the noun; が cannot precede it."}
+{"id":"L-n3-nante-2-ok","point_id":"n3-nante","prompt":2,"text":"料理なんて、そんなことないよ。","label":"correct","error_type":null}
+{"id":"L-n3-nante-2-bad","point_id":"n3-nante","prompt":2,"text":"料理なんて、そんなことないだよ。","label":"incorrect","error_type":"connection","note":"い-adjective ない cannot take だ."}

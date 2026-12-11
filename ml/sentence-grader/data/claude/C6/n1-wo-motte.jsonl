@@ -1,0 +1,6 @@
+{"text":"身をもって学んだ。","label":"correct","register":"written","situation":"Saying you learned from personal experience","model":"claude"}
+{"text":"誠意をもって謝った。","label":"correct","register":"written","situation":"Saying someone apologized sincerely","model":"claude"}
+{"text":"今月末をもって退職いたします。","label":"correct","register":"polite","situation":"Announcing your retirement at month end","model":"claude"}
+{"text":"本日の営業は午後八時をもちまして終了いたします。","label":"correct","register":"polite","situation":"Store announcement about closing time","model":"claude"}
+{"text":"合格者は掲示をもって発表します。","label":"correct","register":"polite","situation":"School explaining how results are announced","model":"claude"}
+{"text":"この件は多数決をもって決めます。","label":"correct","register":"polite","situation":"Chairperson explaining a vote at a meeting","model":"claude"}

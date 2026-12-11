@@ -1,0 +1,6 @@
+{"id":"L-n4-zu-ni-0-ok","point_id":"n4-zu-ni","prompt":0,"text":"誰にも言わずに引っ越しました。","label":"correct","error_type":null}
+{"id":"L-n4-zu-ni-0-bad","point_id":"n4-zu-ni","prompt":0,"text":"誰にも言わないずに引っ越しました。","label":"incorrect","error_type":"connection","note":"ずに replaces ない; 言わないずに keeps ない."}
+{"id":"L-n4-zu-ni-1-ok","point_id":"n4-zu-ni","prompt":1,"text":"本を見ずに答えました。","label":"correct","error_type":null}
+{"id":"L-n4-zu-ni-1-bad","point_id":"n4-zu-ni","prompt":1,"text":"本に見ずに答えました。","label":"incorrect","error_type":"particle","note":"The object of 見る needs を, not に."}
+{"id":"L-n4-zu-ni-2-ok","point_id":"n4-zu-ni","prompt":2,"text":"あきらめずに頑張ってください。","label":"correct","error_type":null}
+{"id":"L-n4-zu-ni-2-bad","point_id":"n4-zu-ni","prompt":2,"text":"あきらめずに頑張てください。","label":"incorrect","error_type":"ungrammatical","note":"Te-form of 頑張る is 頑張って."}

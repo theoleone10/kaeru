@@ -1,0 +1,6 @@
+{"id":"L-n4-node-0-ok","point_id":"n4-node","prompt":0,"text":"雨が強いので、タクシーに乗ります。","label":"correct","error_type":null}
+{"id":"L-n4-node-0-bad","point_id":"n4-node","prompt":0,"text":"雨が強いなので、タクシーに乗ります。","label":"incorrect","error_type":"connection","note":"い-adjective takes plain form + ので, not なので."}
+{"id":"L-n4-node-1-ok","point_id":"n4-node","prompt":1,"text":"頭痛がするので、早く帰ってもいいですか。","label":"correct","error_type":null}
+{"id":"L-n4-node-1-bad","point_id":"n4-node","prompt":1,"text":"頭痛をするので、早く帰ってもいいですか。","label":"incorrect","error_type":"particle","note":"頭痛がする takes が, not を."}
+{"id":"L-n4-node-2-ok","point_id":"n4-node","prompt":2,"text":"バスが遅れたので、学校に遅刻しました。","label":"correct","error_type":null}
+{"id":"L-n4-node-2-bad","point_id":"n4-node","prompt":2,"text":"バスが遅れたので、学校に遅刻しますした。","label":"incorrect","error_type":"ungrammatical","note":"遅刻しますした is a broken polite past; should be 遅刻しました."}

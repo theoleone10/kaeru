@@ -1,0 +1,6 @@
+{"text":"明日、病院に行く。","label":"correct","register":"casual","situation":"Telling your partner about a doctor visit","model":"claude"}
+{"text":"来週、大阪へ行きます。","label":"correct","register":"polite","situation":"Telling a coworker about a business trip","model":"claude"}
+{"text":"友だちがうちに来ます。","label":"correct","register":"polite","situation":"Explaining weekend plans to a teacher","model":"claude"}
+{"text":"午後、銀行に行きます。","label":"correct","register":"polite","situation":"Telling your boss where you're going this afternoon","model":"claude"}
+{"text":"先週、デパートへ行った。","label":"correct","register":"casual","situation":"Telling a friend about last week's shopping","model":"claude"}
+{"text":"今日は早く家へ帰るよ。","label":"correct","register":"casual","situation":"Letting your family know you'll be home early","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n3-toori-0-ok","point_id":"n3-toori","prompt":0,"text":"レシピのとおりに作った。","label":"correct","error_type":null}
+{"id":"L-n3-toori-0-bad","point_id":"n3-toori","prompt":0,"text":"レシピのとおりに作ったです。","label":"incorrect","error_type":"register","note":"Plain past 作った cannot take です; use 作りました."}
+{"id":"L-n3-toori-1-ok","point_id":"n3-toori","prompt":1,"text":"テストは思ったとおり難しかった。","label":"correct","error_type":null}
+{"id":"L-n3-toori-1-bad","point_id":"n3-toori","prompt":1,"text":"テストは思ったとおり難しいだった。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective 難しい cannot take だった; use 難しかった."}
+{"id":"L-n3-toori-2-ok","point_id":"n3-toori","prompt":2,"text":"電車は予定どおりに着いた。","label":"correct","error_type":null}
+{"id":"L-n3-toori-2-bad","point_id":"n3-toori","prompt":2,"text":"電車は予定どおりに着きた。","label":"incorrect","error_type":"ungrammatical","note":"Past of 着く is 着いた, not 着きた."}

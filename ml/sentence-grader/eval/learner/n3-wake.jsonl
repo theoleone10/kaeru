@@ -1,0 +1,6 @@
+{"id":"L-n3-wake-0-ok","point_id":"n3-wake","prompt":0,"text":"どうりでフランス語が上手なわけですね。","label":"correct","error_type":null}
+{"id":"L-n3-wake-0-bad","point_id":"n3-wake","prompt":0,"text":"どうりでフランス語を上手なわけですね。","label":"incorrect","error_type":"particle","note":"上手 takes が for the skill, not を."}
+{"id":"L-n3-wake-1-ok","point_id":"n3-wake","prompt":1,"text":"今日は祝日だから、電車が空いているわけだ。","label":"correct","error_type":null}
+{"id":"L-n3-wake-1-bad","point_id":"n3-wake","prompt":1,"text":"今日は祝日だから、電車が空いているわけだです。","label":"incorrect","error_type":"register","note":"わけだです stacks casual and polite endings."}
+{"id":"L-n3-wake-2-ok","point_id":"n3-wake","prompt":2,"text":"マラソンを走ったなら、疲れているわけですね。","label":"correct","error_type":null}
+{"id":"L-n3-wake-2-bad","point_id":"n3-wake","prompt":2,"text":"マラソンを走ったなら、疲れているなわけですね。","label":"incorrect","error_type":"connection","note":"な cannot follow a verb before わけ."}

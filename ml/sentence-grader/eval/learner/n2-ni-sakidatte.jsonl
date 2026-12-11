@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-sakidatte-0-ok","point_id":"n2-ni-sakidatte","prompt":0,"text":"コンサートに先立ち、短い講演を行います。","label":"correct","error_type":null}
+{"id":"L-n2-ni-sakidatte-0-bad","point_id":"n2-ni-sakidatte","prompt":0,"text":"コンサートに先立ち、短い講演が行います。","label":"incorrect","error_type":"particle","note":"行う as active verb needs を, or passive 行われます."}
+{"id":"L-n2-ni-sakidatte-1-ok","point_id":"n2-ni-sakidatte","prompt":1,"text":"ツアーを始めるに先立って、ガイドが日程を説明します。","label":"correct","error_type":null}
+{"id":"L-n2-ni-sakidatte-1-bad","point_id":"n2-ni-sakidatte","prompt":1,"text":"ツアーを始めたに先立って、ガイドが日程を説明します。","label":"incorrect","error_type":"connection","note":"に先立って takes dictionary form, not た-form."}
+{"id":"L-n2-ni-sakidatte-2-ok","point_id":"n2-ni-sakidatte","prompt":2,"text":"出発に先立ち、切符をご確認ください。","label":"correct","error_type":null}
+{"id":"L-n2-ni-sakidatte-2-bad","point_id":"n2-ni-sakidatte","prompt":2,"text":"出発に先立ち、切符をご確認してください。","label":"incorrect","error_type":"register","note":"ご確認してください wrongly mixes honorific ご with して."}

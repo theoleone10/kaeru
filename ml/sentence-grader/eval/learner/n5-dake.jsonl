@@ -1,0 +1,6 @@
+{"id":"L-n5-dake-0-ok","point_id":"n5-dake","prompt":0,"text":"朝は水だけ飲みます。","label":"correct","error_type":null}
+{"id":"L-n5-dake-0-bad","point_id":"n5-dake","prompt":0,"text":"朝はだけ水を飲みます。","label":"incorrect","error_type":"connection","note":"だけ must follow the noun: 水だけ."}
+{"id":"L-n5-dake-1-ok","point_id":"n5-dake","prompt":1,"text":"りんごを一つだけください。","label":"correct","error_type":null}
+{"id":"L-n5-dake-1-bad","point_id":"n5-dake","prompt":1,"text":"りんごが一つだけください。","label":"incorrect","error_type":"particle","note":"ください takes its object with を, not が."}
+{"id":"L-n5-dake-2-ok","point_id":"n5-dake","prompt":2,"text":"休みは日曜日だけです。","label":"correct","error_type":null}
+{"id":"L-n5-dake-2-bad","point_id":"n5-dake","prompt":2,"text":"休みは日曜日だけだです。","label":"incorrect","error_type":"connection","note":"だ cannot follow だけ before です."}

@@ -1,0 +1,6 @@
+{"text":"祖父にお年玉をもらった。","label":"correct","register":"casual","situation":"Telling a friend about New Year money","model":"claude"}
+{"text":"駅で地図をもらいました。","label":"correct","register":"polite","situation":"Explaining where you got the map","model":"claude"}
+{"text":"姉にマフラーをもらった。","label":"correct","register":"casual","situation":"Showing off a scarf from your sister","model":"claude"}
+{"text":"隣の人からりんごをもらいました。","label":"correct","register":"polite","situation":"Telling a coworker about a neighbour's gift","model":"claude"}
+{"text":"社長から時計をいただきました。","label":"correct","register":"polite","situation":"Mentioning a gift from the company president","model":"claude"}
+{"text":"誕生日に母から花をもらった。","label":"correct","register":"casual","situation":"Telling a friend about your birthday","model":"claude"}

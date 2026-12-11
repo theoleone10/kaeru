@@ -1,0 +1,6 @@
+{"text":"もっと大きいのがいいです。","label":"correct","register":"polite","situation":"Asking for a bigger T-shirt at a shop","model":"claude"}
+{"text":"静かなのがいいな。","label":"correct","register":"casual","situation":"Choosing a hotel room with a friend","model":"claude"}
+{"text":"古いのはもう使わない。","label":"correct","register":"casual","situation":"Talking about your old phone after buying a new one","model":"claude"}
+{"text":"一番安いのを買いました。","label":"correct","register":"polite","situation":"Saying which rice cooker you bought","model":"claude"}
+{"text":"私のはこれです。","label":"correct","register":"polite","situation":"Pointing out your bag among several at a party","model":"claude"}
+{"text":"甘いのが食べたい。","label":"correct","register":"casual","situation":"Choosing a snack at a convenience store","model":"claude"}

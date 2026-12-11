@@ -1,0 +1,6 @@
+{"id":"L-n2-eru-uru-0-ok","point_id":"n2-eru-uru","prompt":0,"text":"こんな間違いは誰にでも起こり得る。","label":"correct","error_type":null}
+{"id":"L-n2-eru-uru-0-bad","point_id":"n2-eru-uru","prompt":0,"text":"こんな間違いは誰にでも起こるうる。","label":"incorrect","error_type":"connection","note":"得る attaches to the verb stem 起こり, not 起こる."}
+{"id":"L-n2-eru-uru-1-ok","point_id":"n2-eru-uru","prompt":1,"text":"そんなうわさは、あり得ない。","label":"correct","error_type":null}
+{"id":"L-n2-eru-uru-1-bad","point_id":"n2-eru-uru","prompt":1,"text":"そんなうわさは、ありうるない。","label":"incorrect","error_type":"ungrammatical","note":"Negative is あり得ない; ありうるない is broken."}
+{"id":"L-n2-eru-uru-2-ok","point_id":"n2-eru-uru","prompt":2,"text":"来年、また物価が上がり得る。","label":"correct","error_type":null}
+{"id":"L-n2-eru-uru-2-bad","point_id":"n2-eru-uru","prompt":2,"text":"来年、また物価を上がり得る。","label":"incorrect","error_type":"particle","note":"Subject of 上がる takes が, not を."}

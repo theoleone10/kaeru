@@ -1,0 +1,6 @@
+{"id":"L-n2-jou-0-ok","point_id":"n2-jou","prompt":0,"text":"健康上の理由で、部活をやめました。","label":"correct","error_type":null}
+{"id":"L-n2-jou-0-bad","point_id":"n2-jou","prompt":0,"text":"健康上な理由で、部活をやめました。","label":"incorrect","error_type":"connection","note":"上 links with の, not な."}
+{"id":"L-n2-jou-1-ok","point_id":"n2-jou","prompt":1,"text":"経験上、朝が一番勉強しやすい。","label":"correct","error_type":null}
+{"id":"L-n2-jou-1-bad","point_id":"n2-jou","prompt":1,"text":"経験上、朝を一番勉強しやすい。","label":"incorrect","error_type":"particle","note":"勉強しやすい takes が for the topic, not を."}
+{"id":"L-n2-jou-2-ok","point_id":"n2-jou","prompt":2,"text":"立場上、コメントできません。","label":"correct","error_type":null}
+{"id":"L-n2-jou-2-bad","point_id":"n2-jou","prompt":2,"text":"立場上、コメントでません。","label":"incorrect","error_type":"ungrammatical","note":"できません is needed; でません is broken here."}

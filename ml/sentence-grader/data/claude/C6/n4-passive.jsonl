@@ -1,0 +1,6 @@
+{"text":"母に怒られた。","label":"correct","register":"casual","situation":"Telling a friend your mother scolded you","model":"claude"}
+{"text":"犬にかまれました。","label":"correct","register":"polite","situation":"Explaining an injury to a doctor","model":"claude"}
+{"text":"財布を盗まれました。","label":"correct","register":"polite","situation":"Reporting a theft at the police box","model":"claude"}
+{"text":"弟に日記を読まれた。","label":"correct","register":"casual","situation":"Annoyed that your brother read your diary","model":"claude"}
+{"text":"この歌は世界中で歌われている。","label":"correct","register":"casual","situation":"Talking about a famous song","model":"claude"}
+{"text":"電車で知らない人に話しかけられました。","label":"correct","register":"polite","situation":"Describing a stranger speaking to you on the train","model":"claude"}

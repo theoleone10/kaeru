@@ -1,0 +1,6 @@
+{"id":"L-n2-zu-ni-wa-irarenai-0-ok","point_id":"n2-zu-ni-wa-irarenai","prompt":0,"text":"子犬を見ると、笑わずにはいられない。","label":"correct","error_type":null}
+{"id":"L-n2-zu-ni-wa-irarenai-0-bad","point_id":"n2-zu-ni-wa-irarenai","prompt":0,"text":"子犬を見ると、笑わずにはいられるない。","label":"incorrect","error_type":"ungrammatical","note":"いられない cannot be changed to いられるない."}
+{"id":"L-n2-zu-ni-wa-irarenai-1-ok","point_id":"n2-zu-ni-wa-irarenai","prompt":1,"text":"友達の冗談に笑わずにはいられなかった。","label":"correct","error_type":null}
+{"id":"L-n2-zu-ni-wa-irarenai-1-bad","point_id":"n2-zu-ni-wa-irarenai","prompt":1,"text":"友達の冗談に笑わないずにはいられなかった。","label":"incorrect","error_type":"connection","note":"ずに attaches directly to the ない-stem (笑わ), not to 笑わない."}
+{"id":"L-n2-zu-ni-wa-irarenai-2-ok","point_id":"n2-zu-ni-wa-irarenai","prompt":2,"text":"妹が一人で旅行すると、心配せずにはいられない。","label":"correct","error_type":null}
+{"id":"L-n2-zu-ni-wa-irarenai-2-bad","point_id":"n2-zu-ni-wa-irarenai","prompt":2,"text":"妹が一人で旅行すると、心配しずにはいられない。","label":"incorrect","error_type":"connection","note":"する becomes せ before ず; しず is wrong."}

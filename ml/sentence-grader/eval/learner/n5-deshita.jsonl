@@ -1,0 +1,6 @@
+{"id":"L-n5-deshita-0-ok","point_id":"n5-deshita","prompt":0,"text":"昨日は雪でした。","label":"correct","error_type":null}
+{"id":"L-n5-deshita-0-bad","point_id":"n5-deshita","prompt":0,"text":"昨日は寒いでした。","label":"incorrect","error_type":"connection","note":"い-adjective past is 寒かったです, not 寒いでした."}
+{"id":"L-n5-deshita-1-ok","point_id":"n5-deshita","prompt":1,"text":"昨日は仕事が休みでした。","label":"correct","error_type":null}
+{"id":"L-n5-deshita-1-bad","point_id":"n5-deshita","prompt":1,"text":"昨日は仕事を休みでした。","label":"incorrect","error_type":"particle","note":"The thing that was a day off takes が or は, not を."}
+{"id":"L-n5-deshita-2-ok","point_id":"n5-deshita","prompt":2,"text":"テストは簡単じゃなかったです。","label":"correct","error_type":null}
+{"id":"L-n5-deshita-2-bad","point_id":"n5-deshita","prompt":2,"text":"テストは簡単じゃないでした。","label":"incorrect","error_type":"connection","note":"じゃないでした is invalid; use じゃなかったです."}

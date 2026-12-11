@@ -1,0 +1,6 @@
+{"id":"L-n1-wo-oite-0-ok","point_id":"n1-wo-oite","prompt":0,"text":"彼女をおいて、このプロジェクトを引っ張れる人はいない。","label":"correct","error_type":null}
+{"id":"L-n1-wo-oite-0-bad","point_id":"n1-wo-oite","prompt":0,"text":"彼女をおいて、このプロジェクトを引っ張れる人はいる。","label":"incorrect","error_type":"meaning","note":"をおいて requires a negative ending; いる contradicts the point."}
+{"id":"L-n1-wo-oite-1-ok","point_id":"n1-wo-oite","prompt":1,"text":"新鮮な寿司なら、この市場をおいてほかにない。","label":"correct","error_type":null}
+{"id":"L-n1-wo-oite-1-bad","point_id":"n1-wo-oite","prompt":1,"text":"新鮮な寿司なら、この市場をおいてほかなない。","label":"incorrect","error_type":"ungrammatical","note":"ほかに is required before ない; ほかなない is broken."}
+{"id":"L-n1-wo-oite-2-ok","point_id":"n1-wo-oite","prompt":2,"text":"この味が出せるのは、祖母をおいてほかにいない。","label":"correct","error_type":null}
+{"id":"L-n1-wo-oite-2-bad","point_id":"n1-wo-oite","prompt":2,"text":"この味が出せるのは、祖母だをおいてほかにいない。","label":"incorrect","error_type":"connection","note":"をおいて attaches directly to the noun, without だ."}

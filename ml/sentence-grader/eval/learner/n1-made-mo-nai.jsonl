@@ -1,0 +1,6 @@
+{"id":"L-n1-made-mo-nai-0-ok","point_id":"n1-made-mo-nai","prompt":0,"text":"駅は近いから、タクシーを呼ぶまでもない。","label":"correct","error_type":null}
+{"id":"L-n1-made-mo-nai-0-bad","point_id":"n1-made-mo-nai","prompt":0,"text":"駅は近いから、タクシーが呼ぶまでもない。","label":"incorrect","error_type":"particle","note":"Object of 呼ぶ takes を; が is wrong here."}
+{"id":"L-n1-made-mo-nai-1-ok","point_id":"n1-made-mo-nai","prompt":1,"text":"安全第一は言うまでもない。","label":"correct","error_type":null}
+{"id":"L-n1-made-mo-nai-1-bad","point_id":"n1-made-mo-nai","prompt":1,"text":"安全第一は言わないまでもない。","label":"incorrect","error_type":"connection","note":"までもない attaches to the dictionary form, not the ない-form."}
+{"id":"L-n1-made-mo-nai-2-ok","point_id":"n1-made-mo-nai","prompt":2,"text":"答えは明らかだから、確かめるまでもない。","label":"correct","error_type":null}
+{"id":"L-n1-made-mo-nai-2-bad","point_id":"n1-made-mo-nai","prompt":2,"text":"答えは不明だから、確かめるまでもない。","label":"incorrect","error_type":"meaning","note":"までもない needs an obvious matter; an unknown answer contradicts it."}

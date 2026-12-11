@@ -1,0 +1,6 @@
+{"id":"L-n4-zutsu-0-ok","point_id":"n4-zutsu","prompt":0,"text":"みんな、お菓子を二つずつ取ってください。","label":"correct","error_type":null}
+{"id":"L-n4-zutsu-0-bad","point_id":"n4-zutsu","prompt":0,"text":"みんな、お菓子ずつ取ってください。","label":"incorrect","error_type":"connection","note":"ずつ follows a quantity, not a bare noun."}
+{"id":"L-n4-zutsu-1-ok","point_id":"n4-zutsu","prompt":1,"text":"毎日、少しずつよくなっています。","label":"correct","error_type":null}
+{"id":"L-n4-zutsu-1-bad","point_id":"n4-zutsu","prompt":1,"text":"毎日、少ずつよくなっています。","label":"incorrect","error_type":"ungrammatical","note":"少し keeps し before ずつ: 少しずつ."}
+{"id":"L-n4-zutsu-2-ok","point_id":"n4-zutsu","prompt":2,"text":"毎日、新しい漢字を三つずつ覚えています。","label":"correct","error_type":null}
+{"id":"L-n4-zutsu-2-bad","point_id":"n4-zutsu","prompt":2,"text":"毎日、新しい漢字を三つにずつ覚えています。","label":"incorrect","error_type":"particle","note":"ずつ attaches directly after the quantity, with no に."}

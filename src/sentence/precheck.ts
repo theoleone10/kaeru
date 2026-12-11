@@ -14,6 +14,7 @@ interface PointConfig {
   target_forms: string[];
   sentence_prompts?: string[];
   accept_note?: string;
+  two_sentences?: boolean;
 }
 
 const CONFIG = (pointsFile as { points: Record<string, PointConfig> }).points;
@@ -166,6 +167,23 @@ function overlap(a: string, b: string): number {
   return dp[y.length] / Math.max(x.length, y.length);
 }
 
+const hasMore = (tail: string) => tail.replace(/[。！？!?」』）)\s]/g, '').length > 0;
+const CLOSERS = /^[」』）)\s]*/u;
+
+/**
+ * Points marked two_sentences (sentence conjunctions such as でも, そして) may be answered as a pair:
+ * exactly two sentences, the second opening with a target form, as in 部屋は広いです。でも、少し暗いです。
+ * Every other point still takes one sentence.
+ */
+function isLinkedPair(id: string, text: string, firstEnd: number): boolean {
+  if (!CONFIG[id]?.two_sentences) return false;
+  if (text.slice(0, firstEnd).replace(STRIP_PUNCT, '').length < 2) return false;
+  const second = text.slice(firstEnd + 1).replace(CLOSERS, '');
+  const end = second.search(ENDERS);
+  if (end >= 0 && hasMore(second.slice(end + 1))) return false;
+  return patterns(id).some((re) => re.exec(second)?.index === 0);
+}
+
 /** Instant checks before the model. Returns the first problem, or null if the sentence can be graded. */
 export function precheck(id: string, raw: string): PrecheckError | null {
   const text = normalizeSentence(raw);
@@ -175,7 +193,7 @@ export function precheck(id: string, raw: string): PrecheckError | null {
   const jp = chars.filter((c) => JAPANESE.test(c)).length;
   if (jp / chars.length < 0.6) return 'not_japanese';
   const firstEnd = text.search(ENDERS);
-  if (firstEnd >= 0 && text.slice(firstEnd + 1).replace(/[。！？!?」』）)\s]/g, '').length > 0) return 'multiple';
+  if (firstEnd >= 0 && hasMore(text.slice(firstEnd + 1)) && !isLinkedPair(id, text, firstEnd)) return 'multiple';
   if (!usesTarget(id, text)) return 'missing_target';
   let rest = text;
   for (const re of stripPatterns(id)) rest = stripMatches(rest, re);

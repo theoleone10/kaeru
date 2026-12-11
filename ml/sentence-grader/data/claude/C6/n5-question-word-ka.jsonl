@@ -1,0 +1,6 @@
+{"text":"何か食べたいな。","label":"correct","register":"casual","situation":"Feeling hungry while studying with a friend","model":"claude"}
+{"text":"だれかいますか。","label":"correct","register":"polite","situation":"Calling out at an empty shop counter","model":"claude"}
+{"text":"夏休みにどこか行きたい。","label":"correct","register":"casual","situation":"Talking about summer vacation plans","model":"claude"}
+{"text":"箱の中に何かありますか。","label":"correct","register":"polite","situation":"Asking about a box someone handed you","model":"claude"}
+{"text":"だれか窓を開けてください。","label":"correct","register":"polite","situation":"Asking anyone in a hot classroom to open a window","model":"claude"}
+{"text":"いつか富士山に登りたいな。","label":"correct","register":"casual","situation":"Sharing a dream with a friend","model":"claude"}

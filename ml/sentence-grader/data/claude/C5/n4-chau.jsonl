@@ -1,0 +1,7 @@
+{"text": "この一年で、私は十キロも太っちゃったのである。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Casual ちゃった clashes with written である.", "source_text": "太っちゃった。", "model": "claude"}
+{"text": "お金に盗られちゃった。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "に here marks the thief; the stolen money takes を or nothing.", "source_text": "お金盗られちゃった。", "model": "claude"}
+{"text": "今日ノートが無くしちゃったんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 無くす needs を, not が.", "source_text": "今日ノートを無くしちゃったんだ。", "model": "claude"}
+{"text": "明日ノートを無くしちゃったんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Past ちゃった clashes with future 明日.", "source_text": "今日ノートを無くしちゃったんだ。", "model": "claude"}
+{"text": "私の膝の上で、子猫を寝ちゃったのよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Intransitive 寝る takes が for the kitten, not を.", "source_text": "私の膝の上で、子猫が寝ちゃったのよ。", "model": "claude"}
+{"text": "私の膝の上で、子猫が寝ちゃったのでございます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual ちゃった clashes with very formal でございます.", "source_text": "私の膝の上で、子猫が寝ちゃったのよ。", "model": "claude"}
+{"text": "すごく慌ていたから、ドアの鍵かけ忘れちゃったんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "慌ていた is invalid; should be 慌てていた.", "source_text": "すごく慌ててたから、ドアの鍵かけ忘れちゃったんだ。", "model": "claude"}

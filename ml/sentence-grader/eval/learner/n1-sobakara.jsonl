@@ -1,0 +1,6 @@
+{"id":"L-n1-sobakara-0-ok","point_id":"n1-sobakara","prompt":0,"text":"弟は、お菓子を買うそばから食べてしまう。","label":"correct","error_type":null}
+{"id":"L-n1-sobakara-0-bad","point_id":"n1-sobakara","prompt":0,"text":"弟は、お菓子を買いそばから食べてしまう。","label":"incorrect","error_type":"connection","note":"そばから follows the dictionary or た-form, not the ます-stem."}
+{"id":"L-n1-sobakara-1-ok","point_id":"n1-sobakara","prompt":1,"text":"人の名前は、聞いたそばから忘れてしまう。","label":"correct","error_type":null}
+{"id":"L-n1-sobakara-1-bad","point_id":"n1-sobakara","prompt":1,"text":"人の名前は、聞いたそばから覚えてしまう。","label":"incorrect","error_type":"meaning","note":"そばから expresses an undone result, so a positive outcome clashes."}
+{"id":"L-n1-sobakara-2-ok","point_id":"n1-sobakara","prompt":2,"text":"庭は、掃くそばから落ち葉でいっぱいになる。","label":"correct","error_type":null}
+{"id":"L-n1-sobakara-2-bad","point_id":"n1-sobakara","prompt":2,"text":"庭は、掃くそばから落ち葉にいっぱいになる。","label":"incorrect","error_type":"particle","note":"いっぱいになる takes で with the filling material."}

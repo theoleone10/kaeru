@@ -1,0 +1,8 @@
+{"text": "ゆりかごで眠っているかわいい赤ちゃんにご覧なさい。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "ご覧になる takes を for what is seen.", "source_text": "ゆりかごで眠っているかわいい赤ちゃんをご覧なさい。", "model": "claude"}
+{"text": "ゆりかごで眠っているかわいい赤ちゃんを拝見なさい。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble 拝見 cannot describe the listener's action.", "source_text": "ゆりかごで眠っているかわいい赤ちゃんをご覧なさい。", "model": "claude"}
+{"text": "ゆりかごで眠っているかわいいの赤ちゃんをご覧なさい。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "い-adjective takes no の before a noun.", "source_text": "ゆりかごで眠っているかわいい赤ちゃんをご覧なさい。", "model": "claude"}
+{"text": "東京タワーへいらっしゃる道を教えて頂けませんか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific いらっしゃる used for the speaker's own going.", "source_text": "東京タワーへ行く道を教えて頂けませんか。", "model": "claude"}
+{"text": "東京タワーへ行く道に教えて頂けませんか。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "The thing taught needs を: 道を教えて.", "source_text": "東京タワーへ行く道を教えて頂けませんか。", "model": "claude"}
+{"text": "東京タワーへ行くの道を教えて頂けませんか。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Verb modifying a noun takes no の.", "source_text": "東京タワーへ行く道を教えて頂けませんか。", "model": "claude"}
+{"text": "コーヒーをもう1杯召し上がりたい。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Honorific 召し上がる used for the speaker's own wish.", "source_text": "コーヒーをもう1杯いただきたい。", "model": "claude"}
+{"text": "先生、コーヒーをもう1杯いただきますか。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "Humble いただく used for the teacher; should be 召し上がります.", "source_text": "コーヒーをもう1杯いただきたい。", "model": "claude"}

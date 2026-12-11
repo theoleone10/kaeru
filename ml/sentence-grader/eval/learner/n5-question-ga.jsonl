@@ -1,0 +1,6 @@
+{"id":"L-n5-question-ga-0-ok","point_id":"n5-question-ga","prompt":0,"text":"だれが休みですか。","label":"correct","error_type":null}
+{"id":"L-n5-question-ga-0-bad","point_id":"n5-question-ga","prompt":0,"text":"だれが休みですが。","label":"incorrect","error_type":"ungrammatical","note":"A question ends with か, not が."}
+{"id":"L-n5-question-ga-1-ok","point_id":"n5-question-ga","prompt":1,"text":"かばんの中に何がありますか。","label":"correct","error_type":null}
+{"id":"L-n5-question-ga-1-bad","point_id":"n5-question-ga","prompt":1,"text":"かばんの中に何がいますか。","label":"incorrect","error_type":"meaning","note":"Inanimate things use あります, not います."}
+{"id":"L-n5-question-ga-2-ok","point_id":"n5-question-ga","prompt":2,"text":"僕が行きます。","label":"correct","error_type":null}
+{"id":"L-n5-question-ga-2-bad","point_id":"n5-question-ga","prompt":2,"text":"僕が行くます。","label":"incorrect","error_type":"connection","note":"ます attaches to the stem 行き, not the dictionary form 行く."}

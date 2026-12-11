@@ -1,0 +1,7 @@
+{"text": "そこに誰がいるかい？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Question word 誰 needs (ん)だい, not かい.", "source_text": "そこに誰かいますか？", "model": "claude"}
+{"text": "そこに誰かいらっしゃるかい？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Honorific いらっしゃる clashes with blunt casual かい.", "source_text": "そこに誰かいますか？", "model": "claude"}
+{"text": "お客様、この用紙に必要事項を書いてもらえないかい？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt masculine かい is rude to a customer.", "source_text": "この用紙に必要事項をかいてもらえないですか。", "model": "claude"}
+{"text": "ご予約はいただいているかい？", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Humble keigo いただいている clashes with casual かい.", "source_text": "ご予約はいただいていますか。", "model": "claude"}
+{"text": "予約は何時にしたかい？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Question word 何時 needs んだい, not かい.", "source_text": "ご予約はいただいていますか。", "model": "claude"}
+{"text": "冷たいおでんも、なかなかいけるだい？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Yes/no question takes かい, not だい.", "source_text": "冷たいおでんも、なかなかいけるね。", "model": "claude"}
+{"text": "冷たいおでんを、なかなかいけるかい？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "いける needs subject が/も, not を.", "source_text": "冷たいおでんも、なかなかいけるね。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n2-ue-de-0-ok","point_id":"n2-ue-de","prompt":0,"text":"契約書をよく読んだ上で、サインしてください。","label":"correct","error_type":null}
+{"id":"L-n2-ue-de-0-bad","point_id":"n2-ue-de","prompt":0,"text":"契約書をよく読む上で、サインしてください。","label":"incorrect","error_type":"connection","note":"To mean 'after doing', 上で needs the た-form, not the dictionary form."}
+{"id":"L-n2-ue-de-1-ok","point_id":"n2-ue-de","prompt":1,"text":"この部屋は狭い上に、家賃も高い。","label":"correct","error_type":null}
+{"id":"L-n2-ue-de-1-bad","point_id":"n2-ue-de","prompt":1,"text":"この部屋は狭い上に、家賃は安い。","label":"incorrect","error_type":"meaning","note":"上に adds points in the same direction; a bad point cannot be followed by a good one."}
+{"id":"L-n2-ue-de-2-ok","point_id":"n2-ue-de","prompt":2,"text":"外国語を学ぶ上で、大切なことは何ですか。","label":"correct","error_type":null}
+{"id":"L-n2-ue-de-2-bad","point_id":"n2-ue-de","prompt":2,"text":"外国語を学ぶ上に、大切なことは何ですか。","label":"incorrect","error_type":"lookalike","note":"上に means 'on top of'; 'in the course of doing' needs 上で."}

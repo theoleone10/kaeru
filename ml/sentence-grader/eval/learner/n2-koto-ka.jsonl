@@ -1,0 +1,6 @@
+{"id":"L-n2-koto-ka-0-ok","point_id":"n2-koto-ka","prompt":0,"text":"弟に何度、部屋を片付けなさいと言ったことか。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ka-0-bad","point_id":"n2-koto-ka","prompt":0,"text":"弟に何度、部屋が片付けなさいと言ったことか。","label":"incorrect","error_type":"particle","note":"片付ける takes を for its object."}
+{"id":"L-n2-koto-ka-1-ok","point_id":"n2-koto-ka","prompt":1,"text":"旧友が来てくれて、どんなにうれしかったことか。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ka-1-bad","point_id":"n2-koto-ka","prompt":1,"text":"旧友が来てくれて、どんなにうれしいだったことか。","label":"incorrect","error_type":"connection","note":"い-adjective cannot take だった; うれしかった needed."}
+{"id":"L-n2-koto-ka-2-ok","point_id":"n2-koto-ka","prompt":2,"text":"今年、どれほど家が恋しかったことか。","label":"correct","error_type":null}
+{"id":"L-n2-koto-ka-2-bad","point_id":"n2-koto-ka","prompt":2,"text":"今年、どれほど家が恋しいかったことか。","label":"incorrect","error_type":"ungrammatical","note":"恋しいかった is a broken past form."}

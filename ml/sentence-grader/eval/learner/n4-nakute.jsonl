@@ -1,0 +1,6 @@
+{"id":"L-n4-nakute-0-ok","point_id":"n4-nakute","prompt":0,"text":"彼女が来なくて、さびしかったです。","label":"correct","error_type":null}
+{"id":"L-n4-nakute-0-bad","point_id":"n4-nakute","prompt":0,"text":"彼女を来なくて、さびしかったです。","label":"incorrect","error_type":"particle","note":"来る subject needs が, not を."}
+{"id":"L-n4-nakute-1-ok","point_id":"n4-nakute","prompt":1,"text":"英語が話せなくて、困りました。","label":"correct","error_type":null}
+{"id":"L-n4-nakute-1-bad","point_id":"n4-nakute","prompt":1,"text":"英語が話せるなくて、困りました。","label":"incorrect","error_type":"connection","note":"なくて attaches to the ない-stem 話せ, not 話せる."}
+{"id":"L-n4-nakute-2-ok","point_id":"n4-nakute","prompt":2,"text":"試験に受からなくて、がっかりです。","label":"correct","error_type":null}
+{"id":"L-n4-nakute-2-bad","point_id":"n4-nakute","prompt":2,"text":"試験に受かるなくて、がっかりです。","label":"incorrect","error_type":"connection","note":"なくて attaches to ない-stem 受から, not dictionary form."}

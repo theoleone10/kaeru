@@ -1,0 +1,6 @@
+{"id":"L-n3-bakari-0-ok","point_id":"n3-bakari","prompt":0,"text":"弟はゲームばかりしています。","label":"correct","error_type":null}
+{"id":"L-n3-bakari-0-bad","point_id":"n3-bakari","prompt":0,"text":"弟はゲームするばかりしています。","label":"incorrect","error_type":"connection","note":"Noun + ばかり; ゲームするばかり is wrong here."}
+{"id":"L-n3-bakari-1-ok","point_id":"n3-bakari","prompt":1,"text":"最近、暑い日ばかりです。","label":"correct","error_type":null}
+{"id":"L-n3-bakari-1-bad","point_id":"n3-bakari","prompt":1,"text":"最近、暑い日ばかりだです。","label":"incorrect","error_type":"register","note":"だです is a stacked copula."}
+{"id":"L-n3-bakari-2-ok","point_id":"n3-bakari","prompt":2,"text":"テレビばかり見ないで、宿題をしなさい。","label":"correct","error_type":null}
+{"id":"L-n3-bakari-2-bad","point_id":"n3-bakari","prompt":2,"text":"テレビばかり見なくて、宿題をしなさい。","label":"incorrect","error_type":"lookalike","note":"Telling someone to stop needs ないで, not なくて."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-te-imasu-0-ok","point_id":"n5-te-imasu","prompt":0,"text":"今、テレビを見ています。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-0-bad","point_id":"n5-te-imasu","prompt":0,"text":"今、テレビを見ているます。","label":"incorrect","error_type":"ungrammatical","note":"ている is already complete; るます is wrong."}
+{"id":"L-n5-te-imasu-1-ok","point_id":"n5-te-imasu","prompt":1,"text":"外は今、雨が降っています。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-1-bad","point_id":"n5-te-imasu","prompt":1,"text":"外は今、雨が降ています。","label":"incorrect","error_type":"connection","note":"降る takes って, so the て-form is 降って."}
+{"id":"L-n5-te-imasu-2-ok","point_id":"n5-te-imasu","prompt":2,"text":"子どもたちは公園でサッカーをしています。","label":"correct","error_type":null}
+{"id":"L-n5-te-imasu-2-bad","point_id":"n5-te-imasu","prompt":2,"text":"子どもたちは公園にサッカーをしています。","label":"incorrect","error_type":"particle","note":"The place where an action happens takes で, not に."}

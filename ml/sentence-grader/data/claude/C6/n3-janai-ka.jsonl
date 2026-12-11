@@ -1,0 +1,6 @@
+{"text":"ほら、バスが来たじゃないか。","label":"correct","register":"casual","situation":"Pointing out the bus to a friend","model":"claude"}
+{"text":"駅前にパン屋さんがあるじゃないですか。","label":"correct","register":"polite","situation":"Starting a story about a local bakery","model":"claude"}
+{"text":"今日は少し寒いんじゃない？","label":"correct","register":"casual","situation":"Suggesting a friend take a jacket","model":"claude"}
+{"text":"なんだ、全部できてるじゃないか。","label":"correct","register":"casual","situation":"Checking a student's finished work","model":"claude"}
+{"text":"この色のほうがいいんじゃない？","label":"correct","register":"casual","situation":"Helping a friend choose a sweater","model":"claude"}
+{"text":"先週も同じことを言ったじゃないですか。","label":"correct","register":"polite","situation":"Reminding a coworker of an earlier talk","model":"claude"}

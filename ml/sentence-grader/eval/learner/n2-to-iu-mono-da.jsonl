@@ -1,0 +1,6 @@
+{"id":"L-n2-to-iu-mono-da-0-ok","point_id":"n2-to-iu-mono-da","prompt":0,"text":"困っている人を助けるのが、優しさというものだ。","label":"correct","error_type":null}
+{"id":"L-n2-to-iu-mono-da-0-bad","point_id":"n2-to-iu-mono-da","prompt":0,"text":"困っている人を助けるのが、優しさというものだです。","label":"incorrect","error_type":"register","note":"というものだ is plain; adding です after it is an incorrect stacked ending."}
+{"id":"L-n2-to-iu-mono-da-1-ok","point_id":"n2-to-iu-mono-da","prompt":1,"text":"長く勉強すれば受かるというものではない。","label":"correct","error_type":null}
+{"id":"L-n2-to-iu-mono-da-1-bad","point_id":"n2-to-iu-mono-da","prompt":1,"text":"長く勉強すれば受かるというものではないだ。","label":"incorrect","error_type":"ungrammatical","note":"ない cannot be followed by だ."}
+{"id":"L-n2-to-iu-mono-da-2-ok","point_id":"n2-to-iu-mono-da","prompt":2,"text":"そんな約束を破るのは、失礼というものだ。","label":"correct","error_type":null}
+{"id":"L-n2-to-iu-mono-da-2-bad","point_id":"n2-to-iu-mono-da","prompt":2,"text":"そんな約束を破るのは、失礼というものがだ。","label":"incorrect","error_type":"particle","note":"が cannot be inserted between もの and だ."}

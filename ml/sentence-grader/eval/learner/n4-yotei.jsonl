@@ -1,0 +1,6 @@
+{"id":"L-n4-yotei-0-ok","point_id":"n4-yotei","prompt":0,"text":"来月、家族と台湾に行く予定です。","label":"correct","error_type":null}
+{"id":"L-n4-yotei-0-bad","point_id":"n4-yotei","prompt":0,"text":"来月、家族と台湾に行きます予定です。","label":"incorrect","error_type":"connection","note":"予定 attaches to the dictionary form, not the ます form."}
+{"id":"L-n4-yotei-1-ok","point_id":"n4-yotei","prompt":1,"text":"授業は九時に始まる予定です。","label":"correct","error_type":null}
+{"id":"L-n4-yotei-1-bad","point_id":"n4-yotei","prompt":1,"text":"授業は九時に始まった予定です。","label":"incorrect","error_type":"meaning","note":"予定 for a future schedule needs the dictionary form, not past."}
+{"id":"L-n4-yotei-2-ok","point_id":"n4-yotei","prompt":2,"text":"明日帰る予定でしたが、変わりました。","label":"correct","error_type":null}
+{"id":"L-n4-yotei-2-bad","point_id":"n4-yotei","prompt":2,"text":"明日帰る予定ましたが、変わりました。","label":"incorrect","error_type":"ungrammatical","note":"予定ましたが is broken; should be 予定でしたが."}

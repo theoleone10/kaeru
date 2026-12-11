@@ -1,0 +1,6 @@
+{"text": "最後にトムと話した時には、ボストンに行く予定を持っていないって言ってたよ。", "label": "incorrect", "error_type": "unnatural", "register": "casual", "note": "Literal 'have plans'; natives say 予定はない.", "source_text": "最後にトムと話した時には、ボストンに行く予定はないって言ってたよ。", "model": "claude"}
+{"text": "船は昨日入港する予定です。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "A present-tense schedule can't refer to yesterday.", "source_text": "船は明朝入港する予定です。", "model": "claude"}
+{"text": "あの学校は制服に廃止する予定だ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "廃止する takes を, not に.", "source_text": "あの学校は制服を廃止する予定だ。", "model": "claude"}
+{"text": "予定は守るなければならない。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Wrong negative stem; should be 守らなければ.", "source_text": "予定は守らなければならない。", "model": "claude"}
+{"text": "大使は今夜日本にたつ予定です。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "'Leave Japan' is 日本をたつ; に is wrong.", "source_text": "大使は今夜日本をたつ予定です。", "model": "claude"}
+{"text": "大使は今夜日本をたつ予定でしたが、予定どおりたちました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "予定でしたが signals a change, contradicting 予定どおり.", "source_text": "大使は今夜日本をたつ予定です。", "model": "claude"}

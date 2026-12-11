@@ -1,0 +1,6 @@
+{"text":"何でも食べます。","label":"correct","register":"polite","situation":"Telling a host you aren't picky about food","model":"claude"}
+{"text":"どこでもいいよ。","label":"correct","register":"casual","situation":"Letting a friend choose where to eat","model":"claude"}
+{"text":"兄は誰とでもすぐ友だちになる。","label":"correct","register":"casual","situation":"Describing your friendly older brother","model":"claude"}
+{"text":"この店はどれでも百円です。","label":"correct","register":"polite","situation":"Explaining prices at a hundred-yen shop","model":"claude"}
+{"text":"コンビニはどこにでもある。","label":"correct","register":"casual","situation":"Talking about convenience stores in Japan","model":"claude"}
+{"text":"母はどんな料理でも作れます。","label":"correct","register":"polite","situation":"Praising your mother's cooking skills","model":"claude"}

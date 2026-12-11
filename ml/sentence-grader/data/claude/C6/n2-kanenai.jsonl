@@ -1,0 +1,6 @@
+{"text":"誤解を招きかねない。","label":"correct","register":"written","situation":"Warning that an email's wording could be misread","model":"claude"}
+{"text":"寝不足は大きなミスにつながりかねない。","label":"correct","register":"written","situation":"Writing about the dangers of lack of sleep","model":"claude"}
+{"text":"このままだと、試験に落ちかねない。","label":"correct","register":"written","situation":"Worrying about not studying enough before exams","model":"claude"}
+{"text":"雪がひどいと、電車が止まりかねない。","label":"correct","register":"written","situation":"Predicting train delays during heavy snow","model":"claude"}
+{"text":"遅刻が続くと、仕事を失いかねないので気をつけてください。","label":"correct","register":"polite","situation":"Warning a coworker who is often late","model":"claude"}
+{"text":"スキーは油断すると、けがをしかねないので注意しましょう。","label":"correct","register":"polite","situation":"Warning a beginner on a ski slope","model":"claude"}

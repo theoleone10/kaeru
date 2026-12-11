@@ -1,0 +1,6 @@
+{"text":"立とうとして転んだ。","label":"correct","register":"casual","situation":"Explaining how you hurt your knee","model":"claude"}
+{"text":"寝ようとしたら、地震があった。","label":"correct","register":"casual","situation":"Telling a friend about last night's earthquake","model":"claude"}
+{"text":"子どもが野菜を食べようとしない。","label":"correct","register":"casual","situation":"Complaining about your child's eating habits","model":"claude"}
+{"text":"重い箱を持ち上げようとしました。","label":"correct","register":"polite","situation":"Explaining to a doctor how you hurt your back","model":"claude"}
+{"text":"何度も思い出そうとしたけど、だめだった。","label":"correct","register":"casual","situation":"Failing to remember a password","model":"claude"}
+{"text":"電話をかけようとしたとき、母が来ました。","label":"correct","register":"polite","situation":"Explaining why you didn't call your teacher back","model":"claude"}

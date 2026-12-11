@@ -1,0 +1,6 @@
+{"id":"L-n1-wa-oroka-0-ok","point_id":"n1-wa-oroka","prompt":0,"text":"休みはおろか、昼ご飯を食べる時間もない。","label":"correct","error_type":null}
+{"id":"L-n1-wa-oroka-0-bad","point_id":"n1-wa-oroka","prompt":0,"text":"休みはおろか、昼ご飯を食べる時間もある。","label":"incorrect","error_type":"meaning","note":"はおろか needs a negative second half."}
+{"id":"L-n1-wa-oroka-1-ok","point_id":"n1-wa-oroka","prompt":1,"text":"SNSはおろか、メールも送れない。","label":"correct","error_type":null}
+{"id":"L-n1-wa-oroka-1-bad","point_id":"n1-wa-oroka","prompt":1,"text":"SNSをはおろか、メールも送れない。","label":"incorrect","error_type":"particle","note":"はおろか attaches directly to the noun, no を."}
+{"id":"L-n1-wa-oroka-2-ok","point_id":"n1-wa-oroka","prompt":2,"text":"新聞はおろか、中国語のメニューも読めない。","label":"correct","error_type":null}
+{"id":"L-n1-wa-oroka-2-bad","point_id":"n1-wa-oroka","prompt":2,"text":"新聞はおろか、中国語のメニューも読めないだ。","label":"incorrect","error_type":"connection","note":"ない cannot take だ."}

@@ -1,0 +1,6 @@
+{"id":"L-n1-nara-dewa-0-ok","point_id":"n1-nara-dewa","prompt":0,"text":"北海道ならではの料理をおすすめします。","label":"correct","error_type":null}
+{"id":"L-n1-nara-dewa-0-bad","point_id":"n1-nara-dewa","prompt":0,"text":"北海道ならでは料理をおすすめします。","label":"incorrect","error_type":"connection","note":"Before a noun, ならでは needs の."}
+{"id":"L-n1-nara-dewa-1-ok","point_id":"n1-nara-dewa","prompt":1,"text":"小さな宿ならではの温かいサービスがすばらしい。","label":"correct","error_type":null}
+{"id":"L-n1-nara-dewa-1-bad","point_id":"n1-nara-dewa","prompt":1,"text":"小さな宿ならではの冷たいサービスがすばらしい。","label":"incorrect","error_type":"meaning","note":"ならでは praises a unique strength, so a cold service clashes."}
+{"id":"L-n1-nara-dewa-2-ok","point_id":"n1-nara-dewa","prompt":2,"text":"これは私の町ならではのお祭りだ。","label":"correct","error_type":null}
+{"id":"L-n1-nara-dewa-2-bad","point_id":"n1-nara-dewa","prompt":2,"text":"これを私の町ならではのお祭りだ。","label":"incorrect","error_type":"particle","note":"The topic of だ takes は, not を."}

@@ -1,0 +1,6 @@
+{"id":"L-n5-ka-question-0-ok","point_id":"n5-ka-question","prompt":0,"text":"あなたは留学生ですか。","label":"correct","error_type":null}
+{"id":"L-n5-ka-question-0-bad","point_id":"n5-ka-question","prompt":0,"text":"あなたは留学生かです。","label":"incorrect","error_type":"connection","note":"か must come at the end, after です."}
+{"id":"L-n5-ka-question-1-ok","point_id":"n5-ka-question","prompt":1,"text":"図書館はどこにありますか。","label":"correct","error_type":null}
+{"id":"L-n5-ka-question-1-bad","point_id":"n5-ka-question","prompt":1,"text":"図書館はどこにありまか。","label":"incorrect","error_type":"ungrammatical","note":"Broken ます; the polite form is ありますか."}
+{"id":"L-n5-ka-question-2-ok","point_id":"n5-ka-question","prompt":2,"text":"この漢字は何ですか。","label":"correct","error_type":null}
+{"id":"L-n5-ka-question-2-bad","point_id":"n5-ka-question","prompt":2,"text":"この漢字は何をですか。","label":"incorrect","error_type":"particle","note":"を cannot appear before です."}

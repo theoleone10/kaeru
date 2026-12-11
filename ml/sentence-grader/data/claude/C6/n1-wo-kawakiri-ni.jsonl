@@ -1,0 +1,6 @@
+{"text":"駅前店を皮切りに、市内に五店舗を出した。","label":"correct","register":"written","situation":"Describing a shop chain expanding in the city","model":"claude"}
+{"text":"日本を皮切りに、アジア各国で発売される予定です。","label":"correct","register":"polite","situation":"Announcing a product launch across Asia","model":"claude"}
+{"text":"来月のセールを皮切りに、イベントが続きます。","label":"correct","register":"polite","situation":"Announcing a series of store events","model":"claude"}
+{"text":"開会式を皮切りに、十日間の祭りが始まった。","label":"correct","register":"written","situation":"Describing a festival starting with a ceremony","model":"claude"}
+{"text":"小さな料理教室を皮切りに、彼女は店を三つ開いた。","label":"correct","register":"written","situation":"Describing a cook's growing business","model":"claude"}
+{"text":"兄の結婚を皮切りに、親戚の結婚が続いた。","label":"correct","register":"written","situation":"Describing a series of family weddings","model":"claude"}

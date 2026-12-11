@@ -1,0 +1,6 @@
+{"id":"L-n1-karou-0-ok","point_id":"n1-karou","prompt":0,"text":"愛するペットを亡くして、さぞつらかろう。","label":"correct","error_type":null}
+{"id":"L-n1-karou-0-bad","point_id":"n1-karou","prompt":0,"text":"愛するペットを亡くして、さぞつらいかろう。","label":"incorrect","error_type":"connection","note":"かろう replaces the final い of the stem: つらかろう."}
+{"id":"L-n1-karou-1-ok","point_id":"n1-karou","prompt":1,"text":"暑かろうが寒かろうが、毎朝走る。","label":"correct","error_type":null}
+{"id":"L-n1-karou-1-bad","point_id":"n1-karou","prompt":1,"text":"暑かろうが寒くろうが、毎朝走る。","label":"incorrect","error_type":"ungrammatical","note":"寒かろうが is needed; 寒くろうが is broken."}
+{"id":"L-n1-karou-2-ok","point_id":"n1-karou","prompt":2,"text":"その計画でよかろう。","label":"correct","error_type":null}
+{"id":"L-n1-karou-2-bad","point_id":"n1-karou","prompt":2,"text":"その計画は便利かろう。","label":"incorrect","error_type":"connection","note":"かろう attaches only to い-adjectives, not な-adjectives like 便利."}

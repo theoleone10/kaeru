@@ -1,0 +1,6 @@
+{"text":"明日は休みだそうです。","label":"correct","register":"polite","situation":"Passing on news that school is closed tomorrow","model":"claude"}
+{"text":"山田さんは犬を飼っているそうです。","label":"correct","register":"polite","situation":"Sharing what you heard about a coworker","model":"claude"}
+{"text":"駅前のパン屋は安いそうです。","label":"correct","register":"polite","situation":"Recommending a bakery you heard about","model":"claude"}
+{"text":"ニュースによると、電車が止まったそうです。","label":"correct","register":"polite","situation":"Reporting train news to your boss","model":"claude"}
+{"text":"佐藤さん、入院したそうだよ。","label":"correct","register":"casual","situation":"Telling a friend about a classmate in hospital","model":"claude"}
+{"text":"今年の冬は寒いそうだ。","label":"correct","register":"written","situation":"Writing in a diary about the forecast","model":"claude"}

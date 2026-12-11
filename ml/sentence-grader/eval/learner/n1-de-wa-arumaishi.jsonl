@@ -1,0 +1,6 @@
+{"id":"L-n1-de-wa-arumaishi-0-ok","point_id":"n1-de-wa-arumaishi","prompt":0,"text":"小学生じゃあるまいし、料理くらい自分でできるよ。","label":"correct","error_type":null}
+{"id":"L-n1-de-wa-arumaishi-0-bad","point_id":"n1-de-wa-arumaishi","prompt":0,"text":"大人じゃあるまいし、料理くらい自分でできるよ。","label":"incorrect","error_type":"meaning","note":"じゃあるまいし needs an obviously untrue first half; 大人 contradicts the point."}
+{"id":"L-n1-de-wa-arumaishi-1-ok","point_id":"n1-de-wa-arumaishi","prompt":1,"text":"世界の終わりじゃあるまいし、そんなに心配するなよ。","label":"correct","error_type":null}
+{"id":"L-n1-de-wa-arumaishi-1-bad","point_id":"n1-de-wa-arumaishi","prompt":1,"text":"世界の終わりだじゃあるまいし、そんなに心配するなよ。","label":"incorrect","error_type":"connection","note":"じゃあるまいし attaches directly to the noun, without だ."}
+{"id":"L-n1-de-wa-arumaishi-2-ok","point_id":"n1-de-wa-arumaishi","prompt":2,"text":"ロボットじゃあるまいし、休憩くらい取らせてよ。","label":"correct","error_type":null}
+{"id":"L-n1-de-wa-arumaishi-2-bad","point_id":"n1-de-wa-arumaishi","prompt":2,"text":"人間じゃあるまいし、休憩くらい取らせてよ。","label":"incorrect","error_type":"meaning","note":"The first half must be obviously untrue; a person asking for a break is human."}

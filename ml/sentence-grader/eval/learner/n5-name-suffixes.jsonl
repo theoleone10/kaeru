@@ -1,0 +1,6 @@
+{"id":"L-n5-name-suffixes-0-ok","point_id":"n5-name-suffixes","prompt":0,"text":"山本さんは銀行員です。","label":"correct","error_type":null}
+{"id":"L-n5-name-suffixes-0-bad","point_id":"n5-name-suffixes","prompt":0,"text":"山本さんは銀行員さんです。","label":"incorrect","error_type":"unnatural","note":"さん attaches to names, not to a job title like 銀行員."}
+{"id":"L-n5-name-suffixes-1-ok","point_id":"n5-name-suffixes","prompt":1,"text":"花ちゃんは三歳です。","label":"correct","error_type":null}
+{"id":"L-n5-name-suffixes-1-bad","point_id":"n5-name-suffixes","prompt":1,"text":"花ちゃんさんは三歳です。","label":"incorrect","error_type":"ungrammatical","note":"Two name suffixes stacked; only one is used."}
+{"id":"L-n5-name-suffixes-2-ok","point_id":"n5-name-suffixes","prompt":2,"text":"田中様、こちらへどうぞ。","label":"correct","error_type":null}
+{"id":"L-n5-name-suffixes-2-bad","point_id":"n5-name-suffixes","prompt":2,"text":"田中ちゃん、こちらへどうぞ。","label":"incorrect","error_type":"register","note":"ちゃん is far too familiar for addressing a customer."}

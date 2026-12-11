@@ -1,0 +1,6 @@
+{"id":"L-n5-naide-kudasai-0-ok","point_id":"n5-naide-kudasai","prompt":0,"text":"中で写真を撮らないでください。","label":"correct","error_type":null}
+{"id":"L-n5-naide-kudasai-0-bad","point_id":"n5-naide-kudasai","prompt":0,"text":"中で写真を撮るないでください。","label":"incorrect","error_type":"connection","note":"ないで attaches to 撮ら, not the dictionary form."}
+{"id":"L-n5-naide-kudasai-1-ok","point_id":"n5-naide-kudasai","prompt":1,"text":"あまり心配しないでください。","label":"correct","error_type":null}
+{"id":"L-n5-naide-kudasai-1-bad","point_id":"n5-naide-kudasai","prompt":1,"text":"あまり心配しないでくださいです。","label":"incorrect","error_type":"connection","note":"です cannot follow ください."}
+{"id":"L-n5-naide-kudasai-2-ok","point_id":"n5-naide-kudasai","prompt":2,"text":"会議に遅れないでくださいね。","label":"correct","error_type":null}
+{"id":"L-n5-naide-kudasai-2-bad","point_id":"n5-naide-kudasai","prompt":2,"text":"会議を遅れないでくださいね。","label":"incorrect","error_type":"particle","note":"The meeting you are late for takes に, not を."}

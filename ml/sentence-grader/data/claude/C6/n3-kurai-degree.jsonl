@@ -1,0 +1,6 @@
+{"text":"電話くらいしてよ。","label":"correct","register":"casual","situation":"Friend didn't call when running late","model":"claude"}
+{"text":"お茶ぐらい飲んでいって。","label":"correct","register":"casual","situation":"Inviting a visitor to stay a little","model":"claude"}
+{"text":"目が開けられないくらい眠いです。","label":"correct","register":"polite","situation":"Telling a coworker you stayed up late","model":"claude"}
+{"text":"笑いが止まらないくらいおもしろかった。","label":"correct","register":"casual","situation":"Describing a comedy show to a friend","model":"claude"}
+{"text":"外は息が白くなるくらい寒いです。","label":"correct","register":"polite","situation":"Describing a winter morning","model":"claude"}
+{"text":"名前ぐらい書いてください。","label":"correct","register":"polite","situation":"Teacher handing back an unnamed test","model":"claude"}

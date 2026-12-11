@@ -1,0 +1,6 @@
+{"text":"誰が謝るもんか。","label":"correct","register":"casual","situation":"Refusing angrily to apologise after a fight","model":"claude"}
+{"text":"絶対に負けるもんか。","label":"correct","register":"casual","situation":"Swearing not to lose a tennis match","model":"claude"}
+{"text":"二度と彼に頼むもんか。","label":"correct","register":"casual","situation":"Vowing never to ask an unhelpful friend for help","model":"claude"}
+{"text":"あの約束を忘れるものか。","label":"correct","register":"casual","situation":"Insisting you could never forget an old promise","model":"claude"}
+{"text":"疲れてなんかいるもんか。","label":"correct","register":"casual","situation":"Denying you're tired during a long hike","model":"claude"}
+{"text":"あんな人、好きなもんか。","label":"correct","register":"casual","situation":"Denying a crush when teased by friends","model":"claude"}

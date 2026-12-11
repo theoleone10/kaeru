@@ -1,0 +1,8 @@
+{"text": "部長、万事用意しておけ。", "label": "incorrect", "error_type": "register", "register": "casual", "note": "Blunt imperative おけ is rude toward one's manager.", "source_text": "万事用意しておけ。", "model": "claude"}
+{"text": "これは後で詳しく見えておきます。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "ておく needs a deliberate action; 見える is non-volitional.", "source_text": "これは後で詳しく見ておきます。", "model": "claude"}
+{"text": "これに後で詳しく見ておきます。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Thing looked at needs は/を, not に.", "source_text": "これは後で詳しく見ておきます。", "model": "claude"}
+{"text": "これは後で詳しいに見ておきます。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Adverb of 詳しい is 詳しく, not 詳しいに.", "source_text": "これは後で詳しく見ておきます。", "model": "claude"}
+{"text": "誰から電話をかかってきても、電話番号をひかえておいて。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "かかってくる takes が, not を.", "source_text": "誰から電話がかかってきても、電話番号をひかえておいて。", "model": "claude"}
+{"text": "誰から電話がかかってくても、電話番号をひかえておいて。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "て-form of くる is きて: かかってきても.", "source_text": "誰から電話がかかってきても、電話番号をひかえておいて。", "model": "claude"}
+{"text": "誰から電話がかかってきても、電話番号を忘れておいて。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Forgetting is not deliberate preparation; ておく doesn't fit 忘れる.", "source_text": "誰から電話がかかってきても、電話番号をひかえておいて。", "model": "claude"}
+{"text": "彼に放っておけ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Person left alone needs を: 彼を放っておけ.", "source_text": "放っておけ。", "model": "claude"}

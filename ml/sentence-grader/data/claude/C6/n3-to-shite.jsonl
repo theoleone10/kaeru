@@ -1,0 +1,6 @@
+{"text":"英語の先生として働いています。","label":"correct","register":"polite","situation":"Introducing your job at a party","model":"claude"}
+{"text":"趣味として、ピアノを習っています。","label":"correct","register":"polite","situation":"Talking about your free time","model":"claude"}
+{"text":"学生としては、ちょっと高いね。","label":"correct","register":"casual","situation":"Commenting on the price of a concert ticket","model":"claude"}
+{"text":"姉としての責任がある。","label":"correct","register":"casual","situation":"Explaining why you look after your little brother","model":"claude"}
+{"text":"この部屋は子ども部屋として使っている。","label":"correct","register":"casual","situation":"Showing a friend around your house","model":"claude"}
+{"text":"代表として話します。","label":"correct","register":"polite","situation":"Starting a speech for your class","model":"claude"}

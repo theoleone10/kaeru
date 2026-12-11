@@ -1,0 +1,6 @@
+{"id":"L-n5-te-form-u-tsu-ru-0-ok","point_id":"n5-te-form-u-tsu-ru","prompt":0,"text":"ここで友だちを待って、二人で行きました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-u-tsu-ru-0-bad","point_id":"n5-te-form-u-tsu-ru","prompt":0,"text":"ここで友だちを待ちって、二人で行きました。","label":"incorrect","error_type":"connection","note":"って attaches to 待, not the stem 待ち."}
+{"id":"L-n5-te-form-u-tsu-ru-1-ok","point_id":"n5-te-form-u-tsu-ru","prompt":1,"text":"家に帰って、お風呂に入りました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-u-tsu-ru-1-bad","point_id":"n5-te-form-u-tsu-ru","prompt":1,"text":"家に帰りって、お風呂に入りました。","label":"incorrect","error_type":"connection","note":"って attaches to 帰, not the stem 帰り."}
+{"id":"L-n5-te-form-u-tsu-ru-2-ok","point_id":"n5-te-form-u-tsu-ru","prompt":2,"text":"パンを買って、帰りました。","label":"correct","error_type":null}
+{"id":"L-n5-te-form-u-tsu-ru-2-bad","point_id":"n5-te-form-u-tsu-ru","prompt":2,"text":"パンに買って、帰りました。","label":"incorrect","error_type":"particle","note":"The thing you buy takes を, not に."}

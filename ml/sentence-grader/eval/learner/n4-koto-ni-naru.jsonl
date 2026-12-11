@@ -1,0 +1,6 @@
+{"id":"L-n4-koto-ni-naru-0-ok","point_id":"n4-koto-ni-naru","prompt":0,"text":"来月から、北海道で働くことになりました。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-naru-0-bad","point_id":"n4-koto-ni-naru","prompt":0,"text":"来月から、北海道を働くことになりました。","label":"incorrect","error_type":"particle","note":"Place of working takes で (or に), not を."}
+{"id":"L-n4-koto-ni-naru-1-ok","point_id":"n4-koto-ni-naru","prompt":1,"text":"来月、結婚することになりました。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-naru-1-bad","point_id":"n4-koto-ni-naru","prompt":1,"text":"来月、結婚することになりましたです。","label":"incorrect","error_type":"ungrammatical","note":"でした/ました cannot be followed by です."}
+{"id":"L-n4-koto-ni-naru-2-ok","point_id":"n4-koto-ni-naru","prompt":2,"text":"この教室では、日本語だけで話すことになっています。","label":"correct","error_type":null}
+{"id":"L-n4-koto-ni-naru-2-bad","point_id":"n4-koto-ni-naru","prompt":2,"text":"この教室では、日本語だけで話すのことになっています。","label":"incorrect","error_type":"connection","note":"ことになる follows the verb directly; no の in between."}

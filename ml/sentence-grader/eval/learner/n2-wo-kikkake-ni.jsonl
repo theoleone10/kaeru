@@ -1,0 +1,6 @@
+{"id":"L-n2-wo-kikkake-ni-0-ok","point_id":"n2-wo-kikkake-ni","prompt":0,"text":"京都への旅行をきっかけに、日本の歴史に興味を持った。","label":"correct","error_type":null}
+{"id":"L-n2-wo-kikkake-ni-0-bad","point_id":"n2-wo-kikkake-ni","prompt":0,"text":"京都への旅行がきっかけに、日本の歴史に興味を持った。","label":"incorrect","error_type":"particle","note":"がきっかけ pairs with で; がきっかけに is wrong."}
+{"id":"L-n2-wo-kikkake-ni-1-ok","point_id":"n2-wo-kikkake-ni","prompt":1,"text":"医者の忠告をきっかけに、走り始めた。","label":"correct","error_type":null}
+{"id":"L-n2-wo-kikkake-ni-1-bad","point_id":"n2-wo-kikkake-ni","prompt":1,"text":"医者の忠告をきっかけに、走り始まった。","label":"incorrect","error_type":"ungrammatical","note":"始まった is intransitive; 走り始めた needed."}
+{"id":"L-n2-wo-kikkake-ni-2-ok","point_id":"n2-wo-kikkake-ni","prompt":2,"text":"友達のアドバイスがきっかけで、日本語を勉強し始めた。","label":"correct","error_type":null}
+{"id":"L-n2-wo-kikkake-ni-2-bad","point_id":"n2-wo-kikkake-ni","prompt":2,"text":"友達のアドバイスをきっかけで、日本語を勉強し始めた。","label":"incorrect","error_type":"connection","note":"をきっかけ takes に; で goes with がきっかけ."}

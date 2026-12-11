@@ -1,0 +1,6 @@
+{"text":"小学生ならいざしらず、大学生が遅刻するとは。","label":"correct","register":"written","situation":"Criticising a university student who was late","model":"claude"}
+{"text":"新人ならいざしらず、部長が知らないのは困ります。","label":"correct","register":"polite","situation":"Complaining that the manager doesn't know basic rules","model":"claude"}
+{"text":"一度ならいざしらず、三度も忘れるなんて。","label":"correct","register":"written","situation":"Criticising someone who forgot three times","model":"claude"}
+{"text":"外国人ならいざしらず、日本人がこの漢字を読めないとは。","label":"correct","register":"written","situation":"Surprised a Japanese person can't read a common kanji","model":"claude"}
+{"text":"休日ならいざしらず、平日にこんなに混むとは。","label":"correct","register":"written","situation":"Complaining about a crowded shop on a weekday","model":"claude"}
+{"text":"素人ならいざ知らず、料理人が塩と砂糖を間違えるとは。","label":"correct","register":"written","situation":"Criticising a cook who mixed up salt and sugar","model":"claude"}

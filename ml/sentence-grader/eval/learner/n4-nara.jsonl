@@ -1,0 +1,6 @@
+{"id":"L-n4-nara-0-ok","point_id":"n4-nara","prompt":0,"text":"京都なら、春がおすすめです。","label":"correct","error_type":null}
+{"id":"L-n4-nara-0-bad","point_id":"n4-nara","prompt":0,"text":"京都だなら、春がおすすめです。","label":"incorrect","error_type":"connection","note":"Nouns take なら directly, without だ."}
+{"id":"L-n4-nara-1-ok","point_id":"n4-nara","prompt":1,"text":"寿司なら、駅前の店がおいしいですよ。","label":"correct","error_type":null}
+{"id":"L-n4-nara-1-bad","point_id":"n4-nara","prompt":1,"text":"寿司なら、駅前の店をおいしいですよ。","label":"incorrect","error_type":"particle","note":"The subject of おいしい is marked by が, not を."}
+{"id":"L-n4-nara-2-ok","point_id":"n4-nara","prompt":2,"text":"眠いなら、早く寝たほうがいいですよ。","label":"correct","error_type":null}
+{"id":"L-n4-nara-2-bad","point_id":"n4-nara","prompt":2,"text":"眠いですなら、早く寝たほうがいいですよ。","label":"incorrect","error_type":"register","note":"なら cannot follow polite です after an adjective."}

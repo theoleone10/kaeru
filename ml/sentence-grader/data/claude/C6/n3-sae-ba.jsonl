@@ -1,0 +1,6 @@
+{"text":"雨さえ降らなければ、海に行けます。","label":"correct","register":"polite","situation":"Talking about weekend beach plans","model":"claude"}
+{"text":"練習さえすれば、上手になるよ。","label":"correct","register":"casual","situation":"Encouraging a friend learning guitar","model":"claude"}
+{"text":"地図さえあれば大丈夫。","label":"correct","register":"casual","situation":"Saying you won't get lost with a map","model":"claude"}
+{"text":"謝りさえすれば、許してあげる。","label":"correct","register":"casual","situation":"Telling your sister you'll forgive her brother","model":"claude"}
+{"text":"鍵さえあれば入れます。","label":"correct","register":"polite","situation":"Explaining how to get into the club room","model":"claude"}
+{"text":"道さえ混んでいなければ、間に合います。","label":"correct","register":"polite","situation":"Telling a client you'll arrive on time by car","model":"claude"}

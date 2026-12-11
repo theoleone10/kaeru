@@ -1,0 +1,7 @@
+{"text": "彼の手紙を返事をださなきゃ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Replying to a letter takes に: 手紙に返事を出す.", "source_text": "彼の手紙に返事をださなきゃ。", "model": "claude"}
+{"text": "彼女を手伝いをしなきゃいけないんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Needs の: 彼女の手伝いをする; double を is wrong.", "source_text": "彼女の手伝いをしなきゃいけないんだ。", "model": "claude"}
+{"text": "やらなくちゃならない家事がいくつかいるんだ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Inanimate chores take ある, not いる.", "source_text": "やらなくちゃならない家事がいくつかあるんだ。", "model": "claude"}
+{"text": "やらなくちゃならない家事がいくつかございます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual なくちゃ clashes with very polite ございます.", "source_text": "やらなくちゃならない家事がいくつかあるんだ。", "model": "claude"}
+{"text": "どうしてマフィンを食べるの止めなくちゃいけないのか、それが分かりかねます。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Casual なくちゃ and dropped を clash with formal 分かりかねます.", "source_text": "どうしてマフィンを食べるの止めなくちゃいけないのか、それが分かんないんだ。", "model": "claude"}
+{"text": "やらなきゃいけないことが決めなきゃ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Transitive 決める needs を, not が.", "source_text": "やらなきゃいけないことを決めなきゃ。", "model": "claude"}
+{"text": "彼女の手伝いをしなきゃいけないのである。", "label": "incorrect", "error_type": "register", "register": "written", "note": "Casual なきゃ clashes with written のである.", "source_text": "彼女の手伝いをしなきゃいけないんだ。", "model": "claude"}

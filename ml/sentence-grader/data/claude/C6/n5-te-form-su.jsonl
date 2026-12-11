@@ -1,0 +1,6 @@
+{"text":"服を干して、出かけた。","label":"correct","register":"casual","situation":"Telling family what you did before going out","model":"claude"}
+{"text":"財布を出して、払った。","label":"correct","register":"casual","situation":"Describing paying at a shop","model":"claude"}
+{"text":"鍵をなくして、困りました。","label":"correct","register":"polite","situation":"Explaining a problem to a neighbor","model":"claude"}
+{"text":"ボタンを押して、少し待ちました。","label":"correct","register":"polite","situation":"Describing using an elevator","model":"claude"}
+{"text":"弟を起こして、朝ご飯を作りました。","label":"correct","register":"polite","situation":"Describing your morning routine","model":"claude"}
+{"text":"パスポートを探して、やっと見つけた。","label":"correct","register":"casual","situation":"Telling a friend about packing for a trip","model":"claude"}

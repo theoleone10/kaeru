@@ -1,0 +1,4 @@
+{"text": "彼女は初キスのことに絶対に忘れないと言った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "忘れる marks its object with は or を, not に.", "source_text": "初キスのことは絶対に忘れない。", "model": "claude"}
+{"text": "店長は、箱にお金がほとんど残っていないと私を言った。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The listener of 言う takes に, not を.", "source_text": "現金入れの箱にはほとんどお金が残っていないことがわかった。", "model": "claude"}
+{"text": "お客様は、こういった種類のことは苦手だと申しました。", "label": "incorrect", "error_type": "register", "register": "polite", "note": "Humble 申す can't describe a customer's speech; use おっしゃいました.", "source_text": "私はこういった種類のことは苦手です。", "model": "claude"}
+{"text": "トムは、こういったの種類のことは苦手だと言った。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "こういった directly modifies nouns; の is wrong.", "source_text": "私はこういった種類のことは苦手です。", "model": "claude"}

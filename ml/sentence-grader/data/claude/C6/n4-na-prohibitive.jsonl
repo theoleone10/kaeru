@@ -1,0 +1,6 @@
+{"text":"廊下を走るな！","label":"correct","register":"casual","situation":"A coach shouting at students in the hall","model":"claude"}
+{"text":"うそをつくな。","label":"correct","register":"casual","situation":"A father scolding his son","model":"claude"}
+{"text":"約束を忘れるなよ。","label":"correct","register":"casual","situation":"Reminding a close friend about plans","model":"claude"}
+{"text":"この川で泳ぐな。","label":"correct","register":"casual","situation":"Reading a warning sign by the river","model":"claude"}
+{"text":"授業中に寝るな。","label":"correct","register":"casual","situation":"A strict teacher's rule quoted to a friend","model":"claude"}
+{"text":"人の物を勝手に使うな。","label":"correct","register":"casual","situation":"An older brother warning his sibling","model":"claude"}

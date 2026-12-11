@@ -1,0 +1,6 @@
+{"id":"L-n5-ta-koto-ga-aru-0-ok","point_id":"n5-ta-koto-ga-aru","prompt":0,"text":"ドイツに行ったことがあります。","label":"correct","error_type":null}
+{"id":"L-n5-ta-koto-ga-aru-0-bad","point_id":"n5-ta-koto-ga-aru","prompt":0,"text":"明日、ドイツに行ったことがあります。","label":"incorrect","error_type":"meaning","note":"An experience (ever done) cannot refer to tomorrow."}
+{"id":"L-n5-ta-koto-ga-aru-1-ok","point_id":"n5-ta-koto-ga-aru","prompt":1,"text":"すしを食べたことがありますか。","label":"correct","error_type":null}
+{"id":"L-n5-ta-koto-ga-aru-1-bad","point_id":"n5-ta-koto-ga-aru","prompt":1,"text":"すしを食べるたことがありますか。","label":"incorrect","error_type":"ungrammatical","note":"ことがある attaches to the past form 食べた."}
+{"id":"L-n5-ta-koto-ga-aru-2-ok","point_id":"n5-ta-koto-ga-aru","prompt":2,"text":"一度もすしを食べたことがありません。","label":"correct","error_type":null}
+{"id":"L-n5-ta-koto-ga-aru-2-bad","point_id":"n5-ta-koto-ga-aru","prompt":2,"text":"一度もすしを食べたことがあります。","label":"incorrect","error_type":"meaning","note":"一度も requires a negative; あります contradicts it."}

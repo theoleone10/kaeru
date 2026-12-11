@@ -1,0 +1,6 @@
+{"text":"外はまだ雨だ。","label":"correct","register":"casual","situation":"Looking out the window","model":"claude"}
+{"text":"あの店は有名だよ。","label":"correct","register":"casual","situation":"Recommending a shop to a friend","model":"claude"}
+{"text":"昨日は暇だった。","label":"correct","register":"casual","situation":"Telling a friend about yesterday","model":"claude"}
+{"text":"これは私のかさじゃない。","label":"correct","register":"casual","situation":"Checking the umbrella stand","model":"claude"}
+{"text":"テストは簡単じゃなかった。","label":"correct","register":"casual","situation":"Complaining about a test","model":"claude"}
+{"text":"兄は医者だ。","label":"correct","register":"casual","situation":"Talking about your brother's job","model":"claude"}

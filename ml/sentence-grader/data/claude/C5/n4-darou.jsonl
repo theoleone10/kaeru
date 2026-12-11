@@ -1,0 +1,6 @@
+{"text": "決めた、私は来週ヨーロッパを旅行するだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "だろう guesses; one's own decision needs つもりだ or volitional form.", "source_text": "私は来週ヨーロッパを旅行しているだろう。", "model": "claude"}
+{"text": "何て歩みがのろいのやつだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "い-adjective modifies やつ directly; のろいのやつ is wrong.", "source_text": "何て歩みののろいやつだろう。", "model": "claude"}
+{"text": "注意深いく観察すれば、昆虫がいることがわかるだろう。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "Adverb form is 注意深く, not 注意深いく.", "source_text": "注意深く観察すれば、昆虫がいることがわかるだろう。", "model": "claude"}
+{"text": "注意深く観察すれば、昆虫をいることがわかるだろう。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Subject of いる needs が, not を.", "source_text": "注意深く観察すれば、昆虫がいることがわかるだろう。", "model": "claude"}
+{"text": "もしあなたの助けをなければ、私は決して成功しないだろう。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "ない (absence) takes が, not を.", "source_text": "もしあなたの助けがなければ、私は決して成功しないだろう。", "model": "claude"}
+{"text": "どうしてトムは真実に言わないのだろうか？", "label": "incorrect", "error_type": "particle", "register": "written", "note": "言う takes what is said with を: 真実を言う.", "source_text": "どうしてトムは真実を言わないのだろうか？", "model": "claude"}

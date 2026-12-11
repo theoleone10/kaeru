@@ -1,0 +1,6 @@
+{"id":"L-n1-ni-hikikae-0-ok","point_id":"n1-ni-hikikae","prompt":0,"text":"働き者の姉にひきかえ、私は怠け者だ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-hikikae-0-bad","point_id":"n1-ni-hikikae","prompt":0,"text":"働き者の姉にひきかえ、私は働き者だ。","label":"incorrect","error_type":"meaning","note":"にひきかえ needs a contrast; the same trait on both sides contradicts it."}
+{"id":"L-n1-ni-hikikae-1-ok","point_id":"n1-ni-hikikae","prompt":1,"text":"騒がしい都会にひきかえ、私の故郷はとても静かだ。","label":"correct","error_type":null}
+{"id":"L-n1-ni-hikikae-1-bad","point_id":"n1-ni-hikikae","prompt":1,"text":"騒がしい都会にひきかえ、私の故郷をとても静かだ。","label":"incorrect","error_type":"particle","note":"The subject of 静かだ takes は or が, not を."}
+{"id":"L-n1-ni-hikikae-2-ok","point_id":"n1-ni-hikikae","prompt":2,"text":"前の試合にひきかえ、今日のチームは本当によくやった。","label":"correct","error_type":null}
+{"id":"L-n1-ni-hikikae-2-bad","point_id":"n1-ni-hikikae","prompt":2,"text":"前の試合にひきかえ、今日のチームは本当によくやるた。","label":"incorrect","error_type":"ungrammatical","note":"Past of やる is やった; やるた is broken."}

@@ -1,0 +1,6 @@
+{"text":"少し考えさせてください。","label":"correct","register":"polite","situation":"Asking for time before accepting a job offer","model":"claude"}
+{"text":"私に払わせてください。","label":"correct","register":"polite","situation":"Offering to pay the bill at a restaurant","model":"claude"}
+{"text":"お先に失礼させていただきます。","label":"correct","register":"polite","situation":"Leaving the office before your coworkers","model":"claude"}
+{"text":"明日、説明させていただけませんか。","label":"correct","register":"polite","situation":"Asking your boss for a chance to explain","model":"claude"}
+{"text":"父の車を運転させてもらった。","label":"correct","register":"casual","situation":"Telling a friend your dad let you drive","model":"claude"}
+{"text":"一晩、友だちの家に泊まらせてもらいました。","label":"correct","register":"polite","situation":"Saying a friend let you stay the night","model":"claude"}

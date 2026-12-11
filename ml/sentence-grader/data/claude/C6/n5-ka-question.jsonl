@@ -1,0 +1,6 @@
+{"text":"駅は遠いですか。","label":"correct","register":"polite","situation":"Asking a hotel clerk about the station","model":"claude"}
+{"text":"日曜日、ひまですか。","label":"correct","register":"polite","situation":"Asking a coworker if they're free Sunday","model":"claude"}
+{"text":"明日、学校に来ますか。","label":"correct","register":"polite","situation":"Asking a classmate about tomorrow","model":"claude"}
+{"text":"どこで昼ごはんを食べますか。","label":"correct","register":"polite","situation":"Asking a coworker where to eat lunch","model":"claude"}
+{"text":"山田さんはいつ日本に来ましたか。","label":"correct","register":"polite","situation":"Asking a new colleague when they arrived","model":"claude"}
+{"text":"このバスは駅に行きますか。","label":"correct","register":"polite","situation":"Asking a bus driver about the route","model":"claude"}

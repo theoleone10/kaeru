@@ -1,0 +1,6 @@
+{"id":"L-n4-sa-particle-0-ok","point_id":"n4-sa-particle","prompt":0,"text":"大丈夫さ、きっと受かるさ。","label":"correct","error_type":null}
+{"id":"L-n4-sa-particle-0-bad","point_id":"n4-sa-particle","prompt":0,"text":"大丈夫ださ、きっと受かるさ。","label":"incorrect","error_type":"connection","note":"Na-adjectives and nouns take さ directly, without だ."}
+{"id":"L-n4-sa-particle-1-ok","point_id":"n4-sa-particle","prompt":1,"text":"あんなの、すぐできるさ。","label":"correct","error_type":null}
+{"id":"L-n4-sa-particle-1-bad","point_id":"n4-sa-particle","prompt":1,"text":"あんなの、すぐできますさ。","label":"incorrect","error_type":"register","note":"さ is casual and cannot follow polite ます."}
+{"id":"L-n4-sa-particle-2-ok","point_id":"n4-sa-particle","prompt":2,"text":"誰だって間違いをするさ。","label":"correct","error_type":null}
+{"id":"L-n4-sa-particle-2-bad","point_id":"n4-sa-particle","prompt":2,"text":"誰だって間違いをしさ。","label":"incorrect","error_type":"ungrammatical","note":"Verb is broken: さ must follow plain する, not the stem し."}

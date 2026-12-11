@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-kuwaete-0-ok","point_id":"n2-ni-kuwaete","prompt":0,"text":"雨に加えて、電車も遅れた。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kuwaete-0-bad","point_id":"n2-ni-kuwaete","prompt":0,"text":"雨に加えて、電車を遅れた。","label":"incorrect","error_type":"particle","note":"The subject of 遅れた needs が or も, not を."}
+{"id":"L-n2-ni-kuwaete-1-ok","point_id":"n2-ni-kuwaete","prompt":1,"text":"この仕事は給料に加えて、労働時間も短い。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kuwaete-1-bad","point_id":"n2-ni-kuwaete","prompt":1,"text":"この仕事は給料に加えて、労働時間もは短い。","label":"incorrect","error_type":"ungrammatical","note":"もは stacks two particles; the second item takes も alone."}
+{"id":"L-n2-ni-kuwaete-2-ok","point_id":"n2-ni-kuwaete","prompt":2,"text":"子どもはもちろん、大人もこの公園が好きだ。","label":"correct","error_type":null}
+{"id":"L-n2-ni-kuwaete-2-bad","point_id":"n2-ni-kuwaete","prompt":2,"text":"子どもはもちろん、大人もこの公園が好きだだ。","label":"incorrect","error_type":"ungrammatical","note":"だ is doubled at the end of the sentence."}

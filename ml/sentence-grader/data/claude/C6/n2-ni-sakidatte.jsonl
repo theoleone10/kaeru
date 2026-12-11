@@ -1,0 +1,6 @@
+{"text":"発売に先立って、説明会が開かれた。","label":"correct","register":"written","situation":"Reporting on a new phone launch","model":"claude"}
+{"text":"出発に先立ち、注意事項を説明します。","label":"correct","register":"polite","situation":"A tour guide speaking before departure","model":"claude"}
+{"text":"会議に先立って、資料を配ります。","label":"correct","register":"polite","situation":"Announcing handouts before a meeting","model":"claude"}
+{"text":"開業に先立つ調査が行われた。","label":"correct","register":"written","situation":"Writing about a new clinic opening","model":"claude"}
+{"text":"コンサートに先立って、リハーサルが行われた。","label":"correct","register":"written","situation":"Writing a school newsletter about a concert","model":"claude"}
+{"text":"開会に先立ち、市長があいさつした。","label":"correct","register":"written","situation":"Reporting on a city festival opening","model":"claude"}

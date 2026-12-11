@@ -1,0 +1,8 @@
+{"text": "英語の代わりにフランス語が習いました。", "label": "incorrect", "error_type": "particle", "register": "polite", "note": "Object of 習う needs を, not が.", "source_text": "英語の代わりにフランス語を習いました。", "model": "claude"}
+{"text": "英語の代わりにフランス語も習いました。", "label": "incorrect", "error_type": "meaning", "register": "polite", "note": "も (also) contradicts 代わりに (instead of).", "source_text": "英語の代わりにフランス語を習いました。", "model": "claude"}
+{"text": "ポールは父親の代わりに父親とパーティーに行った。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Cannot go instead of father and with father at once.", "source_text": "ポールは父親の代わりにパーティーに行った。", "model": "claude"}
+{"text": "トムは砂糖の代わりにハチミツ、どちらを使いますか。", "label": "incorrect", "error_type": "lookalike", "register": "polite", "note": "Choosing between options needs か, not 代わりに.", "source_text": "トムは砂糖の代わりにハチミツを使います。", "model": "claude"}
+{"text": "彼は私が彼の代わりに、そのパーティーに出席させた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "Causee of させた needs を or に, not が.", "source_text": "彼は私を彼の代わりに、そのパーティーに出席させた。", "model": "claude"}
+{"text": "彼は私を彼の代わりに、そのパーティーに出席させるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "させるた is not a valid past form; should be させた.", "source_text": "彼は私を彼の代わりに、そのパーティーに出席させた。", "model": "claude"}
+{"text": "ねえあなた、私の代わりに買い物を行ってくださる？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "買い物 with 行く needs に or へ, not を.", "source_text": "ねえあなた、私の代わりに買い物へ行ってくださる？", "model": "claude"}
+{"text": "行けない代わりに、パーティーに出席した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Attending contradicts being unable to go.", "source_text": "行けない代わりに、贈り物をおくった。", "model": "claude"}

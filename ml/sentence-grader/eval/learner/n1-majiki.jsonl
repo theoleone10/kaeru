@@ -1,0 +1,6 @@
+{"id":"L-n1-majiki-0-ok","point_id":"n1-majiki","prompt":0,"text":"患者の秘密を話すのは、医者にあるまじき行為だ。","label":"correct","error_type":null}
+{"id":"L-n1-majiki-0-bad","point_id":"n1-majiki","prompt":0,"text":"患者の秘密を話すのは、医者にあるまじきだ。","label":"incorrect","error_type":"ungrammatical","note":"まじき modifies a noun; it cannot end the sentence with だ."}
+{"id":"L-n1-majiki-1-ok","point_id":"n1-majiki","prompt":1,"text":"あの議員は、議員にあるまじき嘘をついた。","label":"correct","error_type":null}
+{"id":"L-n1-majiki-1-bad","point_id":"n1-majiki","prompt":1,"text":"あの議員は、議員にあるまじき嘘がついた。","label":"incorrect","error_type":"particle","note":"Object of ついた in 嘘をつく takes を, not が."}
+{"id":"L-n1-majiki-2-ok","point_id":"n1-majiki","prompt":2,"text":"飲酒運転は警察官にあるまじき行為だ。","label":"correct","error_type":null}
+{"id":"L-n1-majiki-2-bad","point_id":"n1-majiki","prompt":2,"text":"飲酒運転は警察官をあるまじき行為だ。","label":"incorrect","error_type":"particle","note":"あるまじき takes にあるまじき or としてあるまじき, not を."}

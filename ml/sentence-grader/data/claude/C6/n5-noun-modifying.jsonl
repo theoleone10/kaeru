@@ -1,0 +1,6 @@
+{"text":"昨日見た映画はおもしろかった。","label":"correct","register":"casual","situation":"Telling a friend about a movie you saw","model":"claude"}
+{"text":"駅で会った人は先生でした。","label":"correct","register":"polite","situation":"Saying who you ran into at the station","model":"claude"}
+{"text":"私が作ったケーキです。","label":"correct","register":"polite","situation":"Offering guests a cake you baked","model":"claude"}
+{"text":"姉が住んでいる町は静かです。","label":"correct","register":"polite","situation":"Describing the town where your sister lives","model":"claude"}
+{"text":"今読んでいる本は長い。","label":"correct","register":"casual","situation":"Talking about the book you're reading now","model":"claude"}
+{"text":"先週行った店は安かったです。","label":"correct","register":"polite","situation":"Recommending a shop you visited last week","model":"claude"}

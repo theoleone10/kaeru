@@ -1,0 +1,6 @@
+{"text":"今、宿題の最中です。","label":"correct","register":"polite","situation":"Telling your mother you're busy with homework","model":"claude"}
+{"text":"授業の最中に、地震があった。","label":"correct","register":"casual","situation":"Telling a friend about an earthquake during class","model":"claude"}
+{"text":"シャワーを浴びている最中に、電話が来た。","label":"correct","register":"casual","situation":"Explaining why you missed a call","model":"claude"}
+{"text":"試合の最中に雨が降り出しました。","label":"correct","register":"polite","situation":"Describing a soccer game interrupted by rain","model":"claude"}
+{"text":"掃除の最中に、友だちが来ました。","label":"correct","register":"polite","situation":"Saying a friend dropped by while you were cleaning","model":"claude"}
+{"text":"今、ゲームの最中だよ。","label":"correct","register":"casual","situation":"Telling your brother you can't stop playing now","model":"claude"}

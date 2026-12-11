@@ -1,0 +1,6 @@
+{"id":"L-n5-te-kudasai-0-ok","point_id":"n5-te-kudasai","prompt":0,"text":"ここで少し待ってください。","label":"correct","error_type":null}
+{"id":"L-n5-te-kudasai-0-bad","point_id":"n5-te-kudasai","prompt":0,"text":"ここで少し待ちってください。","label":"incorrect","error_type":"connection","note":"ってください attaches to 待, not the stem 待ち."}
+{"id":"L-n5-te-kudasai-1-ok","point_id":"n5-te-kudasai","prompt":1,"text":"紙に名前を書いてください。","label":"correct","error_type":null}
+{"id":"L-n5-te-kudasai-1-bad","point_id":"n5-te-kudasai","prompt":1,"text":"紙に名前を書きてください。","label":"incorrect","error_type":"connection","note":"て-form of 書く is 書いて; 書きて is wrong."}
+{"id":"L-n5-te-kudasai-2-ok","point_id":"n5-te-kudasai","prompt":2,"text":"寒いので、窓を閉めてください。","label":"correct","error_type":null}
+{"id":"L-n5-te-kudasai-2-bad","point_id":"n5-te-kudasai","prompt":2,"text":"寒いので、窓に閉めてください。","label":"incorrect","error_type":"particle","note":"The thing you close takes を, not に."}

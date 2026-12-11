@@ -1,0 +1,6 @@
+{"text":"どちらにせよ行きます。","label":"correct","register":"polite","situation":"Confirming you will attend whatever the plan","model":"claude"}
+{"text":"雨にしろ雪にしろ、試合は行います。","label":"correct","register":"polite","situation":"A coach announcing the match goes ahead","model":"claude"}
+{"text":"買うにしろ買わないにしろ、一度見てみたい。","label":"correct","register":"written","situation":"Thinking about visiting a car dealer","model":"claude"}
+{"text":"失敗するにせよ、やってみる価値はある。","label":"correct","register":"written","situation":"Encouraging yourself to try a new business","model":"claude"}
+{"text":"肉にしろ魚にしろ、新鮮なものがいいです。","label":"correct","register":"polite","situation":"Talking about choosing ingredients","model":"claude"}
+{"text":"誰が来るにしろ、準備はしておこう。","label":"correct","register":"written","situation":"Preparing the office for an unknown visitor","model":"claude"}

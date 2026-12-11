@@ -1,0 +1,6 @@
+{"id":"L-n5-koko-soko-asoko-0-ok","point_id":"n5-koko-soko-asoko","prompt":0,"text":"図書館はどこですか。","label":"correct","error_type":null}
+{"id":"L-n5-koko-soko-asoko-0-bad","point_id":"n5-koko-soko-asoko","prompt":0,"text":"図書館はどこがですか。","label":"incorrect","error_type":"particle","note":"が cannot follow どこ before です."}
+{"id":"L-n5-koko-soko-asoko-1-ok","point_id":"n5-koko-soko-asoko","prompt":1,"text":"ここは郵便局です。","label":"correct","error_type":null}
+{"id":"L-n5-koko-soko-asoko-1-bad","point_id":"n5-koko-soko-asoko","prompt":1,"text":"ここに郵便局です。","label":"incorrect","error_type":"particle","note":"に cannot mark the topic of です; use は."}
+{"id":"L-n5-koko-soko-asoko-2-ok","point_id":"n5-koko-soko-asoko","prompt":2,"text":"あそこにトイレがあります。","label":"correct","error_type":null}
+{"id":"L-n5-koko-soko-asoko-2-bad","point_id":"n5-koko-soko-asoko","prompt":2,"text":"あそこにトイレがいます。","label":"incorrect","error_type":"meaning","note":"Inanimate things use あります, not います."}

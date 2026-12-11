@@ -5,4 +5,3 @@
 {"text":"かのじょはげんごはもちろん、ぶんがくをけんきゅうしている。","label":"incorrect","error_type":"particle","register":"casual","note":"Uses を instead of required も after the second item with はもちろん.","source_text":"かのじょはげんごはもちろん、ぶんがくもけんきゅうしている。"}
 {"text":"かのじょはげんごはもちろん、ぶんがくだけけんきゅうしている。","label":"incorrect","error_type":"meaning","register":"casual","note":"だけ (only) contradicts はもちろん, which includes げんご as well.","source_text":"かのじょはげんごはもちろん、ぶんがくもけんきゅうしている。"}
 {"text":"彼はドイツ語やフランス語はもちろん、英語も知っていない。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"Uses invalid negative 知っていない; the negative of 知っている is 知らない.","source_text":"彼はドイツ語やフランス語はもちろん、英語も知らない。"}
-{"text":"あなたはもちろん、ぶちょうもかいごうにいらっしゃいますが、ぜったいにおくれるなよ。","label":"incorrect","error_type":"register","register":"polite","note":"Clashes polite honorific いらっしゃいますが with rough casual おくれるなよ.","source_text":"あなたはもちろんかいごうにいらっしゃるでしょうね。"}

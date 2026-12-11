@@ -1,0 +1,6 @@
+{"text":"眠くてしょうがない。","label":"correct","register":"casual","situation":"Complaining about being sleepy after lunch","model":"claude"}
+{"text":"留学が楽しみでしょうがないです。","label":"correct","register":"polite","situation":"Telling your teacher you're excited to study abroad","model":"claude"}
+{"text":"足がかゆくてたまりません。","label":"correct","register":"polite","situation":"Describing mosquito bites to a pharmacist","model":"claude"}
+{"text":"母の料理が食べたくてしかたがない。","label":"correct","register":"casual","situation":"Missing home cooking while living alone","model":"claude"}
+{"text":"隣の犬がうるさくてしょうがない。","label":"correct","register":"casual","situation":"Complaining about a neighbour's barking dog","model":"claude"}
+{"text":"一人で寂しくてたまらない。","label":"correct","register":"casual","situation":"Telling a friend you feel lonely after moving","model":"claude"}

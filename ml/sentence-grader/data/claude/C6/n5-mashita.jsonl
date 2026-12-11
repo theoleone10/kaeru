@@ -1,0 +1,6 @@
+{"text":"雨が降りました。","label":"correct","register":"polite","situation":"Reporting that it rained","model":"claude"}
+{"text":"先週、友だちに手紙を書きました。","label":"correct","register":"polite","situation":"Saying you wrote a letter to a friend","model":"claude"}
+{"text":"電車でかさをなくしました。","label":"correct","register":"polite","situation":"Telling station staff you lost your umbrella","model":"claude"}
+{"text":"母に電話しました。","label":"correct","register":"polite","situation":"Saying you called your mother","model":"claude"}
+{"text":"昨日はどこにも行きませんでした。","label":"correct","register":"polite","situation":"Saying you stayed home yesterday","model":"claude"}
+{"text":"日曜日はテレビを見ませんでした。","label":"correct","register":"polite","situation":"Saying you didn't watch TV on Sunday","model":"claude"}

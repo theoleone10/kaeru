@@ -1,0 +1,6 @@
+{"id":"L-n1-nara-iza-shirazu-0-ok","point_id":"n1-nara-iza-shirazu","prompt":0,"text":"新入社員ならいざしらず、課長がそんなミスをするとは。","label":"correct","error_type":null}
+{"id":"L-n1-nara-iza-shirazu-0-bad","point_id":"n1-nara-iza-shirazu","prompt":0,"text":"新入社員だならいざしらず、課長がそんなミスをするとは。","label":"incorrect","error_type":"connection","note":"ならいざしらず attaches directly to the noun, without だ."}
+{"id":"L-n1-nara-iza-shirazu-1-ok","point_id":"n1-nara-iza-shirazu","prompt":1,"text":"週末ならいざしらず、平日の夜にこの騒音は困る。","label":"correct","error_type":null}
+{"id":"L-n1-nara-iza-shirazu-1-bad","point_id":"n1-nara-iza-shirazu","prompt":1,"text":"週末ならいざしらず、平日の夜にこの騒音もいい。","label":"incorrect","error_type":"meaning","note":"ならいざしらず needs a critical second half; approving it contradicts the point."}
+{"id":"L-n1-nara-iza-shirazu-2-ok","point_id":"n1-nara-iza-shirazu","prompt":2,"text":"昔はいざしらず、今はスマホがないと困る。","label":"correct","error_type":null}
+{"id":"L-n1-nara-iza-shirazu-2-bad","point_id":"n1-nara-iza-shirazu","prompt":2,"text":"昔はいざしらず、今はスマホをないと困る。","label":"incorrect","error_type":"particle","note":"ない with a thing that is missing takes が, not を."}

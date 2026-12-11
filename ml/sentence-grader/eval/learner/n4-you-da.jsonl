@@ -1,0 +1,6 @@
+{"id":"L-n4-you-da-0-ok","point_id":"n4-you-da","prompt":0,"text":"この教室には誰もいないようです。","label":"correct","error_type":null}
+{"id":"L-n4-you-da-0-bad","point_id":"n4-you-da","prompt":0,"text":"この教室には誰もいないのようです。","label":"incorrect","error_type":"connection","note":"After a verb/い-adjective, ようです attaches directly; no の."}
+{"id":"L-n4-you-da-1-ok","point_id":"n4-you-da","prompt":1,"text":"同僚は風邪をひいたようです。","label":"correct","error_type":null}
+{"id":"L-n4-you-da-1-bad","point_id":"n4-you-da","prompt":1,"text":"同僚は風邪をひいたなようです。","label":"incorrect","error_type":"ungrammatical","note":"After a verb in plain form, ようだ takes no な."}
+{"id":"L-n4-you-da-2-ok","point_id":"n4-you-da","prompt":2,"text":"夢のような時間でした。","label":"correct","error_type":null}
+{"id":"L-n4-you-da-2-bad","point_id":"n4-you-da","prompt":2,"text":"夢のように時間でした。","label":"incorrect","error_type":"ungrammatical","note":"ように modifies a verb; a noun needs のような."}

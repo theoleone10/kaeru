@@ -1,0 +1,7 @@
+{"text": "トマスは彼の父の名にそのままつけられた。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "The name given takes を, not に.", "source_text": "トマスは彼の父の名をそのままつけられた。", "model": "claude"}
+{"text": "トマスは彼の父の名をそのままつけられるた。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "つけられるた is invalid; past is つけられた.", "source_text": "トマスは彼の父の名をそのままつけられた。", "model": "claude"}
+{"text": "このまま真っすぐ行くと、駅が出るよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "Arriving at a place is 駅に出る, not 駅が出る.", "source_text": "このまま真っすぐ行くと、駅に出るよ。", "model": "claude"}
+{"text": "このまま真っすぐ行くと、駅に出るだよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "だ cannot follow a verb: 出るよ, not 出るだよ.", "source_text": "このまま真っすぐ行くと、駅に出るよ。", "model": "claude"}
+{"text": "その問題を未解決のままである。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "With である the topic takes は, not を.", "source_text": "その問題は未解決のままである。", "model": "claude"}
+{"text": "その問題は未解決のままで、すぐに解決した。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "まま means it stayed unchanged; すぐに解決した contradicts it.", "source_text": "その問題は未解決のままである。", "model": "claude"}
+{"text": "飛行機は強いの風のなすがままだった。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "い-adjective 強い takes no の before a noun.", "source_text": "飛行機は強風のなすがままだった。", "model": "claude"}

@@ -1,0 +1,7 @@
+{"text": "この三つのうち、どんな手術をしないといけないの？", "label": "incorrect", "error_type": "lookalike", "register": "casual", "note": "Choosing one of three needs どの, not どんな.", "source_text": "どんな手術をしないといけないの？", "model": "claude"}
+{"text": "どんな手術がしないといけないの？", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "する needs を for the operation, not が.", "source_text": "どんな手術をしないといけないの？", "model": "claude"}
+{"text": "こんなきれいの夕陽見たことないよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "な-adjective きれい needs な before a noun, not の.", "source_text": "こんなきれいな夕陽見たことないよ。", "model": "claude"}
+{"text": "役員達はそんな危険な事業を乗り出すのをしぶった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "乗り出す takes に for the venture, not を.", "source_text": "役員達はそんな危険な事業に乗り出すのをしぶった。", "model": "claude"}
+{"text": "役員達はどんな危険な事業に乗り出すのをしぶった。", "label": "incorrect", "error_type": "lookalike", "register": "written", "note": "A statement needs そんな; どんな is for questions.", "source_text": "役員達はそんな危険な事業に乗り出すのをしぶった。", "model": "claude"}
+{"text": "もうそんなことに心配するのはよそうよ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "心配する takes を for its object, not に.", "source_text": "もうそんなこと心配するのはよそうよ。", "model": "claude"}
+{"text": "朝っぱらからそんな大声出さなくでよ。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "The negative request is 出さないで; 出さなくで is invalid.", "source_text": "朝っぱらからそんな大声出さないでよ。", "model": "claude"}

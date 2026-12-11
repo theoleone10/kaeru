@@ -1,0 +1,6 @@
+{"id":"L-n5-ni-target-0-ok","point_id":"n5-ni-target","prompt":0,"text":"学校で先生に会いました。","label":"correct","error_type":null}
+{"id":"L-n5-ni-target-0-bad","point_id":"n5-ni-target","prompt":0,"text":"学校で先生に会いますでした。","label":"incorrect","error_type":"ungrammatical","note":"ますでした is invalid; use 会いました."}
+{"id":"L-n5-ni-target-1-ok","point_id":"n5-ni-target","prompt":1,"text":"昨日、姉に電話しました。","label":"correct","error_type":null}
+{"id":"L-n5-ni-target-1-bad","point_id":"n5-ni-target","prompt":1,"text":"昨日に姉に電話しました。","label":"incorrect","error_type":"particle","note":"昨日 is a relative time word and takes no に."}
+{"id":"L-n5-ni-target-2-ok","point_id":"n5-ni-target","prompt":2,"text":"先生に宿題を聞きました。","label":"correct","error_type":null}
+{"id":"L-n5-ni-target-2-bad","point_id":"n5-ni-target","prompt":2,"text":"先生に宿題を聞きますした。","label":"incorrect","error_type":"ungrammatical","note":"Broken past; the polite past is 聞きました."}

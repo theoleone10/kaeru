@@ -1,0 +1,6 @@
+{"text":"合格者のみ連絡します。","label":"correct","register":"polite","situation":"Explaining how exam results will be sent","model":"claude"}
+{"text":"あとは練習あるのみだ。","label":"correct","register":"written","situation":"Motivating yourself before a tournament","model":"claude"}
+{"text":"この席は女性のみ利用できます。","label":"correct","register":"polite","situation":"Explaining a women-only train car","model":"claude"}
+{"text":"参加者は十名のみだった。","label":"correct","register":"written","situation":"Writing a report on a small workshop","model":"claude"}
+{"text":"この問題は大人のみならず、子どもにも関係がある。","label":"correct","register":"written","situation":"Writing an essay about smartphone use","model":"claude"}
+{"text":"日曜日のみ営業しています。","label":"correct","register":"polite","situation":"Telling a customer when the market is open","model":"claude"}

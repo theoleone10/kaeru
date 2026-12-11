@@ -1,0 +1,6 @@
+{"text":"少し待ってくれない？","label":"correct","register":"casual","situation":"Asking a friend to wait a moment","model":"claude"}
+{"text":"これ、持ってくれない？","label":"correct","register":"casual","situation":"Asking a friend to hold something","model":"claude"}
+{"text":"ペンを貸してくださいませんか。","label":"correct","register":"polite","situation":"Asking a classmate politely to lend a pen","model":"claude"}
+{"text":"写真を撮っていただけませんか。","label":"correct","register":"polite","situation":"Asking a stranger to take a photo while sightseeing","model":"claude"}
+{"text":"もう一度説明していただけませんか。","label":"correct","register":"polite","situation":"Asking a teacher to explain again","model":"claude"}
+{"text":"この漢字の読み方を教えてくださいませんか。","label":"correct","register":"polite","situation":"Asking a teacher how to read a kanji","model":"claude"}

@@ -1,0 +1,6 @@
+{"id":"L-n3-darake-0-ok","point_id":"n3-darake","prompt":0,"text":"靴が泥だらけだ。","label":"correct","error_type":null}
+{"id":"L-n3-darake-0-bad","point_id":"n3-darake","prompt":0,"text":"靴が泥のだらけだ。","label":"incorrect","error_type":"connection","note":"だらけ attaches directly to the noun; no の."}
+{"id":"L-n3-darake-1-ok","point_id":"n3-darake","prompt":1,"text":"車が傷だらけになった。","label":"correct","error_type":null}
+{"id":"L-n3-darake-1-bad","point_id":"n3-darake","prompt":1,"text":"車が傷つくだらけになった。","label":"incorrect","error_type":"connection","note":"だらけ attaches to a noun, not a verb dictionary form."}
+{"id":"L-n3-darake-2-ok","point_id":"n3-darake","prompt":2,"text":"お祭りのあと、道がごみだらけだ。","label":"correct","error_type":null}
+{"id":"L-n3-darake-2-bad","point_id":"n3-darake","prompt":2,"text":"お祭りのあと、道をごみだらけだ。","label":"incorrect","error_type":"particle","note":"Subject of a state needs が (or は), not を."}

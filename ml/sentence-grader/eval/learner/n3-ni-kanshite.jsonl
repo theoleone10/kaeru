@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-kanshite-0-ok","point_id":"n3-ni-kanshite","prompt":0,"text":"日程に関して、ご質問はありますか。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kanshite-0-bad","point_id":"n3-ni-kanshite","prompt":0,"text":"日程に関して、ご質問はありますです。","label":"incorrect","error_type":"register","note":"ありますです stacks ます and です."}
+{"id":"L-n3-ni-kanshite-1-ok","point_id":"n3-ni-kanshite","prompt":1,"text":"会社は新製品に関する情報を発表します。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kanshite-1-bad","point_id":"n3-ni-kanshite","prompt":1,"text":"会社は新製品に関する情報が発表します。","label":"incorrect","error_type":"particle","note":"Object of 発表する needs を, not が."}
+{"id":"L-n3-ni-kanshite-2-ok","point_id":"n3-ni-kanshite","prompt":2,"text":"田中さんはコンピューターに関してとても詳しいです。","label":"correct","error_type":null}
+{"id":"L-n3-ni-kanshite-2-bad","point_id":"n3-ni-kanshite","prompt":2,"text":"田中さんはコンピューターに関するとても詳しいです。","label":"incorrect","error_type":"connection","note":"に関する modifies a noun; before an adverb it must be に関して."}

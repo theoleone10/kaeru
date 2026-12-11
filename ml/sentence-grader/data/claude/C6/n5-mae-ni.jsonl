@@ -1,0 +1,6 @@
+{"text":"寝る前に本を読みます。","label":"correct","register":"polite","situation":"Describing your nightly routine","model":"claude"}
+{"text":"授業の前にコーヒーを飲む。","label":"correct","register":"casual","situation":"Telling a friend your morning habit","model":"claude"}
+{"text":"家を出る前に、窓を閉めた。","label":"correct","register":"casual","situation":"Reassuring a roommate you closed the window","model":"claude"}
+{"text":"食べる前に写真をとる。","label":"correct","register":"casual","situation":"Telling a friend you photograph food before eating","model":"claude"}
+{"text":"旅行の前にカメラを買いました。","label":"correct","register":"polite","situation":"Telling a coworker what you bought before a trip","model":"claude"}
+{"text":"会社に行く前に、犬と散歩する。","label":"correct","register":"casual","situation":"Telling a friend about your morning routine","model":"claude"}

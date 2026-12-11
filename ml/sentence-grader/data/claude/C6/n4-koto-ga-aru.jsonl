@@ -1,0 +1,6 @@
+{"text":"母も怒ることがある。","label":"correct","register":"casual","situation":"Saying your gentle mother sometimes gets angry","model":"claude"}
+{"text":"道に迷うことがある。","label":"correct","register":"casual","situation":"Admitting you sometimes get lost in town","model":"claude"}
+{"text":"父は家で仕事をすることがある。","label":"correct","register":"casual","situation":"Explaining your father sometimes works from home","model":"claude"}
+{"text":"犬が夜に鳴くことがあります。","label":"correct","register":"polite","situation":"Warning a new neighbour about your dog","model":"claude"}
+{"text":"メールの返事が来ないことがあります。","label":"correct","register":"polite","situation":"Explaining a shop sometimes doesn't answer emails","model":"claude"}
+{"text":"一人で映画を見に行くこともあります。","label":"correct","register":"polite","situation":"Telling a coworker how you spend weekends","model":"claude"}

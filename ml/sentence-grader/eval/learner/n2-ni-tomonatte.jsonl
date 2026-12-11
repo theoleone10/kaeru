@@ -1,0 +1,6 @@
+{"id":"L-n2-ni-tomonatte-0-ok","point_id":"n2-ni-tomonatte","prompt":0,"text":"人口の高齢化に伴って、病院が必要になっている。","label":"correct","error_type":null}
+{"id":"L-n2-ni-tomonatte-0-bad","point_id":"n2-ni-tomonatte","prompt":0,"text":"人口の高齢化に伴って、病院を必要になっている。","label":"incorrect","error_type":"particle","note":"なる needs に/が marking, not を."}
+{"id":"L-n2-ni-tomonatte-1-ok","point_id":"n2-ni-tomonatte","prompt":1,"text":"台風に伴い、全便が欠航となります。","label":"correct","error_type":null}
+{"id":"L-n2-ni-tomonatte-1-bad","point_id":"n2-ni-tomonatte","prompt":1,"text":"台風に伴う、全便が欠航となります。","label":"incorrect","error_type":"connection","note":"に伴う modifies a noun; use に伴い before a clause."}
+{"id":"L-n2-ni-tomonatte-2-ok","point_id":"n2-ni-tomonatte","prompt":2,"text":"技術の発展に伴って、私たちの仕事も変わってきている。","label":"correct","error_type":null}
+{"id":"L-n2-ni-tomonatte-2-bad","point_id":"n2-ni-tomonatte","prompt":2,"text":"技術の発展に伴って、私たちの仕事も変わってくている。","label":"incorrect","error_type":"ungrammatical","note":"変わってくている is a broken form; 変わってきている."}

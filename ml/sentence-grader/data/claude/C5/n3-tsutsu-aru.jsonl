@@ -1,0 +1,7 @@
+{"text": "その学生は猛勉強したので、毎日図書館に行きつつある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "つつある needs a change verb; going to the library is not one.", "source_text": "その学生は猛勉強したので、急激に進歩しつつある。", "model": "claude"}
+{"text": "今日オゾン層は突然希薄になりつつある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "突然 contradicts the gradual change つつある expresses.", "source_text": "今日オゾン層は希薄になりつつある。", "model": "claude"}
+{"text": "一瞬で暗くなりつつある。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "一瞬で contradicts the gradual change つつある expresses.", "source_text": "だんだん暗くなりつつある。", "model": "claude"}
+{"text": "トムの視力を衰えつつある。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "衰える is intransitive; 視力 needs は or が, not を.", "source_text": "トムの視力は衰えつつある。", "model": "claude"}
+{"text": "会議は終わりを近づきつつあった。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "近づく takes に for the goal, not を.", "source_text": "会議は終わりに近づきつつあった。", "model": "claude"}
+{"text": "今日オゾン層は希薄くなりつつある。", "label": "incorrect", "error_type": "ungrammatical", "register": "written", "note": "希薄 is a な-adjective; it becomes 希薄に, not 希薄く.", "source_text": "今日オゾン層は希薄になりつつある。", "model": "claude"}
+{"text": "会議は終わりに近づきつつあったでした。", "label": "incorrect", "error_type": "ungrammatical", "register": "polite", "note": "Plain past あった cannot be followed by でした.", "source_text": "会議は終わりに近づきつつあった。", "model": "claude"}

@@ -1,0 +1,6 @@
+{"text":"今日は時間がありません。","label":"correct","register":"polite","situation":"Declining an invitation from a coworker","model":"claude"}
+{"text":"私は姉が一人います。","label":"correct","register":"polite","situation":"Talking about your family in class","model":"claude"}
+{"text":"駅の前に銀行があります。","label":"correct","register":"polite","situation":"Giving directions to a tourist","model":"claude"}
+{"text":"かばんの中にかぎがあります。","label":"correct","register":"polite","situation":"Telling someone where the key is","model":"claude"}
+{"text":"公園に子どもがたくさんいます。","label":"correct","register":"polite","situation":"Describing the park on a sunny day","model":"claude"}
+{"text":"木の上に鳥がいます。","label":"correct","register":"polite","situation":"Pointing out a bird to a child in the park","model":"claude"}

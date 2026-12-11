@@ -1,0 +1,6 @@
+{"text":"今日はあまり寒くないです。","label":"correct","register":"polite","situation":"Commenting on mild weather","model":"claude"}
+{"text":"この映画はあまり面白くなかった。","label":"correct","register":"casual","situation":"Giving a friend your movie opinion","model":"claude"}
+{"text":"お金が全然ない。","label":"correct","register":"casual","situation":"Complaining before payday","model":"claude"}
+{"text":"魚は全然好きじゃないです。","label":"correct","register":"polite","situation":"Telling a host about food preferences","model":"claude"}
+{"text":"宿題が全然終わらない。","label":"correct","register":"casual","situation":"Complaining late at night about homework","model":"claude"}
+{"text":"姉はあまり料理をしません。","label":"correct","register":"polite","situation":"Talking about your sister's habits","model":"claude"}

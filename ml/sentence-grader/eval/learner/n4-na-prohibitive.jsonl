@@ -1,0 +1,6 @@
+{"id":"L-n4-na-prohibitive-0-ok","point_id":"n4-na-prohibitive","prompt":0,"text":"それに触るな！","label":"correct","error_type":null}
+{"id":"L-n4-na-prohibitive-0-bad","point_id":"n4-na-prohibitive","prompt":0,"text":"それに触りるな！","label":"incorrect","error_type":"ungrammatical","note":"な attaches to the dictionary form 触る, not the ます-stem."}
+{"id":"L-n4-na-prohibitive-1-ok","point_id":"n4-na-prohibitive","prompt":1,"text":"ここで諦めるな！","label":"correct","error_type":null}
+{"id":"L-n4-na-prohibitive-1-bad","point_id":"n4-na-prohibitive","prompt":1,"text":"ここで諦めるるな！","label":"incorrect","error_type":"ungrammatical","note":"Doubled る breaks the verb; should be 諦めるな."}
+{"id":"L-n4-na-prohibitive-2-ok","point_id":"n4-na-prohibitive","prompt":2,"text":"父は「遅くまで遊ぶな」と言いました。","label":"correct","error_type":null}
+{"id":"L-n4-na-prohibitive-2-bad","point_id":"n4-na-prohibitive","prompt":2,"text":"父は「遅くまで遊びるな」と言いました。","label":"incorrect","error_type":"ungrammatical","note":"な attaches to the dictionary form 遊ぶ, not the ます-stem."}

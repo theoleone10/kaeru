@@ -1,0 +1,6 @@
+{"id":"L-n3-ba-yokatta-0-ok","point_id":"n3-ba-yokatta","prompt":0,"text":"もっと早くチケットを買えばよかった。","label":"correct","error_type":null}
+{"id":"L-n3-ba-yokatta-0-bad","point_id":"n3-ba-yokatta","prompt":0,"text":"もっと早くチケットを買いますればよかった。","label":"incorrect","error_type":"connection","note":"ば attaches to the base form 買えば, not ます."}
+{"id":"L-n3-ba-yokatta-1-ok","point_id":"n3-ba-yokatta","prompt":1,"text":"あんなに食べなければよかった。","label":"correct","error_type":null}
+{"id":"L-n3-ba-yokatta-1-bad","point_id":"n3-ba-yokatta","prompt":1,"text":"あんなに食べないばよかった。","label":"incorrect","error_type":"ungrammatical","note":"Negative conditional is なければ, not ないば."}
+{"id":"L-n3-ba-yokatta-2-ok","point_id":"n3-ba-yokatta","prompt":2,"text":"天気を調べておけばよかった。","label":"correct","error_type":null}
+{"id":"L-n3-ba-yokatta-2-bad","point_id":"n3-ba-yokatta","prompt":2,"text":"天気が調べておけばよかった。","label":"incorrect","error_type":"particle","note":"Object of 調べる needs を, not が."}

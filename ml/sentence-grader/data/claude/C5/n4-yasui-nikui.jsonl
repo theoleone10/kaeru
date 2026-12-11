@@ -1,0 +1,8 @@
+{"text": "この町を暮らしにくい。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The topic town needs は, not を; 暮らす isn't transitive.", "source_text": "この町は暮らしにくい。", "model": "claude"}
+{"text": "この町は交通が便利じゃないくて、暮らしにくい。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "じゃないくて is invalid; the て-form is じゃなくて.", "source_text": "この町は暮らしにくい。", "model": "claude"}
+{"text": "木造の建物は火事がなりやすい。", "label": "incorrect", "error_type": "particle", "register": "written", "note": "なる takes its result with に: 火事になる.", "source_text": "木造の建物は火事になりやすい。", "model": "claude"}
+{"text": "木造の建物は火事になりやすいから、安全だ。", "label": "incorrect", "error_type": "meaning", "register": "written", "note": "Being prone to fire contradicts concluding it is safe.", "source_text": "木造の建物は火事になりやすい。", "model": "claude"}
+{"text": "この種の間違いは見つけやすいから、よく見逃してしまう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Easy to find contradicts often missing it; needs 見逃しやすい.", "source_text": "この種の間違いは見逃しやすい。", "model": "claude"}
+{"text": "その村はますます住みやすくなるから、みんな出ていくだろう。", "label": "incorrect", "error_type": "meaning", "register": "casual", "note": "Easier to live in contradicts everyone leaving; needs 住みにくく.", "source_text": "その村はますます住みにくくなるだろう。", "model": "claude"}
+{"text": "ちょっと言いにくい話だんだけど。", "label": "incorrect", "error_type": "ungrammatical", "register": "casual", "note": "Noun before んだ needs な: 話なんだけど.", "source_text": "ちょっと言いにくい話なんだけど。", "model": "claude"}
+{"text": "トムを興奮しやすいんだ。", "label": "incorrect", "error_type": "particle", "register": "casual", "note": "The person prone to excitement takes は/が, not を.", "source_text": "トムは興奮しやすいんだ。", "model": "claude"}

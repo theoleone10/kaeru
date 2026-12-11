@@ -1,0 +1,6 @@
+{"id":"L-n5-desu-0-ok","point_id":"n5-desu","prompt":0,"text":"私は歯医者です。","label":"correct","error_type":null}
+{"id":"L-n5-desu-0-bad","point_id":"n5-desu","prompt":0,"text":"私は歯医者だです。","label":"incorrect","error_type":"connection","note":"だ and です stacked; 歯医者です alone is correct."}
+{"id":"L-n5-desu-1-ok","point_id":"n5-desu","prompt":1,"text":"私の名前はユンです。","label":"correct","error_type":null}
+{"id":"L-n5-desu-1-bad","point_id":"n5-desu","prompt":1,"text":"私の名前にユンです。","label":"incorrect","error_type":"particle","note":"Topic of a name sentence needs は, not に."}
+{"id":"L-n5-desu-2-ok","point_id":"n5-desu","prompt":2,"text":"今日はとても寒いです。","label":"correct","error_type":null}
+{"id":"L-n5-desu-2-bad","point_id":"n5-desu","prompt":2,"text":"今日はとても寒くです。","label":"incorrect","error_type":"ungrammatical","note":"い-adjective cannot take く before です; use 寒いです."}

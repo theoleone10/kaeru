@@ -1,0 +1,6 @@
+{"text":"どれだけ泣いたことか。","label":"correct","register":"written","situation":"Recalling a painful breakup in a diary","model":"claude"}
+{"text":"どんなに心配したことか。","label":"correct","register":"written","situation":"A parent telling a child who came home late","model":"claude"}
+{"text":"何度やめようと思ったことか。","label":"correct","register":"written","situation":"Looking back on years of piano practice","model":"claude"}
+{"text":"母の言葉にどれほど助けられたことか。","label":"correct","register":"written","situation":"Writing a thank-you letter to your mother","model":"claude"}
+{"text":"一人の夜は、なんと長かったことか。","label":"correct","register":"written","situation":"Remembering lonely nights while living abroad","model":"claude"}
+{"text":"この旅行を何年待ったことか。","label":"correct","register":"written","situation":"Finally going on a long-planned family trip","model":"claude"}

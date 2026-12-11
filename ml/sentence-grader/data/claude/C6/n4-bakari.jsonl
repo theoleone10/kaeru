@@ -1,0 +1,6 @@
+{"text":"今起きたばかりだよ。","label":"correct","register":"casual","situation":"Answering a friend's morning phone call","model":"claude"}
+{"text":"先月結婚したばかりです。","label":"correct","register":"polite","situation":"Introducing yourself to a new neighbour","model":"claude"}
+{"text":"洗ったばかりのシャツが汚れた。","label":"correct","register":"casual","situation":"Complaining after spilling coffee","model":"claude"}
+{"text":"習ったばかりの言葉を使ってみた。","label":"correct","register":"casual","situation":"Telling a classmate you tried a new word","model":"claude"}
+{"text":"帰ってきたばかりで、疲れています。","label":"correct","register":"polite","situation":"Answering a phone call after a business trip","model":"claude"}
+{"text":"引っ越したばかりなので、近所に友達がいません。","label":"correct","register":"polite","situation":"Explaining your situation to a new coworker","model":"claude"}

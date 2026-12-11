@@ -1,0 +1,6 @@
+{"id":"L-n4-mitai-0-ok","point_id":"n4-mitai","prompt":0,"text":"外、雨降ってるみたい。","label":"correct","error_type":null}
+{"id":"L-n4-mitai-0-bad","point_id":"n4-mitai","prompt":0,"text":"外、雨降ってるでみたい。","label":"incorrect","error_type":"ungrammatical","note":"Extra で breaks the sentence; みたい follows the plain form."}
+{"id":"L-n4-mitai-1-ok","point_id":"n4-mitai","prompt":1,"text":"これ、夢みたい。","label":"correct","error_type":null}
+{"id":"L-n4-mitai-1-bad","point_id":"n4-mitai","prompt":1,"text":"これ、夢にみたい。","label":"incorrect","error_type":"particle","note":"夢みたい takes no particle; に is wrong."}
+{"id":"L-n4-mitai-2-ok","point_id":"n4-mitai","prompt":2,"text":"あの人、子どもみたいに笑ってた。","label":"correct","error_type":null}
+{"id":"L-n4-mitai-2-bad","point_id":"n4-mitai","prompt":2,"text":"あの人、子どもなみたいに笑ってた。","label":"incorrect","error_type":"connection","note":"Noun attaches to みたい directly, without な."}

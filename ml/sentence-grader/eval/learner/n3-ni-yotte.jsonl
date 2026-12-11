@@ -1,0 +1,6 @@
+{"id":"L-n3-ni-yotte-0-ok","point_id":"n3-ni-yotte","prompt":0,"text":"この絵はゴッホによって描かれました。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yotte-0-bad","point_id":"n3-ni-yotte","prompt":0,"text":"この絵はゴッホによって描きました。","label":"incorrect","error_type":"ungrammatical","note":"によって marks the agent of a passive, so the verb must be 描かれました."}
+{"id":"L-n3-ni-yotte-1-ok","point_id":"n3-ni-yotte","prompt":1,"text":"値段は店によって違います。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yotte-1-bad","point_id":"n3-ni-yotte","prompt":1,"text":"値段は店によってが違います。","label":"incorrect","error_type":"particle","note":"が cannot follow によって."}
+{"id":"L-n3-ni-yotte-2-ok","point_id":"n3-ni-yotte","prompt":2,"text":"雪によって、電車がたくさん止まりました。","label":"correct","error_type":null}
+{"id":"L-n3-ni-yotte-2-bad","point_id":"n3-ni-yotte","prompt":2,"text":"雪による、電車がたくさん止まりました。","label":"incorrect","error_type":"connection","note":"による must modify a noun; here it needs によって."}

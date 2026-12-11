@@ -1,0 +1,6 @@
+{"text":"家はおろか車もない。","label":"correct","register":"written","situation":"Saying you cannot afford a car, let alone a house","model":"claude"}
+{"text":"朝ご飯はおろか、水も飲んでいない。","label":"correct","register":"written","situation":"Saying you had no time to even drink water","model":"claude"}
+{"text":"彼は料理はおろか、お湯も沸かせない。","label":"correct","register":"written","situation":"Saying a friend cannot even boil water","model":"claude"}
+{"text":"貯金はおろか、今月の家賃も払えません。","label":"correct","register":"polite","situation":"Explaining money troubles","model":"claude"}
+{"text":"優勝はおろか、一勝もできなかった。","label":"correct","register":"written","situation":"Reporting a team never won a game","model":"claude"}
+{"text":"祖父はスマホはおろか、携帯電話も使ったことがありません。","label":"correct","register":"polite","situation":"Saying grandfather has never used a mobile phone","model":"claude"}

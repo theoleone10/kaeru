@@ -1,0 +1,6 @@
+{"text":"これは本物に相違ない。","label":"correct","register":"written","situation":"Examining an old painting at a museum","model":"claude"}
+{"text":"あれは兄の車に相違ない。","label":"correct","register":"written","situation":"Recognizing a car parked outside","model":"claude"}
+{"text":"彼はもう家に着いたに相違ない。","label":"correct","register":"written","situation":"Concluding a friend has already arrived home","model":"claude"}
+{"text":"山田さんは疲れているに相違ない。","label":"correct","register":"written","situation":"Observing a coworker after a long shift","model":"claude"}
+{"text":"この計画には問題があるに相違ありません。","label":"correct","register":"polite","situation":"Raising doubts about a plan at a meeting","model":"claude"}
+{"text":"彼女は事実を知っているに相違ない。","label":"correct","register":"written","situation":"Writing a mystery story scene","model":"claude"}
