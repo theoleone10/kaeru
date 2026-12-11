@@ -25,6 +25,7 @@ import { Icon } from './Icon';
 import { Mascot } from './Mascot';
 import { Choice, ChoiceList, Heading } from './SetupChoice';
 import { Button, ProgressBar, T } from './ui';
+import { READABLE_WIDTH, useSidePadding } from '../theme/layout';
 
 export type Level = 'new' | Experience;
 
@@ -57,6 +58,9 @@ export function PlacementFlow({
   onQuizChange?: (quizzing: boolean) => void;
   bottomInset?: number;
 }) {
+  const side = useSidePadding();
+  // The choice tray spans the screen; on a wide screen its buttons line up with the page above.
+  const traySide = useSidePadding(READABLE_WIDTH + 8, 16);
   const db = useSQLiteContext();
   const { colors, lines, refresh } = useApp();
   const units = useMemo(() => placementUnits(), []);
@@ -78,7 +82,7 @@ export function PlacementFlow({
     [],
   );
   const page = (children: React.ReactNode) => (
-    <ScrollView style={{ flex: 1 }} contentContainerStyle={[styles.page, { paddingBottom: bottomInset + spacing.xl }]}>
+    <ScrollView style={{ flex: 1 }} contentContainerStyle={[styles.page, { paddingHorizontal: side, paddingBottom: bottomInset + spacing.xl }]}>
       {children}
     </ScrollView>
   );
@@ -184,7 +188,7 @@ export function PlacementFlow({
           </View>
           <View style={{ width: 20 }} />
         </View>
-        <ScrollView contentContainerStyle={styles.body}>
+        <ScrollView contentContainerStyle={[styles.body, { paddingHorizontal: side }]}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <View style={[styles.levelChip, { backgroundColor: line.soft }]}>
               <T variant="small" color={line.ink} style={{ fontSize: 12, lineHeight: 16, fontWeight: '800' }} jp={false}>
@@ -209,11 +213,12 @@ export function PlacementFlow({
             {
               backgroundColor: correct ? colors.correctSoft : wrongPick ? colors.wrongSoft : colors.bar,
               borderColor: correct || wrongPick ? 'transparent' : colors.border,
+              paddingHorizontal: traySide,
               paddingBottom: spacing.md + bottomInset,
             },
           ]}
         >
-          <View style={styles.perch} pointerEvents="none">
+          <View style={[styles.perch, { right: traySide + 6 }]} pointerEvents="none">
             <Mascot size={56} mood={picked == null ? 'think' : correct ? 'cheer' : 'sad'} />
           </View>
           <View style={styles.grid}>

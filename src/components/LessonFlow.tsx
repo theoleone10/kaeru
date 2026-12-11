@@ -22,6 +22,7 @@ import { completedLevels, newlyCompleted, shareMomentFor } from '@/share/milesto
 import { buildQuiz, cardsFromQuiz, QUIZ_PER_POINT, type QuizAnswer, type QuizItem } from '@/srs/quiz';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /**
  * Read each point of `batch`, then a short quiz of a few sentences per point. When the quiz
@@ -31,6 +32,7 @@ import { spacing } from '@/theme/colors';
  * The progress bar only shows when there is more than one point to read.
  */
 export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint[]; closeIcon?: 'close' | 'chevronLeft' }) {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors, settings, refresh, cards } = useApp();
@@ -153,10 +155,10 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
         )}
         <FuriganaToggle />
       </View>
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
+      <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
         <LessonContent key={point.id} point={point} kicker="new" />
       </ScrollView>
-      <View style={[styles.footer, { paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
+      <View style={[styles.footer, { paddingHorizontal: side, paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
         {several && <Button label="Back" kind="ghost" onPress={() => go(index - 1)} disabled={index === 0} style={{ flex: 1 }} />}
         <Button label={last ? 'Take the quiz' : 'Next'} onPress={last ? startQuiz : () => go(index + 1)} style={{ flex: 2 }} />
       </View>

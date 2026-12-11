@@ -6,13 +6,15 @@ import { useApp } from '../state/AppProvider';
 import { spacing } from '../theme/colors';
 import { Icon, type IconName } from './Icon';
 import { IconTile, Stepper, T } from './ui';
+import { useSidePadding } from '../theme/layout';
 
 /** The scrolling body of a settings page. */
 export function Page({ children }: { children: React.ReactNode }) {
+  const side = useSidePadding();
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: spacing.md, gap: 22, paddingBottom: insets.bottom + spacing.xxl }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, gap: 22, paddingBottom: insets.bottom + spacing.xxl }}>
       {children}
     </ScrollView>
   );

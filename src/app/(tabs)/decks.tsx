@@ -12,6 +12,7 @@ import { Button, IconButton, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** New / Learn / Due: blue, red, green (the counts), with darker inks for the column heads. */
 const countColors = (c: Palette) => ({
@@ -36,6 +37,7 @@ function Count({ n, color, small, wide }: { n: number; color: string; small?: bo
 }
 
 export default function Decks() {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors, settings } = useApp();
   const [decks, setDecks] = useState<DeckNode[] | null>(null);
@@ -140,7 +142,7 @@ export default function Decks() {
   const cc = countColors(colors);
 
   return (
-    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingTop: spacing.lg }]}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: spacing.lg }]}>
       <View style={styles.header}>
         <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
           Flashcards

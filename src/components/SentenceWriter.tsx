@@ -18,6 +18,7 @@ import { playSound } from '@/sound/sounds';
 import { useApp } from '@/state/AppProvider';
 import { maxFontScale } from '@/theme/textScale';
 import { FONTS, radius, spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** Shorten a point's meaning to its core gloss for the one-line prompt. */
 function shortMeaning(meaning: string): string {
@@ -48,6 +49,7 @@ export function SentenceWriter({
   /** Extra space below the dock when no tab bar sits under it (ignored while the keyboard is up). */
   bottomInset?: number;
 }) {
+  const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors, isDark, settings, refresh } = useApp();
   const [text, setText] = useState('');
@@ -81,7 +83,7 @@ export function SentenceWriter({
   if (hasNative && model.status === 'failed') {
     if (source === 'lesson') return null;
     return (
-      <View style={styles.unavailable}>
+      <View style={[styles.unavailable, { paddingHorizontal: side }]}>
         <T variant="body" jp={false}>
           Sentence checking isn&apos;t available on this device right now.
         </T>
@@ -204,7 +206,7 @@ export function SentenceWriter({
       <ScrollView
         ref={scrollRef}
         style={{ flex: 1, minHeight: 0 }}
-        contentContainerStyle={[styles.scroll, !embedded && { paddingTop: spacing.md }]}
+        contentContainerStyle={[styles.scroll, { paddingHorizontal: side }, !embedded && { paddingTop: spacing.md }]}
         keyboardShouldPersistTaps="handled"
         contentInsetAdjustmentBehavior="never"
       >

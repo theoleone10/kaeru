@@ -15,6 +15,7 @@ import {
 } from 'react-native';
 import { useApp } from '../state/AppProvider';
 import { radius, spacing } from '../theme/colors';
+import { READABLE_WIDTH, useSidePadding } from '../theme/layout';
 import { Icon } from './Icon';
 import { Mascot, type Mood } from './Mascot';
 import { T } from './ui';
@@ -294,6 +295,8 @@ export function QuizDock({
   children: ReactNode;
 }) {
   const { colors } = useApp();
+  // The tray spans the screen; on a wide screen its contents line up with the page above.
+  const side = useSidePadding(READABLE_WIDTH + 8, 16);
   const backgroundColor =
     tone === 'correct'
       ? colors.correctSoft
@@ -311,11 +314,12 @@ export function QuizDock({
         {
           backgroundColor,
           borderColor: tone === 'idle' ? colors.border : 'transparent',
+          paddingHorizontal: side,
           paddingBottom: keyboardShown ? spacing.md : spacing.lg + bottomInset,
         },
       ]}
     >
-      <View style={quizDockStyles.perch} pointerEvents="none">
+      <View style={[quizDockStyles.perch, { right: side + 6 }]} pointerEvents="none">
         <Mascot size={56} mood={mood} />
       </View>
       {children}

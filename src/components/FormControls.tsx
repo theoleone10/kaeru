@@ -6,6 +6,7 @@ import { fontFor, spacing } from '../theme/colors';
 import { maxFontScale } from '../theme/textScale';
 import { Icon, type IconName } from './Icon';
 import { T } from './ui';
+import { useSidePadding } from '../theme/layout';
 
 /** Blend two #RRGGBB colours: t = 0 gives `a`, 1 gives `b`. Anything else is returned as `a`. */
 export function mix(a: string, b: string, t: number): string {
@@ -105,9 +106,10 @@ export function Input({ ref, style, big, onFocus, onBlur, ...props }: TextInputP
 
 /** The bar at the bottom of a form that holds its main action (and maybe a second one). */
 export function BottomBar({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
+  const side = useSidePadding();
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
-  return <View style={[styles.bar, { paddingBottom: Math.max(insets.bottom, spacing.lg) + spacing.sm, backgroundColor: colors.background }, style]}>{children}</View>;
+  return <View style={[styles.bar, { paddingHorizontal: side, paddingBottom: Math.max(insets.bottom, spacing.lg) + spacing.sm, backgroundColor: colors.background }, style]}>{children}</View>;
 }
 
 const styles = StyleSheet.create({

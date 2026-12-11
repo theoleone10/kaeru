@@ -8,16 +8,18 @@ import { repeatLabel } from '@/time/goals';
 import { formatDuration } from '@/time/model';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
+import { useSidePadding } from '@/theme/layout';
 
 /** Every time goal; tap one to change it, + to add one. */
 export default function Goals() {
+  const side = useSidePadding();
   const insets = useSafeAreaInsets();
   const { colors, settings } = useApp();
   const { activityById } = useTime();
   const add = () => router.push('/track/goal');
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 14, paddingBottom: insets.bottom + spacing.xxl }}>
+    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={{ paddingHorizontal: side, paddingTop: 14, paddingBottom: insets.bottom + spacing.xxl }}>
       <Stack.Screen
         options={{
           headerRight: () => (
