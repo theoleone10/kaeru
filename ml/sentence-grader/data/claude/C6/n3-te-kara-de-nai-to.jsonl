@@ -1,0 +1,6 @@
+{"text":"雨がやんでからでないと、出かけられない。","label":"correct","register":"casual","situation":"Telling a friend you're stuck inside until the rain stops","model":"claude"}
+{"text":"部長に確認してからでないと、お返事できません。","label":"correct","register":"polite","situation":"Answering a client's request at work","model":"claude"}
+{"text":"店長に聞いてからでないと、答えられません。","label":"correct","register":"polite","situation":"A part-timer answering a customer's question","model":"claude"}
+{"text":"着てみてからでないと、わからない。","label":"correct","register":"casual","situation":"Deciding whether to buy a jacket","model":"claude"}
+{"text":"熱が下がってからでないと、学校に行けない。","label":"correct","register":"casual","situation":"Telling a classmate when you can return","model":"claude"}
+{"text":"説明書を読んでからでなければ、使えません。","label":"correct","register":"polite","situation":"Warning about a new machine at work","model":"claude"}

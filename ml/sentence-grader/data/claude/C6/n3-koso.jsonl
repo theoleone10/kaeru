@@ -1,0 +1,6 @@
+{"text":"今度こそ勝ちたい。","label":"correct","register":"casual","situation":"Losing a game to your brother again","model":"claude"}
+{"text":"こちらこそ、ありがとうございました。","label":"correct","register":"polite","situation":"Replying to thanks from a client","model":"claude"}
+{"text":"来年こそ富士山に登ります。","label":"correct","register":"polite","situation":"Sharing a New Year's goal","model":"claude"}
+{"text":"毎日練習したからこそ、合格できた。","label":"correct","register":"casual","situation":"Explaining how you passed a music test","model":"claude"}
+{"text":"忙しい時こそ、ゆっくり休むべきだ。","label":"correct","register":"casual","situation":"Giving advice to a stressed friend","model":"claude"}
+{"text":"家族だからこそ、本当のことを言うんです。","label":"correct","register":"polite","situation":"Explaining why you were honest with your sister","model":"claude"}

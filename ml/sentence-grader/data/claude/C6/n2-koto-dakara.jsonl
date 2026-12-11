@@ -1,0 +1,6 @@
+{"text":"優しい田中さんのことだから、きっと手伝ってくれるだろう。","label":"correct","register":"casual","situation":"Expecting a kind coworker to help with moving","model":"claude"}
+{"text":"時間に厳しい父のことだから、もう駅にいるはずだ。","label":"correct","register":"casual","situation":"Guessing your punctual father is already waiting","model":"claude"}
+{"text":"甘い物が好きな妹のことだから、ケーキを喜ぶに違いない。","label":"correct","register":"casual","situation":"Choosing a birthday present for your sister","model":"claude"}
+{"text":"あいつのことだから、また寝坊したんだろう。","label":"correct","register":"casual","situation":"Guessing why a friend is late again","model":"claude"}
+{"text":"先生のことだから、何か考えがあるのでしょう。","label":"correct","register":"polite","situation":"Trusting a teacher's unusual decision","model":"claude"}
+{"text":"彼女のことだから、大丈夫だよ。","label":"correct","register":"casual","situation":"Reassuring someone that a capable friend will be fine","model":"claude"}

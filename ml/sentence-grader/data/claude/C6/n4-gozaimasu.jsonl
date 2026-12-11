@@ -1,0 +1,6 @@
+{"text":"出口は右側でございます。","label":"correct","register":"polite","situation":"A store clerk showing a customer the exit","model":"claude"}
+{"text":"お会計は三千円でございます。","label":"correct","register":"polite","situation":"A cashier telling a customer the total","model":"claude"}
+{"text":"赤いシャツもございます。","label":"correct","register":"polite","situation":"A clerk mentioning other colors are available","model":"claude"}
+{"text":"駐車場は店の裏にございます。","label":"correct","register":"polite","situation":"Staff explaining where the parking lot is","model":"claude"}
+{"text":"私が担当の山田でございます。","label":"correct","register":"polite","situation":"Introducing yourself as the staff in charge","model":"claude"}
+{"text":"傘の忘れ物がございました。","label":"correct","register":"polite","situation":"Staff reporting a found umbrella to a customer","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"今だからこそ言える。","label":"correct","register":"casual","situation":"Finally sharing an old secret with friends","model":"claude"}
+{"text":"君だからこそ頼むんだ。","label":"correct","register":"casual","situation":"Asking a trusted friend for an important favour","model":"claude"}
+{"text":"毎日練習したからこそ、優勝できた。","label":"correct","register":"casual","situation":"Explaining why your team won the tournament","model":"claude"}
+{"text":"友達だからこそ、本当のことを言うよ。","label":"correct","register":"casual","situation":"Giving a friend honest advice about their plan","model":"claude"}
+{"text":"家族がいるからこそ、頑張れるんです。","label":"correct","register":"polite","situation":"Telling a colleague what motivates you at work","model":"claude"}
+{"text":"大変だったからこそ、いい思い出になった。","label":"correct","register":"casual","situation":"Looking back on a tough school trip","model":"claude"}

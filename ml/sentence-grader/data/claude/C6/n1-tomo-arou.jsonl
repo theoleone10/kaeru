@@ -1,0 +1,6 @@
+{"text":"医者ともあろう人が、たばこを吸うなんて。","label":"correct","register":"written","situation":"Criticizing a doctor who smokes","model":"claude"}
+{"text":"警察官ともあろう者が、信号を無視するとは。","label":"correct","register":"written","situation":"Criticizing a police officer ignoring a signal","model":"claude"}
+{"text":"校長ともあろう人が、遅刻するなんて驚きです。","label":"correct","register":"polite","situation":"Surprised the principal was late","model":"claude"}
+{"text":"プロともあろう者が、こんなミスをするとは。","label":"correct","register":"written","situation":"Criticizing a professional's basic mistake","model":"claude"}
+{"text":"裁判官ともあろう者が、法律を破るとは。","label":"correct","register":"written","situation":"Criticizing a judge who broke the law","model":"claude"}
+{"text":"社長ともあろう方が、約束を忘れるなんて。","label":"correct","register":"polite","situation":"Criticizing a company president forgetting a promise","model":"claude"}

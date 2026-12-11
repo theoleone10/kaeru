@@ -1,0 +1,6 @@
+{"text":"明日晴れるかどうか心配です。","label":"correct","register":"polite","situation":"Worrying about the weather for a school trip","model":"claude"}
+{"text":"サイズが合うかどうか着てみます。","label":"correct","register":"polite","situation":"Trying on a jacket in a store","model":"claude"}
+{"text":"本物かどうかわからない。","label":"correct","register":"casual","situation":"Doubting a cheap brand bag at a market","model":"claude"}
+{"text":"鍵をかけたかどうか忘れた。","label":"correct","register":"casual","situation":"Not remembering if you locked the door","model":"claude"}
+{"text":"雨かどうか見てくる。","label":"correct","register":"casual","situation":"Going to check whether it's raining outside","model":"claude"}
+{"text":"パーティーに行くかどうか、まだ決めていません。","label":"correct","register":"polite","situation":"Saying you haven't decided about the party","model":"claude"}

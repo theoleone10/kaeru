@@ -1,0 +1,6 @@
+{"text":"部屋をきれいに掃除しました。","label":"correct","register":"polite","situation":"Reporting on weekend chores","model":"claude"}
+{"text":"字を大きく書いた。","label":"correct","register":"casual","situation":"Making a sign for a party","model":"claude"}
+{"text":"子どもたちは元気に遊んでいます。","label":"correct","register":"polite","situation":"Watching children in the park","model":"claude"}
+{"text":"楽しく歌いました。","label":"correct","register":"polite","situation":"Talking about karaoke last night","model":"claude"}
+{"text":"肉を小さく切ってください。","label":"correct","register":"polite","situation":"Asking for help in the kitchen","model":"claude"}
+{"text":"兄は上手に料理を作る。","label":"correct","register":"casual","situation":"Praising your older brother's cooking","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"八時に会社を出た。","label":"correct","register":"casual","situation":"Telling your partner when you left work","model":"claude"}
+{"text":"鳥が空を飛んでいる。","label":"correct","register":"casual","situation":"Pointing out birds to a child","model":"claude"}
+{"text":"広い道を渡りました。","label":"correct","register":"polite","situation":"Giving directions you followed","model":"claude"}
+{"text":"毎朝この道を走ります。","label":"correct","register":"polite","situation":"Describing your jogging route","model":"claude"}
+{"text":"夜、一人で暗い道を歩いた。","label":"correct","register":"casual","situation":"Telling a friend about walking home late","model":"claude"}
+{"text":"バスを降りて、学校まで歩きます。","label":"correct","register":"polite","situation":"Explaining your commute to a teacher","model":"claude"}

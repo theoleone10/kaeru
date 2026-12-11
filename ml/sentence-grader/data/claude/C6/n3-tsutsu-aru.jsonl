@@ -1,0 +1,6 @@
+{"text":"雪がとけつつある。","label":"correct","register":"written","situation":"Writing in a diary about early spring","model":"claude"}
+{"text":"夏が終わりつつある。","label":"correct","register":"written","situation":"Writing a blog post about late August","model":"claude"}
+{"text":"空気がきれいになりつつある。","label":"correct","register":"written","situation":"Writing a report about the city's air","model":"claude"}
+{"text":"古い習慣がなくなりつつある。","label":"correct","register":"written","situation":"Writing an essay about village traditions","model":"claude"}
+{"text":"外国人の観光客が増えつつあります。","label":"correct","register":"polite","situation":"Giving a class presentation about tourism","model":"claude"}
+{"text":"生活スタイルが変わりつつあります。","label":"correct","register":"polite","situation":"Presenting at work about how people live now","model":"claude"}

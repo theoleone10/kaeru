@@ -856,10 +856,11 @@
     "でも"
    ],
    "sentence_prompts": [
-    "You went shopping yesterday. Write the next sentence: what you did after that.",
-    "Your room is big. Write the next sentence with a \"but\".",
-    "Kyoto is an old city. Write the next sentence, adding one more thing about it."
-   ]
+    "Say you went shopping yesterday, then add what you did after that.",
+    "Say your room is big, then add something with \"but\".",
+    "Say Kyoto is an old city, then add one more thing about it."
+   ],
+   "two_sentences": true
   },
   "n5-da": {
    "target_forms": [

@@ -1,0 +1,6 @@
+{"text":"夜はテレビを見たり、音楽を聞いたりします。","label":"correct","register":"polite","situation":"Describing your evenings to a teacher","model":"claude"}
+{"text":"友だちと遊んだりする。","label":"correct","register":"casual","situation":"Saying what you do on Sundays","model":"claude"}
+{"text":"海で泳いだり、魚を食べたりした。","label":"correct","register":"casual","situation":"Telling a friend about your seaside trip","model":"claude"}
+{"text":"休みは寝たり、ゲームをしたりします。","label":"correct","register":"polite","situation":"Describing your days off to a coworker","model":"claude"}
+{"text":"姉とは時々買い物に行ったりします。","label":"correct","register":"polite","situation":"Talking about what you do with your sister","model":"claude"}
+{"text":"朝は散歩したりします。","label":"correct","register":"polite","situation":"Describing your morning routine","model":"claude"}

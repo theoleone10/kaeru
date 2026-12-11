@@ -1,0 +1,6 @@
+{"text":"安い反面、壊れやすい。","label":"correct","register":"written","situation":"Reviewing a cheap umbrella you bought","model":"claude"}
+{"text":"旅行は楽しい反面、お金がかかります。","label":"correct","register":"polite","situation":"Talking with a coworker about travel costs","model":"claude"}
+{"text":"この部屋は広い反面、駅から遠い。","label":"correct","register":"written","situation":"Comparing apartments while house hunting","model":"claude"}
+{"text":"姉は料理が得意な一方で、掃除は苦手だ。","label":"correct","register":"written","situation":"Describing your older sister's strengths and weaknesses","model":"claude"}
+{"text":"兄は背が高い一方、私は低い。","label":"correct","register":"written","situation":"Comparing yourself with your older brother","model":"claude"}
+{"text":"一人暮らしは自由な反面、少し寂しいです。","label":"correct","register":"polite","situation":"Telling a teacher about living alone for the first time","model":"claude"}

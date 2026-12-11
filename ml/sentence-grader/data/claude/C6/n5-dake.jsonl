@@ -1,0 +1,6 @@
+{"text":"私だけ知りませんでした。","label":"correct","register":"polite","situation":"Finding out about a party late","model":"claude"}
+{"text":"野菜だけ買った。","label":"correct","register":"casual","situation":"Saying what you bought at the store","model":"claude"}
+{"text":"五分だけ待ってください。","label":"correct","register":"polite","situation":"Asking a friend to wait briefly","model":"claude"}
+{"text":"このクラスは女の子だけです。","label":"correct","register":"polite","situation":"Describing a class","model":"claude"}
+{"text":"ひらがなだけ書けます。","label":"correct","register":"polite","situation":"Explaining your Japanese level","model":"claude"}
+{"text":"土曜日だけアルバイトをしています。","label":"correct","register":"polite","situation":"Talking about your part-time job","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"週末は道が混むだろう。","label":"correct","register":"casual","situation":"Guessing the roads will be busy this weekend","model":"claude"}
+{"text":"あの店はもう閉まっただろう。","label":"correct","register":"casual","situation":"Supposing the shop has already closed","model":"claude"}
+{"text":"このテストは難しいだろうな。","label":"correct","register":"casual","situation":"Expecting a test to be hard","model":"claude"}
+{"text":"田中さんはたぶん来ないだろう。","label":"correct","register":"casual","situation":"Guessing Tanaka probably won't come","model":"claude"}
+{"text":"長い旅で疲れただろう？","label":"correct","register":"casual","situation":"Greeting a friend back from a long trip","model":"claude"}
+{"text":"この問題、どうやって解くんだろう。","label":"correct","register":"casual","situation":"Wondering how to solve a math problem","model":"claude"}

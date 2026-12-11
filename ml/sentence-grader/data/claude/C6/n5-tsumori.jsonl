@@ -1,0 +1,6 @@
+{"text":"週末は家にいるつもり。","label":"correct","register":"casual","situation":"Telling a friend your weekend plans","model":"claude"}
+{"text":"今夜は飲まないつもり。","label":"correct","register":"casual","situation":"Declining drinks at a party","model":"claude"}
+{"text":"明日は早く寝るつもりです。","label":"correct","register":"polite","situation":"Telling a coworker you plan an early night","model":"claude"}
+{"text":"新しい車を買うつもりです。","label":"correct","register":"polite","situation":"Talking about a big purchase","model":"claude"}
+{"text":"来月から料理を習うつもりです。","label":"correct","register":"polite","situation":"Sharing a new hobby plan","model":"claude"}
+{"text":"もうたばこは吸わないつもりです。","label":"correct","register":"polite","situation":"Telling a doctor you will quit smoking","model":"claude"}

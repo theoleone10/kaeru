@@ -1,0 +1,6 @@
+{"text":"答えは調べるまでもない。","label":"correct","register":"written","situation":"Saying a quiz answer is obvious","model":"claude"}
+{"text":"結果は見るまでもありません。","label":"correct","register":"polite","situation":"Predicting an easy win in a match","model":"claude"}
+{"text":"病院に行くまでもない軽い風邪だ。","label":"correct","register":"written","situation":"Telling family a cold is mild","model":"claude"}
+{"text":"わざわざ迎えに来るまでもないよ。","label":"correct","register":"casual","situation":"Telling a parent not to pick you up","model":"claude"}
+{"text":"言うまでもなく、宿題は明日までです。","label":"correct","register":"polite","situation":"A teacher reminding students of a deadline","model":"claude"}
+{"text":"この程度の雨なら、傘をさすまでもない。","label":"correct","register":"written","situation":"Deciding not to use an umbrella","model":"claude"}

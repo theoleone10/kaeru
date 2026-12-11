@@ -1,0 +1,6 @@
+{"text":"父は帰宅するなり、テレビをつけた。","label":"correct","register":"written","situation":"Describing father turning on the TV right after coming home","model":"claude"}
+{"text":"姉は着くなり眠った。","label":"correct","register":"written","situation":"Describing a sister falling asleep on arrival","model":"claude"}
+{"text":"母は聞くなり笑った。","label":"correct","register":"written","situation":"Describing mother laughing the moment she heard the story","model":"claude"}
+{"text":"彼女は手紙を読むなり、顔色を変えた。","label":"correct","register":"written","situation":"Describing a woman's reaction to a letter","model":"claude"}
+{"text":"犬は私を見るなり、しっぽを振った。","label":"correct","register":"written","situation":"Describing the dog's reaction when it saw you","model":"claude"}
+{"text":"部長は会議室に入るなり、怒り出しました。","label":"correct","register":"polite","situation":"Telling a colleague the manager got angry immediately","model":"claude"}

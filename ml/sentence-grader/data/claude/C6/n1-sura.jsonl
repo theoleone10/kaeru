@@ -1,0 +1,6 @@
+{"text":"水すら飲めなかった。","label":"correct","register":"written","situation":"Describing how sick you were with the flu","model":"claude"}
+{"text":"彼の名前すら思い出せない。","label":"correct","register":"written","situation":"Failing to recall an old classmate's name","model":"claude"}
+{"text":"小学生ですら知っている言葉だ。","label":"correct","register":"written","situation":"Surprised a colleague doesn't know a common word","model":"claude"}
+{"text":"母にすら言っていない秘密がある。","label":"correct","register":"written","situation":"Writing about a secret in your diary","model":"claude"}
+{"text":"雪で、駅まで歩くことすら難しかった。","label":"correct","register":"written","situation":"Describing a heavy snow day","model":"claude"}
+{"text":"この町には、コンビニすらありません。","label":"correct","register":"polite","situation":"Telling a visitor how rural your town is","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"バスが来なくて、困った。","label":"correct","register":"casual","situation":"Explaining why you were late to a friend","model":"claude"}
+{"text":"会えなくて、さびしい。","label":"correct","register":"casual","situation":"Messaging a friend who moved away","model":"claude"}
+{"text":"宿題が終わらなくて、大変だった。","label":"correct","register":"casual","situation":"Describing a long night to a classmate","model":"claude"}
+{"text":"昨日は眠れなくて、今日は眠いです。","label":"correct","register":"polite","situation":"Explaining your tiredness to a coworker","model":"claude"}
+{"text":"お金が足りなくて、買えませんでした。","label":"correct","register":"polite","situation":"Saying why you didn't buy the jacket","model":"claude"}
+{"text":"テストがあまり難しくなくて、よかったです。","label":"correct","register":"polite","situation":"Telling a teacher you were relieved","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"誰であれ、挨拶は大切だ。","label":"correct","register":"written","situation":"Stating a rule about greeting people at work","model":"claude"}
+{"text":"何であれ、頼まれた仕事は断らない。","label":"correct","register":"written","situation":"Describing a hardworking attitude","model":"claude"}
+{"text":"どんな仕事であれ、責任を持つべきだ。","label":"correct","register":"written","situation":"Giving advice to a new part-timer","model":"claude"}
+{"text":"相手が社長であろうと、意見ははっきり言います。","label":"correct","register":"polite","situation":"Talking about speaking up in meetings","model":"claude"}
+{"text":"たとえ小さな店であれ、経営は楽ではない。","label":"correct","register":"written","situation":"Writing about running a family shop","model":"claude"}
+{"text":"平日であれ休日であれ、あの店は混んでいる。","label":"correct","register":"written","situation":"Describing a popular ramen shop","model":"claude"}

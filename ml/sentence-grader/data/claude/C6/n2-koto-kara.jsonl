@@ -1,0 +1,6 @@
+{"text":"電気が消えていることから、留守だと思われる。","label":"correct","register":"written","situation":"Concluding a neighbour is out because the lights are off","model":"claude"}
+{"text":"声がよく似ていることから、親子だとわかった。","label":"correct","register":"written","situation":"Realising two people are parent and child from their voices","model":"claude"}
+{"text":"煙が出ていることから、火事だとわかった。","label":"correct","register":"written","situation":"Recognising a fire from rising smoke","model":"claude"}
+{"text":"雪が多いことから、この地方は雪国と呼ばれる。","label":"correct","register":"written","situation":"Explaining why a region is called snow country","model":"claude"}
+{"text":"テストの点が上がったことから、彼の努力がわかる。","label":"correct","register":"written","situation":"Seeing a student's effort in improved test scores","model":"claude"}
+{"text":"カップがまだ温かいことから、誰かいたとわかった。","label":"correct","register":"written","situation":"Deducing someone was just here from a warm cup","model":"claude"}

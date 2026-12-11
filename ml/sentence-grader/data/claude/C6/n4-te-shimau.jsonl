@@ -1,0 +1,6 @@
+{"text":"宿題を忘れちゃった。","label":"correct","register":"casual","situation":"Telling a friend you forgot your homework","model":"claude"}
+{"text":"道に迷っちゃった。","label":"correct","register":"casual","situation":"Texting a friend that you got lost","model":"claude"}
+{"text":"電車の中で寝てしまいました。","label":"correct","register":"polite","situation":"Explaining you fell asleep on the train","model":"claude"}
+{"text":"母のコップを割ってしまいました。","label":"correct","register":"polite","situation":"Apologizing for breaking your mother's cup","model":"claude"}
+{"text":"ケーキを全部食べてしまった。","label":"correct","register":"casual","situation":"Admitting you ate the whole cake","model":"claude"}
+{"text":"この本はもう読んでしまいました。","label":"correct","register":"polite","situation":"Saying you have already finished reading a book","model":"claude"}

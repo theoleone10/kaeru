@@ -1,0 +1,6 @@
+{"text":"試合に出るからには、勝ちたい。","label":"correct","register":"casual","situation":"Talking to a teammate before a match","model":"claude"}
+{"text":"引き受けたからには、最後まで責任を持ちます。","label":"correct","register":"polite","situation":"Accepting a task from your boss","model":"claude"}
+{"text":"高いお金を払ったからには、全部見たい。","label":"correct","register":"casual","situation":"Visiting an expensive museum","model":"claude"}
+{"text":"留学するからには、毎日日本語を話すつもりです。","label":"correct","register":"polite","situation":"Telling a teacher your study abroad plans","model":"claude"}
+{"text":"店を開くからには、成功させたいです。","label":"correct","register":"polite","situation":"Talking about opening your own cafe","model":"claude"}
+{"text":"行くと言ったからには、行かなきゃ。","label":"correct","register":"casual","situation":"Keeping a promise to attend a party","model":"claude"}

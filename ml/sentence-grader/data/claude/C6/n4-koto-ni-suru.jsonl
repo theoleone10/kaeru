@@ -1,0 +1,6 @@
+{"text":"歩いて行くことにする。","label":"correct","register":"casual","situation":"Deciding to walk instead of waiting for the bus","model":"claude"}
+{"text":"早く寝ることにします。","label":"correct","register":"polite","situation":"Telling your host you'll go to bed early","model":"claude"}
+{"text":"今日はタクシーで帰ることにした。","label":"correct","register":"casual","situation":"Telling a friend how you'll get home tonight","model":"claude"}
+{"text":"毎晩日記を書くことにしています。","label":"correct","register":"polite","situation":"Describing your personal habit to a teacher","model":"claude"}
+{"text":"甘い物を食べないことにした。","label":"correct","register":"casual","situation":"Announcing your new diet to a sibling","model":"claude"}
+{"text":"来年から運転を習うことにしました。","label":"correct","register":"polite","situation":"Telling a coworker your plan for next year","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"彼にとって大事な日だ。","label":"correct","register":"casual","situation":"Talking about a friend's wedding day","model":"claude"}
+{"text":"兄にとっては簡単だよ。","label":"correct","register":"casual","situation":"Saying a math problem is easy for your brother","model":"claude"}
+{"text":"学生にとって、夏休みは大切です。","label":"correct","register":"polite","situation":"Writing about school holidays in class","model":"claude"}
+{"text":"祖母にとって、この写真は宝物です。","label":"correct","register":"polite","situation":"Showing an old family photo to a guest","model":"claude"}
+{"text":"犬にとって、この暑さはつらいね。","label":"correct","register":"casual","situation":"Walking a dog on a hot day","model":"claude"}
+{"text":"外国人にとって、漢字は難しいと思います。","label":"correct","register":"polite","situation":"Talking about learning Japanese with a teacher","model":"claude"}

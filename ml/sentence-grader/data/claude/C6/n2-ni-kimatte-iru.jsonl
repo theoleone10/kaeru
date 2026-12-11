@@ -1,0 +1,6 @@
+{"text":"高いに決まってるよ。","label":"correct","register":"casual","situation":"Telling a friend a designer bag will be expensive","model":"claude"}
+{"text":"新しい方がいいに決まってる。","label":"correct","register":"casual","situation":"Choosing between an old and new phone","model":"claude"}
+{"text":"母は反対するに決まっています。","label":"correct","register":"polite","situation":"Predicting your mother will oppose your plan","model":"claude"}
+{"text":"そんなに食べたら、太るに決まってるよ。","label":"correct","register":"casual","situation":"Teasing a friend eating lots of cake","model":"claude"}
+{"text":"一人で全部やるのは無理に決まってる。","label":"correct","register":"casual","situation":"Telling a coworker they can't do everything alone","model":"claude"}
+{"text":"週末だから、混んでいるに決まっています。","label":"correct","register":"polite","situation":"Predicting a theme park will be crowded on the weekend","model":"claude"}

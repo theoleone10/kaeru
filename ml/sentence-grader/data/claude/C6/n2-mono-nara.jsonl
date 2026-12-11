@@ -1,0 +1,6 @@
+{"text":"やれるものならやってみろ。","label":"correct","register":"casual","situation":"Daring a rival to try it","model":"claude"}
+{"text":"休めるものなら、明日休みたいです。","label":"correct","register":"polite","situation":"Telling a coworker you'd love a day off","model":"claude"}
+{"text":"代われるものなら、代わってあげたい。","label":"correct","register":"casual","situation":"Wishing you could take a sick child's place","model":"claude"}
+{"text":"会えるものなら、もう一度祖母に会いたい。","label":"correct","register":"casual","situation":"Wishing to see your late grandmother again","model":"claude"}
+{"text":"母に言おうものなら、大騒ぎになる。","label":"correct","register":"casual","situation":"Warning a friend not to tell your mother","model":"claude"}
+{"text":"一口でも残そうものなら、父に叱られる。","label":"correct","register":"casual","situation":"Explaining your strict father's rule about leftovers","model":"claude"}

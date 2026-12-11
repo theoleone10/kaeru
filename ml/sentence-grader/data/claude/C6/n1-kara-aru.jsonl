@@ -1,0 +1,6 @@
+{"text":"千人からの客が来た。","label":"correct","register":"written","situation":"Reporting attendance at a school festival","model":"claude"}
+{"text":"五十万円からするバッグを買った。","label":"correct","register":"written","situation":"Talking about a friend's expensive purchase","model":"claude"}
+{"text":"二十キロからある米を一人で運んだ。","label":"correct","register":"written","situation":"Describing carrying heavy groceries home","model":"claude"}
+{"text":"三メートルからある大きな魚が釣れた。","label":"correct","register":"written","situation":"Bragging about a fishing trip","model":"claude"}
+{"text":"一泊十万円からするホテルに泊まった。","label":"correct","register":"written","situation":"Describing a luxury hotel on a trip","model":"claude"}
+{"text":"毎日十キロからある道のりを歩いて通った。","label":"correct","register":"written","situation":"A grandfather's story about walking to school","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"夏と冬とどっちが好き？","label":"correct","register":"casual","situation":"Asking a friend their favorite season","model":"claude"}
+{"text":"山と海とどっちがいい？","label":"correct","register":"casual","situation":"Planning a summer trip with a friend","model":"claude"}
+{"text":"肉と魚とどちらが好きですか。","label":"correct","register":"polite","situation":"Asking a guest about dinner preferences","model":"claude"}
+{"text":"赤と青とどちらがいいですか。","label":"correct","register":"polite","situation":"Asking a customer which color they prefer","model":"claude"}
+{"text":"東京と大阪とどちらが大きいですか。","label":"correct","register":"polite","situation":"Asking a teacher about Japanese cities","model":"claude"}
+{"text":"このかばんとそのかばんとどちらが安いですか。","label":"correct","register":"polite","situation":"Comparing two bags with a shop clerk","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"新しい家は広くてきれいです。","label":"correct","register":"polite","situation":"Describing your new house","model":"claude"}
+{"text":"今日は寒くて風が強いです。","label":"correct","register":"polite","situation":"Talking about today's weather","model":"claude"}
+{"text":"姉はきれいで優しいです。","label":"correct","register":"polite","situation":"Describing your older sister","model":"claude"}
+{"text":"このかばんは軽くて便利だ。","label":"correct","register":"casual","situation":"Showing a friend your new bag","model":"claude"}
+{"text":"先生は元気で面白い。","label":"correct","register":"casual","situation":"Talking about a favourite teacher","model":"claude"}
+{"text":"犬は小さくてかわいい。","label":"correct","register":"casual","situation":"Looking at a puppy at the pet shop","model":"claude"}

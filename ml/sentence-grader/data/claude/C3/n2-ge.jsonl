@@ -11,3 +11,53 @@
 {"text":"少年は寂しげな顔をして、公園にいますた。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"いますた is a broken form."}
 {"text":"母は心配げに窓の外を見るました。","label":"incorrect","error_type":"ungrammatical","register":"polite","note":"見るました is a broken ます form."}
 {"text":"老人は悲しげに空を見るた。","label":"incorrect","error_type":"ungrammatical","register":"casual","note":"見るた is a broken past form."}
+{"text":"窓辺の猫が退屈げにあくびをした。","label":"correct","error_type":null,"register":"casual","note":"退屈げに: the cat looks bored."}
+{"text":"祖母は懐かしげに古い写真を眺めていた。","label":"correct","error_type":null,"register":"written","note":"懐かしげに: grandmother looks nostalgic."}
+{"text":"弟は得意げにテストの点数を見せてきた。","label":"correct","error_type":null,"register":"casual","note":"得意げに: brother looks proud of his score."}
+{"text":"部長は満足げにうなずきました。","label":"correct","error_type":null,"register":"polite","note":"満足げに: the manager nods looking satisfied."}
+{"text":"店員は不思議げに首をかしげた。","label":"correct","error_type":null,"register":"written","note":"不思議げに: the clerk looks puzzled."}
+{"text":"新入社員は不安げな表情で会議室に入ってきた。","label":"correct","error_type":null,"register":"written","note":"不安げな modifies 表情, outward look of new hire."}
+{"text":"娘は誇らしげに賞状を持って帰ってきました。","label":"correct","error_type":null,"register":"polite","note":"誇らしげに: daughter looks proud."}
+{"text":"犬が物欲しげにこちらを見ている。","label":"correct","error_type":null,"register":"casual","note":"物欲しげに: the dog looks like it wants something."}
+{"text":"隣の男性は不満げに時計を見ていました。","label":"correct","error_type":null,"register":"polite","note":"不満げに: the man looks dissatisfied."}
+{"text":"彼女は恥ずかしげにうつむいた。","label":"correct","error_type":null,"register":"written","note":"恥ずかしげに: she looks embarrassed."}
+{"text":"母は心配げな声で電話をかけてきた。","label":"correct","error_type":null,"register":"casual","note":"心配げな modifies 声: mother sounds worried."}
+{"text":"先生は疑わしげに私の答えを見た。","label":"correct","error_type":null,"register":"written","note":"疑わしげに: teacher looks doubtful."}
+{"text":"子どもは眠たげに目をこすっていた。","label":"correct","error_type":null,"register":"casual","note":"眠たげに: the child looks sleepy."}
+{"text":"患者は苦しげに息をしていた。","label":"correct","error_type":null,"register":"written","note":"苦しげに: patient appears to be suffering."}
+{"text":"生徒たちは興味深げに先生の話を聞いていました。","label":"correct","error_type":null,"register":"polite","note":"興味深げに: students look interested."}
+{"text":"怪しげな男が店の前をうろうろしている。","label":"correct","error_type":null,"register":"casual","note":"怪しげな: a suspicious-looking man."}
+{"text":"兄は自慢げに新しい車の話をした。","label":"correct","error_type":null,"register":"casual","note":"自慢げに: brother talks boastfully."}
+{"text":"姉は嬉しげに手紙を読んでいました。","label":"correct","error_type":null,"register":"polite","note":"嬉しげに: sister looks happy reading."}
+{"text":"老人は悲しげな目で海を見つめていた。","label":"correct","error_type":null,"register":"written","note":"悲しげな modifies 目: old man looks sad."}
+{"text":"少女は寂しげに一人でブランコに乗っていた。","label":"correct","error_type":null,"register":"written","note":"寂しげに: the girl looks lonely."}
+{"text":"田中さんは自信ありげに手を挙げました。","label":"correct","error_type":null,"register":"polite","note":"自信ありげに: Tanaka looks confident."}
+{"text":"課長が意味ありげな笑顔を見せた。","label":"correct","error_type":null,"register":"casual","note":"意味ありげな: a meaningful-looking smile."}
+{"text":"観客は退屈げな様子で座っていた。","label":"correct","error_type":null,"register":"written","note":"退屈げな様子: audience looks bored."}
+{"text":"祖父は楽しげに昔の話をしてくれました。","label":"correct","error_type":null,"register":"polite","note":"楽しげに: grandfather tells stories cheerfully."}
+{"text":"二人は親しげに話していた。","label":"correct","error_type":null,"register":"written","note":"親しげに: the two seem close."}
+{"text":"その子は不安げに母親の手を握った。","label":"correct","error_type":null,"register":"written","note":"不安げに: the child looks anxious."}
+{"text":"彼女は得意げな顔で答えを言った。","label":"correct","error_type":null,"register":"casual","note":"得意げな modifies 顔: she looks proud."}
+{"text":"客は不満げな顔で店を出ていきました。","label":"correct","error_type":null,"register":"polite","note":"不満げな: customer looks dissatisfied."}
+{"text":"選手たちは誇らしげにメダルを見せた。","label":"correct","error_type":null,"register":"written","note":"誇らしげに: athletes look proud."}
+{"text":"猫が眠たげな目でこちらを見ています。","label":"correct","error_type":null,"register":"polite","note":"眠たげな modifies 目: the cat looks sleepy."}
+{"text":"友達は心配げに私の顔をのぞき込んだ。","label":"correct","error_type":null,"register":"casual","note":"心配げに describes the friend, not the speaker."}
+{"text":"校長先生は満足げな笑みを浮かべていた。","label":"correct","error_type":null,"register":"written","note":"満足げな modifies 笑み: principal looks satisfied."}
+{"text":"彼の話し方はどこか寂しげだった。","label":"correct","error_type":null,"register":"written","note":"寂しげだ as predicate: his manner seemed lonely."}
+{"text":"窓の外を見る彼女の横顔は悲しげでした。","label":"correct","error_type":null,"register":"polite","note":"悲しげでした: her profile looked sad."}
+{"text":"駅で迷子の子が心細げに泣いていた。","label":"correct","error_type":null,"register":"written","note":"心細げに: the lost child looks helpless."}
+{"text":"妹は物欲しげにケーキを見つめていた。","label":"correct","error_type":null,"register":"casual","note":"物欲しげに: sister looks like she wants cake."}
+{"text":"彼女は恥ずかしげに笑って名前を言った。","label":"correct","error_type":null,"register":"casual","note":"恥ずかしげに: she seems shy."}
+{"text":"少年は自慢げに虫かごを見せてくれた。","label":"correct","error_type":null,"register":"casual","note":"自慢げに: the boy shows it off proudly."}
+{"text":"来場者は興味深げに展示を見て回っていました。","label":"correct","error_type":null,"register":"polite","note":"興味深げに: visitors look interested."}
+{"text":"駅前で怪しげなチラシを渡された。","label":"correct","error_type":null,"register":"casual","note":"怪しげな: a dubious-looking flyer."}
+{"text":"彼は苦しげな表情で薬を飲んだ。","label":"correct","error_type":null,"register":"written","note":"苦しげな modifies 表情: he looks in pain."}
+{"text":"子犬が寂しげに鳴いている。","label":"correct","error_type":null,"register":"casual","note":"寂しげに: the puppy sounds lonely."}
+{"text":"部下は不満げに返事をした。","label":"correct","error_type":null,"register":"casual","note":"不満げに: subordinate sounds dissatisfied."}
+{"text":"彼女は楽しげな声で電話に出た。","label":"correct","error_type":null,"register":"casual","note":"楽しげな modifies 声: she sounds cheerful."}
+{"text":"女の子は得意げにピアノを弾いてみせた。","label":"correct","error_type":null,"register":"written","note":"得意げに: the girl plays proudly."}
+{"text":"彼女は意味ありげな視線を私に送った。","label":"correct","error_type":null,"register":"written","note":"意味ありげな: her look seemed meaningful."}
+{"text":"新しい先生は自信ありげな話し方をする。","label":"correct","error_type":null,"register":"casual","note":"自信ありげな: the teacher sounds confident."}
+{"text":"子どもたちは不思議げに空を見上げていました。","label":"correct","error_type":null,"register":"polite","note":"不思議げに: children look puzzled."}
+{"text":"息子は誇らしげに胸を張った。","label":"correct","error_type":null,"register":"casual","note":"誇らしげに: son looks proud."}
+{"text":"負けた選手は悔しげに唇をかんだ。","label":"correct","error_type":null,"register":"written","note":"悔しげに: the losing player looks frustrated."}

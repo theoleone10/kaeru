@@ -1,0 +1,6 @@
+{"text":"明日は試験だぞ。","label":"correct","register":"casual","situation":"Warning a lazy friend about tomorrow","model":"claude"}
+{"text":"今日こそ勝つぞ！","label":"correct","register":"casual","situation":"Psyching yourself up before a game","model":"claude"}
+{"text":"早くしないと遅れるぞ。","label":"correct","register":"casual","situation":"Hurrying a younger brother","model":"claude"}
+{"text":"一緒に帰ろうぜ。","label":"correct","register":"casual","situation":"Inviting a classmate to walk home","model":"claude"}
+{"text":"この店のラーメン、うまいぜ。","label":"correct","register":"casual","situation":"Recommending a ramen shop to a friend","model":"claude"}
+{"text":"それは俺のパンだぞ。","label":"correct","register":"casual","situation":"Stopping a friend from eating your bread","model":"claude"}

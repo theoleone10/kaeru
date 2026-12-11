@@ -1,0 +1,6 @@
+{"text":"今日はちょっと疲れ気味なんだ。","label":"correct","register":"casual","situation":"Turning down a friend's invitation","model":"claude"}
+{"text":"最近、寝不足気味です。","label":"correct","register":"polite","situation":"Explaining why you look tired at work","model":"claude"}
+{"text":"電車が少し遅れ気味です。","label":"correct","register":"polite","situation":"Calling to say you may be late","model":"claude"}
+{"text":"連休で食べすぎ気味だな。","label":"correct","register":"casual","situation":"Feeling full after a long holiday","model":"claude"}
+{"text":"喉が痛くて、風邪気味かも。","label":"correct","register":"casual","situation":"Telling family you feel a bit sick","model":"claude"}
+{"text":"運動不足気味なので、毎日歩いています。","label":"correct","register":"polite","situation":"Explaining your new walking habit","model":"claude"}

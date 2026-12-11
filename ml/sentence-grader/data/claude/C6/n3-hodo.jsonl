@@ -1,0 +1,6 @@
+{"text":"泣くほどうれしかった。","label":"correct","register":"casual","situation":"Telling a friend about passing an exam","model":"claude"}
+{"text":"歩けないほど足が痛いです。","label":"correct","register":"polite","situation":"Telling a doctor about your foot","model":"claude"}
+{"text":"眠れないほど暑い夜でした。","label":"correct","register":"polite","situation":"Describing a hot summer night","model":"claude"}
+{"text":"このカレーは汗が出るほど辛い。","label":"correct","register":"casual","situation":"Eating spicy curry at a restaurant","model":"claude"}
+{"text":"信じられないほど人が多かった。","label":"correct","register":"casual","situation":"Describing a crowded festival","model":"claude"}
+{"text":"声が出ないほど驚きました。","label":"correct","register":"polite","situation":"Describing a surprise party","model":"claude"}

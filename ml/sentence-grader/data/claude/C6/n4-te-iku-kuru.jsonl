@@ -1,0 +1,6 @@
+{"text":"トイレに行ってきます。","label":"correct","register":"polite","situation":"Excusing yourself during a meeting","model":"claude"}
+{"text":"最近、仕事に慣れてきました。","label":"correct","register":"polite","situation":"Telling your manager how the new job is going","model":"claude"}
+{"text":"飲み物を持っていくね。","label":"correct","register":"casual","situation":"Offering to bring drinks to a party","model":"claude"}
+{"text":"子どもが走ってきた。","label":"correct","register":"casual","situation":"Describing a child running toward you","model":"claude"}
+{"text":"これからも日本語の勉強を続けていきます。","label":"correct","register":"polite","situation":"Speech at the end of a language course","model":"claude"}
+{"text":"駅まで歩いていこう。","label":"correct","register":"casual","situation":"Suggesting walking to the station","model":"claude"}

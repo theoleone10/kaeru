@@ -1,0 +1,6 @@
+{"text":"週末は寝まくった。","label":"correct","register":"casual","situation":"Telling a friend you slept all weekend","model":"claude"}
+{"text":"旅行先で食べまくった！","label":"correct","register":"casual","situation":"Bragging about eating nonstop on a trip","model":"claude"}
+{"text":"カラオケで歌いまくったよ。","label":"correct","register":"casual","situation":"Telling a friend about a long karaoke night","model":"claude"}
+{"text":"テスト前に問題を解きまくった。","label":"correct","register":"casual","situation":"Saying you did tons of practice problems before a test","model":"claude"}
+{"text":"夏休みは海で泳ぎまくりたい。","label":"correct","register":"casual","situation":"Sharing summer vacation plans with a classmate","model":"claude"}
+{"text":"姉は電話でしゃべりまくってた。","label":"correct","register":"casual","situation":"Complaining that your sister talked on the phone nonstop","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"私は会社員です。","label":"correct","register":"polite","situation":"Telling a new acquaintance your job","model":"claude"}
+{"text":"父は医者です。","label":"correct","register":"polite","situation":"Saying what your father does","model":"claude"}
+{"text":"今日は寒いです。","label":"correct","register":"polite","situation":"Commenting on the weather to a coworker","model":"claude"}
+{"text":"この部屋は静かです。","label":"correct","register":"polite","situation":"Describing a hotel room to the front desk","model":"claude"}
+{"text":"明日は日曜日です。","label":"correct","register":"polite","situation":"Reminding a teacher what day tomorrow is","model":"claude"}
+{"text":"駅の前のパン屋はとても有名です。","label":"correct","register":"polite","situation":"Recommending a bakery to a visitor","model":"claude"}

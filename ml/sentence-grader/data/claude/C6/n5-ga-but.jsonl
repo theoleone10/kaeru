@@ -1,0 +1,6 @@
+{"text":"雨ですが、出かけます。","label":"correct","register":"polite","situation":"Saying you'll go out despite the rain","model":"claude"}
+{"text":"寒いですが、元気です。","label":"correct","register":"polite","situation":"Writing to your host family in winter","model":"claude"}
+{"text":"部屋はせまいですが、きれいです。","label":"correct","register":"polite","situation":"Describing your new apartment to a teacher","model":"claude"}
+{"text":"肉は好きですが、魚はきらいです。","label":"correct","register":"polite","situation":"Telling a host what you eat","model":"claude"}
+{"text":"すみませんが、ペンを貸してください。","label":"correct","register":"polite","situation":"Politely asking a stranger to lend a pen","model":"claude"}
+{"text":"友だちに電話しましたが、出ませんでした。","label":"correct","register":"polite","situation":"Explaining that your friend didn't answer","model":"claude"}

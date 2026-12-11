@@ -1,0 +1,6 @@
+{"text":"部長は独断のきらいがある。","label":"correct","register":"written","situation":"Describing a boss who decides alone","model":"claude"}
+{"text":"父は話が長くなるきらいがある。","label":"correct","register":"written","situation":"Describing a talkative father","model":"claude"}
+{"text":"日本人は働きすぎるきらいがある。","label":"correct","register":"written","situation":"Writing an essay about work culture","model":"claude"}
+{"text":"私は人の意見を聞かないきらいがあります。","label":"correct","register":"polite","situation":"Naming a weakness in a job interview","model":"claude"}
+{"text":"彼女は物事を悪いほうに考えるきらいがある。","label":"correct","register":"written","situation":"Describing a pessimistic friend","model":"claude"}
+{"text":"母は何でも心配しすぎるきらいがある。","label":"correct","register":"written","situation":"Describing an overprotective mother","model":"claude"}

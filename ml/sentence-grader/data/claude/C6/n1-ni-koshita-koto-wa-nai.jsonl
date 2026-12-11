@@ -1,0 +1,6 @@
+{"text":"早く寝るに越したことはない。","label":"correct","register":"written","situation":"Advice before an important exam","model":"claude"}
+{"text":"予約しておくに越したことはないよ。","label":"correct","register":"casual","situation":"Telling a friend to book the restaurant ahead","model":"claude"}
+{"text":"傘は持っていくに越したことはないですね。","label":"correct","register":"polite","situation":"Talking about a cloudy forecast with a coworker","model":"claude"}
+{"text":"体は丈夫に越したことはない。","label":"correct","register":"written","situation":"Writing about the value of good health","model":"claude"}
+{"text":"部屋は広いに越したことはないけど、高いのは困る。","label":"correct","register":"casual","situation":"Discussing apartment hunting with a friend","model":"claude"}
+{"text":"薬は飲まずに済むに越したことはありません。","label":"correct","register":"polite","situation":"Saying it's best to avoid medicine if possible","model":"claude"}

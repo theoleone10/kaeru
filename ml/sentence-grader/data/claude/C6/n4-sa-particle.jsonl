@@ -1,0 +1,6 @@
+{"text":"なんとかなるさ。","label":"correct","register":"casual","situation":"Reassuring a worried friend","model":"claude"}
+{"text":"誰でも間違えるさ。","label":"correct","register":"casual","situation":"Comforting a friend who made a mistake","model":"claude"}
+{"text":"あのさ、明日ひま？","label":"correct","register":"casual","situation":"Asking a friend about plans tomorrow","model":"claude"}
+{"text":"疲れたら、また明日やればいいさ。","label":"correct","register":"casual","situation":"Telling a friend to stop working and rest","model":"claude"}
+{"text":"心配ないさ。","label":"correct","register":"casual","situation":"Shrugging off a friend's worry","model":"claude"}
+{"text":"試合に負けても、また次があるさ。","label":"correct","register":"casual","situation":"Cheering up a teammate after losing","model":"claude"}

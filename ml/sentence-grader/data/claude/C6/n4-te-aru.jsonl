@@ -1,0 +1,6 @@
+{"text":"冷蔵庫にビールが冷やしてあります。","label":"correct","register":"polite","situation":"Telling guests drinks are ready","model":"claude"}
+{"text":"名前が書いてある。","label":"correct","register":"casual","situation":"Finding a label on a lost umbrella","model":"claude"}
+{"text":"エアコンがつけてあります。","label":"correct","register":"polite","situation":"Telling a visitor the room is already cool","model":"claude"}
+{"text":"切符はもう買ってある。","label":"correct","register":"casual","situation":"Telling a friend the tickets are ready","model":"claude"}
+{"text":"テーブルにお皿が並べてあります。","label":"correct","register":"polite","situation":"Telling guests the table is set","model":"claude"}
+{"text":"部屋はもう掃除してある。","label":"correct","register":"casual","situation":"Telling family the room is ready for guests","model":"claude"}

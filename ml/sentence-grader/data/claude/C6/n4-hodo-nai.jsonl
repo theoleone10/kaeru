@@ -1,0 +1,6 @@
+{"text":"今年の夏は去年ほど暑くない。","label":"correct","register":"casual","situation":"Comparing this summer to last summer","model":"claude"}
+{"text":"妹は私ほど早く走れません。","label":"correct","register":"polite","situation":"Comparing running speed with your younger sister","model":"claude"}
+{"text":"バスは電車ほど速くない。","label":"correct","register":"casual","situation":"Comparing the bus and the train","model":"claude"}
+{"text":"このカレーは思ったほど辛くなかった。","label":"correct","register":"casual","situation":"Saying the curry was milder than expected","model":"claude"}
+{"text":"それほど高くないです。","label":"correct","register":"polite","situation":"Telling a friend the price isn't that high","model":"claude"}
+{"text":"私の部屋は姉の部屋ほど広くないです。","label":"correct","register":"polite","situation":"Comparing your room with your sister's","model":"claude"}

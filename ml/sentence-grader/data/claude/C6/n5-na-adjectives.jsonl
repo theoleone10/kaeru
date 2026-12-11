@@ -1,0 +1,6 @@
+{"text":"親切な人ですね。","label":"correct","register":"polite","situation":"Commenting on a helpful shop clerk","model":"claude"}
+{"text":"静かな部屋がいいです。","label":"correct","register":"polite","situation":"Telling hotel staff what room you want","model":"claude"}
+{"text":"好きな食べ物は何？","label":"correct","register":"casual","situation":"Asking a new friend their favorite food","model":"claude"}
+{"text":"きれいなシャツを買った。","label":"correct","register":"casual","situation":"Telling a friend about your shopping","model":"claude"}
+{"text":"有名なレストランで食べました。","label":"correct","register":"polite","situation":"Telling a coworker where you had dinner","model":"claude"}
+{"text":"駅の近くに便利な店があります。","label":"correct","register":"polite","situation":"Telling a new neighbor about a useful shop","model":"claude"}

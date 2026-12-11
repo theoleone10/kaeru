@@ -1,0 +1,6 @@
+{"text":"親たるもの、子どもの手本であるべきだ。","label":"correct","register":"written","situation":"Writing an opinion about parenting","model":"claude"}
+{"text":"社会人たるもの、時間は守るべきです。","label":"correct","register":"polite","situation":"A manager advising new employees about punctuality","model":"claude"}
+{"text":"店長たるもの、客の声に耳を傾けるべきだ。","label":"correct","register":"written","situation":"Criticising a shop manager who ignores complaints","model":"claude"}
+{"text":"選手たるもの、体調管理を怠ってはならない。","label":"correct","register":"written","situation":"A coach's message to the team","model":"claude"}
+{"text":"学生たるもの、勉強を第一にすべきだ。","label":"correct","register":"written","situation":"Writing about students' priorities","model":"claude"}
+{"text":"料理人たるもの、食材を大切にしなければならない。","label":"correct","register":"written","situation":"A chef's view on respecting ingredients","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"弟に荷物を持たせた。","label":"correct","register":"casual","situation":"Telling a friend your brother carried the bags","model":"claude"}
+{"text":"少し休ませてください。","label":"correct","register":"polite","situation":"Asking your boss for a short break","model":"claude"}
+{"text":"犬を外で走らせました。","label":"correct","register":"polite","situation":"Telling a neighbour about walking your dog","model":"claude"}
+{"text":"子どもに部屋を掃除させた。","label":"correct","register":"casual","situation":"Telling your partner the kids cleaned up","model":"claude"}
+{"text":"母は妹にピアノを習わせています。","label":"correct","register":"polite","situation":"Talking about your sister's lessons","model":"claude"}
+{"text":"部長は新人に会議の準備をさせました。","label":"correct","register":"polite","situation":"Describing what happened at the office","model":"claude"}

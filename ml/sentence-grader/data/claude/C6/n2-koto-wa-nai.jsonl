@@ -1,0 +1,6 @@
+{"text":"謝ることはないよ。","label":"correct","register":"casual","situation":"Telling a friend they don't need to apologise","model":"claude"}
+{"text":"急ぐことはありません。","label":"correct","register":"polite","situation":"Telling a customer there is no need to hurry","model":"claude"}
+{"text":"そんなに泣くことはないよ。","label":"correct","register":"casual","situation":"Comforting a crying little brother","model":"claude"}
+{"text":"高い服を買うことはないよ。","label":"correct","register":"casual","situation":"Telling a friend an expensive outfit isn't necessary","model":"claude"}
+{"text":"明日は早く来ることはありません。","label":"correct","register":"polite","situation":"Telling a new part-timer they needn't come early tomorrow","model":"claude"}
+{"text":"一人で悩むことはないですよ。","label":"correct","register":"polite","situation":"Encouraging a colleague to share their worries","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"雨にかこつけて休んだ。","label":"correct","register":"written","situation":"Admitting you skipped practice using rain as an excuse","model":"claude"}
+{"text":"祭りにかこつけて飲んだ。","label":"correct","register":"written","situation":"Joking that the festival was just an excuse to drink","model":"claude"}
+{"text":"会議にかこつけて、東京で買い物をした。","label":"correct","register":"written","situation":"Confessing you went shopping during a work trip","model":"claude"}
+{"text":"頭痛にかこつけて、宿題をしなかった。","label":"correct","register":"written","situation":"Describing a younger brother avoiding homework","model":"claude"}
+{"text":"父は接待にかこつけて、毎晩飲んで帰る。","label":"correct","register":"written","situation":"Complaining about father coming home drunk every night","model":"claude"}
+{"text":"忙しさにかこつけて、母に連絡していません。","label":"correct","register":"polite","situation":"Admitting you haven't called your mother","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"続けてこそ力になる。","label":"correct","register":"casual","situation":"Encouraging a classmate to keep studying daily","model":"claude"}
+{"text":"練習してこそ上達する。","label":"correct","register":"casual","situation":"Telling a teammate practice is what makes you improve","model":"claude"}
+{"text":"健康であってこそ、仕事もがんばれる。","label":"correct","register":"casual","situation":"Explaining why you go to bed early","model":"claude"}
+{"text":"実際に行ってこそ、その国のよさがわかりますよ。","label":"correct","register":"polite","situation":"Recommending a coworker travel abroad in person","model":"claude"}
+{"text":"家族と話し合ってこそ、いい答えが出ると思います。","label":"correct","register":"polite","situation":"Advising a friend about a family decision","model":"claude"}
+{"text":"毎日使ってこそ、言葉は身につきます。","label":"correct","register":"polite","situation":"Teacher explaining how to learn a language","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"来週、引っ越す予定です。","label":"correct","register":"polite","situation":"Telling a coworker you're moving next week","model":"claude"}
+{"text":"午後は会議の予定です。","label":"correct","register":"polite","situation":"Explaining your afternoon schedule at work","model":"claude"}
+{"text":"明日は友だちと会う予定だ。","label":"correct","register":"casual","situation":"Saying you're meeting a friend tomorrow","model":"claude"}
+{"text":"夏休みは国に帰る予定です。","label":"correct","register":"polite","situation":"Telling a teacher your summer vacation plans","model":"claude"}
+{"text":"電車は十時に着く予定です。","label":"correct","register":"polite","situation":"Telling someone when the train is due","model":"claude"}
+{"text":"姉は来年結婚する予定です。","label":"correct","register":"polite","situation":"Saying your sister is getting married next year","model":"claude"}

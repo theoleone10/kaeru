@@ -1,0 +1,6 @@
+{"text":"毎朝水を飲むようにしています。","label":"correct","register":"polite","situation":"Describing a healthy morning habit","model":"claude"}
+{"text":"寝る前にスマホを見ないようにしている。","label":"correct","register":"casual","situation":"Explaining a bedtime habit to a friend","model":"claude"}
+{"text":"早く寝るようにする。","label":"correct","register":"casual","situation":"Promising yourself to sleep earlier","model":"claude"}
+{"text":"毎朝歩くようにしてる。","label":"correct","register":"casual","situation":"Telling a friend about daily walks","model":"claude"}
+{"text":"かぎを忘れないようにしてね。","label":"correct","register":"casual","situation":"Reminding a roommate about the key","model":"claude"}
+{"text":"電気を消すようにしてください。","label":"correct","register":"polite","situation":"A landlord asking tenants to save electricity","model":"claude"}

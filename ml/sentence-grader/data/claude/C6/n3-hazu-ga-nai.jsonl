@@ -1,0 +1,6 @@
+{"text":"彼が嘘をつくはずがない。","label":"correct","register":"casual","situation":"Defending an honest friend","model":"claude"}
+{"text":"そんなに高いはずがないよ。","label":"correct","register":"casual","situation":"Doubting the price of a cheap snack","model":"claude"}
+{"text":"田中さんが約束を忘れるはずがありません。","label":"correct","register":"polite","situation":"Trusting a reliable coworker","model":"claude"}
+{"text":"あの店が今日休みのはずがない。","label":"correct","register":"casual","situation":"Doubting a shop is closed on a weekday","model":"claude"}
+{"text":"簡単な問題だから、間違えるはずがない。","label":"correct","register":"casual","situation":"Feeling confident about a quiz","model":"claude"}
+{"text":"母の料理がまずいはずはありません。","label":"correct","register":"polite","situation":"Praising your mother's cooking","model":"claude"}

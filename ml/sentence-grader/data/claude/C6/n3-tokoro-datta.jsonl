@@ -1,0 +1,6 @@
+{"text":"寝坊するところだった。","label":"correct","register":"casual","situation":"Telling a friend you nearly overslept","model":"claude"}
+{"text":"危うく転ぶところでした。","label":"correct","register":"polite","situation":"Telling a coworker you almost slipped on ice","model":"claude"}
+{"text":"財布を忘れるところだった。","label":"correct","register":"casual","situation":"Grabbing your wallet just before leaving home","model":"claude"}
+{"text":"熱いお茶をこぼすところだった。","label":"correct","register":"casual","situation":"Nearly spilling a drink at a cafe","model":"claude"}
+{"text":"もう少しで階段から落ちるところでした。","label":"correct","register":"polite","situation":"Telling your teacher about a close call at the station","model":"claude"}
+{"text":"もう少しで駅を乗り過ごすところだった。","label":"correct","register":"casual","situation":"Nearly missing your stop after dozing on the train","model":"claude"}

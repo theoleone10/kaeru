@@ -1,0 +1,6 @@
+{"text":"晩ご飯を作っておくね。","label":"correct","register":"casual","situation":"Telling family you'll make dinner in advance","model":"claude"}
+{"text":"切符を買っておいた。","label":"correct","register":"casual","situation":"Telling a friend you already bought the tickets","model":"claude"}
+{"text":"テストの前に単語を覚えておきます。","label":"correct","register":"polite","situation":"Saying you'll memorize vocabulary before the test","model":"claude"}
+{"text":"友だちが来る前に部屋を掃除しておきました。","label":"correct","register":"polite","situation":"Saying you cleaned your room before guests came","model":"claude"}
+{"text":"エアコンをつけておいてね。","label":"correct","register":"casual","situation":"Asking family to leave the air conditioner on","model":"claude"}
+{"text":"会議の時間を確認しておきます。","label":"correct","register":"polite","situation":"Offering to check the meeting time at work","model":"claude"}

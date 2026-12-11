@@ -1,0 +1,6 @@
+{"text":"今日の彼女は白ずくめだ。","label":"correct","register":"casual","situation":"Noticing a friend dressed all in white today","model":"claude"}
+{"text":"この寮は規則ずくめだ。","label":"correct","register":"casual","situation":"Complaining about the many rules in your dormitory","model":"claude"}
+{"text":"今年の大会は異例ずくめだった。","label":"correct","register":"written","situation":"Writing about a tournament full of unusual events","model":"claude"}
+{"text":"今回の旅行は、うれしいことずくめでした。","label":"correct","register":"polite","situation":"Telling a colleague your trip was all happy moments","model":"claude"}
+{"text":"姉はいつも黒ずくめの服を着ています。","label":"correct","register":"polite","situation":"Describing your sister's all-black style of dress","model":"claude"}
+{"text":"結構ずくめの話には、注意したほうがいいですよ。","label":"correct","register":"polite","situation":"Warning someone about offers that sound too good","model":"claude"}

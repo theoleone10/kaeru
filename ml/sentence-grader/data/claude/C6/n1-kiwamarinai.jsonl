@@ -1,0 +1,6 @@
+{"text":"授業は退屈極まりない。","label":"correct","register":"written","situation":"Complaining about a dull lecture","model":"claude"}
+{"text":"店員の対応は無礼極まる。","label":"correct","register":"written","situation":"Writing a bad shop review","model":"claude"}
+{"text":"運転中のスマホは危険極まりない。","label":"correct","register":"written","situation":"Warning about phone use while driving","model":"claude"}
+{"text":"隣の人の態度は不愉快極まりない。","label":"correct","register":"written","situation":"Complaining about a rude passenger","model":"claude"}
+{"text":"試合に負けたのは残念極まりない。","label":"correct","register":"written","situation":"Writing about a team's loss","model":"claude"}
+{"text":"この書類の手続きは複雑極まりない。","label":"correct","register":"written","situation":"Complaining about city hall paperwork","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"たとえ高いとしても、買いたい。","label":"correct","register":"casual","situation":"Talking about a jacket you really want","model":"claude"}
+{"text":"失敗したとしても、また挑戦します。","label":"correct","register":"polite","situation":"Telling your teacher about an entrance exam","model":"claude"}
+{"text":"彼が謝ったとしても、許さない。","label":"correct","register":"casual","situation":"Complaining to a friend about a rude classmate","model":"claude"}
+{"text":"雨だとしても行くよ。","label":"correct","register":"casual","situation":"Promising to come to a friend's barbecue","model":"claude"}
+{"text":"嘘だとしても、うれしい。","label":"correct","register":"casual","situation":"Reacting to a compliment you don't quite believe","model":"claude"}
+{"text":"少し遠いとしても、その店に行きたいです。","label":"correct","register":"polite","situation":"Telling a coworker about a restaurant you want to try","model":"claude"}

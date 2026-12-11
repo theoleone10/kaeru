@@ -1,0 +1,6 @@
+{"text":"どこに行くの？","label":"correct","register":"casual","situation":"Seeing a friend dressed up to go out","model":"claude"}
+{"text":"明日、来ないの？","label":"correct","register":"casual","situation":"Checking if a friend is skipping the party","model":"claude"}
+{"text":"日曜日は仕事なの？","label":"correct","register":"casual","situation":"Surprised your partner works on Sunday","model":"claude"}
+{"text":"何を食べてるの？","label":"correct","register":"casual","situation":"Asking a sibling about their snack","model":"claude"}
+{"text":"ちょっと頭が痛いの。","label":"correct","register":"casual","situation":"Explaining to a friend why you're quiet","model":"claude"}
+{"text":"その本、おもしろいの？","label":"correct","register":"casual","situation":"Asking a classmate about what they're reading","model":"claude"}

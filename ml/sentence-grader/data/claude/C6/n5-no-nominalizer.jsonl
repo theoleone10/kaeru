@@ -1,0 +1,6 @@
+{"text":"弟は絵をかくのが上手です。","label":"correct","register":"polite","situation":"Praising your little brother's drawing","model":"claude"}
+{"text":"字を書くのが下手です。","label":"correct","register":"polite","situation":"Apologizing for your messy handwriting","model":"claude"}
+{"text":"本を読むのが好き。","label":"correct","register":"casual","situation":"Telling a new friend what you like doing","model":"claude"}
+{"text":"一人で旅行するのは楽しいです。","label":"correct","register":"polite","situation":"Explaining why you like traveling alone","model":"claude"}
+{"text":"漢字を覚えるのは大変だ。","label":"correct","register":"casual","situation":"Complaining about studying kanji","model":"claude"}
+{"text":"ピアノをひくのが好きです。","label":"correct","register":"polite","situation":"Telling a host family about your hobby","model":"claude"}

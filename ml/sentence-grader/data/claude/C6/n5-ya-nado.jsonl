@@ -1,0 +1,6 @@
+{"text":"犬や猫が好きです。","label":"correct","register":"polite","situation":"Talking about animals you like","model":"claude"}
+{"text":"夏は海や山へ行く。","label":"correct","register":"casual","situation":"Telling a friend about summer trips","model":"claude"}
+{"text":"朝はパンや果物を食べます。","label":"correct","register":"polite","situation":"Describing your usual breakfast","model":"claude"}
+{"text":"かばんに本やノートが入っています。","label":"correct","register":"polite","situation":"Describing what is in your school bag","model":"claude"}
+{"text":"スーパーで肉や野菜などを買いました。","label":"correct","register":"polite","situation":"Telling family what you bought","model":"claude"}
+{"text":"部屋にテレビやベッドなどがある。","label":"correct","register":"casual","situation":"Describing your new apartment to a friend","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"北海道へ行ったことがあります。","label":"correct","register":"polite","situation":"Talking about past travel in class","model":"claude"}
+{"text":"すしを作ったことがある？","label":"correct","register":"casual","situation":"Asking a friend about cooking experience","model":"claude"}
+{"text":"馬に乗ったことがない。","label":"correct","register":"casual","situation":"Telling a friend before a farm trip","model":"claude"}
+{"text":"この本は読んだことがあります。","label":"correct","register":"polite","situation":"Telling a librarian you know this book","model":"claude"}
+{"text":"雪を見たことがありません。","label":"correct","register":"polite","situation":"A student from a warm country talking about winter","model":"claude"}
+{"text":"ゴルフをしたことがある。","label":"correct","register":"casual","situation":"Answering a friend's question about sports","model":"claude"}

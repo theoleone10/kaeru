@@ -1,0 +1,6 @@
+{"text":"諦めるしかないか。","label":"correct","register":"casual","situation":"Giving up on concert tickets that sold out","model":"claude"}
+{"text":"歩いて帰るしかないね。","label":"correct","register":"casual","situation":"Realising the last bus has already left","model":"claude"}
+{"text":"もう一度やるしかありません。","label":"correct","register":"polite","situation":"Accepting that a failed experiment must be redone","model":"claude"}
+{"text":"電話が通じないから、会いに行くしかない。","label":"correct","register":"casual","situation":"Deciding to visit a friend who won't answer","model":"claude"}
+{"text":"薬がないので、寝るしかないです。","label":"correct","register":"polite","situation":"Telling a coworker how you'll handle a cold","model":"claude"}
+{"text":"レポートは明日までだから、今夜書くしかない。","label":"correct","register":"casual","situation":"Complaining about a report due tomorrow","model":"claude"}

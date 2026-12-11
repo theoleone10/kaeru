@@ -1,0 +1,6 @@
+{"text":"急げば間に合ったものを。","label":"correct","register":"casual","situation":"After missing the last train","model":"claude"}
+{"text":"もう少し安ければ買ったものを。","label":"correct","register":"casual","situation":"Regretting a jacket that was too expensive","model":"claude"}
+{"text":"予約しておけば待たずにすんだものを。","label":"correct","register":"casual","situation":"Waiting in line at a busy restaurant","model":"claude"}
+{"text":"一言言ってくれれば迎えに行ったものを。","label":"correct","register":"casual","situation":"A friend walked home in the rain","model":"claude"}
+{"text":"早く寝ればいいものを、また夜ふかししている。","label":"correct","register":"casual","situation":"A parent grumbling about a child staying up","model":"claude"}
+{"text":"聞いてくれれば教えたものを、どうして黙っていたの？","label":"correct","register":"casual","situation":"A classmate struggled with homework alone","model":"claude"}

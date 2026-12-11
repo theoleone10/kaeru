@@ -1,0 +1,6 @@
+{"text":"ボタンが取れそう。","label":"correct","register":"casual","situation":"Pointing out a loose button","model":"claude"}
+{"text":"このかばん、重そうだね。","label":"correct","register":"casual","situation":"Offering to help carry a bag","model":"claude"}
+{"text":"先生は今日忙しそうです。","label":"correct","register":"polite","situation":"Deciding not to bother a busy teacher","model":"claude"}
+{"text":"この辞書、よさそうですね。","label":"correct","register":"polite","situation":"Looking at a dictionary in a bookshop","model":"claude"}
+{"text":"あの店は高そうだから、やめよう。","label":"correct","register":"casual","situation":"Deciding to skip a fancy-looking restaurant","model":"claude"}
+{"text":"この服、暖かそう。","label":"correct","register":"casual","situation":"Looking at a winter coat in a shop","model":"claude"}

@@ -1,0 +1,6 @@
+{"text":"妹に待つように言った。","label":"correct","register":"casual","situation":"Telling a friend you told your sister to wait","model":"claude"}
+{"text":"母に早く寝るように言われた。","label":"correct","register":"casual","situation":"Complaining that your mother sent you to bed","model":"claude"}
+{"text":"友達に遅れないように伝えて。","label":"correct","register":"casual","situation":"Asking your brother to pass a message on","model":"claude"}
+{"text":"子どもに道路で遊ばないように注意した。","label":"correct","register":"casual","situation":"Telling your partner you warned the kids","model":"claude"}
+{"text":"店員さんに静かにするように言われました。","label":"correct","register":"polite","situation":"Telling a coworker you were shushed in a cafe","model":"claude"}
+{"text":"先輩に資料をコピーするように頼まれました。","label":"correct","register":"polite","situation":"Telling your boss what a senior colleague asked","model":"claude"}

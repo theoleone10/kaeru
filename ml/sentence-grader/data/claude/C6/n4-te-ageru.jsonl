@@ -1,0 +1,6 @@
+{"text":"弟にお菓子を買ってあげた。","label":"correct","register":"casual","situation":"Telling a friend you treated your brother","model":"claude"}
+{"text":"友だちの引っ越しを手伝ってあげました。","label":"correct","register":"polite","situation":"Describing your weekend to a coworker","model":"claude"}
+{"text":"写真を撮ってあげようか？","label":"correct","register":"casual","situation":"Offering to take a photo for a friend","model":"claude"}
+{"text":"妹の髪を切ってあげた。","label":"correct","register":"casual","situation":"Saying you cut your sister's hair","model":"claude"}
+{"text":"後で貸してあげるね。","label":"correct","register":"casual","situation":"Promising to lend a classmate a book","model":"claude"}
+{"text":"母に料理を作ってあげました。","label":"correct","register":"polite","situation":"Talking about Mother's Day","model":"claude"}

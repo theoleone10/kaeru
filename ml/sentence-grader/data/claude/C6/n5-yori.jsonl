@@ -1,0 +1,6 @@
+{"text":"バスは電車より安い。","label":"correct","register":"casual","situation":"Comparing ways to get to town","model":"claude"}
+{"text":"姉は私より足が速い。","label":"correct","register":"casual","situation":"Talking about your sister's running","model":"claude"}
+{"text":"父は母より料理が上手です。","label":"correct","register":"polite","situation":"Talking about who cooks at home","model":"claude"}
+{"text":"この店はあの店より静かです。","label":"correct","register":"polite","situation":"Choosing a cafe with a coworker","model":"claude"}
+{"text":"今年の夏は去年より暑いです。","label":"correct","register":"polite","situation":"Small talk about the weather","model":"claude"}
+{"text":"私の部屋は姉の部屋より広いです。","label":"correct","register":"polite","situation":"Comparing rooms in your house","model":"claude"}

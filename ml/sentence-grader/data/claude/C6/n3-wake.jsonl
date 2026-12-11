@@ -1,0 +1,6 @@
+{"text":"なるほど、そういうわけか。","label":"correct","register":"casual","situation":"Understanding a friend's explanation","model":"claude"}
+{"text":"雪が降ったから寒いわけだ。","label":"correct","register":"casual","situation":"Realising why it is so cold this morning","model":"claude"}
+{"text":"半額なら、人が多いわけだ。","label":"correct","register":"casual","situation":"Seeing a crowded shop during a sale","model":"claude"}
+{"text":"三時間しか寝ていないなら、眠いわけだよ。","label":"correct","register":"casual","situation":"Telling a sleepy friend why they're tired","model":"claude"}
+{"text":"つまり、会議は中止というわけですね。","label":"correct","register":"polite","situation":"Confirming with a coworker that the meeting is cancelled","model":"claude"}
+{"text":"道が混んでいたから、遅れたわけです。","label":"correct","register":"polite","situation":"Explaining to your boss why you were late","model":"claude"}

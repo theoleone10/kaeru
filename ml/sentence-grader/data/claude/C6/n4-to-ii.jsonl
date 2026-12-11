@@ -1,0 +1,6 @@
+{"text":"先生に聞けばいいよ。","label":"correct","register":"casual","situation":"Advising a classmate to ask the teacher","model":"claude"}
+{"text":"試合に勝つといいね。","label":"correct","register":"casual","situation":"Hoping a friend's team wins the game","model":"claude"}
+{"text":"早く夏休みになるといいな。","label":"correct","register":"casual","situation":"Wishing summer vacation would come soon","model":"claude"}
+{"text":"風邪、早く治るといいですね。","label":"correct","register":"polite","situation":"Hoping a coworker's cold gets better soon","model":"claude"}
+{"text":"駅まではバスに乗ればいいですよ。","label":"correct","register":"polite","situation":"Telling a visitor how to get to the station","model":"claude"}
+{"text":"旅行には何を持っていけばいい？","label":"correct","register":"casual","situation":"Asking a friend what to pack for a trip","model":"claude"}

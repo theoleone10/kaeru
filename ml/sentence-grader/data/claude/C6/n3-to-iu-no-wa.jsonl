@@ -1,0 +1,6 @@
+{"text":"バイトというのは、アルバイトのことです。","label":"correct","register":"polite","situation":"Explaining a short word to a new classmate","model":"claude"}
+{"text":"スマホというのは、スマートフォンのことだよ。","label":"correct","register":"casual","situation":"Explaining slang to your grandfather","model":"claude"}
+{"text":"ぺこぺこというのは、お腹がすいたという意味です。","label":"correct","register":"polite","situation":"Teaching a sound word to a foreign friend","model":"claude"}
+{"text":"花見というのは、桜を見ることです。","label":"correct","register":"polite","situation":"Explaining a spring custom to a tourist","model":"claude"}
+{"text":"割り勘というのは、みんなで同じだけ払うことだよ。","label":"correct","register":"casual","situation":"Explaining how to split the bill to a friend","model":"claude"}
+{"text":"先輩というのは、先に入った人のことです。","label":"correct","register":"polite","situation":"Explaining a school word to an exchange student","model":"claude"}

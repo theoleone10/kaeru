@@ -1,0 +1,6 @@
+{"text":"ついでにパンも買って。","label":"correct","register":"casual","situation":"Asking your sister to grab bread at the store","model":"claude"}
+{"text":"帰るついでに寄るね。","label":"correct","register":"casual","situation":"Telling a friend you'll drop by on your way home","model":"claude"}
+{"text":"駅に行くついでに、手紙を出した。","label":"correct","register":"casual","situation":"Mentioning you posted a letter on the way","model":"claude"}
+{"text":"仕事のついでに、銀行に寄りました。","label":"correct","register":"polite","situation":"Telling your landlord you stopped by the bank","model":"claude"}
+{"text":"京都へ行ったついでに、祖母の家に泊まった。","label":"correct","register":"casual","situation":"Describing a trip to Kyoto to a friend","model":"claude"}
+{"text":"ついでに私の分もお願いします。","label":"correct","register":"polite","situation":"Asking a coworker ordering lunch to get yours too","model":"claude"}
