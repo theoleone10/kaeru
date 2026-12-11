@@ -1,7 +1,7 @@
 import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useMemo, useState } from 'react';
-import { Alert, FlatList, Pressable, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native';
+import { Alert, FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { toKana } from 'wanakana';
 import { Icon } from '@/components/Icon';
@@ -17,8 +17,9 @@ import { useModelState } from '@/sentence/model';
 import { sentenceDoneIds } from '@/sentence/repo';
 import { isMastered } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
-import { dark, radius, spacing, TAP, type LineColors } from '@/theme/colors';
 import { grow, maxFontScale, tapSlop, textScale } from '@/theme/textScale';
+import { useFontScale } from '@/theme/useTextScale';
+import { dark, radius, spacing, TAP, type LineColors } from '@/theme/colors';
 
 const UNIT_H = 44;
 const STATION_H = 58;
@@ -126,10 +127,10 @@ export default function GrammarMap() {
   const level: JlptLevel = chosen ?? ((LEVELS as readonly string[]).includes(params.level ?? '') ? (params.level as JlptLevel) : (nextGlobal?.level ?? 'N5'));
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState('');
+  const fontScale = useFontScale();
+  const heights = useMemo(() => mapRowHeights(fontScale), [fontScale]);
   const line = lines[level];
   const dots = colors === dark ? colors.textFaint : colors.borderStrong;
-  const { fontScale } = useWindowDimensions();
-  const heights = useMemo(() => mapRowHeights(fontScale), [fontScale]);
 
   const { rows, current, startIndex, layout } = useMemo(() => {
     const units = unitsFor(level);

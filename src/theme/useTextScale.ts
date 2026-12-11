@@ -5,3 +5,8 @@ import { textScale } from './textScale';
 export function useTextScale(fontSize: number, cap?: number): number {
   return textScale(useWindowDimensions().fontScale, fontSize, cap);
 }
+
+/** The phone's text size setting as a multiplier (1 is the default size). */
+export function useFontScale(): number {
+  return useWindowDimensions().fontScale;
+}

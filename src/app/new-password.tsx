@@ -5,8 +5,8 @@ import { useAuth } from '@/auth/AuthProvider';
 import { MIN_PASSWORD } from '@/auth/validation';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
-import { radius, spacing, TAP } from '@/theme/colors';
 import { maxFontScale } from '@/theme/textScale';
+import { radius, spacing, TAP } from '@/theme/colors';
 
 /** Reached from a password-reset email link, after the link has signed the user in. */
 export default function NewPassword() {

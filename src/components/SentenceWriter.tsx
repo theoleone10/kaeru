@@ -16,8 +16,8 @@ import { pointConfig } from '@/sentence/precheck';
 import { saveAttempt, type AttemptSource } from '@/sentence/repo';
 import { playSound } from '@/sound/sounds';
 import { useApp } from '@/state/AppProvider';
-import { FONTS, radius, spacing } from '@/theme/colors';
 import { maxFontScale } from '@/theme/textScale';
+import { FONTS, radius, spacing } from '@/theme/colors';
 
 /** Shorten a point's meaning to its core gloss for the one-line prompt. */
 function shortMeaning(meaning: string): string {

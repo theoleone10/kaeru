@@ -6,8 +6,8 @@ import { MIN_PASSWORD, validEmail } from '@/auth/validation';
 import { LegalNote } from '@/components/SignInOptions';
 import { Button, fontStyle, T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
-import { radius, spacing, TAP } from '@/theme/colors';
 import { maxFontScale } from '@/theme/textScale';
+import { radius, spacing, TAP } from '@/theme/colors';
 
 /** Email + password sign-in and sign-up. */
 export default function EmailAuth() {
