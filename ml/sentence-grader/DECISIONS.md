@@ -175,3 +175,12 @@ Theo asked to fix the two points the first pass left weak. Still data only: no m
 - **C3 fill kept**: the first pass kept as correct only the always-kept rows (Kaeru, C6, parents of kept corruptions), and those already filled the correct quota, so nearly all of the 5,120 C3 correct sentences (written for the 111 points with few positives) were downsampled away. They are now always kept: 5,119 of 5,120 in the dataset, plus 30 C3 rows the reviewed grades relabel as correct.
 - **Mix**: 129,983 rows, correct 48.6% (63,202), wrong 66,781 (junk 6,534). 56,497 wrong rows paired, every parent in the same split. Under 8 characters 35% correct. Train 116,980 / val 13,003; under 12 characters correct 43.4% in train, 44.7% in val.
 - **Next**: unchanged. Train r5 and gate on validation and E1; if wrong recall falls, lower `min_bucket_correct_share` or the C3/C6 share first.
+
+## 2026-12-11 — Train and ship r5-130m
+
+- Trained on the **first-pass** r5 data (118,138 rows), rebuilt on the laptop: the rebuild gave a byte-identical dataset report. The second pass above (n2-ge fill, n5-conjunctions pairs, C3 fill; 129,983 rows) landed while r5 was training and is not in this model; it goes into r6. 130m, 4 epochs, seed 1, batch 16 × grad-accum 2 (about 11 min/epoch; batch 32 fits in 4.9 GB, use it next time). Best epoch balanced accuracy 97.6% on the new validation set.
+- Calibration: temperature 2.146; accept = reject per level (no unsure band), N1 threshold 0.18 and N2 0.34.
+- New validation set (same rows for both, PyTorch): r5 correct accepted 98.25%, wrong caught 96.72%, junk rejected 97.73%, release gate PASS. r4 on the same rows: 96.65% / 96.15%, gate FAIL (N2 wrong caught 88.3%).
+- E1 learner set: r5 correct accepted 93.90% (gate PASS), wrong caught 84.72%; r4 85.27% / 83.77%. By level, r5 vs r4 correct accepted: N5 96.9 vs 75.4, N4 94.2 vs 79.3, N3 95.6 vs 88.0, N2 89.5 vs 94.1, N1 92.3 vs 94.9. Up to 10 characters 97.0 vs 81.8; 21+ characters 86.9 vs 93.3.
+- Ship r5 (owner's decision). The cost: correct long N2/N1 sentences are rejected more often than with r4, and N2 is below 92% on E1 though the overall gate passes. E1 and C6 are both Claude-written, so E1 may flatter r5 somewhat.
+- Next (r6): more long N2/N1 C6 sentences, an E1 gate per level instead of only overall, batch 32.
