@@ -112,7 +112,7 @@ export default function GoalForm() {
                       hitSlop={2}
                       style={[styles.day, on ? { backgroundColor: colors.accent, borderColor: colors.accent } : { borderColor: colors.border }]}
                     >
-                      <T variant="small" color={on ? '#FFFFFF' : colors.textMuted} style={{ fontSize: 14, fontWeight: '800' }}>
+                      <T variant="small" color={on ? '#FFFFFF' : colors.textMuted} style={{ fontSize: 14, fontWeight: '800' }} maxScale={1.3}>
                         {LETTERS[d]}
                       </T>
                     </Pressable>

@@ -4,6 +4,8 @@ import { clusters, parseFurigana, splitCloze, takeLeadingPunctuation, type RubyT
 import type { Example } from '../content/types';
 import { useApp } from '../state/AppProvider';
 import { FONTS } from '../theme/colors';
+import { maxFontScale } from '../theme/textScale';
+import { useTextScale } from '../theme/useTextScale';
 
 interface Sizing {
   size: number;
@@ -11,14 +13,18 @@ interface Sizing {
 
 function RubyUnits({ tokens, showFurigana, size, color, mutedColor }: { tokens: RubyToken[]; showFurigana: boolean; size: number; color: string; mutedColor: string }) {
   const rubySize = Math.round(size * 0.5);
+  // Furigana grows exactly as much as the text under it, so the two stay lined up.
+  const max = maxFontScale(size);
   const unit = (u: RubyToken, key: number) => (
     <View key={key} style={styles.unit}>
       {showFurigana && (
-        <Text style={{ fontSize: rubySize, lineHeight: rubySize + 3, color: mutedColor, fontFamily: FONTS.jpBold }} numberOfLines={1}>
+        <Text style={{ fontSize: rubySize, lineHeight: rubySize + 3, color: mutedColor, fontFamily: FONTS.jpBold }} numberOfLines={1} maxFontSizeMultiplier={max}>
           {u.reading ?? ' '}
         </Text>
       )}
-      <Text style={{ fontSize: size, lineHeight: size * 1.35, color, fontFamily: FONTS.jpBold }}>{u.text}</Text>
+      <Text style={{ fontSize: size, lineHeight: size * 1.35, color, fontFamily: FONTS.jpBold }} maxFontSizeMultiplier={max}>
+        {u.text}
+      </Text>
     </View>
   );
   return (
@@ -42,7 +48,7 @@ export const FuriganaText = memo(function FuriganaText({ markup, size = 22, show
   const show = showFurigana ?? settings.furigana;
   if (!show) {
     return (
-      <Text style={{ fontSize: size, lineHeight: size * 1.45, color: colors.text, fontFamily: FONTS.jpBold }}>
+      <Text style={{ fontSize: size, lineHeight: size * 1.45, color: colors.text, fontFamily: FONTS.jpBold }} maxFontSizeMultiplier={maxFontScale(size)}>
         {parseFurigana(markup)
           .map((t) => t.text)
           .join('')}
@@ -70,7 +76,7 @@ export const ExampleSentence = memo(function ExampleSentence({ example, size = 2
   if (!show) {
     const text = (list: RubyToken[]) => list.map((t) => t.text).join('');
     return (
-      <Text style={{ fontSize: size, lineHeight: size * 1.5, color: colors.text, fontFamily: FONTS.jpBold }}>
+      <Text style={{ fontSize: size, lineHeight: size * 1.5, color: colors.text, fontFamily: FONTS.jpBold }} maxFontSizeMultiplier={maxFontScale(size)}>
         {text(split.before)}
         <Text style={{ color: colors.accentInk, textDecorationLine: 'underline', textDecorationColor: underline }}>{text(split.blank)}</Text>
         {text(split.after)}
@@ -101,25 +107,33 @@ export type BlankState = 'empty' | 'correct' | 'wrong' | 'revealed';
  */
 export function ClozeSentence({ example, state, size = 24, typed }: { example: Example; state: BlankState; size?: number; typed?: string }) {
   const { colors, settings } = useApp();
+  // The blank is drawn in points, so it grows with the text around it.
+  const k = useTextScale(size);
   const split = splitCloze(parseFurigana(example.furigana), example.cloze_target, example.cloze_occurrence ?? 1);
   if (!split) return <FuriganaText markup={example.furigana} size={size} />;
 
   const show = settings.furigana;
   const common = { showFurigana: show, size, mutedColor: colors.textMuted };
+  const max = maxFontScale(size);
   let blank: ReactNode;
   if (state === 'empty') {
-    const width = Math.max(2, [...example.cloze_target].length) * size * 0.9;
+    const width = Math.max(2, [...example.cloze_target].length) * size * 0.9 * k;
+    const height = size * 1.35 * k;
     blank = (
       <View style={styles.unit}>
-        {show && <Text style={{ fontSize: size * 0.5, lineHeight: size * 0.5 + 3 }}> </Text>}
+        {show && (
+          <Text style={{ fontSize: size * 0.5, lineHeight: size * 0.5 + 3 }} maxFontSizeMultiplier={max}>
+            {' '}
+          </Text>
+        )}
         {typed ? (
-          <View style={[styles.blank, { minWidth: width, height: size * 1.35, borderBottomColor: colors.accentInk, paddingHorizontal: 2, alignItems: 'center' }]}>
-            <Text style={{ fontSize: size, lineHeight: size * 1.35, color: colors.accentInk, fontFamily: FONTS.jpBold }} numberOfLines={1}>
+          <View style={[styles.blank, { minWidth: width, height, borderBottomColor: colors.accentInk, paddingHorizontal: 2, alignItems: 'center' }]}>
+            <Text style={{ fontSize: size, lineHeight: size * 1.35, color: colors.accentInk, fontFamily: FONTS.jpBold }} numberOfLines={1} maxFontSizeMultiplier={max}>
               {typed}
             </Text>
           </View>
         ) : (
-          <View style={[styles.blank, { width, height: size * 1.35, borderBottomColor: colors.accentInk }]} />
+          <View style={[styles.blank, { width, height, borderBottomColor: colors.accentInk }]} />
         )}
       </View>
     );

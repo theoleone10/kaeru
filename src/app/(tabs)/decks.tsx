@@ -177,7 +177,7 @@ export default function Decks() {
             ].map((t, i) => (
               <View key={i} style={styles.howRow}>
                 <View style={[styles.howNum, { backgroundColor: colors.accentSoft }]}>
-                  <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false}>
+                  <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>
                     {i + 1}
                   </T>
                 </View>

@@ -44,7 +44,7 @@ function Steps({ steps }: { steps: string[] }) {
   return steps.map((s, i) => (
     <View key={i} style={styles.step}>
       <View style={[styles.num, { backgroundColor: colors.accentSoft }]}>
-        <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false}>
+        <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>
           {i + 1}
         </T>
       </View>

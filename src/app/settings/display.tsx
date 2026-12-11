@@ -46,6 +46,6 @@ export default function DisplaySettings() {
 
 const styles = StyleSheet.create({
   segmented: { flexDirection: 'row', borderRadius: 12, padding: 3 },
-  segment: { minHeight: 36, paddingHorizontal: 14, borderRadius: 9, alignItems: 'center', justifyContent: 'center' },
+  segment: { minHeight: 44, paddingHorizontal: 14, borderRadius: 9, alignItems: 'center', justifyContent: 'center' },
   segmentOn: { shadowColor: '#1B1F33', shadowOpacity: 0.12, shadowRadius: 3, shadowOffset: { width: 0, height: 1 }, elevation: 1 },
 });
