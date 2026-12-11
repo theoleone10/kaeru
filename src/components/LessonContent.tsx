@@ -15,7 +15,7 @@ import { RichText, T } from './ui';
 const EXAMPLES_SHOWN = 3;
 
 /** A quiet small-caps label over a section; sections are told apart by space and rules, not boxes. */
-function Label({ children }: { children: string }) {
+export function Label({ children }: { children: string }) {
   const { colors } = useApp();
   return (
     <T variant="small" color={colors.textMuted} jp={false} style={{ fontWeight: '800', letterSpacing: 0.8, marginBottom: spacing.xs }}>
@@ -188,6 +188,28 @@ function GoodToKnow({ more, nuances, comparisons }: { more: string[]; nuances: s
   );
 }
 
+/** "Show English" for the examples, as a small pill like the furigana switch. */
+function EnglishSwitch({ on, onPress }: { on: boolean; onPress: () => void }) {
+  const { colors } = useApp();
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="switch"
+      accessibilityState={{ checked: on }}
+      accessibilityLabel="Show English"
+      hitSlop={6}
+      style={({ pressed }) => [
+        styles.englishSwitch,
+        { borderColor: on ? colors.accentInk : colors.border, backgroundColor: on ? colors.accentSoft : 'transparent', opacity: pressed ? 0.7 : 1 },
+      ]}
+    >
+      <T variant="small" color={on ? colors.accentInk : colors.textMuted} style={{ fontSize: 13, fontWeight: '700' }} jp={false}>
+        {on ? 'Hide English' : 'Show English'}
+      </T>
+    </Pressable>
+  );
+}
+
 /** The furigana switch as a small pill, for a screen's top bar. */
 export function FuriganaToggle() {
   const { settings, updateSettings, colors } = useApp();
@@ -216,9 +238,25 @@ export function FuriganaToggle() {
  * One flat column: the rule, examples, mistakes, then extra notes folded away.
  * `kicker` picks the small line over the title; `afterHeader` goes between the title and the lesson (the grammar page's progress).
  */
-export function LessonContent({ point, kicker = 'station', afterHeader }: { point: GrammarPoint; kicker?: 'station' | 'new'; afterHeader?: ReactNode }) {
+export function LessonContent({
+  point,
+  kicker = 'station',
+  afterHeader,
+  afterExamples,
+  hideEnglish = false,
+}: {
+  point: GrammarPoint;
+  kicker?: 'station' | 'new';
+  afterHeader?: ReactNode;
+  /** Goes right under the examples (the grammar page's sentence card). */
+  afterExamples?: ReactNode;
+  /** Examples start with their English hidden, shown by tapping a sentence or the Show English switch (the grammar page, to test yourself). */
+  hideEnglish?: boolean;
+}) {
   const { colors, lines } = useApp();
   const [allExamples, setAllExamples] = useState(false);
+  const [allEnglish, setAllEnglish] = useState(false);
+  const [opened, setOpened] = useState<ReadonlySet<string>>(() => new Set());
   const station = stationOf(point.id);
   const line = lines[point.level] ?? lines.N5;
   const label = [
@@ -258,17 +296,61 @@ export function LessonContent({ point, kicker = 'station', afterHeader }: { poin
       </View>
 
       <View>
-        <Label>Examples</Label>
-        {examples.map((ex, i) => (
-          <View key={ex.id} style={[styles.row, { borderBottomColor: colors.border }, i < examples.length - 1 || hidden > 0 ? styles.ruled : null]}>
-            <ExampleSentence example={ex} size={20} />
-            <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
-              {ex.english}
-            </T>
+        {hideEnglish ? (
+          <View style={styles.labelRow}>
+            <Label>Examples</Label>
+            <EnglishSwitch
+              on={allEnglish}
+              onPress={() => {
+                setAllEnglish((a) => !a);
+                setOpened(new Set());
+              }}
+            />
           </View>
-        ))}
+        ) : (
+          <Label>Examples</Label>
+        )}
+        {examples.map((ex, i) => {
+          const rowStyle = [styles.row, { borderBottomColor: colors.border }, i < examples.length - 1 || hidden > 0 ? styles.ruled : null];
+          if (!hideEnglish) {
+            return (
+              <View key={ex.id} style={rowStyle}>
+                <ExampleSentence example={ex} size={20} />
+                <T variant="small" style={{ fontSize: 14, lineHeight: 20 }}>
+                  {ex.english}
+                </T>
+              </View>
+            );
+          }
+          const shown = allEnglish || opened.has(ex.id);
+          return (
+            <Pressable
+              key={ex.id}
+              onPress={() =>
+                setOpened((o) => {
+                  const next = new Set(o);
+                  if (next.has(ex.id)) next.delete(ex.id);
+                  else next.add(ex.id);
+                  return next;
+                })
+              }
+              disabled={allEnglish}
+              accessibilityRole="button"
+              accessibilityState={{ expanded: shown }}
+              accessibilityHint={shown ? undefined : 'Shows the English'}
+              style={({ pressed }) => [...rowStyle, { opacity: pressed ? 0.7 : 1 }]}
+            >
+              <ExampleSentence example={ex} size={20} />
+              <T variant="small" color={shown ? colors.textMuted : colors.textFaint} style={{ fontSize: 14, lineHeight: 20 }} jp={shown ? undefined : false}>
+                {shown ? ex.english : 'Tap to see the English'}
+              </T>
+            </Pressable>
+          );
+        })}
         {hidden > 0 && <TextLink label={allExamples ? 'Show fewer' : `Show ${hidden} more ${hidden === 1 ? 'example' : 'examples'}`} onPress={() => setAllExamples((a) => !a)} />}
       </View>
+
+      {afterExamples}
 
       {point.common_mistakes.length > 0 && (
         <View>
@@ -309,4 +391,6 @@ const styles = StyleSheet.create({
   compare: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, minHeight: 48 },
   related: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.lg },
   furi: { height: 34, paddingHorizontal: 12, borderRadius: 17, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+  labelRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+  englishSwitch: { minHeight: 32, paddingHorizontal: 12, borderRadius: 16, borderWidth: 2, alignItems: 'center', justifyContent: 'center', marginBottom: spacing.xs },
 });

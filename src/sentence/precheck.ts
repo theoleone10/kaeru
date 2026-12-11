@@ -117,6 +117,33 @@ function isKeyboardMash(text: string, remainder: string): boolean {
   return false;
 }
 
+/**
+ * Where the point's grammar sits in a sentence, as [start, end) in UTF-16 units, to highlight it.
+ * The earliest match wins, narrowed to its innermost match like stripMatches. Null if none.
+ */
+export function targetSpan(id: string, text: string): [number, number] | null {
+  let best: [number, number] | null = null;
+  for (const re of stripPatterns(id)) {
+    re.lastIndex = 0;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(text)) !== null && m[0].length === 0) re.lastIndex++;
+    if (!m) continue;
+    let start = m.index;
+    let end = start + m[0].length;
+    while (start + 1 < end) {
+      re.lastIndex = start + 1;
+      const inner = re.exec(text);
+      if (inner && inner[0].length > 0 && inner.index + inner[0].length <= end) {
+        start = inner.index;
+        end = inner.index + inner[0].length;
+      } else break;
+    }
+    re.lastIndex = 0;
+    if (!best || start < best[0]) best = [start, end];
+  }
+  return best;
+}
+
 export function usesTarget(id: string, text: string): boolean {
   return patterns(id).some((re) => re.test(text));
 }
