@@ -1,6 +1,7 @@
 /**
- * The faint city behind the Line: a street grid, a few main roads, a river and parks, like the
- * streets under a real subway map. The parks change with the season (cherry trees in spring,
+ * The faint city behind the Line: neighbourhoods of streets, main roads between them, a river and
+ * parks, like the streets under a real subway map. Each neighbourhood has its own block size and
+ * angle, so the city changes all the way down. The parks change with the season (cherry trees in spring,
  * green trees in summer, maples in autumn, snowy pines in winter), and a little snow, petals or
  * leaves drift over the map.
  *
@@ -45,10 +46,9 @@ export function seasonOf(date: Date): Season {
   return 'winter';
 }
 
-const BLOCK = 44; // gap between small streets
-const TILT = (-12 * Math.PI) / 180; // the street grid is turned a little, like a real city
+const BLOCK = 44; // usual gap between small streets; each neighbourhood has its own
+const DISTRICT = 520; // about how tall a neighbourhood is
 const RIVER_STEP = 280; // the river swings from side to side every this many points
-const ROAD_STEP = 620; // a main road crosses the map about this often
 const PARK_STEP = 190; // about one park per this much map
 const CLEAR = 16; // parks keep this far from a stop and its name, so trees never sit under either
 
@@ -62,28 +62,47 @@ export function cityBackdrop(width: number, height: number, seed: string, season
   const rand = random(`city:${seed}`);
   const between = (lo: number, hi: number) => lo + (hi - lo) * rand();
 
-  // Small streets: a grid turned by TILT, clipped to a box a little bigger than the map.
-  const cx = width / 2;
-  const cy = height / 2;
-  const cos = Math.cos(TILT);
-  const sin = Math.sin(TILT);
-  const turn = (x: number, y: number) => ({ x: cx + (x - cx) * cos - (y - cy) * sin, y: cy + (x - cx) * sin + (y - cy) * cos });
-  const reach = Math.hypot(width, height) / 2 + BLOCK;
-  let streets = '';
-  for (let o = -reach; o <= reach; o += BLOCK) {
-    const a = turn(cx + o, cy - reach);
-    const b = turn(cx + o, cy + reach);
-    const c = turn(cx - reach, cy + o);
-    const d = turn(cx + reach, cy + o);
-    streets += `M${r1(a.x)} ${r1(a.y)}L${r1(b.x)} ${r1(b.y)}M${r1(c.x)} ${r1(c.y)}L${r1(d.x)} ${r1(d.y)}`;
+  // Neighbourhoods: the map is cut into stretches by main roads that slant across it, and each
+  // stretch has its own streets, with their own block size, shape and angle, and its own avenue.
+  const edges: { l: number; r: number }[] = [{ l: -40, r: -40 }];
+  while (edges[edges.length - 1].l < height + 40 || edges[edges.length - 1].r < height + 40) {
+    const last = edges[edges.length - 1];
+    const mid = (last.l + last.r) / 2 + between(DISTRICT * 0.75, DISTRICT * 1.35);
+    const tilt = between(-0.35, 0.35) * width;
+    edges.push({ l: Math.max(last.l + DISTRICT / 2, mid - tilt / 2), r: Math.max(last.r + DISTRICT / 2, mid + tilt / 2) });
   }
-
-  // Main roads: one long road down the map, and roads slanting across every so often.
-  const top = between(0.4, 0.6) * width;
-  let roads = `M${r1(top)} -20L${r1(top + between(-0.3, 0.3) * width)} ${r1(height + 20)}`;
-  for (let y = between(120, ROAD_STEP); y < height; y += between(ROAD_STEP * 0.7, ROAD_STEP * 1.3)) {
-    const rise = between(-0.6, 0.6) * width;
-    roads += `M-20 ${r1(y)}L${r1(width + 20)} ${r1(y + rise)}`;
+  let streets = '';
+  let roads = '';
+  for (let i = 0; i + 1 < edges.length; i++) {
+    const top = edges[i];
+    const bottom = edges[i + 1];
+    const area: MapPoint[] = [
+      { x: -20, y: top.l },
+      { x: width + 20, y: top.r },
+      { x: width + 20, y: bottom.r },
+      { x: -20, y: bottom.l },
+    ];
+    const angle = (between(-30, 30) * Math.PI) / 180;
+    const along = between(BLOCK * 0.7, BLOCK * 1.35);
+    const across = along * (rand() < 0.4 ? between(1.4, 1.9) : 1); // some have long blocks
+    const dir = { x: Math.cos(angle), y: Math.sin(angle) };
+    const normal = { x: -dir.y, y: dir.x };
+    const centre = { x: width / 2, y: (top.l + top.r + bottom.l + bottom.r) / 4 };
+    const reach = Math.hypot(width, bottom.l - top.l + Math.abs(bottom.r - top.r)) + BLOCK * 2;
+    const grid = (d: MapPoint, n: MapPoint, step: number) => {
+      for (let o = -reach; o <= reach; o += step) {
+        const seg = clip({ x: centre.x + n.x * o, y: centre.y + n.y * o }, d, area);
+        if (seg) streets += `M${r1(seg[0].x)} ${r1(seg[0].y)}L${r1(seg[1].x)} ${r1(seg[1].y)}`;
+      }
+    };
+    grid(dir, normal, across);
+    grid(normal, dir, along);
+    // An avenue through the neighbourhood, along its streets.
+    const off = between(-0.25, 0.25) * width;
+    const avenue = rand() < 0.5 ? clip({ x: centre.x + normal.x * off, y: centre.y + normal.y * off }, dir, area) : clip({ x: centre.x + dir.x * off, y: centre.y + dir.y * off }, normal, area);
+    if (avenue) roads += `M${r1(avenue[0].x)} ${r1(avenue[0].y)}L${r1(avenue[1].x)} ${r1(avenue[1].y)}`;
+    // The main road between this neighbourhood and the next.
+    if (i + 2 < edges.length) roads += `M-20 ${r1(bottom.l)}L${r1(width + 20)} ${r1(bottom.r)}`;
   }
 
   // The river swings from one side to the other all the way down.
@@ -155,6 +174,39 @@ export function cityBackdrop(width: number, height: number, seed: string, season
   }
 
   return { streets, roads, river, parks, crowns, trunks, drift };
+}
+
+/** The part of the line through `p` going `d` that lies inside a convex polygon, or null. */
+function clip(p: MapPoint, d: MapPoint, poly: readonly MapPoint[]): [MapPoint, MapPoint] | null {
+  let lo = -Infinity;
+  let hi = Infinity;
+  // Which way is inside: the polygon's points are in order, so every edge turns the same way.
+  const area = poly.reduce((sum, a, i) => {
+    const b = poly[(i + 1) % poly.length];
+    return sum + (a.x * b.y - b.x * a.y);
+  }, 0);
+  const sign = area > 0 ? 1 : -1;
+  for (let i = 0; i < poly.length; i++) {
+    const a = poly[i];
+    const b = poly[(i + 1) % poly.length];
+    // The inward normal of edge a→b.
+    const n = { x: -(b.y - a.y) * sign, y: (b.x - a.x) * sign };
+    const num = n.x * (p.x - a.x) + n.y * (p.y - a.y);
+    const den = n.x * d.x + n.y * d.y;
+    if (Math.abs(den) < 1e-9) {
+      if (num < 0) return null;
+      continue;
+    }
+    const t = -num / den;
+    if (den > 0) lo = Math.max(lo, t);
+    else hi = Math.min(hi, t);
+    if (lo > hi) return null;
+  }
+  if (!Number.isFinite(lo) || !Number.isFinite(hi) || hi - lo < 1) return null;
+  return [
+    { x: p.x + d.x * lo, y: p.y + d.y * lo },
+    { x: p.x + d.x * hi, y: p.y + d.y * hi },
+  ];
 }
 
 function circle(x: number, y: number, r: number) {
