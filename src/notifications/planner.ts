@@ -1,4 +1,6 @@
-import { dayKey, previousDay, startOfLocalDay } from '../stats/dates';
+import { todaysReviews } from '../srs/queue';
+import type { StoredCard } from '../srs/scheduler';
+import { dayKey, previousDay, startOfLocalDay, startOfNextLocalDay } from '../stats/dates';
 import { computeStreak } from '../stats/streak';
 import { formatDuration } from '../time/model';
 import {
@@ -18,6 +20,17 @@ const MINUTE = 60 * 1000;
 const HOUR = 60 * MINUTE;
 const DAY = 24 * HOUR;
 
+/**
+ * When each active grammar card comes up for review, by the same rules as Today's queue
+ * (todaysReviews): a card in today's set is due at its own time; one held back by the daily
+ * maximum, or learned today, waits for the next local midnight.
+ */
+export function grammarDueTimes(cards: readonly StoredCard[], now: number, maxPerDay: number): number[] {
+  const dayEnd = startOfNextLocalDay(now);
+  const today = new Set(todaysReviews(cards, now, { maxPerDay, rng: () => 0 }).queue.map((c) => c.grammar_id));
+  return cards.filter((c) => !c.suspended).map((c) => (today.has(c.grammar_id) ? c.due : Math.max(c.due, dayEnd)));
+}
+
 export type NotifyKind = 'reviews' | 'streak' | 'plan' | 'wins';
 
 export interface NotifySettings {
@@ -35,7 +48,7 @@ export interface NotifySettings {
 export interface NotifyInput {
   now: number;
   settings: NotifySettings;
-  /** Due times of active grammar cards. */
+  /** Due times of active grammar cards, within the daily review maximum (grammarDueTimes). */
   grammarDue: readonly number[];
   /** Due times of flashcards already in review (new cards aren't "due"). */
   cardDue: readonly number[];

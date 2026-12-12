@@ -22,6 +22,7 @@ export function Celebration({
   mood = 'cheer',
   confetti = false,
   sound = 'complete',
+  hero,
   children,
 }: {
   title: string;
@@ -31,6 +32,8 @@ export function Celebration({
   confetti?: boolean;
   /** Jingle played with the confetti. */
   sound?: SoundName;
+  /** Shown in place of the frog, e.g. the stamps a lesson earned. */
+  hero?: ReactNode;
   children?: ReactNode;
 }) {
   const side = useSidePadding(READABLE_WIDTH, spacing.xl);
@@ -42,7 +45,7 @@ export function Celebration({
   return (
     <View style={{ flex: 1, paddingVertical: spacing.xl, paddingHorizontal: side, gap: 26, justifyContent: 'center' }}>
       <View style={{ alignItems: 'center', gap: 14 }}>
-        <Mascot size={124} mood={mood} bounce />
+        {hero ?? <Mascot size={124} mood={mood} bounce />}
         <T variant="title" style={{ textAlign: 'center' }}>
           {title}
         </T>

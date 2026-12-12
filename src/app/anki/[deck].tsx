@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { deleteNote } from '@/anki/notes';
 import { cardContent, renderCard } from '@/anki/render';
 import {
+  ALL_DECKS,
   answerCard,
   buildStudyQueue,
   getStudyCard,
@@ -15,6 +16,7 @@ import {
   nextDue,
   replacementCards,
   setCardSuspended,
+  topDeckPaths,
   undoAnswer,
   type StudyCard,
 } from '@/anki/repo';
@@ -74,6 +76,9 @@ async function takeNext(db: SQLiteDatabase, s: Session, now: number): Promise<{ 
 /** Event handlers read the time through this (keeps Date.now() out of render for the compiler lint). */
 const clock = () => Date.now();
 
+/** The decks a session covers: one deck (and its subdecks), or every top-level deck for Go on Cards. */
+const sessionDecks = async (db: SQLiteDatabase, path: string) => (path === ALL_DECKS ? topDeckPaths(db) : [path]);
+
 function stateKey(s: number | undefined): 'new' | 'learn' | 'review' {
   return s === State.New ? 'new' : s === State.Review ? 'review' : 'learn';
 }
@@ -92,7 +97,13 @@ export default function AnkiStudy() {
   const [finished, setFinished] = useState<{ next: number | null; newLeft: number } | null>(null);
   /** Bumped to start a new session, e.g. after "Learn more today" lets more new cards in. */
   const [round, setRound] = useState(0);
-  const finish = async (now: number) => setFinished({ next: await nextDue(db, path, now), newLeft: await newCardsLeft(db, path) });
+  const allDecks = path === ALL_DECKS;
+  const finish = async (now: number) => {
+    const decks = await sessionDecks(db, path);
+    const next = (await Promise.all(decks.map((d) => nextDue(db, d, now)))).filter((t): t is number => t != null);
+    const newLeft = (await Promise.all(decks.map((d) => newCardsLeft(db, d)))).reduce((a, b) => a + b, 0);
+    setFinished({ next: next.length ? Math.min(...next) : null, newLeft });
+  };
 
   const show = async (s: Session) => {
     const now = clock();
@@ -111,7 +122,9 @@ export default function AnkiStudy() {
     let alive = true;
     (async () => {
       const now = clock();
-      const ids = await buildStudyQueue(db, path, now, { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay });
+      const limits = { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay };
+      // Every deck: each one's queue in turn, within its own limits.
+      const ids = (await Promise.all((await sessionDecks(db, path)).map((d) => buildStudyQueue(db, d, now, limits)))).flat();
       const rows = ids.length ? await db.getAllAsync<{ id: number; state: number }>(`SELECT id, state FROM anki_cards WHERE id IN (${ids.join(',')})`) : [];
       const initial: Session = { queue: ids, learning: [], states: Object.fromEntries(rows.map((r) => [r.id, r.state])), history: [] };
       const { session: next, card } = await takeNext(db, initial, now);
@@ -194,20 +207,27 @@ export default function AnkiStudy() {
     setShowing({ ...showing, side: 'answer', previews: { at, byRating: previewGrades(showing.card.card, at, schedulerFor(settings.ankiRetention / 100)) } });
   };
 
+  /** Set while an answer is being saved, so a quick second tap doesn't answer the card twice. */
+  const grading = useRef(false);
   const grade = async (rating: 1 | 2 | 3 | 4) => {
-    if (!showing?.previews || !session) return;
-    const now = clock();
-    const after = showing.previews.byRating[rating];
-    playSound(rating === 1 ? 'wrong' : 'tap');
-    const logId = await answerCard(db, showing.card.card, after, rating, now, Math.min(now - showing.shownAt, 60_000));
-    const id = showing.card.card.id;
-    const inLearning = after.state === State.Learning || after.state === State.Relearning;
-    await show({
-      ...session,
-      learning: inLearning ? [...session.learning, { id, due: after.due }] : session.learning,
-      states: { ...session.states, [id]: after.state },
-      history: [...session.history, { logId, cardId: id }],
-    });
+    if (!showing?.previews || !session || grading.current) return;
+    grading.current = true;
+    try {
+      const now = clock();
+      const after = showing.previews.byRating[rating];
+      playSound(rating === 1 ? 'wrong' : 'tap');
+      const logId = await answerCard(db, showing.card.card, after, rating, now, Math.min(now - showing.shownAt, 60_000));
+      const id = showing.card.card.id;
+      const inLearning = after.state === State.Learning || after.state === State.Relearning;
+      await show({
+        ...session,
+        learning: inLearning ? [...session.learning, { id, due: after.due }] : session.learning,
+        states: { ...session.states, [id]: after.state },
+        history: [...session.history, { logId, cardId: id }],
+      });
+    } finally {
+      grading.current = false;
+    }
   };
 
   const undo = async () => {
@@ -215,7 +235,11 @@ export default function AnkiStudy() {
     const last = session.history[session.history.length - 1];
     if (!last) return;
     const cardId = await undoAnswer(db, last.logId);
-    if (cardId == null) return;
+    // Its note was deleted since: nothing to undo, so drop the entry (the next Undo goes further back).
+    if (cardId == null) {
+      setSession({ ...session, history: session.history.slice(0, -1) });
+      return;
+    }
     const card = await getStudyCard(db, cardId);
     if (!card) return;
     setSession({
@@ -257,7 +281,8 @@ export default function AnkiStudy() {
           const { id, state } = showing.card.card;
           await setCardSuspended(db, id, true);
           // A suspended new card (or review) frees a slot in today's limit: the next card in line takes its place now.
-          const extra = await replacementCards(db, path, clock(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }, state, (c) => c === id || c in session.states);
+          // In an every-deck session the replacement comes from the card's own top-level deck.
+          const extra = await replacementCards(db, allDecks ? showing.card.deck.split('::')[0] : path, clock(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }, state, (c) => c === id || c in session.states);
           await show({
             ...session,
             queue: [...extra, ...session.queue],
@@ -278,7 +303,7 @@ export default function AnkiStudy() {
     return c;
   }, [session, showing]);
 
-  const title = path.split('::').pop() ?? 'Deck';
+  const title = allDecks ? 'Cards' : (path.split('::').pop() ?? 'Deck');
   const answered = session?.history.length ?? 0;
 
   if (finished) {
@@ -297,7 +322,7 @@ export default function AnkiStudy() {
           sound="deck"
           stats={answered > 0 ? [{ label: 'Answered', value: String(answered), tone: 'green' }] : []}
         >
-          {finished.newLeft > 0 && (
+          {finished.newLeft > 0 && !allDecks && (
             <>
               <Button label={`Learn ${Math.min(MORE_NEW, finished.newLeft)} more new cards today`} kind="secondary" onPress={() => learnMore(Math.min(MORE_NEW, finished.newLeft))} />
               <T variant="small" style={{ textAlign: 'center' }}>
@@ -324,7 +349,7 @@ export default function AnkiStudy() {
           ),
         }}
       />
-      <View style={styles.counts} accessibilityLabel={`${counts.new} new, ${counts.learn} learning, ${counts.review} to review`}>
+      <View style={styles.counts} accessible accessibilityLabel={`${counts.new} new, ${counts.learn} learning, ${counts.review} to review`}>
         {(['new', 'learn', 'review'] as const).map((k) => (
           <T
             key={k}
@@ -385,7 +410,8 @@ const styles = StyleSheet.create({
   count: { fontSize: 16, lineHeight: 22, fontWeight: '700', fontVariant: ['tabular-nums'], borderBottomWidth: 2, borderBottomColor: 'transparent' },
   bar: { paddingHorizontal: 14, paddingTop: 14, borderTopWidth: 1 },
   grades: { flexDirection: 'row', gap: spacing.sm },
-  grade: { flex: 1, height: 66 + LIP },
+  grade: { flex: 1, minHeight: 66 + LIP, paddingBottom: LIP },
   gradeLip: { top: LIP, borderRadius: radius.md },
-  gradeFace: { height: 66, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', gap: 1 },
+  // Grows with large text (two lines of it); the padding keeps it off the edges.
+  gradeFace: { flexGrow: 1, minHeight: 66, paddingVertical: spacing.xs, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', gap: 1 },
 });

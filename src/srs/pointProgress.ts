@@ -1,3 +1,4 @@
+import { startOfNextLocalDay } from '../stats/dates';
 import { isMastered, State, type StoredCard } from './scheduler';
 
 /** The four stages a grammar point moves through, as shown on its page. */
@@ -11,6 +12,7 @@ export interface PointProgress {
   badge: { label: string; tone: BadgeTone };
   /** The one line that says where the point stands, e.g. "Next review in 3 days". */
   head: string;
+  /** In today's reviews (the same set as the Line's due dots and the review button). */
   dueNow: boolean;
   paused: boolean;
 }
@@ -38,16 +40,21 @@ function stageOf(card: Pick<StoredCard, 'state' | 'scheduled_days'>): number {
   return 1;
 }
 
-/** Everything the grammar page's progress card shows, from the point's card. */
-export function pointProgress(card: StoredCard, now: number): PointProgress {
+/**
+ * Everything the grammar page's progress card shows, from the point's card. `dueToday` says
+ * whether the point is in today's reviews (`todaysReviews`, due before midnight), so the page
+ * agrees with the Line's due dot and its own review button.
+ */
+export function pointProgress(card: StoredCard, now: number, dueToday: boolean): PointProgress {
   const stage = stageOf(card);
   const paused = !!card.suspended;
-  const dueNow = !paused && card.due <= now;
+  const dueNow = !paused && dueToday;
   const base = { stage, dueNow, paused };
 
   if (paused) return { ...base, badge: { label: card.learned_at === 0 ? 'Skipped' : 'Paused', tone: 'neutral' }, head: 'Not in your reviews' };
   if (dueNow) return { ...base, badge: { label: 'Due now', tone: 'blue' }, head: 'Ready to review' };
-  const head = `Next review ${nextReviewIn(card.due, now)}`;
+  // Due before midnight but not in today's set (learned today, or past the daily maximum): it comes tomorrow.
+  const head = card.due < startOfNextLocalDay(now) ? 'Next review tomorrow' : `Next review ${nextReviewIn(card.due, now)}`;
   if (stage === 3) return { ...base, badge: { label: 'Mastered', tone: 'gold' }, head };
   if (stage === 2) return { ...base, badge: { label: 'Review', tone: 'green' }, head };
   return { ...base, badge: { label: STAGES[stage], tone: 'accent' }, head };

@@ -43,7 +43,7 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-  dailyNewGrammar: 2,
+  dailyNewGrammar: 1,
   grammarMaxReviewsPerDay: 100,
   timeGoals: DEFAULT_TIME_GOALS,
   furigana: true,

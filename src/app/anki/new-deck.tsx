@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
 import { Alert, KeyboardAvoidingView, Platform, ScrollView } from 'react-native';
+import { ankiChanged } from '@/anki/changes';
 import { cleanDeckPath, createDeck } from '@/anki/notes';
 import { BottomBar, Input } from '@/components/FormControls';
 import { Button, Section, T } from '@/components/ui';
@@ -19,6 +20,7 @@ export default function NewDeck() {
   const create = async () => {
     try {
       await createDeck(db, name);
+      ankiChanged();
       router.replace({ pathname: '/anki/note', params: { deck: encodeURIComponent(cleanDeckPath(name)) } });
     } catch (e) {
       Alert.alert('Could not create the deck', e instanceof Error ? e.message : String(e));

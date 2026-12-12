@@ -1,6 +1,6 @@
 import { File } from 'expo-file-system';
 import * as Haptics from 'expo-haptics';
-import { router } from 'expo-router';
+import { router, Stack } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
 import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -52,8 +52,8 @@ function TimerRing({ fraction, color, children }: { fraction: number; color: str
   );
 }
 
-/** The timer: pick an activity, one big start / stop button, and the time on the clock. */
-export default function Timer() {
+/** Study time (opened from the clock): pick an activity, one big start / stop button, the time on the clock, and goals. */
+export default function StudyTime() {
   const side = useSidePadding();
   const db = useSQLiteContext();
   const { colors, isDark, settings } = useApp();
@@ -124,15 +124,15 @@ export default function Timer() {
 
   return (
     <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: spacing.lg }]}>
-      <View style={styles.header}>
-        <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
-          Timer
-        </T>
-        <IconButton label="More tracking options" onPress={more}>
-          <Icon name="more" size={22} color={colors.textMuted} filled />
-        </IconButton>
-      </View>
-
+      <Stack.Screen
+        options={{
+          headerRight: () => (
+            <IconButton label="More tracking options" onPress={more}>
+              <Icon name="more" size={22} color={colors.textMuted} filled />
+            </IconButton>
+          ),
+        }}
+      />
       <View style={styles.chips} accessibilityRole="radiogroup">
         {visible.map((a) => {
           const active = a.id === selectedId;
@@ -242,7 +242,6 @@ export default function Timer() {
 
 const styles = StyleSheet.create({
   content: { paddingHorizontal: 20, gap: 22, paddingBottom: spacing.xxl },
-  header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm, justifyContent: 'center' },
   chip: { minHeight: 40, paddingHorizontal: 18, borderRadius: 999, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   addChip: { width: 40, height: 40, borderRadius: 20, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
