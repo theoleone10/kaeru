@@ -94,11 +94,12 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
         hitSlop={4}
         style={({ pressed }) => [styles.go, { backgroundColor: tone.face, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] }]}
       >
-        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={action.detail ? styles.goVerb : styles.goAlone}>
+        {/* Two lines when the words need them ("New / lesson"), so they stay full size; shrinks only past that. */}
+        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7} style={[action.detail ? styles.goVerb : styles.goAlone, styles.goText]}>
           {action.verb}
         </T>
         {action.detail ? (
-          <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goDetail}>
+          <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} style={[styles.goDetail, styles.goText]}>
             {action.detail}
           </T>
         ) : null}
@@ -121,9 +122,11 @@ const styles = StyleSheet.create({
     borderWidth: RING,
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 10,
+    // Leaves about 76pt for the words: room for "lesson" or "Review" at the largest text size.
+    paddingHorizontal: 4,
   },
+  goText: { textAlign: 'center', maxWidth: GO - 8 },
   goVerb: { fontSize: 13, lineHeight: 16, fontWeight: '800', opacity: 0.92 },
-  goAlone: { fontSize: 17, lineHeight: 22, fontWeight: '800' },
-  goDetail: { fontSize: 16, lineHeight: 21, fontWeight: '800', maxWidth: GO - 8 },
+  goAlone: { fontSize: 17, lineHeight: 20, fontWeight: '800' },
+  goDetail: { fontSize: 16, lineHeight: 21, fontWeight: '800' },
 });

@@ -43,6 +43,7 @@ export function T({
   color,
   numberOfLines,
   adjustsFontSizeToFit,
+  minimumFontScale,
   jp,
   maxScale,
 }: {
@@ -52,6 +53,8 @@ export function T({
   color?: string;
   numberOfLines?: number;
   adjustsFontSizeToFit?: boolean;
+  /** With `adjustsFontSizeToFit`: the smallest it may shrink to, as a share of its size (iOS). */
+  minimumFontScale?: number;
   /** Force (or disable) the Japanese font. Default: on when the text contains kana/kanji. */
   jp?: boolean;
   /**
@@ -70,6 +73,7 @@ export function T({
       style={[...merged, fontStyle(flat, useJp)]}
       numberOfLines={numberOfLines}
       adjustsFontSizeToFit={adjustsFontSizeToFit}
+      minimumFontScale={minimumFontScale}
       maxFontSizeMultiplier={maxScale ?? maxFontScale(flat.fontSize)}
     >
       {children}
