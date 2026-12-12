@@ -21,6 +21,7 @@ interface Loaded {
   day: string;
   decks: number;
   cardsDue: number;
+  cardsNewLeft: number;
   cardsReviewedToday: number;
   firstDeck: string | null;
   activity: number[];
@@ -37,6 +38,8 @@ export interface Today {
   grammarDue: number;
   learnedToday: number;
   cardsDue: number;
+  /** New flashcards not seen yet, past today's limits. */
+  cardsNewLeft: number;
   cardsReviewedToday: number;
   grammarReviewedToday: number;
   timeTodayMs: number;
@@ -69,7 +72,7 @@ export function useToday(): Today {
       getActivityTimes(db, t - 400 * DAY),
       getGoalDays(db, t - 400 * DAY),
     ]);
-    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
+    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
     // `cards`, `entries` and `today` are deliberate triggers: progress changes or midnight rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, today]);
@@ -88,7 +91,7 @@ export function useToday(): Today {
   const grammar = todaysReviews(cards, now, { maxPerDay: settings.grammarMaxReviewsPerDay });
   const grammarDue = grammar.queue.length;
   const timeTodayMs = [...totalsByActivity(entries, startOfDay(now), startOfDay(now) + 2 * DAY, now).values()].reduce((a, b) => a + b, 0);
-  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
+  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsNewLeft: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
 
   const plan = dailyPlan({
     newGoal: settings.dailyNewGrammar,
@@ -138,6 +141,7 @@ export function useToday(): Today {
     grammarDue,
     learnedToday,
     cardsDue: l.cardsDue,
+    cardsNewLeft: l.cardsNewLeft,
     cardsReviewedToday: l.cardsReviewedToday,
     grammarReviewedToday: grammar.done,
     timeTodayMs,

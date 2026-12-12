@@ -1,7 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useState } from 'react';
-import { ALL_DECKS } from '../anki/repo';
+import { ALL_DECKS, learnMoreEverywhere } from '../anki/repo';
 import { curriculum, getPoint } from '../content/loader';
 import type { GrammarPoint } from '../content/types';
 import { KANA_LESSONS, type KanaLesson } from '../kana/data';
@@ -9,7 +9,7 @@ import { passedKanaLessons } from '../kana/repo';
 import { lessonsLearnedToday } from '../srs/lessons';
 import { useApp } from '../state/AppProvider';
 import type { Palette } from '../theme/colors';
-import { cardsGo, lineGo, nextCard, type GoAction, type GoKind, type GoState, type NextCard } from './goAction';
+import { cardsGo, EXTRA_CARDS, lineGo, nextCard, type GoAction, type GoKind, type GoState, type NextCard } from './goAction';
 import { useToday, type Today } from './useToday';
 
 /** Each kind of Go has its colour: indigo to learn, green to review, amber for cards, blue for the timer. */
@@ -22,6 +22,7 @@ export function goColor(colors: Palette, kind: GoKind): { face: string; soft: st
     case 'review':
       return { face: colors.correct, soft: colors.correctSoft, ink: colors.correctText };
     case 'cards':
+    case 'extraCards':
     case 'addDeck':
       return { face: CARDS_AMBER, soft: colors.goldSoft, ink: colors.notice };
     case 'time':
@@ -83,6 +84,7 @@ export function useGo(): Go {
     learnToday: !!learnStep && !learnStep.done,
     grammarDue: today.grammarDue,
     cardsDue: today.cardsDue,
+    cardsNewLeft: today.cardsNewLeft,
     decks: today.decks,
   };
 
@@ -103,6 +105,12 @@ export function useGo(): Go {
           break;
         case 'cards':
           router.push({ pathname: '/anki/[deck]', params: { deck: ALL_DECKS } });
+          break;
+        case 'extraCards':
+          // Let 10 more new cards in for today, then study them like any other day's cards.
+          learnMoreEverywhere(db, EXTRA_CARDS, clock(), { newPerDay: settings.ankiNewPerDay, reviewsPerDay: settings.ankiMaxReviewsPerDay })
+            .then(() => router.push({ pathname: '/anki/[deck]', params: { deck: ALL_DECKS } }))
+            .catch((e) => console.warn('Could not add extra cards', e));
           break;
         case 'addDeck':
           router.navigate({ pathname: '/decks', params: { add: String(clock()) } });

@@ -6,6 +6,7 @@ const state = (over: Partial<GoState> = {}): GoState => ({
   learnToday: true,
   grammarDue: 14,
   cardsDue: 42,
+  cardsNewLeft: 30,
   decks: 2,
   ...over,
 });
@@ -23,8 +24,8 @@ describe('Go on the Line', () => {
     expect(lineGo(state({ learnToday: false, grammarDue: 0 }))).toMatchObject({ kind: 'cards', detail: '42' });
   });
 
-  it('offers one more stop when everything is done', () => {
-    expect(lineGo(state({ learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'more', verb: 'One more', detail: null });
+  it('offers a new lesson when everything is done', () => {
+    expect(lineGo(state({ learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'more', verb: 'New lesson', detail: null });
   });
 
   it('opens study time when the whole curriculum is learned and nothing is due', () => {
@@ -53,8 +54,12 @@ describe('Go on Cards', () => {
     expect(cardsGo(state({ decks: 0, cardsDue: 0 })).kind).toBe('addDeck');
   });
 
-  it('falls back to the Line when no cards are due', () => {
-    expect(cardsGo(state({ cardsDue: 0 })).kind).toBe('learn');
+  it('offers 10 extra new cards once every due card is done', () => {
+    expect(cardsGo(state({ cardsDue: 0 }))).toMatchObject({ kind: 'extraCards', verb: '10 extra', detail: null });
+  });
+
+  it('falls back to the Line when no cards are due and no new cards are left', () => {
+    expect(cardsGo(state({ cardsDue: 0, cardsNewLeft: 0 })).kind).toBe('learn');
   });
 });
 

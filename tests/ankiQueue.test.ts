@@ -1,5 +1,5 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
-import { ankiToday, buildStudyQueue, interleave, LEARN_AHEAD_MS, listDecks, setDeckLimits, takeWithinLimits, topDeckPaths, type Limits } from '@/anki/repo';
+import { ankiToday, buildStudyQueue, interleave, LEARN_AHEAD_MS, learnMoreEverywhere, listDecks, setDeckLimits, takeWithinLimits, topDeckPaths, type Limits } from '@/anki/repo';
 import { State } from '@/anki/schedule';
 import { migrate } from '@/db/migrations';
 import { openNodeDb } from './helpers/nodeDb';
@@ -101,5 +101,20 @@ describe('studying every deck (Go on Cards)', () => {
     expect(new Set(all).size).toBe(all.length);
     for (const [i, d] of ['A', 'B', 'C'].entries()) expect(queues[i]).toEqual(await buildStudyQueue(db, d, NOW, limits));
     expect(all.length).toBe((await ankiToday(db, NOW, limits)).due);
+  });
+
+  it('lets exactly 10 extra new cards in across the decks once the day is done, and says how many have no limit left', async () => {
+    const db = await collection(23);
+    await db.runAsync('DELETE FROM anki_deck_limits');
+    const limits = { newPerDay: 2, reviewsPerDay: 1000 };
+    const queues = async () => (await Promise.all((await topDeckPaths(db)).map((d) => buildStudyQueue(db, d, NOW, limits)))).flat();
+    const before = await queues();
+    const today = await ankiToday(db, NOW, limits);
+    const fresh = await db.getFirstAsync<{ n: number }>('SELECT COUNT(*) AS n FROM anki_cards WHERE suspended = 0 AND state = 0');
+    expect(today.newLeft).toBe(fresh?.n);
+    expect(await learnMoreEverywhere(db, 10, NOW, limits)).toBe(10);
+    const after = await queues();
+    expect(after.length).toBe(before.length + 10);
+    expect(new Set(after).size).toBe(after.length);
   });
 });

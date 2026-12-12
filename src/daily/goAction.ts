@@ -4,7 +4,7 @@
  * on Cards it's flashcards. Kept free of React so it can be tested on its own.
  */
 
-export type GoKind = 'kana' | 'learn' | 'review' | 'cards' | 'more' | 'addDeck' | 'time';
+export type GoKind = 'kana' | 'learn' | 'review' | 'cards' | 'more' | 'extraCards' | 'addDeck' | 'time';
 
 export interface GoAction {
   kind: GoKind;
@@ -26,26 +26,35 @@ export interface GoState {
   learnToday: boolean;
   grammarDue: number;
   cardsDue: number;
+  /** New flashcards not seen yet, past today's limits. */
+  cardsNewLeft: number;
   /** Top-level flashcard decks. */
   decks: number;
 }
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
-/** Go on the Line: kana, today's new stop, its reviews, then cards; past that, one more stop or the timer. */
+/** Go on the Line: kana, today's new stop, its reviews, then cards; past that, a new lesson or the timer. */
 export function lineGo(s: GoState): GoAction {
   if (s.kanaNext) return { kind: 'kana', verb: 'Learn', detail: null, label: `Learn ${s.kanaNext.title}` };
   if (s.learnToday && s.nextStop) return { kind: 'learn', verb: 'Learn', detail: null, label: `Learn ${s.nextStop.title}` };
   if (s.grammarDue > 0) return { kind: 'review', verb: 'Review', detail: String(s.grammarDue), label: `Review ${plural(s.grammarDue, 'grammar point')}` };
   if (s.cardsDue > 0) return { kind: 'cards', verb: 'Cards', detail: String(s.cardsDue), label: `Grammar is done, study ${plural(s.cardsDue, 'due card')}` };
-  if (s.nextStop) return { kind: 'more', verb: 'One more', detail: null, label: `One more: ${s.nextStop.title}` };
+  if (s.nextStop) return { kind: 'more', verb: 'New lesson', detail: null, label: `New lesson: ${s.nextStop.title}` };
   return { kind: 'time', verb: 'Study', detail: 'time', label: 'Open study time' };
 }
 
-/** Go on Cards: every due card across the decks; with no decks, add one; with nothing due, whatever the Line would do. */
+/** How many new cards "10 extra" adds once the day's cards are done. */
+export const EXTRA_CARDS = 10;
+
+/**
+ * Go on Cards: every due card across the decks; with no decks, add one; once they're all done,
+ * 10 extra new cards; with no new cards left either, whatever the Line would do.
+ */
 export function cardsGo(s: GoState): GoAction {
   if (s.decks === 0) return { kind: 'addDeck', verb: 'Add', detail: 'deck', label: 'Add a deck' };
   if (s.cardsDue > 0) return { kind: 'cards', verb: 'Study', detail: String(s.cardsDue), label: `Study ${plural(s.cardsDue, 'card')} from every deck` };
+  if (s.cardsNewLeft > 0) return { kind: 'extraCards', verb: `${EXTRA_CARDS} extra`, detail: null, label: `Study ${EXTRA_CARDS} extra new cards` };
   return lineGo(s);
 }
 

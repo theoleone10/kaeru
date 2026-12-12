@@ -54,7 +54,7 @@ export default function Lessons() {
         mood="cheer"
       >
         <NextUp from="learn" />
-        {anyLeft && <Button label="One more" kind="ghost" onPress={() => router.replace({ pathname: '/lessons', params: { extra: '1' } })} />}
+        {anyLeft && <Button label="New lesson" kind="ghost" onPress={() => router.replace({ pathname: '/lessons', params: { extra: '1' } })} />}
       </Celebration>
     </View>
   );
