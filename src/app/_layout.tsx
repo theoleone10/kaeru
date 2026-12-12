@@ -13,6 +13,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from '@/auth/AuthProvider';
 import { GoalCelebration } from '@/components/GoalCelebration';
 import { LoadingScreen } from '@/components/LoadingScreen';
+import { ToastHost } from '@/components/Toast';
 import { migrate } from '@/db/migrations';
 import { AppProvider, useApp } from '@/state/AppProvider';
 import { useMilestoneSounds } from '@/sound/useMilestoneSounds';
@@ -112,6 +113,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
         <Stack.Screen name="legal/terms" options={{ title: 'Terms of Use' }} />
       </Stack>
       {onboarded && <GoalCelebration />}
+      <ToastHost />
     </ThemeProvider>
   );
 }

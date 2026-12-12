@@ -1,12 +1,12 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, Alert, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { ankiChanged } from '@/anki/changes';
-import { addWordNote, cleanDeckPath, deckPaths, decksWithWord, EmptyNoteError } from '@/anki/notes';
+import { addWordNote, cleanDeckPath, deckPaths, decksWithWord } from '@/anki/notes';
 import { BottomBar, Chip, Input } from '@/components/FormControls';
 import { FuriganaText } from '@/components/Furigana';
-import { Icon } from '@/components/Icon';
+import { showToast } from '@/components/Toast';
 import { Button, Section, T } from '@/components/ui';
 import { getKv, setKv } from '@/db/repo';
 import { cardFor, wordAt, type Dictionary, type Match, type Token } from '@/dictionary/dictionary';
@@ -52,7 +52,6 @@ export default function WordSheet() {
   const [editingPick, setEditingPick] = useState<number | null>(null);
   const [already, setAlready] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
-  const [added, setAdded] = useState<{ pick: number; text: string } | null>(null);
 
   useEffect(() => {
     let alive = true;
@@ -97,7 +96,6 @@ export default function WordSheet() {
   const setField = (f: 'word' | 'reading' | 'meaning') => (v: string) => setDraft({ ...card, [f]: v });
   // Nothing found: the fields are all there is, so they're open from the start.
   const editing = editingPick === pickIdx || !pick?.match;
-  const addedText = added && added.pick === pickIdx ? added.text : null;
 
   useEffect(() => {
     let alive = true;
@@ -106,35 +104,33 @@ export default function WordSheet() {
     return () => {
       alive = false;
     };
-  }, [db, word, addedText]);
+  }, [db, word]);
 
   const targetDeck = cleanDeckPath(newDeck ?? deck);
-  const canSave = word.trim() !== '' && meaning.trim() !== '' && targetDeck !== '' && !addedText;
+  const canSave = word.trim() !== '' && meaning.trim() !== '' && targetDeck !== '';
 
+  // Adding closes the sheet; a note at the top of the screen says whether it worked.
   const save = async () => {
+    const name = word.trim();
+    const where = targetDeck.replaceAll('::', ' › ');
     setBusy(true);
     try {
       await addWordNote(db, targetDeck, { word, reading, meaning, exampleHtml: exampleHtml(markup, span.start, span.end) });
       await setKv(db, 'meta', 'anki_add_deck', targetDeck);
       ankiChanged();
-      if (newDeck !== null) {
-        setDecks(await deckPaths(db));
-        setDeck(targetDeck);
-        setNewDeck(null);
-      }
-      setAdded({ pick: pickIdx, text: `Added ${word.trim()} to ${targetDeck.replaceAll('::', ' › ')}` });
+      showToast({ tone: 'good', text: `Added ${name} to ${where}` });
     } catch (e) {
-      Alert.alert(e instanceof EmptyNoteError ? 'Nothing to study' : 'Could not save', e instanceof Error ? e.message : String(e));
-    } finally {
-      setBusy(false);
+      showToast({ tone: 'bad', text: `Couldn’t add ${name} to ${where}${e instanceof Error && e.message ? `: ${e.message}` : ''}` });
     }
+    setBusy(false);
+    router.back();
   };
 
   const loading = !dict && !failed;
   const senses = pick?.match?.entry.senses ?? [];
   const inflected = pick?.match && span.text !== pick.match.key ? span.text : null;
   const reasons = pick?.match?.reasons ?? [];
-  const otherDecks = word ? already.filter((d) => !addedText || d !== targetDeck) : [];
+  const otherDecks = word ? already : [];
 
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: colors.background }} behavior={Platform.OS === 'ios' ? 'padding' : undefined} keyboardVerticalOffset={100}>
@@ -228,23 +224,11 @@ export default function WordSheet() {
               {otherDecks.length > 0 && <T variant="small">Already in {otherDecks.map((d) => d.replaceAll('::', ' › ')).join(', ')}</T>}
             </Section>
 
-            {addedText && (
-              <View style={styles.added}>
-                <Icon name="check" size={20} color={colors.correct} strokeWidth={2.6} />
-                <T variant="small" color={colors.correctText} style={{ fontWeight: '700', flex: 1 }}>
-                  {addedText}
-                </T>
-              </View>
-            )}
           </>
         )}
       </ScrollView>
       <BottomBar>
-        {addedText ? (
-          <Button label="Done" onPress={() => router.back()} />
-        ) : (
-          <Button label={targetDeck ? `Add to ${targetDeck.replaceAll('::', ' › ')}` : 'Add card'} onPress={save} loading={busy} disabled={!canSave || loading} />
-        )}
+        <Button label={targetDeck ? `Add to ${targetDeck.replaceAll('::', ' › ')}` : 'Add card'} onPress={save} loading={busy} disabled={!canSave || loading} />
       </BottomBar>
     </KeyboardAvoidingView>
   );
@@ -256,5 +240,4 @@ const styles = StyleSheet.create({
   section: { gap: 10 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   multiline: { paddingTop: 11, paddingBottom: 11, textAlignVertical: 'top' },
-  added: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
 });

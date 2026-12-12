@@ -1,5 +1,5 @@
 import * as Haptics from 'expo-haptics';
-import type { ReactNode } from 'react';
+import { createContext, useContext, type ReactNode } from 'react';
 import { Text } from 'react-native';
 import { isJapaneseChar } from '../dictionary/dictionary';
 
@@ -17,6 +17,14 @@ export function openWord(markup: string, index: number): void {
   // The router loads on first use, so plain text components (ui.tsx) don't pull it in.
   void import('expo-router').then(({ router }) => router.push({ pathname: '/word', params: { s: markup, at: String(index) } }));
 }
+
+/**
+ * Inside a lesson, a plain tap on a word opens the sheet too (the word is what you'd tap there);
+ * elsewhere a tap keeps doing what the text sits in, and a hold opens the sheet.
+ */
+const WordTap = createContext(false);
+export const WordTapProvider = WordTap.Provider;
+export const useWordTap = () => useContext(WordTap);
 
 /** Lets a short tap still reach whatever the text sits in (a row that shows the English, say). */
 export interface WordPressOptions {
@@ -37,14 +45,19 @@ export function holdableSpans(text: string, markup: string, base = 0, opts: Word
       if (run) out.push(run);
       run = '';
       const at = i;
-      out.push(
-        <Text key={at} onLongPress={() => openWord(markup, at)} onPress={opts.onPress}>
-          {ch}
-        </Text>,
-      );
+      out.push(<WordChar key={at} ch={ch} markup={markup} at={at} onPress={opts.onPress} />);
     }
     i += ch.length;
   }
   if (run) out.push(run);
   return out;
+}
+
+function WordChar({ ch, markup, at, onPress }: { ch: string; markup: string; at: number; onPress?: () => void }) {
+  const tap = useWordTap();
+  return (
+    <Text onLongPress={() => openWord(markup, at)} onPress={tap ? () => openWord(markup, at) : onPress}>
+      {ch}
+    </Text>
+  );
 }

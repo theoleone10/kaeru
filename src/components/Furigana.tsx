@@ -7,7 +7,7 @@ import { useApp } from '../state/AppProvider';
 import { FONTS } from '../theme/colors';
 import { maxFontScale } from '../theme/textScale';
 import { useTextScale } from '../theme/useTextScale';
-import { holdableSpans, openWord, WORD_HOLD_MS } from './WordPress';
+import { holdableSpans, openWord, useWordTap, WORD_HOLD_MS } from './WordPress';
 
 interface Sizing {
   size: number;
@@ -25,6 +25,7 @@ interface Hold {
 
 function RubyUnits({ tokens, showFurigana, size, color, mutedColor, hold }: { tokens: RubyToken[]; showFurigana: boolean; size: number; color: string; mutedColor: string; hold?: Hold }) {
   const { colors } = useApp();
+  const tap = useWordTap();
   const rubySize = Math.round(size * 0.5);
   // Furigana grows exactly as much as the text under it, so the two stay lined up.
   const max = maxFontScale(size);
@@ -53,7 +54,7 @@ function RubyUnits({ tokens, showFurigana, size, color, mutedColor, hold }: { to
         key={key}
         accessible={false}
         onLongPress={() => openWord(hold.markup, at)}
-        onPress={hold.onPress}
+        onPress={tap ? () => openWord(hold.markup, at) : hold.onPress}
         delayLongPress={WORD_HOLD_MS}
         style={({ pressed }) => [styles.unit, pressed && { backgroundColor: colors.accentSoft, borderRadius: 4 }]}
       >

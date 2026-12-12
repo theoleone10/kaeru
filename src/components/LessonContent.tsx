@@ -10,6 +10,7 @@ import { radius, spacing } from '../theme/colors';
 import { ExampleSentence } from './Furigana';
 import { Icon } from './Icon';
 import { SpeakButton } from './SpeakButton';
+import { WordTapProvider } from './WordPress';
 import { RichText, T } from './ui';
 
 /** How many examples show before "Show more". */
@@ -245,6 +246,7 @@ export function LessonContent({
   afterHeader,
   afterExamples,
   hideEnglish = false,
+  tapToAdd = false,
 }: {
   point: GrammarPoint;
   kicker?: 'station' | 'new';
@@ -253,6 +255,8 @@ export function LessonContent({
   afterExamples?: ReactNode;
   /** Examples start with their English hidden, shown by tapping a sentence or the Show English switch (the grammar page, to test yourself). */
   hideEnglish?: boolean;
+  /** A tap on any Japanese word opens the add-to-deck sheet (in a lesson; elsewhere it takes a hold). */
+  tapToAdd?: boolean;
 }) {
   const { colors, lines } = useApp();
   const [allExamples, setAllExamples] = useState(false);
@@ -275,7 +279,8 @@ export function LessonContent({
   const related = point.related_ids.map(getPoint).filter((p): p is GrammarPoint => !!p);
 
   return (
-    <View style={{ gap: 28 }}>
+    <WordTapProvider value={tapToAdd}>
+      <View style={{ gap: 28 }}>
       <View style={{ gap: 2 }}>
         <T variant="small" color={line.ink} style={{ fontWeight: '700' }} jp={false}>
           {label}
@@ -310,6 +315,11 @@ export function LessonContent({
           </View>
         ) : (
           <Label>Examples</Label>
+        )}
+        {tapToAdd && (
+          <T variant="small" jp={false} style={{ marginBottom: 4 }}>
+            Tap any Japanese word to add it to a deck.
+          </T>
         )}
         {examples.map((ex, i) => {
           const rowStyle = [styles.row, { borderBottomColor: colors.border }, i < examples.length - 1 || hidden > 0 ? styles.ruled : null];
@@ -383,7 +393,8 @@ export function LessonContent({
           ))}
         </View>
       )}
-    </View>
+      </View>
+    </WordTapProvider>
   );
 }
 
