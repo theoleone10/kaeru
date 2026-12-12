@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { type NativeScrollEvent, type NativeSyntheticEvent, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, Defs, LinearGradient, Path, Rect, Stop } from 'react-native-svg';
 import { Icon } from '@/components/Icon';
 import { T } from '@/components/ui';
@@ -30,6 +30,10 @@ const CURVE = 22;
 const DOT = 7;
 const HIT = 44;
 const TRANSFER_RUN = 96;
+/** How close to the next stop a scroll has to end, as a share of the screen's height, to settle on it. */
+const SNAP = 0.28;
+/** How far from the next stop you scroll, as a share of the screen's height, before a button offers the way back. */
+const AWAY = 0.45;
 
 /**
  * A line drawn like a subway map: the track winds down the page on its own route, solid where
@@ -85,13 +89,55 @@ export function MetroMap({
   const aheadDot = mix(line.line, bg, isDark ? 0.5 : 0.42);
   const contentH = map ? map.height + (transfer ? TRANSFER_RUN + 40 : 0) + padBottom : windowH;
   const startY = map && openIndex >= 0 ? Math.max(0, map.stops[openIndex].y - windowH * 0.42) : 0;
+  // The map rests on the next stop: a scroll that ends near it settles back onto it, and once
+  // you've scrolled away a button takes you back.
+  const scroller = useRef<ScrollView>(null);
+  // Which way the next stop lies once you've scrolled away from it; kept as state only when it
+  // changes, so scrolling doesn't redraw the map.
+  const [homeIs, setHomeIs] = useState<'up' | 'down' | null>(null);
+  const hasHome = map !== null && openIndex >= 0;
+  const goHome = () => scroller.current?.scrollTo({ y: startY, animated: true });
+  const settle = (at: number) => {
+    const off = Math.abs(at - startY);
+    if (hasHome && off > 2 && off < windowH * SNAP) goHome();
+  };
+  // Open on the next stop, and move to the new one when it changes (contentOffset alone only
+  // works on first draw, and not at all on the web).
+  const placedAt = useRef<number | null>(null);
+  const ready = map !== null;
+  useEffect(() => {
+    if (!ready || openIndex < 0 || placedAt.current === openIndex) return;
+    const first = placedAt.current === null;
+    placedAt.current = openIndex;
+    scroller.current?.scrollTo({ y: startY, animated: !first });
+    setHomeIs(null);
+  }, [ready, openIndex, startY]);
+  const onScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    const at = e.nativeEvent.contentOffset.y;
+    const next = !hasHome || Math.abs(at - startY) <= windowH * AWAY ? null : at > startY ? 'up' : 'down';
+    if (next !== homeIs) setHomeIs(next);
+  };
+  const onDragEnd = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
+    // A fling keeps moving, so wait for it to stop before settling.
+    if (Math.abs(e.nativeEvent.velocity?.y ?? 0) < 0.05) settle(e.nativeEvent.contentOffset.y);
+  };
+  const onMomentumEnd = (e: NativeSyntheticEvent<NativeScrollEvent>) => settle(e.nativeEvent.contentOffset.y);
   const end = map?.end;
   const transferDown = end ? { x: end.x, y: end.y + TRANSFER_RUN } : null;
 
   return (
     <View style={{ flex: 1 }} onLayout={(e) => setWidth(Math.round(e.nativeEvent.layout.width))}>
       {map && (
-        <ScrollView contentOffset={{ x: 0, y: startY }} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: contentH }}>
+        <ScrollView
+          ref={scroller}
+          contentOffset={{ x: 0, y: startY }}
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={{ height: contentH }}
+          onScroll={onScroll}
+          scrollEventThrottle={32}
+          onScrollEndDrag={onDragEnd}
+          onMomentumScrollEnd={onMomentumEnd}
+        >
           <Svg width={width} height={contentH} style={StyleSheet.absoluteFill} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
             <City width={width} height={contentH} seed={seed} stops={map.stops} />
             {transfer && end && transferDown && (
@@ -126,6 +172,24 @@ export function MetroMap({
             </Pressable>
           )}
         </ScrollView>
+      )}
+      {homeIs && (
+        <View style={[styles.homeRow, { bottom: padBottom - 8, left: margin?.left ?? 0, right: margin?.right ?? 0 }]} pointerEvents="box-none">
+          <Pressable
+            onPress={goHome}
+            accessibilityRole="button"
+            accessibilityLabel="Back to your next stop"
+            hitSlop={8}
+            style={({ pressed }) => [styles.home, { backgroundColor: colors.surface, borderColor: colors.border, opacity: pressed ? 0.7 : 1 }]}
+          >
+            <View style={homeIs === 'up' ? { transform: [{ rotate: '180deg' }] } : undefined}>
+              <Icon name="chevronDown" size={18} color={line.line} strokeWidth={2.6} />
+            </View>
+            <T variant="small" color={colors.text} jp={false} style={{ fontWeight: '800' }} maxScale={1.3}>
+              Your stop
+            </T>
+          </Pressable>
+        </View>
       )}
     </View>
   );
@@ -270,5 +334,21 @@ const styles = StyleSheet.create({
   hit: { position: 'absolute', width: HIT, height: HIT, borderRadius: HIT / 2 },
   label: { position: 'absolute' },
   labelRow: { flexDirection: 'row', alignItems: 'center', gap: 4 },
+  homeRow: { position: 'absolute', alignItems: 'center' },
+  home: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    minHeight: 44,
+    paddingLeft: 14,
+    paddingRight: 18,
+    borderRadius: 22,
+    borderWidth: StyleSheet.hairlineWidth,
+    shadowColor: '#000',
+    shadowOpacity: 0.12,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 3 },
+    elevation: 4,
+  },
   transfer: { position: 'absolute', minHeight: 32, paddingHorizontal: 12, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
 });
