@@ -13,7 +13,7 @@ import { dailyPracticeMinutes } from '../time/goals';
 import { startOfDay, totalsByActivity } from '../time/model';
 import { getRunning, listActivities, listEntriesSince } from '../time/repo';
 import { drainShortcutInbox } from '../time/shortcutInbox';
-import { morningPlanTimes, planNotifications, type NotifyKind } from './planner';
+import { grammarDueTimes, morningPlanTimes, planNotifications, type NotifyKind } from './planner';
 
 // Local notifications only — these work in Expo Go (remote push does not).
 const DAY = 24 * 60 * 60 * 1000;
@@ -128,7 +128,7 @@ async function reschedule(db: SQLiteDatabase, settings: Settings, cards: readonl
         dailyNewGrammar: settings.dailyNewGrammar,
         timeGoalMs: dailyPracticeMinutes(settings.timeGoals, now) * 60 * 1000,
       },
-      grammarDue: cards.filter((c) => !c.suspended).map((c) => c.due),
+      grammarDue: grammarDueTimes(cards, now, settings.grammarMaxReviewsPerDay),
       cardDue: cardRows.map((r) => r.due),
       cardsTodo,
       activity,

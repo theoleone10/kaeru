@@ -49,6 +49,7 @@ import {
   formatClock,
   formatDuration,
   formatTimeOfDay,
+  overlap,
   startOfDay,
   totalsByActivity,
   type TimeEntry,
@@ -654,7 +655,8 @@ function GrammarTab({
                   onPress={() =>
                     router.navigate({
                       pathname: "/",
-                      params: { level: l.level },
+                      // `at` makes each tap a new visit, so the Line moves to this level again.
+                      params: { level: l.level, at: String(Date.now()) },
                     })
                   }
                   accessibilityRole="button"
@@ -673,6 +675,8 @@ function GrammarTab({
                     <T
                       variant="small"
                       color={lines[l.level].ink}
+                      maxScale={1.2}
+                      numberOfLines={1}
                       style={{
                         fontSize: 11,
                         lineHeight: 14,
@@ -691,8 +695,9 @@ function GrammarTab({
                   </View>
                   <T
                     variant="small"
+                    numberOfLines={1}
                     style={{
-                      width: 60,
+                      minWidth: 60,
                       textAlign: "right",
                       fontVariant: ["tabular-nums"],
                     }}
@@ -879,6 +884,7 @@ function TimeTab({ chart, range }: { chart: Chart; range: RangeState }) {
   for (const v of totalsByActivity(entries, todayStart, tomorrow, now).values())
     todayMs += v;
   const rangeMs = sum(bars.map((b) => b.total));
+  const dailyGoalMin = dailyPracticeMinutes(settings.timeGoals, now);
 
   // The latest entries of a minute or more (a running timer always shows), grouped by day.
   const byDay = useMemo(() => {
@@ -915,10 +921,8 @@ function TimeTab({ chart, range }: { chart: Chart; range: RangeState }) {
           }
           // The daily goal only makes sense against daily bars.
           goal={
-            chart.unit === "day"
-              ? (dailyPracticeMinutes(settings.timeGoals, now) || 30) *
-                60 *
-                1000
+            chart.unit === "day" && dailyGoalMin > 0
+              ? dailyGoalMin * 60 * 1000
               : undefined
           }
         />
@@ -966,7 +970,12 @@ function TimeTab({ chart, range }: { chart: Chart; range: RangeState }) {
               </T>
               <T variant="small">
                 {formatDuration(
-                  list.reduce((s, e) => s + entryDuration(e, now), 0),
+                  // Only the part of each entry inside this day: a timer from 23:00 to 01:00 adds 1h here.
+                  list.reduce(
+                    (s, e) =>
+                      s + overlap(e, day, startOfDay(day + DAY * 1.5), now),
+                    0,
+                  ),
                 )}
               </T>
             </View>

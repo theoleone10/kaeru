@@ -21,7 +21,8 @@ import { useSidePadding } from '@/theme/layout';
 
 export default function GrammarDetail() {
   const side = useSidePadding();
-  const { id } = useLocalSearchParams<{ id: string }>();
+  // `view` opens the reference page even for a point not learned yet (from a quiz verdict or a related link).
+  const { id, view } = useLocalSearchParams<{ id: string; view?: string }>();
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { cardsById, refresh, colors, settings } = useApp();
@@ -35,8 +36,9 @@ export default function GrammarDetail() {
   const point = getPoint(id);
   const card = cardsById.get(id);
   // A point not learned yet opens as its lesson (read, then quiz) rather than a page with a
-  // "learn" button. Decided once, so the lesson stays put when the quiz creates the card.
-  const [lessonMode, setLessonMode] = useState(() => !!point && !card);
+  // "learn" button, unless the page was asked for (`view`). Decided once, so the lesson stays
+  // put when the quiz creates the card.
+  const [lessonMode, setLessonMode] = useState(() => !!point && !card && !view);
 
   const now = useNow();
 
@@ -79,9 +81,10 @@ export default function GrammarDetail() {
       },
     ]);
 
-  const progress = card ? pointProgress(card, now) : null;
-  // Due today (and learned before today): it can be reviewed from here, on its own.
+  // Due today (and learned before today): it can be reviewed from here, on its own. The progress
+  // card says the same, as does the Line's due dot.
   const dueNow = !!card && !card.suspended && todaysReviews([card], now, { maxPerDay: settings.grammarMaxReviewsPerDay }).queue.length > 0;
+  const progress = card ? pointProgress(card, now, dueNow) : null;
   const sentenceOn = !!card && sentencePracticeOn(settings, model.paused);
 
   return (

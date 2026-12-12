@@ -31,8 +31,13 @@ export type ModelStatus = 'idle' | 'not_downloaded' | 'downloading' | 'loading' 
 
 export interface ModelState {
   status: ModelStatus;
-  /** Download progress in [0, 1] while `status === 'downloading'`. */
+  /** Download progress in [0, 1] while `status === 'downloading'` or `updating`. */
   progress: number;
+  /**
+   * A newer version is downloading while an installed one exists. `status` stays the installed
+   * model's own (usually `'ready'`), so checking keeps working during the update.
+   */
+  updating: boolean;
   installedVersion: string | null;
   installedBytes: number | null;
   availableBytes: number | null;
@@ -57,6 +62,7 @@ const META_PAUSED_MESSAGE = 'grader_paused_message';
 let state: ModelState = {
   status: 'idle',
   progress: 0,
+  updating: false,
   installedVersion: null,
   installedBytes: null,
   availableBytes: null,
@@ -68,6 +74,8 @@ let state: ModelState = {
 let loadedModel: LoadedModel | null = null;
 let activeDownload: FileSystem.DownloadResumable | null = null;
 let downloadCancelled = false;
+/** True while a finished download is loading its new model (ensureModelLoaded waits for it). */
+let activatingDownload = false;
 let inFlightDownload: Promise<boolean> | null = null;
 let inFlightLoad: Promise<LoadedModel | null> | null = null;
 let inFlightCheck: Promise<LatestInfo | null> | null = null;
@@ -140,6 +148,27 @@ async function isOnWifi(): Promise<boolean> {
   return Boolean(net.isConnected) && net.type === Network.NetworkStateType.WIFI;
 }
 
+/** Sentence practice switched off in Settings: nothing may download (spec §8). */
+async function practiceSwitchedOff(db: SQLiteDatabase): Promise<boolean> {
+  return (await getKv(db, 'settings')).sentencePracticeEnabled === false;
+}
+
+/** The status to return to when a download stops: the installed model's own, else not downloaded. */
+function statusAfterDownload(failedLoading = false): ModelStatus {
+  if (loadedModel) return 'ready';
+  if (state.installedVersion) return state.status === 'downloading' ? 'idle' : state.status;
+  return failedLoading ? 'failed' : 'not_downloaded';
+}
+
+/** No usable model on disk. A running update becomes a plain download. */
+function markNotInstalled(): void {
+  if (inFlightDownload) {
+    if (state.updating) setState({ status: 'downloading', updating: false, installedVersion: null, installedBytes: null });
+    return;
+  }
+  setState({ status: 'not_downloaded', installedVersion: null, installedBytes: null });
+}
+
 async function persistPaused(db: SQLiteDatabase, latest: LatestInfo, now: number): Promise<void> {
   await setKv(db, 'meta', META_LAST_CHECK, now);
   await setKv(db, 'meta', META_PAUSED, latest.paused);
@@ -172,7 +201,11 @@ export async function initModelState(db: SQLiteDatabase): Promise<ModelState> {
 export async function ensureModelLoaded(db: SQLiteDatabase, opts?: { expectedContentHash?: string }): Promise<LoadedModel | null> {
   if (!isNativeIos()) return null;
   if (loadedModel) return loadedModel;
-  if (inFlightDownload) return null;
+  // A finished download loads its own model; wait for it instead of loading the old one over it.
+  if (inFlightDownload && activatingDownload) {
+    await inFlightDownload;
+    if (loadedModel) return loadedModel;
+  }
   if (inFlightLoad) return inFlightLoad;
 
   inFlightLoad = (async () => {
@@ -181,7 +214,7 @@ export async function ensureModelLoaded(db: SQLiteDatabase, opts?: { expectedCon
       const version = typeof meta[META_VERSION] === 'string' ? (meta[META_VERSION] as string) : null;
       const storedPath = typeof meta[META_PATH] === 'string' ? (meta[META_PATH] as string) : null;
       if (!version || !storedPath || !FileSystem.documentDirectory) {
-        setState({ status: 'not_downloaded', installedVersion: null, installedBytes: null });
+        markNotInstalled();
         return null;
       }
       const modelPath = resolveModelPath(storedPath, FileSystem.documentDirectory);
@@ -198,7 +231,7 @@ export async function ensureModelLoaded(db: SQLiteDatabase, opts?: { expectedCon
         await setKv(db, 'meta', META_VERSION, null);
         await setKv(db, 'meta', META_PATH, null);
         await setKv(db, 'meta', META_BYTES, null);
-        setState({ status: 'not_downloaded', installedVersion: null, installedBytes: null });
+        markNotInstalled();
         return null;
       }
 
@@ -218,7 +251,7 @@ export async function ensureModelLoaded(db: SQLiteDatabase, opts?: { expectedCon
 
       const bytes = manifestTotalBytes(manifest);
       loadedModel = { manifest, tokenizer };
-      setState({ status: 'ready', installedVersion: manifest.version, installedBytes: bytes, progress: 1 });
+      setState({ status: 'ready', installedVersion: manifest.version, installedBytes: bytes, ...(state.updating ? {} : { progress: 1 }) });
       return loadedModel;
     } catch (e) {
       if (__DEV__) console.warn('Failed to load sentence grader model:', e);
@@ -250,8 +283,22 @@ export async function downloadModel(
     let versionDir: string | null = null;
     let targetVersion: string | null = null;
     let loadingPhase = false;
+    // Remove a cancelled, corrupt or partial download unless it's the installed version.
+    const discardPartial = async () => {
+      if (versionDir && targetVersion && targetVersion !== state.installedVersion) {
+        await FileSystem.deleteAsync(versionDir, { idempotent: true }).catch(() => undefined);
+      }
+    };
+    const stopped = async () => {
+      await discardPartial();
+      setState({ status: statusAfterDownload(), updating: false, progress: 0 });
+      return false;
+    };
     try {
-      setState({ status: 'downloading', progress: 0, downloadError: null });
+      if (await practiceSwitchedOff(db)) return false;
+      // With a model installed this is an update: keep its status so checking still works.
+      if (loadedModel || state.installedVersion) setState({ updating: true, progress: 0, downloadError: null });
+      else setState({ status: 'downloading', updating: false, progress: 0, downloadError: null });
 
       const now = Date.now();
       let latest: LatestInfo;
@@ -262,10 +309,7 @@ export async function downloadModel(
       } else {
         latest = validateLatest(await fetchJson(LATEST_URL));
         await persistPaused(db, latest, now);
-        if (latest.paused) {
-          setState({ status: loadedModel ? 'ready' : 'not_downloaded', progress: 0 });
-          return false;
-        }
+        if (latest.paused) return await stopped();
         manifest = validateManifest(await fetchJson(`${latest.baseUrl}manifest.json`));
       }
 
@@ -279,7 +323,8 @@ export async function downloadModel(
 
       if (!isAppVersionSupported(manifest.minAppVersion, getAppVersion())) {
         setState({
-          status: loadedModel ? 'ready' : 'not_downloaded',
+          status: statusAfterDownload(),
+          updating: false,
           progress: 0,
           downloadError: `Requires Kaeru ${manifest.minAppVersion} or newer.`,
         });
@@ -294,10 +339,7 @@ export async function downloadModel(
 
       let completedBytes = 0;
       for (const file of plan) {
-        if (downloadCancelled) {
-          setState({ status: loadedModel ? 'ready' : 'not_downloaded', progress: 0 });
-          return false;
-        }
+        if (downloadCancelled || (await practiceSwitchedOff(db))) return await stopped();
         await FileSystem.makeDirectoryAsync(parentDirUri(file.localUri), { intermediates: true });
 
         // Reuse an already-downloaded file whose size and SHA-256 already match (resumes multi-file downloads).
@@ -323,10 +365,7 @@ export async function downloadModel(
         activeDownload = dl;
         const res = await dl.downloadAsync();
         activeDownload = null;
-        if (!res || downloadCancelled) {
-          setState({ status: loadedModel ? 'ready' : 'not_downloaded', progress: 0 });
-          return false;
-        }
+        if (!res || downloadCancelled) return await stopped();
         if (res.status < 200 || res.status >= 300) {
           throw new Error(`Download failed (HTTP ${res.status}) for ${file.relativePath}`);
         }
@@ -335,7 +374,7 @@ export async function downloadModel(
       }
 
       // 1. Verify every downloaded file with SHA-256.
-      setState({ status: 'loading', progress: 1 });
+      setState(state.updating ? { progress: 1 } : { status: 'loading', progress: 1 });
       for (const file of plan) {
         const digest = (await KaeruGrader.sha256File(file.localUri)).toLowerCase();
         if (digest !== file.sha256) {
@@ -351,6 +390,8 @@ export async function downloadModel(
 
       // 4. Load the tokenizer and Core ML model (no trailing slash on .mlpackage for Swift's deletingPathExtension).
       loadingPhase = true;
+      activatingDownload = true;
+      if (inFlightLoad) await inFlightLoad;
       const mlpackageUri = `${versionDir}KaeruGrader.mlpackage`;
       const tokJson = JSON.parse(await FileSystem.readAsStringAsync(`${versionDir}tokenizer.json`));
       const tokenizer = createTokenizer({ ...fromTokenizerJson(tokJson), maxLen: manifest.maxLen });
@@ -364,6 +405,7 @@ export async function downloadModel(
       loadedModel = { manifest, tokenizer };
       setState({
         status: 'ready',
+        updating: false,
         progress: 1,
         installedVersion: manifest.version,
         installedBytes: totalBytes,
@@ -386,24 +428,20 @@ export async function downloadModel(
       return true;
     } catch (e) {
       activeDownload = null;
-      if (downloadCancelled) {
-        setState({ status: loadedModel ? 'ready' : 'not_downloaded', progress: 0 });
-        return false;
-      }
-      // Remove a corrupt/partial download directory if it isn't the currently installed version.
-      if (versionDir && targetVersion && targetVersion !== state.installedVersion) {
-        await FileSystem.deleteAsync(versionDir, { idempotent: true }).catch(() => undefined);
-      }
+      if (downloadCancelled) return await stopped();
+      await discardPartial();
       const msg = e instanceof Error ? e.message : String(e);
       if (__DEV__) console.warn('Model download failed:', msg);
       setState({
-        status: loadedModel ? 'ready' : loadingPhase ? 'failed' : 'not_downloaded',
+        status: statusAfterDownload(loadingPhase),
+        updating: false,
         progress: 0,
         downloadError: msg,
       });
       return false;
     } finally {
       activeDownload = null;
+      activatingDownload = false;
       inFlightDownload = null;
     }
   })();
@@ -490,6 +528,7 @@ export async function deleteModel(db: SQLiteDatabase): Promise<void> {
   setState({
     status: 'not_downloaded',
     progress: 0,
+    updating: false,
     installedVersion: null,
     installedBytes: null,
     downloadError: null,

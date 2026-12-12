@@ -6,13 +6,15 @@ import { addWordNote, decksWithWord, getNote } from '@/anki/notes';
 import { migrate } from '@/db/migrations';
 import { deinflect } from '@/dictionary/deinflect';
 import { buildDictionary, cardFor, lookup, segment, wordAt, type RawDictionary } from '@/dictionary/dictionary';
-import { exampleHtml, furiganaAt, sentenceText } from '@/dictionary/sentence';
+import { exampleHtml, furiganaAt, rubyAt, sentenceText } from '@/dictionary/sentence';
 import { openNodeDb } from './helpers/nodeDb';
 
 const raw = JSON.parse(strFromU8(gunzipSync(readFileSync(join(__dirname, '..', 'assets', 'dictionary', 'words.json.gz'))))) as RawDictionary;
 const dict = buildDictionary(raw);
 
 const words = (text: string) => segment(dict, text).map((t) => t.text);
+/** The written form of the best match's entry (a kana card shows no kanji for words usually in kana). */
+const bestForm = (text: string) => lookup(dict, text)[0]?.entry.forms[0];
 const best = (text: string, hint?: string) => {
   const m = lookup(dict, text, hint)[0];
   return m ? cardFor(m, hint) : null;
@@ -78,6 +80,78 @@ describe('wordAt', () => {
   });
   it('is null outside the text', () => {
     expect(wordAt(dict, 'abc', 5)).toBeNull();
+  });
+});
+
+/** The sentence's words as the sheet finds them: text, and the card of the best match. */
+const inSentence = (markup: string) => {
+  const hint = rubyAt(markup);
+  return segment(dict, sentenceText(markup), hint).map((t) => ({ text: t.text, card: t.matches[0] ? cardFor(t.matches[0], hint(t.start)) : null }));
+};
+const pressed = (markup: string, index: number) => {
+  const hint = rubyAt(markup);
+  const at = wordAt(dict, sentenceText(markup), index, hint)!;
+  return { text: at.word.text, card: cardFor(at.word.matches[0], hint(at.word.start)) };
+};
+
+describe('furigana picks the word', () => {
+  it("doesn't take a longer word the furigana reads another way", () => {
+    expect(inSentence('{今日|きょう}は').map((w) => w.text)).toEqual(['今日', 'は']);
+    expect(inSentence('{今日|きょう}はいい{天気|てんき}です。').map((w) => w.text)).toEqual(['今日', 'は', 'いい天気', 'です', '。']);
+    const kare = inSentence('{彼|かれ}の{本|ほん}');
+    expect(kare.map((w) => w.text)).toEqual(['彼', 'の', '本']);
+    expect(kare[0].card).toMatchObject({ word: '彼', reading: 'かれ' });
+  });
+  it('keeps a longer word when no shorter one fits the furigana either', () => {
+    expect(inSentence('{今日|こんにち}は').map((w) => w.text)).toEqual(['今日は']);
+  });
+  it('checks the kana after the ruby group too', () => {
+    expect(pressed('{止|と}める', 0).card).toMatchObject({ word: '止める', reading: 'とめる' });
+    expect(pressed('{車|くるま}を{止|と}めた', 2).card).toMatchObject({ word: '止める', reading: 'とめる' });
+    expect(pressed('タバコを{止|や}める', 4).card).toMatchObject({ word: '止める', reading: 'やめる' });
+  });
+  it('reads 来る under き and こ', () => {
+    expect(pressed('{来|き}ました', 0).card).toMatchObject({ word: '来る', reading: 'くる' });
+    expect(pressed('{来|こ}ない', 0).card).toMatchObject({ word: '来る', reading: 'くる' });
+  });
+  it('finds the word after an opening bracket', () => {
+    expect(pressed('「{出|で}ていけ」', 1)).toMatchObject({ text: '出ていけ', card: { word: '出ていく', reading: 'でていく' } });
+  });
+});
+
+describe('kana runs', () => {
+  it('reads the copula as です and だ', () => {
+    const forms = (s: string) => deinflect(s).map((d) => d.term);
+    expect(forms('でした')).toContain('です');
+    expect(forms('でしょう')).toContain('です');
+    expect(forms('だった')).toContain('だ');
+    expect(forms('だろう')).toContain('だ');
+    expect(forms('じゃない')).toContain('だ');
+    expect(forms('じゃなかった')).toContain('だ');
+    expect(best('でした')).toMatchObject({ word: 'です' });
+  });
+  it("doesn't find a kanji word across a particle", () => {
+    expect(words('学生でした')).toEqual(['学生', 'でした']);
+    expect(words('友達がいます')).toEqual(['友達', 'が', 'います']);
+    expect(words('上手にした')).toEqual(['上手', 'に', 'した']);
+    expect(words('部屋はきれいですね')).toEqual(['部屋', 'は', 'きれい', 'です', 'ね']);
+    const [, , iru] = segment(dict, '友達がいます');
+    expect(iru.matches[0].entry.forms).toContain('居る');
+  });
+  it('still reads a kanji word written in kana', () => {
+    expect(words('はなちゃんは')).toEqual(['はな', 'ちゃん', 'は']);
+    expect(words('あとは')).toEqual(['あと', 'は']);
+  });
+});
+
+describe('ranking', () => {
+  it('prefers the common word, and the word as written over an undone ending', () => {
+    expect(bestForm('なりたい')).toBe('成る');
+    expect(best('生まれる')).toMatchObject({ word: '生まれる', reading: 'うまれる' });
+    expect(bestForm('いる')).toBe('居る');
+    expect(bestForm('いた')).toBe('居る');
+    expect(best('売れる')).toMatchObject({ word: '売れる', reading: 'うれる' });
+    expect(best('みたい')).toMatchObject({ word: 'みたい' });
   });
 });
 

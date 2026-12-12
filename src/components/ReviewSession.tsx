@@ -6,7 +6,7 @@ import { KeyboardAvoidingView, Pressable, ScrollView, StyleSheet, TextInput, Vie
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getPoint } from '../content/loader';
 import type { Example, GrammarPoint } from '../content/types';
-import { getAllCards, getExampleSeen, saveReview, undoReview } from '../db/repo';
+import { getAllCards, getCard, getExampleSeen, saveReview, undoReview } from '../db/repo';
 import { checkAnswer, isRetry, type CheckResult } from '../review/answerCheck';
 import { convertRomajiInput, finalizeInput } from '../review/kanaInput';
 import { pickExample } from '../srs/exampleRotation';
@@ -24,6 +24,7 @@ import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardSh
 import { SentenceWriter } from './SentenceWriter';
 import { WordTapProvider } from './WordPress';
 import { SpeakButton } from './SpeakButton';
+import { showToast } from './Toast';
 import { Button, ProgressBar, T } from './ui';
 import { useSidePadding } from '../theme/layout';
 
@@ -59,12 +60,14 @@ function firstSentence(items: readonly QuizItem[]): number {
   return i < 0 ? items.length : i;
 }
 
+const PARTICLE_ROMAJI: Record<string, string> = { は: 'ha', へ: 'he', を: 'wo' };
+
 function retryMessage(r: NonNullable<Extract<Phase, { kind: 'answering' }>['retry']>): string {
   switch (r.kind) {
     case 'alternative':
       return r.note;
     case 'kana-trap':
-      return `Close! As a particle this is written ${r.suggestion}. (Type "${r.suggestion === 'は' ? 'ha' : r.suggestion === 'へ' ? 'he' : 'wo'}".)`;
+      return `Close! As a particle this is written ${r.particle}. (Type "${PARTICLE_ROMAJI[r.particle]}".)`;
     case 'unconverted':
       return 'Part of your answer is still romaji. Finish the word and try again.';
   }
@@ -121,6 +124,13 @@ function Session({
   const inputRef = useRef<TextInput>(null);
   const onlySet = useRef(onlyIds ? new Set(onlyIds) : undefined);
   const busy = useRef(false);
+  /**
+   * The card last graded, and the card last moved on from. A second tap or return that
+   * lands before the re-render still sees the old phase; these stop it from grading (or
+   * moving on) twice. Each new card or undo makes a new `current`, which clears them.
+   */
+  const gradedFor = useRef<Current | null>(null);
+  const leftFrom = useRef<Current | null>(null);
   const quizQueue = useRef<QuizItem[]>(quiz ? [...quiz.items] : []);
   const quizAnswers = useRef<QuizAnswer[]>([]);
   const quizSaved = useRef(false);
@@ -155,8 +165,14 @@ function Session({
       if (quizRef.current) {
         // The cloze part is over once only sentence items (or nothing) are left: save it now.
         if (!quizSaved.current && quizQueue.current.every((q) => q.kind === 'sentence')) {
+          try {
+            await quizRef.current.onComplete(quizAnswers.current);
+          } catch (e) {
+            // Not saved: stay on this result, so Continue tries again.
+            showToast({ tone: 'bad', text: 'Couldn’t save the quiz. Tap Continue to try again.' });
+            throw e;
+          }
           quizSaved.current = true;
-          await quizRef.current.onComplete(quizAnswers.current);
         }
         const item = quizQueue.current.shift();
         setQuizLeft(quizQueue.current.length);
@@ -215,10 +231,16 @@ function Session({
     setInput(settings.romajiInput ? convertRomajiInput(text) : text);
   };
 
+  /** Nothing was graded after all (a failed read or save): let the same card be submitted again. */
+  const allowRegrade = (e: unknown): never => {
+    gradedFor.current = null;
+    throw e;
+  };
+
   const submit = async () => {
     if (!current || current.sentence || busy.current) return;
     if (phase.kind === 'result') return next();
-    if (phase.kind !== 'answering') return;
+    if (phase.kind !== 'answering' || gradedFor.current === current) return;
     const answer = settings.romajiInput ? finalizeInput(input) : input.trim();
     const result = checkAnswer(answer, current.example);
     if (result.kind === 'empty') return;
@@ -229,6 +251,7 @@ function Session({
       return;
     }
     busy.current = true;
+    gradedFor.current = current;
     try {
       const correct = result.kind === 'correct';
       const now = Date.now();
@@ -247,8 +270,20 @@ function Session({
         playSound(correct ? 'correct' : 'wrong');
         return;
       }
-      const graded = gradeCard({ card: current.card, correct, now, exampleId: current.example.id, answer, durationMs: now - current.shownAt });
-      const logId = await saveReview(db, graded.card, graded.log, correct);
+      // Grade the card as it is now: the queue's copy is from when it was built, and the
+      // point may have been paused, reset or reviewed elsewhere since.
+      const fresh = await getCard(db, current.card.grammar_id).catch(allowRegrade);
+      if (!fresh || fresh.suspended) {
+        await advance(queue).catch(allowRegrade);
+        return;
+      }
+      const graded = gradeCard({ card: fresh, correct, now, exampleId: current.example.id, answer, durationMs: now - current.shownAt });
+      const logId = await saveReview(db, graded.card, graded.log, correct).catch(allowRegrade);
+      if (!logId) {
+        // Reset while saving: nothing was saved.
+        await advance(queue).catch(allowRegrade);
+        return;
+      }
       // A miss goes to the end, after the other misses, and keeps coming back until it's right.
       const requeued = !correct;
       if (requeued) setQueue((q) => [...q, graded.card]);
@@ -281,6 +316,7 @@ function Session({
         if (restored) setCurrent({ ...current, card: restored, shownAt: Date.now() });
         setSummary((s) => ({ ...s, reviewed: s.reviewed - 1, correct: s.correct - (phase.correct ? 1 : 0) }));
       }
+      gradedFor.current = null;
       setCombo(comboBefore.current);
       setInput(phase.answer);
       setPhase({ kind: 'answering' });
@@ -293,10 +329,14 @@ function Session({
   };
 
   const next = async () => {
-    if (busy.current) return;
+    if (busy.current || leftFrom.current === current) return;
     busy.current = true;
+    leftFrom.current = current;
     try {
       await advance(queue);
+    } catch (e) {
+      leftFrom.current = null;
+      if (__DEV__) console.warn('Moving to the next item failed:', e);
     } finally {
       busy.current = false;
     }
@@ -436,7 +476,7 @@ function Session({
               </T>
             )}
             <Pressable
-              onPress={() => router.push(`/grammar/${point.id}`)}
+              onPress={() => router.push(`/grammar/${point.id}?view=1`)}
               accessibilityRole="link"
               hitSlop={8}
               style={({ pressed }) => [styles.pointLink, { opacity: pressed ? 0.6 : 1 }]}

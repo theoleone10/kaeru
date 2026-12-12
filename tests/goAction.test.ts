@@ -2,6 +2,7 @@ import { cardsGo, lineGo, nextCard, type GoState } from '@/daily/goAction';
 
 const state = (over: Partial<GoState> = {}): GoState => ({
   kanaNext: null,
+  kanaToday: false,
   nextStop: { title: '〜ながら' },
   learnToday: true,
   grammarDue: 14,
@@ -34,6 +35,15 @@ describe('Go on the Line', () => {
 
   it('puts an unfinished kana course before grammar', () => {
     expect(lineGo(state({ kanaNext: { title: 'Vowels' } }))).toMatchObject({ kind: 'kana', verb: 'Learn', detail: null });
+  });
+
+  it('goes on to grammar once a kana lesson is passed today, so the day can be done', () => {
+    expect(lineGo(state({ kanaNext: { title: 'Vowels' }, kanaToday: true }))).toMatchObject({ kind: 'learn', label: 'Learn 〜ながら' });
+    expect(lineGo(state({ kanaNext: { title: 'Vowels' }, kanaToday: true, learnToday: false })).kind).toBe('review');
+  });
+
+  it('comes back to kana before an extra grammar lesson', () => {
+    expect(lineGo(state({ kanaNext: { title: 'K row' }, kanaToday: true, learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'kana', label: 'Learn K row' });
   });
 
   it('skips the lesson when every stop is learned', () => {
@@ -72,7 +82,24 @@ describe('the next-stop card', () => {
     expect(nextCard({ ...state({ learnToday: false }), learnedTodayTitle: '〜ながら' })).toEqual({ kind: 'reviews', learned: '〜ながら', count: 14 });
   });
 
+  it('follows Go through kana: first today, then after grammar', () => {
+    const kana = { kanaNext: { title: 'Vowels' }, learnedTodayTitle: null };
+    expect(nextCard({ ...state(), ...kana })).toEqual({ kind: 'kana', title: 'Vowels' });
+    expect(nextCard({ ...state({ kanaToday: true }), ...kana }).kind).toBe('stop');
+    expect(nextCard({ ...state({ kanaToday: true, learnToday: false, grammarDue: 0, cardsDue: 0 }), ...kana })).toEqual({ kind: 'kana', title: 'Vowels' });
+  });
+
   it('says grammar is done and how many cards are left', () => {
     expect(nextCard({ ...state({ learnToday: false, grammarDue: 0 }), learnedTodayTitle: null })).toEqual({ kind: 'grammarDone', cardsDue: 42 });
+  });
+});
+
+describe('dailyPlan with the kana course', () => {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const { dailyPlan } = require('../src/daily/plan');
+  const base = { newGoal: 1, learnedToday: 0, unlearned: 421, nextTitles: ['です'], grammarCards: 0, grammarDue: 0, grammarReviewedToday: 0, decks: 0, cardsDue: 0, cardsReviewedToday: 0, timeGoals: [] };
+  it('counts a kana lesson passed today as the day goal', () => {
+    expect(dailyPlan(base).goalMet).toBe(false);
+    expect(dailyPlan({ ...base, kanaPassedToday: true }).goalMet).toBe(true);
   });
 });

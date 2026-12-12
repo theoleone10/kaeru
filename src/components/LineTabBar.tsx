@@ -1,6 +1,6 @@
 import * as Haptics from 'expo-haptics';
 import type { BottomTabBarProps } from 'expo-router/js-tabs';
-import { Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { goColor, useGo } from '../daily/useGo';
 import { useApp } from '../state/AppProvider';
@@ -44,6 +44,8 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
   const go = useGo();
   const current = state.routes[state.index]?.name;
   const action = current === 'decks' ? go.cards : go.line;
+  // Until today's state has loaded, Go doesn't know the next thing: it waits, faded, and does nothing.
+  const ready = go.ready;
   const tone = goColor(colors, action.kind);
   const barWidth = Math.min(width - 32, 460);
 
@@ -89,16 +91,25 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
           Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => undefined);
           go.run(action);
         }}
+        disabled={!ready}
         accessibilityRole="button"
-        accessibilityLabel={`Go: ${action.label}`}
+        accessibilityLabel={ready ? `Go: ${action.label}` : 'Go: loading'}
+        accessibilityState={{ disabled: !ready, busy: !ready }}
         hitSlop={4}
-        style={({ pressed }) => [styles.go, { backgroundColor: tone.face, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] }]}
+        style={({ pressed }) => [
+          styles.go,
+          { backgroundColor: ready ? tone.face : colors.textFaint, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] },
+        ]}
       >
-        {/* Two lines when the words need them ("New / lesson"), so they stay full size; shrinks only past that. */}
-        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7} style={[action.detail ? styles.goVerb : styles.goAlone, styles.goText]}>
-          {action.verb}
-        </T>
-        {action.detail ? (
+        {!ready ? (
+          <ActivityIndicator color="#FFFFFF" />
+        ) : (
+          /* Two lines when the words need them ("New / lesson"), so they stay full size; shrinks only past that. */
+          <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7} style={[action.detail ? styles.goVerb : styles.goAlone, styles.goText]}>
+            {action.verb}
+          </T>
+        )}
+        {ready && action.detail ? (
           <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} style={[styles.goDetail, styles.goText]}>
             {action.detail}
           </T>

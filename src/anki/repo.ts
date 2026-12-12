@@ -138,14 +138,38 @@ export async function newCardsLeft(db: Db, path: string): Promise<number> {
   return row?.n ?? 0;
 }
 
+/** A deck's path and the path of every deck under it (parents of deeper decks included). */
+async function subtreePaths(db: Db, path: string): Promise<string[]> {
+  const t = subtree(path);
+  const rows = await db.getAllAsync<{ name: string }>('SELECT name FROM anki_decks WHERE name = ? OR substr(name, 1, ?) = ?', ...t.params);
+  const depth = path.split('::').length;
+  const paths = new Set([path]);
+  for (const r of rows) {
+    const parts = r.name.split('::');
+    for (let i = depth; i <= parts.length; i++) paths.add(parts.slice(0, i).join('::'));
+  }
+  return [...paths];
+}
+
+/** New cards a deck gives today (what the Cards tab shows for it). */
+async function newCountToday(db: Db, path: string, now: number, defaults: Limits): Promise<number> {
+  return (await listDecks(db, now, defaults)).find((d) => d.path === path)?.newCount ?? 0;
+}
+
 /**
  * "Learn more today": raise the deck's new cards for today so `extra` more come up now,
- * on top of what was already learned today and what's still allowed.
+ * on top of what was already learned today and what's still allowed. Like Anki, every subdeck
+ * is raised too (each subdeck's own limit holds inside its parent). Returns how many more new
+ * cards the deck now gives today (fewer than `extra` when it runs out of new cards).
  */
-export async function learnMoreToday(db: Db, path: string, extra: number, now: number, defaults: Limits): Promise<void> {
+export async function learnMoreToday(db: Db, path: string, extra: number, now: number, defaults: Limits): Promise<number> {
+  const before = await newCountToday(db, path, now, defaults);
   const { newLeft } = await remainingToday(db, now, defaults);
-  const learned = await newLearnedToday(db, path, now);
-  await setTodayNewLimit(db, path, learned + newLeft(path) + extra, now);
+  for (const p of await subtreePaths(db, path)) {
+    const learned = await newLearnedToday(db, p, now);
+    await setTodayNewLimit(db, p, learned + newLeft(p) + extra, now);
+  }
+  return Math.max(0, (await newCountToday(db, path, now, defaults)) - before);
 }
 
 /**
@@ -159,8 +183,7 @@ export async function learnMoreEverywhere(db: Db, extra: number, now: number, de
     if (added >= extra) break;
     const take = Math.min(extra - added, await newCardsLeft(db, deck));
     if (take <= 0) continue;
-    await learnMoreToday(db, deck, take, now, defaults);
-    added += take;
+    added += await learnMoreToday(db, deck, take, now, defaults);
   }
   return added;
 }
@@ -444,6 +467,8 @@ export async function nextDue(db: Db, path: string, now: number): Promise<number
 export async function deleteDeck(db: Db, path: string): Promise<void> {
   const t = subtree(path);
   await transaction(db as SQLiteDatabase, async (txn) => {
+    // Not left to the foreign key's cascade: the connection may not have foreign_keys on.
+    await txn.runAsync(`DELETE FROM anki_revlog WHERE card_id IN (SELECT id FROM anki_cards WHERE ${t.sql})`, ...t.params);
     await txn.runAsync(`DELETE FROM anki_cards WHERE ${t.sql}`, ...t.params);
     await txn.runAsync('DELETE FROM anki_deck_limits WHERE path = ? OR substr(path, 1, ?) = ?', ...t.params);
     await txn.runAsync('DELETE FROM anki_decks WHERE name = ? OR substr(name, 1, ?) = ?', ...t.params);

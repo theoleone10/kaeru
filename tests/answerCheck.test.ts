@@ -47,11 +47,23 @@ describe('checkAnswer', () => {
   });
 
   it('catches the wa/ha, e/he, o/wo romaji traps', () => {
-    expect(checkAnswer('わ', { accepted_answers: ['は'] })).toEqual({ kind: 'kana-trap', suggestion: 'は' });
-    expect(checkAnswer('え', { accepted_answers: ['へ'] })).toEqual({ kind: 'kana-trap', suggestion: 'へ' });
-    expect(checkAnswer('お', { accepted_answers: ['を'] })).toEqual({ kind: 'kana-trap', suggestion: 'を' });
-    expect(checkAnswer('にわ', { accepted_answers: ['には'] })).toEqual({ kind: 'kana-trap', suggestion: 'には' });
+    expect(checkAnswer('わ', { accepted_answers: ['は'] })).toEqual({ kind: 'kana-trap', suggestion: 'は', particle: 'は' });
+    expect(checkAnswer('え', { accepted_answers: ['へ'] })).toEqual({ kind: 'kana-trap', suggestion: 'へ', particle: 'へ' });
+    expect(checkAnswer('お', { accepted_answers: ['を'] })).toEqual({ kind: 'kana-trap', suggestion: 'を', particle: 'を' });
+    expect(checkAnswer('にわ', { accepted_answers: ['には'] })).toEqual({ kind: 'kana-trap', suggestion: 'には', particle: 'は' });
     expect(isRetry(checkAnswer('わ', { accepted_answers: ['は'] }))).toBe(true);
+  });
+
+  it('names the particle that was typed wrong, not the whole answer', () => {
+    expect(checkAnswer('でわありません', { accepted_answers: ['ではありません'] })).toEqual({
+      kind: 'kana-trap',
+      suggestion: 'ではありません',
+      particle: 'は',
+    });
+    expect(checkAnswer('がっこうえ', { accepted_answers: ['学校へ', 'がっこうへ'] })).toMatchObject({ kind: 'kana-trap', particle: 'へ' });
+    expect(checkAnswer('ほんお', { accepted_answers: ['ほんを'] })).toMatchObject({ kind: 'kana-trap', particle: 'を' });
+    // Only the swapped particle counts: the other わ stays as typed.
+    expect(checkAnswer('わたしわ', { accepted_answers: ['わたしは'] })).toMatchObject({ kind: 'kana-trap', particle: 'は' });
   });
 
   it('does not treat a correct わ as a trap', () => {

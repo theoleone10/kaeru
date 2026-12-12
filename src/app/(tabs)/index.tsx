@@ -22,6 +22,7 @@ import { sentencePracticeOn } from '@/sentence/grader';
 import { useModelState } from '@/sentence/model';
 import { sentenceDoneIds } from '@/sentence/repo';
 import { todaysReviews } from '@/srs/queue';
+import { startOfLocalDay } from '@/stats/dates';
 import { useDayMilestones } from '@/sound/useMilestoneSounds';
 import { useApp } from '@/state/AppProvider';
 import { maxFontScale } from '@/theme/textScale';
@@ -44,21 +45,24 @@ export default function Line() {
   const twoColumn = isTwoColumn(width);
   const side = sidePadding(width, twoColumn ? WIDE_WIDTH : READABLE_WIDTH);
   const go = useGo();
-  const { today, nextStop, kanaNext } = go;
+  const { today, nextStop, card } = go;
   const { plan, streak } = today;
   useDayMilestones({ loaded: today.loaded, allDone: plan.allDone, streak: streak.days, goalMetToday: streak.goalMetToday });
-  const params = useLocalSearchParams<{ level?: string }>();
+  const params = useLocalSearchParams<{ level?: string; at?: string }>();
 
-  // Which line is showing: the one you picked, else the kana line while you're on it, else the next stop's.
+  // Which line is showing: the one you picked, else the kana line while Go is on it, else the next stop's.
   const [chosen, setChosen] = useState<LineId | null>(null);
-  // Opening a line from Progress (?level=) wins over the one picked here before.
-  const [seenLevel, setSeenLevel] = useState(params.level);
-  if (params.level !== seenLevel) {
-    setSeenLevel(params.level);
+  // Opening a line from Progress (?level=, with ?at= so the same level again counts too) wins over the one picked here before.
+  const opened = `${params.level ?? ''}@${params.at ?? ''}`;
+  const [seenOpened, setSeenOpened] = useState(opened);
+  if (opened !== seenOpened) {
+    setSeenOpened(opened);
     setChosen(null);
   }
   const fromParams = (LEVELS as readonly string[]).includes(params.level ?? '') ? (params.level as JlptLevel) : null;
-  const lineId: LineId = chosen ?? fromParams ?? (kanaNext ? 'kana' : (nextStop?.level ?? 'N5'));
+  // The kana line only while kana is studied: turned off, a kana line picked before falls back.
+  const picked = chosen === 'kana' && !settings.studyKana ? null : chosen;
+  const lineId: LineId = picked ?? fromParams ?? (card.kind === 'kana' ? 'kana' : (nextStop?.level ?? 'N5'));
   const [searching, setSearching] = useState(false);
   const [query, setQuery] = useState('');
 
@@ -72,10 +76,11 @@ export default function Line() {
     }, [db, sentencesOn]),
   );
 
-  const day = new Date(today.now).toDateString();
+  // Noon today: the same for the whole day, so the dots don't change with the clock.
+  const noon = startOfLocalDay(today.now) + 12 * 60 * 60 * 1000;
   const dueIds = useMemo(
-    () => new Set(todaysReviews(cards, Date.parse(day) + 12 * 60 * 60 * 1000, { maxPerDay: settings.grammarMaxReviewsPerDay, rng: () => 0.5 }).queue.map((c) => c.grammar_id)),
-    [cards, settings.grammarMaxReviewsPerDay, day],
+    () => new Set(todaysReviews(cards, noon, { maxPerDay: settings.grammarMaxReviewsPerDay, rng: () => 0.5 }).queue.map((c) => c.grammar_id)),
+    [cards, settings.grammarMaxReviewsPerDay, noon],
   );
 
   const space = useTabBarSpace();
@@ -265,17 +270,9 @@ function NextStopCard({ go }: { go: Go }) {
       break;
   }
 
-  return (
-    <Pressable
-      onPress={open}
-      disabled={!open}
-      accessibilityRole={open ? 'button' : undefined}
-      accessibilityLabel={`${eyebrow}. ${title}. ${detail ?? ''}`}
-      style={({ pressed }) => [
-        styles.card,
-        { backgroundColor: colors.surface, borderColor: isDark ? colors.border : 'transparent', boxShadow: isDark ? undefined : '0px 4px 20px rgba(27,31,51,0.10)', opacity: pressed ? 0.85 : 1 },
-      ]}
-    >
+  const label = `${eyebrow}. ${title}. ${detail ?? ''}`;
+  const face = (
+    <>
       <T variant="small" color={eyebrowColor} jp={false} style={{ fontWeight: '800', letterSpacing: 0.6, fontSize: 12 }} numberOfLines={1}>
         {eyebrow}
       </T>
@@ -287,14 +284,34 @@ function NextStopCard({ go }: { go: Go }) {
           {detail}
         </T>
       ) : null}
+    </>
+  );
+
+  // The card's face and its extra button are siblings, so VoiceOver can reach both.
+  return (
+    <View
+      style={[
+        styles.card,
+        { backgroundColor: colors.surface, borderColor: isDark ? colors.border : 'transparent', boxShadow: isDark ? undefined : '0px 4px 20px rgba(27,31,51,0.10)' },
+      ]}
+    >
+      {open ? (
+        <Pressable onPress={open} accessibilityRole="button" accessibilityLabel={label} style={({ pressed }) => [styles.face, { opacity: pressed ? 0.85 : 1 }]}>
+          {face}
+        </Pressable>
+      ) : (
+        <View accessible accessibilityLabel={label} style={styles.face}>
+          {face}
+        </View>
+      )}
       {extra && (
-        <Pressable onPress={extra.onPress} accessibilityRole="button" style={({ pressed }) => [styles.extra, { backgroundColor: extra.soft, opacity: pressed ? 0.7 : 1 }]}>
+        <Pressable onPress={extra.onPress} accessibilityRole="button" accessibilityLabel={extra.label} style={({ pressed }) => [styles.extra, { backgroundColor: extra.soft, opacity: pressed ? 0.7 : 1 }]}>
           <T variant="body" color={extra.ink} style={{ fontWeight: '800', fontSize: 15, lineHeight: 20 }}>
             {extra.label}
           </T>
         </Pressable>
       )}
-    </Pressable>
+    </View>
   );
 }
 
@@ -337,6 +354,7 @@ const styles = StyleSheet.create({
   floatTop: { position: 'absolute', top: 0, left: 0, right: 0 },
   columns: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
   sideColumn: { width: 380, paddingTop: spacing.sm },
-  card: { borderRadius: radius.lg, borderWidth: 1, padding: spacing.lg, gap: 2, alignSelf: 'center', width: '100%', maxWidth: READABLE_WIDTH },
+  card: { borderRadius: radius.lg, borderWidth: 1, padding: spacing.lg, alignSelf: 'center', width: '100%', maxWidth: READABLE_WIDTH },
+  face: { gap: 2 },
   extra: { alignSelf: 'flex-start', minHeight: 40, paddingHorizontal: 14, borderRadius: 20, justifyContent: 'center', marginTop: spacing.sm },
 });

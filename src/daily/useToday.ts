@@ -4,14 +4,15 @@ import { useCallback, useEffect, useState } from 'react';
 import { useAnkiVersion } from '../anki/changes';
 import { ALL_DECKS, ankiToday } from '../anki/repo';
 import { curriculum } from '../content/loader';
+import { passedKanaLessons } from '../kana/repo';
 import { getActivityTimes } from '../db/repo';
 import { lessonsLearnedToday } from '../srs/lessons';
 import { todaysReviews } from '../srs/queue';
-import { dayKey } from '../stats/dates';
-import { getGoalDays, goalMetDayKeys, markGoalDays, timeGoalDays } from '../stats/goalDays';
+import { dayKey, startOfLocalDay } from '../stats/dates';
+import { dailyGoalDays, getGoalDays, goalMetDayKeys, markGoalDays } from '../stats/goalDays';
 import { computeStreak } from '../stats/streak';
 import { useApp, useNow } from '../state/AppProvider';
-import { dailyPracticeMinutes, daysLeftInWeek, goalActiveOn, goalDoneMs } from '../time/goals';
+import { daysLeftInWeek, goalActiveOn, goalDoneMs } from '../time/goals';
 import { startOfDay, totalsByActivity } from '../time/model';
 import { useTime } from '../time/TimeProvider';
 import { dailyPlan, type DayPlan, type StepId } from './plan';
@@ -27,6 +28,7 @@ interface Loaded {
   firstDeck: string | null;
   activity: number[];
   goalDays: string[];
+  kanaPassedToday: boolean;
 }
 
 export interface Today {
@@ -69,12 +71,14 @@ export function useToday(): Today {
   // Reload whenever the screen comes into focus, or progress changes while it's open.
   const load = useCallback(async () => {
     const t = Date.now();
-    const [anki, activity, goalDays] = await Promise.all([
+    const [anki, activity, goalDays, kana] = await Promise.all([
       ankiToday(db, t, { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }),
       getActivityTimes(db, t - 400 * DAY),
       getGoalDays(db, t - 400 * DAY),
+      passedKanaLessons(db),
     ]);
-    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
+    const kanaPassedToday = [...kana.values()].some((at) => at >= startOfLocalDay(t));
+    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays, kanaPassedToday });
     // `cards`, `entries`, `ankiVersion` and `today` are deliberate triggers: progress or decks change, or midnight rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, ankiVersion, today]);
@@ -93,7 +97,7 @@ export function useToday(): Today {
   const grammar = todaysReviews(cards, now, { maxPerDay: settings.grammarMaxReviewsPerDay });
   const grammarDue = grammar.queue.length;
   const timeTodayMs = [...totalsByActivity(entries, startOfDay(now), startOfDay(now) + 2 * DAY, now).values()].reduce((a, b) => a + b, 0);
-  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsNewLeft: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
+  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsNewLeft: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [], kanaPassedToday: false };
 
   const plan = dailyPlan({
     newGoal: settings.dailyNewGrammar,
@@ -108,6 +112,7 @@ export function useToday(): Today {
     cardsReviewedToday: l.cardsReviewedToday,
     // Goals for a hidden or deleted activity are left out until it's back, and so are
     // goals for other days of the week.
+    kanaPassedToday: l.day === today && l.kanaPassedToday,
     timeGoals: settings.timeGoals.flatMap((g) => {
       const activity = g.activityId === null ? null : activityById.get(g.activityId);
       if (activity === undefined || activity?.archived || !goalActiveOn(g, now)) return [];
@@ -115,10 +120,15 @@ export function useToday(): Today {
     }),
   });
 
-  // Save goal days as they happen: today's once any task is done. Recent days whose time goal
-  // was met by time logged afterwards count too.
-  const timeGoalMs = dailyPracticeMinutes(settings.timeGoals, now) * 60 * 1000;
-  const reached = [...timeGoalDays(entries, timeGoalMs, now), ...goalMetDayKeys(loaded?.day ?? null, now, plan.goalMet)];
+  // Save goal days as they happen: today's once any task is done. Recent days on which a daily
+  // time goal that applied that day was met by time logged afterwards count too (goals for a
+  // hidden or deleted activity are left out, as in the plan).
+  const dayGoals = settings.timeGoals.filter((g) => {
+    if (g.activityId === null) return true;
+    const activity = activityById.get(g.activityId);
+    return activity !== undefined && !activity.archived;
+  });
+  const reached = [...dailyGoalDays(entries, dayGoals, now), ...goalMetDayKeys(loaded?.day ?? null, now, plan.goalMet)];
   const missing = reached.filter((d) => !l.goalDays.includes(d));
   const missingKey = missing.join(',');
   useEffect(() => {

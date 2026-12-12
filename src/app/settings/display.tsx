@@ -13,17 +13,18 @@ export default function DisplaySettings() {
           <View style={[styles.segmented, { backgroundColor: colors.surfaceAlt }]} accessibilityRole="radiogroup">
             {(['system', 'light', 'dark'] as ThemePreference[]).map((t) => {
               const active = settings.theme === t;
+              const name = t === 'system' ? 'Auto' : t === 'light' ? 'Light' : 'Dark';
               return (
                 <Pressable
                   key={t}
                   onPress={() => updateSettings({ theme: t })}
                   accessibilityRole="radio"
-                  accessibilityLabel={`${t} appearance`}
+                  accessibilityLabel={name}
                   accessibilityState={{ selected: active, checked: active }}
                   style={[styles.segment, active && [styles.segmentOn, { backgroundColor: colors.surface }]]}
                 >
                   <T variant="small" color={active ? colors.accentInk : colors.textMuted} style={{ fontSize: 14, lineHeight: 20, fontWeight: active ? '800' : '700' }}>
-                    {t === 'system' ? 'Auto' : t === 'light' ? 'Light' : 'Dark'}
+                    {name}
                   </T>
                 </Pressable>
               );

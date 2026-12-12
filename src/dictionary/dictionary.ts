@@ -1,8 +1,9 @@
-import { deinflect, entryTypes } from './deinflect';
+import { deinflect, entryTypes, W } from './deinflect';
 
 /*
- * Word lookup for press-and-hold: a JMdict word list (scripts/make-dictionary.py) with the
- * words found longest first, after undoing verb and adjective endings. Pure: the data is
+ * Word lookup for press-and-hold: a JMdict word list (scripts/make-dictionary.py), a sentence
+ * split into the fewest words (longest first on ties) after undoing verb and adjective endings,
+ * with furigana picking among readings. Pure: the data is
  * handed in, so tests use it straight from the file and the app loads it once (load.ts).
  */
 
@@ -96,19 +97,90 @@ export function buildDictionary(raw: RawDictionary): Dictionary {
   return { entries, index, maxLength: Math.min(maxLength, MAX_WORD) };
 }
 
+/** Furigana where a word starts: the ruby group's reading and how many characters of the text it covers. */
+export interface Hint {
+  reading: string;
+  length: number;
+}
+/** A hint as a bare reading (no okurigana check) or with the ruby group's length. */
+export type HintInput = string | Hint;
+export type HintAt = (start: number) => HintInput | undefined;
+
+const asHint = (hint?: HintInput): Hint | undefined => (hint === undefined || hint === '' ? undefined : typeof hint === 'string' ? { reading: hint, length: 0 } : hint);
+const hintReading = (hint?: HintInput) => asHint(hint)?.reading;
+
+/**
+ * Kana words that are far more common than other words read the same way, though the word
+ * list's ranks (newspaper frequency) say otherwise: いる is 居る, not 要る; なる is 成る, not 生る.
+ */
+const CORE_KANA: Record<string, string> = {
+  いる: '居る',
+  なる: '成る',
+  ある: '有る',
+  いく: '行く',
+  くれる: '呉れる',
+  おく: '置く',
+  みる: '見る',
+  もらう: '貰う',
+  しまう: '仕舞う',
+  あげる: '上げる',
+  できる: '出来る',
+  ところ: '所',
+  とき: '時',
+  よい: '良い',
+};
+const isCore = (m: Match) => !hasKanji(m.key) && CORE_KANA[m.key] !== undefined && m.entry.forms.includes(CORE_KANA[m.key]);
+/** Written in kana as a matter of course (particles, katakana words, words usually in kana). */
+const kanaWord = (m: Match) => m.entry.forms.length === 0 || m.entry.usuallyKana || isCore(m);
+
+/**
+ * The reading furigana gives a dictionary form: the ruby group's reading plus the kana that follow
+ * it in the form (とめる for 止める under {止|と}). 来る reads き or こ in its forms, く in the dictionary.
+ */
+function hintedReading(entry: Entry, key: string, h: Hint): Hint {
+  const reading = entry.types & W.VK && /^[きこ]/.test(h.reading) ? `く${h.reading.slice(1)}` : h.reading;
+  let end = h.length;
+  if (end <= 0 || end > key.length) return { reading, length: h.length };
+  while (end < key.length && !hasKanji(key[end])) end++;
+  return { reading: reading + key.slice(h.length, end), length: h.length };
+}
+
+/**
+ * How far the furigana disagrees with a match: 0 fits, 1 the kana after the ruby group don't
+ * (止める read とどめる over {止|と}める), 2 no reading starts with the furigana at all.
+ */
+function hintMiss(m: Match, text: string, hint?: HintInput): number {
+  const h = asHint(hint);
+  if (!h) return 0;
+  const base = hintedReading(m.entry, '', { reading: h.reading, length: 0 }).reading;
+  const readings = m.entry.readings.filter((r) => r.text.startsWith(base));
+  if (!readings.length) return 2;
+  // Only when the dictionary form starts with the ruby group's own text (止める for 止めた).
+  if (h.length > 0 && m.key.startsWith(text.slice(0, h.length))) {
+    const want = hintedReading(m.entry, m.key, h).reading;
+    if (want !== base && !readings.some((r) => r.text.startsWith(want))) return 1;
+  }
+  return 0;
+}
+
 /** How well an entry fits text written this way (lower is better). */
-function fit(m: Match, text: string, hint?: string): number {
+function fit(m: Match, text: string, hint?: HintInput): number {
   const { entry } = m;
-  let score = entry.rank;
+  // Ranks only order newspaper words (1–48); other common words are 50. Among common words
+  // they're a light tie-break, so an undone ending (売れる read as 売る) costs far more.
+  let score = entry.rank <= 50 ? entry.rank / 5 : 30;
   const kanaText = !hasKanji(text);
-  if (kanaText && entry.forms.length > 0 && !entry.usuallyKana) score += 60; // はし is more likely a kana word than 箸 written out
-  if (hint && !entry.readings.some((r) => r.text.startsWith(hint))) score += 120; // the furigana says it's read another way
-  score += m.reasons.length * 2;
+  if (isCore(m)) score -= 8;
+  else if (kanaText && entry.forms.length > 0 && !entry.usuallyKana) score += 60; // はし is more likely a kana word than 箸 written out
+  const miss = hintMiss(m, text, hint);
+  if (miss === 2) score += 120; // the furigana says it's read another way
+  else if (miss === 1) score += 40;
+  score += m.reasons.length * 25;
   return score;
 }
 
 /** Every dictionary word `text` can be read as, best first. */
-export function lookup(dict: Dictionary, text: string, hint?: string): Match[] {
+export function lookup(dict: Dictionary, text: string, hint?: HintInput): Match[] {
   if (!text || !isJapaneseChar(text[0])) return [];
   const found = new Map<number, Match>();
   // Text ending in kanji has no ending to undo.
@@ -121,35 +193,78 @@ export function lookup(dict: Dictionary, text: string, hint?: string): Match[] {
       if (!prev || prev.reasons.length > d.reasons.length) found.set(id, { entry, key: d.term, reasons: d.reasons });
     }
   }
-  return [...found.values()].sort((a, b) => fit(a, text, hint) - fit(b, text, hint) || a.entry.id - b.entry.id);
+  const scored = [...found.values()].map((m) => ({ m, s: fit(m, text, hint) }));
+  return scored.sort((a, b) => a.s - b.s || a.m.entry.id - b.m.entry.id).map((x) => x.m);
 }
 
-/** Split text into words, longest dictionary match first, left to right. */
-export function segment(dict: Dictionary, text: string, hintAt?: (start: number) => string | undefined): Token[] {
-  const out: Token[] = [];
-  let i = 0;
-  while (i < text.length) {
+/**
+ * The words that can start at `i`, longest first. Where furigana starts at `i`, a stretch whose
+ * words are all read another way doesn't count ({今日|きょう}は is 今日 + は, not 今日は "hello"),
+ * unless no stretch fits it.
+ */
+function candidatesAt(dict: Dictionary, text: string, i: number, hint?: HintInput): Token[] {
+  const all: Token[] = [];
+  for (let len = Math.min(SCAN, text.length - i); len >= 1; len--) {
+    const s = text.slice(i, i + len);
+    if (![...s].every(isJapaneseChar)) continue;
+    const matches = lookup(dict, s, hint);
+    if (matches.length) all.push({ start: i, end: i + len, text: s, matches });
+  }
+  if (!asHint(hint)) return all;
+  const fitting = all
+    .map((t) => ({ ...t, matches: t.matches.filter((m) => hintMiss(m, t.text, hint) === 0) }))
+    .filter((t) => t.matches.length > 0);
+  return fitting.length ? fitting : all;
+}
+
+/** Kana that only spell words usually written in kanji (がい 害 in 友達がいます). */
+const kanjiWordInKana = (t: Token) => !hasKanji(t.text) && !t.matches.some(kanaWord);
+
+/** Kana that stand alone (particles, だ, the prefixes お and ご); other lone kana are usually a piece of a longer word. */
+const LONE_KANA = new Set([...'はがをにでとものへやかよねなさしわぞだおご']);
+
+/**
+ * What a word costs in `segment`: each word 1, so fewer, longer words win. A kanji word spelled
+ * in kana costs more (an inflected one more still: verbs keep their kanji), but less than two
+ * words, so はなちゃん is still 花 + ちゃん; so does a lone kana that isn't a particle (あと + は,
+ * not あ + とは).
+ */
+function wordCost(t: Token): number {
+  if (!t.matches.length) return 2.5;
+  if (kanjiWordInKana(t)) return t.matches.some((m) => m.reasons.length === 0) ? 1.75 : 2.25;
+  if (t.text.length === 1 && !hasKanji(t.text) && !LONE_KANA.has(t.text)) return 1.75;
+  return 1;
+}
+
+/**
+ * Split text into words: the fewest words that cover it, a kanji word spelled in kana costing a
+ * little more (so 友達がいます is が + います, not がい 害 + ます), ties going to the longest word first.
+ */
+export function segment(dict: Dictionary, text: string, hintAt?: HintAt): Token[] {
+  const n = text.length;
+  const cost = new Array<number>(n + 1).fill(Infinity);
+  const pick = new Array<Token | null>(n + 1).fill(null);
+  cost[n] = 0;
+  for (let i = n - 1; i >= 0; i--) {
     if (!isJapaneseChar(text[i])) {
       let j = i + 1;
-      while (j < text.length && !isJapaneseChar(text[j])) j++;
-      out.push({ start: i, end: j, text: text.slice(i, j), matches: [] });
-      i = j;
+      while (j < n && !isJapaneseChar(text[j])) j++;
+      pick[i] = { start: i, end: j, text: text.slice(i, j), matches: [] };
+      cost[i] = cost[j];
       continue;
     }
-    let token: Token | null = null;
-    for (let len = Math.min(SCAN, text.length - i); len >= 1; len--) {
-      const s = text.slice(i, i + len);
-      if (![...s].every(isJapaneseChar)) continue;
-      const matches = lookup(dict, s, hintAt?.(i));
-      if (matches.length) {
-        token = { start: i, end: i + len, text: s, matches };
-        break;
+    const cands = candidatesAt(dict, text, i, hintAt?.(i));
+    if (!cands.length) cands.push({ start: i, end: i + 1, text: text[i], matches: [] });
+    for (const t of cands) {
+      const c = wordCost(t) + cost[t.end];
+      if (c < cost[i] - 1e-9) {
+        cost[i] = c;
+        pick[i] = t;
       }
     }
-    token ??= { start: i, end: i + 1, text: text[i], matches: [] };
-    out.push(token);
-    i = token.end;
   }
+  const out: Token[] = [];
+  for (let i = 0; i < n; i = pick[i]!.end) out.push(pick[i]!);
   return out;
 }
 
@@ -161,7 +276,7 @@ export interface WordAt {
 }
 
 /** The word under character `index` of `text`, and the other words it could be part of. */
-export function wordAt(dict: Dictionary, text: string, index: number, hintAt?: (start: number) => string | undefined): WordAt | null {
+export function wordAt(dict: Dictionary, text: string, index: number, hintAt?: HintAt): WordAt | null {
   if (index < 0 || index >= text.length) return null;
   const tokens = segment(dict, text, hintAt);
   const word = tokens.find((t) => t.start <= index && index < t.end);
@@ -184,7 +299,8 @@ export function wordAt(dict: Dictionary, text: string, index: number, hintAt?: (
 }
 
 /** The reading to show with a written form, preferring one that starts with `hint`. */
-export function readingFor(entry: Entry, form: string | null, hint?: string): string {
+export function readingFor(entry: Entry, form: string | null, hintInput?: HintInput): string {
+  const hint = hintReading(hintInput);
   const i = form ? entry.forms.indexOf(form) : -1;
   const fits = entry.readings.filter((r) => (i < 0 ? true : !r.noKanji && (r.only === null || r.only.includes(i))));
   const list = fits.length ? fits : entry.readings;
@@ -201,7 +317,8 @@ export interface WordCard {
  * What goes on a card for a match: the written form (kanji where the word is usually written
  * with them), its reading (empty when the word is written in kana) and the first senses.
  */
-export function cardFor(m: Match, hint?: string): WordCard {
+export function cardFor(m: Match, hintInput?: HintInput): WordCard {
+  const hint = hintReading(hintInput);
   const { entry, key } = m;
   const asForm = entry.forms.includes(key) ? key : null;
   let word: string;
@@ -212,6 +329,14 @@ export function cardFor(m: Match, hint?: string): WordCard {
     const idx = r && !r.noKanji ? (r.only?.[0] ?? 0) : -1;
     word = idx >= 0 ? entry.forms[idx] : key;
   } else word = key;
-  const reading = hasKanji(word) ? readingFor(entry, entry.forms.includes(word) ? word : null, word === key ? hint : key) : '';
+  const h = asHint(hintInput);
+  // Furigana over the word itself picks its reading, with the kana after the ruby group when given.
+  const wanted = word === key ? (h ? hintedReading(entry, key, h).reading : hint) : key;
+  const form = entry.forms.includes(word) ? word : null;
+  let reading = '';
+  if (hasKanji(word)) {
+    reading = readingFor(entry, form, wanted);
+    if (wanted && hint && wanted !== hint && !reading.startsWith(wanted)) reading = readingFor(entry, form, hint);
+  }
   return { word, reading, meaning: entry.senses.slice(0, 3).join('; ') };
 }

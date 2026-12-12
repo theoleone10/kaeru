@@ -69,11 +69,12 @@ export function TimeProvider({ children }: { children: ReactNode }) {
    * here, and start the timer again.
    */
   const change = useCallback(
-    (job: (now: number) => Promise<unknown>) =>
+    <T,>(job: (now: number) => Promise<T>) =>
       serial(async () => {
         await drainShortcutInbox(db).catch(() => false);
-        await job(Date.now());
+        const result = await job(Date.now());
         await load();
+        return result;
       }),
     [db, serial, load],
   );
@@ -114,12 +115,19 @@ export function TimeProvider({ children }: { children: ReactNode }) {
 
   const command = useCallback(
     async (cmd: TimerCommand, source = 'shortcut') => {
-      await change((now) => {
-        if (cmd.kind === 'start') return startTimer(db, cmd.activity, now, source, cmd.note);
-        if (cmd.kind === 'stop') return stopTimer(db, now);
+      const done = await change(async (now): Promise<'started' | 'stopped'> => {
+        if (cmd.kind === 'start') {
+          await startTimer(db, cmd.activity, now, source, cmd.note);
+          return 'started';
+        }
+        if (cmd.kind === 'stop') {
+          await stopTimer(db, now);
+          return 'stopped';
+        }
+        // A toggle can go either way.
         return toggleTimer(db, cmd.activity, now, source, cmd.note);
       });
-      playSound(cmd.kind === 'stop' ? 'stop' : 'start');
+      playSound(done === 'stopped' ? 'stop' : 'start');
     },
     [db, change],
   );

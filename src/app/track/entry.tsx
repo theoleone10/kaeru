@@ -7,7 +7,7 @@ import { BottomBar, Chip, Input } from '@/components/FormControls';
 import { Button, Rule, Section, T } from '@/components/ui';
 import { useApp, useNow } from '@/state/AppProvider';
 import { entryDuration, formatDuration, type TimeEntry } from '@/time/model';
-import { addEntry, deleteEntry, updateEntry } from '@/time/repo';
+import { addEntry, deleteEntry, getEntry, updateEntry } from '@/time/repo';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
 import { useSidePadding } from '@/theme/layout';
@@ -36,7 +36,11 @@ export default function EntryEditor() {
     if (activityId == null) return;
     setBusy(true);
     try {
-      if (existing) await updateEntry(db, existing.id, { activity_id: activityId, started_at: start, ended_at: end, note: note.trim() });
+      if (existing) {
+        // Still running when the editor opened: if it was stopped since (e.g. by a shortcut), keep that end rather than restart it.
+        const stored = end == null ? await getEntry(db, existing.id) : null;
+        await updateEntry(db, existing.id, { activity_id: activityId, started_at: start, ended_at: end ?? stored?.ended_at ?? null, note: note.trim() });
+      }
       else await addEntry(db, { activity_id: activityId, started_at: start, ended_at: end ?? Date.now(), note: note.trim() });
       await refresh();
       router.back();
