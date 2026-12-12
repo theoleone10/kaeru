@@ -94,12 +94,14 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
         hitSlop={4}
         style={({ pressed }) => [styles.go, { backgroundColor: tone.face, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] }]}
       >
-        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goVerb}>
+        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={action.detail ? styles.goVerb : styles.goAlone}>
           {action.verb}
         </T>
-        <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goDetail}>
-          {action.detail}
-        </T>
+        {action.detail ? (
+          <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goDetail}>
+            {action.detail}
+          </T>
+        ) : null}
       </Pressable>
     </View>
   );
@@ -122,5 +124,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
   },
   goVerb: { fontSize: 13, lineHeight: 16, fontWeight: '800', opacity: 0.92 },
+  goAlone: { fontSize: 17, lineHeight: 22, fontWeight: '800' },
   goDetail: { fontSize: 16, lineHeight: 21, fontWeight: '800', maxWidth: GO - 8 },
 });

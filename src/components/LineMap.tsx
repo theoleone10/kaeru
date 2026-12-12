@@ -5,35 +5,17 @@ import { Alert, FlatList, Pressable, StyleSheet, useWindowDimensions, View } fro
 import { toKana } from 'wanakana';
 import { Icon } from '@/components/Icon';
 import { Mascot } from '@/components/Mascot';
+import { MetroMap, type MetroStop, type StopStatus } from '@/components/MetroMap';
 import { T } from '@/components/ui';
 import { curriculum } from '@/content/loader';
-import type { GrammarPoint, JlptLevel } from '@/content/types';
-import { stationCode, stationOf, unitsFor, type Station } from '@/content/units';
+import { LEVELS, type GrammarPoint, type JlptLevel } from '@/content/types';
+import { stationCode, stationOf, unitsFor } from '@/content/units';
 import { markKnown } from '@/db/repo';
 import { katakanaToHiragana } from '@/review/normalize';
 import { isMastered } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
-import { grow, textScale } from '@/theme/textScale';
-import { useFontScale } from '@/theme/useTextScale';
-import { dark, spacing, TAP, type LineColors } from '@/theme/colors';
+import { spacing, TAP } from '@/theme/colors';
 import { sidePadding } from '@/theme/layout';
-
-const UNIT_H = 44;
-const STATION_H = 58;
-const CURRENT_H = 70;
-
-/**
- * Row heights for the map at the phone's text size: the rows are a fixed height (so the list can
- * jump to your unit), and grow by however much their two lines of text grow.
- */
-function mapRowHeights(fontScale: number): { unit: number; station: number; here: number } {
-  const small = grow(18, textScale(fontScale, 13));
-  return {
-    unit: Math.max(UNIT_H, Math.ceil(18 * textScale(fontScale, 13)) + 20),
-    station: STATION_H + grow(24, textScale(fontScale, 17)) + small,
-    here: CURRENT_H + grow(24, textScale(fontScale, 18)) + small,
-  };
-}
 
 const fold = (s: string) => katakanaToHiragana(s.toLowerCase());
 // Japanese side (title + structure) and English side (meaning) are searched separately
@@ -52,133 +34,45 @@ function matches(p: GrammarPoint, q: string): boolean {
   return idx.jp.includes(q) || idx.en.includes(q);
 }
 
-type Status = 'mastered' | 'learned' | 'current' | 'ahead';
-type Row =
-  | { kind: 'unit'; unit: number; first: boolean; count: number; done: number; points: GrammarPoint[] }
-  | { kind: 'station'; station: Station; status: Status; last: boolean; nextTravelled: boolean };
-
-const MARKER = 32;
-/** The amber of a stop that's due for review (the same amber as Go when it's Cards). */
-const DUE_AMBER = '#E09A1E';
-const CURRENT_MARKER = 46;
-
-/** Round station marker: gold star (mastered), line-coloured check (learned), the frog (you are here), or the station number. An amber dot marks a stop due for review. */
-function StationMarker({ station, status, line, due }: { station: Station; status: Status; line: LineColors; due?: boolean }) {
-  const { colors } = useApp();
-  if (status === 'current') {
-    return (
-      <View style={[styles.ring, { borderColor: colors.background, borderRadius: CURRENT_MARKER / 2 + 3 }]}>
-        <View style={[styles.currentMarker, { backgroundColor: colors.accentSoft, borderColor: colors.accentInk }]}>
-          <Mascot size={32} mood="happy" />
-        </View>
-      </View>
-    );
-  }
-  if (status === 'learned' || status === 'mastered') {
-    const mastered = status === 'mastered';
-    return (
-      <View style={[styles.ring, { borderColor: colors.background }]} accessibilityLabel={mastered ? 'Mastered' : 'Learned'}>
-        <View style={[styles.marker, { backgroundColor: mastered ? colors.gold : line.line }]}>
-          <Icon name={mastered ? 'star' : 'check'} size={mastered ? 18 : 16} color="#FFFFFF" filled={mastered} strokeWidth={3.2} />
-        </View>
-        {due && <View style={[styles.due, { backgroundColor: DUE_AMBER, borderColor: colors.background }]} accessibilityLabel="Due for review" />}
-      </View>
-    );
-  }
-  return (
-    <View style={[styles.ring, { borderColor: colors.background }]}>
-      <View style={[styles.marker, { backgroundColor: colors.surface, borderWidth: 2, borderColor: colors === dark ? colors.border : colors.borderStrong }]}>
-        <T variant="small" color={colors.textMuted} style={{ fontSize: 12, lineHeight: 14, fontWeight: '800' }} jp={false}>
-          {station.number}
-        </T>
-      </View>
-    </View>
-  );
-}
-
-/** Solid line where you've travelled, dots ahead. */
-function Track({ solid, color, dots, style }: { solid: boolean; color: string; dots: string; style?: { top?: number | `${number}%`; bottom?: number | `${number}%` } }) {
-  if (solid) return <View style={[styles.track, { backgroundColor: color }, style]} />;
-  return (
-    <View style={[styles.dotTrack, style]}>
-      {Array.from({ length: 6 }, (_, i) => (
-        <View key={i} style={{ width: 4, height: 4, borderRadius: 2, backgroundColor: dots }} />
-      ))}
-    </View>
-  );
-}
-
 /** Grammar points whose title, structure or meaning match a search (Japanese, romaji or English), across every line. */
 export function searchGrammar(query: string): GrammarPoint[] {
   const q = fold(query.trim());
   return q ? curriculum.filter((p) => matches(p, q)) : [];
 }
 
-/** One line of the map: its units and stops, from the first stop to the last, opening at the unit you're on. */
+/** One line of the map, drawn as a metro line from its first stop to its last, opening at the next stop. */
 export function LineMap({
   level,
   dueIds,
   sentenceDone,
-  header,
   padTop = 0,
   padBottom,
   side,
+  onChangeLine,
 }: {
   level: JlptLevel;
   /** Stops due for review today: they get an amber dot. */
   dueIds: ReadonlySet<string>;
   /** Stops with a correct practice sentence get a pencil (sentence practice on). */
   sentenceDone: ReadonlySet<string> | null;
-  header?: React.ReactElement;
   padTop?: number;
   padBottom: number;
   side: number;
+  /** Change to another line, from the transfer at the end of this one. */
+  onChangeLine?: (level: JlptLevel) => void;
 }) {
   const db = useSQLiteContext();
-  const { colors, lines, cardsById, refresh } = useApp();
-  const fontScale = useFontScale();
-  const heights = useMemo(() => mapRowHeights(fontScale), [fontScale]);
+  const { lines, cardsById, refresh } = useApp();
   const line = lines[level];
-  const dots = colors === dark ? colors.textFaint : colors.borderStrong;
-
-  const { rows, current, startIndex, layout } = useMemo(() => {
-    const units = unitsFor(level);
-    const stations = units.flatMap((u) => u.stations);
-    const currentStation = stations.find((s) => !cardsById.has(s.point.id)) ?? stations[stations.length - 1];
-    const out: Row[] = [];
-    units.forEach((u, ui) => {
-      const done = u.stations.filter((s) => cardsById.has(s.point.id)).length;
-      out.push({ kind: 'unit', unit: u.number, first: ui === 0, count: u.stations.length, done, points: u.stations.map((s) => s.point) });
-      u.stations.forEach((s, si) => {
-        const card = cardsById.get(s.point.id);
-        const status: Status = card ? (isMastered(card) ? 'mastered' : 'learned') : s === currentStation ? 'current' : 'ahead';
-        const next = u.stations[si + 1] ?? units[ui + 1]?.stations[0];
-        out.push({ kind: 'station', station: s, status, last: ui === units.length - 1 && si === u.stations.length - 1, nextTravelled: !!next && cardsById.has(next.point.id) });
-      });
-    });
-    // The unit you're on opens at the top of the map.
-    const startIndex = Math.max(
-      0,
-      out.findIndex((r) => r.kind === 'unit' && r.unit === currentStation?.unit),
-    );
-    // Fixed row heights, so the list can jump straight there.
-    const layout: { length: number; offset: number; index: number }[] = [];
-    let offset = padTop;
-    out.forEach((r, index) => {
-      const length = r.kind === 'unit' ? heights.unit : r.station === currentStation ? heights.here : heights.station;
-      layout.push({ length, offset, index });
-      offset += length;
-    });
-    return { rows: out, current: currentStation, startIndex, layout };
-  }, [level, cardsById, heights, padTop]);
+  const nextLevel = LEVELS[LEVELS.indexOf(level) + 1];
 
   const skip = async (points: GrammarPoint[]) => {
     await markKnown(db, points);
     await refresh();
   };
 
-  /** Skip ahead from a unit header: everything before it, or just this unit, becomes known. */
-  const unitOptions = (unit: number, points: GrammarPoint[]) => {
+  /** Skip ahead from a stop: everything before its unit, or just its unit, becomes known. */
+  const unitOptions = (unit: number, points: readonly GrammarPoint[]) => {
     const unlearned = (list: readonly GrammarPoint[]) => list.filter((p) => !cardsById.has(p.id));
     const inUnit = unlearned(points);
     const firstIndex = curriculum.findIndex((p) => p.id === points[0]?.id);
@@ -197,97 +91,41 @@ export function LineMap({
     else Alert.alert(`${level} Unit ${unit}`, undefined, [...actions, { text: 'Cancel', style: 'cancel' }]);
   };
 
-  const travelledAt = (i: number) => {
-    const r = rows[i];
-    return r?.kind === 'station' && (r.status === 'learned' || r.status === 'mastered');
-  };
+  const units = unitsFor(level);
+  const stations = units.flatMap((u) => u.stations.map((s) => ({ s, points: u.stations.map((x) => x.point) })));
+  const currentId = stations.find(({ s }) => !cardsById.has(s.point.id))?.s.point.id;
+  const stops: MetroStop[] = stations.map(({ s, points }) => {
+    const card = cardsById.get(s.point.id);
+    const status: StopStatus = card ? (isMastered(card) ? 'mastered' : 'learned') : s.point.id === currentId ? 'current' : 'ahead';
+    const due = !!card && dueIds.has(s.point.id);
+    return {
+      id: s.point.id,
+      label: s.point.title.replace(/^〜/, ''),
+      status,
+      due,
+      pencil: !!sentenceDone?.has(s.point.id),
+      a11y: `${stationCode(s)} ${s.point.title}, ${s.point.meaning}, ${status === 'ahead' ? 'not learned yet' : status === 'current' ? 'next stop' : status}${due ? ', due for review' : ''}`,
+      onPress: () => router.push(`/grammar/${s.point.id}`),
+      onLongPress: () => unitOptions(s.unit, points),
+    };
+  });
 
   return (
-    <FlatList
-      style={{ flex: 1 }}
-      // A fresh list per line, so switching lines opens at that line's current unit too.
+    <MetroMap
+      // A fresh map per line, so switching lines opens at that line's next stop too.
       key={level}
-      data={rows}
-      keyExtractor={(r) => (r.kind === 'unit' ? `u${r.unit}` : r.station.point.id)}
-      initialScrollIndex={startIndex}
-      getItemLayout={(_data, index) => layout[index]}
-      ListHeaderComponent={header ?? <View style={{ height: padTop }} />}
-      contentContainerStyle={{ paddingHorizontal: side, paddingBottom: padBottom }}
-      showsVerticalScrollIndicator={false}
-      renderItem={({ item, index }) => {
-        if (item.kind === 'unit') {
-          return (
-            <Pressable
-              onPress={() => unitOptions(item.unit, item.points)}
-              accessibilityRole="button"
-              accessibilityLabel={`Unit ${item.unit}`}
-              accessibilityHint="Skip to this unit, or mark it as known"
-              style={({ pressed }) => [styles.unitRow, { height: heights.unit, opacity: pressed ? 0.6 : 1 }]}
-            >
-              <View style={styles.trackCol}>
-                <Track solid={travelledAt(index + 1)} color={line.line} dots={dots} style={item.first ? { top: '50%', bottom: 0 } : undefined} />
-                <View style={[styles.transfer, { borderColor: line.line, backgroundColor: colors.background }]} />
-              </View>
-              <T variant="small" color={line.ink} style={{ flex: 1, fontWeight: '800' }} jp={false}>
-                {`Unit ${item.unit}`}
-              </T>
-              <T variant="small" color={colors.textFaint} jp={false}>
-                {`${item.done} of ${item.count}`}
-              </T>
-            </Pressable>
-          );
-        }
-        const { station, status } = item;
-        const travelled = status === 'learned' || status === 'mastered';
-        const isCurrent = station === current && status === 'current';
-        const due = travelled && dueIds.has(station.point.id);
-        return (
-          <Pressable
-            onPress={() => router.push(`/grammar/${station.point.id}`)}
-            accessibilityRole="button"
-            accessibilityLabel={`${stationCode(station)} ${station.point.title}, ${station.point.meaning}, ${status === 'ahead' ? 'not learned yet' : status === 'current' ? 'next stop' : status}${due ? ', due for review' : ''}`}
-            style={({ pressed }) => [styles.stationRow, { height: isCurrent ? heights.here : heights.station }, { opacity: pressed ? 0.7 : 1 }]}
-          >
-            <View style={styles.trackCol}>
-              {travelled ? (
-                <>
-                  <Track solid color={line.line} dots={dots} style={{ top: 0, bottom: item.last ? '50%' : item.nextTravelled ? 0 : '50%' }} />
-                  {!item.last && !item.nextTravelled && <Track solid={false} color={line.line} dots={dots} style={{ top: '50%', bottom: 0 }} />}
-                </>
-              ) : (
-                <Track solid={false} color={line.line} dots={dots} style={item.last ? { top: 0, bottom: '50%' } : undefined} />
-              )}
-              <StationMarker station={station} status={status} line={line} due={due} />
-            </View>
-            <View style={{ flex: 1, gap: 1 }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                <T
-                  variant="body"
-                  color={isCurrent ? colors.accentInk : status === 'ahead' ? colors.textMuted : colors.text}
-                  style={{ fontSize: isCurrent ? 18 : 17, lineHeight: 24, fontWeight: isCurrent ? '800' : '700', flexShrink: 1 }}
-                  numberOfLines={1}
-                >
-                  {station.point.title}
-                </T>
-                {sentenceDone?.has(station.point.id) ? (
-                  <View accessibilityLabel="Sentence written">
-                    <Icon name="pencil" size={14} color={colors.correctText} strokeWidth={2.6} />
-                  </View>
-                ) : null}
-              </View>
-              <T variant="small" color={due ? colors.notice : status === 'ahead' ? colors.textFaint : colors.textMuted} numberOfLines={1}>
-                {isCurrent ? 'Next stop' : due ? `Due for review · ${station.point.meaning}` : station.point.meaning}
-              </T>
-            </View>
-          </Pressable>
-        );
-      }}
+      stops={stops}
+      line={line}
+      padTop={padTop}
+      padBottom={padBottom}
+      inset={side + 22}
+      transfer={nextLevel && onChangeLine ? { label: `Change to the ${nextLevel} line`, line: lines[nextLevel], onPress: () => onChangeLine(nextLevel) } : undefined}
     />
   );
 }
 
 /** Search results across every line, with where each stop stands: learned, the next stop, or not yet. */
-export function LineSearchResults({ query, padBottom }: { query: string; padBottom: number }) {
+export function LineSearchResults({ query, padTop = 0, padBottom }: { query: string; padTop?: number; padBottom: number }) {
   const { colors, lines, cardsById } = useApp();
   const { width } = useWindowDimensions();
   const results = useMemo(() => searchGrammar(query), [query]);
@@ -298,7 +136,7 @@ export function LineSearchResults({ query, padBottom }: { query: string; padBott
       keyExtractor={(p) => p.id}
       keyboardShouldPersistTaps="handled"
       keyboardDismissMode="on-drag"
-      contentContainerStyle={{ paddingHorizontal: sidePadding(width), paddingBottom: padBottom }}
+      contentContainerStyle={{ paddingHorizontal: sidePadding(width), paddingTop: padTop, paddingBottom: padBottom }}
       ListHeaderComponent={
         results.length > 0 ? (
           <T variant="small" style={{ fontWeight: '800', letterSpacing: 0.6, paddingBottom: spacing.xs }} jp={false}>
@@ -343,16 +181,6 @@ export function LineSearchResults({ query, padBottom }: { query: string; padBott
 }
 
 const styles = StyleSheet.create({
-  unitRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  transfer: { width: 14, height: 14, borderRadius: 7, borderWidth: 3 },
-  stationRow: { flexDirection: 'row', alignItems: 'center', gap: 14 },
-  trackCol: { width: 36, alignSelf: 'stretch', alignItems: 'center', justifyContent: 'center' },
-  track: { position: 'absolute', top: 0, bottom: 0, width: 4 },
-  dotTrack: { position: 'absolute', top: 0, bottom: 0, justifyContent: 'space-evenly', alignItems: 'center' },
-  ring: { borderWidth: 3, borderRadius: MARKER / 2 + 3 },
-  due: { position: 'absolute', top: -4, right: -4, width: 14, height: 14, borderRadius: 7, borderWidth: 2.5 },
-  marker: { width: MARKER, height: MARKER, borderRadius: MARKER / 2, alignItems: 'center', justifyContent: 'center' },
-  currentMarker: { width: CURRENT_MARKER, height: CURRENT_MARKER, borderRadius: CURRENT_MARKER / 2, borderWidth: 2.5, alignItems: 'center', justifyContent: 'center' },
   result: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingVertical: spacing.sm, minHeight: TAP + 8, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
   lineDot: { width: 16, height: 16, borderRadius: 8, borderWidth: 3 },
 });

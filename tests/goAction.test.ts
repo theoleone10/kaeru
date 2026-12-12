@@ -12,7 +12,7 @@ const state = (over: Partial<GoState> = {}): GoState => ({
 
 describe('Go on the Line', () => {
   it("learns today's new stop first", () => {
-    expect(lineGo(state())).toMatchObject({ kind: 'learn', verb: 'Learn', detail: '〜ながら' });
+    expect(lineGo(state())).toMatchObject({ kind: 'learn', verb: 'Learn', detail: null, label: 'Learn 〜ながら' });
   });
 
   it('switches to reviews once the stop is learned', () => {
@@ -32,7 +32,7 @@ describe('Go on the Line', () => {
   });
 
   it('puts an unfinished kana course before grammar', () => {
-    expect(lineGo(state({ kanaNext: { title: 'Vowels' } }))).toMatchObject({ kind: 'kana', detail: 'Vowels' });
+    expect(lineGo(state({ kanaNext: { title: 'Vowels' } }))).toMatchObject({ kind: 'kana', verb: 'Learn', detail: null });
   });
 
   it('skips the lesson when every stop is learned', () => {

@@ -10,12 +10,13 @@ import { DayDoneCelebration } from '@/components/DayDoneCelebration';
 import { Flame } from '@/components/Flame';
 import { Icon } from '@/components/Icon';
 import { LineMap, LineSearchResults } from '@/components/LineMap';
+import { MetroMap, type MetroStop, type StopStatus } from '@/components/MetroMap';
 import { useTabBarSpace, useTabBarTop } from '@/components/LineTabBar';
 import { fontStyle, T } from '@/components/ui';
 import { LEVELS, type JlptLevel } from '@/content/types';
 import { stationCode, stationOf } from '@/content/units';
 import { goColor, useGo, type Go } from '@/daily/useGo';
-import { HIRAGANA, KANA_LESSONS } from '@/kana/data';
+import { KANA_LESSONS } from '@/kana/data';
 import { passedKanaLessons } from '@/kana/repo';
 import { sentencePracticeOn } from '@/sentence/grader';
 import { useModelState } from '@/sentence/model';
@@ -80,6 +81,8 @@ export default function Line() {
   const space = useTabBarSpace();
   const barTop = useTabBarTop();
   const [cardH, setCardH] = useState(150);
+  // The buttons float over the map, as on a metro map app; the map starts under them.
+  const [barH, setBarH] = useState(insets.top + 112);
   // The card floats just above the raised Go button.
   const cardBottom = barTop + 50;
   const lift = isDark ? undefined : SHADOW;
@@ -113,7 +116,7 @@ export default function Line() {
   );
 
   const topBar = (
-    <View style={[styles.topBar, { paddingTop: insets.top + spacing.sm, paddingHorizontal: side }]}>
+    <View style={[styles.topBar, { paddingTop: insets.top + spacing.sm, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setBarH(e.nativeEvent.layout.height)}>
       <View style={styles.row}>
         <Pressable
           onPress={() => router.push('/profile')}
@@ -176,28 +179,30 @@ export default function Line() {
     </View>
   );
 
-  const lineBody = (padBottom: number, padSide: number) =>
+  const lineBody = (padTop: number, padBottom: number, padSide: number) =>
     lineId === 'kana' ? (
-      <KanaLine side={padSide} padBottom={padBottom} />
+      <KanaLine side={padSide} padTop={padTop} padBottom={padBottom} />
     ) : (
-      <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={padSide} padTop={spacing.sm} padBottom={padBottom} />
+      <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={padSide} padTop={padTop} padBottom={padBottom} onChangeLine={setChosen} />
     );
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
-      {topBar}
       {searching ? (
-        <LineSearchResults query={query} padBottom={space + spacing.lg} />
+        <LineSearchResults query={query} padTop={barH} padBottom={space + spacing.lg} />
       ) : twoColumn ? (
-        <View style={[styles.columns, { paddingHorizontal: side }]}>
+        <View style={[styles.columns, { paddingHorizontal: side, paddingTop: barH }]}>
           <View style={styles.sideColumn}>
             <NextStopCard go={go} />
           </View>
-          <View style={{ flex: 1, alignSelf: 'stretch' }}>{lineBody(space + spacing.lg, 0)}</View>
+          <View style={{ flex: 1, alignSelf: 'stretch' }}>{lineBody(spacing.lg, space + spacing.lg, 0)}</View>
         </View>
       ) : (
-        lineBody(cardH + cardBottom + spacing.lg, side)
+        <View style={StyleSheet.absoluteFill}>{lineBody(barH + spacing.sm, cardH + cardBottom + spacing.lg, side)}</View>
       )}
+      <View style={styles.floatTop} pointerEvents="box-none">
+        {topBar}
+      </View>
       {!searching && !twoColumn && (
         <View style={[styles.cardWrap, { bottom: cardBottom, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setCardH(e.nativeEvent.layout.height)}>
           <NextStopCard go={go} />
@@ -293,7 +298,7 @@ function NextStopCard({ go }: { go: Go }) {
 }
 
 /** The kana line: each kana lesson as a stop, learned ones ticked, the next one where you are. */
-function KanaLine({ side, padBottom }: { side: number; padBottom: number }) {
+function KanaLine({ side, padTop, padBottom }: { side: number; padTop: number; padBottom: number }) {
   const db = useSQLiteContext();
   const { colors } = useApp();
   const [passed, setPassed] = useState<Set<string>>(new Set());
@@ -305,50 +310,17 @@ function KanaLine({ side, padBottom }: { side: number; padBottom: number }) {
     }, [db]),
   );
   const next = KANA_LESSONS.find((l) => !passed.has(l.id));
-  return (
-    <ScrollView contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.sm, paddingBottom: padBottom }} showsVerticalScrollIndicator={false}>
-      {KANA_LESSONS.map((l, i) => {
-        const done = passed.has(l.id);
-        const current = l === next;
-        return (
-          <View key={l.id}>
-            {(i === 0 || i === HIRAGANA.length) && (
-              <T variant="small" color={colors.accentInk} jp={false} style={{ fontWeight: '800', paddingVertical: spacing.sm }}>
-                {i === 0 ? 'Hiragana' : 'Katakana'}
-              </T>
-            )}
-            <Pressable
-              onPress={() => router.push({ pathname: '/kana/[lesson]', params: { lesson: l.id } })}
-              accessibilityRole="button"
-              accessibilityLabel={`${l.title}, ${done ? 'learned' : current ? 'next stop' : 'not learned yet'}`}
-              style={({ pressed }) => [styles.kanaRow, { opacity: pressed ? 0.7 : 1 }]}
-            >
-              <View style={styles.kanaTrack}>
-                <View style={[styles.kanaRail, { backgroundColor: done ? colors.accent : colors.border }]} />
-                <View
-                  style={[
-                    styles.kanaDot,
-                    done ? { backgroundColor: colors.accent, borderColor: colors.accent } : { backgroundColor: colors.surface, borderColor: current ? colors.accentInk : colors.borderStrong },
-                    current && styles.kanaCurrent,
-                  ]}
-                >
-                  {done && <Icon name="check" size={14} color="#FFFFFF" strokeWidth={3.2} />}
-                </View>
-              </View>
-              <View style={{ flex: 1 }}>
-                <T variant="body" color={current ? colors.accentInk : done ? colors.text : colors.textMuted} style={{ fontWeight: current ? '800' : '700' }}>
-                  {l.title}
-                </T>
-                <T variant="small" numberOfLines={1}>
-                  {current ? 'Next stop' : l.kana.map((k) => k.kana).join(' ')}
-                </T>
-              </View>
-            </Pressable>
-          </View>
-        );
-      })}
-    </ScrollView>
-  );
+  const stops: MetroStop[] = KANA_LESSONS.map((l) => {
+    const status: StopStatus = passed.has(l.id) ? 'learned' : l === next ? 'current' : 'ahead';
+    return {
+      id: l.id,
+      label: l.kana.map((k) => k.kana).join(''),
+      status,
+      a11y: `${l.script === 'katakana' ? 'Katakana' : 'Hiragana'}, ${l.title}, ${status === 'learned' ? 'learned' : status === 'current' ? 'next stop' : 'not learned yet'}`,
+      onPress: () => router.push({ pathname: '/kana/[lesson]', params: { lesson: l.id } }),
+    };
+  });
+  return <MetroMap stops={stops} line={{ line: colors.accent, ink: colors.accentInk, soft: colors.accentSoft }} padTop={padTop} padBottom={padBottom} inset={side + 22} />;
 }
 
 const styles = StyleSheet.create({
@@ -360,13 +332,9 @@ const styles = StyleSheet.create({
   streak: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 12, borderRadius: 20 },
   search: { minHeight: 46, borderRadius: radius.md, borderWidth: 2, paddingHorizontal: spacing.lg, fontSize: 17 },
   cardWrap: { position: 'absolute', left: 0, right: 0 },
+  floatTop: { position: 'absolute', top: 0, left: 0, right: 0 },
   columns: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
   sideColumn: { width: 380, paddingTop: spacing.sm },
   card: { borderRadius: radius.lg, borderWidth: 1, padding: spacing.lg, gap: 2, alignSelf: 'center', width: '100%', maxWidth: READABLE_WIDTH },
   extra: { alignSelf: 'flex-start', minHeight: 40, paddingHorizontal: 14, borderRadius: 20, justifyContent: 'center', marginTop: spacing.sm },
-  kanaRow: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 60 },
-  kanaTrack: { width: 36, alignSelf: 'stretch', alignItems: 'center', justifyContent: 'center' },
-  kanaRail: { position: 'absolute', top: 0, bottom: 0, width: 4 },
-  kanaDot: { width: 24, height: 24, borderRadius: 12, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
-  kanaCurrent: { width: 30, height: 30, borderRadius: 15, borderWidth: 3 },
 });

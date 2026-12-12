@@ -11,7 +11,8 @@ export interface GoAction {
   /** First line on the button, a verb: Learn, Review, Cards, Study, Add. */
   verb: string;
   /** Second line: the stop's title, a count, or a noun. */
-  detail: string;
+  /** The second line on Go, under the verb; none for Learn, which says it all. */
+  detail: string | null;
   /** Read out by VoiceOver. */
   label: string;
 }
@@ -33,8 +34,8 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? o
 
 /** Go on the Line: kana, today's new stop, its reviews, then cards; past that, one more stop or the timer. */
 export function lineGo(s: GoState): GoAction {
-  if (s.kanaNext) return { kind: 'kana', verb: 'Learn', detail: s.kanaNext.title, label: `Learn ${s.kanaNext.title}` };
-  if (s.learnToday && s.nextStop) return { kind: 'learn', verb: 'Learn', detail: s.nextStop.title, label: `Learn ${s.nextStop.title}` };
+  if (s.kanaNext) return { kind: 'kana', verb: 'Learn', detail: null, label: `Learn ${s.kanaNext.title}` };
+  if (s.learnToday && s.nextStop) return { kind: 'learn', verb: 'Learn', detail: null, label: `Learn ${s.nextStop.title}` };
   if (s.grammarDue > 0) return { kind: 'review', verb: 'Review', detail: String(s.grammarDue), label: `Review ${plural(s.grammarDue, 'grammar point')}` };
   if (s.cardsDue > 0) return { kind: 'cards', verb: 'Cards', detail: String(s.cardsDue), label: `Grammar is done, study ${plural(s.cardsDue, 'due card')}` };
   if (s.nextStop) return { kind: 'more', verb: 'One more', detail: s.nextStop.title, label: `Learn one more: ${s.nextStop.title}` };
