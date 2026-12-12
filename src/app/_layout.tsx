@@ -87,6 +87,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="anki/limits" options={{ title: 'Deck options', presentation: 'modal' }} />
           <Stack.Screen name="anki/note" options={{ title: 'Add cards', presentation: 'modal' }} />
           <Stack.Screen name="anki/new-deck" options={{ title: 'New deck', presentation: 'modal' }} />
+          <Stack.Screen name="word" options={{ title: 'Add to a deck', presentation: 'modal' }} />
           <Stack.Screen name="track/entry" options={{ title: 'Entry', presentation: 'modal' }} />
           <Stack.Screen name="track/shortcuts" options={{ title: 'Shortcuts' }} />
           <Stack.Screen name="track/activities" options={{ title: 'Activities' }} />

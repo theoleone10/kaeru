@@ -419,8 +419,8 @@ export function ReviewSession({
             action={{ label: 'Undo', accessibilityHint: 'Take back this answer and try again', onPress: undo }}
           >
             {!result.correct && (
-              <T variant="body" style={{ fontSize: 18, lineHeight: 26, fontWeight: '700' }}>
-                Answer: {example.accepted_answers.join(' / ')}
+              <T variant="body" style={{ fontSize: 18, lineHeight: 26, fontWeight: '700' }} holdable>
+                {`Answer: ${example.accepted_answers.join(' / ')}`}
               </T>
             )}
             <Pressable

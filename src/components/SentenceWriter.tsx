@@ -235,7 +235,7 @@ export function SentenceWriter({
           </T>
           <T variant="body" color={colors.textMuted}>
             {'Use '}
-            <T variant="body" color={colors.text} style={{ fontWeight: '800' }}>
+            <T variant="body" color={colors.text} style={{ fontWeight: '800' }} holdable>
               {point.title}
             </T>
             {` — ${gloss}${glossPeriod}`}
