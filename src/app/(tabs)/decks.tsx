@@ -232,9 +232,9 @@ export default function Decks() {
               disabled={todo === 0}
               accessibilityRole={todo > 0 ? 'button' : undefined}
               accessibilityLabel={todo > 0 ? `Up next: ${todo} cards from ${tops.length} ${tops.length === 1 ? 'deck' : 'decks'}, ${fresh} new and ${due} due. Study them` : 'All caught up on cards for today'}
-              style={({ pressed }) => [styles.upNext, { backgroundColor: todo > 0 ? colors.goldSoft : colors.correctSoft, opacity: pressed ? 0.8 : 1 }]}
+              style={({ pressed }) => [styles.upNext, { backgroundColor: todo > 0 ? colors.cardsSoft : colors.correctSoft, opacity: pressed ? 0.8 : 1 }]}
             >
-              <T variant="small" color={todo > 0 ? colors.notice : colors.correctText} jp={false} style={styles.eyebrow}>
+              <T variant="small" color={todo > 0 ? colors.cardsInk : colors.correctText} jp={false} style={styles.eyebrow}>
                 {todo > 0 ? 'UP NEXT' : 'ALL CAUGHT UP'}
               </T>
               <T variant="title" style={{ fontSize: 30, lineHeight: 38 }}>
@@ -245,8 +245,8 @@ export default function Decks() {
 
           {empty && (
             <View style={{ gap: spacing.xl }}>
-              <View style={[styles.upNext, { backgroundColor: colors.goldSoft, gap: spacing.sm }]}>
-                <T variant="small" color={colors.notice} jp={false} style={styles.eyebrow}>
+              <View style={[styles.upNext, { backgroundColor: colors.cardsSoft, gap: spacing.sm }]}>
+                <T variant="small" color={colors.cardsInk} jp={false} style={styles.eyebrow}>
                   NO DECKS YET
                 </T>
                 <View style={styles.frog}>
