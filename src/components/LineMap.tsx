@@ -62,6 +62,7 @@ export function LineMap({
   padTop = 0,
   padBottom,
   side,
+  margin,
   onChangeLine,
 }: {
   level: JlptLevel;
@@ -72,6 +73,8 @@ export function LineMap({
   padTop?: number;
   padBottom: number;
   side: number;
+  /** Room kept clear of the track on each side (iPad's next-stop column); the city still fills the width. */
+  margin?: { left: number; right: number };
   /** Change to another line, from the transfer at the end of this one. */
   onChangeLine?: (level: JlptLevel) => void;
 }) {
@@ -135,6 +138,7 @@ export function LineMap({
       padTop={padTop}
       padBottom={padBottom}
       inset={side + 22}
+      margin={margin}
       transfer={nextLevel && onChangeLine ? { label: `Change to the ${nextLevel} line`, line: lines[nextLevel], onPress: () => onChangeLine(nextLevel) } : undefined}
     />
   );

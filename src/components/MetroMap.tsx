@@ -45,6 +45,7 @@ export function MetroMap({
   inset,
   seed,
   transfer,
+  margin,
 }: {
   stops: MetroStop[];
   line: LineColors;
@@ -56,6 +57,9 @@ export function MetroMap({
   seed: string;
   /** Where this line meets the next one, after its last stop. */
   transfer?: { label: string; line: LineColors; onPress: () => void };
+  /** Room kept clear of the track on each side, such as for the next-stop card beside the map on
+   * iPad. The city behind the line still fills the whole width. */
+  margin?: { left: number; right: number };
 }) {
   const { colors } = useApp();
   const { height: windowH } = useWindowDimensions();
@@ -63,7 +67,15 @@ export function MetroMap({
   const isDark = colors === dark;
   const bg = colors.background;
 
-  const map = useMemo(() => (width > 0 ? layoutMetro(stops.length, width, padTop, { inset, seed }) : null), [stops.length, width, padTop, inset, seed]);
+  const left = margin?.left ?? 0;
+  const right = margin?.right ?? 0;
+  const map = useMemo(() => {
+    if (width <= 0) return null;
+    const m = layoutMetro(stops.length, Math.max(120, width - left - right), padTop, { inset, seed });
+    if (left === 0) return m;
+    const move = <P extends { x: number }>(p: P): P => ({ ...p, x: p.x + left });
+    return { ...m, stops: m.stops.map(move), track: m.track.map(move), end: move(m.end) };
+  }, [stops.length, width, left, right, padTop, inset, seed]);
   // The next stop, or on a line that doesn't have it, the first stop not learned yet.
   const currentIndex = stops.findIndex((s) => s.status === 'current');
   const openIndex = currentIndex >= 0 ? currentIndex : stops.findIndex((s) => s.status === 'ahead');

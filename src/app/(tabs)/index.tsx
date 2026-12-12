@@ -185,11 +185,11 @@ export default function Line() {
     </View>
   );
 
-  const lineBody = (padTop: number, padBottom: number, padSide: number) =>
+  const lineBody = (padTop: number, padBottom: number, padSide: number, margin?: { left: number; right: number }) =>
     lineId === 'kana' ? (
-      <KanaLine side={padSide} padTop={padTop} padBottom={padBottom} />
+      <KanaLine side={padSide} padTop={padTop} padBottom={padBottom} margin={margin} />
     ) : (
-      <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={padSide} padTop={padTop} padBottom={padBottom} onChangeLine={setChosen} />
+      <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={padSide} padTop={padTop} padBottom={padBottom} margin={margin} onChangeLine={setChosen} />
     );
 
   return (
@@ -197,12 +197,14 @@ export default function Line() {
       {searching ? (
         <LineSearchResults query={query} padTop={barH} padBottom={space + spacing.lg} />
       ) : twoColumn ? (
-        <View style={[styles.columns, { paddingHorizontal: side, paddingTop: barH }]}>
-          <View style={styles.sideColumn}>
+        // The map fills the whole page, with its city behind the next-stop card too; the track keeps
+        // to the right of the card's column.
+        <>
+          <View style={StyleSheet.absoluteFill}>{lineBody(barH + spacing.lg, space + spacing.lg, 0, { left: side + SIDE_COLUMN + spacing.xxl, right: side })}</View>
+          <View style={[styles.sideColumn, { left: side, top: barH }]} pointerEvents="box-none">
             <NextStopCard go={go} />
           </View>
-          <View style={{ flex: 1, alignSelf: 'stretch' }}>{lineBody(spacing.lg, space + spacing.lg, 0)}</View>
-        </View>
+        </>
       ) : (
         <View style={StyleSheet.absoluteFill}>{lineBody(barH + spacing.sm, cardH + cardBottom + spacing.lg, side)}</View>
       )}
@@ -316,7 +318,7 @@ function NextStopCard({ go }: { go: Go }) {
 }
 
 /** The kana line: each kana lesson as a stop, learned ones ticked, the next one where you are. */
-function KanaLine({ side, padTop, padBottom }: { side: number; padTop: number; padBottom: number }) {
+function KanaLine({ side, padTop, padBottom, margin }: { side: number; padTop: number; padBottom: number; margin?: { left: number; right: number } }) {
   const db = useSQLiteContext();
   const { colors } = useApp();
   const [passed, setPassed] = useState<Set<string>>(new Set());
@@ -338,8 +340,11 @@ function KanaLine({ side, padTop, padBottom }: { side: number; padTop: number; p
       onPress: () => router.push({ pathname: '/kana/[lesson]', params: { lesson: l.id } }),
     };
   });
-  return <MetroMap seed="kana" stops={stops} line={{ line: colors.accent, ink: colors.accentInk, soft: colors.accentSoft }} padTop={padTop} padBottom={padBottom} inset={side + 22} />;
+  return <MetroMap seed="kana" stops={stops} line={{ line: colors.accent, ink: colors.accentInk, soft: colors.accentSoft }} padTop={padTop} padBottom={padBottom} inset={side + 22} margin={margin} />;
 }
+
+/** Width of the next-stop card's column beside the map on iPad. */
+const SIDE_COLUMN = 380;
 
 const styles = StyleSheet.create({
   topBar: { gap: spacing.sm, paddingBottom: spacing.sm },
@@ -352,8 +357,7 @@ const styles = StyleSheet.create({
   search: { minHeight: 46, borderRadius: radius.md, borderWidth: 2, paddingHorizontal: spacing.lg, fontSize: 17 },
   cardWrap: { position: 'absolute', left: 0, right: 0 },
   floatTop: { position: 'absolute', top: 0, left: 0, right: 0 },
-  columns: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
-  sideColumn: { width: 380, paddingTop: spacing.sm },
+  sideColumn: { position: 'absolute', width: SIDE_COLUMN, paddingTop: spacing.sm },
   card: { borderRadius: radius.lg, borderWidth: 1, padding: spacing.lg, alignSelf: 'center', width: '100%', maxWidth: READABLE_WIDTH },
   face: { gap: 2 },
   extra: { alignSelf: 'flex-start', minHeight: 40, paddingHorizontal: 14, borderRadius: 20, justifyContent: 'center', marginTop: spacing.sm },
