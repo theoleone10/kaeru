@@ -1,6 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
+import { useAnkiVersion } from '../anki/changes';
 import { ALL_DECKS, ankiToday } from '../anki/repo';
 import { curriculum } from '../content/loader';
 import { getActivityTimes } from '../db/repo';
@@ -63,6 +64,7 @@ export function useToday(): Today {
   const today = dayKey(now);
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
+  const ankiVersion = useAnkiVersion();
 
   // Reload whenever the screen comes into focus, or progress changes while it's open.
   const load = useCallback(async () => {
@@ -73,9 +75,9 @@ export function useToday(): Today {
       getGoalDays(db, t - 400 * DAY),
     ]);
     setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
-    // `cards`, `entries` and `today` are deliberate triggers: progress changes or midnight rollover.
+    // `cards`, `entries`, `ankiVersion` and `today` are deliberate triggers: progress or decks change, or midnight rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, today]);
+  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, ankiVersion, today]);
   useFocusEffect(
     useCallback(() => {
       load();

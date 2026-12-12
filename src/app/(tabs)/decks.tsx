@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Alert, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { exportDeck } from '@/anki/exporter';
+import { ankiChanged } from '@/anki/changes';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
 import { ALL_DECKS, deleteDeck, listDecks, type DeckNode } from '@/anki/repo';
 import { addStarterDeck, STARTER_DECK, STARTER_WORDS, starterWordsAdded } from '@/anki/starter';
@@ -89,6 +90,7 @@ export default function Decks() {
     } finally {
       setProgress(null);
       await load();
+      ankiChanged();
     }
   };
 
@@ -102,6 +104,7 @@ export default function Decks() {
     } finally {
       setAddingStarter(false);
       await load();
+      ankiChanged();
     }
   };
 
@@ -153,6 +156,7 @@ export default function Decks() {
               onPress: async () => {
                 await deleteDeck(db, d.path);
                 await load();
+                ankiChanged();
               },
             },
           ]),
