@@ -77,7 +77,7 @@ function Figure({ value, label, color, icon }: { value: string; label: string; c
 /** Your corner of Kaeru: icon, key numbers and the way into every settings page. */
 export default function Profile() {
   const db = useSQLiteContext();
-  const { colors, lines, settings, updateSettings, cards } = useApp();
+  const { colors, settings, updateSettings, cards } = useApp();
   const { user } = useAuth();
   const { streak } = useToday();
   const { entries } = useTime();
@@ -190,24 +190,17 @@ export default function Profile() {
             icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
           />
           <Figure value={String(learned.size)} label="grammar" />
-          <Figure value={stationName} label="station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
           <Figure value={week} label="this week" />
         </View>
       </Pressable>
 
-      <Group label="Learning">
-        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new grammar a day`} page="daily" />
+      <Group label="Settings">
+        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new ${settings.dailyNewGrammar === 1 ? 'stop' : 'stops'} a day`} page="daily" />
         <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
         {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
         <NavRow glyph="あ" label="Kana and placement" page="kana" />
-      </Group>
-
-      <Group label="App">
         <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />
         <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
-      </Group>
-
-      <Group label="Account">
         <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
         <NavRow glyph="?" label="Help and about" page="about" />
       </Group>

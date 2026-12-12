@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { deleteNote } from '@/anki/notes';
 import { cardContent, renderCard } from '@/anki/render';
 import {
+  ALL_DECKS,
   answerCard,
   buildStudyQueue,
   getStudyCard,
@@ -15,6 +16,7 @@ import {
   nextDue,
   replacementCards,
   setCardSuspended,
+  topDeckPaths,
   undoAnswer,
   type StudyCard,
 } from '@/anki/repo';
@@ -74,6 +76,9 @@ async function takeNext(db: SQLiteDatabase, s: Session, now: number): Promise<{ 
 /** Event handlers read the time through this (keeps Date.now() out of render for the compiler lint). */
 const clock = () => Date.now();
 
+/** The decks a session covers: one deck (and its subdecks), or every top-level deck for Go on Cards. */
+const sessionDecks = async (db: SQLiteDatabase, path: string) => (path === ALL_DECKS ? topDeckPaths(db) : [path]);
+
 function stateKey(s: number | undefined): 'new' | 'learn' | 'review' {
   return s === State.New ? 'new' : s === State.Review ? 'review' : 'learn';
 }
@@ -92,7 +97,13 @@ export default function AnkiStudy() {
   const [finished, setFinished] = useState<{ next: number | null; newLeft: number } | null>(null);
   /** Bumped to start a new session, e.g. after "Learn more today" lets more new cards in. */
   const [round, setRound] = useState(0);
-  const finish = async (now: number) => setFinished({ next: await nextDue(db, path, now), newLeft: await newCardsLeft(db, path) });
+  const allDecks = path === ALL_DECKS;
+  const finish = async (now: number) => {
+    const decks = await sessionDecks(db, path);
+    const next = (await Promise.all(decks.map((d) => nextDue(db, d, now)))).filter((t): t is number => t != null);
+    const newLeft = (await Promise.all(decks.map((d) => newCardsLeft(db, d)))).reduce((a, b) => a + b, 0);
+    setFinished({ next: next.length ? Math.min(...next) : null, newLeft });
+  };
 
   const show = async (s: Session) => {
     const now = clock();
@@ -111,7 +122,9 @@ export default function AnkiStudy() {
     let alive = true;
     (async () => {
       const now = clock();
-      const ids = await buildStudyQueue(db, path, now, { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay });
+      const limits = { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay };
+      // Every deck: each one's queue in turn, within its own limits.
+      const ids = (await Promise.all((await sessionDecks(db, path)).map((d) => buildStudyQueue(db, d, now, limits)))).flat();
       const rows = ids.length ? await db.getAllAsync<{ id: number; state: number }>(`SELECT id, state FROM anki_cards WHERE id IN (${ids.join(',')})`) : [];
       const initial: Session = { queue: ids, learning: [], states: Object.fromEntries(rows.map((r) => [r.id, r.state])), history: [] };
       const { session: next, card } = await takeNext(db, initial, now);
@@ -257,7 +270,8 @@ export default function AnkiStudy() {
           const { id, state } = showing.card.card;
           await setCardSuspended(db, id, true);
           // A suspended new card (or review) frees a slot in today's limit: the next card in line takes its place now.
-          const extra = await replacementCards(db, path, clock(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }, state, (c) => c === id || c in session.states);
+          // In an every-deck session the replacement comes from the card's own top-level deck.
+          const extra = await replacementCards(db, allDecks ? showing.card.deck.split('::')[0] : path, clock(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }, state, (c) => c === id || c in session.states);
           await show({
             ...session,
             queue: [...extra, ...session.queue],
@@ -278,7 +292,7 @@ export default function AnkiStudy() {
     return c;
   }, [session, showing]);
 
-  const title = path.split('::').pop() ?? 'Deck';
+  const title = allDecks ? 'Cards' : (path.split('::').pop() ?? 'Deck');
   const answered = session?.history.length ?? 0;
 
   if (finished) {
@@ -297,7 +311,7 @@ export default function AnkiStudy() {
           sound="deck"
           stats={answered > 0 ? [{ label: 'Answered', value: String(answered), tone: 'green' }] : []}
         >
-          {finished.newLeft > 0 && (
+          {finished.newLeft > 0 && !allDecks && (
             <>
               <Button label={`Learn ${Math.min(MORE_NEW, finished.newLeft)} more new cards today`} kind="secondary" onPress={() => learnMore(Math.min(MORE_NEW, finished.newLeft))} />
               <T variant="small" style={{ textAlign: 'center' }}>

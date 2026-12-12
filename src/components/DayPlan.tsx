@@ -100,7 +100,7 @@ export function StepList({ steps, next, onOpen }: { steps: Step[]; next: Step | 
  */
 export function NextUp({ from }: { from: StepId }) {
   const { colors } = useApp();
-  const { plan, goTo, loaded, streak, cardsDue } = useToday();
+  const { plan, goTo, loaded, streak, cardsDue, grammarDue } = useToday();
   useDayMilestones({ loaded, allDone: plan.allDone, streak: streak.days, goalMetToday: streak.goalMetToday });
   if (!loaded) return null;
   // Finishing one deck while another still has cards: carry on with flashcards first.
@@ -109,7 +109,11 @@ export function NextUp({ from }: { from: StepId }) {
   // Today's steps first; a weekly goal comes up once they're done, as an optional extra.
   const next = (moreCards ? todo.find((s) => s.id === 'cards') : (todo.find((s) => !s.weekly) ?? todo[0])) ?? null;
   const left = todo.filter((s) => !s.weekly).length;
-  const label = next?.id === 'cards' && moreCards ? `Next deck: ${cardsDue} ${cardsDue === 1 ? 'card' : 'cards'} left` : `Next: ${next?.title}`;
+  // A flashcard session goes back to Cards; grammar goes back to the Line.
+  const back = from === 'cards' ? { label: 'Back to Cards', href: '/decks' as const } : { label: 'Back to the line', href: '/' as const };
+  const cardsLabel = `Study ${cardsDue} ${cardsDue === 1 ? 'card' : 'cards'}`;
+  const label =
+    next?.id === 'review' && grammarDue > 0 ? `Review ${grammarDue} now` : next?.id === 'cards' && cardsDue > 0 ? (moreCards ? `${cardsLabel} left` : cardsLabel) : `Next: ${next?.title}`;
   return (
     <View style={{ gap: spacing.md }}>
       <DayDoneCelebration loaded={loaded} allDone={plan.allDone} streak={streak.days} />
@@ -123,7 +127,7 @@ export function NextUp({ from }: { from: StepId }) {
           <T variant="small" style={{ textAlign: 'center', fontSize: 14, lineHeight: 20 }}>
             Done for today! Your weekly goal can wait, or keep going.
           </T>
-          <Button label="Back to Today" onPress={() => router.dismissTo('/')} />
+          <Button label={back.label} onPress={() => router.dismissTo(back.href)} />
           <Button label={`Keep going: ${next.title}`} kind="ghost" onPress={() => goTo(next.id, 'replace')} />
         </>
       ) : next ? (
@@ -136,10 +140,10 @@ export function NextUp({ from }: { from: StepId }) {
             icon={<Icon name={stepMeta(colors, next.id).icon} size={20} color="#FFFFFF" filled cutout={colors.accent} />}
             onPress={() => goTo(next.id, 'replace')}
           />
-          <Button label="Back to Today" kind="ghost" onPress={() => router.dismissTo('/')} />
+          <Button label={back.label} kind="ghost" onPress={() => router.dismissTo(back.href)} />
         </>
       ) : (
-        <Button label="Back to Today" onPress={() => router.dismissTo('/')} />
+        <Button label={back.label} onPress={() => router.dismissTo(back.href)} />
       )}
     </View>
   );

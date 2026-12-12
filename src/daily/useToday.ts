@@ -1,7 +1,8 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
-import { ankiToday } from '../anki/repo';
+import { useAnkiVersion } from '../anki/changes';
+import { ALL_DECKS, ankiToday } from '../anki/repo';
 import { curriculum } from '../content/loader';
 import { getActivityTimes } from '../db/repo';
 import { lessonsLearnedToday } from '../srs/lessons';
@@ -21,6 +22,7 @@ interface Loaded {
   day: string;
   decks: number;
   cardsDue: number;
+  cardsNewLeft: number;
   cardsReviewedToday: number;
   firstDeck: string | null;
   activity: number[];
@@ -37,10 +39,14 @@ export interface Today {
   grammarDue: number;
   learnedToday: number;
   cardsDue: number;
+  /** New flashcards not seen yet, past today's limits. */
+  cardsNewLeft: number;
   cardsReviewedToday: number;
   grammarReviewedToday: number;
   timeTodayMs: number;
   firstDeck: string | null;
+  /** Top-level flashcard decks. */
+  decks: number;
   loaded: boolean;
   /** Open a step. `replace` swaps the current study screen instead of stacking another. */
   goTo: (step: StepId, how?: 'push' | 'replace') => void;
@@ -58,6 +64,7 @@ export function useToday(): Today {
   const today = dayKey(now);
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
+  const ankiVersion = useAnkiVersion();
 
   // Reload whenever the screen comes into focus, or progress changes while it's open.
   const load = useCallback(async () => {
@@ -67,10 +74,10 @@ export function useToday(): Today {
       getActivityTimes(db, t - 400 * DAY),
       getGoalDays(db, t - 400 * DAY),
     ]);
-    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
-    // `cards`, `entries` and `today` are deliberate triggers: progress changes or midnight rollover.
+    setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays });
+    // `cards`, `entries`, `ankiVersion` and `today` are deliberate triggers: progress or decks change, or midnight rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, today]);
+  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, ankiVersion, today]);
   useFocusEffect(
     useCallback(() => {
       load();
@@ -86,7 +93,7 @@ export function useToday(): Today {
   const grammar = todaysReviews(cards, now, { maxPerDay: settings.grammarMaxReviewsPerDay });
   const grammarDue = grammar.queue.length;
   const timeTodayMs = [...totalsByActivity(entries, startOfDay(now), startOfDay(now) + 2 * DAY, now).values()].reduce((a, b) => a + b, 0);
-  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
+  const l = loaded ?? { day: '', decks: 0, cardsDue: 0, cardsNewLeft: 0, cardsReviewedToday: 0, firstDeck: null, activity: [], goalDays: [] };
 
   const plan = dailyPlan({
     newGoal: settings.dailyNewGrammar,
@@ -119,19 +126,14 @@ export function useToday(): Today {
     markGoalDays(db, missingKey.split(',')).then(load, (e) => console.warn('Could not save goal day', e));
   }, [db, loaded, missingKey, load]);
 
-  const goTo = useCallback(
-    (step: StepId, how: 'push' | 'replace' = 'push') => {
-      const open = (href: Parameters<typeof router.push>[0]) => (how === 'replace' ? router.replace(href) : router.push(href));
-      if (step === 'learn') open('/lessons');
-      else if (step === 'review') open('/review');
-      else if (step === 'cards' && l.firstDeck) open({ pathname: '/anki/[deck]', params: { deck: encodeURIComponent(l.firstDeck) } });
-      // A tab: from a finished session, close it rather than stacking the tabs on top of it
-      // (which would leave the session one swipe back).
-      else if (how === 'replace') router.dismissTo(step === 'cards' ? '/decks' : '/timer');
-      else router.navigate(step === 'cards' ? '/decks' : '/timer');
-    },
-    [l.firstDeck],
-  );
+  const goTo = useCallback((step: StepId, how: 'push' | 'replace' = 'push') => {
+    const open = (href: Parameters<typeof router.push>[0]) => (how === 'replace' ? router.replace(href) : router.push(href));
+    if (step === 'learn') open('/lessons');
+    else if (step === 'review') open('/review');
+    // Flashcards: every due card, across the decks.
+    else if (step === 'cards') open({ pathname: '/anki/[deck]', params: { deck: ALL_DECKS } });
+    else open('/timer');
+  }, []);
 
   return {
     plan,
@@ -141,10 +143,12 @@ export function useToday(): Today {
     grammarDue,
     learnedToday,
     cardsDue: l.cardsDue,
+    cardsNewLeft: l.cardsNewLeft,
     cardsReviewedToday: l.cardsReviewedToday,
     grammarReviewedToday: grammar.done,
     timeTodayMs,
     firstDeck: l.firstDeck,
+    decks: l.decks,
     loaded: loaded !== null,
     goTo,
   };

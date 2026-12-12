@@ -8,6 +8,15 @@ const DAY = 24 * 60 * 60 * 1000;
 /** Like Anki's "learn ahead limit": learning cards due this soon may be shown early. */
 export const LEARN_AHEAD_MS = 20 * 60 * 1000;
 
+/** The study screen's deck param for "every deck": what Go on Cards opens. */
+export const ALL_DECKS = '*';
+
+/** Top-level deck names (the roots that study sessions and per-deck limits work from). */
+export async function topDeckPaths(db: Db): Promise<string[]> {
+  const rows = await db.getAllAsync<{ name: string }>('SELECT name FROM anki_decks ORDER BY name');
+  return [...new Set(rows.map((r) => r.name.split('::')[0]))];
+}
+
 type Db = Pick<SQLiteDatabase, 'runAsync' | 'getAllAsync' | 'getFirstAsync' | 'execAsync' | 'prepareAsync' | 'withExclusiveTransactionAsync' | 'withTransactionAsync'>;
 
 export interface AnkiCardRecord extends AnkiSched {
@@ -137,6 +146,23 @@ export async function learnMoreToday(db: Db, path: string, extra: number, now: n
   const { newLeft } = await remainingToday(db, now, defaults);
   const learned = await newLearnedToday(db, path, now);
   await setTodayNewLimit(db, path, learned + newLeft(path) + extra, now);
+}
+
+/**
+ * "10 extra" on Cards: once every deck is done for today, raise today's new cards so `extra`
+ * more come up, taken from the top-level decks in order. Returns how many were added
+ * (fewer when the decks run out of new cards).
+ */
+export async function learnMoreEverywhere(db: Db, extra: number, now: number, defaults: Limits): Promise<number> {
+  let added = 0;
+  for (const deck of await topDeckPaths(db)) {
+    if (added >= extra) break;
+    const take = Math.min(extra - added, await newCardsLeft(db, deck));
+    if (take <= 0) continue;
+    await learnMoreToday(db, deck, take, now, defaults);
+    added += take;
+  }
+  return added;
 }
 
 /** New cards already learned today in a deck and its subdecks (answers made in this app). */
@@ -433,7 +459,7 @@ export async function reviewsToday(db: Db, now: number): Promise<number> {
 }
 
 /** Today's flashcard work across all top-level decks, and the first deck with something to study. */
-export async function ankiToday(db: Db, now: number, limits: Limits): Promise<{ decks: number; due: number; firstDeck: string | null; reviewed: number }> {
+export async function ankiToday(db: Db, now: number, limits: Limits): Promise<{ decks: number; due: number; firstDeck: string | null; reviewed: number; newLeft: number }> {
   const top = (await listDecks(db, now, limits)).filter((d) => d.depth === 0);
   const todo = (d: DeckNode) => d.newCount + d.learnCount + d.reviewCount;
   return {
@@ -441,6 +467,8 @@ export async function ankiToday(db: Db, now: number, limits: Limits): Promise<{ 
     due: top.reduce((s, d) => s + todo(d), 0),
     firstDeck: top.find((d) => todo(d) > 0)?.path ?? null,
     reviewed: await reviewsToday(db, now),
+    // New cards not seen yet in any deck, past today's limits: what "10 extra" can draw on.
+    newLeft: (await db.getFirstAsync<{ n: number }>(`SELECT COUNT(*) AS n FROM anki_cards WHERE suspended = 0 AND state = ${State.New}`))?.n ?? 0,
   };
 }
 

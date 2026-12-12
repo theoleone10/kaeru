@@ -1,36 +1,22 @@
-import { NativeTabs } from 'expo-router/unstable-native-tabs';
+import { Tabs } from 'expo-router/js-tabs';
+import { LineTabBar } from '@/components/LineTabBar';
 import { useApp } from '@/state/AppProvider';
-import { useTime } from '@/time/TimeProvider';
 
+/**
+ * Two tabs, Line (grammar) and Cards, with Go raised between them. The bar is drawn by
+ * LineTabBar and floats over the screens, so each screen leaves room for it at the bottom.
+ */
 export default function TabLayout() {
   const { colors } = useApp();
-  const { running, activityById } = useTime();
-  const runningColor = running ? (activityById.get(running.activity_id)?.color ?? colors.blue) : undefined;
-
   return (
-    <NativeTabs tintColor={colors.accentInk} badgeBackgroundColor={runningColor}>
-      {/* Today lays out to fit the screen (timers pinned above the bar), so it insets itself. */}
-      <NativeTabs.Trigger name="index" disableAutomaticContentInsets>
-        <NativeTabs.Trigger.Icon src={require('../../../assets/tab-frog.png')} renderingMode="template" />
-        <NativeTabs.Trigger.Label>Today</NativeTabs.Trigger.Label>
-      </NativeTabs.Trigger>
-      <NativeTabs.Trigger name="grammar">
-        <NativeTabs.Trigger.Icon sf={{ default: 'text.book.closed', selected: 'text.book.closed.fill' }} />
-        <NativeTabs.Trigger.Label>Grammar</NativeTabs.Trigger.Label>
-      </NativeTabs.Trigger>
-      <NativeTabs.Trigger name="decks">
-        <NativeTabs.Trigger.Icon sf={{ default: 'rectangle.on.rectangle.angled', selected: 'rectangle.fill.on.rectangle.angled.fill' }} />
-        <NativeTabs.Trigger.Label>Cards</NativeTabs.Trigger.Label>
-      </NativeTabs.Trigger>
-      <NativeTabs.Trigger name="timer">
-        <NativeTabs.Trigger.Icon sf={{ default: 'stopwatch', selected: 'stopwatch.fill' }} />
-        <NativeTabs.Trigger.Label>Timer</NativeTabs.Trigger.Label>
-        {running ? (
-          <NativeTabs.Trigger.Badge selectedBackgroundColor={runningColor}>{' '}</NativeTabs.Trigger.Badge>
-        ) : (
-          <NativeTabs.Trigger.Badge hidden />
-        )}
-      </NativeTabs.Trigger>
-    </NativeTabs>
+    <Tabs
+      tabBar={(props) => <LineTabBar {...props} />}
+      // No fade between tabs: a faded-out tab that gets detached can come back still see-through,
+      // which left Cards as a blank screen now and then.
+      screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: colors.background } }}
+    >
+      <Tabs.Screen name="index" options={{ title: 'Line' }} />
+      <Tabs.Screen name="decks" options={{ title: 'Cards' }} />
+    </Tabs>
   );
 }

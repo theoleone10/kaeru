@@ -8,7 +8,7 @@ import { useApp } from '@/state/AppProvider';
 export default function PlacementScreen() {
   const { colors } = useApp();
   const insets = useSafeAreaInsets();
-  const done = () => (router.canGoBack() ? router.back() : router.replace('/grammar'));
+  const done = () => (router.canGoBack() ? router.back() : router.replace('/'));
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       <PlacementFlow onFinish={done} bottomInset={insets.bottom} />
