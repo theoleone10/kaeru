@@ -15,8 +15,8 @@ const DAY = 24 * 60 * 60 * 1000;
 const SHADOW = '0px 1px 6px rgba(27,31,51,0.10)';
 
 /**
- * The clock in the corner of the Line, Cards, stop pages and study sessions: start a timer from
- * anywhere, see it running, and get to Study time. While a timer runs it shows the time in the
+ * The clock in the corner of the Line and Cards pages: start a timer from
+ * there, see it running, and get to Study time. While a timer runs it shows the time in the
  * activity's colour.
  */
 export function ClockButton({ flat = false }: { flat?: boolean }) {

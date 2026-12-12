@@ -53,11 +53,18 @@ export default function Decks() {
   /** Starter words not in the collection (all of them until it's added). */
   const [starterMissing, setStarterMissing] = useState(0);
   const [addingStarter, setAddingStarter] = useState(false);
+  /** Set when the decks couldn't be read, so the page says so instead of staying empty. */
+  const [loadError, setLoadError] = useState<string | null>(null);
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
 
   const load = useCallback(async () => {
-    setDecks(await listDecks(db, Date.now(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }));
-    setStarterMissing(STARTER_WORDS.length - (await starterWordsAdded(db)));
+    try {
+      setDecks(await listDecks(db, Date.now(), { newPerDay: ankiNewPerDay, reviewsPerDay: ankiMaxReviewsPerDay }));
+      setStarterMissing(STARTER_WORDS.length - (await starterWordsAdded(db)));
+      setLoadError(null);
+    } catch (e) {
+      setLoadError(e instanceof Error ? e.message : String(e));
+    }
   }, [db, ankiNewPerDay, ankiMaxReviewsPerDay]);
 
   useFocusEffect(
@@ -189,6 +196,13 @@ export default function Decks() {
       {/* On a wide iPad window the Up next card sits on the left and your decks on the right. */}
       <View style={twoColumn ? styles.columns : styles.stack}>
         <View style={twoColumn ? styles.sideColumn : styles.stack}>
+          {loadError && !decks && (
+            <Section label="Couldn't open your decks">
+              <T variant="body" color={colors.textMuted}>{loadError}</T>
+              <Button label="Try again" kind="secondary" onPress={load} />
+            </Section>
+          )}
+
           {progress && (
             <Section label={PHASE_LABEL[progress.phase]}>
               <ProgressBar value={progress.fraction} color={colors.blue} />

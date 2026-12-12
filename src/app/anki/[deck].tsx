@@ -23,7 +23,6 @@ import {
 import { formatInterval, GRADES, previewGrades, schedulerFor, State, type AnkiSched } from '@/anki/schedule';
 import { AnkiCardView } from '@/components/AnkiCardView';
 import { Celebration } from '@/components/Celebration';
-import { ClockButton } from '@/components/ClockButton';
 import { NextUp } from '@/components/DayPlan';
 import { Icon } from '@/components/Icon';
 import { Button, T } from '@/components/ui';
@@ -333,12 +332,9 @@ export default function AnkiStudy() {
         options={{
           title,
           headerRight: () => (
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs }}>
-            <ClockButton flat />
             <Pressable onPress={more} accessibilityRole="button" accessibilityLabel="Card options" hitSlop={10} style={styles.headerBtn}>
               <Icon name="more" size={24} color={colors.text} filled />
             </Pressable>
-            </View>
           ),
         }}
       />

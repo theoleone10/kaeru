@@ -11,7 +11,9 @@ export default function TabLayout() {
   return (
     <Tabs
       tabBar={(props) => <LineTabBar {...props} />}
-      screenOptions={{ headerShown: false, animation: 'fade', sceneStyle: { backgroundColor: colors.background } }}
+      // No fade between tabs: a faded-out tab that gets detached can come back still see-through,
+      // which left Cards as a blank screen now and then.
+      screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: colors.background } }}
     >
       <Tabs.Screen name="index" options={{ title: 'Line' }} />
       <Tabs.Screen name="decks" options={{ title: 'Cards' }} />

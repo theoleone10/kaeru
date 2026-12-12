@@ -3,7 +3,6 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
 import { Alert, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { ClockButton } from '@/components/ClockButton';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { LessonFlow } from '@/components/LessonFlow';
 import { Mascot } from '@/components/Mascot';
@@ -93,7 +92,6 @@ export default function GrammarDetail() {
           headerRight: () => (
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs }}>
               <FuriganaToggle />
-              <ClockButton flat />
               {card ? (
                 <MoreMenu
                   items={[
