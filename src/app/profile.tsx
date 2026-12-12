@@ -17,11 +17,10 @@ import { AVATAR_COLORS, AVATAR_NAMES, AVATAR_NAMES_JA, AVATARS, type AvatarColor
 import { graderAvailable, nativeGraderAvailable } from '@/sentence/grader';
 import { checkForModelUpdate } from '@/sentence/model';
 import { useApp, useNow } from '@/state/AppProvider';
-import { formatDuration } from '@/time/model';
+import { resolveRange } from '@/stats/range';
+import { formatDuration, totalsByActivity } from '@/time/model';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
-
-const WEEK = 7 * 24 * 60 * 60 * 1000;
 
 const THEME_NAMES = { system: 'Auto', light: 'Light', dark: 'Dark' };
 
@@ -95,8 +94,9 @@ export default function Profile() {
   const learned = new Set(cards.map((c) => c.grammar_id));
   const next = curriculum.find((p) => !learned.has(p.id));
   const station = next ? stationOf(next.id) : undefined;
-  // Time logged in the last seven days (the part of each entry inside them).
-  const weekMs = entries.reduce((sum, e) => sum + Math.max(0, Math.min(e.ended_at ?? now, now) - Math.max(e.started_at, now - WEEK)), 0);
+  // Time logged in the last 7 calendar days, today included, as on Progress (the part of each entry inside them).
+  const lastWeek = resolveRange('7d', now);
+  const weekMs = [...totalsByActivity(entries, lastWeek.from, lastWeek.to, now).values()].reduce((sum, ms) => sum + ms, 0);
 
   const pick = (patch: { avatar?: AvatarId; avatarColor?: AvatarColor }) => {
     Haptics.selectionAsync().catch(() => undefined);
@@ -158,9 +158,9 @@ export default function Profile() {
               <Pressable
                 key={c}
                 onPress={() => pick({ avatarColor: c })}
-                accessibilityRole="button"
+                accessibilityRole="radio"
                 accessibilityLabel={`${c} background`}
-                accessibilityState={{ selected: c === settings.avatarColor }}
+                accessibilityState={{ checked: c === settings.avatarColor }}
                 hitSlop={4}
                 style={[styles.swatchRing, selectedRing(c === settings.avatarColor)]}
               >
@@ -174,7 +174,7 @@ export default function Profile() {
       <Pressable
         onPress={() => router.push('/progress')}
         accessibilityRole="button"
-        accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} this week. Opens progress`}
+        accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} in the last 7 days. Opens progress`}
         style={({ pressed }) => [styles.stats, { borderColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
       >
         <View style={styles.statsHead}>
@@ -190,7 +190,7 @@ export default function Profile() {
             icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
           />
           <Figure value={String(learned.size)} label="grammar" />
-          <Figure value={week} label="this week" />
+          <Figure value={week} label="last 7 days" />
         </View>
       </Pressable>
 

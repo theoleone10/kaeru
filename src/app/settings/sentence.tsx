@@ -15,6 +15,8 @@ export default function SentenceSettings() {
 
   const toggleSentencePractice = async (on: boolean) => {
     await updateSettings({ sentencePracticeEnabled: on });
+    // Nothing downloads while it's off; the Cancel row is hidden then too.
+    if (!on) cancelDownload().catch(() => undefined);
     if (on && hasNativeGrader) {
       checkForModelUpdate(db, { sentencePracticeEnabled: true, graderAutoDownload: settings.graderAutoDownload }, { force: !model.installedVersion }).catch(() => undefined);
     }
@@ -31,6 +33,11 @@ export default function SentenceSettings() {
         },
       },
     ]);
+
+  const redownload = async () => {
+    await deleteModel(db);
+    await downloadModel(db);
+  };
 
   return (
     <Page>
@@ -54,8 +61,8 @@ export default function SentenceSettings() {
               <Toggle value={settings.graderAutoDownload} onValueChange={(v) => updateSettings({ graderAutoDownload: v })} label="Download automatically on Wi-Fi" />
             </Row>
             {hasNativeGrader && (
-              model.status === 'downloading' ? (
-                <Row label="Sentence checker" detail={`Downloading… ${Math.round(model.progress * 100)}%`}>
+              model.status === 'downloading' || model.updating ? (
+                <Row label="Sentence checker" detail={`${model.updating ? 'Updating' : 'Downloading'}… ${Math.round(model.progress * 100)}%`}>
                   <Pressable onPress={() => cancelDownload()} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
                     <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }} jp={false}>
                       Cancel
@@ -64,6 +71,14 @@ export default function SentenceSettings() {
                 </Row>
               ) : model.status === 'loading' && !model.installedVersion ? (
                 <Row label="Sentence checker" detail="Download complete. Getting it ready…">{null}</Row>
+              ) : model.status === 'failed' && model.installedVersion ? (
+                <Row label={`Sentence checker (${modelSizeMb} MB)`} detail="Couldn't load on this phone. Download it again to fix it.">
+                  <Pressable onPress={() => redownload().catch(() => undefined)} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>
+                    <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }} jp={false}>
+                      Re-download
+                    </T>
+                  </Pressable>
+                </Row>
               ) : model.installedVersion ? (
                 <Row label={`Sentence checker (${model.installedBytes ? formatSizeMb(model.installedBytes) : modelSizeMb} MB)`} detail="Downloaded">
                   <Pressable onPress={confirmDeleteModel} accessibilityRole="button" hitSlop={8} style={{ minHeight: 44, justifyContent: 'center' }}>

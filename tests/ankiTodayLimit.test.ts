@@ -1,6 +1,6 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 import { validateAnki } from '@/anki/backup';
-import { buildStudyQueue, getTodayNewLimit, learnMoreToday, listDecks, newCardsLeft, newLearnedToday, setDeckLimits, setTodayNewLimit } from '@/anki/repo';
+import { buildStudyQueue, deleteDeck, getTodayNewLimit, learnMoreEverywhere, learnMoreToday, listDecks, newCardsLeft, newLearnedToday, setDeckLimits, setTodayNewLimit } from '@/anki/repo';
 import { State } from '@/anki/schedule';
 import { migrate } from '@/db/migrations';
 import { readAllForBackup, replaceAllFromBackup } from '@/db/repo';
@@ -86,6 +86,37 @@ describe('new cards just for today', () => {
     await learnMoreToday(db, 'Words', 10, NOW, LIMITS);
     expect(await newToday(db, NOW)).toBe(10);
     expect(await newCardsLeft(db, 'Words')).toBe(25);
+  });
+
+  it('"learn more today" raises the subdecks too when the new cards are all in a subdeck', async () => {
+    const db = await deck(30);
+    await db.runAsync(`INSERT INTO anki_decks (anki_id,name) VALUES (2,'Words::Verbs')`);
+    await db.runAsync('UPDATE anki_cards SET deck_id = 2');
+    await learn(db, [1, 2, 3, 4, 5], NOW - 60_000);
+    expect(await newToday(db, NOW)).toBe(0);
+    expect(await learnMoreToday(db, 'Words', 10, NOW, LIMITS)).toBe(10);
+    expect(await newToday(db, NOW)).toBe(10);
+    expect(await buildStudyQueue(db, 'Words', NOW, LIMITS)).toHaveLength(10 + 5); // the five in learning come back too
+    expect(await getTodayNewLimit(db, 'Words::Verbs', NOW)).toBe(15);
+  });
+
+  it('"10 extra" says truthfully how many came in, moving on to the next deck when one runs short', async () => {
+    const db = await deck(8);
+    await db.runAsync(`INSERT INTO anki_decks (anki_id,name) VALUES (2,'Words::Verbs'), (3,'Zoo')`);
+    await db.runAsync('UPDATE anki_cards SET deck_id = 2 WHERE id <= 6');
+    await db.runAsync('UPDATE anki_cards SET deck_id = 3 WHERE id > 6');
+    // Words::Verbs gives 5 new cards today and has 1 more; Zoo gives its 2.
+    expect(await learnMoreEverywhere(db, 10, NOW, LIMITS)).toBe(1);
+    expect((await listDecks(db, NOW, LIMITS)).find((d) => d.path === 'Words')!.newCount).toBe(6);
+  });
+
+  it('deleting a deck removes its review history even with foreign keys off', async () => {
+    const db = await deck(3);
+    await learn(db, [1, 2], NOW - 60_000);
+    await db.execAsync('PRAGMA foreign_keys = OFF');
+    await deleteDeck(db, 'Words');
+    expect((await db.getFirstAsync<{ n: number }>('SELECT COUNT(*) AS n FROM anki_revlog'))!.n).toBe(0);
+    expect((await db.getFirstAsync<{ n: number }>('SELECT COUNT(*) AS n FROM anki_cards'))!.n).toBe(0);
   });
 
   it('survives a backup, and older backups without it still load', async () => {

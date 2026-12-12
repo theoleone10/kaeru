@@ -6,8 +6,12 @@ export type CheckResult =
   | { kind: 'correct' }
   /** Grammatical, but not the grammar being tested — let the user retry. */
   | { kind: 'alternative'; note: string }
-  /** Romaji spelling trap (wa/ha, e/he, o/wo) — let the user retry. */
-  | { kind: 'kana-trap'; suggestion: string }
+  /**
+   * Romaji spelling trap (wa/ha, e/he, o/wo) — let the user retry. `suggestion` is the
+   * accepted answer it matches; `particle` is the particle kana that was typed wrong (the
+   * first, if several were).
+   */
+  | { kind: 'kana-trap'; suggestion: string; particle: string }
   /** Leftover romaji that could not become kana — let the user retry. */
   | { kind: 'unconverted' }
   /** Nothing typed — ignore the submit. */
@@ -52,7 +56,11 @@ export function checkAnswer(input: string, example: Pick<Example, 'accepted_answ
 
   for (const variant of trapVariants(answer)) {
     const match = accepted.get(variant);
-    if (match) return { kind: 'kana-trap', suggestion: match };
+    if (match) {
+      const typed = [...answer];
+      const particle = [...variant].find((c, i) => c !== typed[i])!;
+      return { kind: 'kana-trap', suggestion: match, particle };
+    }
   }
   return { kind: 'wrong' };
 }

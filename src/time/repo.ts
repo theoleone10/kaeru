@@ -24,6 +24,22 @@ export async function ensureActivity(db: Pick<SQLiteDatabase, 'getFirstAsync' | 
   return res.lastInsertRowId;
 }
 
+const AUTO_ACTIVITY_KEY = 'autoTrackActivityId';
+
+/**
+ * The activity app time is logged to: "Study" the first time, then that same activity (by id) even
+ * if you rename or hide it. Hiding it doesn't bring it back; the time still counts, out of sight.
+ */
+export async function autoTrackActivity(db: Pick<SQLiteDatabase, 'getFirstAsync' | 'runAsync'>): Promise<number> {
+  const stored = await db.getFirstAsync<{ value: string }>('SELECT value FROM meta WHERE key = ?', AUTO_ACTIVITY_KEY);
+  const storedId = stored ? Number(JSON.parse(stored.value)) : NaN;
+  if (Number.isInteger(storedId) && (await db.getFirstAsync('SELECT id FROM activities WHERE id = ?', storedId))) return storedId;
+  const study = await db.getFirstAsync<{ id: number }>("SELECT id FROM activities WHERE name = 'Study' COLLATE NOCASE");
+  const id = study ? study.id : await ensureActivity(db, 'Study');
+  await db.runAsync('INSERT OR REPLACE INTO meta (key, value) VALUES (?, ?)', AUTO_ACTIVITY_KEY, JSON.stringify(id));
+  return id;
+}
+
 export async function renameActivity(db: SQLiteDatabase, id: number, name: string): Promise<void> {
   const clean = name.trim().slice(0, 40);
   if (!clean) throw new Error('Enter a name.');
@@ -36,13 +52,20 @@ export async function setActivityColor(db: SQLiteDatabase, id: number, color: st
   await db.runAsync('UPDATE activities SET color = ? WHERE id = ?', color, id);
 }
 
-/** Hide an activity from the start buttons; its history stays. */
-export async function archiveActivity(db: SQLiteDatabase, id: number): Promise<void> {
-  await db.runAsync('UPDATE activities SET archived = 1 WHERE id = ?', id);
+/** Hide an activity from the start buttons; its history stays. Its running timer stops, as nothing would show it. */
+export async function archiveActivity(db: SQLiteDatabase, id: number, now = Date.now()): Promise<void> {
+  await transaction(db, async (txn) => {
+    await txn.runAsync('UPDATE time_entries SET ended_at = ? WHERE ended_at IS NULL AND activity_id = ?', now, id);
+    await txn.runAsync('UPDATE activities SET archived = 1 WHERE id = ?', id);
+  });
 }
 
 export function getRunning(db: Pick<SQLiteDatabase, 'getFirstAsync'>): Promise<TimeEntry | null> {
   return db.getFirstAsync<TimeEntry>('SELECT * FROM time_entries WHERE ended_at IS NULL ORDER BY started_at DESC LIMIT 1');
+}
+
+export function getEntry(db: Pick<SQLiteDatabase, 'getFirstAsync'>, id: number): Promise<TimeEntry | null> {
+  return db.getFirstAsync<TimeEntry>('SELECT * FROM time_entries WHERE id = ?', id);
 }
 
 export function listEntriesSince(db: SQLiteDatabase, since: number): Promise<TimeEntry[]> {

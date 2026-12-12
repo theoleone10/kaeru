@@ -22,7 +22,7 @@ type Step = (typeof STEPS)[number];
 
 type KanaChoice = 'yes' | 'known' | 'later';
 const KANA_CHOICES: { value: KanaChoice; title: string; detail: string }[] = [
-  { value: 'yes', title: 'Yes, teach me', detail: 'Short lessons, hiragana then katakana, on your Today page' },
+  { value: 'yes', title: 'Yes, teach me', detail: 'Short lessons, hiragana then katakana, on a kana line' },
   { value: 'known', title: 'I can already read them', detail: 'The course is marked as done' },
   { value: 'later', title: 'Not now', detail: 'It stays on your profile for whenever you want it' },
 ];
@@ -47,7 +47,7 @@ export default function Setup() {
   const next = () => setStep(STEPS[Math.min(STEPS.length - 1, index + 1)]);
   const back = () => (index === 0 ? router.back() : setStep(STEPS[index - 1]));
 
-  /** Kana on Today only if they want lessons; "already read them" marks the course done. */
+  /** The kana line only if they want lessons; "already read them" marks the course done. */
   const confirmKana = async () => {
     if (!kana) return;
     await updateSettings({ studyKana: kana === 'yes' }).catch(() => undefined);

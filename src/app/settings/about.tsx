@@ -4,9 +4,30 @@ import { ShareMilestone } from '@/components/ShareMilestone';
 import { T } from '@/components/ui';
 import { supportEmail } from '@/legal/text';
 
+const HELP: { title: string; text: string }[] = [
+  { title: 'The Line', text: 'Your grammar is a train line, one stop per grammar point. Tap the level buttons at the top to see another line.' },
+  { title: 'Go', text: 'The big Go button always starts the next thing to do today: a new stop, your reviews, your flashcards or study time.' },
+  { title: 'Cards', text: 'The Cards tab holds your flashcard decks. Add a deck there, or import one from Anki.' },
+  { title: 'Study time', text: 'Tap the clock button to start a timer for study outside the app. Time counts toward your goals and your streak.' },
+  { title: 'Saving words', text: 'Tap or hold a Japanese word to look it up and save it to a deck.' },
+];
+
 export default function About() {
   return (
     <Page>
+      <View style={{ gap: 10 }}>
+        <T variant="small" style={{ fontWeight: '700' }}>
+          Help
+        </T>
+        {HELP.map((h) => (
+          <T key={h.title} variant="small">
+            <T variant="small" style={{ fontWeight: '700' }}>
+              {h.title}.
+            </T>{' '}
+            {h.text}
+          </T>
+        ))}
+      </View>
       <Group>
         <LinkRow label="Privacy Policy" href="/legal/privacy" />
         <LinkRow label="Terms of Use" href="/legal/terms" />

@@ -11,6 +11,7 @@ import { getKv, setKv } from '@/db/repo';
 import { useApp } from '@/state/AppProvider';
 import { sanitizeSettings } from '@/state/settings';
 import { ANKI_MEDIA_NOTE, uploadProgress } from '@/sync/cloud';
+import { recheckCloudLink } from '@/sync/useCloudSync';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
 
@@ -51,7 +52,15 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
     }
   };
 
+  /** Whether this phone's progress belongs to this account. Until it does, uploading would overwrite the account's copy. */
+  const isLinked = async () => (await getKv(db, 'meta')).syncedUserId === user.id;
+
   const syncNow = () => run('sync', async () => {
+    if (!(await isLinked())) {
+      // The first check of this account (keep the phone's progress or the account's) hasn't finished, e.g. it failed offline.
+      recheckCloudLink();
+      throw new Error("This phone isn't linked to your account yet, so nothing was uploaded. Kaeru is checking your account's progress again; try again once that's done.");
+    }
     await uploadProgress(db, user.id, { force: true });
   }, 'Backup failed');
 
@@ -63,7 +72,8 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
         style: 'destructive',
         onPress: () =>
           run('signout', async () => {
-            await uploadProgress(db, user.id).catch(() => undefined); // best effort: save latest progress first
+            // Best effort: save latest progress first, but only to the account this phone is linked to.
+            if (await isLinked().catch(() => false)) await uploadProgress(db, user.id).catch(() => undefined);
             await signOut();
           }, 'Sign-out failed'),
       },

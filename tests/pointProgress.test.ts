@@ -1,5 +1,6 @@
 import { targetSpan } from '@/sentence/precheck';
 import { nextReviewIn, pointProgress } from '@/srs/pointProgress';
+import { todaysReviews } from '@/srs/queue';
 import { State, type StoredCard } from '@/srs/scheduler';
 
 const at = (d: number, h = 12) => +new Date(2026, 10, d, h);
@@ -39,43 +40,57 @@ describe('nextReviewIn', () => {
 
 describe('pointProgress', () => {
   const now = at(10);
+  // As the grammar page does it: due today means in today's reviews, like the Line's due dot.
+  const progress = (c: StoredCard, t: number) => pointProgress(c, t, todaysReviews([c], t, { maxPerDay: 100 }).queue.length > 0);
 
   it('shows a point in review with its next review', () => {
-    const p = pointProgress(card(), now);
+    const p = progress(card(), now);
     expect(p.stage).toBe(2);
     expect(p.badge).toEqual({ label: 'Review', tone: 'green' });
     expect(p.head).toBe('Next review in 3 days');
   });
 
   it('marks a due point', () => {
-    const p = pointProgress(card({ due: now - HOUR }), now);
+    const p = progress(card({ due: now - HOUR }), now);
     expect(p.dueNow).toBe(true);
     expect(p.badge.label).toBe('Due now');
     expect(p.head).toBe('Ready to review');
   });
 
+  it('marks a point due later today as due, like the Line and the review button', () => {
+    const p = progress(card({ due: now + 11 * HOUR }), now);
+    expect(p.dueNow).toBe(true);
+    expect(p.head).toBe('Ready to review');
+  });
+
+  it('says a point learned today comes up tomorrow, even when its card is due', () => {
+    const p = progress(card({ state: State.Learning, learned_at: now - HOUR, due: now - 1 }), now);
+    expect(p.dueNow).toBe(false);
+    expect(p.head).toBe('Next review tomorrow');
+  });
+
   it('marks a mastered point once reviews are three weeks apart', () => {
-    const p = pointProgress(card({ scheduled_days: 30, due: at(10) + 30 * DAY }), now);
+    const p = progress(card({ scheduled_days: 30, due: at(10) + 30 * DAY }), now);
     expect(p.stage).toBe(3);
     expect(p.badge.label).toBe('Mastered');
   });
 
   it('puts learning and relearning on the Learning stage', () => {
-    expect(pointProgress(card({ state: State.Learning }), now).stage).toBe(1);
-    expect(pointProgress(card({ state: State.Relearning }), now).stage).toBe(1);
+    expect(progress(card({ state: State.Learning }), now).stage).toBe(1);
+    expect(progress(card({ state: State.Relearning }), now).stage).toBe(1);
   });
 
   it('says a paused point is out of reviews, and a skipped one too', () => {
-    const paused = pointProgress(card({ suspended: 1, due: now - DAY }), now);
+    const paused = progress(card({ suspended: 1, due: now - DAY }), now);
     expect(paused.paused).toBe(true);
     expect(paused.dueNow).toBe(false);
     expect(paused.badge.label).toBe('Paused');
     expect(paused.head).toBe('Not in your reviews');
-    expect(pointProgress(card({ suspended: 1, learned_at: 0 }), now).badge.label).toBe('Skipped');
+    expect(progress(card({ suspended: 1, learned_at: 0 }), now).badge.label).toBe('Skipped');
   });
 
   it('puts a point with no reviews on the New stage', () => {
-    expect(pointProgress(card({ state: State.New, last_review: null }), now).stage).toBe(0);
+    expect(progress(card({ state: State.New, last_review: null }), now).stage).toBe(0);
   });
 });
 

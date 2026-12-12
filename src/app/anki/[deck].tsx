@@ -207,20 +207,27 @@ export default function AnkiStudy() {
     setShowing({ ...showing, side: 'answer', previews: { at, byRating: previewGrades(showing.card.card, at, schedulerFor(settings.ankiRetention / 100)) } });
   };
 
+  /** Set while an answer is being saved, so a quick second tap doesn't answer the card twice. */
+  const grading = useRef(false);
   const grade = async (rating: 1 | 2 | 3 | 4) => {
-    if (!showing?.previews || !session) return;
-    const now = clock();
-    const after = showing.previews.byRating[rating];
-    playSound(rating === 1 ? 'wrong' : 'tap');
-    const logId = await answerCard(db, showing.card.card, after, rating, now, Math.min(now - showing.shownAt, 60_000));
-    const id = showing.card.card.id;
-    const inLearning = after.state === State.Learning || after.state === State.Relearning;
-    await show({
-      ...session,
-      learning: inLearning ? [...session.learning, { id, due: after.due }] : session.learning,
-      states: { ...session.states, [id]: after.state },
-      history: [...session.history, { logId, cardId: id }],
-    });
+    if (!showing?.previews || !session || grading.current) return;
+    grading.current = true;
+    try {
+      const now = clock();
+      const after = showing.previews.byRating[rating];
+      playSound(rating === 1 ? 'wrong' : 'tap');
+      const logId = await answerCard(db, showing.card.card, after, rating, now, Math.min(now - showing.shownAt, 60_000));
+      const id = showing.card.card.id;
+      const inLearning = after.state === State.Learning || after.state === State.Relearning;
+      await show({
+        ...session,
+        learning: inLearning ? [...session.learning, { id, due: after.due }] : session.learning,
+        states: { ...session.states, [id]: after.state },
+        history: [...session.history, { logId, cardId: id }],
+      });
+    } finally {
+      grading.current = false;
+    }
   };
 
   const undo = async () => {
@@ -228,7 +235,11 @@ export default function AnkiStudy() {
     const last = session.history[session.history.length - 1];
     if (!last) return;
     const cardId = await undoAnswer(db, last.logId);
-    if (cardId == null) return;
+    // Its note was deleted since: nothing to undo, so drop the entry (the next Undo goes further back).
+    if (cardId == null) {
+      setSession({ ...session, history: session.history.slice(0, -1) });
+      return;
+    }
     const card = await getStudyCard(db, cardId);
     if (!card) return;
     setSession({
@@ -338,7 +349,7 @@ export default function AnkiStudy() {
           ),
         }}
       />
-      <View style={styles.counts} accessibilityLabel={`${counts.new} new, ${counts.learn} learning, ${counts.review} to review`}>
+      <View style={styles.counts} accessible accessibilityLabel={`${counts.new} new, ${counts.learn} learning, ${counts.review} to review`}>
         {(['new', 'learn', 'review'] as const).map((k) => (
           <T
             key={k}
@@ -399,7 +410,8 @@ const styles = StyleSheet.create({
   count: { fontSize: 16, lineHeight: 22, fontWeight: '700', fontVariant: ['tabular-nums'], borderBottomWidth: 2, borderBottomColor: 'transparent' },
   bar: { paddingHorizontal: 14, paddingTop: 14, borderTopWidth: 1 },
   grades: { flexDirection: 'row', gap: spacing.sm },
-  grade: { flex: 1, height: 66 + LIP },
+  grade: { flex: 1, minHeight: 66 + LIP, paddingBottom: LIP },
   gradeLip: { top: LIP, borderRadius: radius.md },
-  gradeFace: { height: 66, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', gap: 1 },
+  // Grows with large text (two lines of it); the padding keeps it off the edges.
+  gradeFace: { flexGrow: 1, minHeight: 66, paddingVertical: spacing.xs, borderRadius: radius.md, alignItems: 'center', justifyContent: 'center', gap: 1 },
 });

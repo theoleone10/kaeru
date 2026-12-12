@@ -11,8 +11,8 @@ export default function KanaSettings() {
     <Page>
       <Group label="Kana">
         <KanaCourseCard flat />
-        <Row label="Show on Today">
-          <Toggle value={settings.studyKana} onValueChange={(v) => updateSettings({ studyKana: v })} label="Show the kana course on Today" />
+        <Row label="Show the kana line">
+          <Toggle value={settings.studyKana} onValueChange={(v) => updateSettings({ studyKana: v })} label="Show the kana line" />
         </Row>
       </Group>
 
