@@ -254,7 +254,7 @@ function NextStopCard({ go }: { go: Go }) {
       eyebrowColor = goColor(colors, 'cards').ink;
       title = `${card.cardsDue} ${card.cardsDue === 1 ? 'card' : 'cards'} still due`;
       detail = nextStop ? `Tomorrow: ${nextStop.title}` : null;
-      if (nextStop) extra = { label: 'Learn one more anyway', soft: colors.accentSoft, ink: colors.accentInk, onPress: () => router.push({ pathname: '/lessons', params: { extra: '1' } }) };
+      if (nextStop) extra = { label: 'One more', soft: colors.accentSoft, ink: colors.accentInk, onPress: () => router.push({ pathname: '/lessons', params: { extra: '1' } }) };
       break;
     case 'allDone':
       eyebrow = 'ALL DONE FOR TODAY';

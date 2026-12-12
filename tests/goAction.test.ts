@@ -24,7 +24,7 @@ describe('Go on the Line', () => {
   });
 
   it('offers one more stop when everything is done', () => {
-    expect(lineGo(state({ learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'more', detail: '〜ながら' });
+    expect(lineGo(state({ learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'more', verb: 'One more', detail: null });
   });
 
   it('opens study time when the whole curriculum is learned and nothing is due', () => {

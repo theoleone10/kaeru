@@ -38,7 +38,7 @@ export function lineGo(s: GoState): GoAction {
   if (s.learnToday && s.nextStop) return { kind: 'learn', verb: 'Learn', detail: null, label: `Learn ${s.nextStop.title}` };
   if (s.grammarDue > 0) return { kind: 'review', verb: 'Review', detail: String(s.grammarDue), label: `Review ${plural(s.grammarDue, 'grammar point')}` };
   if (s.cardsDue > 0) return { kind: 'cards', verb: 'Cards', detail: String(s.cardsDue), label: `Grammar is done, study ${plural(s.cardsDue, 'due card')}` };
-  if (s.nextStop) return { kind: 'more', verb: 'One more', detail: s.nextStop.title, label: `Learn one more: ${s.nextStop.title}` };
+  if (s.nextStop) return { kind: 'more', verb: 'One more', detail: null, label: `One more: ${s.nextStop.title}` };
   return { kind: 'time', verb: 'Study', detail: 'time', label: 'Open study time' };
 }
 
