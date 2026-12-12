@@ -131,8 +131,9 @@ export function cityBackdrop(width: number, height: number, seed: string, season
     return { x0: s.x - 14, x1: s.x + 14, y0: s.y - 14, y1: s.y + 14 };
   });
   const near = (p: Park) => boxes.some((b) => p.x < b.x1 + CLEAR && b.x0 - CLEAR < p.x + p.w && p.y < b.y1 + CLEAR && b.y0 - CLEAR < p.y + p.h);
-  const want = Math.max(1, Math.round(height / PARK_STEP));
-  for (let tries = 0; parks.length < want && tries < want * 24; tries++) {
+  // About one park per screenful of a phone's width, more on a wide map.
+  const want = Math.max(1, Math.round((height / PARK_STEP) * Math.max(1, width / 390)));
+  for (let tries = 0; parks.length < want && tries < want * 40; tries++) {
     const w = between(60, 110);
     const h = between(44, 76);
     const p = { x: r1(between(-10, width - w + 10)), y: r1(between(0, Math.max(0, height - h))), w: r1(w), h: r1(h) };

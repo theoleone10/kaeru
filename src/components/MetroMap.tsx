@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
-import Svg, { Circle, Path, Rect } from 'react-native-svg';
+import Svg, { Circle, Defs, LinearGradient, Path, Rect, Stop } from 'react-native-svg';
 import { Icon } from '@/components/Icon';
 import { T } from '@/components/ui';
 import { cityBackdrop, seasonOf, type CityStop, type Season } from '@/map/cityBackdrop';
@@ -124,6 +124,8 @@ const CITY = {
   light: { land: '#EDEFF5', road: '#FFFFFF', river: '#D3E4F6', trunk: '#C9B39E' },
   dark: { land: '#141827', road: '#1B2032', river: '#13253B', trunk: '#4A3A30' },
 };
+/** How far the city fades out at the edges of the map. */
+const FADE = 36;
 const SEASON: Record<Season, { light: { park: string; crown: string; drift: string }; dark: { park: string; crown: string; drift: string } }> = {
   spring: { light: { park: '#DCEEDE', crown: '#F5C6D6', drift: '#F3B6CB' }, dark: { park: '#14261A', crown: '#5A2E42', drift: '#7A4058' } },
   summer: { light: { park: '#D3EBD6', crown: '#A9D3AF', drift: '' }, dark: { park: '#13281A', crown: '#2B4A31', drift: '' } },
@@ -144,6 +146,7 @@ function City({ width, height, seed, stops }: { width: number; height: number; s
   const c = CITY[mode];
   const s = SEASON[season][mode];
   const city = useMemo(() => cityBackdrop(width, height, seed, season, stops), [width, height, seed, season, stops]);
+  const id = `city-${seed.replace(/[^A-Za-z0-9]/g, '')}-${mode}`;
   return (
     <>
       <Rect x={0} y={0} width={width} height={height} fill={c.land} />
@@ -156,6 +159,21 @@ function City({ width, height, seed, stops }: { width: number; height: number; s
       <Path d={city.trunks} fill={c.trunk} />
       <Path d={city.crowns} fill={s.crown} />
       {city.drift !== '' && <Path d={city.drift} fill={s.drift} />}
+      {/* The city fades into the page at its edges, so on a wide screen it doesn't sit in a hard box. */}
+      <Defs>
+        <LinearGradient id={`${id}x`} x1="0" y1="0" x2="1" y2="0">
+          <Stop offset="0" stopColor={colors.background} stopOpacity={1} />
+          <Stop offset="1" stopColor={colors.background} stopOpacity={0} />
+        </LinearGradient>
+        <LinearGradient id={`${id}y`} x1="0" y1="0" x2="0" y2="1">
+          <Stop offset="0" stopColor={colors.background} stopOpacity={1} />
+          <Stop offset="1" stopColor={colors.background} stopOpacity={0} />
+        </LinearGradient>
+      </Defs>
+      <Rect x={0} y={0} width={FADE} height={height} fill={`url(#${id}x)`} />
+      <Rect x={width - FADE} y={0} width={FADE} height={height} fill={`url(#${id}x)`} transform={`rotate(180 ${width - FADE / 2} ${height / 2})`} />
+      <Rect x={0} y={0} width={width} height={FADE} fill={`url(#${id}y)`} />
+      <Rect x={0} y={height - FADE} width={width} height={FADE} fill={`url(#${id}y)`} transform={`rotate(180 ${width / 2} ${height - FADE / 2})`} />
     </>
   );
 }
