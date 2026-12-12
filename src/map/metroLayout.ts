@@ -168,7 +168,7 @@ export function layoutMetro(count: number, width: number, top: number, opts: Met
 }
 
 /** A small seeded random number generator, so a line's route never changes between launches. */
-function random(seed: string): () => number {
+export function random(seed: string): () => number {
   let h = 2166136261;
   for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619);
   let t = h >>> 0;

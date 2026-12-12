@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
-import Svg, { Circle, Path } from 'react-native-svg';
+import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { Icon } from '@/components/Icon';
 import { T } from '@/components/ui';
+import { cityBackdrop, seasonOf, type CityStop, type Season } from '@/map/cityBackdrop';
 import { layoutMetro, mix, polylinePath, type PlacedStop } from '@/map/metroLayout';
-import { useApp } from '@/state/AppProvider';
+import { useApp, useNow } from '@/state/AppProvider';
 import { dark, type LineColors } from '@/theme/colors';
 
 /** `paused`: learned, with its reviews paused. `current` is the one next stop across every line. */
@@ -80,6 +81,7 @@ export function MetroMap({
       {map && (
         <ScrollView contentOffset={{ x: 0, y: startY }} showsVerticalScrollIndicator={false} contentContainerStyle={{ height: contentH }}>
           <Svg width={width} height={contentH} style={StyleSheet.absoluteFill} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+            <City width={width} height={contentH} seed={seed} stops={map.stops} />
             {transfer && end && transferDown && (
               <Path d={polylinePath([end, transferDown])} stroke={mix(transfer.line.line, bg, isDark ? 0.6 : 0.5)} strokeWidth={TRACK} strokeLinecap="round" fill="none" />
             )}
@@ -114,6 +116,47 @@ export function MetroMap({
         </ScrollView>
       )}
     </View>
+  );
+}
+
+/** Colours for the city behind the line, in light and dark: the ground, streets, river, and each season's parks. */
+const CITY = {
+  light: { land: '#EDEFF5', road: '#FFFFFF', river: '#D3E4F6', trunk: '#C9B39E' },
+  dark: { land: '#141827', road: '#1B2032', river: '#13253B', trunk: '#4A3A30' },
+};
+const SEASON: Record<Season, { light: { park: string; crown: string; drift: string }; dark: { park: string; crown: string; drift: string } }> = {
+  spring: { light: { park: '#DCEEDE', crown: '#F5C6D6', drift: '#F3B6CB' }, dark: { park: '#14261A', crown: '#5A2E42', drift: '#7A4058' } },
+  summer: { light: { park: '#D3EBD6', crown: '#A9D3AF', drift: '' }, dark: { park: '#13281A', crown: '#2B4A31', drift: '' } },
+  autumn: { light: { park: '#EFE7D6', crown: '#EBA77A', drift: '#E9B07E' }, dark: { park: '#2A2418', crown: '#6B3A22', drift: '#7A4A2A' } },
+  winter: { light: { park: '#E6ECF3', crown: '#B9D3C9', drift: '#C3CDE0' }, dark: { park: '#182031', crown: '#2D4A44', drift: '#55607F' } },
+};
+
+/**
+ * A faint city under the line, like the streets on a real subway map. Its parks follow the
+ * season, with a little snow, petals or leaves over the map. It only decorates, so it stays
+ * quiet behind the stops and their names.
+ */
+function City({ width, height, seed, stops }: { width: number; height: number; seed: string; stops: readonly CityStop[] }) {
+  const { colors } = useApp();
+  const now = useNow(60 * 60_000);
+  const season = seasonOf(new Date(now));
+  const mode = colors === dark ? 'dark' : 'light';
+  const c = CITY[mode];
+  const s = SEASON[season][mode];
+  const city = useMemo(() => cityBackdrop(width, height, seed, season, stops), [width, height, seed, season, stops]);
+  return (
+    <>
+      <Rect x={0} y={0} width={width} height={height} fill={c.land} />
+      <Path d={city.river} stroke={c.river} strokeWidth={28} strokeLinecap="round" fill="none" />
+      <Path d={city.streets} stroke={c.road} strokeWidth={3} fill="none" />
+      <Path d={city.roads} stroke={c.road} strokeWidth={9} fill="none" />
+      {city.parks.map((p, i) => (
+        <Rect key={i} x={p.x} y={p.y} width={p.w} height={p.h} rx={14} fill={s.park} />
+      ))}
+      <Path d={city.trunks} fill={c.trunk} />
+      <Path d={city.crowns} fill={s.crown} />
+      {city.drift !== '' && <Path d={city.drift} fill={s.drift} />}
+    </>
   );
 }
 
