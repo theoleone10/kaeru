@@ -1,0 +1,126 @@
+import * as Haptics from 'expo-haptics';
+import type { BottomTabBarProps } from 'expo-router/js-tabs';
+import { Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { goColor, useGo } from '../daily/useGo';
+import { useApp } from '../state/AppProvider';
+import { Icon, type IconName } from './Icon';
+import { T } from './ui';
+
+const BAR_H = 62;
+const GO = 84;
+const GO_RISE = 34;
+const RING = 6;
+const SHADOW = '0px 2px 6px rgba(27,31,51,0.08), 0px 8px 24px rgba(27,31,51,0.10)';
+
+/** Gap under the bar: just above the home indicator, or a little off the screen's edge. */
+const barBottom = (inset: number) => (inset > 0 ? Math.max(12, inset - 6) : 16);
+
+/** How much room a tab screen leaves at its bottom so its last row clears the floating bar and the raised Go button. */
+export function useTabBarSpace(): number {
+  const insets = useSafeAreaInsets();
+  return barBottom(insets.bottom) + BAR_H + 24;
+}
+
+/** Where the floating bar's top edge sits above the bottom of the screen (for cards that float just above it). */
+export function useTabBarTop(): number {
+  const insets = useSafeAreaInsets();
+  return barBottom(insets.bottom) + BAR_H;
+}
+
+const TABS: Record<string, { label: string; icon: IconName }> = {
+  index: { label: 'Line', icon: 'grammar' },
+  decks: { label: 'Cards', icon: 'cards' },
+};
+
+/**
+ * The floating tab bar: Line on the left, Cards on the right, and Go raised in the middle.
+ * Go always names the one next thing for the tab you're on, so it's one tap from anywhere.
+ */
+export function LineTabBar({ state, navigation }: BottomTabBarProps) {
+  const { colors, isDark } = useApp();
+  const insets = useSafeAreaInsets();
+  const { width } = useWindowDimensions();
+  const go = useGo();
+  const current = state.routes[state.index]?.name;
+  const action = current === 'decks' ? go.cards : go.line;
+  const tone = goColor(colors, action.kind);
+  const barWidth = Math.min(width - 32, 460);
+
+  const onTab = (name: string, key: string, focused: boolean) => {
+    const event = navigation.emit({ type: 'tabPress', target: key, canPreventDefault: true });
+    if (!focused && !event.defaultPrevented) {
+      Haptics.selectionAsync().catch(() => undefined);
+      navigation.navigate(name);
+    }
+  };
+
+  const tab = (name: string) => {
+    const route = state.routes.find((r) => r.name === name);
+    const meta = TABS[name];
+    if (!route || !meta) return <View style={styles.tab} />;
+    const focused = current === name;
+    const color = focused ? colors.text : colors.textFaint;
+    return (
+      <Pressable
+        onPress={() => onTab(name, route.key, focused)}
+        accessibilityRole="tab"
+        accessibilityState={{ selected: focused }}
+        accessibilityLabel={meta.label}
+        style={({ pressed }) => [styles.tab, { opacity: pressed ? 0.6 : 1 }]}
+      >
+        <Icon name={meta.icon} size={24} color={color} filled={focused} cutout={colors.surface} />
+        <T variant="small" color={color} jp={false} maxScale={1.2} style={{ fontSize: 12, lineHeight: 15, fontWeight: focused ? '800' : '600' }}>
+          {meta.label}
+        </T>
+      </Pressable>
+    );
+  };
+
+  return (
+    <View pointerEvents="box-none" style={[styles.wrap, { bottom: barBottom(insets.bottom) }]}>
+      <View style={[styles.bar, { width: barWidth, backgroundColor: colors.surface, boxShadow: isDark ? undefined : SHADOW, borderColor: isDark ? colors.border : 'transparent' }]} accessibilityRole="tablist">
+        {tab('index')}
+        <View style={styles.goSlot} />
+        {tab('decks')}
+      </View>
+      <Pressable
+        onPress={() => {
+          Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => undefined);
+          go.run(action);
+        }}
+        accessibilityRole="button"
+        accessibilityLabel={`Go: ${action.label}`}
+        hitSlop={4}
+        style={({ pressed }) => [styles.go, { backgroundColor: tone.face, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] }]}
+      >
+        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goVerb}>
+          {action.verb}
+        </T>
+        <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit style={styles.goDetail}>
+          {action.detail}
+        </T>
+      </Pressable>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  wrap: { position: 'absolute', left: 0, right: 0, alignItems: 'center' },
+  bar: { height: BAR_H, borderRadius: BAR_H / 2, borderWidth: 1, flexDirection: 'row', alignItems: 'center' },
+  tab: { flex: 1, height: BAR_H, alignItems: 'center', justifyContent: 'center', gap: 2 },
+  goSlot: { width: GO + 8 },
+  go: {
+    position: 'absolute',
+    bottom: BAR_H - GO + GO_RISE - RING,
+    width: GO + RING * 2,
+    height: GO + RING * 2,
+    borderRadius: (GO + RING * 2) / 2,
+    borderWidth: RING,
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingHorizontal: 10,
+  },
+  goVerb: { fontSize: 13, lineHeight: 16, fontWeight: '800', opacity: 0.92 },
+  goDetail: { fontSize: 16, lineHeight: 21, fontWeight: '800', maxWidth: GO - 8 },
+});

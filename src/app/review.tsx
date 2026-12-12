@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -25,6 +25,9 @@ export default function Review() {
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
   const { streak, loaded } = useToday();
+  // `?id=` reviews one stop on its own (from its stop page).
+  const { id } = useLocalSearchParams<{ id?: string }>();
+  const [onlyIds] = useState(() => (id ? [id] : undefined));
   // Whether today already counted for the streak when the session opened: a streak
   // milestone is offered at the end only if these reviews are what reached it.
   const [metAtStart, setMetAtStart] = useState<boolean | null>(null);
@@ -34,6 +37,7 @@ export default function Review() {
   return (
     <View style={{ flex: 1, paddingTop: insets.top, backgroundColor: colors.background }}>
       <ReviewSession
+        onlyIds={onlyIds}
         onClose={() => router.back()}
         closeLabel="Close reviews"
         bottomInset={insets.bottom}

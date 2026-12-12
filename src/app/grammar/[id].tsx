@@ -3,6 +3,7 @@ import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
 import { Alert, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ClockButton } from '@/components/ClockButton';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { LessonFlow } from '@/components/LessonFlow';
 import { Mascot } from '@/components/Mascot';
@@ -14,6 +15,7 @@ import { nativeGraderAvailable, sentencePracticeOn } from '@/sentence/grader';
 import { useModelState } from '@/sentence/model';
 import { getSentenceStatus, type SentenceStatus } from '@/sentence/repo';
 import { pointProgress } from '@/srs/pointProgress';
+import { todaysReviews } from '@/srs/queue';
 import { useApp, useNow } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 import { useSidePadding } from '@/theme/layout';
@@ -79,6 +81,8 @@ export default function GrammarDetail() {
     ]);
 
   const progress = card ? pointProgress(card, now) : null;
+  // Due today (and learned before today): it can be reviewed from here, on its own.
+  const dueNow = !!card && !card.suspended && todaysReviews([card], now, { maxPerDay: settings.grammarMaxReviewsPerDay }).queue.length > 0;
   const sentenceOn = !!card && sentencePracticeOn(settings, model.paused);
 
   return (
@@ -89,6 +93,7 @@ export default function GrammarDetail() {
           headerRight: () => (
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing.xs }}>
               <FuriganaToggle />
+              <ClockButton flat />
               {card ? (
                 <MoreMenu
                   items={[
@@ -105,7 +110,16 @@ export default function GrammarDetail() {
         <LessonContent
           point={point}
           hideEnglish
-          afterHeader={progress ? <ProgressCard progress={progress} onAddToReviews={addToReviews} /> : <Button label="Learn this now" onPress={() => setLessonMode(true)} />}
+          afterHeader={
+            progress ? (
+              <View style={{ gap: spacing.md }}>
+                <ProgressCard progress={progress} onAddToReviews={addToReviews} />
+                {dueNow && <Button label={`Review ${point.title} now`} kind="success" onPress={() => router.push({ pathname: '/review', params: { id: point.id } })} />}
+              </View>
+            ) : (
+              <Button label="Learn this now" onPress={() => setLessonMode(true)} />
+            )
+          }
           afterExamples={
             sentenceOn ? (
               <SentenceCard

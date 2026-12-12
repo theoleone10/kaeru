@@ -9,7 +9,7 @@ export default function DailySettings() {
   return (
     <Page>
       <Group>
-        <Row label="New grammar per day">
+        <Row label="New stops per day" detail="Go on the Line follows this plan: new stops first, then reviews">
           <Stepper value={settings.dailyNewGrammar} {...LIMITS.dailyNewGrammar} onChange={(v) => updateSettings({ dailyNewGrammar: v })} />
         </Row>
         <Row label="Max grammar reviews per day">

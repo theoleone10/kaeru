@@ -6,6 +6,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { Icon } from '@/components/Icon';
+import { ClockButton } from '@/components/ClockButton';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { ReminderPrompt } from '@/components/ReminderPrompt';
 import { ReviewSession } from '@/components/ReviewSession';
@@ -154,6 +155,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
           <View style={{ flex: 1 }} />
         )}
         <FuriganaToggle />
+        <ClockButton flat />
       </View>
       <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
         <LessonContent key={point.id} point={point} kicker="new" />

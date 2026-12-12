@@ -8,6 +8,15 @@ const DAY = 24 * 60 * 60 * 1000;
 /** Like Anki's "learn ahead limit": learning cards due this soon may be shown early. */
 export const LEARN_AHEAD_MS = 20 * 60 * 1000;
 
+/** The study screen's deck param for "every deck": what Go on Cards opens. */
+export const ALL_DECKS = '*';
+
+/** Top-level deck names (the roots that study sessions and per-deck limits work from). */
+export async function topDeckPaths(db: Db): Promise<string[]> {
+  const rows = await db.getAllAsync<{ name: string }>('SELECT name FROM anki_decks ORDER BY name');
+  return [...new Set(rows.map((r) => r.name.split('::')[0]))];
+}
+
 type Db = Pick<SQLiteDatabase, 'runAsync' | 'getAllAsync' | 'getFirstAsync' | 'execAsync' | 'prepareAsync' | 'withExclusiveTransactionAsync' | 'withTransactionAsync'>;
 
 export interface AnkiCardRecord extends AnkiSched {

@@ -1,5 +1,5 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
-import { buildStudyQueue, interleave, LEARN_AHEAD_MS, listDecks, setDeckLimits, takeWithinLimits, type Limits } from '@/anki/repo';
+import { ankiToday, buildStudyQueue, interleave, LEARN_AHEAD_MS, listDecks, setDeckLimits, takeWithinLimits, topDeckPaths, type Limits } from '@/anki/repo';
 import { State } from '@/anki/schedule';
 import { migrate } from '@/db/migrations';
 import { openNodeDb } from './helpers/nodeDb';
@@ -85,4 +85,21 @@ describe('deck counts and study queue match loading every card', () => {
       });
     }
   }
+});
+
+describe('studying every deck (Go on Cards)', () => {
+  it('lists the top-level decks once each', async () => {
+    const db = await collection(7);
+    expect(await topDeckPaths(db)).toEqual(['A', 'B', 'C']);
+  });
+
+  it('queues each top-level deck within its own limits, with no card twice, as many as the Cards tab counts', async () => {
+    const db = await collection(11);
+    const limits = { newPerDay: 5, reviewsPerDay: 20 };
+    const queues = await Promise.all((await topDeckPaths(db)).map((d) => buildStudyQueue(db, d, NOW, limits)));
+    const all = queues.flat();
+    expect(new Set(all).size).toBe(all.length);
+    for (const [i, d] of ['A', 'B', 'C'].entries()) expect(queues[i]).toEqual(await buildStudyQueue(db, d, NOW, limits));
+    expect(all.length).toBe((await ankiToday(db, NOW, limits)).due);
+  });
 });

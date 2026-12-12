@@ -36,7 +36,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     (async () => {
-      const s = sanitizeSettings(await getKv(db, 'settings'));
+      const raw = await getKv(db, 'settings');
+      // The daily plan's default went from 2 new stops to 1. Someone already learning keeps the 2 they had.
+      if (raw.dailyNewGrammar === undefined && (await getAllCards(db)).length > 0) {
+        raw.dailyNewGrammar = 2;
+        await setKv(db, 'settings', 'dailyNewGrammar', 2);
+      }
+      const s = sanitizeSettings(raw);
       setSettings(s);
       await initModelState(db).catch(() => undefined);
       await refresh();

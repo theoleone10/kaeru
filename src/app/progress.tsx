@@ -653,7 +653,7 @@ function GrammarTab({
                 <Pressable
                   onPress={() =>
                     router.navigate({
-                      pathname: "/grammar",
+                      pathname: "/",
                       params: { level: l.level },
                     })
                   }

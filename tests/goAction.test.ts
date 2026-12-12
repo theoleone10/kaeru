@@ -1,0 +1,73 @@
+import { cardsGo, lineGo, nextCard, type GoState } from '@/daily/goAction';
+
+const state = (over: Partial<GoState> = {}): GoState => ({
+  kanaNext: null,
+  nextStop: { title: '〜ながら' },
+  learnToday: true,
+  grammarDue: 14,
+  cardsDue: 42,
+  decks: 2,
+  ...over,
+});
+
+describe('Go on the Line', () => {
+  it("learns today's new stop first", () => {
+    expect(lineGo(state())).toMatchObject({ kind: 'learn', verb: 'Learn', detail: '〜ながら' });
+  });
+
+  it('switches to reviews once the stop is learned', () => {
+    expect(lineGo(state({ learnToday: false }))).toMatchObject({ kind: 'review', detail: '14' });
+  });
+
+  it('moves on to cards when grammar is done for today', () => {
+    expect(lineGo(state({ learnToday: false, grammarDue: 0 }))).toMatchObject({ kind: 'cards', detail: '42' });
+  });
+
+  it('offers one more stop when everything is done', () => {
+    expect(lineGo(state({ learnToday: false, grammarDue: 0, cardsDue: 0 }))).toMatchObject({ kind: 'more', detail: '〜ながら' });
+  });
+
+  it('opens study time when the whole curriculum is learned and nothing is due', () => {
+    expect(lineGo(state({ nextStop: null, learnToday: false, grammarDue: 0, cardsDue: 0 })).kind).toBe('time');
+  });
+
+  it('puts an unfinished kana course before grammar', () => {
+    expect(lineGo(state({ kanaNext: { title: 'Vowels' } }))).toMatchObject({ kind: 'kana', detail: 'Vowels' });
+  });
+
+  it('skips the lesson when every stop is learned', () => {
+    expect(lineGo(state({ nextStop: null })).kind).toBe('review');
+  });
+});
+
+describe('Go on Cards', () => {
+  it('studies every due card across the decks', () => {
+    expect(cardsGo(state())).toMatchObject({ kind: 'cards', verb: 'Study', detail: '42' });
+  });
+
+  it('studies cards even before the day’s grammar', () => {
+    expect(cardsGo(state({ learnToday: true })).kind).toBe('cards');
+  });
+
+  it('adds a deck when there are none', () => {
+    expect(cardsGo(state({ decks: 0, cardsDue: 0 })).kind).toBe('addDeck');
+  });
+
+  it('falls back to the Line when no cards are due', () => {
+    expect(cardsGo(state({ cardsDue: 0 })).kind).toBe('learn');
+  });
+});
+
+describe('the next-stop card', () => {
+  it('offers reviews first beside the new stop', () => {
+    expect(nextCard({ ...state(), learnedTodayTitle: null })).toEqual({ kind: 'stop', title: '〜ながら', reviewsFirst: 14 });
+  });
+
+  it('says what was learned and what is next', () => {
+    expect(nextCard({ ...state({ learnToday: false }), learnedTodayTitle: '〜ながら' })).toEqual({ kind: 'reviews', learned: '〜ながら', count: 14 });
+  });
+
+  it('says grammar is done and how many cards are left', () => {
+    expect(nextCard({ ...state({ learnToday: false, grammarDue: 0 }), learnedTodayTitle: null })).toEqual({ kind: 'grammarDone', cardsDue: 42 });
+  });
+});

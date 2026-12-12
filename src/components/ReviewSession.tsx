@@ -20,6 +20,7 @@ import { FONTS, spacing } from '../theme/colors';
 import { maxFontScale } from '../theme/textScale';
 import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
+import { ClockButton } from './ClockButton';
 import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
 import { SpeakButton } from './SpeakButton';
@@ -325,6 +326,7 @@ export function ReviewSession({
       <View style={{ flex: 1 }}>
         <ProgressBar value={done / Math.max(1, done + remaining)} height={14} color={colors.correct} />
       </View>
+      <ClockButton flat />
       <View style={styles.combo} accessibilityLabel={`${combo} correct in a row`}>
         <Icon name="flame" size={combo > 0 ? 22 : 20} color={combo > 0 ? colors.flame : colors.textFaint} filled cutout={combo > 0 ? '#FFD27A' : colors.background} />
         <T variant="heading" color={combo > 0 ? colors.flameText : colors.textFaint} style={{ fontSize: 17, lineHeight: 22 }} jp={false}>

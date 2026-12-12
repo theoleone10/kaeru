@@ -1,7 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useState } from 'react';
-import { ankiToday } from '../anki/repo';
+import { ALL_DECKS, ankiToday } from '../anki/repo';
 import { curriculum } from '../content/loader';
 import { getActivityTimes } from '../db/repo';
 import { lessonsLearnedToday } from '../srs/lessons';
@@ -41,6 +41,8 @@ export interface Today {
   grammarReviewedToday: number;
   timeTodayMs: number;
   firstDeck: string | null;
+  /** Top-level flashcard decks. */
+  decks: number;
   loaded: boolean;
   /** Open a step. `replace` swaps the current study screen instead of stacking another. */
   goTo: (step: StepId, how?: 'push' | 'replace') => void;
@@ -119,19 +121,14 @@ export function useToday(): Today {
     markGoalDays(db, missingKey.split(',')).then(load, (e) => console.warn('Could not save goal day', e));
   }, [db, loaded, missingKey, load]);
 
-  const goTo = useCallback(
-    (step: StepId, how: 'push' | 'replace' = 'push') => {
-      const open = (href: Parameters<typeof router.push>[0]) => (how === 'replace' ? router.replace(href) : router.push(href));
-      if (step === 'learn') open('/lessons');
-      else if (step === 'review') open('/review');
-      else if (step === 'cards' && l.firstDeck) open({ pathname: '/anki/[deck]', params: { deck: encodeURIComponent(l.firstDeck) } });
-      // A tab: from a finished session, close it rather than stacking the tabs on top of it
-      // (which would leave the session one swipe back).
-      else if (how === 'replace') router.dismissTo(step === 'cards' ? '/decks' : '/timer');
-      else router.navigate(step === 'cards' ? '/decks' : '/timer');
-    },
-    [l.firstDeck],
-  );
+  const goTo = useCallback((step: StepId, how: 'push' | 'replace' = 'push') => {
+    const open = (href: Parameters<typeof router.push>[0]) => (how === 'replace' ? router.replace(href) : router.push(href));
+    if (step === 'learn') open('/lessons');
+    else if (step === 'review') open('/review');
+    // Flashcards: every due card, across the decks.
+    else if (step === 'cards') open({ pathname: '/anki/[deck]', params: { deck: ALL_DECKS } });
+    else open('/timer');
+  }, []);
 
   return {
     plan,
@@ -145,6 +142,7 @@ export function useToday(): Today {
     grammarReviewedToday: grammar.done,
     timeTodayMs,
     firstDeck: l.firstDeck,
+    decks: l.decks,
     loaded: loaded !== null,
     goTo,
   };

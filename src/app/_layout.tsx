@@ -30,8 +30,8 @@ function useNotificationTaps() {
     if (Platform.OS === 'web') return; // notifications are phone-only
     const open = (response: Notifications.NotificationResponse | null) => {
       const url = response?.notification.request.content.data?.url;
-      if (url === '/review' || url === '/progress') router.push(url);
-      else if (url === '/' || url === '/decks' || url === '/timer') router.navigate(url);
+      if (url === '/review' || url === '/progress' || url === '/timer') router.push(url);
+      else if (url === '/' || url === '/decks') router.navigate(url);
     };
     open(Notifications.getLastNotificationResponse());
     const sub = Notifications.addNotificationResponseReceivedListener(open);
@@ -94,6 +94,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="track/goal" options={{ title: 'Goal', presentation: 'modal' }} />
           <Stack.Screen name="placement" options={{ title: 'Find your station', presentation: 'modal' }} />
           <Stack.Screen name="profile" options={{ title: 'You' }} />
+          <Stack.Screen name="timer/index" options={{ title: 'Study time' }} />
           <Stack.Screen name="kana/index" options={{ title: 'Kana' }} />
           <Stack.Screen name="kana/[lesson]" options={{ title: '' }} />
           <Stack.Screen name="kana/review" options={{ title: 'Kana practice' }} />
