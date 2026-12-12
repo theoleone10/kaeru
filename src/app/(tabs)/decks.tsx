@@ -16,7 +16,7 @@ import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
-import { isTwoColumn, READABLE_WIDTH, sidePadding, WIDE_WIDTH } from '@/theme/layout';
+import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
 
 /** New / Learn / Due: blue, red, green (the counts), with darker inks for the column heads. */
 const countColors = (c: Palette) => ({
@@ -176,7 +176,8 @@ export default function Decks() {
   const lift = isDark ? undefined : SHADOW;
 
   return (
-    <ScrollView style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: insets.top + spacing.sm, paddingBottom: space + spacing.lg }]}>
+    // The page pads itself under the status bar, the same way the Line does, so iOS mustn't add its own inset too.
+    <ScrollView contentInsetAdjustmentBehavior="never" automaticallyAdjustContentInsets={false} style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: insets.top + spacing.sm, paddingBottom: space + spacing.lg }]}>
       <View style={styles.topBar}>
         <Pressable
           onPress={() => router.push('/profile')}
@@ -187,7 +188,18 @@ export default function Decks() {
         >
           <Avatar size={40} />
         </Pressable>
-        <ClockButton />
+        <View style={styles.topRight}>
+          <ClockButton />
+          <Pressable
+            onPress={addMenu}
+            accessibilityRole="button"
+            accessibilityLabel="Add cards, a new deck, or import"
+            hitSlop={4}
+            style={({ pressed }) => [styles.round, { backgroundColor: colors.accentSoft, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
+          >
+            <Icon name="plus" size={22} color={colors.accentInk} strokeWidth={2.4} />
+          </Pressable>
+        </View>
       </View>
       <T variant="title" style={{ fontSize: 34, lineHeight: 40 }}>
         Cards
@@ -223,9 +235,6 @@ export default function Decks() {
               </T>
               <T variant="title" style={{ fontSize: 30, lineHeight: 38 }}>
                 {todo > 0 ? `${todo} ${todo === 1 ? 'card' : 'cards'}` : 'Nothing due'}
-              </T>
-              <T variant="muted">
-                {todo > 0 ? `${tops.length} ${tops.length === 1 ? 'deck' : 'decks'} · ${fresh} new, ${due} due` : 'Open a deck to study ahead or add cards.'}
               </T>
             </Pressable>
           )}
@@ -275,9 +284,21 @@ export default function Decks() {
           )}
           {decks && decks.length > 0 && (
             <View>
-              <T variant="small" jp={false} style={[styles.eyebrow, { paddingBottom: spacing.xs }]}>
-                ALL DECKS
-              </T>
+              <View style={[styles.deckRow, { minHeight: 30 }]}>
+                <T variant="small" style={[styles.countHead, { flex: 1, textAlign: 'left' }]}>
+                  Decks
+                </T>
+                <T variant="small" style={styles.countHead} color={cc.new.head}>
+                  New
+                </T>
+                <T variant="small" style={[styles.countHead, { width: 48 }]} color={cc.learn.head}>
+                  Learn
+                </T>
+                <T variant="small" style={styles.countHead} color={cc.review.head}>
+                  Due
+                </T>
+                <View style={{ width: 32 }} />
+              </View>
               {ordered.map((d) => {
                 const top = d.depth === 0;
                 const left = d.newCount + d.learnCount + d.reviewCount;
@@ -292,24 +313,15 @@ export default function Decks() {
                       accessibilityHint="Long-press for options"
                       style={({ pressed }) => [styles.deckPress, { paddingLeft: (d.depth > 0 ? 18 : 0) + Math.max(0, d.depth - 1) * spacing.lg, opacity: pressed ? 0.6 : 1 }]}
                     >
-                      <View style={{ flex: 1, gap: 1 }}>
-                        <View style={styles.name}>
-                          {!top && <View style={[styles.dash, { backgroundColor: colors.textFaint }]} />}
-                          <T variant="body" color={left > 0 ? colors.text : colors.textMuted} numberOfLines={1} style={{ flex: 1, fontSize: top ? 18 : 16, lineHeight: top ? 24 : 22, fontWeight: top ? '700' : '500' }}>
-                            {d.name}
-                          </T>
-                        </View>
-                        {top && (
-                          <T variant="small" numberOfLines={1}>
-                            <T variant="small" color={d.newCount > 0 ? cc.new.head : undefined}>{`${d.newCount} new`}</T>
-                            {' · '}
-                            <T variant="small" color={d.learnCount > 0 ? cc.learn.head : undefined}>{`${d.learnCount} learning`}</T>
-                            {' · '}
-                            <T variant="small" color={d.reviewCount > 0 ? cc.review.head : undefined}>{`${d.reviewCount} due`}</T>
-                          </T>
-                        )}
+                      <View style={styles.name}>
+                        {!top && <View style={[styles.dash, { backgroundColor: colors.textFaint }]} />}
+                        <T variant="body" color={left > 0 ? colors.text : colors.textMuted} numberOfLines={1} style={{ flex: 1, fontSize: top ? 18 : 16, lineHeight: top ? 24 : 22, fontWeight: top ? '700' : '500' }}>
+                          {d.name}
+                        </T>
                       </View>
-                      <Count n={left} color={left > 0 ? colors.notice : colors.textFaint} small={!top} wide />
+                      <Count n={d.newCount} color={cc.new.n} small={!top} />
+                      <Count n={d.learnCount} color={cc.learn.n} small={!top} wide />
+                      <Count n={d.reviewCount} color={cc.review.n} small={!top} />
                     </Pressable>
                     {top ? (
                       <Pressable onPress={() => openLimits(d)} accessibilityRole="button" accessibilityLabel={`Options for ${d.name}`} hitSlop={10} style={styles.gear}>
@@ -321,18 +333,6 @@ export default function Decks() {
                   </View>
                 );
               })}
-              <Pressable
-                onPress={addMenu}
-                accessibilityRole="button"
-                style={({ pressed }) => [styles.deckRow, styles.topRow, { borderTopColor: colors.border, borderTopWidth: 1, opacity: pressed ? 0.6 : 1 }]}
-              >
-                <T variant="body" color={colors.accentInk} style={{ flex: 1, fontWeight: '700' }}>
-                  Add a deck or import
-                </T>
-                <View style={[styles.plus, { backgroundColor: colors.accentSoft }]}>
-                  <Icon name="plus" size={18} color={colors.accentInk} strokeWidth={2.6} />
-                </View>
-              </Pressable>
             </View>
           )}
         </View>
@@ -345,11 +345,11 @@ const SHADOW = '0px 1px 6px rgba(27,31,51,0.10)';
 
 const styles = StyleSheet.create({
   content: { paddingHorizontal: 20, gap: 22, paddingBottom: spacing.xxl },
-  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  topBar: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', height: TOP_BAR_HEIGHT },
+  topRight: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   round: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   upNext: { borderRadius: 22, padding: spacing.lg, gap: 2 },
   eyebrow: { fontWeight: '800', letterSpacing: 0.6, fontSize: 12 },
-  plus: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   frog: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   howRow: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.md },
   howNum: { width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center', marginTop: 1 },
@@ -364,5 +364,6 @@ const styles = StyleSheet.create({
   columns: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
   sideColumn: { width: 380, gap: 22 },
   mainColumn: { flex: 1, gap: 22 },
+  countHead: { width: 44, textAlign: 'right', fontSize: 12, lineHeight: 16, fontWeight: '700' },
   count: { width: 44, textAlign: 'right', fontSize: 16, lineHeight: 22, fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

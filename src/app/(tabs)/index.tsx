@@ -26,7 +26,7 @@ import { useDayMilestones } from '@/sound/useMilestoneSounds';
 import { useApp } from '@/state/AppProvider';
 import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing } from '@/theme/colors';
-import { isTwoColumn, READABLE_WIDTH, sidePadding, WIDE_WIDTH } from '@/theme/layout';
+import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
 
 type LineId = JlptLevel | 'kana';
 const SHADOW = '0px 1px 6px rgba(27,31,51,0.10)';
@@ -117,7 +117,8 @@ export default function Line() {
 
   const topBar = (
     <View style={[styles.topBar, { paddingTop: insets.top + spacing.sm, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setBarH(e.nativeEvent.layout.height)}>
-      <View style={styles.row}>
+      {/* Same height and spacing as the Cards page's top bar, so the buttons line up on both. */}
+      <View style={[styles.row, styles.barRow]}>
         <Pressable
           onPress={() => router.push('/profile')}
           accessibilityRole="button"
@@ -128,7 +129,7 @@ export default function Line() {
           <Avatar size={40} />
         </Pressable>
         <View style={{ flex: 1, alignItems: 'center' }}>
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 2, paddingVertical: 6 }} style={{ flexGrow: 0 }}>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 2, paddingVertical: 6 }} style={{ flexGrow: 0, marginVertical: -3 }}>
             {levelPicker}
           </ScrollView>
         </View>
@@ -326,6 +327,7 @@ function KanaLine({ side, padTop, padBottom }: { side: number; padTop: number; p
 const styles = StyleSheet.create({
   topBar: { gap: spacing.sm, paddingBottom: spacing.sm },
   row: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  barRow: { height: TOP_BAR_HEIGHT },
   round: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   levels: { flexDirection: 'row', padding: 3, borderRadius: 999, gap: 2 },
   level: { minWidth: 40, minHeight: 32, paddingHorizontal: 10, borderRadius: 999, alignItems: 'center', justifyContent: 'center' },

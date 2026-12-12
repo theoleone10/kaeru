@@ -40,3 +40,6 @@ export function useTwoColumn(): boolean {
   const { width } = useWindowDimensions();
   return isTwoColumn(width);
 }
+
+/** Height of the row of round buttons at the top of the Line and Cards pages, so they line up on both. */
+export const TOP_BAR_HEIGHT = 44;
