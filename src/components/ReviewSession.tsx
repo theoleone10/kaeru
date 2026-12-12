@@ -22,6 +22,7 @@ import { ClozeSentence } from './Furigana';
 import { Icon } from './Icon';
 import { KeyboardAvoidView, QuizDock, quizDockStyles, QuizVerdict, useKeyboardShown } from './QuizDock';
 import { SentenceWriter } from './SentenceWriter';
+import { WordTapProvider } from './WordPress';
 import { SpeakButton } from './SpeakButton';
 import { Button, ProgressBar, T } from './ui';
 import { useSidePadding } from '../theme/layout';
@@ -77,15 +78,16 @@ function retryMessage(r: NonNullable<Extract<Phase, { kind: 'answering' }>['retr
  * cloze item is done and before any sentence-writing item, so the caller can save then.
  * Sentence items are never scored here; only how many were correct is in the summary.
  */
-export function ReviewSession({
-  onlyIds,
-  emptyState,
-  onFinished,
-  bottomInset = 0,
-  quiz,
-  onClose,
-  closeLabel = 'Close',
-}: {
+export function ReviewSession(props: SessionProps) {
+  // Words in the sentence open the add-to-deck sheet on a tap here (after answering: see ClozeSentence).
+  return (
+    <WordTapProvider value>
+      <Session {...props} />
+    </WordTapProvider>
+  );
+}
+
+interface SessionProps {
   /** Shows a close button at the left of the top bar (and over the empty state). */
   onClose?: () => void;
   closeLabel?: string;
@@ -95,7 +97,17 @@ export function ReviewSession({
   /** Extra space below the footer (e.g. when no tab bar sits under it). */
   bottomInset?: number;
   quiz?: { items: QuizItem[]; onComplete: (answers: QuizAnswer[]) => Promise<void> };
-}) {
+}
+
+function Session({
+  onlyIds,
+  emptyState,
+  onFinished,
+  bottomInset = 0,
+  quiz,
+  onClose,
+  closeLabel = 'Close',
+}: SessionProps) {
   const side = useSidePadding();
   const db = useSQLiteContext();
   const { settings, colors, lines, refresh } = useApp();
@@ -419,8 +431,8 @@ export function ReviewSession({
             action={{ label: 'Undo', accessibilityHint: 'Take back this answer and try again', onPress: undo }}
           >
             {!result.correct && (
-              <T variant="body" style={{ fontSize: 18, lineHeight: 26, fontWeight: '700' }}>
-                Answer: {example.accepted_answers.join(' / ')}
+              <T variant="body" style={{ fontSize: 18, lineHeight: 26, fontWeight: '700' }} holdable>
+                {`Answer: ${example.accepted_answers.join(' / ')}`}
               </T>
             )}
             <Pressable

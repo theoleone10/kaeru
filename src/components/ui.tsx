@@ -1,11 +1,12 @@
 import * as Haptics from 'expo-haptics';
-import { useState, type ReactNode } from 'react';
+import { Fragment, useState, type ReactNode } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, TextInput, View, type StyleProp, type TextStyle, type ViewStyle } from 'react-native';
 import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { fontFor, LIP, radius, spacing, TAP, type Palette } from '../theme/colors';
 import { maxFontScale, tapSlop } from '../theme/textScale';
 import { Icon, type IconName } from './Icon';
+import { holdableSpans, type WordPressOptions } from './WordPress';
 
 type Variant = 'title' | 'heading' | 'body' | 'muted' | 'small' | 'jp';
 
@@ -46,6 +47,7 @@ export function T({
   minimumFontScale,
   jp,
   maxScale,
+  holdable,
 }: {
   children: ReactNode;
   variant?: Variant;
@@ -62,6 +64,8 @@ export function T({
    * `maxFontScale`); pass a lower cap for text in a tight fixed space (chips, badges).
    */
   maxScale?: number;
+  /** Press and hold a Japanese word in this (string) text to save it to a deck. */
+  holdable?: boolean | WordPressOptions;
 }) {
   const { colors } = useApp();
   const c = color ?? (variant === 'muted' || variant === 'small' ? colors.textMuted : colors.text);
@@ -76,7 +80,7 @@ export function T({
       minimumFontScale={minimumFontScale}
       maxFontSizeMultiplier={maxScale ?? maxFontScale(flat.fontSize)}
     >
-      {children}
+      {holdable && typeof children === 'string' ? holdableSpans(children, children, 0, holdable === true ? {} : holdable) : children}
     </Text>
   );
 }
@@ -289,23 +293,32 @@ export function Pill({ label, tone = 'neutral' }: { label: string; tone?: 'neutr
 }
 
 /** Explanation text: paragraphs split on blank lines, *text* rendered as emphasis. */
-export function RichText({ text }: { text: string }) {
+export function RichText({ text, holdable = false }: { text: string; /** Press and hold Japanese words to save them. */ holdable?: boolean }) {
   const { colors } = useApp();
   return (
     <View style={{ gap: spacing.md }}>
-      {text.split(/\n\s*\n/).map((para, i) => (
-        <Text key={i} style={[TEXT.body, { color: colors.text }, fontStyle(TEXT.body, CJK.test(para))]} maxFontSizeMultiplier={maxFontScale(TEXT.body.fontSize)}>
-          {para.split(/(\*[^*]+\*)/).map((part, j) =>
-            part.startsWith('*') && part.endsWith('*') ? (
-              <Text key={j} style={[{ fontStyle: 'italic' }, fontStyle({ fontWeight: '800' }, CJK.test(part))]}>
-                {part.slice(1, -1)}
-              </Text>
-            ) : (
-              part
-            ),
-          )}
-        </Text>
-      ))}
+      {text.split(/\n\s*\n/).map((para, i) => {
+        const parts = para.split(/(\*[^*]+\*)/).map((part) => (part.startsWith('*') && part.endsWith('*') ? { text: part.slice(1, -1), em: true } : { text: part, em: false }));
+        // The paragraph as shown (no asterisks) is the sentence handed to the word sheet.
+        const shown = parts.map((p) => p.text).join('');
+        let pos = 0;
+        return (
+          <Text key={i} style={[TEXT.body, { color: colors.text }, fontStyle(TEXT.body, CJK.test(para))]} maxFontSizeMultiplier={maxFontScale(TEXT.body.fontSize)}>
+            {parts.map((part, j) => {
+              const base = pos;
+              pos += part.text.length;
+              const body = holdable ? holdableSpans(part.text, shown, base) : part.text;
+              return part.em ? (
+                <Text key={j} style={[{ fontStyle: 'italic' }, fontStyle({ fontWeight: '800' }, CJK.test(part.text))]}>
+                  {body}
+                </Text>
+              ) : (
+                <Fragment key={j}>{body}</Fragment>
+              );
+            })}
+          </Text>
+        );
+      })}
     </View>
   );
 }

@@ -156,7 +156,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
         <FuriganaToggle />
       </View>
       <ScrollView ref={scroll} contentContainerStyle={{ paddingHorizontal: side, paddingTop: spacing.md, paddingBottom: spacing.xxl }}>
-        <LessonContent key={point.id} point={point} kicker="new" />
+        <LessonContent key={point.id} point={point} kicker="new" tapToAdd />
       </ScrollView>
       <View style={[styles.footer, { paddingHorizontal: side, paddingBottom: insets.bottom + spacing.md, borderTopColor: colors.border, backgroundColor: colors.background }]}>
         {several && <Button label="Back" kind="ghost" onPress={() => go(index - 1)} disabled={index === 0} style={{ flex: 1 }} />}

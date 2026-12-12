@@ -10,6 +10,7 @@ import { radius, spacing } from '../theme/colors';
 import { ExampleSentence } from './Furigana';
 import { Icon } from './Icon';
 import { SpeakButton } from './SpeakButton';
+import { WordTapProvider } from './WordPress';
 import { RichText, T } from './ui';
 
 /** How many examples show before "Show more". */
@@ -74,7 +75,7 @@ function Forms({ rows }: { rows: { label: string; form: string }[] }) {
           <T variant="small" style={{ flex: 2, fontSize: 14 }}>
             {r.label}
           </T>
-          <T variant="body" style={{ flex: 3, fontSize: 17, fontWeight: '700' }}>
+          <T variant="body" style={{ flex: 3, fontSize: 17, fontWeight: '700' }} holdable>
             {r.form}
           </T>
         </View>
@@ -105,13 +106,13 @@ function Mistakes({ lines }: { lines: string[] }) {
           <View key={i} style={[styles.row, i < lines.length - 1 && { borderBottomWidth: StyleSheet.hairlineWidth * 2, borderBottomColor: colors.border }]}>
             {m.bad ? (
               <View style={styles.pair} accessible accessibilityLabel={`Wrong: ${m.bad}.${m.good ? ` Right: ${m.good}.` : ''}`}>
-                <T variant="body" color={colors.wrongText} style={{ fontSize: 17, fontWeight: '700', textDecorationLine: 'line-through' }}>
+                <T variant="body" color={colors.wrongText} style={{ fontSize: 17, fontWeight: '700', textDecorationLine: 'line-through' }} holdable>
                   {m.bad}
                 </T>
                 {m.good ? (
                   <>
                     <Icon name="arrowRight" size={16} color={colors.textFaint} strokeWidth={2.6} />
-                    <T variant="body" color={colors.correctText} style={{ fontSize: 17, fontWeight: '700' }}>
+                    <T variant="body" color={colors.correctText} style={{ fontSize: 17, fontWeight: '700' }} holdable>
                       {m.good}
                     </T>
                   </>
@@ -119,7 +120,7 @@ function Mistakes({ lines }: { lines: string[] }) {
               </View>
             ) : null}
             {m.note ? (
-              <T variant={m.bad ? 'small' : 'body'} style={m.bad ? undefined : { fontSize: 15, lineHeight: 22 }}>
+              <T variant={m.bad ? 'small' : 'body'} style={m.bad ? undefined : { fontSize: 15, lineHeight: 22 }} holdable>
                 {m.note}
               </T>
             ) : null}
@@ -157,13 +158,13 @@ function GoodToKnow({ more, nuances, comparisons }: { more: string[]; nuances: s
       </Pressable>
       {open && (
         <View style={{ gap: spacing.md, paddingBottom: spacing.md }}>
-          {more.length > 0 && <RichText text={more.join('\n\n')} />}
+          {more.length > 0 && <RichText text={more.join('\n\n')} holdable />}
           {nuances.map((n, i) => (
             <View key={i} style={{ flexDirection: 'row', gap: spacing.sm }}>
               <T variant="body" color={colors.textFaint} jp={false}>
                 •
               </T>
-              <T variant="body" style={{ flex: 1, fontSize: 15, lineHeight: 22 }}>
+              <T variant="body" style={{ flex: 1, fontSize: 15, lineHeight: 22 }} holdable>
                 {n}
               </T>
             </View>
@@ -245,6 +246,7 @@ export function LessonContent({
   afterHeader,
   afterExamples,
   hideEnglish = false,
+  tapToAdd = false,
 }: {
   point: GrammarPoint;
   kicker?: 'station' | 'new';
@@ -253,6 +255,8 @@ export function LessonContent({
   afterExamples?: ReactNode;
   /** Examples start with their English hidden, shown by tapping a sentence or the Show English switch (the grammar page, to test yourself). */
   hideEnglish?: boolean;
+  /** A tap on any Japanese word opens the add-to-deck sheet (in a lesson; elsewhere it takes a hold). */
+  tapToAdd?: boolean;
 }) {
   const { colors, lines } = useApp();
   const [allExamples, setAllExamples] = useState(false);
@@ -275,12 +279,13 @@ export function LessonContent({
   const related = point.related_ids.map(getPoint).filter((p): p is GrammarPoint => !!p);
 
   return (
-    <View style={{ gap: 28 }}>
+    <WordTapProvider value={tapToAdd}>
+      <View style={{ gap: 28 }}>
       <View style={{ gap: 2 }}>
         <T variant="small" color={line.ink} style={{ fontWeight: '700' }} jp={false}>
           {label}
         </T>
-        <T variant="title" style={{ fontSize: 36, lineHeight: 46 }}>
+        <T variant="title" style={{ fontSize: 36, lineHeight: 46 }} holdable>
           {point.title}
         </T>
         <T variant="muted" style={{ fontSize: 18, lineHeight: 24, fontWeight: '700' }}>
@@ -292,7 +297,7 @@ export function LessonContent({
 
       <View style={{ gap: 14 }}>
         <Formula point={point} lines={formula} />
-        {lead ? <RichText text={lead} /> : null}
+        {lead ? <RichText text={lead} holdable /> : null}
         {forms.length > 0 && <Forms rows={forms} />}
       </View>
 
@@ -310,6 +315,11 @@ export function LessonContent({
           </View>
         ) : (
           <Label>Examples</Label>
+        )}
+        {tapToAdd && (
+          <T variant="small" jp={false} style={{ marginBottom: 4 }}>
+            Tap any Japanese word to add it to a deck.
+          </T>
         )}
         {examples.map((ex, i) => {
           const rowStyle = [styles.row, { borderBottomColor: colors.border }, i < examples.length - 1 || hidden > 0 ? styles.ruled : null];
@@ -329,17 +339,17 @@ export function LessonContent({
             );
           }
           const shown = allEnglish || opened.has(ex.id);
+          const toggle = () =>
+            setOpened((o) => {
+              const next = new Set(o);
+              if (next.has(ex.id)) next.delete(ex.id);
+              else next.add(ex.id);
+              return next;
+            });
           return (
             <Pressable
               key={ex.id}
-              onPress={() =>
-                setOpened((o) => {
-                  const next = new Set(o);
-                  if (next.has(ex.id)) next.delete(ex.id);
-                  else next.add(ex.id);
-                  return next;
-                })
-              }
+              onPress={toggle}
               disabled={allEnglish}
               accessibilityRole="button"
               accessibilityState={{ expanded: shown }}
@@ -348,7 +358,8 @@ export function LessonContent({
             >
               <View style={styles.sentenceRow}>
                 <View style={{ flex: 1 }}>
-                  <ExampleSentence example={ex} size={20} />
+                  {/* A tap on a word still shows the English; a long press saves the word. */}
+                  <ExampleSentence example={ex} size={20} onPress={allEnglish ? undefined : toggle} />
                 </View>
                 <SpeakButton text={ex.japanese} id={ex.id} />
               </View>
@@ -382,7 +393,8 @@ export function LessonContent({
           ))}
         </View>
       )}
-    </View>
+      </View>
+    </WordTapProvider>
   );
 }
 

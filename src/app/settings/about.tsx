@@ -14,6 +14,17 @@ export default function About() {
           <LinkRow label="Contact support" chevron onPress={() => Linking.openURL(`mailto:${supportEmail}?subject=Kaeru%20support`)} />
         )}
       </Group>
+      <View style={{ gap: 6 }}>
+        <T variant="small" style={{ fontWeight: '700' }}>
+          Dictionary
+        </T>
+        <T variant="small">
+          Word meanings come from JMdict, by the Electronic Dictionary Research and Development Group, used under the Creative Commons Attribution-ShareAlike 3.0 licence.
+        </T>
+      </View>
+      <Group>
+        <LinkRow label="About JMdict" chevron onPress={() => Linking.openURL('https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project')} />
+      </Group>
       {__DEV__ && <ShareCardPreviews />}
     </Page>
   );
