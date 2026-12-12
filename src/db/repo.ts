@@ -65,6 +65,22 @@ async function upsertCard(db: Executor, card: StoredCard): Promise<void> {
   );
 }
 
+/** What a review changes: everything but the card's identity, suspension and learn date. */
+const SCHEDULE_COLUMNS = CARD_COLUMNS.filter((c) => c !== 'grammar_id' && c !== 'level' && c !== 'learned_at' && c !== 'suspended');
+
+/**
+ * Write a card's scheduling, leaving `suspended` and `learned_at` as they are in the
+ * database (a review never changes them, and the user may have paused the point since the
+ * card was read). Returns false when the card is no longer there (reset since).
+ */
+async function updateSchedule(db: Executor, card: StoredCard): Promise<boolean> {
+  const res = await db.runAsync(
+    `UPDATE cards SET ${SCHEDULE_COLUMNS.map((c) => `${c} = ?`).join(', ')} WHERE grammar_id = ?`,
+    [...SCHEDULE_COLUMNS.map((c) => card[c]), card.grammar_id],
+  );
+  return res.changes > 0;
+}
+
 async function insertLog(db: Executor, log: StoredLog): Promise<number> {
   const res = await db.runAsync(
     `INSERT INTO review_logs (${LOG_COLUMNS.join(', ')}) VALUES (${placeholders(LOG_COLUMNS.length)})`,
@@ -77,6 +93,10 @@ async function insertLog(db: Executor, log: StoredLog): Promise<number> {
 
 export function getAllCards(db: SQLiteDatabase): Promise<StoredCard[]> {
   return db.getAllAsync<StoredCard>('SELECT * FROM cards');
+}
+
+export function getCard(db: SQLiteDatabase, grammarId: string): Promise<StoredCard | null> {
+  return db.getFirstAsync<StoredCard>('SELECT * FROM cards WHERE grammar_id = ?', grammarId);
 }
 
 export async function setSuspended(db: SQLiteDatabase, grammarId: string, suspended: boolean): Promise<void> {
@@ -95,11 +115,14 @@ export async function resetPoint(db: SQLiteDatabase, grammarId: string): Promise
 
 // ---------- reviews ----------
 
-/** Persist a graded review atomically. Returns the log id (needed for undo). */
+/**
+ * Persist a graded review atomically. Returns the log id (needed for undo), or 0 when the
+ * card is gone (the point was reset), in which case nothing is saved.
+ */
 export async function saveReview(db: SQLiteDatabase, card: StoredCard, log: StoredLog, correct: boolean): Promise<number> {
   let logId = 0;
   await transaction(db, async (txn) => {
-    await upsertCard(txn, card);
+    if (!(await updateSchedule(txn, card))) return;
     logId = await insertLog(txn, log);
     await txn.runAsync(
       `INSERT INTO example_seen (example_id, grammar_id, times_shown, times_wrong, last_shown_at)
@@ -117,14 +140,18 @@ export async function saveReview(db: SQLiteDatabase, card: StoredCard, log: Stor
   return logId;
 }
 
-/** Undo a review: restore the card to its pre-review state and drop the log. */
+/**
+ * Undo a review: restore the card's scheduling to its pre-review state and drop the log.
+ * Suspension is left as it is now. Returns the card as it is in the database afterwards.
+ */
 export async function undoReview(db: SQLiteDatabase, logId: number): Promise<StoredCard | null> {
   let restored: StoredCard | null = null;
   await transaction(db, async (txn) => {
     const log = await txn.getFirstAsync<StoredLog & { id: number }>('SELECT * FROM review_logs WHERE id = ?', logId);
     if (!log) return;
-    restored = cardBeforeLog(log);
-    await upsertCard(txn, restored);
+    const before = cardBeforeLog(log);
+    await updateSchedule(txn, before);
+    restored = await txn.getFirstAsync<StoredCard>('SELECT * FROM cards WHERE grammar_id = ?', before.grammar_id);
     await txn.runAsync('DELETE FROM review_logs WHERE id = ?', logId);
     await txn.runAsync(
       `UPDATE example_seen SET

@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useApp, useNow } from '../state/AppProvider';
+import { startOfNextLocalDay } from '../stats/dates';
 import { dailyPracticeMinutes } from '../time/goals';
 import { entryDuration, formatClock, startOfDay, totalsByActivity } from '../time/model';
 import { useTime } from '../time/TimeProvider';
@@ -11,7 +12,6 @@ import { radius, spacing } from '../theme/colors';
 import { Icon } from './Icon';
 import { T } from './ui';
 
-const DAY = 24 * 60 * 60 * 1000;
 const SHADOW = '0px 1px 6px rgba(27,31,51,0.10)';
 
 /**
@@ -82,8 +82,9 @@ function ClockPopover({ open, anchor, onClose }: { open: boolean; anchor: { bott
   const now = useNow(running ? 1000 : 30_000);
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
-  const visible = activities.filter((a) => !a.archived);
-  const totals = totalsByActivity(entries, startOfDay(now), startOfDay(now) + DAY, now);
+  // A hidden activity still shows while it runs, so it can be stopped.
+  const visible = activities.filter((a) => !a.archived || a.id === running?.activity_id);
+  const totals = totalsByActivity(entries, startOfDay(now), startOfNextLocalDay(now), now);
   const todayMin = Math.floor([...totals.values()].reduce((a, b) => a + b, 0) / 60000);
   const goalMin = dailyPracticeMinutes(settings.timeGoals, now);
 

@@ -62,11 +62,7 @@ function RubyUnits({ tokens, showFurigana, size, color, mutedColor, hold }: { to
       </Pressable>
     );
   };
-  const placed: { u: RubyToken; at: number }[][] = [];
-  for (let pos = hold?.base ?? 0, k = 0, cs = clusters(tokens); k < cs.length; k++) {
-    placed.push(cs[k].map((u) => ({ u, at: pos })));
-    for (const u of cs[k]) pos += u.text.length;
-  }
+  const placed = placeUnits(tokens, hold?.base ?? 0);
   return (
     <>
       {placed.map((c, i) =>
@@ -80,6 +76,26 @@ function RubyUnits({ tokens, showFurigana, size, color, mutedColor, hold }: { to
       )}
     </>
   );
+}
+
+/**
+ * The line-break clusters of `tokens`, each unit with where its own text starts in the sentence
+ * (`base` is where the tokens start). Each unit needs its own offset: an opening bracket shares a
+ * cluster with the next character, and pressing 出 in 「出ていけ」 must send 出's index, not 「's.
+ */
+export function placeUnits(tokens: RubyToken[], base: number): { u: RubyToken; at: number }[][] {
+  const placed: { u: RubyToken; at: number }[][] = [];
+  let pos = base;
+  for (const cluster of clusters(tokens)) {
+    placed.push(
+      cluster.map((u) => {
+        const at = pos;
+        pos += u.text.length;
+        return { u, at };
+      }),
+    );
+  }
+  return placed;
 }
 
 /** Where a slice of a sentence's tokens starts, for `hold`. */

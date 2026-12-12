@@ -186,6 +186,15 @@ add('さ', 'い', ANY, ADJ, 'noun');
 add('そう', 'い', ANY, ADJ, 'looks like');
 add('すぎる', 'い', V1, ADJ, 'too');
 
+// The copula (です and だ have no word class, so the result is read as anything). Without these
+// a kana run finds a word across them: でし (弟子) in 学生でした.
+add('でした', 'です', TA, ANY, 'past'); // TA too, so でしたら gets here
+add('でしょう', 'です', ANY, ANY, 'probably');
+add('だった', 'だ', TA, ANY, 'past');
+add('だろう', 'だ', ANY, ANY, 'probably');
+add('じゃない', 'だ', ADJ, ANY, 'negative'); // ADJ too, so じゃなかった gets here
+add('ではない', 'だ', ADJ, ANY, 'negative');
+
 // A noun with する (勉強する, 勉強して…).
 add('する', '', VS, SURU_NOUN, 'する verb');
 

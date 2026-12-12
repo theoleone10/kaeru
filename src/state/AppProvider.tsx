@@ -38,9 +38,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
     (async () => {
       const raw = await getKv(db, 'settings');
       // The daily plan's default went from 2 new stops to 1. Someone already learning keeps the 2 they had.
-      if (raw.dailyNewGrammar === undefined && (await getAllCards(db)).length > 0) {
-        raw.dailyNewGrammar = 2;
-        await setKv(db, 'settings', 'dailyNewGrammar', 2);
+      // Decided once, on the first launch with this version: a new install must not switch to 2 after its first lesson.
+      const meta = await getKv(db, 'meta');
+      if (!meta.dailyNewGrammarDecided) {
+        if (raw.dailyNewGrammar === undefined && (await getAllCards(db)).length > 0) {
+          raw.dailyNewGrammar = 2;
+          await setKv(db, 'settings', 'dailyNewGrammar', 2);
+        }
+        await setKv(db, 'meta', 'dailyNewGrammarDecided', true);
       }
       const s = sanitizeSettings(raw);
       setSettings(s);
@@ -84,12 +89,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     latest.current = { settings, cards };
   }, [settings, cards]);
-  const { notificationsEnabled, quietStart, quietEnd, minReminderGapHours, notifyReviews, notifyStreak, notifyPlan, notifyWins, dailyNewGrammar, timeGoals } =
+  const { notificationsEnabled, quietStart, quietEnd, minReminderGapHours, notifyReviews, notifyStreak, notifyPlan, notifyWins, dailyNewGrammar, timeGoals, grammarMaxReviewsPerDay } =
     settings;
   useEffect(() => {
     if (!loaded) return;
     rescheduleNotifications(db, latest.current.settings, latest.current.cards);
-  }, [db, loaded, notificationsEnabled, quietStart, quietEnd, minReminderGapHours, notifyReviews, notifyStreak, notifyPlan, notifyWins, dailyNewGrammar, timeGoals]);
+  }, [db, loaded, notificationsEnabled, quietStart, quietEnd, minReminderGapHours, notifyReviews, notifyStreak, notifyPlan, notifyWins, dailyNewGrammar, timeGoals, grammarMaxReviewsPerDay]);
   useEffect(() => {
     const sub = AppState.addEventListener('change', (state) => {
       if (state === 'background') rescheduleNotifications(db, latest.current.settings, latest.current.cards);

@@ -21,7 +21,7 @@ export function TimerChips({ showAdd = true }: { showAdd?: boolean }) {
   return (
     <View style={styles.chips}>
       {activities
-        .filter((a) => !a.archived)
+        .filter((a) => !a.archived || a.id === running?.activity_id)
         .map((a) => {
           const active = running?.activity_id === a.id;
           return (

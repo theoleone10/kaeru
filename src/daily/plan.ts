@@ -21,6 +21,8 @@ export interface DayState {
   cardsReviewedToday: number;
   /** Time goals that apply today (per activity or all, daily or weekly), with time done in their current day or week. */
   timeGoals: TimeGoalState[];
+  /** A kana lesson was passed today: during the kana course that counts as the day's learning. */
+  kanaPassedToday?: boolean;
 }
 
 export interface TimeGoalState {
@@ -137,6 +139,6 @@ export function dailyPlan(s: DayState): DayPlan {
     next: daily.find((x) => !x.done) ?? steps.find((x) => !x.done) ?? null,
     doneCount,
     allDone: counted.length > 0 && counted.every((x) => x.done),
-    goalMet: daily.some((x) => x.done),
+    goalMet: daily.some((x) => x.done) || !!s.kanaPassedToday,
   };
 }

@@ -1,5 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Alert, View } from 'react-native';
 import { useAuth } from '@/auth/AuthProvider';
 import { supabase } from '@/auth/supabase';
@@ -13,9 +13,16 @@ import { spacing } from '@/theme/colors';
  */
 export default function AuthCallback() {
   const { colors } = useApp();
-  const { completeFromUrl, finishOnboarding } = useAuth();
+  const { completeFromUrl, finishOnboarding, onboarded } = useAuth();
   const params = useLocalSearchParams<{ code?: string; error_description?: string; next?: string }>();
   const handled = useRef(false);
+  const [target, setTarget] = useState<'/' | '/new-password' | null>(null);
+
+  // Open the app only once the guard has re-rendered with onboarded = true; before that
+  // '/' and '/new-password' are still protected routes (as in email-auth).
+  useEffect(() => {
+    if (target && onboarded) router.replace(target);
+  }, [target, onboarded]);
 
   useEffect(() => {
     if (handled.current) return;
@@ -30,8 +37,12 @@ export default function AuthCallback() {
         if (!data.session) Alert.alert('Sign-in failed', e instanceof Error ? e.message : String(e));
       }
       const { data } = supabase ? await supabase.auth.getSession() : { data: { session: null } };
-      if (data.session) await finishOnboarding();
-      router.replace(data.session && params.next === 'new-password' ? '/new-password' : '/');
+      if (data.session) {
+        await finishOnboarding();
+        setTarget(params.next === 'new-password' ? '/new-password' : '/');
+      } else {
+        router.replace('/');
+      }
     })();
   }, [params.code, params.error_description, params.next, completeFromUrl, finishOnboarding]);
 

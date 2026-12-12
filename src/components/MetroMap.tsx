@@ -7,7 +7,8 @@ import { layoutMetro, mix, polylinePath, type PlacedStop } from '@/map/metroLayo
 import { useApp } from '@/state/AppProvider';
 import { dark, type LineColors } from '@/theme/colors';
 
-export type StopStatus = 'mastered' | 'learned' | 'current' | 'ahead';
+/** `paused`: learned, with its reviews paused. `current` is the one next stop across every line. */
+export type StopStatus = 'mastered' | 'learned' | 'paused' | 'current' | 'ahead';
 
 export interface MetroStop {
   id: string;
@@ -62,13 +63,15 @@ export function MetroMap({
   const bg = colors.background;
 
   const map = useMemo(() => (width > 0 ? layoutMetro(stops.length, width, padTop, { inset, seed }) : null), [stops.length, width, padTop, inset, seed]);
+  // The next stop, or on a line that doesn't have it, the first stop not learned yet.
   const currentIndex = stops.findIndex((s) => s.status === 'current');
-  // The track is travelled up to the next stop, or to the end when every stop is learned.
-  const travelledTo = map ? (currentIndex >= 0 ? map.stops[currentIndex].trackIndex : stops.every((s) => s.status !== 'ahead') ? map.track.length - 1 : 0) : 0;
+  const openIndex = currentIndex >= 0 ? currentIndex : stops.findIndex((s) => s.status === 'ahead');
+  // The track is travelled up to that stop, or to the end when every stop is learned.
+  const travelledTo = map ? (openIndex >= 0 ? map.stops[openIndex].trackIndex : map.track.length - 1) : 0;
   const ahead = mix(line.line, bg, isDark ? 0.68 : 0.62);
   const aheadDot = mix(line.line, bg, isDark ? 0.5 : 0.42);
   const contentH = map ? map.height + (transfer ? TRANSFER_RUN + 40 : 0) + padBottom : windowH;
-  const startY = map && currentIndex >= 0 ? Math.max(0, map.stops[currentIndex].y - windowH * 0.42) : 0;
+  const startY = map && openIndex >= 0 ? Math.max(0, map.stops[openIndex].y - windowH * 0.42) : 0;
   const end = map?.end;
   const transferDown = end ? { x: end.x, y: end.y + TRANSFER_RUN } : null;
 
@@ -126,6 +129,8 @@ function StopDot({ p, stop, line, aheadDot }: { p: PlacedStop; stop: MetroStop; 
     );
   }
   if (stop.status === 'ahead') return <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.surface} stroke={aheadDot} strokeWidth={3.5} />;
+  // Paused: a hollow, faded station with a broken ring.
+  if (stop.status === 'paused') return <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.background} stroke={colors.textFaint} strokeWidth={3} strokeDasharray="4 3" />;
   // A stop due for review is a hollow amber ring with a soft halo; reviewing it lights it again.
   if (stop.due) {
     return (
@@ -142,7 +147,7 @@ function StopDot({ p, stop, line, aheadDot }: { p: PlacedStop; stop: MetroStop; 
 function StopLabel({ p, stop, line }: { p: PlacedStop; stop: MetroStop; line: LineColors }) {
   const { colors } = useApp();
   const current = stop.status === 'current';
-  const color = current ? colors.text : stop.status === 'ahead' ? colors.textMuted : colors.text;
+  const color = current ? colors.text : stop.status === 'ahead' ? colors.textMuted : stop.status === 'paused' ? colors.textFaint : colors.text;
   const text = (
     <View style={[styles.labelRow, p.leg === 'right' && { flexDirection: 'row-reverse' }, p.leg === 'across' && { justifyContent: 'center' }]}>
       <T

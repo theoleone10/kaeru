@@ -12,7 +12,25 @@ import { isJapaneseChar } from '../dictionary/dictionary';
 /** How long a hold takes on furigana units (Pressable). Plain text spans use the system hold. */
 export const WORD_HOLD_MS = 380;
 
+/** A second press this soon after one that opened the sheet is a double tap, not a new word. */
+const REOPEN_MS = 500;
+let lastOpen = -Infinity;
+let sheetOpen = false;
+
+/** The word sheet says when it's showing, so presses behind it don't stack another one. */
+export function setWordSheetOpen(open: boolean): void {
+  sheetOpen = open;
+}
+
+/** Whether a press may open the sheet now (and if so, counts it as the one that did). */
+export function claimWordSheet(now = Date.now()): boolean {
+  if (sheetOpen || now - lastOpen < REOPEN_MS) return false;
+  lastOpen = now;
+  return true;
+}
+
 export function openWord(markup: string, index: number): void {
+  if (!claimWordSheet()) return;
   Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => undefined);
   // The router loads on first use, so plain text components (ui.tsx) don't pull it in.
   void import('expo-router').then(({ router }) => router.push({ pathname: '/word', params: { s: markup, at: String(index) } }));

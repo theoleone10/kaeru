@@ -1,4 +1,5 @@
 import { parseFurigana, plainText } from '../content/furigana';
+import type { Hint } from './dictionary';
 
 /*
  * The sentence a word was pressed in, as `{漢字|かんじ}` markup (or plain text): its plain text,
@@ -18,6 +19,20 @@ export function furiganaAt(markup: string): (start: number) => string | undefine
   let pos = 0;
   for (const t of parseFurigana(markup)) {
     if (t.reading) starts.set(pos, t.reading);
+    pos += t.text.length;
+  }
+  return (start) => starts.get(start);
+}
+
+/**
+ * The ruby group that starts at character `start`, if there is one: its reading and length, so
+ * the dictionary can also check the kana after it ({止|と}める is とめる, not とどめる).
+ */
+export function rubyAt(markup: string): (start: number) => Hint | undefined {
+  const starts = new Map<number, Hint>();
+  let pos = 0;
+  for (const t of parseFurigana(markup)) {
+    if (t.reading) starts.set(pos, { reading: t.reading, length: t.text.length });
     pos += t.text.length;
   }
   return (start) => starts.get(start);

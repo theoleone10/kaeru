@@ -28,7 +28,11 @@ export function useAppTimeTracking() {
       else trackWrite(t.end(Date.now())).then(refresh, () => undefined);
     });
     const tick = setInterval(() => {
-      if (AppState.currentState === 'active') t.check(Date.now()).catch(() => undefined);
+      // Show the time as it grows (time step, streak, Study time), not only after the app goes to the background.
+      if (AppState.currentState === 'active')
+        t.check(Date.now())
+          .then((saved) => (saved ? refresh() : undefined))
+          .catch(() => undefined);
     }, CHECK_MS);
     return () => {
       sub.remove();

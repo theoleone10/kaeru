@@ -7,11 +7,12 @@ import { addWordNote, cleanDeckPath, deckPaths, decksWithWord } from '@/anki/not
 import { BottomBar, Chip, Input } from '@/components/FormControls';
 import { FuriganaText } from '@/components/Furigana';
 import { showToast } from '@/components/Toast';
+import { setWordSheetOpen } from '@/components/WordPress';
 import { Button, Section, T } from '@/components/ui';
 import { getKv, setKv } from '@/db/repo';
 import { cardFor, wordAt, type Dictionary, type Match, type Token } from '@/dictionary/dictionary';
 import { loadDictionary } from '@/dictionary/load';
-import { exampleHtml, furiganaAt, sentenceText } from '@/dictionary/sentence';
+import { exampleHtml, rubyAt, sentenceText } from '@/dictionary/sentence';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 import { useSidePadding } from '@/theme/layout';
@@ -53,6 +54,12 @@ export default function WordSheet() {
   const [already, setAlready] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
 
+  // While the sheet is up, a second press (a fast double tap) doesn't push another one.
+  useEffect(() => {
+    setWordSheetOpen(true);
+    return () => setWordSheetOpen(false);
+  }, []);
+
   useEffect(() => {
     let alive = true;
     loadDictionary().then(
@@ -72,7 +79,7 @@ export default function WordSheet() {
     };
   }, [db]);
 
-  const hintAt = useMemo(() => furiganaAt(markup), [markup]);
+  const hintAt = useMemo(() => rubyAt(markup), [markup]);
   const found = useMemo(() => (dict ? wordAt(dict, text, at, hintAt) : null), [dict, text, at, hintAt]);
 
   // The word under the finger first, then each other reading of that spot.

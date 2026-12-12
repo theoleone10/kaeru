@@ -173,7 +173,7 @@ function GoodToKnow({ more, nuances, comparisons }: { more: string[]; nuances: s
             const p = getPoint(c.id);
             if (!p) return null;
             return (
-              <Pressable key={c.id} onPress={() => router.push(`/grammar/${c.id}`)} accessibilityRole="link" style={({ pressed }) => [styles.compare, { opacity: pressed ? 0.6 : 1 }]}>
+              <Pressable key={c.id} onPress={() => router.push(`/grammar/${c.id}?view=1`)} accessibilityRole="link" style={({ pressed }) => [styles.compare, { opacity: pressed ? 0.6 : 1 }]}>
                 <View style={{ flex: 1, gap: 2 }}>
                   <T variant="body" color={colors.accentInk} style={{ fontWeight: '700' }}>
                     {`vs. ${p.title}`}
@@ -389,7 +389,7 @@ export function LessonContent({
             RELATED
           </T>
           {related.map((p) => (
-            <TextLink key={p.id} label={p.title} role="link" onPress={() => router.push(`/grammar/${p.id}`)} />
+            <TextLink key={p.id} label={p.title} role="link" onPress={() => router.push(`/grammar/${p.id}?view=1`)} />
           ))}
         </View>
       )}

@@ -1,4 +1,5 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
+import { goalActiveOn, type TimeGoal } from '../time/goals';
 import { dailyTotals, type TimeEntry } from '../time/model';
 import { dayKey } from './dates';
 
@@ -38,6 +39,26 @@ export function timeGoalDays(entries: TimeEntry[], goalMs: number, now: number, 
   if (goalMs <= 0) return [];
   return dailyTotals(entries, days, now)
     .filter((d) => d.total >= goalMs)
+    .map((d) => dayKey(d.dayStart));
+}
+
+/**
+ * Recent days on which any daily time goal that applied that day (all activities or one
+ * activity, every day or chosen weekdays) was reached, each checked against that day's time
+ * for its activity. Weekly goals aren't day goals and are left out.
+ */
+export function dailyGoalDays(
+  entries: TimeEntry[],
+  goals: readonly Pick<TimeGoal, 'activityId' | 'period' | 'days' | 'minutes'>[],
+  now: number,
+  days = 7,
+): string[] {
+  const daily = goals.filter((g) => g.period === 'day' && g.minutes > 0);
+  if (daily.length === 0) return [];
+  return dailyTotals(entries, days, now)
+    .filter((d) =>
+      daily.some((g) => goalActiveOn(g, d.dayStart) && (g.activityId === null ? d.total : (d.byActivity.get(g.activityId) ?? 0)) >= g.minutes * 60 * 1000),
+    )
     .map((d) => dayKey(d.dayStart));
 }
 

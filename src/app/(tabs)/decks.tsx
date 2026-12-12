@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Alert, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { exportDeck } from '@/anki/exporter';
-import { ankiChanged } from '@/anki/changes';
+import { ankiChanged, useAnkiVersion } from '@/anki/changes';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
 import { ALL_DECKS, deleteDeck, listDecks, type DeckNode } from '@/anki/repo';
 import { addStarterDeck, STARTER_DECK, STARTER_WORDS, starterWordsAdded } from '@/anki/starter';
@@ -15,11 +15,12 @@ import { useTabBarSpace } from '@/components/LineTabBar';
 import { Mascot } from '@/components/Mascot';
 import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
-import { useApp } from '@/state/AppProvider';
+import { useApp, useNow } from '@/state/AppProvider';
+import { dayKey } from '@/stats/dates';
 import { spacing } from '@/theme/colors';
 import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
 
-/** New / Learn / Due: blue, red, green (the counts), with darker inks for the column heads. */
+/** New / Learn / Due: blue, red, green (the counts), with darker inks for the column heads. Their columns are a fixed width, so their text grows at most 1.3x. */
 const countColors = (c: Palette) => ({
   new: { n: c.blue, head: c.blueText },
   learn: { n: c.wrong, head: c.wrongText },
@@ -35,7 +36,7 @@ const PHASE_LABEL: Record<ImportPhase, string> = {
 function Count({ n, color, small, wide }: { n: number; color: string; small?: boolean; wide?: boolean }) {
   const { colors } = useApp();
   return (
-    <T variant="body" jp={false} color={n > 0 ? color : colors.textFaint} style={[styles.count, wide && { width: 48 }, n === 0 && { opacity: 0.55 }, small && { fontSize: 15 }]}>
+    <T variant="body" jp={false} maxScale={1.3} color={n > 0 ? color : colors.textFaint} style={[styles.count, wide && { width: 48 }, n === 0 && { opacity: 0.55 }, small && { fontSize: 15 }]}>
       {n}
     </T>
   );
@@ -57,6 +58,8 @@ export default function Decks() {
   /** Set when the decks couldn't be read, so the page says so instead of staying empty. */
   const [loadError, setLoadError] = useState<string | null>(null);
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
+  const ankiVersion = useAnkiVersion();
+  const today = dayKey(useNow(60_000));
 
   const load = useCallback(async () => {
     try {
@@ -66,7 +69,9 @@ export default function Decks() {
     } catch (e) {
       setLoadError(e instanceof Error ? e.message : String(e));
     }
-  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay]);
+    // `ankiVersion` and `today` are deliberate triggers: decks change in place, or midnight rollover.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, ankiVersion, today]);
 
   useFocusEffect(
     useCallback(() => {
@@ -292,13 +297,13 @@ export default function Decks() {
                 <T variant="small" style={[styles.countHead, { flex: 1, textAlign: 'left' }]}>
                   Decks
                 </T>
-                <T variant="small" style={styles.countHead} color={cc.new.head}>
+                <T variant="small" style={styles.countHead} color={cc.new.head} maxScale={1.3}>
                   New
                 </T>
-                <T variant="small" style={[styles.countHead, { width: 48 }]} color={cc.learn.head}>
+                <T variant="small" style={[styles.countHead, { width: 48 }]} color={cc.learn.head} maxScale={1.3}>
                   Learn
                 </T>
-                <T variant="small" style={styles.countHead} color={cc.review.head}>
+                <T variant="small" style={styles.countHead} color={cc.review.head} maxScale={1.3}>
                   Due
                 </T>
                 <View style={{ width: 32 }} />

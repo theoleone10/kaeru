@@ -12,7 +12,7 @@ import { LEVELS, type GrammarPoint, type JlptLevel } from '@/content/types';
 import { stationCode, stationOf, unitsFor } from '@/content/units';
 import { markKnown } from '@/db/repo';
 import { katakanaToHiragana } from '@/review/normalize';
-import { isMastered } from '@/srs/scheduler';
+import { isMastered, type StoredCard } from '@/srs/scheduler';
 import { useApp } from '@/state/AppProvider';
 import { spacing, TAP } from '@/theme/colors';
 import { sidePadding } from '@/theme/layout';
@@ -39,6 +39,20 @@ export function searchGrammar(query: string): GrammarPoint[] {
   const q = fold(query.trim());
   return q ? curriculum.filter((p) => matches(p, q)) : [];
 }
+
+/** The next grammar stop across every line: the first one not learned yet, as Go has it. */
+function nextStopId(cardsById: ReadonlyMap<string, StoredCard>): string | undefined {
+  return curriculum.find((p) => !cardsById.has(p.id))?.id;
+}
+
+/** Where a stop stands. A paused point (its reviews paused, not skipped as known) has its own look. */
+function stopStatus(card: StoredCard | undefined, isNext: boolean): StopStatus {
+  if (!card) return isNext ? 'current' : 'ahead';
+  if (card.suspended && card.learned_at !== 0) return 'paused';
+  return isMastered(card) ? 'mastered' : 'learned';
+}
+
+const STATUS_WORDS: Record<StopStatus, string> = { mastered: 'mastered', learned: 'learned', paused: 'learned, reviews paused', current: 'next stop', ahead: 'not learned yet' };
 
 /** One line of the map, drawn as a metro line from its first stop to its last, opening at the next stop. */
 export function LineMap({
@@ -93,10 +107,11 @@ export function LineMap({
 
   const units = unitsFor(level);
   const stations = units.flatMap((u) => u.stations.map((s) => ({ s, points: u.stations.map((x) => x.point) })));
-  const currentId = stations.find(({ s }) => !cardsById.has(s.point.id))?.s.point.id;
+  // Only the one next stop across every line (the one Go teaches) is "next stop"; on other lines it's all ahead.
+  const currentId = nextStopId(cardsById);
   const stops: MetroStop[] = stations.map(({ s, points }) => {
     const card = cardsById.get(s.point.id);
-    const status: StopStatus = card ? (isMastered(card) ? 'mastered' : 'learned') : s.point.id === currentId ? 'current' : 'ahead';
+    const status = stopStatus(card, s.point.id === currentId);
     const due = !!card && dueIds.has(s.point.id);
     return {
       id: s.point.id,
@@ -104,7 +119,7 @@ export function LineMap({
       status,
       due,
       pencil: !!sentenceDone?.has(s.point.id),
-      a11y: `${stationCode(s)} ${s.point.title}, ${s.point.meaning}, ${status === 'ahead' ? 'not learned yet' : status === 'current' ? 'next stop' : status}${due ? ', due for review' : ''}`,
+      a11y: `${stationCode(s)} ${s.point.title}, ${s.point.meaning}, ${STATUS_WORDS[status]}${due ? ', due for review' : ''}`,
       onPress: () => router.push(`/grammar/${s.point.id}`),
       onLongPress: () => unitOptions(s.unit, points),
     };
@@ -130,7 +145,7 @@ export function LineSearchResults({ query, padTop = 0, padBottom }: { query: str
   const { colors, lines, cardsById } = useApp();
   const { width } = useWindowDimensions();
   const results = useMemo(() => searchGrammar(query), [query]);
-  const next = useMemo(() => curriculum.find((p) => !cardsById.has(p.id)), [cardsById]);
+  const nextId = useMemo(() => nextStopId(cardsById), [cardsById]);
   return (
     <FlatList
       data={results}
@@ -156,8 +171,15 @@ export function LineSearchResults({ query, padTop = 0, padBottom }: { query: str
       renderItem={({ item }) => {
         const card = cardsById.get(item.id);
         const station = stationOf(item.id);
+        const isNext = item.id === nextId;
+        const status = stopStatus(card, isNext);
         return (
-          <Pressable onPress={() => router.push(`/grammar/${item.id}`)} style={({ pressed }) => [styles.result, { borderBottomColor: colors.border, opacity: pressed ? 0.6 : 1 }]}>
+          <Pressable
+            onPress={() => router.push(`/grammar/${item.id}`)}
+            accessibilityRole="button"
+            accessibilityLabel={`${station ? `${stationCode(station)} ` : ''}${item.title}, ${item.meaning}, ${STATUS_WORDS[status]}`}
+            style={({ pressed }) => [styles.result, { borderBottomColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
+          >
             <View style={[styles.lineDot, { borderColor: lines[item.level].line }]} />
             <View style={{ flex: 1 }}>
               <T variant="body" style={{ fontSize: 17, fontWeight: '700' }}>
@@ -167,11 +189,15 @@ export function LineSearchResults({ query, padTop = 0, padBottom }: { query: str
                 {`${station ? `${stationCode(station)} · ` : ''}${item.meaning}`}
               </T>
             </View>
-            {card ? (
+            {status === 'paused' ? (
+              <T variant="small" color={colors.textFaint} style={{ fontWeight: '800' }} jp={false}>
+                Paused
+              </T>
+            ) : card ? (
               <Icon name={isMastered(card) ? 'star' : 'check'} size={20} filled={isMastered(card)} strokeWidth={2.8} color={isMastered(card) ? colors.gold : lines[item.level].line} />
             ) : (
-              <T variant="small" color={item.id === next?.id ? colors.accentInk : colors.textFaint} style={{ fontWeight: '800' }} jp={false}>
-                {item.id === next?.id ? 'Next stop' : 'Not yet'}
+              <T variant="small" color={isNext ? colors.accentInk : colors.textFaint} style={{ fontWeight: '800' }} jp={false}>
+                {isNext ? 'Next stop' : 'Not yet'}
               </T>
             )}
           </Pressable>
