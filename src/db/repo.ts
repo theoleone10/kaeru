@@ -210,6 +210,11 @@ export async function getPointStats(db: SQLiteDatabase, grammarId: string): Prom
   return { reviews: row?.reviews ?? 0, correct: row?.correct ?? 0, lastReviewedAt: row?.last ?? null };
 }
 
+/** A stop's review logs, oldest first (with the lesson's quiz), for when its stamp turned gold. */
+export function getPointLogs(db: Pick<SQLiteDatabase, 'getAllAsync'>, grammarId: string): Promise<Pick<StoredLog, 'prev_card' | 'reviewed_at' | 'answer'>[]> {
+  return db.getAllAsync('SELECT prev_card, reviewed_at, answer FROM review_logs WHERE grammar_id = ? ORDER BY reviewed_at, id', grammarId);
+}
+
 /**
  * Timestamps of any study since `since`, for the streak: grammar reviews and lessons,
  * flashcard reviews, and tracked immersion/study time.

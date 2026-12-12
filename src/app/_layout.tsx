@@ -99,6 +99,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="track/goal" options={{ title: 'Goal', presentation: 'modal' }} />
           <Stack.Screen name="placement" options={{ title: 'Find your station', presentation: 'modal' }} />
           <Stack.Screen name="profile" options={{ title: 'You' }} />
+          <Stack.Screen name="stamps" options={{ title: 'Stamp book' }} />
           <Stack.Screen name="timer/index" options={{ title: 'Study time' }} />
           <Stack.Screen name="kana/index" options={{ title: 'Kana' }} />
           <Stack.Screen name="kana/[lesson]" options={{ title: '' }} />

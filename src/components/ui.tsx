@@ -146,7 +146,7 @@ export function IconTile({ icon, color, soft, lip, fg = '#FFFFFF', size = 42, fi
   );
 }
 
-export type ButtonKind = 'primary' | 'secondary' | 'ghost' | 'danger' | 'success' | 'blue';
+export type ButtonKind = 'primary' | 'secondary' | 'ghost' | 'danger' | 'success' | 'blue' | 'review';
 
 export function buttonColors(colors: Palette, kind: ButtonKind): { bg: string; lip: string; fg: string; border?: string } {
   switch (kind) {
@@ -156,6 +156,8 @@ export function buttonColors(colors: Palette, kind: ButtonKind): { bg: string; l
       return { bg: colors.correct, lip: colors.correctShadow, fg: '#FFFFFF' };
     case 'blue':
       return { bg: colors.blue, lip: colors.blueShadow, fg: '#FFFFFF' };
+    case 'review':
+      return { bg: colors.review, lip: colors.reviewShadow, fg: colors.reviewText };
     case 'danger':
       return { bg: colors.wrong, lip: colors.wrongShadow, fg: '#FFFFFF' };
     case 'secondary':
