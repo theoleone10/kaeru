@@ -320,7 +320,7 @@ function KanaLine({ side, padTop, padBottom }: { side: number; padTop: number; p
       onPress: () => router.push({ pathname: '/kana/[lesson]', params: { lesson: l.id } }),
     };
   });
-  return <MetroMap stops={stops} line={{ line: colors.accent, ink: colors.accentInk, soft: colors.accentSoft }} padTop={padTop} padBottom={padBottom} inset={side + 22} />;
+  return <MetroMap seed="kana" stops={stops} line={{ line: colors.accent, ink: colors.accentInk, soft: colors.accentSoft }} padTop={padTop} padBottom={padBottom} inset={side + 22} />;
 }
 
 const styles = StyleSheet.create({

@@ -112,6 +112,7 @@ export function LineMap({
 
   return (
     <MetroMap
+      seed={level}
       // A fresh map per line, so switching lines opens at that line's next stop too.
       key={level}
       stops={stops}
