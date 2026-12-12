@@ -1,5 +1,5 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
-import { buildStudyQueue, interleave, LEARN_AHEAD_MS, listDecks, setDeckLimits, takeWithinLimits, type Limits } from '@/anki/repo';
+import { ankiToday, buildStudyQueue, interleave, LEARN_AHEAD_MS, learnMoreEverywhere, listDecks, setDeckLimits, takeWithinLimits, topDeckPaths, type Limits } from '@/anki/repo';
 import { State } from '@/anki/schedule';
 import { migrate } from '@/db/migrations';
 import { openNodeDb } from './helpers/nodeDb';
@@ -85,4 +85,36 @@ describe('deck counts and study queue match loading every card', () => {
       });
     }
   }
+});
+
+describe('studying every deck (Go on Cards)', () => {
+  it('lists the top-level decks once each', async () => {
+    const db = await collection(7);
+    expect(await topDeckPaths(db)).toEqual(['A', 'B', 'C']);
+  });
+
+  it('queues each top-level deck within its own limits, with no card twice, as many as the Cards tab counts', async () => {
+    const db = await collection(11);
+    const limits = { newPerDay: 5, reviewsPerDay: 20 };
+    const queues = await Promise.all((await topDeckPaths(db)).map((d) => buildStudyQueue(db, d, NOW, limits)));
+    const all = queues.flat();
+    expect(new Set(all).size).toBe(all.length);
+    for (const [i, d] of ['A', 'B', 'C'].entries()) expect(queues[i]).toEqual(await buildStudyQueue(db, d, NOW, limits));
+    expect(all.length).toBe((await ankiToday(db, NOW, limits)).due);
+  });
+
+  it('lets exactly 10 extra new cards in across the decks once the day is done, and says how many have no limit left', async () => {
+    const db = await collection(23);
+    await db.runAsync('DELETE FROM anki_deck_limits');
+    const limits = { newPerDay: 2, reviewsPerDay: 1000 };
+    const queues = async () => (await Promise.all((await topDeckPaths(db)).map((d) => buildStudyQueue(db, d, NOW, limits)))).flat();
+    const before = await queues();
+    const today = await ankiToday(db, NOW, limits);
+    const fresh = await db.getFirstAsync<{ n: number }>('SELECT COUNT(*) AS n FROM anki_cards WHERE suspended = 0 AND state = 0');
+    expect(today.newLeft).toBe(fresh?.n);
+    expect(await learnMoreEverywhere(db, 10, NOW, limits)).toBe(10);
+    const after = await queues();
+    expect(after.length).toBe(before.length + 10);
+    expect(new Set(after).size).toBe(after.length);
+  });
 });

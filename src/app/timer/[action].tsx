@@ -10,7 +10,7 @@ import { useTime } from '@/time/TimeProvider';
  *   kaeru://timer/start?activity=Immersion&note=Anime
  *   kaeru://timer/stop
  *   kaeru://timer/toggle?activity=Study
- * Runs the command, then shows the Timer tab.
+ * Runs the command, then shows Study time.
  */
 export default function TimerLink() {
   const { colors } = useApp();

@@ -1,6 +1,9 @@
-import { MPLUSRounded1c_500Medium } from '@expo-google-fonts/m-plus-rounded-1c/500Medium';
-import { MPLUSRounded1c_700Bold } from '@expo-google-fonts/m-plus-rounded-1c/700Bold';
-import { MPLUSRounded1c_800ExtraBold } from '@expo-google-fonts/m-plus-rounded-1c/800ExtraBold';
+import { Inter_500Medium } from '@expo-google-fonts/inter/500Medium';
+import { Inter_700Bold } from '@expo-google-fonts/inter/700Bold';
+import { Inter_800ExtraBold } from '@expo-google-fonts/inter/800ExtraBold';
+import { ZenKakuGothicNew_500Medium } from '@expo-google-fonts/zen-kaku-gothic-new/500Medium';
+import { ZenKakuGothicNew_700Bold } from '@expo-google-fonts/zen-kaku-gothic-new/700Bold';
+import { ZenKakuGothicNew_900Black } from '@expo-google-fonts/zen-kaku-gothic-new/900Black';
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
 import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
@@ -13,6 +16,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { AuthProvider, useAuth } from '@/auth/AuthProvider';
 import { GoalCelebration } from '@/components/GoalCelebration';
 import { LoadingScreen } from '@/components/LoadingScreen';
+import { ToastHost } from '@/components/Toast';
 import { migrate } from '@/db/migrations';
 import { AppProvider, useApp } from '@/state/AppProvider';
 import { useMilestoneSounds } from '@/sound/useMilestoneSounds';
@@ -30,8 +34,8 @@ function useNotificationTaps() {
     if (Platform.OS === 'web') return; // notifications are phone-only
     const open = (response: Notifications.NotificationResponse | null) => {
       const url = response?.notification.request.content.data?.url;
-      if (url === '/review' || url === '/progress') router.push(url);
-      else if (url === '/' || url === '/decks' || url === '/timer') router.navigate(url);
+      if (url === '/review' || url === '/progress' || url === '/timer') router.push(url);
+      else if (url === '/' || url === '/decks') router.navigate(url);
     };
     open(Notifications.getLastNotificationResponse());
     const sub = Notifications.addNotificationResponseReceivedListener(open);
@@ -87,6 +91,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="anki/limits" options={{ title: 'Deck options', presentation: 'modal' }} />
           <Stack.Screen name="anki/note" options={{ title: 'Add cards', presentation: 'modal' }} />
           <Stack.Screen name="anki/new-deck" options={{ title: 'New deck', presentation: 'modal' }} />
+          <Stack.Screen name="word" options={{ title: 'Add to a deck', presentation: 'modal' }} />
           <Stack.Screen name="track/entry" options={{ title: 'Entry', presentation: 'modal' }} />
           <Stack.Screen name="track/shortcuts" options={{ title: 'Shortcuts' }} />
           <Stack.Screen name="track/activities" options={{ title: 'Activities' }} />
@@ -94,6 +99,8 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           <Stack.Screen name="track/goal" options={{ title: 'Goal', presentation: 'modal' }} />
           <Stack.Screen name="placement" options={{ title: 'Find your station', presentation: 'modal' }} />
           <Stack.Screen name="profile" options={{ title: 'You' }} />
+          <Stack.Screen name="stamps" options={{ title: 'Stamp book' }} />
+          <Stack.Screen name="timer/index" options={{ title: 'Study time' }} />
           <Stack.Screen name="kana/index" options={{ title: 'Kana' }} />
           <Stack.Screen name="kana/[lesson]" options={{ title: '' }} />
           <Stack.Screen name="kana/review" options={{ title: 'Kana practice' }} />
@@ -110,6 +117,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
         <Stack.Screen name="legal/terms" options={{ title: 'Terms of Use' }} />
       </Stack>
       {onboarded && <GoalCelebration />}
+      <ToastHost />
     </ThemeProvider>
   );
 }
@@ -119,9 +127,12 @@ export default function RootLayout() {
   const [ready, setReady] = useState(false);
   const markReady = useCallback(() => setReady(true), []);
   const [fontsLoaded, fontError] = useFonts({
-    MPLUSRounded1c_500Medium,
-    MPLUSRounded1c_700Bold,
-    MPLUSRounded1c_800ExtraBold,
+    Inter_500Medium,
+    Inter_700Bold,
+    Inter_800ExtraBold,
+    ZenKakuGothicNew_500Medium,
+    ZenKakuGothicNew_700Bold,
+    ZenKakuGothicNew_900Black,
   });
   if (!fontsLoaded && !fontError) return null;
   return (

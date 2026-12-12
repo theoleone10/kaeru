@@ -36,6 +36,17 @@ export interface Palette {
   blueShadow: string;
   blueSoft: string;
   blueText: string;
+  /** Amber: grammar reviews and due stops on the Line. Text on `review` is `reviewText` (dark), not white. */
+  review: string;
+  reviewShadow: string;
+  reviewText: string;
+  reviewInk: string;
+  reviewSoft: string;
+  /** Rose: flashcards. */
+  cards: string;
+  cardsShadow: string;
+  cardsInk: string;
+  cardsSoft: string;
   /** Streak flame. */
   flame: string;
   flameText: string;
@@ -79,6 +90,15 @@ export const light: Palette = {
   blueShadow: '#1F5F95',
   blueSoft: '#EAF3FB',
   blueText: '#1F5F95',
+  review: '#E59A10',
+  reviewShadow: '#B87A06',
+  reviewText: '#2B1A00',
+  reviewInk: '#8A5300',
+  reviewSoft: '#FDF0D8',
+  cards: '#D6457A',
+  cardsShadow: '#A82757',
+  cardsInk: '#A82757',
+  cardsSoft: '#FBE5EE',
   flame: '#F08A3C',
   flameText: '#C2541F',
   flameSoft: '#FFF1E6',
@@ -119,6 +139,15 @@ export const dark: Palette = {
   blueShadow: '#1F5F95',
   blueSoft: '#1D2C3A',
   blueText: '#9CCBF2',
+  review: '#F2AE35',
+  reviewShadow: '#A8741A',
+  reviewText: '#2B1A00',
+  reviewInk: '#F7C873',
+  reviewSoft: '#3A2E16',
+  cards: '#E2608F',
+  cardsShadow: '#9E3360',
+  cardsInk: '#F49BBB',
+  cardsSoft: '#3A1F2B',
   flame: '#F59A55',
   flameText: '#F8B07A',
   flameSoft: '#3A2618',
@@ -160,23 +189,23 @@ export const LEVEL_COLORS_DARK: Record<string, LineColors> = {
 };
 
 /**
- * One rounded family for Latin and Japanese alike (M PLUS Rounded 1c), in three weights.
- * The old names stay so every caller keeps working: black and the jp variants map onto them.
+ * Inter for Latin text and Zen Kaku Gothic New for Japanese, three weights each.
+ * `<T>` picks the Japanese family by itself when the text holds kana or kanji.
  */
 export const FONTS = {
-  regular: 'MPLUSRounded1c_500Medium',
-  bold: 'MPLUSRounded1c_700Bold',
-  extra: 'MPLUSRounded1c_800ExtraBold',
-  black: 'MPLUSRounded1c_800ExtraBold',
-  jp: 'MPLUSRounded1c_500Medium',
-  jpBold: 'MPLUSRounded1c_700Bold',
-  jpBlack: 'MPLUSRounded1c_800ExtraBold',
+  regular: 'Inter_500Medium',
+  bold: 'Inter_700Bold',
+  extra: 'Inter_800ExtraBold',
+  black: 'Inter_800ExtraBold',
+  jp: 'ZenKakuGothicNew_500Medium',
+  jpBold: 'ZenKakuGothicNew_700Bold',
+  jpBlack: 'ZenKakuGothicNew_900Black',
 } as const;
 
 /** Pick the loaded font file for a weight (custom fonts on native need one family per weight). */
-export function fontFor(weight: string | number | undefined, _jp = false): string {
+export function fontFor(weight: string | number | undefined, jp = false): string {
   const w = Number(weight ?? 500) || 500;
-  if (w >= 750) return FONTS.extra;
-  if (w >= 650) return FONTS.bold;
-  return FONTS.regular;
+  if (w >= 750) return jp ? FONTS.jpBlack : FONTS.extra;
+  if (w >= 650) return jp ? FONTS.jpBold : FONTS.bold;
+  return jp ? FONTS.jp : FONTS.regular;
 }

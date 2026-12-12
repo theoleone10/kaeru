@@ -9,6 +9,7 @@ import { Avatar } from '@/components/Avatar';
 import { Flame } from '@/components/Flame';
 import { Icon } from '@/components/Icon';
 import { Group, Page, rowStyles } from '@/components/SettingsRows';
+import { Stamp, tiltFor } from '@/components/Stamp';
 import { Section, T } from '@/components/ui';
 import { curriculum } from '@/content/loader';
 import { stationCode, stationOf } from '@/content/units';
@@ -16,12 +17,12 @@ import { useToday } from '@/daily/useToday';
 import { AVATAR_COLORS, AVATAR_NAMES, AVATAR_NAMES_JA, AVATARS, type AvatarColor, type AvatarId } from '@/profile/avatars';
 import { graderAvailable, nativeGraderAvailable } from '@/sentence/grader';
 import { checkForModelUpdate } from '@/sentence/model';
+import { recentStamps, stampBook, stampCode } from '@/stamps/stamps';
 import { useApp, useNow } from '@/state/AppProvider';
-import { formatDuration } from '@/time/model';
+import { resolveRange } from '@/stats/range';
+import { formatDuration, totalsByActivity } from '@/time/model';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
-
-const WEEK = 7 * 24 * 60 * 60 * 1000;
 
 const THEME_NAMES = { system: 'Auto', light: 'Light', dark: 'Dark' };
 
@@ -77,7 +78,7 @@ function Figure({ value, label, color, icon }: { value: string; label: string; c
 /** Your corner of Kaeru: icon, key numbers and the way into every settings page. */
 export default function Profile() {
   const db = useSQLiteContext();
-  const { colors, lines, settings, updateSettings, cards } = useApp();
+  const { colors, settings, updateSettings, cards, cardsById, lines } = useApp();
   const { user } = useAuth();
   const { streak } = useToday();
   const { entries } = useTime();
@@ -95,8 +96,9 @@ export default function Profile() {
   const learned = new Set(cards.map((c) => c.grammar_id));
   const next = curriculum.find((p) => !learned.has(p.id));
   const station = next ? stationOf(next.id) : undefined;
-  // Time logged in the last seven days (the part of each entry inside them).
-  const weekMs = entries.reduce((sum, e) => sum + Math.max(0, Math.min(e.ended_at ?? now, now) - Math.max(e.started_at, now - WEEK)), 0);
+  // Time logged in the last 7 calendar days, today included, as on Progress (the part of each entry inside them).
+  const lastWeek = resolveRange('7d', now);
+  const weekMs = [...totalsByActivity(entries, lastWeek.from, lastWeek.to, now).values()].reduce((sum, ms) => sum + ms, 0);
 
   const pick = (patch: { avatar?: AvatarId; avatarColor?: AvatarColor }) => {
     Haptics.selectionAsync().catch(() => undefined);
@@ -108,6 +110,9 @@ export default function Profile() {
   const email = user?.email ?? 'Not signed in';
   const stationName = station ? stationCode(station) : 'All';
   const week = formatDuration(weekMs);
+  const bookLevel = next?.level ?? curriculum[curriculum.length - 1]?.level ?? 'N5';
+  const book = stampBook(bookLevel, cardsById, now);
+  const recent = recentStamps(cards, now);
 
   return (
     <Page>
@@ -158,9 +163,9 @@ export default function Profile() {
               <Pressable
                 key={c}
                 onPress={() => pick({ avatarColor: c })}
-                accessibilityRole="button"
+                accessibilityRole="radio"
                 accessibilityLabel={`${c} background`}
-                accessibilityState={{ selected: c === settings.avatarColor }}
+                accessibilityState={{ checked: c === settings.avatarColor }}
                 hitSlop={4}
                 style={[styles.swatchRing, selectedRing(c === settings.avatarColor)]}
               >
@@ -174,7 +179,7 @@ export default function Profile() {
       <Pressable
         onPress={() => router.push('/progress')}
         accessibilityRole="button"
-        accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} this week. Opens progress`}
+        accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} in the last 7 days. Opens progress`}
         style={({ pressed }) => [styles.stats, { borderColor: colors.border, opacity: pressed ? 0.6 : 1 }]}
       >
         <View style={styles.statsHead}>
@@ -190,24 +195,51 @@ export default function Profile() {
             icon={<Flame size={20} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surfaceAlt} />}
           />
           <Figure value={String(learned.size)} label="grammar" />
-          <Figure value={stationName} label="station" color={station ? lines[station.point.level]?.ink : colors.correctText} />
-          <Figure value={week} label="this week" />
+          <Figure value={week} label="last 7 days" />
         </View>
       </Pressable>
 
-      <Group label="Learning">
-        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new grammar a day`} page="daily" />
+      <Pressable
+        onPress={() => router.push('/stamps')}
+        accessibilityRole="button"
+        accessibilityLabel={`Stamp book, ${book.stamped} of ${book.total} stamps on the ${bookLevel} line. Opens the stamp book`}
+        style={({ pressed }) => [styles.stats, { borderColor: colors.border, borderTopWidth: 0, paddingTop: 0, opacity: pressed ? 0.6 : 1 }]}
+      >
+        <View style={styles.statsHead}>
+          <T variant="body" style={{ flex: 1, fontWeight: '700' }}>
+            Stamp book
+          </T>
+          <T variant="small" style={{ fontWeight: '700' }}>
+            {`${book.stamped} of ${book.total}`}
+          </T>
+          <Icon name="chevronRight" size={18} color={colors.textFaint} strokeWidth={2.4} />
+        </View>
+        {recent.length > 0 ? (
+          <View style={styles.stamps} importantForAccessibility="no-hide-descendants" accessibilityElementsHidden>
+            {recent.map((e) => (
+              <Stamp
+                key={e.station.point.id}
+                code={stampCode(e.station)}
+                title={e.station.point.title}
+                state={e.state}
+                color={lines[e.station.point.level]?.line ?? colors.accent}
+                size={64}
+                tilt={tiltFor(e.station.number)}
+              />
+            ))}
+          </View>
+        ) : (
+          <T variant="small">Every stop you learn gives you a stamp.</T>
+        )}
+      </Pressable>
+
+      <Group label="Settings">
+        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new ${settings.dailyNewGrammar === 1 ? 'stop' : 'stops'} a day`} page="daily" />
         <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
         {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
         <NavRow glyph="あ" label="Kana and placement" page="kana" />
-      </Group>
-
-      <Group label="App">
         <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />
         <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
-      </Group>
-
-      <Group label="Account">
         <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
         <NavRow glyph="?" label="Help and about" page="about" />
       </Group>
@@ -230,6 +262,7 @@ const styles = StyleSheet.create({
   stats: { gap: spacing.md, paddingVertical: spacing.md, borderTopWidth: StyleSheet.hairlineWidth * 2, borderBottomWidth: StyleSheet.hairlineWidth * 2 },
   statsHead: { flexDirection: 'row', alignItems: 'center' },
   figures: { flexDirection: 'row', gap: spacing.xs },
+  stamps: { flexDirection: 'row', gap: spacing.sm, justifyContent: 'space-between' },
   column: { flex: 1, alignItems: 'center' },
   figure: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   tile: { width: 34, height: 34, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },

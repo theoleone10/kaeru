@@ -297,3 +297,35 @@ export async function deleteNote(db: Db, noteId: number): Promise<void> {
     await txn.runAsync('DELETE FROM anki_notes WHERE id = ?', noteId);
   });
 }
+
+// ---------- Words saved by press-and-hold ----------
+
+export interface WordNote {
+  word: string;
+  reading: string;
+  meaning: string;
+  /** The sentence the word was found in, as card HTML (already escaped), or ''. */
+  exampleHtml: string;
+}
+
+/** Save a pressed word as a Japanese vocab card (Word, Reading, Meaning, Example). Returns cards made. */
+export async function addWordNote(db: Db, deckPath: string, w: WordNote, now = Date.now()): Promise<number> {
+  const reading = w.reading.trim() === w.word.trim() ? '' : w.reading.trim();
+  return addNote(db, 'vocab', deckPath, [escapeHtml(w.word.trim()), escapeHtml(reading), escapeHtml(w.meaning.trim()), w.exampleHtml], now);
+}
+
+/** Decks that already have a note whose first field is this word. */
+export async function decksWithWord(db: Pick<Db, 'getAllAsync'>, word: string): Promise<string[]> {
+  const w = word.trim();
+  if (!w) return [];
+  const rows = await db.getAllAsync<{ name: string }>(
+    `SELECT DISTINCT d.name FROM anki_notes n
+       JOIN anki_cards c ON c.note_id = n.id
+       JOIN anki_decks d ON d.id = c.deck_id
+     WHERE json_extract(n.fields, '$[0]') IN (?, ?)
+     ORDER BY d.name`,
+    w,
+    escapeHtml(w),
+  );
+  return rows.map((r) => r.name);
+}

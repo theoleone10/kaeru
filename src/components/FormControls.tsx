@@ -76,7 +76,7 @@ export function Chip({
   );
 }
 
-/** A white rounded field with a 2px border that turns indigo while focused. */
+/** A white rounded field with a 2px border that turns indigo while focused. Japanese text gets the Japanese font. */
 export function Input({ ref, style, big, onFocus, onBlur, ...props }: TextInputProps & { ref?: Ref<TextInput>; big?: boolean; style?: StyleProp<TextStyle> }) {
   const { colors } = useApp();
   const [focused, setFocused] = useState(false);
@@ -97,7 +97,7 @@ export function Input({ ref, style, big, onFocus, onBlur, ...props }: TextInputP
       style={[
         styles.input,
         big && { fontSize: 18 },
-        { fontFamily: fontFor('700'), color: colors.text, backgroundColor: colors.surface, borderColor: focused ? colors.accentInk : colors.border },
+        { fontFamily: fontFor('700', /[぀-ヿ㐀-鿿ｦ-ﾟ]/.test(String(props.value ?? props.defaultValue ?? ''))), color: colors.text, backgroundColor: colors.surface, borderColor: focused ? colors.accentInk : colors.border },
         style,
       ]}
     />

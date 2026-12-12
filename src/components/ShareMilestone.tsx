@@ -11,7 +11,7 @@ import { SHARE_CARD_HEIGHT, SHARE_CARD_WIDTH, ShareCard } from './ShareCard';
 import { Button, T } from './ui';
 
 /** Save the card as a PNG and open the share sheet with it (and a line of text with the App Store link). */
-async function shareCard(view: View, message: string): Promise<void> {
+export async function shareCard(view: View, message: string): Promise<void> {
   const uri = await captureRef(view, { format: 'png', quality: 1, result: 'tmpfile' });
   if (Platform.OS === 'ios') {
     // The system sheet takes the picture and the text together (Messages, Instagram, Save Image…).
