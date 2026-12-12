@@ -2,7 +2,7 @@ import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Alert, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { exportDeck } from '@/anki/exporter';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
 import { ALL_DECKS, deleteDeck, listDecks, type DeckNode } from '@/anki/repo';
@@ -16,7 +16,7 @@ import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
-import { useSidePadding } from '@/theme/layout';
+import { isTwoColumn, READABLE_WIDTH, sidePadding, WIDE_WIDTH } from '@/theme/layout';
 
 /** New / Learn / Due: blue, red, green (the counts), with darker inks for the column heads. */
 const countColors = (c: Palette) => ({
@@ -41,7 +41,9 @@ function Count({ n, color, small, wide }: { n: number; color: string; small?: bo
 }
 
 export default function Decks() {
-  const side = useSidePadding();
+  const { width } = useWindowDimensions();
+  const twoColumn = isTwoColumn(width);
+  const side = sidePadding(width, twoColumn ? WIDE_WIDTH : READABLE_WIDTH);
   const db = useSQLiteContext();
   const { colors, settings, isDark } = useApp();
   const insets = useSafeAreaInsets();
@@ -163,6 +165,7 @@ export default function Decks() {
   const fresh = sum('newCount');
   const due = sum('learnCount') + sum('reviewCount');
   const todo = fresh + due;
+  const empty = !!decks && decks.length === 0 && !progress;
   const lift = isDark ? undefined : SHADOW;
 
   return (
@@ -183,133 +186,143 @@ export default function Decks() {
         Cards
       </T>
 
-      {progress && (
-        <Section label={PHASE_LABEL[progress.phase]}>
-          <ProgressBar value={progress.fraction} color={colors.blue} />
-          <T variant="small">Keep the app open.</T>
-        </Section>
-      )}
+      {/* On a wide iPad window the Up next card sits on the left and your decks on the right. */}
+      <View style={twoColumn ? styles.columns : styles.stack}>
+        <View style={twoColumn ? styles.sideColumn : styles.stack}>
+          {progress && (
+            <Section label={PHASE_LABEL[progress.phase]}>
+              <ProgressBar value={progress.fraction} color={colors.blue} />
+              <T variant="small">Keep the app open.</T>
+            </Section>
+          )}
 
-      {decks && decks.length > 0 && (
-        <Pressable
-          onPress={todo > 0 ? studyAll : undefined}
-          disabled={todo === 0}
-          accessibilityRole={todo > 0 ? 'button' : undefined}
-          accessibilityLabel={todo > 0 ? `Up next: ${todo} cards from ${tops.length} ${tops.length === 1 ? 'deck' : 'decks'}, ${fresh} new and ${due} due. Study them` : 'All caught up on cards for today'}
-          style={({ pressed }) => [styles.upNext, { backgroundColor: todo > 0 ? colors.goldSoft : colors.correctSoft, opacity: pressed ? 0.8 : 1 }]}
-        >
-          <T variant="small" color={todo > 0 ? colors.notice : colors.correctText} jp={false} style={styles.eyebrow}>
-            {todo > 0 ? 'UP NEXT' : 'ALL CAUGHT UP'}
-          </T>
-          <T variant="title" style={{ fontSize: 30, lineHeight: 38 }}>
-            {todo > 0 ? `${todo} ${todo === 1 ? 'card' : 'cards'}` : 'Nothing due'}
-          </T>
-          <T variant="muted">
-            {todo > 0 ? `${tops.length} ${tops.length === 1 ? 'deck' : 'decks'} · ${fresh} new, ${due} due` : 'Open a deck to study ahead or add cards.'}
-          </T>
-        </Pressable>
-      )}
-
-      {decks && decks.length === 0 && !progress && (
-        <View style={{ gap: spacing.xl }}>
-          <View style={[styles.upNext, { backgroundColor: colors.goldSoft, gap: spacing.sm }]}>
-            <T variant="small" color={colors.notice} jp={false} style={styles.eyebrow}>
-              NO DECKS YET
-            </T>
-            <View style={styles.frog}>
-              <Mascot size={72} mood="happy" bounce />
-              <T variant="heading" style={{ flex: 1, fontSize: 20, lineHeight: 27 }}>
-                Make cards, or bring your Anki decks
+          {decks && decks.length > 0 && (
+            <Pressable
+              onPress={todo > 0 ? studyAll : undefined}
+              disabled={todo === 0}
+              accessibilityRole={todo > 0 ? 'button' : undefined}
+              accessibilityLabel={todo > 0 ? `Up next: ${todo} cards from ${tops.length} ${tops.length === 1 ? 'deck' : 'decks'}, ${fresh} new and ${due} due. Study them` : 'All caught up on cards for today'}
+              style={({ pressed }) => [styles.upNext, { backgroundColor: todo > 0 ? colors.goldSoft : colors.correctSoft, opacity: pressed ? 0.8 : 1 }]}
+            >
+              <T variant="small" color={todo > 0 ? colors.notice : colors.correctText} jp={false} style={styles.eyebrow}>
+                {todo > 0 ? 'UP NEXT' : 'ALL CAUGHT UP'}
               </T>
-            </View>
-            <T variant="body" color={colors.textMuted}>{`${STARTER_DECK}: the ${STARTER_WORDS.length} everyday words to learn first, each with its reading, meaning and an example sentence.`}</T>
-            <Button label={`Add ${STARTER_DECK}`} kind="success" onPress={addStarter} loading={addingStarter} style={{ marginTop: spacing.xs }} />
-            <Button label="Import an Anki deck" kind="secondary" onPress={importDeck} />
-            <Button label="Start a new deck" kind="ghost" onPress={() => router.push('/anki/new-deck')} />
-          </View>
-          <Section label="Importing from Anki">
-            {[
-              'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
-              'Save it where your phone can reach it, like iCloud Drive or AirDrop to Files.',
-              'Tap Import an Anki deck and pick the file.',
-            ].map((t, i) => (
-              <View key={i} style={styles.howRow}>
-                <View style={[styles.howNum, { backgroundColor: colors.accentSoft }]}>
-                  <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>
-                    {i + 1}
+              <T variant="title" style={{ fontSize: 30, lineHeight: 38 }}>
+                {todo > 0 ? `${todo} ${todo === 1 ? 'card' : 'cards'}` : 'Nothing due'}
+              </T>
+              <T variant="muted">
+                {todo > 0 ? `${tops.length} ${tops.length === 1 ? 'deck' : 'decks'} · ${fresh} new, ${due} due` : 'Open a deck to study ahead or add cards.'}
+              </T>
+            </Pressable>
+          )}
+
+          {empty && (
+            <View style={{ gap: spacing.xl }}>
+              <View style={[styles.upNext, { backgroundColor: colors.goldSoft, gap: spacing.sm }]}>
+                <T variant="small" color={colors.notice} jp={false} style={styles.eyebrow}>
+                  NO DECKS YET
+                </T>
+                <View style={styles.frog}>
+                  <Mascot size={72} mood="happy" bounce />
+                  <T variant="heading" style={{ flex: 1, fontSize: 20, lineHeight: 27 }}>
+                    Make cards, or bring your Anki decks
                   </T>
                 </View>
-                <T variant="body" color={colors.textMuted} style={{ flex: 1 }}>
-                  {t}
-                </T>
+                <T variant="body" color={colors.textMuted}>{`${STARTER_DECK}: the ${STARTER_WORDS.length} everyday words to learn first, each with its reading, meaning and an example sentence.`}</T>
+                <Button label={`Add ${STARTER_DECK}`} kind="success" onPress={addStarter} loading={addingStarter} style={{ marginTop: spacing.xs }} />
+                <Button label="Import an Anki deck" kind="secondary" onPress={importDeck} />
+                <Button label="Start a new deck" kind="ghost" onPress={() => router.push('/anki/new-deck')} />
               </View>
-            ))}
-          </Section>
+            </View>
+          )}
         </View>
-      )}
-
-      {decks && decks.length > 0 && (
-        <View>
-          <T variant="small" jp={false} style={[styles.eyebrow, { paddingBottom: spacing.xs }]}>
-            ALL DECKS
-          </T>
-          {ordered.map((d) => {
-            const top = d.depth === 0;
-            const left = d.newCount + d.learnCount + d.reviewCount;
-            return (
-              // The row and its options button are siblings, so neither button sits inside the other.
-              <View key={d.path} style={[styles.deckRow, top ? styles.topRow : styles.subRow, top && { borderTopColor: colors.border, borderTopWidth: 1 }]}>
-                <Pressable
-                  onPress={() => study(d)}
-                  onLongPress={() => options(d)}
-                  accessibilityRole="button"
-                  accessibilityLabel={`${d.path}: ${d.newCount} new, ${d.learnCount} learning, ${d.reviewCount} due`}
-                  accessibilityHint="Long-press for options"
-                  style={({ pressed }) => [styles.deckPress, { paddingLeft: (d.depth > 0 ? 18 : 0) + Math.max(0, d.depth - 1) * spacing.lg, opacity: pressed ? 0.6 : 1 }]}
-                >
-                  <View style={{ flex: 1, gap: 1 }}>
-                    <View style={styles.name}>
-                      {!top && <View style={[styles.dash, { backgroundColor: colors.textFaint }]} />}
-                      <T variant="body" color={left > 0 ? colors.text : colors.textMuted} numberOfLines={1} style={{ flex: 1, fontSize: top ? 18 : 16, lineHeight: top ? 24 : 22, fontWeight: top ? '700' : '500' }}>
-                        {d.name}
+        <View style={twoColumn ? styles.mainColumn : styles.stack}>
+          {empty && (
+            <View>
+              <Section label="Importing from Anki">
+                {[
+                  'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
+                  'Save it where your iPhone or iPad can reach it, like iCloud Drive or AirDrop to Files.',
+                  'Tap Import an Anki deck and pick the file.',
+                ].map((t, i) => (
+                  <View key={i} style={styles.howRow}>
+                    <View style={[styles.howNum, { backgroundColor: colors.accentSoft }]}>
+                      <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>
+                        {i + 1}
                       </T>
                     </View>
-                    {top && (
-                      <T variant="small" numberOfLines={1}>
-                        <T variant="small" color={d.newCount > 0 ? cc.new.head : undefined}>{`${d.newCount} new`}</T>
-                        {' · '}
-                        <T variant="small" color={d.learnCount > 0 ? cc.learn.head : undefined}>{`${d.learnCount} learning`}</T>
-                        {' · '}
-                        <T variant="small" color={d.reviewCount > 0 ? cc.review.head : undefined}>{`${d.reviewCount} due`}</T>
-                      </T>
+                    <T variant="body" color={colors.textMuted} style={{ flex: 1 }}>
+                      {t}
+                    </T>
+                  </View>
+                ))}
+              </Section>
+            </View>
+          )}
+          {decks && decks.length > 0 && (
+            <View>
+              <T variant="small" jp={false} style={[styles.eyebrow, { paddingBottom: spacing.xs }]}>
+                ALL DECKS
+              </T>
+              {ordered.map((d) => {
+                const top = d.depth === 0;
+                const left = d.newCount + d.learnCount + d.reviewCount;
+                return (
+                  // The row and its options button are siblings, so neither button sits inside the other.
+                  <View key={d.path} style={[styles.deckRow, top ? styles.topRow : styles.subRow, top && { borderTopColor: colors.border, borderTopWidth: 1 }]}>
+                    <Pressable
+                      onPress={() => study(d)}
+                      onLongPress={() => options(d)}
+                      accessibilityRole="button"
+                      accessibilityLabel={`${d.path}: ${d.newCount} new, ${d.learnCount} learning, ${d.reviewCount} due`}
+                      accessibilityHint="Long-press for options"
+                      style={({ pressed }) => [styles.deckPress, { paddingLeft: (d.depth > 0 ? 18 : 0) + Math.max(0, d.depth - 1) * spacing.lg, opacity: pressed ? 0.6 : 1 }]}
+                    >
+                      <View style={{ flex: 1, gap: 1 }}>
+                        <View style={styles.name}>
+                          {!top && <View style={[styles.dash, { backgroundColor: colors.textFaint }]} />}
+                          <T variant="body" color={left > 0 ? colors.text : colors.textMuted} numberOfLines={1} style={{ flex: 1, fontSize: top ? 18 : 16, lineHeight: top ? 24 : 22, fontWeight: top ? '700' : '500' }}>
+                            {d.name}
+                          </T>
+                        </View>
+                        {top && (
+                          <T variant="small" numberOfLines={1}>
+                            <T variant="small" color={d.newCount > 0 ? cc.new.head : undefined}>{`${d.newCount} new`}</T>
+                            {' · '}
+                            <T variant="small" color={d.learnCount > 0 ? cc.learn.head : undefined}>{`${d.learnCount} learning`}</T>
+                            {' · '}
+                            <T variant="small" color={d.reviewCount > 0 ? cc.review.head : undefined}>{`${d.reviewCount} due`}</T>
+                          </T>
+                        )}
+                      </View>
+                      <Count n={left} color={left > 0 ? colors.notice : colors.textFaint} small={!top} wide />
+                    </Pressable>
+                    {top ? (
+                      <Pressable onPress={() => openLimits(d)} accessibilityRole="button" accessibilityLabel={`Options for ${d.name}`} hitSlop={10} style={styles.gear}>
+                        <Icon name="more" size={20} color={colors.textFaint} filled />
+                      </Pressable>
+                    ) : (
+                      <View style={{ width: 32 }} />
                     )}
                   </View>
-                  <Count n={left} color={left > 0 ? colors.notice : colors.textFaint} small={!top} wide />
-                </Pressable>
-                {top ? (
-                  <Pressable onPress={() => openLimits(d)} accessibilityRole="button" accessibilityLabel={`Options for ${d.name}`} hitSlop={10} style={styles.gear}>
-                    <Icon name="more" size={20} color={colors.textFaint} filled />
-                  </Pressable>
-                ) : (
-                  <View style={{ width: 32 }} />
-                )}
-              </View>
-            );
-          })}
-          <Pressable
-            onPress={addMenu}
-            accessibilityRole="button"
-            style={({ pressed }) => [styles.deckRow, styles.topRow, { borderTopColor: colors.border, borderTopWidth: 1, opacity: pressed ? 0.6 : 1 }]}
-          >
-            <T variant="body" color={colors.accentInk} style={{ flex: 1, fontWeight: '700' }}>
-              Add a deck or import
-            </T>
-            <View style={[styles.plus, { backgroundColor: colors.accentSoft }]}>
-              <Icon name="plus" size={18} color={colors.accentInk} strokeWidth={2.6} />
+                );
+              })}
+              <Pressable
+                onPress={addMenu}
+                accessibilityRole="button"
+                style={({ pressed }) => [styles.deckRow, styles.topRow, { borderTopColor: colors.border, borderTopWidth: 1, opacity: pressed ? 0.6 : 1 }]}
+              >
+                <T variant="body" color={colors.accentInk} style={{ flex: 1, fontWeight: '700' }}>
+                  Add a deck or import
+                </T>
+                <View style={[styles.plus, { backgroundColor: colors.accentSoft }]}>
+                  <Icon name="plus" size={18} color={colors.accentInk} strokeWidth={2.6} />
+                </View>
+              </Pressable>
             </View>
-          </Pressable>
+          )}
         </View>
-      )}
+      </View>
     </ScrollView>
   );
 }
@@ -333,5 +346,9 @@ const styles = StyleSheet.create({
   name: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   dash: { width: 8, height: 2, borderRadius: 1, opacity: 0.6 },
   gear: { width: 32, height: 32, alignItems: 'flex-end', justifyContent: 'center' },
+  stack: { gap: 22 },
+  columns: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
+  sideColumn: { width: 380, gap: 22 },
+  mainColumn: { flex: 1, gap: 22 },
   count: { width: 44, textAlign: 'right', fontSize: 16, lineHeight: 22, fontWeight: '700', fontVariant: ['tabular-nums'] },
 });

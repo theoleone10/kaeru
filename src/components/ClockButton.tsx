@@ -1,6 +1,6 @@
 import * as Haptics from 'expo-haptics';
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useApp, useNow } from '../state/AppProvider';
@@ -24,16 +24,25 @@ export function ClockButton({ flat = false }: { flat?: boolean }) {
   const { running, activityById } = useTime();
   const now = useNow(running ? 1000 : 60_000);
   const [open, setOpen] = useState(false);
+  // Where the button is, so the popover opens right under it on a phone or a wide iPad window.
+  const [anchor, setAnchor] = useState<{ bottom: number; right: number } | null>(null);
+  const button = useRef<View>(null);
+  const { width } = useWindowDimensions();
   const activity = running ? activityById.get(running.activity_id) : undefined;
   const color = activity?.color ?? colors.blue;
 
   const toggle = () => {
     Haptics.selectionAsync().catch(() => undefined);
-    setOpen(true);
+    const view = button.current;
+    if (!view) return setOpen(true);
+    view.measureInWindow((x, y, w, h) => {
+      if (Number.isFinite(x) && w > 0) setAnchor({ bottom: y + h, right: width - (x + w) });
+      setOpen(true);
+    });
   };
 
   return (
-    <>
+    <View ref={button} collapsable={false}>
       {running ? (
         <Pressable
           onPress={toggle}
@@ -61,13 +70,13 @@ export function ClockButton({ flat = false }: { flat?: boolean }) {
           <Icon name="timer" size={20} color={colors.text} />
         </Pressable>
       )}
-      <ClockPopover open={open} onClose={() => setOpen(false)} />
-    </>
+      <ClockPopover open={open} anchor={anchor} onClose={() => setOpen(false)} />
+    </View>
   );
 }
 
 /** What the clock opens: today's time against the goal, a row per activity to start, switch or stop, and the way to Study time. */
-function ClockPopover({ open, onClose }: { open: boolean; onClose: () => void }) {
+function ClockPopover({ open, anchor, onClose }: { open: boolean; anchor: { bottom: number; right: number } | null; onClose: () => void }) {
   const { colors, isDark, settings } = useApp();
   const { activities, entries, running, start, stop } = useTime();
   const now = useNow(running ? 1000 : 30_000);
@@ -90,8 +99,8 @@ function ClockPopover({ open, onClose }: { open: boolean; onClose: () => void })
         style={[
           styles.popover,
           {
-            top: insets.top + 60,
-            right: Math.max(spacing.lg, (width - 640) / 2),
+            top: anchor ? anchor.bottom + spacing.sm : insets.top + 60,
+            right: anchor ? Math.max(spacing.sm, anchor.right) : Math.max(spacing.lg, (width - 640) / 2),
             width: Math.min(320, width - 2 * spacing.lg),
             backgroundColor: colors.surface,
             borderColor: isDark ? colors.border : 'transparent',

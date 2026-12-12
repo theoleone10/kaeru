@@ -25,7 +25,7 @@ import { useDayMilestones } from '@/sound/useMilestoneSounds';
 import { useApp } from '@/state/AppProvider';
 import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing } from '@/theme/colors';
-import { READABLE_WIDTH, sidePadding } from '@/theme/layout';
+import { isTwoColumn, READABLE_WIDTH, sidePadding, WIDE_WIDTH } from '@/theme/layout';
 
 type LineId = JlptLevel | 'kana';
 const SHADOW = '0px 1px 6px rgba(27,31,51,0.10)';
@@ -39,7 +39,9 @@ export default function Line() {
   const { colors, lines, cards, settings, isDark } = useApp();
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
-  const side = sidePadding(width, READABLE_WIDTH);
+  // On a wide iPad window the next stop sits in a column on the left and the line scrolls on the right.
+  const twoColumn = isTwoColumn(width);
+  const side = sidePadding(width, twoColumn ? WIDE_WIDTH : READABLE_WIDTH);
   const go = useGo();
   const { today, nextStop, kanaNext } = go;
   const { plan, streak } = today;
@@ -174,17 +176,29 @@ export default function Line() {
     </View>
   );
 
+  const lineBody = (padBottom: number, padSide: number) =>
+    lineId === 'kana' ? (
+      <KanaLine side={padSide} padBottom={padBottom} />
+    ) : (
+      <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={padSide} padTop={spacing.sm} padBottom={padBottom} />
+    );
+
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
       {topBar}
       {searching ? (
         <LineSearchResults query={query} padBottom={space + spacing.lg} />
-      ) : lineId === 'kana' ? (
-        <KanaLine side={side} padBottom={cardH + cardBottom + spacing.lg} />
+      ) : twoColumn ? (
+        <View style={[styles.columns, { paddingHorizontal: side }]}>
+          <View style={styles.sideColumn}>
+            <NextStopCard go={go} />
+          </View>
+          <View style={{ flex: 1, alignSelf: 'stretch' }}>{lineBody(space + spacing.lg, 0)}</View>
+        </View>
       ) : (
-        <LineMap level={lineId} dueIds={dueIds} sentenceDone={sentenceDone} side={side} padTop={spacing.sm} padBottom={cardH + cardBottom + spacing.lg} />
+        lineBody(cardH + cardBottom + spacing.lg, side)
       )}
-      {!searching && (
+      {!searching && !twoColumn && (
         <View style={[styles.cardWrap, { bottom: cardBottom, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setCardH(e.nativeEvent.layout.height)}>
           <NextStopCard go={go} />
         </View>
@@ -346,6 +360,8 @@ const styles = StyleSheet.create({
   streak: { flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 40, paddingHorizontal: 12, borderRadius: 20 },
   search: { minHeight: 46, borderRadius: radius.md, borderWidth: 2, paddingHorizontal: spacing.lg, fontSize: 17 },
   cardWrap: { position: 'absolute', left: 0, right: 0 },
+  columns: { flex: 1, flexDirection: 'row', alignItems: 'flex-start', gap: spacing.xxl },
+  sideColumn: { width: 380, paddingTop: spacing.sm },
   card: { borderRadius: radius.lg, borderWidth: 1, padding: spacing.lg, gap: 2, alignSelf: 'center', width: '100%', maxWidth: READABLE_WIDTH },
   extra: { alignSelf: 'flex-start', minHeight: 40, paddingHorizontal: 14, borderRadius: 20, justifyContent: 'center', marginTop: spacing.sm },
   kanaRow: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 60 },
