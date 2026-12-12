@@ -95,11 +95,11 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
         style={({ pressed }) => [styles.go, { backgroundColor: tone.face, borderColor: colors.background, transform: [{ scale: pressed ? 0.95 : 1 }] }]}
       >
         {/* Two lines when the words need them ("New / lesson"), so they stay full size; shrinks only past that. */}
-        <T variant="small" color="#FFFFFF" jp={false} maxScale={1.15} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7} style={[action.detail ? styles.goVerb : styles.goAlone, styles.goText]}>
+        <T variant="small" color={tone.text} jp={false} maxScale={1.15} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7} style={[action.detail ? styles.goVerb : styles.goAlone, styles.goText]}>
           {action.verb}
         </T>
         {action.detail ? (
-          <T variant="body" color="#FFFFFF" maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} style={[styles.goDetail, styles.goText]}>
+          <T variant="body" color={tone.text} maxScale={1.15} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7} style={[styles.goDetail, styles.goText]}>
             {action.detail}
           </T>
         ) : null}

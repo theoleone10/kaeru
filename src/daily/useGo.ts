@@ -12,29 +12,30 @@ import type { Palette } from '../theme/colors';
 import { cardsGo, EXTRA_CARDS, lineGo, nextCard, type GoAction, type GoKind, type GoState, type NextCard } from './goAction';
 import { useToday, type Today } from './useToday';
 
-/** Each kind of Go has its colour: indigo to learn, green to review, amber for cards, blue for the timer. */
-export function goColor(colors: Palette, kind: GoKind): { face: string; soft: string; ink: string } {
+/**
+ * Each kind of Go has its colour: indigo to learn, amber to review, rose for cards, blue for the timer.
+ * `text` is what reads on `face`: white, except dark brown on amber.
+ */
+export function goColor(colors: Palette, kind: GoKind): { face: string; soft: string; ink: string; text: string } {
   switch (kind) {
     case 'kana':
     case 'learn':
     case 'more':
-      return { face: colors.accent, soft: colors.accentSoft, ink: colors.accentInk };
+      return { face: colors.accent, soft: colors.accentSoft, ink: colors.accentInk, text: colors.accentText };
     case 'review':
-      return { face: colors.correct, soft: colors.correctSoft, ink: colors.correctText };
+      return { face: colors.review, soft: colors.reviewSoft, ink: colors.reviewInk, text: colors.reviewText };
     case 'cards':
     case 'extraCards':
     case 'addDeck':
-      return { face: CARDS_AMBER, soft: colors.goldSoft, ink: colors.notice };
+      return { face: colors.cards, soft: colors.cardsSoft, ink: colors.cardsInk, text: '#FFFFFF' };
     case 'time':
-      return { face: colors.blue, soft: colors.blueSoft, ink: colors.blueText };
+      return { face: colors.blue, soft: colors.blueSoft, ink: colors.blueText, text: '#FFFFFF' };
   }
 }
 
 /** Event handlers read the time through this (keeps Date.now() out of render for the compiler lint). */
 const clock = () => Date.now();
 
-/** Cards' amber: darker than the gold used for mastered stars, so white text reads on it. */
-export const CARDS_AMBER = '#A86E0F';
 
 export interface Go {
   today: Today;

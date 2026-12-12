@@ -247,8 +247,8 @@ function NextStopCard({ go }: { go: Go }) {
     case 'reviews':
       eyebrow = card.learned ? `${card.learned} LEARNED · NEXT, REVIEWS` : 'NEXT, REVIEWS';
       eyebrowColor = review.ink;
-      title = `${card.count} ${card.count === 1 ? 'review' : 'reviews'}`;
-      detail = 'Stops you learned before, due again today';
+      title = `${card.count} ${card.count === 1 ? 'stop' : 'stops'} to relight`;
+      detail = 'The amber rings on the line are due again. Each review lights one back up.';
       break;
     case 'grammarDone':
       eyebrow = 'GRAMMAR DONE FOR TODAY';
@@ -259,7 +259,7 @@ function NextStopCard({ go }: { go: Go }) {
       break;
     case 'allDone':
       eyebrow = 'ALL DONE FOR TODAY';
-      eyebrowColor = review.ink;
+      eyebrowColor = colors.correctText;
       title = nextStop ? `Next stop: ${nextStop.title}` : 'Every stop learned';
       detail = nextStop ? 'It comes tomorrow, or learn it now with Go' : 'Reviews keep it all fresh';
       break;

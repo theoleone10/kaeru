@@ -13,7 +13,7 @@ export interface MetroStop {
   id: string;
   label: string;
   status: StopStatus;
-  /** Learned and due for review today: an amber dot. */
+  /** Learned and due for review today: an amber ring that goes back to a lit station once reviewed. */
   due?: boolean;
   /** A sentence written for it (sentence practice). */
   pencil?: boolean;
@@ -22,8 +22,6 @@ export interface MetroStop {
   onLongPress?: () => void;
 }
 
-/** The amber of a stop that's due for review (the same amber as Go when it's Cards). */
-export const DUE_AMBER = '#F2B33D';
 const TRACK = 9;
 /** How round the track's corners are. */
 const CURVE = 22;
@@ -128,12 +126,16 @@ function StopDot({ p, stop, line, aheadDot }: { p: PlacedStop; stop: MetroStop; 
     );
   }
   if (stop.status === 'ahead') return <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.surface} stroke={aheadDot} strokeWidth={3.5} />;
-  return (
-    <>
-      <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.surface} stroke={stop.status === 'mastered' ? colors.gold : colors.text} strokeWidth={3.5} />
-      {stop.due && <Circle cx={p.x + 9} cy={p.y - 9} r={4} fill={DUE_AMBER} stroke={colors.background} strokeWidth={1.5} />}
-    </>
-  );
+  // A stop due for review is a hollow amber ring with a soft halo; reviewing it lights it again.
+  if (stop.due) {
+    return (
+      <>
+        <Circle cx={p.x} cy={p.y} r={DOT + 6} fill={colors.review} opacity={0.24} />
+        <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.surface} stroke={colors.review} strokeWidth={3.5} />
+      </>
+    );
+  }
+  return <Circle cx={p.x} cy={p.y} r={DOT} fill={colors.surface} stroke={stop.status === 'mastered' ? colors.gold : colors.text} strokeWidth={3.5} />;
 }
 
 /** The stop's name beside it (on the sides) or under it (across), and the tap target over both. */

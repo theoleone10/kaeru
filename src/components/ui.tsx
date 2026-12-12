@@ -10,7 +10,7 @@ import { holdableSpans, type WordPressOptions } from './WordPress';
 
 type Variant = 'title' | 'heading' | 'body' | 'muted' | 'small' | 'jp';
 
-// One family, three weights: 500 for reading, 700 for labels and list titles, 800 for headings and numbers.
+// Three weights in each family: 500 for reading, 700 for labels and list titles, 800 for headings and numbers.
 const TEXT: Record<Variant, TextStyle> = {
   title: { fontSize: 32, lineHeight: 40, fontWeight: '800' },
   heading: { fontSize: 19, lineHeight: 26, fontWeight: '800' },
@@ -30,7 +30,7 @@ function containsCjk(node: ReactNode): boolean {
 
 /**
  * Map a weight to the loaded font file (native custom fonts need one family per weight).
- * M PLUS Rounded 1c covers Japanese and Latin alike.
+ * Japanese text gets Zen Kaku Gothic New, everything else Inter.
  */
 export function fontStyle(style: StyleProp<TextStyle>, jp: boolean): TextStyle {
   const flat = StyleSheet.flatten(style) ?? {};
@@ -127,7 +127,7 @@ export function Rule({ style }: { style?: StyleProp<ViewStyle> }) {
  * A rounded-square icon tile: a coloured face with a white icon (with `lip`, a darker edge under it),
  * or a soft tint with a coloured icon. Used for the parts of the day, settings rows and features.
  */
-export function IconTile({ icon, color, soft, lip, size = 42, filled = true, done }: { icon: IconName; color: string; soft?: string; lip?: string; size?: number; filled?: boolean; done?: boolean }) {
+export function IconTile({ icon, color, soft, lip, fg = '#FFFFFF', size = 42, filled = true, done }: { icon: IconName; color: string; soft?: string; lip?: string; /** The icon's colour on a filled tile. */ fg?: string; size?: number; filled?: boolean; done?: boolean }) {
   const onSoft = !!soft && !done;
   return (
     <View
@@ -141,7 +141,7 @@ export function IconTile({ icon, color, soft, lip, size = 42, filled = true, don
         ...(lip && !onSoft ? { borderBottomWidth: 3, borderBottomColor: lip } : null),
       }}
     >
-      <Icon name={done ? 'check' : icon} size={size * 0.54} color={onSoft ? color : '#FFFFFF'} filled={filled || done} cutout={onSoft ? soft : color} strokeWidth={done ? 2.6 : 2} />
+      <Icon name={done ? 'check' : icon} size={size * 0.54} color={onSoft ? color : done ? '#FFFFFF' : fg} filled={filled || done} cutout={onSoft ? soft : color} strokeWidth={done ? 2.6 : 2} />
     </View>
   );
 }

@@ -11,16 +11,16 @@ import { Icon, type IconName } from './Icon';
 import { Button, IconTile, T } from './ui';
 
 /** Each part of the day has its own icon and colour, used everywhere it appears. */
-export function stepMeta(colors: Palette, id: StepId): { icon: IconName; color: string; soft: string; lip: string; ink: string } {
+export function stepMeta(colors: Palette, id: StepId): { icon: IconName; color: string; soft: string; lip: string; ink: string; text: string } {
   switch (id) {
     case 'learn':
-      return { icon: 'learn', color: colors.accent, soft: colors.accentSoft, lip: colors.accentShadow, ink: colors.accentInk };
+      return { icon: 'learn', color: colors.accent, soft: colors.accentSoft, lip: colors.accentShadow, ink: colors.accentInk, text: colors.accentText };
     case 'review':
-      return { icon: 'review', color: colors.correct, soft: colors.correctSoft, lip: colors.correctShadow, ink: colors.correctText };
+      return { icon: 'review', color: colors.review, soft: colors.reviewSoft, lip: colors.reviewShadow, ink: colors.reviewInk, text: colors.reviewText };
     case 'cards':
-      return { icon: 'cards', color: colors.blue, soft: colors.blueSoft, lip: colors.blueShadow, ink: colors.blueText };
+      return { icon: 'cards', color: colors.cards, soft: colors.cardsSoft, lip: colors.cardsShadow, ink: colors.cardsInk, text: '#FFFFFF' };
     case 'time':
-      return { icon: 'timer', color: colors.gold, soft: colors.goldSoft, lip: colors.goldShadow, ink: colors.notice };
+      return { icon: 'timer', color: colors.blue, soft: colors.blueSoft, lip: colors.blueShadow, ink: colors.blueText, text: '#FFFFFF' };
   }
 }
 
@@ -32,7 +32,7 @@ export function StepBadge({ step, size = 42, next = false }: { step: Step; size?
   const { colors } = useApp();
   const m = stepMeta(colors, step.id);
   if (step.done) return <IconTile icon={m.icon} color={colors.correct} size={size} done />;
-  if (next) return <IconTile icon={m.icon} color={m.color} lip={m.lip} size={size} />;
+  if (next) return <IconTile icon={m.icon} color={m.color} lip={m.lip} fg={m.text} size={size} />;
   return <IconTile icon={m.icon} color={m.ink} soft={m.soft} size={size} filled={false} />;
 }
 
@@ -50,7 +50,7 @@ export function StepSegments({ steps }: { steps: Step[] }) {
 
 /** One row of the day's checklist: tile, title and detail; done rows fade, the next one gets a pill. */
 export function StepRow({ step, isNext, onPress }: { step: Step; isNext: boolean; onPress: () => void }) {
-  const { colors, isDark } = useApp();
+  const { colors } = useApp();
   const m = stepMeta(colors, step.id);
   return (
     <Pressable
@@ -72,7 +72,7 @@ export function StepRow({ step, isNext, onPress }: { step: Step; isNext: boolean
       </View>
       {isNext ? (
         <View style={[styles.nextPill, { backgroundColor: m.color }]}>
-          <T variant="small" color={step.id === 'time' || (isDark && step.id !== 'learn') ? '#10131F' : '#FFFFFF'} style={{ fontSize: 12, lineHeight: 16, fontWeight: '800' }}>
+          <T variant="small" color={m.text} style={{ fontSize: 12, lineHeight: 16, fontWeight: '800' }}>
             Next
           </T>
         </View>
