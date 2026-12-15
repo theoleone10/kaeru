@@ -1,8 +1,11 @@
-/** Spacing for the end-of-session screen: roomy when there's space, tighter on short screens. */
+/** Spacing for the end-of-session screen: airy by default, tighter only when the hero can't give way. */
+export const AIRY = { padding: 28, gap: 40, heroGap: 28 } as const;
 export const ROOMY = { padding: 24, gap: 26, heroGap: 14 } as const;
 export const TIGHT = { padding: 12, gap: 14, heroGap: 8 } as const;
 /** Below this the hero is too small to read as a picture, so it's left out instead. */
 export const MIN_HERO_SCALE = 0.35;
+/** With airy spacing the hero may shrink to this before it's left out to keep the space. */
+export const AIRY_MIN_HERO_SCALE = 0.5;
 
 export interface CelebrationSizes {
   /** Height of the screen area the celebration has. */
@@ -34,19 +37,22 @@ function rest(s: CelebrationSizes, space: { padding: number; gap: number }): num
 }
 
 /**
- * Lay the end-of-session screen out so it always fits without scrolling: first the roomy
- * spacing, then tighter spacing, then a smaller hero, and on the shortest screens no hero.
+ * Lay the end-of-session screen out so it always fits without scrolling. The airy spacing
+ * comes first: the hero shrinks, and is left out, before the spacing tightens. Only after
+ * that does the spacing get roomy, then tight, each again shrinking and then leaving out the hero.
  */
 export function fitCelebration(s: CelebrationSizes): CelebrationFit {
-  if (s.hero <= 0) {
-    for (const space of [ROOMY, TIGHT]) {
-      if (rest(s, space) <= s.available) return { ...space, heroScale: 1, overflow: false };
+  const tiers = [
+    { space: AIRY, minScale: AIRY_MIN_HERO_SCALE },
+    { space: ROOMY, minScale: MIN_HERO_SCALE },
+    { space: TIGHT, minScale: MIN_HERO_SCALE },
+  ];
+  for (const { space, minScale } of tiers) {
+    if (s.hero > 0) {
+      const scale = Math.min(1, (s.available - rest(s, space) - space.heroGap) / s.hero);
+      if (scale >= minScale) return { ...space, heroScale: scale, overflow: false };
     }
-    return { ...TIGHT, heroScale: 1, overflow: true };
+    if (rest(s, space) <= s.available) return { ...space, heroScale: s.hero > 0 ? 0 : 1, overflow: false };
   }
-  if (rest(s, ROOMY) + ROOMY.heroGap + s.hero <= s.available) return { ...ROOMY, heroScale: 1, overflow: false };
-  const room = s.available - rest(s, TIGHT) - TIGHT.heroGap;
-  const scale = Math.min(1, room / s.hero);
-  if (scale >= MIN_HERO_SCALE) return { ...TIGHT, heroScale: scale, overflow: false };
-  return { ...TIGHT, heroScale: 0, overflow: rest(s, TIGHT) > s.available };
+  return { ...TIGHT, heroScale: s.hero > 0 ? 0 : 1, overflow: true };
 }

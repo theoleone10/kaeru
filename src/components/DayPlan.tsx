@@ -118,7 +118,7 @@ export function NextUp({ from, simple = false }: { from: StepId; /** Just the bu
     // Only a next step from today's list; a weekly goal or nothing left goes straight back.
     const nextToday = next && !next.weekly ? next : null;
     return (
-      <View style={{ gap: spacing.md }}>
+      <View style={{ gap: spacing.lg }}>
         <DayDoneCelebration loaded={loaded} allDone={plan.allDone} streak={streak.days} />
         {nextToday && (
           <Button

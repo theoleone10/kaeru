@@ -4,7 +4,7 @@ import { playSound, type SoundName } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { spacing } from '../theme/colors';
 import { READABLE_WIDTH, useSidePadding } from '../theme/layout';
-import { fitCelebration, ROOMY, type CelebrationSizes } from './celebrationFit';
+import { AIRY, fitCelebration, type CelebrationSizes } from './celebrationFit';
 import { Confetti } from './Confetti';
 import { Mascot, type Mood } from './Mascot';
 import { T } from './ui';
@@ -20,8 +20,8 @@ type Part = keyof CelebrationSizes;
 /**
  * End-of-session screen: Kaeru the frog, a headline, big numbers side by side, then actions.
  *
- * It always fits the screen without scrolling (`fitCelebration`): on short screens the spacing
- * tightens and the hero shrinks, or is left out. Only when even that can't fit (very large
+ * It always fits the screen without scrolling (`fitCelebration`): on short screens the hero shrinks,
+ * or is left out, before the spacing tightens. Only when even that can't fit (very large
  * text) does the page scroll, as a last resort.
  */
 export function Celebration({
@@ -64,7 +64,7 @@ export function Celebration({
     sizes.available !== undefined && sizes.hero !== undefined && sizes.text !== undefined && (!hasStats || sizes.stats !== undefined) && (!hasActions || sizes.actions !== undefined);
   const fit = measured
     ? fitCelebration({ available: sizes.available!, hero: sizes.hero!, text: sizes.text!, stats: hasStats ? sizes.stats! : 0, actions: hasActions ? sizes.actions! : 0 })
-    : { ...ROOMY, heroScale: 1, overflow: false };
+    : { ...AIRY, heroScale: 1, overflow: false };
   const heroHeight = measured ? sizes.hero! * fit.heroScale : undefined;
 
   return (
@@ -87,7 +87,7 @@ export function Celebration({
               {hero ?? <Mascot size={124} mood={mood} bounce />}
             </View>
           </View>
-          <View onLayout={measure('text')} style={{ alignSelf: 'stretch', alignItems: 'center', gap: ROOMY.heroGap }}>
+          <View onLayout={measure('text')} style={{ alignSelf: 'stretch', alignItems: 'center', gap: spacing.lg }}>
             <T variant="title" style={{ textAlign: 'center' }}>
               {title}
             </T>
@@ -111,7 +111,7 @@ export function Celebration({
           </View>
         )}
         {hasActions && (
-          <View onLayout={measure('actions')} style={{ gap: spacing.md }}>
+          <View onLayout={measure('actions')} style={{ gap: spacing.xl }}>
             {children}
           </View>
         )}
