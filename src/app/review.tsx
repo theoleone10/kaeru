@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Celebration } from '@/components/Celebration';
 import { NextUp } from '@/components/DayPlan';
 import { ReviewSession } from '@/components/ReviewSession';
-import { ShareMilestone } from '@/components/ShareMilestone';
+import { MilestonePopup } from '@/components/ShareMilestone';
 import { useToday } from '@/daily/useToday';
 import { shareMomentFor } from '@/share/milestones';
 import { useApp } from '@/state/AppProvider';
@@ -24,7 +24,7 @@ function formatNext(ts: number | null, held: number): string {
 export default function Review() {
   const insets = useSafeAreaInsets();
   const { colors } = useApp();
-  const { streak, loaded } = useToday();
+  const { streak, loaded, plan } = useToday();
   // `?id=` reviews one stop on its own (from its stop page).
   const { id } = useLocalSearchParams<{ id?: string }>();
   const [onlyIds] = useState(() => (id ? [id] : undefined));
@@ -54,7 +54,7 @@ export default function Review() {
               ]}
             >
               <NextUp from="review" />
-              <ShareMilestone moment={share} />
+              <MilestonePopup moment={share} dayDone={plan.allDone} loaded={loaded} />
             </Celebration>
           ) : (
             <Celebration title="All caught up" subtitle={formatNext(nextDue, held)} mood="sleep">

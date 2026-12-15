@@ -9,7 +9,7 @@ import { Icon } from '@/components/Icon';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { ReminderPrompt } from '@/components/ReminderPrompt';
 import { ReviewSession } from '@/components/ReviewSession';
-import { ShareMilestone } from '@/components/ShareMilestone';
+import { MilestonePopup } from '@/components/ShareMilestone';
 import { LineStamp, Stamp } from '@/components/Stamp';
 import { StreakExtended } from '@/components/StreakExtended';
 import { Button, ProgressBar, T } from '@/components/ui';
@@ -40,7 +40,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
   const insets = useSafeAreaInsets();
   const { colors, settings, refresh, cards, cardsById, lines } = useApp();
   const model = useModelState();
-  const { streak } = useToday();
+  const { streak, plan, loaded } = useToday();
 
   const [index, setIndex] = useState(0);
   const [step, setStep] = useState<'learn' | 'quiz'>('learn');
@@ -132,8 +132,8 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
                 title={lineDone ? `End of the ${lineDone} line` : 'Lesson complete!'}
                 subtitle={
                   shaky.length === 0
-                    ? `${batch.map((p) => p.title).join(' and ')} ${batch.length === 1 ? 'is' : 'are'} in your reviews now. First review in a couple of days.`
-                    : `Added to your reviews. ${shaky.map((p) => p.title).join(' and ')} ${shaky.length === 1 ? 'needs another look, so it comes' : 'need another look, so they come'} back in tomorrow’s reviews.`
+                    ? `${batch.map((p) => p.title).join(' and ')} ${batch.length === 1 ? 'is' : 'are'} in your reviews now.`
+                    : `In your reviews now. ${shaky.map((p) => p.title).join(' and ')} ${shaky.length === 1 ? 'comes' : 'come'} back tomorrow.`
                 }
                 confetti={shaky.length === 0}
                 sound="lesson"
@@ -144,10 +144,9 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
                 ]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
-                <NextUp from="learn" />
-                {stamped.length > 0 && <Button label="Open stamp book" kind="ghost" onPress={() => router.push(lineDone ? { pathname: '/stamps', params: { level: lineDone } } : '/stamps')} sound={false} />}
-                <ShareMilestone moment={share} />
+                <NextUp from="learn" simple />
                 <ReminderPrompt />
+                <MilestonePopup moment={share} dayDone={plan.allDone} loaded={loaded} />
               </Celebration>
             );
           }}
