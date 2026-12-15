@@ -132,20 +132,16 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
                 title={lineDone ? `End of the ${lineDone} line` : 'Lesson complete!'}
                 subtitle={
                   shaky.length === 0
-                    ? `${batch.map((p) => p.title).join(' and ')} ${batch.length === 1 ? 'is' : 'are'} in your reviews now. First review in a couple of days.`
-                    : `Added to your reviews. ${shaky.map((p) => p.title).join(' and ')} ${shaky.length === 1 ? 'needs another look, so it comes' : 'need another look, so they come'} back in tomorrow’s reviews.`
+                    ? `${batch.map((p) => p.title).join(' and ')} ${batch.length === 1 ? 'is' : 'are'} in your reviews now.`
+                    : `In your reviews now. ${shaky.map((p) => p.title).join(' and ')} ${shaky.length === 1 ? 'comes' : 'come'} back tomorrow.`
                 }
                 confetti={shaky.length === 0}
                 sound="lesson"
-                stats={[
-                  { label: 'Learned', value: String(batch.length), tone: 'accent' },
-                  { label: 'Quiz', value: summary.reviewed ? `${summary.correct}/${summary.reviewed}` : '—', tone: 'green' },
-                  ...(sentenceTotal > 0 ? [{ label: 'Sentences', value: `${summary.sentencesCorrect}/${sentenceTotal}`, tone: 'accent' as const }] : []),
-                ]}
+                // Just the quiz score: sentence items count toward it too.
+                stats={[{ label: 'Quiz', value: `${summary.correct + summary.sentencesCorrect}/${summary.reviewed + sentenceTotal}`, tone: 'green' }]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
-                <NextUp from="learn" />
-                {stamped.length > 0 && <Button label="Open stamp book" kind="ghost" onPress={() => router.push(lineDone ? { pathname: '/stamps', params: { level: lineDone } } : '/stamps')} sound={false} />}
+                <NextUp from="learn" simple />
                 <ReminderPrompt />
                 <MilestonePopup moment={share} dayDone={plan.allDone} loaded={loaded} />
               </Celebration>
