@@ -137,8 +137,11 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
                 }
                 confetti={shaky.length === 0}
                 sound="lesson"
-                // Just the quiz score: sentence items count toward it too.
-                stats={[{ label: 'Quiz', value: `${summary.correct + summary.sentencesCorrect}/${summary.reviewed + sentenceTotal}`, tone: 'green' }]}
+                stats={[
+                  { label: 'Learned', value: String(batch.length), tone: 'accent' },
+                  { label: 'Quiz', value: summary.reviewed ? `${summary.correct}/${summary.reviewed}` : '—', tone: 'green' },
+                  ...(sentenceTotal > 0 ? [{ label: 'Sentences', value: `${summary.sentencesCorrect}/${sentenceTotal}`, tone: 'accent' as const }] : []),
+                ]}
               >
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
                 <NextUp from="learn" simple />
