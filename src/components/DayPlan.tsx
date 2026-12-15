@@ -98,7 +98,7 @@ export function StepList({ steps, next, onOpen }: { steps: Step[]; next: Step | 
  * End-of-session actions: carry on with the next part of today's plan (anything but
  * the part just finished), or head back to Today.
  */
-export function NextUp({ from }: { from: StepId }) {
+export function NextUp({ from, simple = false }: { from: StepId; /** Just the buttons: no step dots or "more things today" line (the lesson-done screen). */ simple?: boolean }) {
   const { colors } = useApp();
   const { plan, goTo, loaded, streak, cardsDue, grammarDue } = useToday();
   useDayMilestones({ loaded, allDone: plan.allDone, streak: streak.days, goalMetToday: streak.goalMetToday });
@@ -114,6 +114,23 @@ export function NextUp({ from }: { from: StepId }) {
   const cardsLabel = `Study ${cardsDue} ${cardsDue === 1 ? 'card' : 'cards'}`;
   const label =
     next?.id === 'review' && grammarDue > 0 ? `Review ${grammarDue} now` : next?.id === 'cards' && cardsDue > 0 ? (moreCards ? `${cardsLabel} left` : cardsLabel) : `Next: ${next?.title}`;
+  if (simple) {
+    // Only a next step from today's list; a weekly goal or nothing left goes straight back.
+    const nextToday = next && !next.weekly ? next : null;
+    return (
+      <View style={{ gap: spacing.lg }}>
+        <DayDoneCelebration loaded={loaded} allDone={plan.allDone} streak={streak.days} />
+        {nextToday && (
+          <Button
+            label={label}
+            icon={<Icon name={stepMeta(colors, nextToday.id).icon} size={20} color="#FFFFFF" filled cutout={colors.accent} />}
+            onPress={() => goTo(nextToday.id, 'replace')}
+          />
+        )}
+        <Button label={back.label} kind={nextToday ? 'ghost' : 'primary'} onPress={() => router.dismissTo(back.href)} />
+      </View>
+    );
+  }
   return (
     <View style={{ gap: spacing.md }}>
       <DayDoneCelebration loaded={loaded} allDone={plan.allDone} streak={streak.days} />
