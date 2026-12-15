@@ -10,7 +10,7 @@ import { spacing } from '../theme/colors';
 import { Flame } from './Flame';
 import { Confetti } from './Confetti';
 import { Mascot } from './Mascot';
-import { useGoalPopupOpen } from './popupGate';
+import { otherPopupOpen, setPopupOpen, useOtherPopupOpen } from './popupGate';
 import { ShareMilestone } from './ShareMilestone';
 import { Button, T } from './ui';
 
@@ -28,12 +28,12 @@ let claiming = false;
 /**
  * A playful "Congratulations!" the first time every part of today's plan is ticked off.
  * Once a day (meta.day_done_shown holds the day it last showed), only on the focused screen,
- * and after any time-goal popup is closed.
+ * and after any other popup (a time goal, a streak milestone) is closed.
  */
 export function DayDoneCelebration({ loaded, allDone, streak }: { loaded: boolean; allDone: boolean; streak: number }) {
   const db = useSQLiteContext();
   const { colors } = useApp();
-  const goalPopupOpen = useGoalPopupOpen();
+  const otherOpen = useOtherPopupOpen('dayDone');
   const [focused, setFocused] = useState(false);
   const [cheer, setCheer] = useState<number | null>(null);
   useFocusEffect(
@@ -44,12 +44,13 @@ export function DayDoneCelebration({ loaded, allDone, streak }: { loaded: boolea
   );
 
   useEffect(() => {
-    if (!loaded || !allDone || !focused || goalPopupOpen || claiming) return;
+    if (!loaded || !allDone || !focused || otherOpen || claiming) return;
     claiming = true;
     (async () => {
       const today = dayKey(Date.now());
       const meta = await getKv(db, 'meta');
-      if (meta.day_done_shown === today) return;
+      // Another popup (a streak milestone) may have opened while this was reading; try again once it closes.
+      if (meta.day_done_shown === today || otherPopupOpen('dayDone')) return;
       // Saved before showing, so it never pops up twice (even if the app is closed right away).
       await setKv(db, 'meta', 'day_done_shown', today);
       setCheer(Math.floor(Math.random() * 1000));
@@ -58,7 +59,13 @@ export function DayDoneCelebration({ loaded, allDone, streak }: { loaded: boolea
       .finally(() => {
         claiming = false;
       });
-  }, [db, loaded, allDone, focused, goalPopupOpen]);
+  }, [db, loaded, allDone, focused, otherOpen]);
+
+  useEffect(() => {
+    if (cheer === null) return;
+    setPopupOpen('dayDone', true);
+    return () => setPopupOpen('dayDone', false);
+  }, [cheer]);
 
   if (cheer === null) return null;
   const line = CHEERS[cheer % CHEERS.length];

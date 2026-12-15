@@ -9,7 +9,7 @@ import { Icon } from '@/components/Icon';
 import { FuriganaToggle, LessonContent } from '@/components/LessonContent';
 import { ReminderPrompt } from '@/components/ReminderPrompt';
 import { ReviewSession } from '@/components/ReviewSession';
-import { ShareMilestone } from '@/components/ShareMilestone';
+import { MilestonePopup } from '@/components/ShareMilestone';
 import { LineStamp, Stamp } from '@/components/Stamp';
 import { StreakExtended } from '@/components/StreakExtended';
 import { Button, ProgressBar, T } from '@/components/ui';
@@ -40,7 +40,7 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
   const insets = useSafeAreaInsets();
   const { colors, settings, refresh, cards, cardsById, lines } = useApp();
   const model = useModelState();
-  const { streak } = useToday();
+  const { streak, plan, loaded } = useToday();
 
   const [index, setIndex] = useState(0);
   const [step, setStep] = useState<'learn' | 'quiz'>('learn');
@@ -146,8 +146,8 @@ export function LessonFlow({ batch, closeIcon = 'close' }: { batch: GrammarPoint
                 {metBefore === false && streak.goalMetToday && <StreakExtended days={streak.days} />}
                 <NextUp from="learn" />
                 {stamped.length > 0 && <Button label="Open stamp book" kind="ghost" onPress={() => router.push(lineDone ? { pathname: '/stamps', params: { level: lineDone } } : '/stamps')} sound={false} />}
-                <ShareMilestone moment={share} />
                 <ReminderPrompt />
+                <MilestonePopup moment={share} dayDone={plan.allDone} loaded={loaded} />
               </Celebration>
             );
           }}
