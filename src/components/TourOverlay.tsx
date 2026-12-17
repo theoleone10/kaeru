@@ -99,25 +99,21 @@ export function TourOverlay() {
     };
   }, [running]);
 
-  const finish = () => {
-    endTour();
-    // Skipping leaves them on whatever page they're looking at.
-    setKv(db, 'meta', TOUR_PENDING, null).catch(() => undefined);
-  };
+  const finish = () => quitTour(db);
   const next = () => {
     Haptics.selectionAsync().catch(() => undefined);
     if (!nextTourStep()) finish();
   };
 
-  // Android's back button steps back through the tour instead of leaving the page under it.
+  // Android's back button quits the tour (and only the tour: the page under it stays put).
   useEffect(() => {
     if (!running) return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
-      previousTourStep();
+      quitTour(db);
       return true;
     });
     return () => sub.remove();
-  }, [running]);
+  }, [running, db]);
 
   const onPage = current ? moveFor(pathname, current.page) === 'none' : false;
   const rect = current?.target && onPage ? rects[current.target] : undefined;
@@ -171,6 +167,12 @@ export function TourOverlay() {
           style={[styles.hole, { left: hole.x, top: hole.y, width: hole.width, height: hole.height, borderColor: colors.accent }]}
         />
       )}
+      {/* While a step is still waiting for its page or its target, there's no card yet, so keep a way out on screen. */}
+      {!showCard && (
+        <View style={[styles.floatingClose, { top: insets.top + spacing.sm }]} pointerEvents="box-none">
+          <CloseButton onPress={finish} color={colors.text} background={colors.surface} />
+        </View>
+      )}
       {showCard && (
         <View style={[styles.cardWrap, cardPosition]} pointerEvents="box-none">
           <Animated.View
@@ -197,6 +199,9 @@ export function TourOverlay() {
                 )}
                 <T variant="heading">{current.title}</T>
               </View>
+              <View style={styles.closeInCard}>
+                <CloseButton onPress={finish} color={colors.textMuted} />
+              </View>
             </View>
             <T variant="body" color={colors.textMuted}>
               {current.body}
@@ -221,6 +226,32 @@ export function TourOverlay() {
   );
 }
 
+/**
+ * Ends the tour from wherever it is and marks it seen, so it won't start again by itself
+ * ("Take the tour again" still starts it). It leaves them on whatever page they're looking at.
+ */
+function quitTour(db: ReturnType<typeof useSQLiteContext>): void {
+  endTour();
+  setKv(db, 'meta', TOUR_PENDING, null).catch(() => undefined);
+}
+
+/** The X that quits the tour, on every card (and on its own while a card is on its way). */
+function CloseButton({ onPress, color, background }: { onPress: () => void; color: string; background?: string }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="button"
+      accessibilityLabel="Quit the tour"
+      hitSlop={10}
+      style={[styles.close, background ? { backgroundColor: background } : null]}
+    >
+      <Svg width={14} height={14} viewBox="0 0 14 14">
+        <Path d="M2 2 L12 12 M12 2 L2 12" stroke={color} strokeWidth={2.4} strokeLinecap="round" />
+      </Svg>
+    </Pressable>
+  );
+}
+
 const styles = StyleSheet.create({
   hole: { position: 'absolute', borderRadius: 18, borderWidth: 3 },
   cardWrap: { position: 'absolute', left: 0, right: 0, paddingHorizontal: spacing.lg, alignItems: 'center' },
@@ -238,6 +269,9 @@ const styles = StyleSheet.create({
     elevation: 8,
   },
   header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  closeInCard: { alignSelf: 'flex-start', marginTop: -spacing.sm, marginRight: -spacing.sm },
+  close: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center' },
+  floatingClose: { position: 'absolute', right: spacing.lg },
   headerText: { flex: 1, gap: 2 },
   count: { fontWeight: '800', letterSpacing: 0.6, fontSize: 12 },
   actions: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginTop: spacing.sm },

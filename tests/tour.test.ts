@@ -137,6 +137,22 @@ describe('tour state', () => {
     expect(tourState().step).toBeNull();
   });
 
+  it('can be quit from any step, and started again afterwards', () => {
+    for (let at = 0; at < TOUR_STEPS.length; at++) {
+      startTour();
+      for (let i = 0; i < at; i++) nextTourStep();
+      expect(tourState().step).toBe(at);
+      endTour();
+      expect(tourState()).toEqual({ step: null, rects: {} });
+      // Nothing moves once it's over.
+      expect(nextTourStep()).toBe(false);
+      previousTourStep();
+      expect(tourState().step).toBeNull();
+    }
+    startTour();
+    expect(tourState().step).toBe(0);
+  });
+
   it('keeps where targets are, and forgets them when it starts again', () => {
     startTour();
     const before = tourState();
