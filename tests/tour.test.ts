@@ -1,4 +1,4 @@
-import { dimPath, holeFor, moveFor, PAGE_PATH, placeCard, TOUR_STEPS } from '@/tour/steps';
+import { dimPath, holeFor, moveFor, PAGE_PATH, placeCard, stopLabel, TOUR_STEPS } from '@/tour/steps';
 import { endTour, nextTourStep, previousTourStep, setTourRect, startTour, tourState } from '@/tour/tour';
 
 const phone = { width: 390, height: 844 };
@@ -26,6 +26,29 @@ describe('tour steps', () => {
       expect(s.title.length).toBeGreaterThan(0);
       expect(s.body.length).toBeGreaterThan(0);
     }
+  });
+
+  it('matches the buttons the cards show', () => {
+    // The first card's button reads "Show me" and the last one's "Let’s go".
+    expect(TOUR_STEPS[0].body).toContain('Show me');
+    expect(TOUR_STEPS[0].body).not.toMatch(/Tap Next/);
+    expect(TOUR_STEPS[TOUR_STEPS.length - 1].body).toContain('Let’s go');
+  });
+
+  it('never names the big button, since its label changes through the day', () => {
+    for (const s of TOUR_STEPS) expect(`${s.title} ${s.body}`).not.toMatch(/\bGo\b/);
+  });
+
+  it('gives Kaeru a face on every card and ends on a cheer', () => {
+    for (const s of TOUR_STEPS) expect(['happy', 'cheer', 'think']).toContain(s.mood);
+    expect(TOUR_STEPS[TOUR_STEPS.length - 1].mood).toBe('cheer');
+  });
+
+  it('counts the middle steps as stops on the line', () => {
+    expect(stopLabel(0)).toBeNull();
+    expect(stopLabel(1)).toBe(`Stop 1 of ${TOUR_STEPS.length - 2}`);
+    expect(stopLabel(TOUR_STEPS.length - 2)).toBe(`Stop ${TOUR_STEPS.length - 2} of ${TOUR_STEPS.length - 2}`);
+    expect(stopLabel(TOUR_STEPS.length - 1)).toBeNull();
   });
 });
 

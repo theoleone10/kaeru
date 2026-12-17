@@ -20,97 +20,126 @@ export type TourTargetId =
   | 'youStamps'
   | 'youSettings';
 
+/** Kaeru's face on a step's card (the same moods the mascot has). */
+export type TourMood = 'happy' | 'cheer' | 'think';
+
 export interface TourStep {
   page: TourPage;
   /** What to point at. With none, the card sits in the middle of the screen. */
   target?: TourTargetId;
+  /** How Kaeru looks on this step's card. */
+  mood: TourMood;
   title: string;
   body: string;
 }
 
+/**
+ * The copy is in Kaeru's own voice. The big round button's label changes through the day
+ * ("Learn", "Review", "Add deck"…), so the steps call it "the big button" and never name it.
+ */
 export const TOUR_STEPS: readonly TourStep[] = [
   {
     page: 'line',
-    title: 'Welcome to Kaeru!',
-    body: 'Here’s a quick look around, about a minute. Tap Next to move on, or Skip whenever you like.',
+    mood: 'cheer',
+    title: 'Hop aboard!',
+    body: 'I’m Kaeru, and I’ll show you around. It takes about a minute. Tap Show me to start, or Skip if you’d rather explore on your own.',
   },
   {
     page: 'line',
     target: 'nextStop',
+    mood: 'happy',
     title: 'Your next stop',
-    body: 'Each grammar point is a stop on a train line, and this card shows the next one. Tap it to read about that grammar before you learn it.',
+    body: 'Every grammar point is a stop on a train line, and this card shows where you’re headed next. Tap it to peek at the grammar before you learn it.',
   },
   {
     page: 'line',
     target: 'go',
-    title: 'Tap Go',
-    body: 'Go always starts the one next thing for today: a new lesson, your reviews or your flashcards. When you’re not sure what to do, tap Go.',
+    mood: 'cheer',
+    title: 'The big button',
+    body: 'This button always knows what’s next: a new lesson, your reviews or your flashcards, and its label changes to match. Not sure what to do? Just tap it.',
   },
   {
     page: 'line',
     target: 'lineLevels',
-    title: 'Switch lines',
-    body: 'There’s a line for each JLPT level, N5 to N1. Tap one to see its stops. Filled-in stops are learned, and amber rings are due for review.',
+    mood: 'happy',
+    title: 'Pick your line',
+    body: 'Each JLPT level, from N5 to N1, has a line of its own. Filled stops are ones you’ve learned, and amber rings are ready for a review.',
   },
   {
     page: 'line',
     target: 'streak',
-    title: 'Your streak',
-    body: 'The flame counts the days in a row you’ve studied. It lights up once you meet today’s goal. Tap it to see your progress.',
+    mood: 'cheer',
+    title: 'Keep the flame going',
+    body: 'The flame counts the days in a row you’ve studied, and it lights up once you reach today’s goal. Tap it to see how you’re doing.',
   },
   {
     page: 'line',
     target: 'clock',
-    title: 'Study time',
-    body: 'Studying from a book or a class? Tap the clock to start a timer. That time counts toward your daily goal and your streak.',
+    mood: 'think',
+    title: 'Studying somewhere else?',
+    body: 'Working from a textbook or a class? Tap the clock to start a timer. That time counts toward your goal and your streak too.',
   },
   {
     page: 'line',
     target: 'search',
-    title: 'Search',
-    body: 'Tap the magnifier to find any grammar point on every line.',
+    mood: 'think',
+    title: 'Looking for something?',
+    body: 'Tap the magnifier to find any grammar point on any line.',
   },
   {
     page: 'cards',
     target: 'cardsAdd',
+    mood: 'happy',
     title: 'Your flashcards',
-    body: 'The Cards tab holds your vocabulary decks. Tap + to add cards, start a new deck or import one from Anki.',
+    body: 'Your words live here on the Cards tab. Tap + to add cards, start a new deck or bring one over from Anki.',
   },
   {
     page: 'cards',
     target: 'cardsUpNext',
+    mood: 'happy',
     title: 'Cards for today',
-    body: 'This shows how many cards are waiting today. Tap it to study them. On this tab, Go starts your flashcards.',
+    body: 'Once you have a deck, this spot shows the cards waiting for you today. No decks yet? The starter deck here is a great first one.',
   },
   {
     page: 'you',
     target: 'youProgress',
+    mood: 'happy',
     title: 'Your progress',
-    body: 'Tap your frog at the top of the Line or Cards page to get here. Progress shows your streak, the grammar you’ve learned and your study time.',
+    body: 'Tap the frog at the top of the Line or Cards to get here. Progress shows your streak, what you’ve learned and how long you’ve studied.',
   },
   {
     page: 'you',
     target: 'youStamps',
-    title: 'Stamp book',
-    body: 'Every stop you learn gives you a stamp. Finish a whole line to earn its line stamp.',
+    mood: 'cheer',
+    title: 'Collect the stamps',
+    body: 'Every stop you learn puts a stamp in your book. Finish a whole line to earn its special line stamp.',
   },
   {
     page: 'you',
     target: 'youSettings',
-    title: 'Settings',
-    body: 'Choose how many new stops you get a day, turn on reminders, pick a theme and back up your progress here.',
+    mood: 'think',
+    title: 'Make it yours',
+    body: 'Choose how many new stops you get a day, turn on reminders, pick a theme and back up your progress.',
   },
   {
     page: 'line',
-    title: 'Save words as you go',
+    mood: 'think',
+    title: 'Grab words as you go',
     body: 'In lessons and reviews, press and hold any Japanese word to look it up and save it to a deck.',
   },
   {
     page: 'line',
-    title: 'You’re all set',
-    body: 'Tap Go to start your first lesson. You can take this tour again from Help and about.',
+    mood: 'cheer',
+    title: 'You’re ready to ride!',
+    body: 'Tap Let’s go, then the big button to start your first lesson. You can take this tour again any time from Help and about.',
   },
 ];
+
+/** The little count on a middle step's card, in the train line's terms. */
+export function stopLabel(step: number): string | null {
+  if (step <= 0 || step >= TOUR_STEPS.length - 1) return null;
+  return `Stop ${step} of ${TOUR_STEPS.length - 2}`;
+}
 
 /** The path each tour page lives at. */
 export const PAGE_PATH: Record<TourPage, '/' | '/decks' | '/profile'> = { line: '/', cards: '/decks', you: '/profile' };

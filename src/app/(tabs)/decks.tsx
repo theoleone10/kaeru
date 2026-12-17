@@ -255,7 +255,8 @@ export default function Decks() {
 
           {empty && (
             <View style={{ gap: spacing.xl }}>
-              <View style={[styles.upNext, { backgroundColor: colors.cardsSoft, gap: spacing.sm }]}>
+              {/* With no decks yet, the tour's "Cards for today" step points here instead. */}
+              <View {...upNextTarget} style={[styles.upNext, { backgroundColor: colors.cardsSoft, gap: spacing.sm }]}>
                 <T variant="small" color={colors.cardsInk} jp={false} style={styles.eyebrow}>
                   NO DECKS YET
                 </T>

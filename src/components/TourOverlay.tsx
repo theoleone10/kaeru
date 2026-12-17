@@ -2,14 +2,17 @@ import * as Haptics from 'expo-haptics';
 import { router, usePathname } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, BackHandler, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { AccessibilityInfo, Animated, BackHandler, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 import { getKv, setKv } from '../db/repo';
+import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { spacing } from '../theme/colors';
-import { dimPath, holeFor, moveFor, PAGE_PATH, placeCard, TOUR_STEPS } from '../tour/steps';
+import { dimPath, holeFor, moveFor, PAGE_PATH, placeCard, stopLabel, TOUR_STEPS } from '../tour/steps';
 import { endTour, nextTourStep, previousTourStep, startTour, TOUR_PENDING, useTour } from '../tour/tour';
+import { Confetti } from './Confetti';
+import { Mascot } from './Mascot';
 import { otherPopupOpen, setPopupOpen, useOtherPopupOpen } from './popupGate';
 import { Button, T } from './ui';
 
@@ -80,6 +83,22 @@ export function TourOverlay() {
     return () => clearTimeout(timer);
   }, [current, step]);
 
+  // Each card hops in: a quick rise and bounce, or just appears when Reduce Motion is on.
+  const pop = useState(() => new Animated.Value(1))[0];
+  const [reduceMotion, setReduceMotion] = useState(false);
+  useEffect(() => {
+    if (!running) return;
+    let cancelled = false;
+    AccessibilityInfo.isReduceMotionEnabled()
+      .then((reduce) => {
+        if (!cancelled) setReduceMotion(reduce);
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [running]);
+
   const finish = () => {
     endTour();
     // Skipping leaves them on whatever page they're looking at.
@@ -100,16 +119,35 @@ export function TourOverlay() {
     return () => sub.remove();
   }, [running]);
 
-  if (!current || step === null) return null;
-
-  const onPage = moveFor(pathname, current.page) === 'none';
-  const rect = current.target && onPage ? rects[current.target] : undefined;
+  const onPage = current ? moveFor(pathname, current.page) === 'none' : false;
+  const rect = current?.target && onPage ? rects[current.target] : undefined;
   const hole = holeFor(rect, screen);
   // A target that hasn't measured yet: keep the screen dimmed and wait a moment before giving up on it.
-  const showCard = onPage && (!current.target || hole !== null || waitedFor === step);
+  const showCard = !!current && onPage && (!current.target || hole !== null || waitedFor === step);
+  const last = step === TOUR_STEPS.length - 1;
+
+  useEffect(() => {
+    if (!showCard) return;
+    if (reduceMotion) {
+      pop.setValue(1);
+      return;
+    }
+    pop.setValue(0);
+    const anim = Animated.spring(pop, { toValue: 1, friction: 6, tension: 90, useNativeDriver: true });
+    anim.start();
+    return () => anim.stop();
+  }, [showCard, step, reduceMotion, pop]);
+
+  // The last card is the end of the line: a cheer and a burst of confetti.
+  useEffect(() => {
+    if (showCard && last) playSound('goal');
+  }, [showCard, last]);
+
+  if (!current || step === null) return null;
+
   const place = placeCard(showCard ? hole : null, screen, insets);
   const first = step === 0;
-  const last = step === TOUR_STEPS.length - 1;
+  const count = stopLabel(step);
 
   const cardPosition =
     place.kind === 'below'
@@ -135,13 +173,31 @@ export function TourOverlay() {
       )}
       {showCard && (
         <View style={[styles.cardWrap, cardPosition]} pointerEvents="box-none">
-          <View accessibilityViewIsModal style={[styles.card, { backgroundColor: colors.surface, borderColor: isDark ? colors.border : 'transparent' }]}>
-            {!first && !last && (
-              <T variant="small" color={colors.accentInk} jp={false} style={styles.count}>
-                {`${step} of ${TOUR_STEPS.length - 2}`}
-              </T>
-            )}
-            <T variant="heading">{current.title}</T>
+          <Animated.View
+            accessibilityViewIsModal
+            style={[
+              styles.card,
+              { backgroundColor: colors.surface, borderColor: isDark ? colors.border : 'transparent' },
+              {
+                opacity: pop.interpolate({ inputRange: [0, 0.6, 1], outputRange: [0, 1, 1] }),
+                transform: [
+                  { translateY: pop.interpolate({ inputRange: [0, 1], outputRange: [18, 0] }) },
+                  { scale: pop.interpolate({ inputRange: [0, 1], outputRange: [0.9, 1] }) },
+                ],
+              },
+            ]}
+          >
+            <View style={styles.header}>
+              <Mascot size={first || last ? 64 : 44} mood={current.mood} bounce={first || last} />
+              <View style={styles.headerText}>
+                {count && (
+                  <T variant="small" color={colors.accentInk} jp={false} style={styles.count}>
+                    {count.toUpperCase()}
+                  </T>
+                )}
+                <T variant="heading">{current.title}</T>
+              </View>
+            </View>
             <T variant="body" color={colors.textMuted}>
               {current.body}
             </T>
@@ -157,9 +213,10 @@ export function TourOverlay() {
               {!first && !last && <Button label="Back" kind="secondary" small onPress={previousTourStep} sound={false} />}
               <Button label={first ? 'Show me' : last ? 'Let’s go' : 'Next'} small onPress={last ? finish : next} sound={false} haptic={false} />
             </View>
-          </View>
+          </Animated.View>
         </View>
       )}
+      {showCard && last && <Confetti />}
     </View>
   );
 }
@@ -180,6 +237,8 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 6 },
     elevation: 8,
   },
+  header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
+  headerText: { flex: 1, gap: 2 },
   count: { fontWeight: '800', letterSpacing: 0.6, fontSize: 12 },
   actions: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginTop: spacing.sm },
   skip: { minHeight: 44, justifyContent: 'center' },
