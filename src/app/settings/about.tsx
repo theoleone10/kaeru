@@ -1,4 +1,5 @@
 import { Linking, View } from 'react-native';
+import { startTour } from '@/tour/tour';
 import { Group, LinkRow, Page } from '@/components/SettingsRows';
 import { ShareMilestone } from '@/components/ShareMilestone';
 import { T } from '@/components/ui';
@@ -28,6 +29,9 @@ export default function About() {
           </T>
         ))}
       </View>
+      <Group>
+        <LinkRow label="Take the tour again" chevron onPress={startTour} />
+      </Group>
       <Group>
         <LinkRow label="Privacy Policy" href="/legal/privacy" />
         <LinkRow label="Terms of Use" href="/legal/terms" />

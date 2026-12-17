@@ -16,6 +16,7 @@ import { Mascot } from '@/components/Mascot';
 import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp, useNow } from '@/state/AppProvider';
+import { useTourTarget } from '@/tour/useTourTarget';
 import { dayKey } from '@/stats/dates';
 import { spacing } from '@/theme/colors';
 import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
@@ -60,6 +61,8 @@ export default function Decks() {
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
   const ankiVersion = useAnkiVersion();
   const today = dayKey(useNow(60_000));
+  const addTarget = useTourTarget('cardsAdd');
+  const upNextTarget = useTourTarget('cardsUpNext');
 
   const load = useCallback(async () => {
     try {
@@ -200,6 +203,7 @@ export default function Decks() {
         <View style={styles.topRight}>
           <ClockButton />
           <Pressable
+            {...addTarget}
             onPress={addMenu}
             accessibilityRole="button"
             accessibilityLabel="Add cards, a new deck, or import"
@@ -233,6 +237,7 @@ export default function Decks() {
 
           {decks && decks.length > 0 && (
             <Pressable
+              {...upNextTarget}
               onPress={todo > 0 ? studyAll : undefined}
               disabled={todo === 0}
               accessibilityRole={todo > 0 ? 'button' : undefined}

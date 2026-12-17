@@ -1,0 +1,186 @@
+import * as Haptics from 'expo-haptics';
+import { router, usePathname } from 'expo-router';
+import { useSQLiteContext } from 'expo-sqlite';
+import { useEffect, useRef, useState } from 'react';
+import { AccessibilityInfo, BackHandler, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import Svg, { Path } from 'react-native-svg';
+import { getKv, setKv } from '../db/repo';
+import { useApp } from '../state/AppProvider';
+import { spacing } from '../theme/colors';
+import { dimPath, holeFor, moveFor, PAGE_PATH, placeCard, TOUR_STEPS } from '../tour/steps';
+import { endTour, nextTourStep, previousTourStep, startTour, TOUR_PENDING, useTour } from '../tour/tour';
+import { otherPopupOpen, setPopupOpen, useOtherPopupOpen } from './popupGate';
+import { Button, T } from './ui';
+
+/** A beat after the Line first shows, so the tour starts on a settled page. */
+const START_DELAY_MS = 800;
+/** How long a step waits for its target to measure itself before showing its card in the middle. */
+const TARGET_WAIT_MS = 1200;
+
+/**
+ * The first-run tour, drawn over the whole app from the root layout. It starts on the Line the
+ * first time someone gets there from setup, then walks them through the Line, Cards and You,
+ * dimming everything but the thing each step is about. Tapping that thing also moves on.
+ */
+export function TourOverlay() {
+  const db = useSQLiteContext();
+  const pathname = usePathname();
+  const { step, rects } = useTour();
+  const otherOpen = useOtherPopupOpen('tour');
+  const { colors, isDark } = useApp();
+  const screen = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const current = step === null ? null : TOUR_STEPS[step];
+
+  // Start once, on the Line, after setup asked for it and nothing else is popping up.
+  const checked = useRef(false);
+  useEffect(() => {
+    if (step !== null || checked.current || pathname !== '/' || otherOpen) return;
+    let cancelled = false;
+    const timer = setTimeout(() => {
+      getKv(db, 'meta')
+        .then((meta) => {
+          checked.current = true;
+          if (cancelled || meta[TOUR_PENDING] !== true || otherPopupOpen('tour')) return;
+          startTour();
+        })
+        .catch(() => undefined);
+    }, START_DELAY_MS);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [db, step, pathname, otherOpen]);
+
+  // Other popups (goal met, day done, milestones) wait until the tour is over.
+  const running = step !== null;
+  useEffect(() => {
+    if (!running) return;
+    setPopupOpen('tour', true);
+    return () => setPopupOpen('tour', false);
+  }, [running]);
+
+  // Open the page the step is on.
+  useEffect(() => {
+    if (!current) return;
+    const move = moveFor(pathname, current.page);
+    const path = PAGE_PATH[current.page];
+    if (move === 'push') router.push(path);
+    else if (move === 'tab') router.navigate(path);
+    else if (move === 'dismiss') router.dismissTo(path);
+  }, [current, pathname]);
+
+  // Read each step's title out, and give its target a moment to measure before showing the card.
+  const [waitedFor, setWaitedFor] = useState<number | null>(null);
+  useEffect(() => {
+    if (!current || step === null) return;
+    AccessibilityInfo.announceForAccessibility(`${current.title}. ${current.body}`);
+    const timer = setTimeout(() => setWaitedFor(step), TARGET_WAIT_MS);
+    return () => clearTimeout(timer);
+  }, [current, step]);
+
+  const finish = () => {
+    endTour();
+    // Skipping leaves them on whatever page they're looking at.
+    setKv(db, 'meta', TOUR_PENDING, null).catch(() => undefined);
+  };
+  const next = () => {
+    Haptics.selectionAsync().catch(() => undefined);
+    if (!nextTourStep()) finish();
+  };
+
+  // Android's back button steps back through the tour instead of leaving the page under it.
+  useEffect(() => {
+    if (!running) return;
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      previousTourStep();
+      return true;
+    });
+    return () => sub.remove();
+  }, [running]);
+
+  if (!current || step === null) return null;
+
+  const onPage = moveFor(pathname, current.page) === 'none';
+  const rect = current.target && onPage ? rects[current.target] : undefined;
+  const hole = holeFor(rect, screen);
+  // A target that hasn't measured yet: keep the screen dimmed and wait a moment before giving up on it.
+  const showCard = onPage && (!current.target || hole !== null || waitedFor === step);
+  const place = placeCard(showCard ? hole : null, screen, insets);
+  const first = step === 0;
+  const last = step === TOUR_STEPS.length - 1;
+
+  const cardPosition =
+    place.kind === 'below'
+      ? { top: place.top }
+      : place.kind === 'above'
+        ? { bottom: place.bottom }
+        : { top: 0, bottom: 0, justifyContent: 'center' as const };
+
+  return (
+    <View style={StyleSheet.absoluteFill} pointerEvents="box-none">
+      {/* Catches every tap outside the hole, so the page underneath stays still. */}
+      <Pressable style={StyleSheet.absoluteFill} accessible={false} onPress={() => undefined} />
+      <Svg width={screen.width} height={screen.height} style={StyleSheet.absoluteFill} pointerEvents="none">
+        <Path d={dimPath(screen, showCard ? hole : null)} fill={isDark ? 'rgba(0,0,0,0.66)' : 'rgba(16,19,31,0.58)'} fillRule="evenodd" />
+      </Svg>
+      {showCard && hole && (
+        <Pressable
+          onPress={next}
+          accessibilityRole="button"
+          accessibilityLabel={`${current.title}. Next`}
+          style={[styles.hole, { left: hole.x, top: hole.y, width: hole.width, height: hole.height, borderColor: colors.accent }]}
+        />
+      )}
+      {showCard && (
+        <View style={[styles.cardWrap, cardPosition]} pointerEvents="box-none">
+          <View accessibilityViewIsModal style={[styles.card, { backgroundColor: colors.surface, borderColor: isDark ? colors.border : 'transparent' }]}>
+            {!first && !last && (
+              <T variant="small" color={colors.accentInk} jp={false} style={styles.count}>
+                {`${step} of ${TOUR_STEPS.length - 2}`}
+              </T>
+            )}
+            <T variant="heading">{current.title}</T>
+            <T variant="body" color={colors.textMuted}>
+              {current.body}
+            </T>
+            <View style={styles.actions}>
+              {!last && (
+                <Pressable onPress={finish} accessibilityRole="button" accessibilityLabel="Skip the tour" hitSlop={8} style={styles.skip}>
+                  <T variant="body" color={colors.textMuted} style={{ fontWeight: '700' }}>
+                    Skip
+                  </T>
+                </Pressable>
+              )}
+              <View style={{ flex: 1 }} />
+              {!first && !last && <Button label="Back" kind="secondary" small onPress={previousTourStep} sound={false} />}
+              <Button label={first ? 'Show me' : last ? 'Let’s go' : 'Next'} small onPress={last ? finish : next} sound={false} haptic={false} />
+            </View>
+          </View>
+        </View>
+      )}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  hole: { position: 'absolute', borderRadius: 18, borderWidth: 3 },
+  cardWrap: { position: 'absolute', left: 0, right: 0, paddingHorizontal: spacing.lg, alignItems: 'center' },
+  card: {
+    width: '100%',
+    maxWidth: 440,
+    borderRadius: 22,
+    borderWidth: 1,
+    padding: spacing.lg + 2,
+    gap: spacing.sm,
+    shadowColor: '#000',
+    shadowOpacity: 0.18,
+    shadowRadius: 16,
+    shadowOffset: { width: 0, height: 6 },
+    elevation: 8,
+  },
+  count: { fontWeight: '800', letterSpacing: 0.6, fontSize: 12 },
+  actions: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, marginTop: spacing.sm },
+  skip: { minHeight: 44, justifyContent: 'center' },
+});

@@ -11,9 +11,11 @@ import { Icon } from '@/components/Icon';
 import { Choice, ChoiceList, Heading, StepBar } from '@/components/SetupChoice';
 import { LegalNote, NoAccountLink, SignInOptions } from '@/components/SignInOptions';
 import { Button } from '@/components/ui';
+import { setKv } from '@/db/repo';
 import { KANA_LESSONS } from '@/kana/data';
 import { passKanaLessons } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
+import { TOUR_PENDING } from '@/tour/tour';
 import { spacing } from '@/theme/colors';
 import { useSidePadding } from '@/theme/layout';
 
@@ -58,6 +60,8 @@ export default function Setup() {
         Date.now(),
       ).catch(() => undefined);
     }
+    // Someone new: show them around once they reach the Line (TourOverlay).
+    await setKv(db, 'meta', TOUR_PENDING, true).catch(() => undefined);
     next();
   };
 
