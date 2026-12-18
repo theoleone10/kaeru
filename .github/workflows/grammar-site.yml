@@ -1,0 +1,48 @@
+name: Grammar website
+
+# Builds the public JLPT grammar pages from content/ and publishes them to the grammar/ folder
+# of the gh-pages branch (https://theoleone10.github.io/kaeru/grammar/). Everything else on
+# gh-pages is left as it is. The weekly run puts the folder back if something replaced the branch.
+
+on:
+  push:
+    branches: [dev]
+    paths:
+      - 'content/n*.json'
+      - 'scripts/build-grammar-site.mjs'
+      - '.github/workflows/grammar-site.yml'
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/build-grammar-site.mjs "$RUNNER_TEMP/grammar"
+      - name: Publish to gh-pages/grammar
+        run: |
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/pages" FETCH_HEAD
+          cd "$RUNNER_TEMP/pages"
+          rm -rf grammar
+          cp -R "$RUNNER_TEMP/grammar" grammar
+          git add -A grammar
+          if git diff --cached --quiet; then
+            echo "The grammar website hasn't changed."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Update the grammar website from ${GITHUB_SHA::7}"
+          git push origin HEAD:gh-pages
