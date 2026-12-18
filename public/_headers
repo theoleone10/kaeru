@@ -1,4 +1,4 @@
-# Netlify and Cloudflare Pages read this file. Kaeru keeps its database in the browser with
+# Cloudflare reads this file. Kaeru keeps its database in the browser with
 # SQLite, which needs a cross-origin isolated page. `require-corp` (rather than the dev
 # server's `credentialless`) so Safari can run it too.
 /*
