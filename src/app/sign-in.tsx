@@ -6,6 +6,7 @@ import { T } from '@/components/ui';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
 import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
+import { ANOTHER_DEVICE, ON_THIS_DEVICE } from '@/platform/device';
 
 /** Sign in later, from Settings, after starting without an account. */
 export default function SignIn() {
@@ -17,7 +18,7 @@ export default function SignIn() {
         <Mascot size={96} mood="happy" bounce />
       </View>
       <T variant="muted" style={{ textAlign: 'center' }}>
-        Sign in to back up your progress to your account and pick it up on another phone. Your current progress on this phone is kept.
+        {`Sign in to back up your progress to your account and pick it up on ${ANOTHER_DEVICE}. Your current progress ${ON_THIS_DEVICE} is kept.`}
       </T>
       <SignInOptions onSignedIn={() => router.back()} />
       <LegalNote />

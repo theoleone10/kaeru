@@ -108,6 +108,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const { data, error } = await client().auth.signInWithOAuth({ provider, options: { redirectTo, skipBrowserRedirect: true } });
       fail(error);
       if (!data.url) throw new Error('Could not start sign-in.');
+      if (Platform.OS === 'web') {
+        // The browser version is cross-origin isolated for its database, which cuts a popup off
+        // from the page that opened it; so the whole page goes to the sign-in and comes back to
+        // /auth-callback, which finishes it. The page is leaving: never settle.
+        window.location.assign(data.url);
+        return new Promise<boolean>(() => undefined);
+      }
       const result = await WebBrowser.openAuthSessionAsync(data.url, redirectTo);
       if (result.type !== 'success') return false; // cancelled or dismissed
       await completeFromUrl(result.url);

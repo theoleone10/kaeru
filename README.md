@@ -14,6 +14,22 @@ A JLPT grammar trainer (N5 → N1). Expo SDK 57 + React Native + TypeScript, Exp
 
 Everything except native Sign in with Apple runs in Expo Go (review reminders are *local* notifications). Without a `.env` the app has no accounts and behaves exactly as an offline app. To test sign-in on a phone use a development build: `npx eas-cli@latest build --profile development`.
 
+## Run it in a browser
+
+The same app runs on the web (React Native Web). Progress is kept in the browser with SQLite, so nothing needs an account.
+
+```bash
+npm run web        # dev server at http://localhost:8081
+npm run build:web  # static site in dist/
+```
+
+- **Hosting.** `dist/` is a static single-page app. The host must send `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp` (SQLite in the browser needs them). `public/_headers` and `public/_redirects` do this on Netlify and Cloudflare Pages. GitHub Pages can't set headers, so it won't work there.
+- **Accounts.** Build with the same `EXPO_PUBLIC_SUPABASE_*` variables, and add the site's `/auth-callback` address to Supabase's redirect URLs. Google sign-in redirects the whole page instead of opening a popup.
+- **One tab at a time.** The browser lets one tab open the database, so a second tab offers to take over (`src/web/SingleTab.web.tsx`).
+- **Keyboard.** Enter checks and continues in quizzes and reviews; flashcards take Space or Enter to show the answer, 1 to 4 to grade and Z to undo; kana questions take 1 to 4.
+- **Not in the browser:** notifications, the widget, Shortcuts and Siri, share cards, the on-device sentence checker, and Anki pictures and audio (an imported deck brings its text and progress).
+- Web-only code lives in `.web.ts(x)` files next to the native ones, and in `src/web` and `src/platform`.
+
 ## Scripts
 
 | Command | What it does |

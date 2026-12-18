@@ -2,7 +2,7 @@ import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Alert, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { exportDeck } from '@/anki/exporter';
 import { ankiChanged, useAnkiVersion } from '@/anki/changes';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
@@ -272,11 +272,17 @@ export default function Decks() {
           {empty && (
             <View>
               <Section label="Importing from Anki">
-                {[
-                  'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
-                  'Save it where your iPhone or iPad can reach it, like iCloud Drive or AirDrop to Files.',
-                  'Tap Import an Anki deck and pick the file.',
-                ].map((t, i) => (
+                {(Platform.OS === 'web'
+                  ? [
+                      'In Anki: File → Export → “Anki Deck Package”, with scheduling included.',
+                      'Click Import an Anki deck and pick the file. Pictures and audio stay in Anki: the browser version brings over the text and your progress.',
+                    ]
+                  : [
+                      'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
+                      'Save it where your iPhone or iPad can reach it, like iCloud Drive or AirDrop to Files.',
+                      'Tap Import an Anki deck and pick the file.',
+                    ]
+                ).map((t, i) => (
                   <View key={i} style={styles.howRow}>
                     <View style={[styles.howNum, { backgroundColor: colors.accentSoft }]}>
                       <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>

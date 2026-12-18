@@ -24,10 +24,17 @@ import { useCloudSync } from '@/sync/useCloudSync';
 import { useAppTimeTracking } from '@/time/useAppTimeTracking';
 import { TimeProvider } from '@/time/TimeProvider';
 import { FONTS } from '@/theme/colors';
+import { installWebAlert } from '@/web/alert';
+import { keepBrowserStorage } from '@/web/storage';
+import { SingleTab } from '@/web/SingleTab';
+import { WebAlertHost } from '@/web/WebAlertHost';
 import { useReviewsWidget } from '@/widget/useReviewsWidget';
 
 // The native splash (plain blue) stays up until the loading screen has drawn over it.
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
+// In the browser: Kaeru's own dialogs for Alert.alert, and ask the browser to keep progress.
+installWebAlert();
+keepBrowserStorage();
 
 function useNotificationTaps() {
   useEffect(() => {
@@ -42,6 +49,12 @@ function useNotificationTaps() {
     return () => sub.remove();
   }, []);
 }
+
+/**
+ * In a browser someone can open (or reload) any screen by its address. Putting the tabs under
+ * it means that screen's back button and close button still lead home.
+ */
+export const unstable_settings = Platform.OS === 'web' ? { initialRouteName: '(tabs)' } : {};
 
 function ThemedStack({ onReady }: { onReady: () => void }) {
   const { colors, isDark } = useApp();
@@ -124,8 +137,6 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
 
 export default function RootLayout() {
   // Keep the splash screen up until the fonts are ready (no flash of system font).
-  const [ready, setReady] = useState(false);
-  const markReady = useCallback(() => setReady(true), []);
   const [fontsLoaded, fontError] = useFonts({
     Inter_500Medium,
     Inter_700Bold,
@@ -137,16 +148,30 @@ export default function RootLayout() {
   if (!fontsLoaded && !fontError) return null;
   return (
     <SafeAreaProvider>
+      {/* In the browser only one tab can have the database open (see SingleTab.web.tsx). */}
+      <SingleTab>
+        <App />
+      </SingleTab>
+    </SafeAreaProvider>
+  );
+}
+
+function App() {
+  const [ready, setReady] = useState(false);
+  const markReady = useCallback(() => setReady(true), []);
+  return (
+    <>
       <SQLiteProvider databaseName="grammar.db" onInit={migrate}>
         <AppProvider>
           <AuthProvider>
             <TimeProvider>
               <ThemedStack onReady={markReady} />
+              <WebAlertHost />
             </TimeProvider>
           </AuthProvider>
         </AppProvider>
       </SQLiteProvider>
       <LoadingScreen ready={ready} />
-    </SafeAreaProvider>
+    </>
   );
 }

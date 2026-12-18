@@ -9,6 +9,7 @@ import { useApp } from '../state/AppProvider';
 import { radius, spacing, TAP } from '../theme/colors';
 import { Icon } from './Icon';
 import { fontStyle, T } from './ui';
+import { ON_THIS_DEVICE } from '../platform/device';
 
 const LIP_PROVIDER = 3;
 
@@ -139,7 +140,7 @@ export function NoAccountLink({ onPress }: { onPress: () => void }) {
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
-      accessibilityHint="Progress is kept on this phone only"
+      accessibilityHint={`Progress is kept ${ON_THIS_DEVICE} only`}
       hitSlop={8}
       style={({ pressed }) => ({ minHeight: TAP, alignItems: 'center', justifyContent: 'center', paddingHorizontal: spacing.lg, opacity: pressed ? 0.6 : 1 })}
     >

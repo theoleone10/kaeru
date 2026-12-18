@@ -1,0 +1,11 @@
+# Netlify and Cloudflare Pages read this file. Kaeru keeps its database in the browser with
+# SQLite, which needs a cross-origin isolated page. `require-corp` (rather than the dev
+# server's `credentialless`) so Safari can run it too.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/_expo/static/*
+  Cache-Control: public, max-age=31536000, immutable
