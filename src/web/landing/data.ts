@@ -62,8 +62,10 @@ export interface LevelStop {
 export function levelStops(): LevelStop[] {
   return LEVELS.map((level) => {
     const points = pointsForLevel(level);
-    const step = Math.max(1, Math.floor(points.length / 3));
-    const samples = [points[1], points[step + 1], points[2 * step + 1]].filter((p): p is GrammarPoint => !!p).map((p) => p.title);
+    // Short titles only, so each fits on one chip; spread over the level.
+    const short = points.filter((p) => [...p.title].length <= 10);
+    const step = Math.max(1, Math.floor(short.length / 3));
+    const samples = [short[1], short[step + 1], short[2 * step + 1]].filter((p): p is GrammarPoint => !!p).map((p) => p.title);
     return { level, count: points.length, blurb: LEVEL_BLURBS[level], samples };
   });
 }

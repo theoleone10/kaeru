@@ -9,6 +9,9 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.theoleone.kaeru",
+      "associatedDomains": [
+        "applinks:kaerugrammar.com"
+      ],
       "usesAppleSignIn": true,
       "config": {
         "usesNonExemptEncryption": false

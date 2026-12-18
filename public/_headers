@@ -9,3 +9,7 @@
 
 /_expo/static/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Universal Links: iOS reads this to know which kaerugrammar.com links open the app.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
