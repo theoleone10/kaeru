@@ -1,8 +1,9 @@
-import { Linking, View } from 'react-native';
+import { Linking, Platform, Share, View } from 'react-native';
 import { Group, LinkRow, Page } from '@/components/SettingsRows';
 import { ShareMilestone } from '@/components/ShareMilestone';
 import { T } from '@/components/ui';
 import { supportEmail } from '@/legal/text';
+import { TELL_A_FRIEND_MESSAGE, WRITE_REVIEW_URL } from '@/share/rating';
 
 const HELP: { title: string; text: string }[] = [
   { title: 'The Line', text: 'Your grammar is a train line, one stop per grammar point. Tap the level buttons at the top to see another line.' },
@@ -28,6 +29,12 @@ export default function About() {
           </T>
         ))}
       </View>
+      {Platform.OS === 'ios' && (
+        <Group>
+          <LinkRow label="Rate Kaeru" chevron onPress={() => Linking.openURL(WRITE_REVIEW_URL)} />
+          <LinkRow label="Tell a friend" chevron onPress={() => Share.share({ message: TELL_A_FRIEND_MESSAGE })} />
+        </Group>
+      )}
       <Group>
         <LinkRow label="Privacy Policy" href="/legal/privacy" />
         <LinkRow label="Terms of Use" href="/legal/terms" />

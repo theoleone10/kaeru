@@ -8,6 +8,7 @@ import { ReviewSession } from '@/components/ReviewSession';
 import { MilestonePopup } from '@/components/ShareMilestone';
 import { useToday } from '@/daily/useToday';
 import { shareMomentFor } from '@/share/milestones';
+import { RatingPrompt } from '@/share/useRatingPrompt';
 import { useApp } from '@/state/AppProvider';
 
 function formatNext(ts: number | null, held: number): string {
@@ -55,6 +56,7 @@ export default function Review() {
             >
               <NextUp from="review" />
               <MilestonePopup moment={share} dayDone={plan.allDone} loaded={loaded} />
+              <RatingPrompt reviewed={summary.reviewed} correct={summary.correct} streakDays={streak.days} loaded={loaded} skip={!!share || plan.allDone} />
             </Celebration>
           ) : (
             <Celebration title="All caught up" subtitle={formatNext(nextDue, held)} mood="sleep">
