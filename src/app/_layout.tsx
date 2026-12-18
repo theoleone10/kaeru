@@ -133,6 +133,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
         <Stack.Screen name="timer/[action]" options={{ headerShown: false, animation: 'none' }} />
         <Stack.Screen name="legal/privacy" options={{ title: 'Privacy Policy' }} />
         <Stack.Screen name="legal/terms" options={{ title: 'Terms of Use' }} />
+        <Stack.Screen name="support" options={{ title: 'Support' }} />
       </Stack>
       {onboarded && <GoalCelebration />}
       <ToastHost />

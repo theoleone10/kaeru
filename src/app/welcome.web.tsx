@@ -1,11 +1,12 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Link, Redirect, router } from 'expo-router';
+import { Redirect, router } from 'expo-router';
 import { useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useAuth } from '@/auth/AuthProvider';
 import { Icon, type IconName } from '@/components/Icon';
 import { Mascot } from '@/components/Mascot';
-import { Button, fontStyle, IconTile, T } from '@/components/ui';
+import { PAGE_MAX, SiteFooter, SiteHeader, TextLink } from '@/components/SiteChrome';
+import { Button, IconTile, T } from '@/components/ui';
 import { curriculum } from '@/content/loader';
 import { LEVELS } from '@/content/types';
 import { APP_STORE_URL } from '@/share/milestones';
@@ -13,8 +14,6 @@ import { useApp } from '@/state/AppProvider';
 import { radius, spacing, TAP, type Palette } from '@/theme/colors';
 import { onAppleMobileWeb } from '@/web/appStore';
 
-/** Widest the page's content grows. */
-const PAGE_MAX = 1120;
 /** From this width up the hero has two columns. */
 const HERO_TWO_COLUMN = 900;
 
@@ -35,19 +34,6 @@ const STEPS: { title: string; text: string }[] = [
   { title: 'Learn a stop', text: 'Each point comes with a clear explanation and example sentences, then a quick quiz.' },
   { title: 'Keep it lit', text: 'Reviews come back on their own schedule. Each one you get right keeps the stop lit.' },
 ];
-
-/** A text link in the header and footer, underlined on hover like a website's. */
-function TextLink({ label, onPress }: { label: string; onPress: () => void }) {
-  const { colors } = useApp();
-  const [hovered, setHovered] = useState(false);
-  return (
-    <Pressable onPress={onPress} onHoverIn={() => setHovered(true)} onHoverOut={() => setHovered(false)} accessibilityRole="link" hitSlop={6}>
-      <T variant="body" color={colors.text} jp={false} style={{ fontWeight: '700', fontSize: 15, textDecorationLine: hovered ? 'underline' : 'none' }}>
-        {label}
-      </T>
-    </Pressable>
-  );
-}
 
 /** Goes to Kaeru's page on the App Store in this tab (Safari hands it to the App Store app). */
 const openAppStore = () => window.location.assign(APP_STORE_URL);
@@ -143,16 +129,7 @@ export default function Landing() {
 
   return (
     <ScrollView style={{ backgroundColor: colors.background }}>
-      {/* Header */}
-      <View style={[styles.header, { backgroundColor: colors.surface, borderBottomColor: colors.border }]}>
-        <View style={styles.headerInner}>
-          <View style={styles.brand}>
-            <Mascot size={36} />
-            <T variant="title" jp={false} style={{ fontSize: 21, lineHeight: 26 }}>
-              Kaeru
-            </T>
-          </View>
-          <View style={{ flex: 1 }} />
+      <SiteHeader homeLink={false}>
           {configured && <TextLink label="Sign in" onPress={signIn} />}
           {/* On a phone the hero's own button is right below; the header keeps just Sign in. */}
           {width >= 600 &&
@@ -161,8 +138,7 @@ export default function Landing() {
             ) : (
               <Button label="Get started" onPress={start} small style={{ minWidth: 140 }} />
             ))}
-        </View>
-      </View>
+      </SiteHeader>
 
       {/* Hero */}
       <Section padV={wide ? 88 : 48}>
@@ -280,32 +256,12 @@ export default function Landing() {
         </View>
       </Section>
 
-      {/* Footer */}
-      <View style={[styles.footer, { borderTopColor: colors.border }]}>
-        <View style={styles.footerInner}>
-          <View style={styles.brand}>
-            <Mascot size={24} />
-            <T variant="small" color={colors.textMuted} jp={false} style={{ fontWeight: '700' }}>
-              Kaeru, Japanese grammar for the JLPT
-            </T>
-          </View>
-          <View style={{ flex: 1 }} />
-          <Link href="/legal/privacy" style={[{ color: colors.textMuted, fontSize: 14 }, fontStyle({ fontWeight: '700' }, false)]}>
-            Privacy Policy
-          </Link>
-          <Link href="/legal/terms" style={[{ color: colors.textMuted, fontSize: 14 }, fontStyle({ fontWeight: '700' }, false)]}>
-            Terms of Use
-          </Link>
-        </View>
-      </View>
+      <SiteFooter />
     </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  header: { height: 64, borderBottomWidth: 1, alignItems: 'center', paddingHorizontal: spacing.xl },
-  headerInner: { flex: 1, width: '100%', maxWidth: PAGE_MAX, flexDirection: 'row', alignItems: 'center', gap: spacing.xl },
-  brand: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   hero: { gap: spacing.xl },
   pill: { alignSelf: 'flex-start', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999 },
   ctaRow: { flexDirection: 'row', gap: spacing.md, marginTop: spacing.sm },
@@ -325,6 +281,4 @@ const styles = StyleSheet.create({
   storeButton: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, minHeight: TAP + 14, paddingHorizontal: 24, paddingVertical: 8, borderRadius: radius.md },
   browserLink: { alignSelf: 'center', paddingVertical: spacing.xs },
   closingButton: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, height: 56, paddingHorizontal: 28, borderRadius: radius.md },
-  footer: { borderTopWidth: 1, paddingVertical: spacing.xl, paddingHorizontal: spacing.xl, alignItems: 'center' },
-  footerInner: { width: '100%', maxWidth: PAGE_MAX, flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.lg },
 });
