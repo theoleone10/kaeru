@@ -23,7 +23,7 @@ npm run web        # dev server at http://localhost:8081
 npm run build:web  # static site in dist/
 ```
 
-- **Hosting.** `dist/` is a static single-page app. The host must send `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp` (SQLite in the browser needs them). `public/_headers` and `public/_redirects` do this on Netlify and Cloudflare Pages. GitHub Pages can't set headers, so it won't work there.
+- **Hosting.** `dist/` is a static single-page app. The host must send `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp` (SQLite in the browser needs them). On Cloudflare (Workers), `wrangler.jsonc` serves `index.html` for every app path and `public/_headers` sets the headers: build with `npx expo export -p web`, deploy with `npx wrangler deploy`. GitHub Pages can't set headers, so it won't work there.
 - **Accounts.** Build with the same `EXPO_PUBLIC_SUPABASE_*` variables, and add the site's `/auth-callback` address to Supabase's redirect URLs. Google sign-in redirects the whole page instead of opening a popup.
 - **One tab at a time.** The browser lets one tab open the database, so a second tab offers to take over (`src/web/SingleTab.web.tsx`).
 - **Keyboard.** Enter checks and continues in quizzes and reviews; flashcards take Space or Enter to show the answer, 1 to 4 to grade and Z to undo; kana questions take 1 to 4.
