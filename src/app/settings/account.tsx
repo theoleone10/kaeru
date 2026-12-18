@@ -14,6 +14,7 @@ import { ANKI_MEDIA_NOTE, uploadProgress } from '@/sync/cloud';
 import { recheckCloudLink } from '@/sync/useCloudSync';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
+import { ON_THIS_DEVICE } from '@/platform/device';
 
 /** Account, cloud backup, backup files, sign out and delete. */
 function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
@@ -32,7 +33,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
       <View>
         {configured && (
           <View style={{ gap: spacing.md, paddingBottom: spacing.md }}>
-            <T variant="muted">Progress is only on this phone. Sign in to back it up.</T>
+            <T variant="muted">{`Progress is only ${ON_THIS_DEVICE}. Sign in to back it up.`}</T>
             <Button label="Sign in" onPress={() => router.push('/sign-in')} />
           </View>
         )}
@@ -65,7 +66,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
   }, 'Backup failed');
 
   const confirmSignOut = () =>
-    Alert.alert('Sign out?', 'Your progress stays on this phone. Log in again any time to keep backing it up.', [
+    Alert.alert('Sign out?', `Your progress stays ${ON_THIS_DEVICE}. Log in again any time to keep backing it up.`, [
       { text: 'Cancel', style: 'cancel' },
       {
         text: 'Sign out',
@@ -82,7 +83,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
   const confirmDelete = () =>
     Alert.alert(
       'Delete your account?',
-      `This permanently deletes your account and the progress backed up to it. Progress on this phone is kept. This cannot be undone.${user.app_metadata?.provider === 'apple' ? ' Apple will ask you to confirm.' : ''}`,
+      `This permanently deletes your account and the progress backed up to it. Progress ${ON_THIS_DEVICE} is kept. This cannot be undone.${user.app_metadata?.provider === 'apple' ? ' Apple will ask you to confirm.' : ''}`,
       [
         { text: 'Cancel', style: 'cancel' },
         {

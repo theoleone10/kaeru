@@ -27,6 +27,7 @@ import { SpeakButton } from './SpeakButton';
 import { showToast } from './Toast';
 import { Button, ProgressBar, T } from './ui';
 import { useSidePadding } from '../theme/layout';
+import { useKeys } from '../web/keys';
 
 interface Current {
   /** Absent in a quiz: quiz answers don't touch the SRS until the quiz is over. */
@@ -346,6 +347,9 @@ function Session({
     if (phase.kind === 'done' && onFinished) onFinished(summary);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [phase.kind]);
+
+  // Browser keys: Enter moves on from a result (as Continue does), Escape closes the session.
+  useKeys({ Enter: phase.kind === 'result' && !current?.sentence ? () => void next() : undefined, Escape: onClose });
 
   const closeButton = onClose ? (
     <Pressable onPress={onClose} accessibilityRole="button" accessibilityLabel={closeLabel} hitSlop={8} style={styles.close}>

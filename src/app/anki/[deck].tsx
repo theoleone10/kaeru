@@ -30,6 +30,7 @@ import { playSound } from '@/sound/sounds';
 import { useApp } from '@/state/AppProvider';
 import { LIP, radius, spacing } from '@/theme/colors';
 import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
+import { useKeys } from '@/web/keys';
 
 /** New cards one tap on "Learn more today" adds. */
 const MORE_NEW = 10;
@@ -253,6 +254,19 @@ export default function AnkiStudy() {
     setFinished(null);
     setShowing({ card, side: 'question', shownAt: clock(), previews: null });
   };
+
+  // Browser keys, as in Anki on a computer: Space or Enter shows the answer (then means Good),
+  // 1 to 4 answer Again, Hard, Good, Easy, and Z undoes the last answer.
+  const answering = !!showing?.previews;
+  useKeys({
+    ' ': () => (answering ? void grade(3) : reveal()),
+    Enter: () => (answering ? void grade(3) : reveal()),
+    '1': answering ? () => void grade(1) : undefined,
+    '2': answering ? () => void grade(2) : undefined,
+    '3': answering ? () => void grade(3) : undefined,
+    '4': answering ? () => void grade(4) : undefined,
+    z: () => void undo(),
+  });
 
   const more = () => {
     if (!showing || !session) return;
