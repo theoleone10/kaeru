@@ -17,6 +17,11 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
       <T variant="small" color={colors.textFaint}>
         Last updated {doc.updated}
       </T>
+      {doc.intro ? (
+        <T variant="body" style={{ fontSize: 15, lineHeight: 23 }} color={colors.textMuted}>
+          {doc.intro}
+        </T>
+      ) : null}
       {doc.sections.map((s) => (
         <View key={s.heading} style={{ gap: spacing.xs }}>
           <T variant="body" style={{ fontSize: 17, lineHeight: 24, fontWeight: '800' }}>
