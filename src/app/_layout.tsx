@@ -6,7 +6,7 @@ import { ZenKakuGothicNew_700Bold } from '@expo-google-fonts/zen-kaku-gothic-new
 import { ZenKakuGothicNew_900Black } from '@expo-google-fonts/zen-kaku-gothic-new/900Black';
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
-import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
+import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider, type NativeStackHeaderProps } from 'expo-router';
 import { SQLiteProvider } from 'expo-sqlite';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -17,6 +17,7 @@ import { AuthProvider, useAuth } from '@/auth/AuthProvider';
 import { GoalCelebration } from '@/components/GoalCelebration';
 import { LoadingScreen } from '@/components/LoadingScreen';
 import { ToastHost } from '@/components/Toast';
+import { WebStackHeader } from '@/components/WebTopNav';
 import { migrate } from '@/db/migrations';
 import { AppProvider, useApp } from '@/state/AppProvider';
 import { useMilestoneSounds } from '@/sound/useMilestoneSounds';
@@ -25,6 +26,7 @@ import { useAppTimeTracking } from '@/time/useAppTimeTracking';
 import { TimeProvider } from '@/time/TimeProvider';
 import { FONTS } from '@/theme/colors';
 import { installWebAlert } from '@/web/alert';
+import { useWebNav } from '@/web/nav';
 import { keepBrowserStorage } from '@/web/storage';
 import { SingleTab } from '@/web/SingleTab';
 import { WebAlertHost } from '@/web/WebAlertHost';
@@ -59,6 +61,7 @@ export const unstable_settings = Platform.OS === 'web' ? { initialRouteName: '(t
 function ThemedStack({ onReady }: { onReady: () => void }) {
   const { colors, isDark } = useApp();
   const { onboarded } = useAuth();
+  const webNav = useWebNav();
   useNotificationTaps();
   useCloudSync();
   useAppTimeTracking();
@@ -81,6 +84,8 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           headerTitleStyle: { fontFamily: FONTS.extra, fontSize: 17, color: colors.text },
           headerTintColor: colors.accentInk,
           headerBackButtonDisplayMode: 'minimal',
+          // In a wide browser window every page with a header keeps the site's menu bar (WebTopNav.tsx).
+          ...(webNav ? { header: (props: NativeStackHeaderProps) => <WebStackHeader {...props} /> } : null),
         }}
       >
         <Stack.Protected guard={onboarded}>

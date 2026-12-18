@@ -16,6 +16,7 @@ import { Mascot } from '@/components/Mascot';
 import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp, useNow } from '@/state/AppProvider';
+import { useWebNav } from '@/web/nav';
 import { dayKey } from '@/stats/dates';
 import { spacing } from '@/theme/colors';
 import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
@@ -50,6 +51,7 @@ export default function Decks() {
   const { colors, settings, isDark } = useApp();
   const insets = useSafeAreaInsets();
   const space = useTabBarSpace();
+  const webNav = useWebNav();
   const [decks, setDecks] = useState<DeckNode[] | null>(null);
   const [progress, setProgress] = useState<{ phase: ImportPhase; fraction: number } | null>(null);
   /** Starter words not in the collection (all of them until it's added). */
@@ -188,15 +190,20 @@ export default function Decks() {
     // The page pads itself under the status bar, the same way the Line does, so iOS mustn't add its own inset too.
     <ScrollView contentInsetAdjustmentBehavior="never" automaticallyAdjustContentInsets={false} style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: insets.top + spacing.sm, paddingBottom: space + spacing.lg }]}>
       <View style={styles.topBar}>
-        <Pressable
-          onPress={() => router.push('/profile')}
-          accessibilityRole="button"
-          accessibilityLabel="You: your progress and settings"
-          hitSlop={4}
-          style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
-        >
-          <Avatar size={40} />
-        </Pressable>
+        {/* In a wide browser You is in the menu bar. */}
+        {webNav ? (
+          <View />
+        ) : (
+          <Pressable
+            onPress={() => router.push('/profile')}
+            accessibilityRole="button"
+            accessibilityLabel="You: your progress and settings"
+            hitSlop={4}
+            style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
+          >
+            <Avatar size={40} />
+          </Pressable>
+        )}
         <View style={styles.topRight}>
           <ClockButton />
           <Pressable

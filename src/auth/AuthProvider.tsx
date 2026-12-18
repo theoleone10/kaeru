@@ -41,6 +41,12 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 
 export const AUTH_REDIRECT = 'auth-callback';
 
+/**
+ * The browser version opens on its welcome page the first time even when no account service is
+ * set up (the apps skip welcome and setup then). Onboarding is then kept in the database alone.
+ */
+const SHOW_WELCOME_WITHOUT_ACCOUNTS = Platform.OS === 'web';
+
 function client() {
   if (!supabase) throw new Error('Accounts are not set up for this build.');
   return supabase;
@@ -55,10 +61,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [onboarded, setOnboarded] = useState(false);
   const [returning, setReturning] = useState(false);
-  const [ready, setReady] = useState(!authConfigured);
+  const [ready, setReady] = useState(!authConfigured && !SHOW_WELCOME_WITHOUT_ACCOUNTS);
 
   useEffect(() => {
-    if (!supabase) return;
+    if (!supabase) {
+      // No accounts: the browser still opens on its welcome page the first time.
+      if (SHOW_WELCOME_WITHOUT_ACCOUNTS) {
+        getKv(db, 'meta')
+          .then((meta) => setOnboarded(meta.onboarded === true))
+          .catch(() => setOnboarded(true))
+          .finally(() => setReady(true));
+      }
+      return;
+    }
     let alive = true;
     (async () => {
       const meta = await getKv(db, 'meta');
@@ -217,7 +232,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       configured: authConfigured,
       session,
       user: session?.user ?? null,
-      onboarded: !authConfigured || onboarded,
+      onboarded: (!authConfigured && !SHOW_WELCOME_WITHOUT_ACCOUNTS) || onboarded,
       returning,
       finishOnboarding,
       signInWithApple,
