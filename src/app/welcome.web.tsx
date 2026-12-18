@@ -1,3 +1,4 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link, Redirect, router } from 'expo-router';
 import { useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
@@ -7,8 +8,10 @@ import { Mascot } from '@/components/Mascot';
 import { Button, fontStyle, IconTile, T } from '@/components/ui';
 import { curriculum } from '@/content/loader';
 import { LEVELS } from '@/content/types';
+import { APP_STORE_URL } from '@/share/milestones';
 import { useApp } from '@/state/AppProvider';
-import { radius, spacing, type Palette } from '@/theme/colors';
+import { radius, spacing, TAP, type Palette } from '@/theme/colors';
+import { onAppleMobileWeb } from '@/web/appStore';
 
 /** Widest the page's content grows. */
 const PAGE_MAX = 1120;
@@ -46,6 +49,33 @@ function TextLink({ label, onPress }: { label: string; onPress: () => void }) {
   );
 }
 
+/** Goes to Kaeru's page on the App Store in this tab (Safari hands it to the App Store app). */
+const openAppStore = () => window.location.assign(APP_STORE_URL);
+
+/** The App Store's black "Download on the App Store" button, for iPhones and iPads. */
+function AppStoreButton({ inverted }: { inverted?: boolean }) {
+  const bg = inverted ? '#FFFFFF' : '#000000';
+  const fg = inverted ? '#000000' : '#FFFFFF';
+  return (
+    <Pressable
+      onPress={openAppStore}
+      accessibilityRole="link"
+      accessibilityLabel="Download Kaeru on the App Store"
+      style={({ pressed }) => [styles.storeButton, { backgroundColor: bg, opacity: pressed ? 0.85 : 1 }]}
+    >
+      <Ionicons name="logo-apple" size={30} color={fg} />
+      <View>
+        <T variant="small" color={fg} jp={false} style={{ fontSize: 12, lineHeight: 14, fontWeight: '600' }}>
+          Download on the
+        </T>
+        <T variant="body" color={fg} jp={false} style={{ fontSize: 22, lineHeight: 26, fontWeight: '700', letterSpacing: -0.3 }}>
+          App Store
+        </T>
+      </View>
+    </Pressable>
+  );
+}
+
 function Section({ children, background, padV = 72 }: { children: ReactNode; background?: string; padV?: number }) {
   return (
     <View style={{ backgroundColor: background, paddingVertical: padV, paddingHorizontal: spacing.xl, alignItems: 'center' }}>
@@ -57,6 +87,7 @@ function Section({ children, background, padV = 72 }: { children: ReactNode; bac
 /**
  * The browser's landing page, shown the first time someone opens Kaeru on the web: what it is,
  * how it works, and the way in. The apps open on their own welcome screen (welcome.tsx) instead.
+ * On an iPhone or iPad the way in is the App Store, with the browser version a step below it.
  */
 export default function Landing() {
   const { colors, lines, isDark } = useApp();
@@ -64,6 +95,7 @@ export default function Landing() {
   const { width } = useWindowDimensions();
   const wide = width >= HERO_TWO_COLUMN;
   const shadow = isDark ? undefined : '0px 12px 40px rgba(27,31,51,0.12)';
+  const [appleMobile] = useState(onAppleMobileWeb);
 
   // Logged out of an account: straight to logging in.
   if (returning) return <Redirect href="/login" />;
@@ -123,7 +155,12 @@ export default function Landing() {
           <View style={{ flex: 1 }} />
           {configured && <TextLink label="Sign in" onPress={signIn} />}
           {/* On a phone the hero's own button is right below; the header keeps just Sign in. */}
-          {width >= 600 && <Button label="Get started" onPress={start} small style={{ minWidth: 140 }} />}
+          {width >= 600 &&
+            (appleMobile ? (
+              <Button label="Get the app" onPress={openAppStore} small style={{ minWidth: 140 }} />
+            ) : (
+              <Button label="Get started" onPress={start} small style={{ minWidth: 140 }} />
+            ))}
         </View>
       </View>
 
@@ -144,13 +181,29 @@ export default function Landing() {
             <T variant="muted" style={{ fontSize: 19, lineHeight: 28, maxWidth: 520 }}>
               Kaeru lays out every JLPT grammar point as a train line. Learn a stop, review it when it is due, and watch your line light up.
             </T>
-            <View style={[styles.ctaRow, wide ? null : { flexDirection: 'column', alignItems: 'stretch' }]}>
-              <Button label="Get started" onPress={start} style={wide ? { minWidth: 200 } : undefined} />
-              {configured && <Button label="I already have an account" kind="secondary" onPress={signIn} style={wide ? { minWidth: 240 } : undefined} />}
-            </View>
-            <T variant="small" color={colors.textMuted}>
-              {configured ? 'You can start without an account and add one later.' : 'No account needed. Your progress stays in this browser.'}
-            </T>
+            {appleMobile ? (
+              <View style={[styles.ctaRow, { flexDirection: 'column', alignItems: wide ? 'flex-start' : 'stretch' }]}>
+                <AppStoreButton />
+                <T variant="small" color={colors.textMuted}>
+                  {"Kaeru is made for iPhone and iPad, with daily reminders that a browser can't send."}
+                </T>
+                <Pressable onPress={start} accessibilityRole="link" hitSlop={8} style={styles.browserLink}>
+                  <T variant="body" color={colors.accentInk} jp={false} style={{ fontWeight: '700' }}>
+                    Or use Kaeru in this browser
+                  </T>
+                </Pressable>
+              </View>
+            ) : (
+              <>
+                <View style={[styles.ctaRow, wide ? null : { flexDirection: 'column', alignItems: 'stretch' }]}>
+                  <Button label="Get started" onPress={start} style={wide ? { minWidth: 200 } : undefined} />
+                  {configured && <Button label="I already have an account" kind="secondary" onPress={signIn} style={wide ? { minWidth: 240 } : undefined} />}
+                </View>
+                <T variant="small" color={colors.textMuted}>
+                  {configured ? 'You can start without an account and add one later.' : 'No account needed. Your progress stays in this browser.'}
+                </T>
+              </>
+            )}
           </View>
           <View style={[wide ? { flex: 1, paddingLeft: spacing.xxl } : { marginTop: spacing.xl }]}>{preview}</View>
         </View>
@@ -214,12 +267,16 @@ export default function Landing() {
               It takes a minute to set up, and your first lesson is a few minutes more.
             </T>
           </View>
-          <Pressable onPress={start} accessibilityRole="button" style={({ pressed }) => [styles.closingButton, { backgroundColor: colors.surface, opacity: pressed ? 0.85 : 1 }]}>
-            <T variant="body" color={colors.accentInk} jp={false} style={{ fontWeight: '800', fontSize: 17 }}>
-              Get started
-            </T>
-            <Icon name="chevronRight" size={18} color={colors.accentInk} strokeWidth={2.6} />
-          </Pressable>
+          {appleMobile ? (
+            <AppStoreButton inverted />
+          ) : (
+            <Pressable onPress={start} accessibilityRole="button" style={({ pressed }) => [styles.closingButton, { backgroundColor: colors.surface, opacity: pressed ? 0.85 : 1 }]}>
+              <T variant="body" color={colors.accentInk} jp={false} style={{ fontWeight: '800', fontSize: 17 }}>
+                Get started
+              </T>
+              <Icon name="chevronRight" size={18} color={colors.accentInk} strokeWidth={2.6} />
+            </Pressable>
+          )}
         </View>
       </Section>
 
@@ -265,6 +322,8 @@ const styles = StyleSheet.create({
   step: { gap: spacing.sm },
   stepNumber: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', marginBottom: spacing.xs },
   closing: { gap: spacing.xl },
+  storeButton: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, minHeight: TAP + 14, paddingHorizontal: 24, paddingVertical: 8, borderRadius: radius.md },
+  browserLink: { alignSelf: 'center', paddingVertical: spacing.xs },
   closingButton: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm, height: 56, paddingHorizontal: 28, borderRadius: radius.md },
   footer: { borderTopWidth: 1, paddingVertical: spacing.xl, paddingHorizontal: spacing.xl, alignItems: 'center' },
   footerInner: { width: '100%', maxWidth: PAGE_MAX, flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.lg },
