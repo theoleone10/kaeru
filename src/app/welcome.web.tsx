@@ -163,7 +163,8 @@ export default function Landing() {
   );
 
   return (
-    <ScrollView ref={scroll} style={{ backgroundColor: colors.background }}>
+    // The header (first child) stays at the top while the page scrolls under it.
+    <ScrollView ref={scroll} style={{ backgroundColor: colors.background }} stickyHeaderIndices={[0]}>
       <SiteHeader homeLink={false}>
         <View style={styles.headerLinks}>
           {width >= HEADER_LINKS && (
