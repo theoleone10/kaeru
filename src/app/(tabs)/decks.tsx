@@ -2,7 +2,7 @@ import { router, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Alert, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { exportDeck } from '@/anki/exporter';
 import { ankiChanged, useAnkiVersion } from '@/anki/changes';
 import { pickAndImportAnki, type ImportPhase } from '@/anki/importer';
@@ -17,6 +17,7 @@ import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp, useNow } from '@/state/AppProvider';
 import { useTourTarget } from '@/tour/useTourTarget';
+import { useWebNav } from '@/web/nav';
 import { dayKey } from '@/stats/dates';
 import { spacing } from '@/theme/colors';
 import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
@@ -51,6 +52,7 @@ export default function Decks() {
   const { colors, settings, isDark } = useApp();
   const insets = useSafeAreaInsets();
   const space = useTabBarSpace();
+  const webNav = useWebNav();
   const [decks, setDecks] = useState<DeckNode[] | null>(null);
   const [progress, setProgress] = useState<{ phase: ImportPhase; fraction: number } | null>(null);
   /** Starter words not in the collection (all of them until it's added). */
@@ -191,15 +193,20 @@ export default function Decks() {
     // The page pads itself under the status bar, the same way the Line does, so iOS mustn't add its own inset too.
     <ScrollView contentInsetAdjustmentBehavior="never" automaticallyAdjustContentInsets={false} style={{ backgroundColor: colors.background }} contentContainerStyle={[styles.content, { paddingHorizontal: side, paddingTop: insets.top + spacing.sm, paddingBottom: space + spacing.lg }]}>
       <View style={styles.topBar}>
-        <Pressable
-          onPress={() => router.push('/profile')}
-          accessibilityRole="button"
-          accessibilityLabel="You: your progress and settings"
-          hitSlop={4}
-          style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
-        >
-          <Avatar size={40} />
-        </Pressable>
+        {/* In a wide browser You is in the menu bar. */}
+        {webNav ? (
+          <View />
+        ) : (
+          <Pressable
+            onPress={() => router.push('/profile')}
+            accessibilityRole="button"
+            accessibilityLabel="You: your progress and settings"
+            hitSlop={4}
+            style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
+          >
+            <Avatar size={40} />
+          </Pressable>
+        )}
         <View style={styles.topRight}>
           <ClockButton />
           <Pressable
@@ -278,11 +285,17 @@ export default function Decks() {
           {empty && (
             <View>
               <Section label="Importing from Anki">
-                {[
-                  'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
-                  'Save it where your iPhone or iPad can reach it, like iCloud Drive or AirDrop to Files.',
-                  'Tap Import an Anki deck and pick the file.',
-                ].map((t, i) => (
+                {(Platform.OS === 'web'
+                  ? [
+                      'In Anki: File → Export → “Anki Deck Package”, with scheduling included.',
+                      'Click Import an Anki deck and pick the file. Pictures and audio stay in Anki: the browser version brings over the text and your progress.',
+                    ]
+                  : [
+                      'In Anki on your computer: File → Export → “Anki Deck Package”, with scheduling and media included.',
+                      'Save it where your iPhone or iPad can reach it, like iCloud Drive or AirDrop to Files.',
+                      'Tap Import an Anki deck and pick the file.',
+                    ]
+                ).map((t, i) => (
                   <View key={i} style={styles.howRow}>
                     <View style={[styles.howNum, { backgroundColor: colors.accentSoft }]}>
                       <T variant="small" color={colors.accentInk} style={{ fontWeight: '800' }} jp={false} maxScale={1.3}>

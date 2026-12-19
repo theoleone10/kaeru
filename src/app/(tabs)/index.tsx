@@ -26,6 +26,7 @@ import { startOfLocalDay } from '@/stats/dates';
 import { useDayMilestones } from '@/sound/useMilestoneSounds';
 import { useTourTarget } from '@/tour/useTourTarget';
 import { useApp } from '@/state/AppProvider';
+import { useWebNav } from '@/web/nav';
 import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing } from '@/theme/colors';
 import { isTwoColumn, READABLE_WIDTH, sidePadding, TOP_BAR_HEIGHT, WIDE_WIDTH } from '@/theme/layout';
@@ -89,8 +90,9 @@ export default function Line() {
   const [cardH, setCardH] = useState(150);
   // The buttons float over the map, as on a metro map app; the map starts under them.
   const [barH, setBarH] = useState(insets.top + 112);
-  // The card floats just above the raised Go button.
-  const cardBottom = barTop + 50;
+  // The card floats just above the raised Go button (in a wide browser, Go is in the menu bar at the top).
+  const webNav = useWebNav();
+  const cardBottom = webNav ? spacing.xl : barTop + 50;
   const lift = isDark ? undefined : SHADOW;
 
   const levelsTarget = useTourTarget('lineLevels');
@@ -131,15 +133,20 @@ export default function Line() {
     <View style={[styles.topBar, { paddingTop: insets.top + spacing.sm, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setBarH(e.nativeEvent.layout.height)}>
       {/* Same height and spacing as the Cards page's top bar, so the buttons line up on both. */}
       <View style={[styles.row, styles.barRow]}>
-        <Pressable
-          onPress={() => router.push('/profile')}
-          accessibilityRole="button"
-          accessibilityLabel="You: your progress and settings"
-          hitSlop={4}
-          style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
-        >
-          <Avatar size={40} />
-        </Pressable>
+        {/* In a wide browser You and the streak are in the menu bar. */}
+        {webNav ? (
+          <View style={styles.round} />
+        ) : (
+          <Pressable
+            onPress={() => router.push('/profile')}
+            accessibilityRole="button"
+            accessibilityLabel="You: your progress and settings"
+            hitSlop={4}
+            style={({ pressed }) => [styles.round, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.94 : 1 }] }]}
+          >
+            <Avatar size={40} />
+          </Pressable>
+        )}
         <View style={{ flex: 1, alignItems: 'center' }}>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 2, paddingVertical: 6 }} style={{ flexGrow: 0, marginVertical: -3 }}>
             {levelPicker}
@@ -150,19 +157,21 @@ export default function Line() {
         </View>
       </View>
       <View style={styles.row}>
-        <Pressable
-          {...streakTarget}
-          onPress={() => router.push('/progress')}
-          accessibilityRole="button"
-          accessibilityLabel={`${streak.days} day streak. Open progress.`}
-          hitSlop={4}
-          style={({ pressed }) => [styles.streak, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.96 : 1 }] }]}
-        >
-          <Flame size={18} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surface} />
-          <T variant="body" color={streak.goalMetToday ? colors.flameText : colors.textMuted} jp={false} maxScale={1.3} style={{ fontWeight: '800', fontSize: 15, lineHeight: 20, fontVariant: ['tabular-nums'] }}>
-            {streak.days}
-          </T>
-        </Pressable>
+        {!webNav && (
+          <Pressable
+            {...streakTarget}
+            onPress={() => router.push('/progress')}
+            accessibilityRole="button"
+            accessibilityLabel={`${streak.days} day streak. Open progress.`}
+            hitSlop={4}
+            style={({ pressed }) => [styles.streak, { backgroundColor: colors.surface, boxShadow: lift, transform: [{ scale: pressed ? 0.96 : 1 }] }]}
+          >
+            <Flame size={18} color={streak.goalMetToday ? colors.flame : colors.textFaint} core={streak.goalMetToday ? undefined : colors.surface} />
+            <T variant="body" color={streak.goalMetToday ? colors.flameText : colors.textMuted} jp={false} maxScale={1.3} style={{ fontWeight: '800', fontSize: 15, lineHeight: 20, fontVariant: ['tabular-nums'] }}>
+              {streak.days}
+            </T>
+          </Pressable>
+        )}
         <View style={{ flex: 1 }} />
         <Pressable
           {...searchTarget}

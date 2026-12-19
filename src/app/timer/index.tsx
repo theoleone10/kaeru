@@ -1,13 +1,13 @@
-import { File } from 'expo-file-system';
 import * as Haptics from 'expo-haptics';
 import { router, Stack } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
-import { Alert, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 import { mix } from '@/components/FormControls';
 import { Icon } from '@/components/Icon';
 import { Button, IconButton, ProgressBar, Section, Stat, T } from '@/components/ui';
+import { pickFile } from '@/platform/files';
 import { useApp, useNow } from '@/state/AppProvider';
 import { dailyTotals, entryDuration, formatClock, formatDuration, formatTimeOfDay, parseTogglCsv } from '@/time/model';
 import { daysLeftInWeek, goalActiveOn, goalDoneMs, repeatLabel } from '@/time/goals';
@@ -90,9 +90,9 @@ export default function StudyTime() {
 
   const importToggl = async () => {
     try {
-      const file = await File.pickFileAsync({ mimeTypes: ['text/csv', 'text/comma-separated-values', 'text/plain', 'application/octet-stream'] });
-      if (file.canceled) return;
-      const parsed = parseTogglCsv(await file.result.text());
+      const file = await pickFile(['text/csv', 'text/comma-separated-values', 'text/plain', 'application/octet-stream']);
+      if (!file) return;
+      const parsed = parseTogglCsv(await file.text());
       const added = await importEntries(db, parsed);
       await refresh();
       Alert.alert('Import finished', `Added ${added} of ${parsed.length} entries${added < parsed.length ? ' (the rest were already here)' : ''}.`);
@@ -113,7 +113,8 @@ export default function StudyTime() {
     Alert.alert('Time tracking', undefined, [
       { text: 'Time goals', onPress: () => router.push('/track/goals') },
       { text: 'Add a past entry', onPress: () => router.push('/track/entry') },
-      { text: 'Set up iPhone Shortcuts', onPress: () => router.push('/track/shortcuts') },
+      // Shortcuts and Siri aren't in the browser.
+      ...(Platform.OS !== 'web' ? [{ text: 'Set up iPhone Shortcuts', onPress: () => router.push('/track/shortcuts') }] : []),
       { text: 'Manage activities', onPress: () => router.push('/track/activities') },
       { text: 'Import from Toggl (CSV)', onPress: importToggl },
       { text: 'Cancel', style: 'cancel' },

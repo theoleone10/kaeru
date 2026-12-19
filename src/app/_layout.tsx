@@ -6,7 +6,7 @@ import { ZenKakuGothicNew_700Bold } from '@expo-google-fonts/zen-kaku-gothic-new
 import { ZenKakuGothicNew_900Black } from '@expo-google-fonts/zen-kaku-gothic-new/900Black';
 import { useFonts } from 'expo-font';
 import * as Notifications from 'expo-notifications';
-import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider } from 'expo-router';
+import { DarkTheme, DefaultTheme, router, Stack, ThemeProvider, type NativeStackHeaderProps } from 'expo-router';
 import { SQLiteProvider } from 'expo-sqlite';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -18,6 +18,7 @@ import { GoalCelebration } from '@/components/GoalCelebration';
 import { LoadingScreen } from '@/components/LoadingScreen';
 import { ToastHost } from '@/components/Toast';
 import { TourOverlay } from '@/components/TourOverlay';
+import { WebStackHeader } from '@/components/WebTopNav';
 import { migrate } from '@/db/migrations';
 import { AppProvider, useApp } from '@/state/AppProvider';
 import { useMilestoneSounds } from '@/sound/useMilestoneSounds';
@@ -25,10 +26,18 @@ import { useCloudSync } from '@/sync/useCloudSync';
 import { useAppTimeTracking } from '@/time/useAppTimeTracking';
 import { TimeProvider } from '@/time/TimeProvider';
 import { FONTS } from '@/theme/colors';
+import { installWebAlert } from '@/web/alert';
+import { useWebNav } from '@/web/nav';
+import { keepBrowserStorage } from '@/web/storage';
+import { SingleTab } from '@/web/SingleTab';
+import { WebAlertHost } from '@/web/WebAlertHost';
 import { useReviewsWidget } from '@/widget/useReviewsWidget';
 
 // The native splash (plain blue) stays up until the loading screen has drawn over it.
 SplashScreen.preventAutoHideAsync().catch(() => undefined);
+// In the browser: Kaeru's own dialogs for Alert.alert, and ask the browser to keep progress.
+installWebAlert();
+keepBrowserStorage();
 
 function useNotificationTaps() {
   useEffect(() => {
@@ -44,9 +53,16 @@ function useNotificationTaps() {
   }, []);
 }
 
+/**
+ * In a browser someone can open (or reload) any screen by its address. Putting the tabs under
+ * it means that screen's back button and close button still lead home.
+ */
+export const unstable_settings = Platform.OS === 'web' ? { initialRouteName: '(tabs)' } : {};
+
 function ThemedStack({ onReady }: { onReady: () => void }) {
   const { colors, isDark } = useApp();
   const { onboarded } = useAuth();
+  const webNav = useWebNav();
   useNotificationTaps();
   useCloudSync();
   useAppTimeTracking();
@@ -69,6 +85,8 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
           headerTitleStyle: { fontFamily: FONTS.extra, fontSize: 17, color: colors.text },
           headerTintColor: colors.accentInk,
           headerBackButtonDisplayMode: 'minimal',
+          // In a wide browser window every page with a header keeps the site's menu bar (WebTopNav.tsx).
+          ...(webNav ? { header: (props: NativeStackHeaderProps) => <WebStackHeader {...props} /> } : null),
         }}
       >
         <Stack.Protected guard={onboarded}>
@@ -116,6 +134,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
         <Stack.Screen name="timer/[action]" options={{ headerShown: false, animation: 'none' }} />
         <Stack.Screen name="legal/privacy" options={{ title: 'Privacy Policy' }} />
         <Stack.Screen name="legal/terms" options={{ title: 'Terms of Use' }} />
+        <Stack.Screen name="support" options={{ title: 'Support' }} />
       </Stack>
       {onboarded && <GoalCelebration />}
       {onboarded && <TourOverlay />}
@@ -126,8 +145,6 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
 
 export default function RootLayout() {
   // Keep the splash screen up until the fonts are ready (no flash of system font).
-  const [ready, setReady] = useState(false);
-  const markReady = useCallback(() => setReady(true), []);
   const [fontsLoaded, fontError] = useFonts({
     Inter_500Medium,
     Inter_700Bold,
@@ -139,16 +156,30 @@ export default function RootLayout() {
   if (!fontsLoaded && !fontError) return null;
   return (
     <SafeAreaProvider>
+      {/* In the browser only one tab can have the database open (see SingleTab.web.tsx). */}
+      <SingleTab>
+        <App />
+      </SingleTab>
+    </SafeAreaProvider>
+  );
+}
+
+function App() {
+  const [ready, setReady] = useState(false);
+  const markReady = useCallback(() => setReady(true), []);
+  return (
+    <>
       <SQLiteProvider databaseName="grammar.db" onInit={migrate}>
         <AppProvider>
           <AuthProvider>
             <TimeProvider>
               <ThemedStack onReady={markReady} />
+              <WebAlertHost />
             </TimeProvider>
           </AuthProvider>
         </AppProvider>
       </SQLiteProvider>
       <LoadingScreen ready={ready} />
-    </SafeAreaProvider>
+    </>
   );
 }

@@ -3,7 +3,7 @@ import * as Haptics from 'expo-haptics';
 import { router } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { accountLabel, useAuth } from '@/auth/AuthProvider';
 import { Avatar } from '@/components/Avatar';
 import { Flame } from '@/components/Flame';
@@ -245,7 +245,8 @@ export default function Profile() {
           <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
           {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
           <NavRow glyph="あ" label="Kana and placement" page="kana" />
-          <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />
+          {/* Reminders are phone notifications; the browser version has none. */}
+          {Platform.OS !== 'web' && <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />}
           <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
           <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
           <NavRow glyph="?" label="Help and about" page="about" />

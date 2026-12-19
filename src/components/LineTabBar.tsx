@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { goColor, useGo } from '../daily/useGo';
 import { useApp } from '../state/AppProvider';
 import { useTourTarget } from '../tour/useTourTarget';
+import { useWebNav } from '../web/nav';
 import { Icon, type IconName } from './Icon';
 import { T } from './ui';
 
@@ -20,12 +21,17 @@ const barBottom = (inset: number) => (inset > 0 ? Math.max(12, inset - 6) : 16);
 /** How much room a tab screen leaves at its bottom so its last row clears the floating bar and the raised Go button. */
 export function useTabBarSpace(): number {
   const insets = useSafeAreaInsets();
+  // In a wide browser window the menu bar is at the top, so the bottom only needs a margin.
+  const webNav = useWebNav();
+  if (webNav) return 24;
   return barBottom(insets.bottom) + BAR_H + 24;
 }
 
 /** Where the floating bar's top edge sits above the bottom of the screen (for cards that float just above it). */
 export function useTabBarTop(): number {
   const insets = useSafeAreaInsets();
+  const webNav = useWebNav();
+  if (webNav) return 0;
   return barBottom(insets.bottom) + BAR_H;
 }
 
