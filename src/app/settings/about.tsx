@@ -1,4 +1,5 @@
 import { Linking, Platform, Share, View } from 'react-native';
+import { startTour } from '@/tour/tour';
 import { Group, LinkRow, Page } from '@/components/SettingsRows';
 import { ShareMilestone } from '@/components/ShareMilestone';
 import { T } from '@/components/ui';
@@ -35,6 +36,9 @@ export default function About() {
           <LinkRow label="Tell a friend" chevron onPress={() => Share.share({ message: TELL_A_FRIEND_MESSAGE })} />
         </Group>
       )}
+      <Group>
+        <LinkRow label="Take the tour again" chevron onPress={startTour} />
+      </Group>
       <Group>
         <LinkRow label="Privacy Policy" href="/legal/privacy" />
         <LinkRow label="Terms of Use" href="/legal/terms" />
