@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>%WEB_TITLE%</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Kaeru" />
+    <!-- Safari on iPhone and iPad shows a banner that opens Kaeru on the App Store (the id in eas.json),
+         or, when the app is installed, opens it straight away (app-argument). -->
+    <meta name="apple-itunes-app" content="app-id=6821724249, app-argument=kaeru://" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        overflow: hidden;
+        /* The loading screen's blue, so there's no white flash before the app draws. */
+        background-color: #48559c;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>Kaeru needs JavaScript turned on to run in the browser.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

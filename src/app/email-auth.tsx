@@ -9,6 +9,7 @@ import { useApp } from '@/state/AppProvider';
 import { maxFontScale } from '@/theme/textScale';
 import { radius, spacing, TAP } from '@/theme/colors';
 import { READABLE_WIDTH, useSidePadding } from '@/theme/layout';
+import { ON_THIS_DEVICE } from '@/platform/device';
 
 /** Email + password sign-in and sign-up. */
 export default function EmailAuth() {
@@ -46,7 +47,7 @@ export default function EmailAuth() {
       } else {
         const needsConfirm = await signUpWithEmail(email, password);
         if (needsConfirm) {
-          Alert.alert('Confirm your email', `We sent a link to ${email.trim()}. Open it on this phone to finish creating your account, then sign in.`);
+          Alert.alert('Confirm your email', `We sent a link to ${email.trim()}. Open it ${ON_THIS_DEVICE} to finish creating your account, then sign in.`);
           setMode('signin');
         } else {
           await done();
@@ -63,7 +64,7 @@ export default function EmailAuth() {
     if (!validEmail(email)) return Alert.alert('Enter your email', 'Type the email address for your account first.');
     try {
       await sendPasswordReset(email);
-      Alert.alert('Check your email', 'We sent a link to reset your password. Open it on this phone.');
+      Alert.alert('Check your email', `We sent a link to reset your password. Open it ${ON_THIS_DEVICE}.`);
     } catch (e) {
       Alert.alert('Could not send reset email', e instanceof Error ? e.message : String(e));
     }

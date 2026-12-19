@@ -5,6 +5,8 @@
 export interface LegalDoc {
   title: string;
   updated: string;
+  /** A line under the title, before the sections. */
+  intro?: string;
   sections: { heading: string; body: string }[];
 }
 
@@ -74,6 +76,35 @@ export const termsOfUse: LegalDoc = {
     {
       heading: 'Contact',
       body: `Questions about these terms: ${contact}.`,
+    },
+  ],
+};
+
+/** The support page, the Support URL on the App Store listing. */
+export const supportPage: LegalDoc = {
+  title: 'Support',
+  updated: '17 December 2026',
+  intro: 'Answers to the questions people ask most, and how to reach us.',
+  sections: [
+    {
+      heading: 'Get in touch',
+      body: `For help with Kaeru, a bug report or an idea, ${contact}.`,
+    },
+    {
+      heading: 'Moving to a new phone or browser',
+      body: 'With an account (Apple, Google or email), your progress is backed up and comes back when you sign in on the new device. Without one, go to You → Account and backup → Export progress to a file, then use Restore from a file on the new device.',
+    },
+    {
+      heading: 'Forgot your password',
+      body: 'On the sign-in screen, type your email address and choose Forgot password? Kaeru emails you a link to set a new one.',
+    },
+    {
+      heading: 'Using Kaeru in a browser',
+      body: 'Kaeru also runs in a web browser. Without an account, your progress stays in that browser, so sign in if you want it on your phone too. Kaeru runs in one browser tab at a time.',
+    },
+    {
+      heading: 'Deleting your account',
+      body: 'You → Account and backup → Delete account permanently deletes your account and the progress stored with it.',
     },
   ],
 };

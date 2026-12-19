@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2AQTQ54GZZ.com.theoleone.kaeru"],
+        "components": [
+          { "/": "/auth-callback*", "exclude": true, "comment": "Web sign-in finishes in the browser that started it" },
+          { "/": "/email-auth*", "exclude": true },
+          { "/": "/new-password*", "exclude": true },
+          { "/": "*", "comment": "Every other page opens the app on the same screen" }
+        ]
+      }
+    ]
+  }
+}

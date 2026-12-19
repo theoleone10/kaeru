@@ -9,6 +9,9 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.theoleone.kaeru",
+      "associatedDomains": [
+        "applinks:kaerugrammar.com"
+      ],
       "usesAppleSignIn": true,
       "config": {
         "usesNonExemptEncryption": false
@@ -29,7 +32,12 @@
       ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Kaeru: JLPT Japanese Grammar",
+      "shortName": "Kaeru",
+      "description": "Learn all 421 JLPT grammar points on a metro map, with spaced-repetition reviews.",
+      "themeColor": "#48559C",
+      "backgroundColor": "#48559C"
     },
     "plugins": [
       "expo-router",

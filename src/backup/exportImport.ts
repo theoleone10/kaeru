@@ -1,27 +1,21 @@
-import { File, Paths } from 'expo-file-system';
-import * as Sharing from 'expo-sharing';
 import type { SQLiteDatabase } from 'expo-sqlite';
+import { pickFile, saveFile } from '../platform/files';
 import { readAllForBackup, replaceAllFromBackup } from '../db/repo';
 import { dayKey } from '../stats/dates';
 import { buildBackup, parseBackup, type BackupFile } from './format';
 
-/** Write a backup JSON to the cache directory and open the share sheet. */
+/** Save a backup JSON: the share sheet on the phone, a download in the browser. */
 export async function exportBackup(db: SQLiteDatabase): Promise<void> {
   const now = Date.now();
   const backup = buildBackup(await readAllForBackup(db), now);
-  const file = new File(Paths.cache, `kaeru-backup-${dayKey(now)}.json`);
-  if (file.exists) file.delete();
-  file.create();
-  file.write(JSON.stringify(backup));
-  if (!(await Sharing.isAvailableAsync())) throw new Error('Sharing is not available on this device.');
-  await Sharing.shareAsync(file.uri, { mimeType: 'application/json', UTI: 'public.json', dialogTitle: 'Save Kaeru backup' });
+  await saveFile(`kaeru-backup-${dayKey(now)}.json`, JSON.stringify(backup), 'application/json', 'public.json', 'Save Kaeru backup');
 }
 
 /** Let the user pick a backup file and parse it. Returns null if they cancel. */
 export async function pickBackup(): Promise<BackupFile | null> {
-  const picked = await File.pickFileAsync({ mimeTypes: ['application/json', 'text/plain', 'application/octet-stream'] });
-  if (picked.canceled) return null;
-  return parseBackup(await picked.result.text());
+  const picked = await pickFile(['application/json', 'text/plain', 'application/octet-stream']);
+  if (!picked) return null;
+  return parseBackup(await picked.text());
 }
 
 export async function restoreBackup(db: SQLiteDatabase, backup: BackupFile): Promise<void> {
