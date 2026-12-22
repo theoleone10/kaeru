@@ -2,7 +2,8 @@
 
 ## Kaeru notes
 
-- **Backups and cloud sync share one format** (`src/backup/format.ts`, currently v6). `readAllForBackup` / `replaceAllFromBackup` in `src/db/repo.ts` are the only read/restore paths for both the backup file and the Supabase `user_progress` row. Adding a table that holds user progress means:
+- **Backups and cloud sync share one format** (`src/backup/format.ts`, currently v6). `readAllForBackup` / `replaceAllFromBackup` in `src/db/repo.ts` are the only read/restore paths for both the backup file and the cloud copy.
+- **Cloud sync** (`src/sync/cloud.ts`, run by `useCloudSync`) is automatic: it syncs when the app opens, comes to the foreground and goes to the background. The copy is the backup JSON gzipped (`src/sync/pack.ts`) in the Storage bucket `progress` (`<user id>/<revision>-….json.gz`); the `user_progress` row only points at it (`path`) with a `revision` that every upload bumps, and an upload lands only if the revision is still the one the phone last saw (`syncedRevision` in `meta`). Only this phone changed: upload; only the account: restore (running timers keep running); both: `mergeBackups` (`src/sync/merge.ts`, rows matched by what they are, not their ids) then upload. A new table that holds progress needs a merge rule there too. The row's old `data` jsonb column is kept for builds from before sync (it went past the 8 s statement timeout with big Anki decks); a non-null `data` counts as a change from another device. Adding a table that holds user progress means:
   1. include it in the backup (bump `BACKUP_FORMAT_VERSION`; older files must still load and keep the phone's own data for sections they lack);
   2. add `sync_state` bump triggers for it in a new migration (`bumpTriggers([...])` in `src/db/migrations.ts`), or cloud sync won't notice changes;
   3. count it in `backupCounts` if it's progress the user would miss, so `reconcileAction` never silently replaces it.
