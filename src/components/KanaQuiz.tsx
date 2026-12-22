@@ -6,6 +6,7 @@ import { playSound } from '../sound/sounds';
 import { useApp } from '../state/AppProvider';
 import { radius, spacing } from '../theme/colors';
 import { Pill, ProgressBar, T } from './ui';
+import { useKeys } from '../web/keys';
 
 /** How long feedback shows before moving on (longer after a miss, to take in the right one). */
 const NEXT_MS = { right: 550, wrong: 1400 };
@@ -64,6 +65,7 @@ export function KanaQuiz({ questions, onDone }: { questions: KanaQuestion[]; onD
         {q.retry && <Pill label="Again" tone="gold" />}
       </View>
       <View style={styles.grid} accessibilityRole="radiogroup">
+        <ChoiceKeys count={picked == null ? q.choices.length : 0} onPick={(i) => choose(q.choices[i])} />
         {q.choices.map((c) => {
           const isAnswer = picked != null && c === q.answer;
           const isWrongPick = picked === c && c !== q.answer;
@@ -106,3 +108,10 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
   choice: { flexBasis: '45%', flexGrow: 1, minHeight: 68, alignItems: 'center', justifyContent: 'center', borderRadius: radius.md },
 });
+
+/** Browser keys 1 to 4 pick the choices in order (nothing on the phone). */
+function ChoiceKeys({ count, onPick }: { count: number; onPick: (i: number) => void }) {
+  const key = (i: number) => (i < count ? () => onPick(i) : undefined);
+  useKeys({ '1': key(0), '2': key(1), '3': key(2), '4': key(3) });
+  return null;
+}

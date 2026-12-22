@@ -2,7 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { router } from 'expo-router';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAuth } from '@/auth/AuthProvider';
 import { Mascot } from '@/components/Mascot';
@@ -10,11 +10,12 @@ import { PlacementFlow, type Level } from '@/components/PlacementFlow';
 import { Icon } from '@/components/Icon';
 import { Choice, ChoiceList, Heading, StepBar } from '@/components/SetupChoice';
 import { LegalNote, NoAccountLink, SignInOptions } from '@/components/SignInOptions';
-import { Button } from '@/components/ui';
+import { Button, T } from '@/components/ui';
 import { KANA_LESSONS } from '@/kana/data';
 import { passKanaLessons } from '@/kana/repo';
 import { useApp } from '@/state/AppProvider';
 import { spacing } from '@/theme/colors';
+import { ANOTHER_DEVICE } from '@/platform/device';
 import { useSidePadding } from '@/theme/layout';
 
 const STEPS = ['level', 'kana', 'account'] as const;
@@ -35,7 +36,9 @@ export default function Setup() {
   const db = useSQLiteContext();
   const insets = useSafeAreaInsets();
   const { colors, updateSettings } = useApp();
-  const { finishOnboarding } = useAuth();
+  const { finishOnboarding, configured } = useAuth();
+  // Without an account service (a browser build with no accounts), setup ends after kana.
+  const steps: readonly Step[] = configured ? STEPS : STEPS.filter((s) => s !== 'account');
   const [step, setStep] = useState<Step>('level');
   /** From the first question; suggests the kana answer (brand new: learn them). */
   const [level, setLevel] = useState<Level | null>(null);
@@ -43,9 +46,13 @@ export default function Setup() {
   /** While the placement quiz runs it has its own progress bar, so the step bar steps aside. */
   const [quizzing, setQuizzing] = useState(false);
 
-  const index = STEPS.indexOf(step);
-  const next = () => setStep(STEPS[Math.min(STEPS.length - 1, index + 1)]);
-  const back = () => (index === 0 ? router.back() : setStep(STEPS[index - 1]));
+  const index = steps.indexOf(step);
+  const last = index === steps.length - 1;
+  const next = () => {
+    if (last) finishOnboarding().catch(() => undefined);
+    else setStep(steps[index + 1]);
+  };
+  const back = () => (index === 0 ? router.back() : setStep(steps[index - 1]));
 
   /** The kana line only if they want lessons; "already read them" marks the course done. */
   const confirmKana = async () => {
@@ -63,13 +70,43 @@ export default function Setup() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background, paddingTop: insets.top + spacing.md }}>
-      {!quizzing && (
+      {Platform.OS === 'web' ? (
+        // In a browser: a website's header with Kaeru's name, the steps in the middle and Back.
+        <View style={[styles.webHeader, { backgroundColor: colors.surface, borderBottomColor: colors.border, marginTop: -spacing.md }]}>
+          <View style={styles.webBrand}>
+            <Mascot size={32} />
+            <T variant="title" jp={false} style={{ fontSize: 20, lineHeight: 25 }}>
+              Kaeru
+            </T>
+          </View>
+          <View style={{ flex: 1, alignItems: 'center' }}>
+            {!quizzing && (
+              <View style={{ width: '100%', maxWidth: 360, gap: 6 }}>
+                <T variant="small" color={colors.textMuted} jp={false} style={{ textAlign: 'center', fontWeight: '700' }}>
+                  {`Step ${index + 1} of ${steps.length}`}
+                </T>
+                <StepBar step={index + 1} count={steps.length} />
+              </View>
+            )}
+          </View>
+          <View style={[styles.webBrand, { justifyContent: 'flex-end' }]}>
+            {!quizzing && (
+              <Pressable onPress={back} accessibilityRole="button" hitSlop={8} style={({ pressed }) => [styles.webBack, { opacity: pressed ? 0.6 : 1 }]}>
+                <Icon name="chevronLeft" size={18} color={colors.accentInk} strokeWidth={2.6} />
+                <T variant="body" color={colors.accentInk} jp={false} style={{ fontWeight: '700', fontSize: 15 }}>
+                  Back
+                </T>
+              </Pressable>
+            )}
+          </View>
+        </View>
+      ) : !quizzing && (
         <View style={styles.header}>
           <Pressable onPress={back} accessibilityRole="button" accessibilityLabel="Back" hitSlop={8} style={({ pressed }) => [styles.back, { opacity: pressed ? 0.6 : 1 }]}>
             <Icon name="chevronLeft" size={22} color={colors.accentInk} strokeWidth={2.6} />
           </Pressable>
           <View style={{ flex: 1 }}>
-            <StepBar step={index + 1} count={STEPS.length} />
+            <StepBar step={index + 1} count={steps.length} />
           </View>
           <View style={{ width: 32 }} />
         </View>
@@ -116,7 +153,7 @@ export default function Setup() {
               <View style={{ alignItems: 'center' }}>
                 <Mascot size={96} mood="cheer" bounce />
               </View>
-              <Heading title="Save your progress" body="Create an account to back up your progress and pick it up on another phone." />
+              <Heading title="Save your progress" body={`Create an account to back up your progress and pick it up on ${ANOTHER_DEVICE}.`} />
               <SignInOptions onSignedIn={finishOnboarding} newAccount />
             </>
           )}
@@ -130,7 +167,7 @@ export default function Setup() {
             </View>
           ) : (
             <Button
-              label="Continue"
+              label={last ? 'Start learning' : 'Continue'}
               onPress={step === 'kana' ? confirmKana : next}
               disabled={step === 'kana' && !kana}
             />
@@ -144,5 +181,8 @@ export default function Setup() {
 const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingHorizontal: 12, minHeight: 44 },
   back: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  webHeader: { flexDirection: 'row', alignItems: 'center', height: 64, borderBottomWidth: 1, paddingHorizontal: spacing.xl, marginBottom: spacing.md },
+  webBrand: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, width: 160 },
+  webBack: { flexDirection: 'row', alignItems: 'center', gap: 2 },
   content: { flexGrow: 1, paddingHorizontal: 20, paddingTop: spacing.xl, gap: 26 },
 });

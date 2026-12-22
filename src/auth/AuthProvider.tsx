@@ -6,6 +6,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Platform } from 'react-native';
 import { getKv, setKv } from '../db/repo';
+import { deleteCloudFiles } from '../sync/cloud';
 import { getGoogleIdToken, nativeGoogleSignIn, signOutOfGoogle } from './google';
 import { parseAuthRedirect } from './redirect';
 import { authConfigured, supabase } from './supabase';
@@ -41,6 +42,12 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 
 export const AUTH_REDIRECT = 'auth-callback';
 
+/**
+ * The browser version opens on its welcome page the first time even when no account service is
+ * set up (the apps skip welcome and setup then). Onboarding is then kept in the database alone.
+ */
+const SHOW_WELCOME_WITHOUT_ACCOUNTS = Platform.OS === 'web';
+
 function client() {
   if (!supabase) throw new Error('Accounts are not set up for this build.');
   return supabase;
@@ -55,10 +62,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [onboarded, setOnboarded] = useState(false);
   const [returning, setReturning] = useState(false);
-  const [ready, setReady] = useState(!authConfigured);
+  const [ready, setReady] = useState(!authConfigured && !SHOW_WELCOME_WITHOUT_ACCOUNTS);
 
   useEffect(() => {
-    if (!supabase) return;
+    if (!supabase) {
+      // No accounts: the browser still opens on its welcome page the first time.
+      if (SHOW_WELCOME_WITHOUT_ACCOUNTS) {
+        getKv(db, 'meta')
+          .then((meta) => setOnboarded(meta.onboarded === true))
+          .catch(() => setOnboarded(true))
+          .finally(() => setReady(true));
+      }
+      return;
+    }
     let alive = true;
     (async () => {
       const meta = await getKv(db, 'meta');
@@ -108,6 +124,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const { data, error } = await client().auth.signInWithOAuth({ provider, options: { redirectTo, skipBrowserRedirect: true } });
       fail(error);
       if (!data.url) throw new Error('Could not start sign-in.');
+      if (Platform.OS === 'web') {
+        // The browser version is cross-origin isolated for its database, which cuts a popup off
+        // from the page that opened it; so the whole page goes to the sign-in and comes back to
+        // /auth-callback, which finishes it. The page is leaving: never settle.
+        window.location.assign(data.url);
+        return new Promise<boolean>(() => undefined);
+      }
       const result = await WebBrowser.openAuthSessionAsync(data.url, redirectTo);
       if (result.type !== 'success') return false; // cancelled or dismissed
       await completeFromUrl(result.url);
@@ -199,7 +222,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (error) console.warn('Apple revoke failed', error);
       }
     }
-    // Server-side function removes the auth user; cloud progress cascades with it.
+    // The progress files in Storage first (the database can't remove them), then the server-side
+    // function removes the auth user; the progress row cascades with it.
+    if (user) await deleteCloudFiles(user.id);
     const { error } = await client().rpc('delete_account');
     fail(error);
     await client().auth.signOut({ scope: 'local' });
@@ -210,7 +235,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       configured: authConfigured,
       session,
       user: session?.user ?? null,
-      onboarded: !authConfigured || onboarded,
+      onboarded: (!authConfigured && !SHOW_WELCOME_WITHOUT_ACCOUNTS) || onboarded,
       returning,
       finishOnboarding,
       signInWithApple,

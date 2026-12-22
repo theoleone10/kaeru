@@ -5,6 +5,8 @@
 export interface LegalDoc {
   title: string;
   updated: string;
+  /** A line under the title, before the sections. */
+  intro?: string;
   sections: { heading: string; body: string }[];
 }
 
@@ -26,7 +28,7 @@ export const privacyPolicy: LegalDoc = {
     },
     {
       heading: 'Data stored with an account',
-      body: 'When you sign in with Apple, Google or email we receive your email address (Apple may give us a private relay address instead) and, if you choose to share it, your name. We also store a copy of your study progress and settings so it can be restored. This data is held by our hosting provider, Supabase, on our behalf, and is used only to provide sign-in and backup.',
+      body: 'When you sign in with Apple, Google or email we receive your email address (Apple may give us a private relay address instead) and, if you choose to share it, your name. We also store a copy of your study progress and settings so it can be restored. This data is held by our hosting provider, Supabase, on our behalf, and is used only to provide sign-in, backup and sync between your devices.',
     },
     {
       heading: 'What we do not collect',
@@ -74,6 +76,35 @@ export const termsOfUse: LegalDoc = {
     {
       heading: 'Contact',
       body: `Questions about these terms: ${contact}.`,
+    },
+  ],
+};
+
+/** The support page, the Support URL on the App Store listing. */
+export const supportPage: LegalDoc = {
+  title: 'Support',
+  updated: '17 December 2026',
+  intro: 'Answers to the questions people ask most, and how to reach us.',
+  sections: [
+    {
+      heading: 'Get in touch',
+      body: `For help with Kaeru, a bug report or an idea, ${contact}.`,
+    },
+    {
+      heading: 'Moving to a new phone or browser',
+      body: 'With an account (Apple, Google or email), your progress syncs on its own: sign in with the same account on the new device and it comes across, and after that both devices stay in step. Without one, go to You → Account and backup → Export progress to a file, then use Restore from a file on the new device.',
+    },
+    {
+      heading: 'Forgot your password',
+      body: 'On the sign-in screen, type your email address and choose Forgot password? Kaeru emails you a link to set a new one.',
+    },
+    {
+      heading: 'Using Kaeru in a browser',
+      body: 'Kaeru also runs in a web browser. Without an account, your progress stays in that browser, so sign in if you want it on your phone too. Kaeru runs in one browser tab at a time.',
+    },
+    {
+      heading: 'Deleting your account',
+      body: 'You → Account and backup → Delete account permanently deletes your account and the progress stored with it.',
     },
   ],
 };

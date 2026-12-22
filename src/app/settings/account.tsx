@@ -10,12 +10,13 @@ import { Button, IconTile, T } from '@/components/ui';
 import { getKv, setKv } from '@/db/repo';
 import { useApp } from '@/state/AppProvider';
 import { sanitizeSettings } from '@/state/settings';
-import { ANKI_MEDIA_NOTE, uploadProgress } from '@/sync/cloud';
-import { recheckCloudLink } from '@/sync/useCloudSync';
+import { ANKI_MEDIA_NOTE } from '@/sync/cloud';
+import { recheckCloudLink, syncCloudNow } from '@/sync/useCloudSync';
 import { useTime } from '@/time/TimeProvider';
 import { spacing } from '@/theme/colors';
+import { ON_THIS_DEVICE } from '@/platform/device';
 
-/** Account, cloud backup, backup files, sign out and delete. */
+/** Account, cloud sync, backup files, sign out and delete. */
 function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
   const db = useSQLiteContext();
   const { colors } = useApp();
@@ -32,7 +33,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
       <View>
         {configured && (
           <View style={{ gap: spacing.md, paddingBottom: spacing.md }}>
-            <T variant="muted">Progress is only on this phone. Sign in to back it up.</T>
+            <T variant="muted">{`Progress is only ${ON_THIS_DEVICE}. Sign in to back it up and sync it between your devices.`}</T>
             <Button label="Sign in" onPress={() => router.push('/sign-in')} />
           </View>
         )}
@@ -59,21 +60,21 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
     if (!(await isLinked())) {
       // The first check of this account (keep the phone's progress or the account's) hasn't finished, e.g. it failed offline.
       recheckCloudLink();
-      throw new Error("This phone isn't linked to your account yet, so nothing was uploaded. Kaeru is checking your account's progress again; try again once that's done.");
+      throw new Error("This phone isn't linked to your account yet, so nothing was synced. Kaeru is checking your account's progress again; try again once that's done.");
     }
-    await uploadProgress(db, user.id, { force: true });
-  }, 'Backup failed');
+    await syncCloudNow();
+  }, 'Sync failed');
 
   const confirmSignOut = () =>
-    Alert.alert('Sign out?', 'Your progress stays on this phone. Log in again any time to keep backing it up.', [
+    Alert.alert('Sign out?', `Your progress stays ${ON_THIS_DEVICE}. Sign in again any time to keep it in sync.`, [
       { text: 'Cancel', style: 'cancel' },
       {
         text: 'Sign out',
         style: 'destructive',
         onPress: () =>
           run('signout', async () => {
-            // Best effort: save latest progress first, but only to the account this phone is linked to.
-            if (await isLinked().catch(() => false)) await uploadProgress(db, user.id).catch(() => undefined);
+            // Best effort: sync the latest progress first, but only with the account this phone is linked to.
+            if (await isLinked().catch(() => false)) await syncCloudNow().catch(() => undefined);
             await signOut();
           }, 'Sign-out failed'),
       },
@@ -82,7 +83,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
   const confirmDelete = () =>
     Alert.alert(
       'Delete your account?',
-      `This permanently deletes your account and the progress backed up to it. Progress on this phone is kept. This cannot be undone.${user.app_metadata?.provider === 'apple' ? ' Apple will ask you to confirm.' : ''}`,
+      `This permanently deletes your account and the progress backed up to it. Progress ${ON_THIS_DEVICE} is kept. This cannot be undone.${user.app_metadata?.provider === 'apple' ? ' Apple will ask you to confirm.' : ''}`,
       [
         { text: 'Cancel', style: 'cancel' },
         {
@@ -93,6 +94,7 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
               await deleteAccount();
               await setKv(db, 'meta', 'syncedUserId', null);
               await setKv(db, 'meta', 'lastCloudSync', null);
+              await setKv(db, 'meta', 'syncedRevision', null);
               Alert.alert('Account deleted', 'Your account and its backed-up progress have been deleted.');
             }, 'Could not delete account'),
         },
@@ -107,10 +109,10 @@ function AccountCard({ fileRows }: { fileRows: React.ReactNode }) {
           <T variant="body" style={{ fontWeight: '700' }} numberOfLines={1}>
             {accountLabel(user)}
           </T>
-          <T variant="small">{lastSync ? `Backed up ${new Date(lastSync).toLocaleString()}` : 'Not backed up yet'}</T>
+          <T variant="small">{lastSync ? `Syncs automatically · last ${new Date(lastSync).toLocaleString()}` : 'Syncs automatically · not synced yet'}</T>
         </View>
       </View>
-      <LinkRow label="Back up now" icon="cloudUp" onPress={syncNow} busy={busy === 'sync'} />
+      <LinkRow label="Sync now" icon="cloudUp" onPress={syncNow} busy={busy === 'sync'} />
       {fileRows}
       <LinkRow label="Sign out" icon="logout" onPress={confirmSignOut} busy={busy === 'signout'} />
       <LinkRow label="Delete account" icon="trash" onPress={confirmDelete} busy={busy === 'delete'} danger />

@@ -58,3 +58,6 @@ supabase/.temp/
 
 # Gold test set backups: never committed, never shown to AI sessions (spec 7.7)
 private/
+
+# Cloudflare Wrangler
+.wrangler/

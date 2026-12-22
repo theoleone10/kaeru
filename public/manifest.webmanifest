@@ -1,0 +1,14 @@
+{
+  "name": "Kaeru: JLPT Japanese Grammar",
+  "short_name": "Kaeru",
+  "description": "Learn all 421 JLPT grammar points on a metro map, with spaced-repetition reviews.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#48559C",
+  "theme_color": "#48559C",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

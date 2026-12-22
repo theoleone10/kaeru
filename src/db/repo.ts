@@ -326,10 +326,11 @@ export async function readAllForBackup(db: SQLiteDatabase): Promise<BackupData> 
 /**
  * Replace all progress with the backup's contents, in one transaction. A timer that was
  * running when the backup was made is stopped at `stopRunningAt` (when the backup was
- * made), so it doesn't keep counting on this phone.
+ * made), so it doesn't keep counting on this phone. Cloud sync passes null: a timer running on
+ * another device is still running there, so it stays running here too.
  */
-export async function replaceAllFromBackup(db: SQLiteDatabase, data: BackupData, stopRunningAt: number): Promise<void> {
-  const stopAt = Number.isFinite(stopRunningAt) ? stopRunningAt : Date.now();
+export async function replaceAllFromBackup(db: SQLiteDatabase, data: BackupData, stopRunningAt: number | null): Promise<void> {
+  const stopAt = stopRunningAt === null ? null : Number.isFinite(stopRunningAt) ? stopRunningAt : Date.now();
   await transaction(db, async (txn) => {
     await txn.execAsync('DELETE FROM cards; DELETE FROM review_logs; DELETE FROM example_seen; DELETE FROM settings;');
     for (const card of data.cards) await upsertCard(txn, card);
@@ -357,7 +358,7 @@ export async function replaceAllFromBackup(db: SQLiteDatabase, data: BackupData,
           e.id,
           e.activity_id,
           e.started_at,
-          e.ended_at ?? Math.max(e.started_at, stopAt),
+          e.ended_at ?? (stopAt === null ? null : Math.max(e.started_at, stopAt)),
           e.note,
           e.source,
         );
