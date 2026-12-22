@@ -28,7 +28,7 @@ export const privacyPolicy: LegalDoc = {
     },
     {
       heading: 'Data stored with an account',
-      body: 'When you sign in with Apple, Google or email we receive your email address (Apple may give us a private relay address instead) and, if you choose to share it, your name. We also store a copy of your study progress and settings so it can be restored. This data is held by our hosting provider, Supabase, on our behalf, and is used only to provide sign-in and backup.',
+      body: 'When you sign in with Apple, Google or email we receive your email address (Apple may give us a private relay address instead) and, if you choose to share it, your name. We also store a copy of your study progress and settings so it can be restored. This data is held by our hosting provider, Supabase, on our behalf, and is used only to provide sign-in, backup and sync between your devices.',
     },
     {
       heading: 'What we do not collect',
@@ -92,7 +92,7 @@ export const supportPage: LegalDoc = {
     },
     {
       heading: 'Moving to a new phone or browser',
-      body: 'With an account (Apple, Google or email), your progress is backed up and comes back when you sign in on the new device. Without one, go to You → Account and backup → Export progress to a file, then use Restore from a file on the new device.',
+      body: 'With an account (Apple, Google or email), your progress syncs on its own: sign in with the same account on the new device and it comes across, and after that both devices stay in step. Without one, go to You → Account and backup → Export progress to a file, then use Restore from a file on the new device.',
     },
     {
       heading: 'Forgot your password',

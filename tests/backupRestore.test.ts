@@ -14,20 +14,10 @@ import { markKnown, readAllForBackup, replaceAllFromBackup } from '@/db/repo';
 import { localVersion, restoreFromCloud, uploadProgress } from '@/sync/cloud';
 import { dayKey } from '@/stats/dates';
 import { addEntry, startTimer } from '@/time/repo';
+import { cloud, installFakeFetch } from './helpers/fakeCloud';
 import { openNodeDb } from './helpers/nodeDb';
 
-const upserts: unknown[] = [];
-jest.mock('@/auth/supabase', () => ({
-  authConfigured: true,
-  supabase: {
-    from: () => ({
-      upsert: async (row: unknown) => {
-        upserts.push(row);
-        return { error: null };
-      },
-    }),
-  },
-}));
+jest.mock('@/auth/supabase', () => require('./helpers/fakeCloud').supabaseModule);
 
 const CRT = 1767225600;
 const NOW = (CRT + 95 * 86400) * 1000;
@@ -139,7 +129,8 @@ describe('backup with Anki decks', () => {
 
 describe('cloud upload', () => {
   beforeEach(() => {
-    upserts.length = 0;
+    cloud.reset();
+    installFakeFetch();
   });
 
   it('bumps the change counter on writes to backed-up tables, not on meta', async () => {
@@ -166,13 +157,15 @@ describe('cloud upload', () => {
     expect(await uploadProgress(db, 'u1', { now: NOW, force: true })).toBe(true);
     await addEntry(db, { activity_id: 1, started_at: NOW, ended_at: NOW + HOUR });
     expect(await uploadProgress(db, 'u1', { now: NOW })).toBe(true);
-    expect(upserts).toHaveLength(3);
+    expect(cloud.rows.get('u1')?.revision).toBe(3);
+    // Each upload replaces the previous file.
+    expect(cloud.files.size).toBe(1);
   });
 
   it('counts a restored phone as in sync with the cloud', async () => {
     const backup = buildBackup(await readAllForBackup(await fullPhone()), NOW);
     const db = await freshDb();
-    await restoreFromCloud(db, { backup, updatedAt: NOW }, NOW);
+    await restoreFromCloud(db, { backup, updatedAt: NOW }, null, NOW);
     expect(await uploadProgress(db, 'u1', { now: NOW })).toBe(false);
   });
 });
