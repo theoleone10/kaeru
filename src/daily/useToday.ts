@@ -79,7 +79,7 @@ export function useToday(): Today {
     ]);
     const kanaPassedToday = [...kana.values()].some((at) => at >= startOfLocalDay(t));
     setLoaded({ day: dayKey(t), decks: anki.decks, cardsDue: anki.due, cardsNewLeft: anki.newLeft, cardsReviewedToday: anki.reviewed, firstDeck: anki.firstDeck, activity, goalDays, kanaPassedToday });
-    // `cards`, `entries`, `ankiVersion` and `today` are deliberate triggers: progress or decks change, or midnight rollover.
+    // `cards`, `entries`, `ankiVersion` and `today` are deliberate triggers: progress or decks change, or the 4 AM day rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, cards, entries, ankiVersion, today]);
   useFocusEffect(

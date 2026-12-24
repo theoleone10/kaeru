@@ -201,6 +201,16 @@ describe('goal days', () => {
     expect(await getGoalDays(db, NOW - 7 * DAY)).toEqual([dayKey(NOW - DAY), dayKey(NOW)]);
   });
 
+  it('seeds a session before 4 AM as the day before, like dayKey', async () => {
+    const db = openNodeDb();
+    await migrate(db);
+    const lateNight = +new Date(2026, 0, 8, 1, 30);
+    await db.runAsync("INSERT INTO time_entries (activity_id, started_at, ended_at, note, source) VALUES (1, ?, ?, '', 'timer')", lateNight, lateNight + 5 * MIN);
+    await db.execAsync(SEED_GOAL_DAYS_SQL);
+    expect(await getGoalDays(db, lateNight - 7 * DAY)).toEqual(['2026-01-07']);
+    expect(dayKey(lateNight)).toBe('2026-01-07');
+  });
+
   it('finds recent days whose time goal was met, even when logged later', () => {
     const entry = (start: number, mins: number) => ({ id: 1, activity_id: 1, started_at: start, ended_at: start + mins * MIN, note: '', source: 'manual' });
     const entries = [entry(NOW - 2 * DAY, 35), entry(NOW - DAY, 10)];

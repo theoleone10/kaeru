@@ -27,7 +27,7 @@ export interface DailyReviews {
 
 /**
  * Today's grammar reviews, Anki-style: the set is fixed for the day. It's every card due
- * before midnight, up to `maxPerDay` (most overdue first). A miss stays in today's set
+ * before the next day starts (4 AM), up to `maxPerDay` (most overdue first). A miss stays in today's set
  * (its short relearning step keeps it due today) until it's answered right. Points
  * learned today aren't in it: their first review is tomorrow.
  * `onlyIds` restricts it to some points.

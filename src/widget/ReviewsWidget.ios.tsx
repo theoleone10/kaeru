@@ -67,10 +67,10 @@ const ReviewsDue = (props: ReviewsWidgetProps, environment: WidgetEnvironment) =
   const subline =
     state === 'risk'
       ? reviews > 0
-        ? String(reviews) + ' ' + reviewWord + (short ? ' left' : ' before midnight')
+        ? String(reviews) + ' ' + reviewWord + (short ? ' left' : ' left today')
         : short
           ? 'Do a lesson'
-          : 'Do a lesson before midnight'
+          : 'Do a lesson today'
       : state === 'done'
         ? mood === 'sleep'
           ? short

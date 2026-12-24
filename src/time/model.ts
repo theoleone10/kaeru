@@ -1,4 +1,5 @@
 /** Time tracking (Toggl-style): activities and start/stop entries, all times unix ms. */
+import { startOfLocalDay } from '../stats/dates';
 
 export interface Activity {
   id: number;
@@ -27,14 +28,12 @@ export function entryDuration(e: Pick<TimeEntry, 'started_at' | 'ended_at'>, now
   return Math.max(0, (e.ended_at ?? now) - e.started_at);
 }
 
-/** Local midnight at or before `t`. */
+/** Start (4 AM local time) of the study day containing `t`. */
 export function startOfDay(t: number): number {
-  const d = new Date(t);
-  d.setHours(0, 0, 0, 0);
-  return d.getTime();
+  return startOfLocalDay(t);
 }
 
-/** Monday 00:00 of the week containing `t`. */
+/** Monday 4 AM of the week containing `t`. */
 export function startOfWeek(t: number): number {
   const d = new Date(startOfDay(t));
   const offset = (d.getDay() + 6) % 7; // Monday = 0
@@ -42,7 +41,7 @@ export function startOfWeek(t: number): number {
   return d.getTime();
 }
 
-/** Time of `e` that falls inside [from, to). Entries crossing midnight are split between days. */
+/** Time of `e` that falls inside [from, to). Entries crossing the 4 AM day start are split between days. */
 export function overlap(e: Pick<TimeEntry, 'started_at' | 'ended_at'>, from: number, to: number, now: number): number {
   const s = Math.max(e.started_at, from);
   const end = Math.min(e.ended_at ?? now, to);

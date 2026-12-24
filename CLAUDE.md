@@ -8,6 +8,7 @@
   2. add `sync_state` bump triggers for it in a new migration (`bumpTriggers([...])` in `src/db/migrations.ts`), or cloud sync won't notice changes;
   3. count it in `backupCounts` if it's progress the user would miss, so `reconcileAction` never silently replaces it.
 - Anki tables are backed up row for row with ids (`src/anki/backup.ts`); media files are not.
+- A study day starts at 4 AM local time, not midnight (`DAY_START_HOUR` in `src/stats/dates.ts`): `dayKey`, `startOfLocalDay` and `startOfNextLocalDay` (and `startOfDay` in `src/time/model.ts`) all use it, so streaks, goals, today's reviews and lessons, time totals and the widget roll over at 4 AM. Use those helpers for anything per day, never `setHours(0, …)` or `getDay()` on the raw time.
 - Tests must pass in any time zone: build dates with local time (`+new Date(y, m, d, h)`), not `Date.UTC`. `npm run test:zones` checks four zones.
 - The Anki card WebView runs scripts from imported decks: don't widen its file access (`src/components/AnkiCardView.tsx`).
 - iOS uses the UIScene life cycle via `plugins/scene-lifecycle/` (apps built with the iOS 27 SDK crash at launch without it). Keep it in `app.json` until Expo's template adopts scenes itself. Releases go through Xcode Cloud, which sets its own build numbers. See `docs/incidents/2026-11-15-xcode-cloud-release.md`.
