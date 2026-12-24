@@ -6,6 +6,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Platform } from 'react-native';
 import { getKv, setKv } from '../db/repo';
+import { deleteCloudFiles } from '../sync/cloud';
 import { getGoogleIdToken, nativeGoogleSignIn, signOutOfGoogle } from './google';
 import { parseAuthRedirect } from './redirect';
 import { authConfigured, supabase } from './supabase';
@@ -221,7 +222,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (error) console.warn('Apple revoke failed', error);
       }
     }
-    // Server-side function removes the auth user; cloud progress cascades with it.
+    // The progress files in Storage first (the database can't remove them), then the server-side
+    // function removes the auth user; the progress row cascades with it.
+    if (user) await deleteCloudFiles(user.id);
     const { error } = await client().rpc('delete_account');
     fail(error);
     await client().auth.signOut({ scope: 'local' });

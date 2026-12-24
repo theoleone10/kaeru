@@ -32,10 +32,16 @@ describe('durations and totals', () => {
     expect(entryDuration(entry(1, MON, null), MON + 90_000)).toBe(90_000);
   });
 
-  it('splits an entry that crosses midnight between days', () => {
+  it('keeps an entry past midnight on the day it started', () => {
     const e = entry(1, MON + 23 * H, MON + DAY + 2 * H);
     const days = dailyTotals([e], 2, MON + DAY + 12 * H);
-    expect(days.map((d) => d.total)).toEqual([H, 2 * H]);
+    expect(days.map((d) => d.total)).toEqual([3 * H, 0]);
+  });
+
+  it('splits an entry that crosses 4 AM between days', () => {
+    const e = entry(1, MON + DAY + 2 * H, MON + DAY + 6 * H);
+    const days = dailyTotals([e], 2, MON + DAY + 12 * H);
+    expect(days.map((d) => d.total)).toEqual([2 * H, 2 * H]);
   });
 
   it('totals per activity inside a window', () => {
@@ -46,8 +52,9 @@ describe('durations and totals', () => {
   });
 
   it('weeks start on Monday', () => {
-    expect(startOfWeek(MON + 3 * DAY + 5 * H)).toBe(MON);
-    expect(startOfWeek(MON - H)).toBe(+new Date(2026, 8, 21)); // calendar week, even across a DST change
+    expect(startOfWeek(MON + 3 * DAY + 5 * H)).toBe(MON + 4 * H); // 4 AM, when Monday's study day starts
+    expect(startOfWeek(MON + 3 * H)).toBe(+new Date(2026, 8, 21, 4)); // still Sunday night
+    expect(startOfWeek(MON - H)).toBe(+new Date(2026, 8, 21, 4)); // calendar week, even across a DST change
   });
 });
 

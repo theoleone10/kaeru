@@ -43,14 +43,14 @@ export function streakMessage(days: number, seed: number): Message {
   const d = s(days, 'day');
   return pick<Message>(
     [
-      { title: `${d}... gone at midnight?? 👀`, body: 'Finish one of today’s tasks to keep it. The frog is watching.' },
+      { title: `${d}... gone at 4 AM?? 👀`, body: 'Finish one of today’s tasks to keep it. The frog is watching.' },
       { title: 'Your streak is sweating 💦', body: `${d} in a row, and it ends tonight unless you show up.` },
       { title: 'えっ、今日はまだ？', body: `Nothing done yet today. Your ${d} streak is on the line.` },
       { title: 'The frog is disappointed 🐸', body: `Not angry. Just disappointed. Save your ${d} streak?` },
       { title: `Don't let ${d} croak`, body: 'One quick task keeps it alive. Ribbit.' },
       { title: 'ケロ…さびしい', body: `Kaeru misses you. Also your ${d} streak does.` },
       { title: 'Streak emergency 🚨', body: `${d} streak, a few hours left. This is not a drill.` },
-      { title: 'Hey. Psst. 👀', body: `Your ${d} streak resets at midnight. Just saying.` },
+      { title: 'Hey. Psst. 👀', body: `Your ${d} streak resets at 4 AM. Just saying.` },
       { title: 'まだ間に合う！', body: `There's still time to do one task and keep your ${d} streak going.` },
       { title: 'Plot twist: you study today', body: `One task keeps the ${d} streak alive. You've got this.` },
     ],

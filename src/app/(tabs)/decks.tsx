@@ -74,7 +74,7 @@ export default function Decks() {
     } catch (e) {
       setLoadError(e instanceof Error ? e.message : String(e));
     }
-    // `ankiVersion` and `today` are deliberate triggers: decks change in place, or midnight rollover.
+    // `ankiVersion` and `today` are deliberate triggers: decks change in place, or the 4 AM day rollover.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [db, ankiNewPerDay, ankiMaxReviewsPerDay, ankiVersion, today]);
 

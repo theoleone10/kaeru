@@ -1,6 +1,6 @@
 import type { StoredCard } from '../srs/scheduler';
 import { todaysReviews } from '../srs/queue';
-import { dayKey, previousDay, startOfLocalDay, startOfNextLocalDay } from '../stats/dates';
+import { DAY_START_HOUR, dayKey, previousDay, startOfLocalDay, startOfNextLocalDay } from '../stats/dates';
 import { computeStreak } from '../stats/streak';
 
 /**
@@ -45,7 +45,7 @@ export interface ReviewsWidgetEntry {
   props: ReviewsWidgetProps;
 }
 
-/** How many coming midnights get their own entry: the widget stays right for this many days without the app. */
+/** How many coming day starts (4 AM) get their own entry: the widget stays right for this many days without the app. */
 export const WIDGET_DAYS_AHEAD = 3;
 /** From this hour the frog starts to look at the clock when reviews are waiting. */
 export const EVENING_HOUR = 18;
@@ -59,7 +59,8 @@ export function widgetMoment({ t, reviews, streak, goalMetToday }: { t: number; 
   state: ReviewsWidgetState;
   mood: WidgetMood;
 } {
-  const hour = new Date(t).getHours();
+  const clock = new Date(t).getHours();
+  const hour = clock < DAY_START_HOUR ? clock + 24 : clock; // 1 AM is still the night before
   const late = hour >= LATE_HOUR;
   if (!goalMetToday && streak > 0 && late) return { state: 'risk', mood: 'sad' };
   if (reviews > 0) return { state: 'due', mood: hour >= EVENING_HOUR ? 'think' : 'happy' };
@@ -72,7 +73,7 @@ export function widgetWeek(goalDays: ReadonlySet<string>, t: number): WidgetDay[
   const days: WidgetDay[] = [];
   let cursor = t;
   for (let i = 0; i < 7; i++) {
-    days.unshift({ letter: LETTERS[new Date(cursor).getDay()], met: goalDays.has(dayKey(cursor)) });
+    days.unshift({ letter: LETTERS[new Date(startOfLocalDay(cursor)).getDay()], met: goalDays.has(dayKey(cursor)) });
     cursor = previousDay(cursor);
   }
   return days;
@@ -80,7 +81,7 @@ export function widgetWeek(goalDays: ReadonlySet<string>, t: number): WidgetDay[
 
 /**
  * The widget's timeline: one entry for now, then entries at 6 PM and 9 PM (when the frog's mood
- * changes) and at each of the next few local midnights, when today's set of reviews is drawn
+ * changes) and at each of the next few day starts (4 AM), when today's set of reviews is drawn
  * again (the same rules as the Today screen) and the streak either carries on or lapses.
  * Between those times the count only changes when you study, and the app sends a new timeline then.
  * `frogUrl` gives the picture for a mood, once the pictures are in the App Group.
@@ -132,7 +133,7 @@ function atHour(dayStart: number, hour: number): number {
 
 /**
  * The times `reviewsWidgetTimeline` makes entries for, in order: now, then 6 PM, 9 PM and
- * midnight for today and each following day, up to the last of `daysAhead` midnights.
+ * 4 AM (the new day) for today and each following day, up to the last of `daysAhead` day starts.
  */
 export function widgetEntryTimes(now: number, daysAhead = WIDGET_DAYS_AHEAD): number[] {
   const times = [now];

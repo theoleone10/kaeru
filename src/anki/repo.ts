@@ -1,10 +1,9 @@
 import type { SQLiteDatabase } from 'expo-sqlite';
 import { transaction } from '../db/repo';
-import { dayKey } from '../stats/dates';
+import { dayKey, startOfLocalDay, startOfNextLocalDay } from '../stats/dates';
 import type { AnkiNotetype } from './collection';
 import { State, type AnkiSched } from './schedule';
 
-const DAY = 24 * 60 * 60 * 1000;
 /** Like Anki's "learn ahead limit": learning cards due this soon may be shown early. */
 export const LEARN_AHEAD_MS = 20 * 60 * 1000;
 
@@ -26,14 +25,10 @@ export interface AnkiCardRecord extends AnkiSched {
   ord: number;
 }
 
-function startOfDay(t: number): number {
-  const d = new Date(t);
-  d.setHours(0, 0, 0, 0);
-  return d.getTime();
-}
+const startOfDay = startOfLocalDay;
 
 function endOfDay(t: number): number {
-  return startOfDay(t) + DAY + 1000; // midnight, with slack for DST
+  return startOfNextLocalDay(t) + 1000; // the next 4 AM, with slack for Anki dues set at exactly that time
 }
 
 /** SQL condition selecting a deck and all its subdecks by name path. */
