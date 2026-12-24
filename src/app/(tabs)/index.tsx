@@ -24,6 +24,7 @@ import { sentenceDoneIds } from '@/sentence/repo';
 import { todaysReviews } from '@/srs/queue';
 import { startOfLocalDay } from '@/stats/dates';
 import { useDayMilestones } from '@/sound/useMilestoneSounds';
+import { useTourTarget } from '@/tour/useTourTarget';
 import { useApp } from '@/state/AppProvider';
 import { useWebNav } from '@/web/nav';
 import { maxFontScale } from '@/theme/textScale';
@@ -94,9 +95,15 @@ export default function Line() {
   const cardBottom = webNav ? spacing.xl : barTop + 50;
   const lift = isDark ? undefined : SHADOW;
 
+  const levelsTarget = useTourTarget('lineLevels');
+  const streakTarget = useTourTarget('streak');
+  const clockTarget = useTourTarget('clock');
+  const searchTarget = useTourTarget('search');
+  const nextStopTarget = useTourTarget('nextStop');
+
   const lineIds: LineId[] = [...(settings.studyKana ? (['kana'] as const) : []), ...LEVELS];
   const levelPicker = (
-    <View style={[styles.levels, { backgroundColor: colors.surface, boxShadow: lift }]} accessibilityRole="tablist">
+    <View {...levelsTarget} style={[styles.levels, { backgroundColor: colors.surface, boxShadow: lift }]} accessibilityRole="tablist">
       {lineIds.map((l) => {
         const active = l === lineId;
         const c = l === 'kana' ? { line: colors.accent, ink: colors.accentInk } : lines[l];
@@ -145,11 +152,14 @@ export default function Line() {
             {levelPicker}
           </ScrollView>
         </View>
-        <ClockButton />
+        <View {...clockTarget}>
+          <ClockButton />
+        </View>
       </View>
       <View style={styles.row}>
         {!webNav && (
           <Pressable
+            {...streakTarget}
             onPress={() => router.push('/progress')}
             accessibilityRole="button"
             accessibilityLabel={`${streak.days} day streak. Open progress.`}
@@ -164,6 +174,7 @@ export default function Line() {
         )}
         <View style={{ flex: 1 }} />
         <Pressable
+          {...searchTarget}
           onPress={() => {
             setSearching(!searching);
             setQuery('');
@@ -211,7 +222,9 @@ export default function Line() {
         <>
           <View style={StyleSheet.absoluteFill}>{lineBody(barH + spacing.lg, space + spacing.lg, 0, { left: side + SIDE_COLUMN + spacing.xxl, right: side })}</View>
           <View style={[styles.sideColumn, { left: side, top: barH }]} pointerEvents="box-none">
-            <NextStopCard go={go} />
+            <View {...nextStopTarget}>
+              <NextStopCard go={go} />
+            </View>
           </View>
         </>
       ) : (
@@ -222,7 +235,9 @@ export default function Line() {
       </View>
       {!searching && !twoColumn && (
         <View style={[styles.cardWrap, { bottom: cardBottom, paddingHorizontal: side }]} pointerEvents="box-none" onLayout={(e) => setCardH(e.nativeEvent.layout.height)}>
-          <NextStopCard go={go} />
+          <View {...nextStopTarget}>
+            <NextStopCard go={go} />
+          </View>
         </View>
       )}
       <DayDoneCelebration loaded={today.loaded} allDone={plan.allDone} streak={streak.days} />

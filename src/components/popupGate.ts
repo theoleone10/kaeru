@@ -4,7 +4,7 @@ import { useSyncExternalStore } from 'react';
  * Only one Modal can be up at a time on iOS, so the celebration popups take turns: each waits
  * while another one is open.
  */
-export type Popup = 'goal' | 'dayDone' | 'milestone';
+export type Popup = 'goal' | 'dayDone' | 'milestone' | 'tour';
 
 const open = new Set<Popup>();
 const listeners = new Set<() => void>();

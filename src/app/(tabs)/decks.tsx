@@ -16,6 +16,7 @@ import { Mascot } from '@/components/Mascot';
 import { Button, ProgressBar, Section, T } from '@/components/ui';
 import type { Palette } from '@/theme/colors';
 import { useApp, useNow } from '@/state/AppProvider';
+import { useTourTarget } from '@/tour/useTourTarget';
 import { useWebNav } from '@/web/nav';
 import { dayKey } from '@/stats/dates';
 import { spacing } from '@/theme/colors';
@@ -62,6 +63,8 @@ export default function Decks() {
   const { ankiNewPerDay, ankiMaxReviewsPerDay } = settings;
   const ankiVersion = useAnkiVersion();
   const today = dayKey(useNow(60_000));
+  const addTarget = useTourTarget('cardsAdd');
+  const upNextTarget = useTourTarget('cardsUpNext');
 
   const load = useCallback(async () => {
     try {
@@ -207,6 +210,7 @@ export default function Decks() {
         <View style={styles.topRight}>
           <ClockButton />
           <Pressable
+            {...addTarget}
             onPress={addMenu}
             accessibilityRole="button"
             accessibilityLabel="Add cards, a new deck, or import"
@@ -240,6 +244,7 @@ export default function Decks() {
 
           {decks && decks.length > 0 && (
             <Pressable
+              {...upNextTarget}
               onPress={todo > 0 ? studyAll : undefined}
               disabled={todo === 0}
               accessibilityRole={todo > 0 ? 'button' : undefined}
@@ -257,7 +262,8 @@ export default function Decks() {
 
           {empty && (
             <View style={{ gap: spacing.xl }}>
-              <View style={[styles.upNext, { backgroundColor: colors.cardsSoft, gap: spacing.sm }]}>
+              {/* With no decks yet, the tour's "Cards for today" step points here instead. */}
+              <View {...upNextTarget} style={[styles.upNext, { backgroundColor: colors.cardsSoft, gap: spacing.sm }]}>
                 <T variant="small" color={colors.cardsInk} jp={false} style={styles.eyebrow}>
                   NO DECKS YET
                 </T>

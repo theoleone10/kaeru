@@ -17,6 +17,7 @@ import { AuthProvider, useAuth } from '@/auth/AuthProvider';
 import { GoalCelebration } from '@/components/GoalCelebration';
 import { LoadingScreen } from '@/components/LoadingScreen';
 import { ToastHost } from '@/components/Toast';
+import { TourOverlay } from '@/components/TourOverlay';
 import { WebStackHeader } from '@/components/WebTopNav';
 import { migrate } from '@/db/migrations';
 import { AppProvider, useApp } from '@/state/AppProvider';
@@ -136,6 +137,7 @@ function ThemedStack({ onReady }: { onReady: () => void }) {
         <Stack.Screen name="support" options={{ title: 'Support' }} />
       </Stack>
       {onboarded && <GoalCelebration />}
+      {onboarded && <TourOverlay />}
       <ToastHost />
     </ThemeProvider>
   );

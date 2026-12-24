@@ -22,6 +22,7 @@ import { useApp, useNow } from '@/state/AppProvider';
 import { resolveRange } from '@/stats/range';
 import { formatDuration, totalsByActivity } from '@/time/model';
 import { useTime } from '@/time/TimeProvider';
+import { useTourTarget } from '@/tour/useTourTarget';
 import { spacing } from '@/theme/colors';
 
 const THEME_NAMES = { system: 'Auto', light: 'Light', dark: 'Dark' };
@@ -84,6 +85,9 @@ export default function Profile() {
   const { entries } = useTime();
   const now = useNow();
   const [picking, setPicking] = useState(false);
+  const progressTarget = useTourTarget('youProgress');
+  const stampsTarget = useTourTarget('youStamps');
+  const settingsTarget = useTourTarget('youSettings');
   const hasNativeGrader = nativeGraderAvailable();
 
   const { sentencePracticeEnabled, graderAutoDownload } = settings;
@@ -177,6 +181,7 @@ export default function Profile() {
       )}
 
       <Pressable
+        {...progressTarget}
         onPress={() => router.push('/progress')}
         accessibilityRole="button"
         accessibilityLabel={`${streak.days} day streak${streak.goalMetToday ? ', kept today' : ''}, ${learned.size} grammar learned, your station ${stationName}, ${week} in the last 7 days. Opens progress`}
@@ -200,6 +205,7 @@ export default function Profile() {
       </Pressable>
 
       <Pressable
+        {...stampsTarget}
         onPress={() => router.push('/stamps')}
         accessibilityRole="button"
         accessibilityLabel={`Stamp book, ${book.stamped} of ${book.total} stamps on the ${bookLevel} line. Opens the stamp book`}
@@ -233,17 +239,19 @@ export default function Profile() {
         )}
       </Pressable>
 
-      <Group label="Settings">
-        <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new ${settings.dailyNewGrammar === 1 ? 'stop' : 'stops'} a day`} page="daily" />
-        <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
-        {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
-        <NavRow glyph="あ" label="Kana and placement" page="kana" />
-        {/* Reminders are phone notifications; the browser version has none. */}
-        {Platform.OS !== 'web' && <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />}
-        <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
-        <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
-        <NavRow glyph="?" label="Help and about" page="about" />
-      </Group>
+      <View {...settingsTarget}>
+        <Group label="Settings">
+          <NavRow glyph="日" label="Daily plan" detail={`${settings.dailyNewGrammar} new ${settings.dailyNewGrammar === 1 ? 'stop' : 'stops'} a day`} page="daily" />
+          <NavRow glyph="札" label="Flashcards" detail={`${settings.ankiNewPerDay} new cards a day`} page="flashcards" />
+          {graderAvailable() && <NavRow glyph="文" label="Sentence practice" detail={sentencePracticeEnabled ? 'On · beta' : 'Off'} page="sentence" />}
+          <NavRow glyph="あ" label="Kana and placement" page="kana" />
+          {/* Reminders are phone notifications; the browser version has none. */}
+          {Platform.OS !== 'web' && <NavRow glyph="鈴" label="Notifications" detail={settings.notificationsEnabled ? 'On' : 'Off'} page="notifications" />}
+          <NavRow glyph="色" label="Display and sound" detail={THEME_NAMES[settings.theme]} page="display" />
+          <NavRow glyph="人" label="Account and backup" detail={user ? accountLabel(user) : 'Not signed in'} page="account" />
+          <NavRow glyph="?" label="Help and about" page="about" />
+        </Group>
+      </View>
 
       <T variant="small" color={colors.textFaint} style={{ textAlign: 'center' }}>
         Version {Constants.expoConfig?.version ?? '—'}

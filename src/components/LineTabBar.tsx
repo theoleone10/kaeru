@@ -4,6 +4,7 @@ import { ActivityIndicator, Pressable, StyleSheet, useWindowDimensions, View } f
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { goColor, useGo } from '../daily/useGo';
 import { useApp } from '../state/AppProvider';
+import { useTourTarget } from '../tour/useTourTarget';
 import { useWebNav } from '../web/nav';
 import { Icon, type IconName } from './Icon';
 import { T } from './ui';
@@ -48,6 +49,7 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
   const go = useGo();
+  const goTarget = useTourTarget('go');
   const current = state.routes[state.index]?.name;
   const action = current === 'decks' ? go.cards : go.line;
   // Until today's state has loaded, Go doesn't know the next thing: it waits, faded, and does nothing.
@@ -93,6 +95,7 @@ export function LineTabBar({ state, navigation }: BottomTabBarProps) {
         {tab('decks')}
       </View>
       <Pressable
+        {...goTarget}
         onPress={() => {
           Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(() => undefined);
           go.run(action);
