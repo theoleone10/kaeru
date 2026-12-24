@@ -42,7 +42,7 @@ function stageOf(card: Pick<StoredCard, 'state' | 'scheduled_days'>): number {
 
 /**
  * Everything the grammar page's progress card shows, from the point's card. `dueToday` says
- * whether the point is in today's reviews (`todaysReviews`, due before midnight), so the page
+ * whether the point is in today's reviews (`todaysReviews`, due before the next 4 AM), so the page
  * agrees with the Line's due dot and its own review button.
  */
 export function pointProgress(card: StoredCard, now: number, dueToday: boolean): PointProgress {
@@ -53,7 +53,7 @@ export function pointProgress(card: StoredCard, now: number, dueToday: boolean):
 
   if (paused) return { ...base, badge: { label: card.learned_at === 0 ? 'Skipped' : 'Paused', tone: 'neutral' }, head: 'Not in your reviews' };
   if (dueNow) return { ...base, badge: { label: 'Due now', tone: 'blue' }, head: 'Ready to review' };
-  // Due before midnight but not in today's set (learned today, or past the daily maximum): it comes tomorrow.
+  // Due before the next 4 AM but not in today's set (learned today, or past the daily maximum): it comes tomorrow.
   const head = card.due < startOfNextLocalDay(now) ? 'Next review tomorrow' : `Next review ${nextReviewIn(card.due, now)}`;
   if (stage === 3) return { ...base, badge: { label: 'Mastered', tone: 'gold' }, head };
   if (stage === 2) return { ...base, badge: { label: 'Review', tone: 'green' }, head };

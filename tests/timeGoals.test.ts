@@ -30,10 +30,13 @@ describe('time goals', () => {
   });
 
   it('knows the week window and days left', () => {
-    expect(goalWindow('week', WED)).toEqual({ from: at(13, 0), to: at(20, 0) });
+    // Weeks and days start at 4 AM: 2 AM on Monday the 20th is still Sunday night.
+    expect(goalWindow('week', WED)).toEqual({ from: at(13, 4), to: at(20, 4) });
     expect(daysLeftInWeek(at(13, 12))).toBe(7);
     expect(daysLeftInWeek(WED)).toBe(5);
     expect(daysLeftInWeek(at(19, 23))).toBe(1);
+    expect(daysLeftInWeek(at(20, 2))).toBe(1);
+    expect(goalActiveOn({ period: 'day', days: [0] }, at(20, 2))).toBe(true);
   });
 
   it('drops malformed goals and clamps minutes', () => {

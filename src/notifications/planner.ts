@@ -23,7 +23,7 @@ const DAY = 24 * HOUR;
 /**
  * When each active grammar card comes up for review, by the same rules as Today's queue
  * (todaysReviews): a card in today's set is due at its own time; one held back by the daily
- * maximum, or learned today, waits for the next local midnight.
+ * maximum, or learned today, waits for the next day start (4 AM).
  */
 export function grammarDueTimes(cards: readonly StoredCard[], now: number, maxPerDay: number): number[] {
   const dayEnd = startOfNextLocalDay(now);
@@ -131,7 +131,7 @@ export function studyHabit(activity: readonly number[], now: number): Habit {
   for (const t of activity) {
     if (t < since || t > now) continue;
     const shifted = t - 4 * HOUR; // a 1am session belongs to the night before
-    const k = dayKey(shifted);
+    const k = dayKey(t); // the study day starts at 4am too
     if (!byDay.has(k)) byDay.set(k, []);
     byDay.get(k)!.push(minuteOfDay(shifted) + 4 * 60);
   }

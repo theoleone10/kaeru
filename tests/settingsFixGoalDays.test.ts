@@ -51,10 +51,16 @@ describe('dailyGoalDays', () => {
     expect(dailyGoalDays(entries, [], NOW)).toEqual([]);
   });
 
-  it('splits an entry across midnight between the two days', () => {
+  it('counts a session past midnight for the evening it started in', () => {
     const lateNight = +new Date(2026, 11, 7, 23, 30);
     const entries = [entry(STUDY, lateNight, 60)];
-    expect(dailyGoalDays(entries, [goal({ minutes: 30 })], NOW)).toEqual([dayKey(lateNight), dayKey(lateNight + DAY)]);
+    expect(dailyGoalDays(entries, [goal({ minutes: 60 })], NOW)).toEqual([dayKey(lateNight)]);
+  });
+
+  it('splits an entry across 4 AM between the two days', () => {
+    const early = +new Date(2026, 11, 7, 3, 30);
+    const entries = [entry(STUDY, early, 60)];
+    expect(dailyGoalDays(entries, [goal({ minutes: 30 })], NOW)).toEqual([dayKey(early), dayKey(early + 60 * 60 * 1000)]);
     expect(dailyGoalDays(entries, [goal({ minutes: 31 })], NOW)).toEqual([]);
   });
 });

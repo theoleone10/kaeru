@@ -56,7 +56,7 @@ function validGoals(raw: unknown[]): TimeGoal[] {
 
 /** Whether a goal is on for the day containing `t` (weekly goals always are). */
 export function goalActiveOn(goal: Pick<TimeGoal, 'period' | 'days'>, t: number): boolean {
-  return goal.period === 'week' || !goal.days || goal.days.includes(new Date(t).getDay());
+  return goal.period === 'week' || !goal.days || goal.days.includes(new Date(startOfDay(t)).getDay());
 }
 
 const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -93,7 +93,7 @@ export function goalDoneMs(goal: Pick<TimeGoal, 'activityId' | 'period'>, entrie
 
 /** Days left in the week, today included (Monday 7 … Sunday 1). */
 export function daysLeftInWeek(now: number): number {
-  return 7 - ((new Date(now).getDay() + 6) % 7);
+  return 7 - ((new Date(startOfDay(now)).getDay() + 6) % 7);
 }
 
 /**

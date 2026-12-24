@@ -13,12 +13,12 @@ function card(id: string, due: number, lastReview = NOW - 10 * DAY): StoredCard 
 const at = (day: number, hour: number) => +new Date(2026, 2, day, hour);
 
 describe('widgetEntryTimes', () => {
-  it('is now, then 6 PM, 9 PM and midnight for each coming day', () => {
+  it('is now, then 6 PM, 9 PM and 4 AM (the new day) for each coming day', () => {
     const times = widgetEntryTimes(NOW);
     expect(times).toHaveLength(1 + 3 * WIDGET_DAYS_AHEAD);
     expect(times[0]).toBe(NOW);
     // Saturday 7 at 3 PM, then through the US clock change on Sunday 8.
-    expect(times.slice(1)).toEqual([at(7, 18), at(7, 21), at(8, 0), at(8, 18), at(8, 21), at(9, 0), at(9, 18), at(9, 21), at(10, 0)]);
+    expect(times.slice(1)).toEqual([at(7, 18), at(7, 21), at(8, 4), at(8, 18), at(8, 21), at(9, 4), at(9, 18), at(9, 21), at(10, 4)]);
     for (let i = 1; i < times.length; i++) expect(times[i]).toBeGreaterThan(times[i - 1]);
   });
 
@@ -37,6 +37,8 @@ describe('widgetMoment', () => {
   it('worries about the streak after 9 PM until a goal is met', () => {
     expect(widgetMoment({ t: at(7, 21), reviews: 4, streak: 3, goalMetToday: false })).toEqual({ state: 'risk', mood: 'sad' });
     expect(widgetMoment({ t: at(7, 22), reviews: 0, streak: 3, goalMetToday: false })).toEqual({ state: 'risk', mood: 'sad' });
+    // Until 4 AM it's still the same night.
+    expect(widgetMoment({ t: at(8, 2), reviews: 0, streak: 3, goalMetToday: false })).toEqual({ state: 'risk', mood: 'sad' });
     expect(widgetMoment({ t: at(7, 22), reviews: 4, streak: 0, goalMetToday: false })).toEqual({ state: 'due', mood: 'think' });
     expect(widgetMoment({ t: at(7, 22), reviews: 4, streak: 3, goalMetToday: true })).toEqual({ state: 'due', mood: 'think' });
   });
@@ -90,7 +92,7 @@ describe('reviewsWidgetTimeline', () => {
 
   it('carries the streak while today counts, and lets it lapse after a day without a goal', () => {
     const goalDays = [dayKey(previousDay(previousDay(NOW))), dayKey(previousDay(NOW)), dayKey(NOW)];
-    const entries = reviewsWidgetTimeline({ now: NOW, cards: [], maxPerDay: 100, goalDays }).filter((e) => e.date.getHours() === 0 || e.date.getTime() === NOW);
+    const entries = reviewsWidgetTimeline({ now: NOW, cards: [], maxPerDay: 100, goalDays }).filter((e) => e.date.getHours() === 4 || e.date.getTime() === NOW);
     expect(entries.map((e) => [e.props.streak, e.props.goalMetToday])).toEqual([
       [3, true],
       [3, false], // tomorrow: still alive until the day ends
@@ -106,7 +108,7 @@ describe('reviewsWidgetTimeline', () => {
       ['due', 'happy'],
       ['due', 'think'],
       ['risk', 'sad'],
-      ['due', 'happy'], // after midnight the streak has lapsed, so there's nothing at risk
+      ['due', 'happy'], // at 4 AM the streak has lapsed, so there's nothing at risk
     ]);
     expect(entries[2].props.frog).toBe('file:///frogs/sad.png');
     expect(entries[0].props.week).toHaveLength(7);
