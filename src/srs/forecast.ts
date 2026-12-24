@@ -1,7 +1,7 @@
 import { startOfLocalDay } from '../stats/dates';
 
 export interface ForecastBucket {
-  /** Local midnight starting the day (unix ms). */
+  /** 4 AM local time, starting the day (unix ms). */
   start: number;
   count: number;
 }

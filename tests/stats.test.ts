@@ -10,16 +10,16 @@ import type { GrammarPoint } from '@/content/types';
 const at = (h: number, m = 0, day = 10) => +new Date(2026, 0, day, h, m);
 
 describe('forecast', () => {
-  it('buckets the next 30 days by local day, with overdue in today', () => {
+  it('buckets the next 30 days by study day (4 AM to 4 AM), with overdue in today', () => {
     const local = (day: number, h = 12) => new Date(2026, 0, day, h).getTime();
     const now = local(10, 15);
     const buckets = forecast([local(1), local(10, 9), local(10, 23), local(11, 0), local(11, 8), local(20), local(39, 23), local(40, 1), local(60)], now);
     expect(buckets).toHaveLength(30);
-    expect(buckets[0]).toEqual({ start: new Date(2026, 0, 10).getTime(), count: 3 }); // overdue + rest of today
-    expect(buckets[1]).toEqual({ start: new Date(2026, 0, 11).getTime(), count: 2 });
+    expect(buckets[0]).toEqual({ start: new Date(2026, 0, 10, 4).getTime(), count: 4 }); // overdue + rest of today, midnight included
+    expect(buckets[1]).toEqual({ start: new Date(2026, 0, 11, 4).getTime(), count: 1 });
     expect(buckets[10].count).toBe(1);
-    expect(buckets[29]).toEqual({ start: new Date(2026, 1, 8).getTime(), count: 1 });
-    expect(buckets.reduce((s, b) => s + b.count, 0)).toBe(7); // day 40 and later are past the window
+    expect(buckets[29]).toEqual({ start: new Date(2026, 1, 8, 4).getTime(), count: 2 }); // 1 AM on day 40 is still day 39
+    expect(buckets.reduce((s, b) => s + b.count, 0)).toBe(8); // day 60 is past the window
   });
 });
 
@@ -57,12 +57,14 @@ describe('streak', () => {
 describe('goalMetDayKeys', () => {
   const morning = +new Date(2026, 0, 10, 8);
   const evening = +new Date(2026, 0, 10, 23);
-  const afterMidnight = +new Date(2026, 0, 11, 0);
+  const afterMidnight = +new Date(2026, 0, 11, 1);
+  const nextDay = +new Date(2026, 0, 11, 4);
 
-  it('returns today only when goalMet is true and loaded data is from the same local day', () => {
+  it('returns today only when goalMet is true and loaded data is from the same study day', () => {
     expect(goalMetDayKeys(dayKey(morning), evening, true)).toEqual([dayKey(evening)]);
-    expect(goalMetDayKeys(dayKey(evening), afterMidnight, true)).toEqual([]);
-    expect(goalMetDayKeys(null, afterMidnight, true)).toEqual([]);
+    expect(goalMetDayKeys(dayKey(evening), afterMidnight, true)).toEqual([dayKey(evening)]); // the day starts at 4 AM
+    expect(goalMetDayKeys(dayKey(evening), nextDay, true)).toEqual([]);
+    expect(goalMetDayKeys(null, nextDay, true)).toEqual([]);
     expect(goalMetDayKeys(dayKey(morning), evening, false)).toEqual([]);
   });
 });
@@ -83,8 +85,9 @@ describe('lessons', () => {
     expect(availableLessonCount(curriculum, new Set(['a']), 2, 5)).toBe(3);
   });
 
-  it('counts lessons learned since local midnight', () => {
-    expect(lessonsLearnedToday([at(23, 0, 9), at(0, 30), at(11)], at(12))).toBe(2);
+  it('counts lessons learned since 4 AM', () => {
+    expect(lessonsLearnedToday([at(23, 0, 9), at(0, 30), at(3, 59), at(4), at(11)], at(12))).toBe(2);
+    expect(lessonsLearnedToday([at(23, 0, 9), at(0, 30)], at(2))).toBe(2); // still the 9th's study day
   });
 });
 

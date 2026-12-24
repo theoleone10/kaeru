@@ -6,7 +6,7 @@ import { openNodeDb } from './helpers/nodeDb';
 
 const DAY = 24 * 60 * 60 * 1000;
 const NOW = new Date(2026, 9, 11, 12).getTime();
-const END_TODAY = new Date(2026, 9, 12).getTime() + 1000;
+const END_TODAY = new Date(2026, 9, 12, 4).getTime() + 1000; // the next 4 AM day start
 const DECKS = ['A', 'A::x', 'A::y', 'A::y::deep', 'B', 'B::z', 'C'];
 const inTree = (name: string, path: string) => name === path || name.startsWith(`${path}::`);
 

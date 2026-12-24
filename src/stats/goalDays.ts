@@ -9,11 +9,11 @@ type Db = Pick<SQLiteDatabase, 'getAllAsync' | 'runAsync'>;
  * Every local day with any study activity, as goal days. Used once, when the streak changed
  * from "studied at all" to "reached a goal", so nobody loses the streak they already had,
  * and when restoring a backup made before goal days were saved. Runs on the phone, so
- * 'localtime' is the phone's time zone, like dayKey.
+ * 'localtime' is the phone's time zone, and '-4 hours' starts each day at 4 AM, like dayKey.
  */
 export const SEED_GOAL_DAYS_SQL = `
   INSERT OR IGNORE INTO goal_days (day)
-  SELECT DISTINCT date(t / 1000, 'unixepoch', 'localtime') FROM (
+  SELECT DISTINCT date(t / 1000, 'unixepoch', 'localtime', '-4 hours') FROM (
     SELECT reviewed_at AS t FROM review_logs
     UNION ALL SELECT learned_at FROM cards
     UNION ALL SELECT reviewed_at FROM anki_revlog

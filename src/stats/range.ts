@@ -12,7 +12,7 @@ export const RANGE_PRESETS: { id: RangePreset; label: string }[] = [
   { id: 'custom', label: 'Custom range' },
 ];
 
-/** Whole local days: `from` is the first day's midnight, `to` the midnight after the last day. */
+/** Whole local days: `from` is the first day's start (4 AM), `to` the start of the day after the last. */
 export interface DateRange {
   from: number;
   to: number;
